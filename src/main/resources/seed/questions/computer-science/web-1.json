@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "HTML",
+    "question": "За што служи HTML?",
+    "answer": "За опис на структурата на веб-страницата",
+    "wrong": [
+      "За изгледот и боите на страницата",
+      "За чување податоци во база",
+      "За шифрирање на врската"
+    ],
+    "explanation": "HTML ги означува насловите, параграфите, сликите и врските.",
+    "en": {
+      "question": "What is HTML for?",
+      "answer": "Describing the structure of a web page",
+      "wrong": [
+        "The look and colours of a page",
+        "Storing data in a database",
+        "Encrypting the connection"
+      ],
+      "explanation": "HTML marks headings, paragraphs, images and links."
+    }
+  },
+  {
+    "category": "HTML",
+    "question": "Која ознака се користи за најголемиот наслов?",
+    "answer": "`<h1>`",
+    "wrong": [
+      "`<h6>`",
+      "`<head>`",
+      "`<title>`"
+    ],
+    "explanation": "Насловите одат од `h1` до `h6`, по важност.",
+    "en": {
+      "question": "Which tag is used for the largest heading?",
+      "answer": "`<h1>`",
+      "wrong": [
+        "`<h6>`",
+        "`<head>`",
+        "`<title>`"
+      ],
+      "explanation": "Headings go from `h1` to `h6` in order of importance."
+    }
+  },
+  {
+    "category": "HTML",
+    "question": "Со која ознака се прави врска кон друга страница?",
+    "answer": "`<a>`",
+    "wrong": [
+      "`<link>`",
+      "`<url>`",
+      "`<href>`"
+    ],
+    "explanation": "Адресата се запишува во атрибутот `href`; `<link>` служи за стилови.",
+    "en": {
+      "question": "Which tag creates a link to another page?",
+      "answer": "`<a>`",
+      "wrong": [
+        "`<link>`",
+        "`<url>`",
+        "`<href>`"
+      ],
+      "explanation": "The address goes in the `href` attribute; `<link>` is for stylesheets."
+    }
+  },
+  {
+    "category": "HTML",
+    "question": "Кој атрибут на `<img>` дава текст за оние што не ја гледаат сликата?",
+    "answer": "`alt`",
+    "wrong": [
+      "`src`",
+      "`title`",
+      "`name`"
+    ],
+    "explanation": "Го читаат екранските читачи, а се прикажува и ако сликата не се вчита.",
+    "en": {
+      "question": "Which attribute of `<img>` gives text for those who cannot see the image?",
+      "answer": "`alt`",
+      "wrong": [
+        "`src`",
+        "`title`",
+        "`name`"
+      ],
+      "explanation": "Screen readers read it, and it is shown if the image does not load."
+    }
+  },
+  {
+    "category": "HTML",
+    "question": "Која ознака создава параграф?",
+    "answer": "`<p>`",
+    "wrong": [
+      "`<par>`",
+      "`<text>`",
+      "`<br>`"
+    ],
+    "explanation": "`<br>` прави само премин во нов ред.",
+    "en": {
+      "question": "Which tag creates a paragraph?",
+      "answer": "`<p>`",
+      "wrong": [
+        "`<par>`",
+        "`<text>`",
+        "`<br>`"
+      ],
+      "explanation": "`<br>` only makes a line break."
+    }
+  },
+  {
+    "category": "HTML",
+    "question": "Која е разликата меѓу `<ul>` и `<ol>`?",
+    "answer": "ul е со точки, ol е со броеви",
+    "wrong": [
+      "ul е со броеви, ol е со точки",
+      "ul е табела, ol е список",
+      "ul е за слики, ol за текст"
+    ],
+    "explanation": "И двете содржат ставки `<li>`.",
+    "en": {
+      "question": "What is the difference between `<ul>` and `<ol>`?",
+      "answer": "ul has bullets, ol has numbers",
+      "wrong": [
+        "ul has numbers, ol has bullets",
+        "ul is a table, ol is a list",
+        "ul is for images, ol for text"
+      ],
+      "explanation": "Both contain `<li>` items."
+    }
+  },
+  {
+    "category": "HTML",
+    "question": "Каде се пишува содржината што ја гледа посетителот?",
+    "answer": "Во `<body>`",
+    "wrong": [
+      "Во `<head>`",
+      "Во `<meta>`",
+      "Во `<!DOCTYPE>`"
+    ],
+    "explanation": "Во `<head>` се насловот, стиловите и другите податоци за страницата.",
+    "en": {
+      "question": "Where does the content visible to visitors go?",
+      "answer": "In `<body>`",
+      "wrong": [
+        "In `<head>`",
+        "In `<meta>`",
+        "In `<!DOCTYPE>`"
+      ],
+      "explanation": "`<head>` holds the title, styles and other data about the page."
+    }
+  },
+  {
+    "category": "HTML",
+    "question": "Кое поле ги крие внесените знаци?",
+    "answer": "`<input type=\"password\">`",
+    "wrong": [
+      "`<input type=\"text\">`",
+      "`<input type=\"hidden\">`",
+      "`<input type=\"secret\">`"
+    ],
+    "explanation": "Знаците се прикажуваат како точки, но се испраќаат како што се напишани.",
+    "en": {
+      "question": "Which field hides the characters you type?",
+      "answer": "`<input type=\"password\">`",
+      "wrong": [
+        "`<input type=\"text\">`",
+        "`<input type=\"hidden\">`",
+        "`<input type=\"secret\">`"
+      ],
+      "explanation": "The characters appear as dots but are sent as typed."
+    }
+  },
+  {
+    "category": "HTML",
+    "question": "Што прави `<label for=\"ime\">`?",
+    "answer": "Го поврзува текстот со полето со id „ime“",
+    "wrong": [
+      "Создава ново поле за внес",
+      "Го прави текстот задебелен",
+      "Испраќа формулар"
+    ],
+    "explanation": "Клик на текстот го избира полето, што е корисно и за екрански читачи.",
+    "en": {
+      "question": "What does `<label for=\"name\">` do?",
+      "answer": "It links the text to the field with id \"name\"",
+      "wrong": [
+        "It creates a new input field",
+        "It makes the text bold",
+        "It submits a form"
+      ],
+      "explanation": "Clicking the text selects the field, which also helps screen readers."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "За што служи CSS?",
+    "answer": "За изгледот на страницата",
+    "wrong": [
+      "За пресметки на серверот",
+      "За структурата на базата",
+      "За пренос на датотеки"
+    ],
+    "explanation": "Со CSS се одредуваат бои, фонтови, растојанија и распоред.",
+    "en": {
+      "question": "What is CSS for?",
+      "answer": "The appearance of a page",
+      "wrong": [
+        "Calculations on the server",
+        "The structure of a database",
+        "File transfer"
+      ],
+      "explanation": "CSS sets colours, fonts, spacing and layout."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Кое својство ја менува бојата на текстот?",
+    "answer": "`color`",
+    "wrong": [
+      "`background`",
+      "`font-style`",
+      "`text-color`"
+    ],
+    "explanation": "`background` ја менува бојата на позадината.",
+    "en": {
+      "question": "Which property changes the text colour?",
+      "answer": "`color`",
+      "wrong": [
+        "`background`",
+        "`font-style`",
+        "`text-color`"
+      ],
+      "explanation": "`background` changes the background colour."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Кој селектор ги избира сите елементи со класа „menu“?",
+    "answer": "`.menu`",
+    "wrong": [
+      "`#menu`",
+      "`menu`",
+      "`*menu`"
+    ],
+    "explanation": "Точката означува класа, а `#` единствен идентификатор.",
+    "en": {
+      "question": "Which selector picks all elements with the class \"menu\"?",
+      "answer": "`.menu`",
+      "wrong": [
+        "`#menu`",
+        "`menu`",
+        "`*menu`"
+      ],
+      "explanation": "A dot marks a class, while `#` marks a unique id."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Кој селектор го избира елементот со `id=\"logo\"`?",
+    "answer": "`#logo`",
+    "wrong": [
+      "`.logo`",
+      "`logo`",
+      "`@logo`"
+    ],
+    "explanation": "Еден id треба да се користи само еднаш на страницата.",
+    "en": {
+      "question": "Which selector picks the element with `id=\"logo\"`?",
+      "answer": "`#logo`",
+      "wrong": [
+        "`.logo`",
+        "`logo`",
+        "`@logo`"
+      ],
+      "explanation": "An id should be used only once per page."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Кое својство ја поставува големината на буквите?",
+    "answer": "`font-size`",
+    "wrong": [
+      "`text-size`",
+      "`font-weight`",
+      "`size`"
+    ],
+    "explanation": "`font-weight` ја менува дебелината.",
+    "en": {
+      "question": "Which property sets the size of the letters?",
+      "answer": "`font-size`",
+      "wrong": [
+        "`text-size`",
+        "`font-weight`",
+        "`size`"
+      ],
+      "explanation": "`font-weight` changes the thickness."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Каде е просторот `padding`?",
+    "answer": "Меѓу содржината и рамката",
+    "wrong": [
+      "Надвор од рамката",
+      "Меѓу две страници",
+      "Над насловот на прелистувачот"
+    ],
+    "explanation": "Просторот надвор од рамката е `margin`.",
+    "en": {
+      "question": "Where is the `padding` space?",
+      "answer": "Between the content and the border",
+      "wrong": [
+        "Outside the border",
+        "Between two pages",
+        "Above the browser title"
+      ],
+      "explanation": "The space outside the border is the `margin`."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Како се поврзува надворешна датотека со стилови?",
+    "answer": "`<link rel=\"stylesheet\" href=\"stil.css\">`",
+    "wrong": [
+      "`<style src=\"stil.css\">`",
+      "`<css>stil.css</css>`",
+      "`<script href=\"stil.css\">`"
+    ],
+    "explanation": "Ознаката се пишува во `<head>`.",
+    "en": {
+      "question": "How is an external stylesheet connected?",
+      "answer": "`<link rel=\"stylesheet\" href=\"style.css\">`",
+      "wrong": [
+        "`<style src=\"style.css\">`",
+        "`<css>style.css</css>`",
+        "`<script href=\"style.css\">`"
+      ],
+      "explanation": "The tag goes in the `<head>`."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Што означува `#ffffff`?",
+    "answer": "Бела боја",
+    "wrong": [
+      "Црна боја",
+      "Проѕирна боја",
+      "Сива боја"
+    ],
+    "explanation": "Сите три компоненти се на најголемата вредност.",
+    "en": {
+      "question": "What does `#ffffff` represent?",
+      "answer": "White",
+      "wrong": [
+        "Black",
+        "Transparent",
+        "Grey"
+      ],
+      "explanation": "All three components are at their maximum value."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Кое својство го крие елементот и го ослободува неговиот простор?",
+    "answer": "`display: none`",
+    "wrong": [
+      "`visibility: hidden`",
+      "`opacity: 0`",
+      "`color: transparent`"
+    ],
+    "explanation": "Другите три го оставаат празниот простор.",
+    "en": {
+      "question": "Which declaration hides an element and frees its space?",
+      "answer": "`display: none`",
+      "wrong": [
+        "`visibility: hidden`",
+        "`opacity: 0`",
+        "`color: transparent`"
+      ],
+      "explanation": "The other three leave the empty space in place."
+    }
+  },
+  {
+    "category": "CSS",
+    "question": "Кога важи правилото `a:hover`?",
+    "answer": "Кога покажувачот е врз врската",
+    "wrong": [
+      "Кога врската е посетена",
+      "Кога страницата се вчитува",
+      "Кога врската е расипана"
+    ],
+    "explanation": "За посетени врски служи `a:visited`.",
+    "en": {
+      "question": "When does the rule `a:hover` apply?",
+      "answer": "When the pointer is over the link",
+      "wrong": [
+        "When the link has been visited",
+        "When the page loads",
+        "When the link is broken"
+      ],
+      "explanation": "`a:visited` is for visited links."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "За што најчесто се користи JavaScript на страница?",
+    "answer": "За интерактивност, на пример реакција на клик",
+    "wrong": [
+      "За одредување на бојата на фонтот",
+      "За регистрирање на домен",
+      "За поврзување на кабли"
+    ],
+    "explanation": "Тој може да ја менува страницата без повторно вчитување.",
+    "en": {
+      "question": "What is JavaScript mostly used for on a page?",
+      "answer": "Interactivity, such as reacting to a click",
+      "wrong": [
+        "Setting the font colour",
+        "Registering a domain",
+        "Connecting cables"
+      ],
+      "explanation": "It can change the page without reloading it."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Со која ознака се вметнува JavaScript во HTML?",
+    "answer": "`<script>`",
+    "wrong": [
+      "`<js>`",
+      "`<code>`",
+      "`<java>`"
+    ],
+    "explanation": "Кодот може да биде во ознаката или во посебна датотека со `src`.",
+    "en": {
+      "question": "Which tag inserts JavaScript into HTML?",
+      "answer": "`<script>`",
+      "wrong": [
+        "`<js>`",
+        "`<code>`",
+        "`<java>`"
+      ],
+      "explanation": "The code can be inside the tag or in a separate file with `src`."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Каква врска има JavaScript со Java?",
+    "answer": "Тоа се два различни јазика",
+    "wrong": [
+      "JavaScript е нова верзија на Java",
+      "Java е дел од JavaScript",
+      "JavaScript е Java за телефони"
+    ],
+    "explanation": "Името е избрано во 1995 година поради популарноста на Java.",
+    "en": {
+      "question": "How is JavaScript related to Java?",
+      "answer": "They are two different languages",
+      "wrong": [
+        "JavaScript is a new version of Java",
+        "Java is a part of JavaScript",
+        "JavaScript is Java for phones"
+      ],
+      "explanation": "The name was chosen in 1995 because Java was popular."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Со кој збор се декларира вредност што нема повторно да се доделува?",
+    "answer": "`const`",
+    "wrong": [
+      "`let`",
+      "`var`",
+      "`fix`"
+    ],
+    "explanation": "За вредност што ќе се менува се користи `let`.",
+    "en": {
+      "question": "Which keyword declares a value that will not be reassigned?",
+      "answer": "`const`",
+      "wrong": [
+        "`let`",
+        "`var`",
+        "`fix`"
+      ],
+      "explanation": "Use `let` for a value that will change."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Каде се гледа текстот од `console.log(\"тест\")`?",
+    "answer": "Во конзолата на алатките за развој",
+    "wrong": [
+      "На средината на страницата",
+      "Во нов прозорец",
+      "Во адресната лента"
+    ],
+    "explanation": "Алатките најчесто се отвораат со F12.",
+    "en": {
+      "question": "Where does the text from `console.log(\"test\")` appear?",
+      "answer": "In the developer tools console",
+      "wrong": [
+        "In the middle of the page",
+        "In a new window",
+        "In the address bar"
+      ],
+      "explanation": "The tools are usually opened with F12."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што прави `document.querySelector(\"h1\")`?",
+    "answer": "Го наоѓа првиот елемент h1 на страницата",
+    "wrong": [
+      "Ги брише сите наслови",
+      "Создава нов наслов",
+      "Го печати насловот на хартија"
+    ],
+    "explanation": "Ако нема таков елемент, се враќа `null`.",
+    "en": {
+      "question": "What does `document.querySelector(\"h1\")` do?",
+      "answer": "It finds the first h1 element on the page",
+      "wrong": [
+        "It deletes all headings",
+        "It creates a new heading",
+        "It prints the heading on paper"
+      ],
+      "explanation": "If there is no such element, `null` is returned."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што прикажува `alert(\"Здраво\")`?",
+    "answer": "Мало прозорче со порака",
+    "wrong": [
+      "Порака во конзолата",
+      "Нов наслов на страницата",
+      "Е-порака"
+    ],
+    "explanation": "Прозорчето ја запира страницата додека не се затвори.",
+    "en": {
+      "question": "What does `alert(\"Hello\")` display?",
+      "answer": "A small message window",
+      "wrong": [
+        "A message in the console",
+        "A new page heading",
+        "An email"
+      ],
+      "explanation": "The window blocks the page until it is closed."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Кој настан се јавува кога корисникот ќе притисне копче?",
+    "answer": "`click`",
+    "wrong": [
+      "`load`",
+      "`submit`",
+      "`scroll`"
+    ],
+    "explanation": "Се слуша со `addEventListener(\"click\", ...)`.",
+    "en": {
+      "question": "Which event occurs when the user presses a button?",
+      "answer": "`click`",
+      "wrong": [
+        "`load`",
+        "`submit`",
+        "`scroll`"
+      ],
+      "explanation": "It is handled with `addEventListener(\"click\", ...)`."
+    }
+  },
+  {
+    "category": "Како работи вебот",
+    "question": "Што прави веб-серверот?",
+    "answer": "Ги испраќа страниците што ги бара прелистувачот",
+    "wrong": [
+      "Ги прикажува страниците на екранот",
+      "Ја пишува содржината на сајтот",
+      "Го продава доменот"
+    ],
+    "explanation": "Прелистувачот е клиент: праќа барање и го прикажува одговорот.",
+    "en": {
+      "question": "What does a web server do?",
+      "answer": "It sends the pages the browser asks for",
+      "wrong": [
+        "It displays pages on the screen",
+        "It writes the site's content",
+        "It sells the domain"
+      ],
+      "explanation": "The browser is the client: it sends a request and shows the response."
+    }
+  },
+  {
+    "category": "Како работи вебот",
+    "question": "Што е URL?",
+    "answer": "Адреса на ресурс на вебот",
+    "wrong": [
+      "Програмски јазик",
+      "Вид на прелистувач",
+      "Лозинка на серверот"
+    ],
+    "explanation": "Содржи протокол, домен и патека, на пример `https://primer.mk/kontakt`.",
+    "en": {
+      "question": "What is a URL?",
+      "answer": "The address of a resource on the web",
+      "wrong": [
+        "A programming language",
+        "A type of browser",
+        "The server's password"
+      ],
+      "explanation": "It has a protocol, domain and path, for example `https://example.com/contact`."
+    }
+  },
+  {
+    "category": "Како работи вебот",
+    "question": "Што значи одговорот 404?",
+    "answer": "Страницата не е пронајдена",
+    "wrong": [
+      "Сè е во ред",
+      "Серверот е преоптоварен",
+      "Потребна е најава"
+    ],
+    "explanation": "Најчесто адресата е погрешна или страницата е избришана.",
+    "en": {
+      "question": "What does the response 404 mean?",
+      "answer": "The page was not found",
+      "wrong": [
+        "Everything is fine",
+        "The server is overloaded",
+        "You need to log in"
+      ],
+      "explanation": "The address is usually wrong or the page was removed."
+    }
+  },
+  {
+    "category": "Како работи вебот",
+    "question": "Кој код значи дека барањето е успешно?",
+    "answer": "200",
+    "wrong": [
+      "404",
+      "500",
+      "301"
+    ],
+    "explanation": "Кодовите што почнуваат со 2 означуваат успех.",
+    "en": {
+      "question": "Which code means a request succeeded?",
+      "answer": "200",
+      "wrong": [
+        "404",
+        "500",
+        "301"
+      ],
+      "explanation": "Codes starting with 2 indicate success."
+    }
+  },
+  {
+    "category": "Како работи вебот",
+    "question": "Што е домен?",
+    "answer": "Читливо име на сајт, на пример wikipedia.org",
+    "wrong": [
+      "Програма за правење сајтови",
+      "Папка на твојот компјутер",
+      "Вид на HTML ознака"
+    ],
+    "explanation": "Доменот преку DNS се преведува во IP адреса.",
+    "en": {
+      "question": "What is a domain?",
+      "answer": "A readable site name, such as wikipedia.org",
+      "wrong": [
+        "A program for building sites",
+        "A folder on your computer",
+        "A type of HTML tag"
+      ],
+      "explanation": "DNS translates the domain into an IP address."
+    }
+  },
+  {
+    "category": "Како работи вебот",
+    "question": "Кој домен од највисоко ниво ѝ припаѓа на Македонија?",
+    "answer": ".mk",
+    "wrong": [
+      ".ma",
+      ".mc",
+      ".mkd"
+    ],
+    "explanation": "Постои и доменот „.мкд“ на кирилица.",
+    "en": {
+      "question": "Which top-level domain belongs to North Macedonia?",
+      "answer": ".mk",
+      "wrong": [
+        ".ma",
+        ".mc",
+        ".mkd"
+      ],
+      "explanation": "There is also a Cyrillic-script domain for the country."
+    }
+  },
+  {
+    "category": "Како работи вебот",
+    "question": "Што е веб-хостинг?",
+    "answer": "Простор на сервер каде што се чува сајтот",
+    "wrong": [
+      "Дизајн на почетната страница",
+      "Регистрација на заштитен знак",
+      "Програма за е-пошта"
+    ],
+    "explanation": "Доменот е адресата, а хостингот „куќата“ на сајтот.",
+    "en": {
+      "question": "What is web hosting?",
+      "answer": "Server space where a site is stored",
+      "wrong": [
+        "The design of the home page",
+        "Registering a trademark",
+        "An email program"
+      ],
+      "explanation": "The domain is the address, and hosting is the \"house\" of the site."
+    }
+  },
+  {
+    "category": "Како работи вебот",
+    "question": "Која е разликата меѓу фронтенд и бекенд?",
+    "answer": "Фронтендот е она што го гледа корисникот, бекендот работи на серверот",
+    "wrong": [
+      "Фронтендот работи на серверот, бекендот го гледа корисникот",
+      "Фронтендот е за телефони, бекендот за компјутери",
+      "Нема разлика"
+    ],
+    "explanation": "Бекендот обработува податоци, најави и пристап до базата.",
+    "en": {
+      "question": "What is the difference between frontend and backend?",
+      "answer": "The frontend is what the user sees, the backend runs on the server",
+      "wrong": [
+        "The frontend runs on the server, the backend is what the user sees",
+        "The frontend is for phones, the backend for computers",
+        "There is no difference"
+      ],
+      "explanation": "The backend handles data, logins and database access."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Што значи дека страницата е респонзивна?",
+    "answer": "Се приспособува на големината на екранот",
+    "wrong": [
+      "Одговара на пораки од корисници",
+      "Се вчитува без интернет",
+      "Има многу анимации"
+    ],
+    "explanation": "Истата страница е удобна и на телефон и на голем монитор.",
+    "en": {
+      "question": "What does it mean that a page is responsive?",
+      "answer": "It adapts to the size of the screen",
+      "wrong": [
+        "It answers users' messages",
+        "It loads without the internet",
+        "It has many animations"
+      ],
+      "explanation": "The same page is comfortable on a phone and on a large monitor."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Што се гледа со „Inspect“ во прелистувачот?",
+    "answer": "HTML и CSS кодот на елементот",
+    "wrong": [
+      "Лозинките на другите корисници",
+      "Кодот на серверот",
+      "Историјата на сајтот"
+    ],
+    "explanation": "Промените таму се привремени и се гледаат само кај тебе.",
+    "en": {
+      "question": "What does \"Inspect\" in the browser show?",
+      "answer": "The element's HTML and CSS code",
+      "wrong": [
+        "Other users' passwords",
+        "The server's code",
+        "The history of the site"
+      ],
+      "explanation": "Changes made there are temporary and visible only to you."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Кој формат најдобро одговара за фотографија на веб-страница?",
+    "answer": "WebP или JPEG",
+    "wrong": [
+      "BMP",
+      "TXT",
+      "PSD"
+    ],
+    "explanation": "Тие силно ја компресираат фотографијата, па страницата се вчитува побрзо.",
+    "en": {
+      "question": "Which format suits a photograph on a web page best?",
+      "answer": "WebP or JPEG",
+      "wrong": [
+        "BMP",
+        "TXT",
+        "PSD"
+      ],
+      "explanation": "They compress photos strongly, so the page loads faster."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Што е favicon?",
+    "answer": "Мала икона на сајтот во јазичето на прелистувачот",
+    "wrong": [
+      "Омилена страница на корисникот",
+      "Реклама на почетната страница",
+      "Вид на фонт"
+    ],
+    "explanation": "Името доаѓа од „favourite icon“.",
+    "en": {
+      "question": "What is a favicon?",
+      "answer": "The small site icon in the browser tab",
+      "wrong": [
+        "The user's favourite page",
+        "An advertisement on the home page",
+        "A type of font"
+      ],
+      "explanation": "The name comes from \"favourite icon\"."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Како обично се вика датотеката на почетната страница?",
+    "answer": "index.html",
+    "wrong": [
+      "first.html",
+      "main.css",
+      "start.js"
+    ],
+    "explanation": "Серверот ја испраќа ако во адресата не е наведена датотека.",
+    "en": {
+      "question": "What is the home page file usually called?",
+      "answer": "index.html",
+      "wrong": [
+        "first.html",
+        "main.css",
+        "start.js"
+      ],
+      "explanation": "The server sends it if no file is given in the address."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Зошто е важен добар контраст меѓу текст и позадина?",
+    "answer": "Текстот е читлив и за луѓе со послаб вид",
+    "wrong": [
+      "Сајтот троши помалку податоци",
+      "Страницата подобро се шифрира",
+      "Текстот се преведува сам"
+    ],
+    "explanation": "Препорачаниот однос за обичен текст е најмалку 4,5 : 1.",
+    "en": {
+      "question": "Why is good contrast between text and background important?",
+      "answer": "Text is readable even for people with weaker sight",
+      "wrong": [
+        "The site uses less data",
+        "The page is encrypted better",
+        "The text translates itself"
+      ],
+      "explanation": "The recommended ratio for normal text is at least 4.5 to 1."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Што означува `<!-- белешка -->` во HTML?",
+    "answer": "Коментар што не се прикажува",
+    "wrong": [
+      "Задебелен текст",
+      "Наслов на страницата",
+      "Невидлива слика"
+    ],
+    "explanation": "Коментарот се гледа во изворниот код, па таму не смее да има тајни.",
+    "en": {
+      "question": "What does `<!-- note -->` mean in HTML?",
+      "answer": "A comment that is not displayed",
+      "wrong": [
+        "Bold text",
+        "A page title",
+        "An invisible image"
+      ],
+      "explanation": "The comment is visible in the source code, so it must not contain secrets."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Која ознака се користи за видео на страницата?",
+    "answer": "`<video>`",
+    "wrong": [
+      "`<movie>`",
+      "`<media>`",
+      "`<film>`"
+    ],
+    "explanation": "Со атрибутот `controls` се прикажуваат копчињата за пуштање.",
+    "en": {
+      "question": "Which tag is used for video on a page?",
+      "answer": "`<video>`",
+      "wrong": [
+        "`<movie>`",
+        "`<media>`",
+        "`<film>`"
+      ],
+      "explanation": "The `controls` attribute shows the playback buttons."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Што е CMS, како WordPress?",
+    "answer": "Систем за уредување сајт без пишување код",
+    "wrong": [
+      "Програмски јазик за сајтови",
+      "Прелистувач за програмери",
+      "Протокол за пренос на слики"
+    ],
+    "explanation": "Содржината се внесува преку администраторска страница.",
+    "en": {
+      "question": "What is a CMS such as WordPress?",
+      "answer": "A system for editing a site without writing code",
+      "wrong": [
+        "A programming language for sites",
+        "A browser for developers",
+        "A protocol for transferring images"
+      ],
+      "explanation": "Content is entered through an admin page."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Кое копче испраќа формулар?",
+    "answer": "`<button type=\"submit\">`",
+    "wrong": [
+      "`<button type=\"reset\">`",
+      "`<input type=\"text\">`",
+      "`<a href=\"#\">`"
+    ],
+    "explanation": "`reset` ги враќа почетните вредности на полињата.",
+    "en": {
+      "question": "Which button submits a form?",
+      "answer": "`<button type=\"submit\">`",
+      "wrong": [
+        "`<button type=\"reset\">`",
+        "`<input type=\"text\">`",
+        "`<a href=\"#\">`"
+      ],
+      "explanation": "`reset` restores the initial values of the fields."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Што прави `<title>` во главата на страницата?",
+    "answer": "Го поставува текстот во јазичето на прелистувачот",
+    "wrong": [
+      "Прикажува голем наслов на страницата",
+      "Ја менува бојата на јазичето",
+      "Создава врска кон почетната"
+    ],
+    "explanation": "Овој наслов го користат и пребарувачите во резултатите.",
+    "en": {
+      "question": "What does `<title>` in the head of a page do?",
+      "answer": "It sets the text shown in the browser tab",
+      "wrong": [
+        "It shows a large heading on the page",
+        "It changes the colour of the tab",
+        "It creates a link to the home page"
+      ],
+      "explanation": "Search engines also use this title in their results."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Која ознака прави ред во табела?",
+    "answer": "`<tr>`",
+    "wrong": [
+      "`<td>`",
+      "`<th>`",
+      "`<row>`"
+    ],
+    "explanation": "`<td>` е обична ќелија, а `<th>` насловна.",
+    "en": {
+      "question": "Which tag makes a row in a table?",
+      "answer": "`<tr>`",
+      "wrong": [
+        "`<td>`",
+        "`<th>`",
+        "`<row>`"
+      ],
+      "explanation": "`<td>` is an ordinary cell and `<th>` a header cell."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Што прави `font-weight: bold`?",
+    "answer": "Го задебелува текстот",
+    "wrong": [
+      "Го накосува текстот",
+      "Го подвлекува текстот",
+      "Го зголемува текстот"
+    ],
+    "explanation": "За накосен текст служи `font-style: italic`.",
+    "en": {
+      "question": "What does `font-weight: bold` do?",
+      "answer": "It makes the text bold",
+      "wrong": [
+        "It makes the text italic",
+        "It underlines the text",
+        "It enlarges the text"
+      ],
+      "explanation": "`font-style: italic` is for italic text."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Каков распоред на елементите дава `text-align: center`?",
+    "answer": "Текстот е центриран по хоризонтала",
+    "wrong": [
+      "Текстот е центриран по вертикала",
+      "Текстот е порамнет десно",
+      "Текстот се дели во колони"
+    ],
+    "explanation": "Својството важи за текстот внатре во елементот.",
+    "en": {
+      "question": "What does `text-align: center` do?",
+      "answer": "It centres the text horizontally",
+      "wrong": [
+        "It centres the text vertically",
+        "It aligns the text to the right",
+        "It splits the text into columns"
+      ],
+      "explanation": "The property applies to the text inside the element."
+    }
+  },
+  {
+    "category": "Алатки и дизајн",
+    "question": "Кој атрибут ја отвора врската во ново јазиче?",
+    "answer": "`target=\"_blank\"`",
+    "wrong": [
+      "`new=\"true\"`",
+      "`open=\"tab\"`",
+      "`href=\"new\"`"
+    ],
+    "explanation": "Се пишува во ознаката `<a>`.",
+    "en": {
+      "question": "Which attribute opens a link in a new tab?",
+      "answer": "`target=\"_blank\"`",
+      "wrong": [
+        "`new=\"true\"`",
+        "`open=\"tab\"`",
+        "`href=\"new\"`"
+      ],
+      "explanation": "It is written in the `<a>` tag."
+    }
+  }
+]

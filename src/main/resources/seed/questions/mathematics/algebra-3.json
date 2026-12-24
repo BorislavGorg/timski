@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Полиноми",
+    "question": "Ако x + 1/x = 3, колку е x² + 1/x²?",
+    "answer": "7",
+    "wrong": [
+      "9",
+      "11",
+      "6"
+    ],
+    "explanation": "(x + 1/x)² = x² + 2 + 1/x², па 9 − 2.",
+    "en": {
+      "question": "If x + 1/x = 3, what is x² + 1/x²?",
+      "answer": "7",
+      "wrong": [
+        "9",
+        "11",
+        "6"
+      ],
+      "explanation": "(x + 1/x)² = x² + 2 + 1/x², so 9 − 2."
+    }
+  },
+  {
+    "category": "Полиноми",
+    "question": "Ако a + b = 7 и ab = 10, колку е a² + b²?",
+    "answer": "29",
+    "wrong": [
+      "49",
+      "39",
+      "69"
+    ],
+    "explanation": "49 − 2 · 10 = 29.",
+    "en": {
+      "question": "If a + b = 7 and ab = 10, what is a² + b²?",
+      "answer": "29",
+      "wrong": [
+        "49",
+        "39",
+        "69"
+      ],
+      "explanation": "49 − 2 · 10 = 29."
+    }
+  },
+  {
+    "category": "Полиноми",
+    "question": "Разложи: x³ + 8.",
+    "answer": "(x + 2)(x² − 2x + 4)",
+    "wrong": [
+      "(x + 2)³",
+      "(x + 2)(x² + 2x + 4)",
+      "(x − 2)(x² + 2x + 4)"
+    ],
+    "explanation": "a³ + b³ = (a + b)(a² − ab + b²).",
+    "en": {
+      "question": "Factor x³ + 8.",
+      "answer": "(x + 2)(x² − 2x + 4)",
+      "wrong": [
+        "(x + 2)³",
+        "(x + 2)(x² + 2x + 4)",
+        "(x − 2)(x² + 2x + 4)"
+      ],
+      "explanation": "a³ + b³ = (a + b)(a² − ab + b²)."
+    }
+  },
+  {
+    "category": "Полиноми",
+    "question": "Разложи: x⁴ + 4.",
+    "answer": "(x² + 2x + 2)(x² − 2x + 2)",
+    "wrong": [
+      "(x² + 2)²",
+      "(x² + 2)(x² − 2)",
+      "Не може да се разложи"
+    ],
+    "explanation": "x⁴ + 4x² + 4 − 4x² = (x² + 2)² − (2x)².",
+    "en": {
+      "question": "Factor x⁴ + 4.",
+      "answer": "(x² + 2x + 2)(x² − 2x + 2)",
+      "wrong": [
+        "(x² + 2)²",
+        "(x² + 2)(x² − 2)",
+        "It cannot be factored"
+      ],
+      "explanation": "x⁴ + 4x² + 4 − 4x² = (x² + 2)² − (2x)²."
+    }
+  },
+  {
+    "category": "Полиноми",
+    "question": "Кои се сите решенија на x³ − 6x² + 11x − 6 = 0?",
+    "answer": "1, 2, 3",
+    "wrong": [
+      "1, 2, 6",
+      "−1, −2, −3",
+      "2, 3, 6"
+    ],
+    "explanation": "Збир 6, производ 6; 1 − 6 + 11 − 6 = 0.",
+    "en": {
+      "question": "What are all solutions of x³ − 6x² + 11x − 6 = 0?",
+      "answer": "1, 2, 3",
+      "wrong": [
+        "1, 2, 6",
+        "−1, −2, −3",
+        "2, 3, 6"
+      ],
+      "explanation": "Sum 6, product 6; 1 − 6 + 11 − 6 = 0."
+    }
+  },
+  {
+    "category": "Полиноми",
+    "question": "За кое a полиномот x³ + ax² − 4 е делив со x − 2?",
+    "answer": "−1",
+    "wrong": [
+      "1",
+      "−2",
+      "0"
+    ],
+    "explanation": "8 + 4a − 4 = 0.",
+    "en": {
+      "question": "For which a is x³ + ax² − 4 divisible by x − 2?",
+      "answer": "−1",
+      "wrong": [
+        "1",
+        "−2",
+        "0"
+      ],
+      "explanation": "8 + 4a − 4 = 0."
+    }
+  },
+  {
+    "category": "Полиноми",
+    "question": "Збирот на сите коефициенти на (2x − 1)⁵⁰ е:",
+    "answer": "1",
+    "wrong": [
+      "2⁵⁰",
+      "0",
+      "50"
+    ],
+    "explanation": "Се заменува x = 1: (2 − 1)⁵⁰.",
+    "en": {
+      "question": "The sum of all coefficients of (2x − 1)⁵⁰ is:",
+      "answer": "1",
+      "wrong": [
+        "2⁵⁰",
+        "0",
+        "50"
+      ],
+      "explanation": "Substitute x = 1: (2 − 1)⁵⁰."
+    }
+  },
+  {
+    "category": "Полиноми",
+    "question": "Кој е коефициентот пред x² во (x + 2)⁵?",
+    "answer": "80",
+    "wrong": [
+      "40",
+      "10",
+      "32"
+    ],
+    "explanation": "C(5, 2) · 2³ = 10 · 8.",
+    "en": {
+      "question": "What is the coefficient of x² in (x + 2)⁵?",
+      "answer": "80",
+      "wrong": [
+        "40",
+        "10",
+        "32"
+      ],
+      "explanation": "C(5, 2) · 2³ = 10 · 8."
+    }
+  },
+  {
+    "category": "Полиноми",
+    "question": "Кој е слободниот член во (x + 1/x)⁶?",
+    "answer": "20",
+    "wrong": [
+      "15",
+      "6",
+      "1"
+    ],
+    "explanation": "C(6, 3) = 20.",
+    "en": {
+      "question": "What is the constant term of (x + 1/x)⁶?",
+      "answer": "20",
+      "wrong": [
+        "15",
+        "6",
+        "1"
+      ],
+      "explanation": "C(6, 3) = 20."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши: x⁴ − 5x² + 4 = 0.",
+    "answer": "±1, ±2",
+    "wrong": [
+      "1, 4",
+      "±1, ±4",
+      "±2, ±√5"
+    ],
+    "explanation": "Со t = x²: t = 1 или t = 4.",
+    "en": {
+      "question": "Solve x⁴ − 5x² + 4 = 0.",
+      "answer": "±1, ±2",
+      "wrong": [
+        "1, 4",
+        "±1, ±4",
+        "±2, ±√5"
+      ],
+      "explanation": "With t = x²: t = 1 or t = 4."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши: √(x + 6) = x.",
+    "answer": "x = 3",
+    "wrong": [
+      "x = 3 или x = −2",
+      "x = −2",
+      "x = 6"
+    ],
+    "explanation": "x² − x − 6 = 0, но −2 не ја задоволува почетната равенка.",
+    "en": {
+      "question": "Solve √(x + 6) = x.",
+      "answer": "x = 3",
+      "wrong": [
+        "x = 3 or x = −2",
+        "x = −2",
+        "x = 6"
+      ],
+      "explanation": "x² − x − 6 = 0, but −2 fails the original equation."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши: 4ˣ − 6 · 2ˣ + 8 = 0.",
+    "answer": "x = 1 или x = 2",
+    "wrong": [
+      "x = 2 или x = 4",
+      "x = 1 или x = 4",
+      "x = 0 или x = 3"
+    ],
+    "explanation": "Со t = 2ˣ: t = 2 или t = 4.",
+    "en": {
+      "question": "Solve 4ˣ − 6 · 2ˣ + 8 = 0.",
+      "answer": "x = 1 or x = 2",
+      "wrong": [
+        "x = 2 or x = 4",
+        "x = 1 or x = 4",
+        "x = 0 or x = 3"
+      ],
+      "explanation": "With t = 2ˣ: t = 2 or t = 4."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши: log₂ x + log₂(x − 2) = 3.",
+    "answer": "x = 4",
+    "wrong": [
+      "x = 4 или x = −2",
+      "x = 5",
+      "x = −2"
+    ],
+    "explanation": "x(x − 2) = 8, а x мора да е поголемо од 2.",
+    "en": {
+      "question": "Solve log₂ x + log₂(x − 2) = 3.",
+      "answer": "x = 4",
+      "wrong": [
+        "x = 4 or x = −2",
+        "x = 5",
+        "x = −2"
+      ],
+      "explanation": "x(x − 2) = 8, and x must exceed 2."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Решенијата на x² − 3x + 1 = 0 се p и q. Колку е 1/p + 1/q?",
+    "answer": "3",
+    "wrong": [
+      "1/3",
+      "1",
+      "−3"
+    ],
+    "explanation": "(p + q)/(pq) = 3/1.",
+    "en": {
+      "question": "The roots of x² − 3x + 1 = 0 are p and q. What is 1/p + 1/q?",
+      "answer": "3",
+      "wrong": [
+        "1/3",
+        "1",
+        "−3"
+      ],
+      "explanation": "(p + q)/(pq) = 3/1."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "За кои m равенката x² + mx + 9 = 0 нема реални решенија?",
+    "answer": "−6 < m < 6",
+    "wrong": [
+      "m > 6",
+      "m < −6",
+      "m = ±6"
+    ],
+    "explanation": "m² − 36 < 0.",
+    "en": {
+      "question": "For which m does x² + mx + 9 = 0 have no real solutions?",
+      "answer": "−6 < m < 6",
+      "wrong": [
+        "m > 6",
+        "m < −6",
+        "m = ±6"
+      ],
+      "explanation": "m² − 36 < 0."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Колку решенија има `|x − 1| + |x + 1| = 2`?",
+    "answer": "Бесконечно (сите од −1 до 1)",
+    "wrong": [
+      "Две: −1 и 1",
+      "Едно: 0",
+      "Ниедно"
+    ],
+    "explanation": "Меѓу −1 и 1 збирот на растојанијата е секогаш 2.",
+    "en": {
+      "question": "How many solutions does `|x − 1| + |x + 1| = 2` have?",
+      "answer": "Infinitely many (all from −1 to 1)",
+      "wrong": [
+        "Two: −1 and 1",
+        "One: 0",
+        "None"
+      ],
+      "explanation": "Between −1 and 1 the sum of the distances is always 2."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши: x^(log₁₀ x) = 100x, за x > 1.",
+    "answer": "x = 100",
+    "wrong": [
+      "x = 10",
+      "x = 1000",
+      "x = 20"
+    ],
+    "explanation": "Со t = log₁₀ x: t² = 2 + t, па t = 2.",
+    "en": {
+      "question": "Solve x^(log₁₀ x) = 100x for x > 1.",
+      "answer": "x = 100",
+      "wrong": [
+        "x = 10",
+        "x = 1000",
+        "x = 20"
+      ],
+      "explanation": "With t = log₁₀ x: t² = 2 + t, so t = 2."
+    }
+  },
+  {
+    "category": "Неравенки",
+    "question": "Реши: (x − 1)/(x + 2) ≥ 0.",
+    "answer": "x < −2 или x ≥ 1",
+    "wrong": [
+      "−2 < x ≤ 1",
+      "x ≥ 1",
+      "x ≤ −2 или x ≥ 1"
+    ],
+    "explanation": "x = −2 не е дозволено поради именителот.",
+    "en": {
+      "question": "Solve (x − 1)/(x + 2) ≥ 0.",
+      "answer": "x < −2 or x ≥ 1",
+      "wrong": [
+        "−2 < x ≤ 1",
+        "x ≥ 1",
+        "x ≤ −2 or x ≥ 1"
+      ],
+      "explanation": "x = −2 is excluded by the denominator."
+    }
+  },
+  {
+    "category": "Неравенки",
+    "question": "За позитивни x, која е најмалата вредност на x + 9/x?",
+    "answer": "6",
+    "wrong": [
+      "9",
+      "3",
+      "10"
+    ],
+    "explanation": "Според неравенството на средини: 2√9 = 6, за x = 3.",
+    "en": {
+      "question": "For positive x, what is the minimum of x + 9/x?",
+      "answer": "6",
+      "wrong": [
+        "9",
+        "3",
+        "10"
+      ],
+      "explanation": "By the AM–GM inequality: 2√9 = 6 at x = 3."
+    }
+  },
+  {
+    "category": "Неравенки",
+    "question": "Збирот на два позитивни броја е 20. Колкав е најголемиот можен производ?",
+    "answer": "100",
+    "wrong": [
+      "99",
+      "96",
+      "200"
+    ],
+    "explanation": "Производот е најголем кога броевите се еднакви: 10 · 10.",
+    "en": {
+      "question": "Two positive numbers sum to 20. What is their largest possible product?",
+      "answer": "100",
+      "wrong": [
+        "99",
+        "96",
+        "200"
+      ],
+      "explanation": "The product is largest when they are equal: 10 · 10."
+    }
+  },
+  {
+    "category": "Неравенки",
+    "question": "Реши: 2ˣ > 8 и x² < 25.",
+    "answer": "3 < x < 5",
+    "wrong": [
+      "−5 < x < 5",
+      "x > 3",
+      "4 < x < 25"
+    ],
+    "explanation": "x > 3 и −5 < x < 5.",
+    "en": {
+      "question": "Solve 2ˣ > 8 and x² < 25.",
+      "answer": "3 < x < 5",
+      "wrong": [
+        "−5 < x < 5",
+        "x > 3",
+        "4 < x < 25"
+      ],
+      "explanation": "x > 3 and −5 < x < 5."
+    }
+  },
+  {
+    "category": "Неравенки",
+    "question": "Реши: log₀,₅ x > 2.",
+    "answer": "0 < x < 0,25",
+    "wrong": [
+      "x > 0,25",
+      "x < 0,25",
+      "x > 4"
+    ],
+    "explanation": "Кај основа помала од 1 знакот се превртува, а x мора да е позитивен.",
+    "en": {
+      "question": "Solve log₀.₅ x > 2.",
+      "answer": "0 < x < 0.25",
+      "wrong": [
+        "x > 0.25",
+        "x < 0.25",
+        "x > 4"
+      ],
+      "explanation": "With a base below 1 the sign flips, and x must be positive."
+    }
+  },
+  {
+    "category": "Матрици",
+    "question": "Колкава е детерминантата на [[3, 1], [4, 2]]?",
+    "answer": "2",
+    "wrong": [
+      "10",
+      "−2",
+      "6"
+    ],
+    "explanation": "3 · 2 − 1 · 4 = 2.",
+    "en": {
+      "question": "What is the determinant of [[3, 1], [4, 2]]?",
+      "answer": "2",
+      "wrong": [
+        "10",
+        "−2",
+        "6"
+      ],
+      "explanation": "3 · 2 − 1 · 4 = 2."
+    }
+  },
+  {
+    "category": "Матрици",
+    "question": "За кое k матрицата [[2, k], [3, 6]] нема инверзна?",
+    "answer": "4",
+    "wrong": [
+      "0",
+      "9",
+      "−4"
+    ],
+    "explanation": "12 − 3k = 0.",
+    "en": {
+      "question": "For which k does [[2, k], [3, 6]] have no inverse?",
+      "answer": "4",
+      "wrong": [
+        "0",
+        "9",
+        "−4"
+      ],
+      "explanation": "12 − 3k = 0."
+    }
+  },
+  {
+    "category": "Матрици",
+    "question": "Матрица 2 × 3 се множи со матрица 3 × 4. Каква е димензијата на производот?",
+    "answer": "2 × 4",
+    "wrong": [
+      "3 × 3",
+      "2 × 3",
+      "4 × 2"
+    ],
+    "explanation": "Внатрешните димензии мора да се еднакви, а надворешните остануваат.",
+    "en": {
+      "question": "A 2 × 3 matrix is multiplied by a 3 × 4 matrix. What size is the product?",
+      "answer": "2 × 4",
+      "wrong": [
+        "3 × 3",
+        "2 × 3",
+        "4 × 2"
+      ],
+      "explanation": "Inner dimensions must match and the outer ones remain."
+    }
+  },
+  {
+    "category": "Матрици",
+    "question": "Колку е [[1, 2], [0, 1]]³?",
+    "answer": "[[1, 6], [0, 1]]",
+    "wrong": [
+      "[[1, 8], [0, 1]]",
+      "[[3, 6], [0, 3]]",
+      "[[1, 5], [0, 1]]"
+    ],
+    "explanation": "Со секој множител горниот десен елемент расте за 2.",
+    "en": {
+      "question": "What is [[1, 2], [0, 1]]³?",
+      "answer": "[[1, 6], [0, 1]]",
+      "wrong": [
+        "[[1, 8], [0, 1]]",
+        "[[3, 6], [0, 3]]",
+        "[[1, 5], [0, 1]]"
+      ],
+      "explanation": "The top-right entry grows by 2 with each factor."
+    }
+  },
+  {
+    "category": "Матрици",
+    "question": "A е матрица 3 × 3 со det A = 5. Колку е det(2A)?",
+    "answer": "40",
+    "wrong": [
+      "10",
+      "30",
+      "25"
+    ],
+    "explanation": "2³ · 5 = 40.",
+    "en": {
+      "question": "A is a 3 × 3 matrix with det A = 5. What is det(2A)?",
+      "answer": "40",
+      "wrong": [
+        "10",
+        "30",
+        "25"
+      ],
+      "explanation": "2³ · 5 = 40."
+    }
+  },
+  {
+    "category": "Матрици",
+    "question": "Кои се сопствените вредности на [[2, 0], [5, 3]]?",
+    "answer": "2 и 3",
+    "wrong": [
+      "5 и 6",
+      "0 и 5",
+      "2 и 5"
+    ],
+    "explanation": "Кај триаголна матрица тоа се елементите на дијагоналата.",
+    "en": {
+      "question": "What are the eigenvalues of [[2, 0], [5, 3]]?",
+      "answer": "2 and 3",
+      "wrong": [
+        "5 and 6",
+        "0 and 5",
+        "2 and 5"
+      ],
+      "explanation": "For a triangular matrix they are the diagonal entries."
+    }
+  },
+  {
+    "category": "Матрици",
+    "question": "Што НЕ важи секогаш за матрици?",
+    "answer": "AB = BA",
+    "wrong": [
+      "(AB)C = A(BC)",
+      "A + B = B + A",
+      "A(B + C) = AB + AC"
+    ],
+    "explanation": "Множењето на матрици не е комутативно.",
+    "en": {
+      "question": "What does NOT always hold for matrices?",
+      "answer": "AB = BA",
+      "wrong": [
+        "(AB)C = A(BC)",
+        "A + B = B + A",
+        "A(B + C) = AB + AC"
+      ],
+      "explanation": "Matrix multiplication is not commutative."
+    }
+  },
+  {
+    "category": "Комплексни броеви",
+    "question": "Колку е i²⁰²³?",
+    "answer": "−i",
+    "wrong": [
+      "i",
+      "1",
+      "−1"
+    ],
+    "explanation": "2023 = 4 · 505 + 3, а i³ = −i.",
+    "en": {
+      "question": "What is i²⁰²³?",
+      "answer": "−i",
+      "wrong": [
+        "i",
+        "1",
+        "−1"
+      ],
+      "explanation": "2023 = 4 · 505 + 3 and i³ = −i."
+    }
+  },
+  {
+    "category": "Комплексни броеви",
+    "question": "Колку е (2 + i)(3 − 2i)?",
+    "answer": "8 − i",
+    "wrong": [
+      "6 − 2i",
+      "4 − i",
+      "8 + i"
+    ],
+    "explanation": "6 − 4i + 3i − 2i² = 6 − i + 2.",
+    "en": {
+      "question": "What is (2 + i)(3 − 2i)?",
+      "answer": "8 − i",
+      "wrong": [
+        "6 − 2i",
+        "4 − i",
+        "8 + i"
+      ],
+      "explanation": "6 − 4i + 3i − 2i² = 6 − i + 2."
+    }
+  },
+  {
+    "category": "Комплексни броеви",
+    "question": "Колкав е модулот на 3 − 4i?",
+    "answer": "5",
+    "wrong": [
+      "7",
+      "−1",
+      "25"
+    ],
+    "explanation": "√(9 + 16) = 5.",
+    "en": {
+      "question": "What is the modulus of 3 − 4i?",
+      "answer": "5",
+      "wrong": [
+        "7",
+        "−1",
+        "25"
+      ],
+      "explanation": "√(9 + 16) = 5."
+    }
+  },
+  {
+    "category": "Комплексни броеви",
+    "question": "Колку е 1/(1 + i)?",
+    "answer": "(1 − i)/2",
+    "wrong": [
+      "1 − i",
+      "(1 + i)/2",
+      "1 + i"
+    ],
+    "explanation": "Се множи со конјугираниот: (1 − i)/(1 + 1).",
+    "en": {
+      "question": "What is 1/(1 + i)?",
+      "answer": "(1 − i)/2",
+      "wrong": [
+        "1 − i",
+        "(1 + i)/2",
+        "1 + i"
+      ],
+      "explanation": "Multiply by the conjugate: (1 − i)/(1 + 1)."
+    }
+  },
+  {
+    "category": "Комплексни броеви",
+    "question": "Полином со реални коефициенти има корен 2 + 3i. Кој друг корен мора да го има?",
+    "answer": "2 − 3i",
+    "wrong": [
+      "−2 + 3i",
+      "3 + 2i",
+      "−2 − 3i"
+    ],
+    "explanation": "Комплексните корени доаѓаат во конјугирани парови.",
+    "en": {
+      "question": "A polynomial with real coefficients has root 2 + 3i. Which other root must it have?",
+      "answer": "2 − 3i",
+      "wrong": [
+        "−2 + 3i",
+        "3 + 2i",
+        "−2 − 3i"
+      ],
+      "explanation": "Complex roots come in conjugate pairs."
+    }
+  },
+  {
+    "category": "Комплексни броеви",
+    "question": "Колку е (1 + i)⁸?",
+    "answer": "16",
+    "wrong": [
+      "8",
+      "16i",
+      "256"
+    ],
+    "explanation": "(1 + i)² = 2i, а (2i)⁴ = 16.",
+    "en": {
+      "question": "What is (1 + i)⁸?",
+      "answer": "16",
+      "wrong": [
+        "8",
+        "16i",
+        "256"
+      ],
+      "explanation": "(1 + i)² = 2i and (2i)⁴ = 16."
+    }
+  },
+  {
+    "category": "Низи и редови",
+    "question": "Колку е збирот 1 + 1/2 + 1/4 + 1/8 + … (бесконечно)?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "1,5",
+      "Бесконечно"
+    ],
+    "explanation": "1 / (1 − 1/2) = 2.",
+    "en": {
+      "question": "What is the infinite sum 1 + 1/2 + 1/4 + 1/8 + …?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "1.5",
+        "Infinity"
+      ],
+      "explanation": "1 / (1 − 1/2) = 2."
+    }
+  },
+  {
+    "category": "Низи и редови",
+    "question": "Колку е 1 + 3 + 9 + … + 3⁶?",
+    "answer": "1 093",
+    "wrong": [
+      "729",
+      "2 187",
+      "1 092"
+    ],
+    "explanation": "(3⁷ − 1) / 2 = 2186 / 2.",
+    "en": {
+      "question": "What is 1 + 3 + 9 + … + 3⁶?",
+      "answer": "1,093",
+      "wrong": [
+        "729",
+        "2,187",
+        "1,092"
+      ],
+      "explanation": "(3⁷ − 1) / 2 = 2186 / 2."
+    }
+  },
+  {
+    "category": "Низи и редови",
+    "question": "Броевите x, 6, 9 се геометриска низа. Колку е x?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "2"
+    ],
+    "explanation": "6² = 9x.",
+    "en": {
+      "question": "The numbers x, 6, 9 form a geometric sequence. What is x?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "2"
+      ],
+      "explanation": "6² = 9x."
+    }
+  },
+  {
+    "category": "Низи и редови",
+    "question": "Збирот на првите n члена е Sₙ = n² + 2n. Колку е a₅?",
+    "answer": "11",
+    "wrong": [
+      "35",
+      "24",
+      "13"
+    ],
+    "explanation": "S₅ − S₄ = 35 − 24.",
+    "en": {
+      "question": "The sum of the first n terms is Sₙ = n² + 2n. What is a₅?",
+      "answer": "11",
+      "wrong": [
+        "35",
+        "24",
+        "13"
+      ],
+      "explanation": "S₅ − S₄ = 35 − 24."
+    }
+  },
+  {
+    "category": "Низи и редови",
+    "question": "Колку е 1² + 2² + … + 10²?",
+    "answer": "385",
+    "wrong": [
+      "3 025",
+      "100",
+      "505"
+    ],
+    "explanation": "n(n + 1)(2n + 1)/6 = 10 · 11 · 21 / 6.",
+    "en": {
+      "question": "What is 1² + 2² + … + 10²?",
+      "answer": "385",
+      "wrong": [
+        "3,025",
+        "100",
+        "505"
+      ],
+      "explanation": "n(n + 1)(2n + 1)/6 = 10 · 11 · 21 / 6."
+    }
+  },
+  {
+    "category": "Низи и редови",
+    "question": "Низа: a₁ = 1, aₙ₊₁ = 2aₙ + 1. Колку е a₆?",
+    "answer": "63",
+    "wrong": [
+      "64",
+      "31",
+      "127"
+    ],
+    "explanation": "aₙ = 2ⁿ − 1: 1, 3, 7, 15, 31, 63.",
+    "en": {
+      "question": "Sequence: a₁ = 1, aₙ₊₁ = 2aₙ + 1. What is a₆?",
+      "answer": "63",
+      "wrong": [
+        "64",
+        "31",
+        "127"
+      ],
+      "explanation": "aₙ = 2ⁿ − 1: 1, 3, 7, 15, 31, 63."
+    }
+  },
+  {
+    "category": "Логаритми",
+    "question": "Ако log 2 = a и log 3 = b (основа 10), колку е log 12?",
+    "answer": "2a + b",
+    "wrong": [
+      "a + b",
+      "2ab",
+      "a²b"
+    ],
+    "explanation": "log 12 = log(2² · 3).",
+    "en": {
+      "question": "If log 2 = a and log 3 = b (base 10), what is log 12?",
+      "answer": "2a + b",
+      "wrong": [
+        "a + b",
+        "2ab",
+        "a²b"
+      ],
+      "explanation": "log 12 = log(2² · 3)."
+    }
+  },
+  {
+    "category": "Логаритми",
+    "question": "Колку е log₄ 8?",
+    "answer": "3/2",
+    "wrong": [
+      "2",
+      "1/2",
+      "4"
+    ],
+    "explanation": "4^(3/2) = 2³ = 8.",
+    "en": {
+      "question": "What is log₄ 8?",
+      "answer": "3/2",
+      "wrong": [
+        "2",
+        "1/2",
+        "4"
+      ],
+      "explanation": "4^(3/2) = 2³ = 8."
+    }
+  },
+  {
+    "category": "Логаритми",
+    "question": "Колку е log₂ 3 · log₃ 4 · log₄ 8?",
+    "answer": "3",
+    "wrong": [
+      "6",
+      "24",
+      "log₂ 24"
+    ],
+    "explanation": "Множителите се скратуваат: останува log₂ 8.",
+    "en": {
+      "question": "What is log₂ 3 · log₃ 4 · log₄ 8?",
+      "answer": "3",
+      "wrong": [
+        "6",
+        "24",
+        "log₂ 24"
+      ],
+      "explanation": "The factors telescope, leaving log₂ 8."
+    }
+  },
+  {
+    "category": "Логаритми",
+    "question": "Бактерии се удвојуваат на секои 3 часа. По колку часа ќе бидат 32 пати повеќе?",
+    "answer": "15",
+    "wrong": [
+      "96",
+      "10",
+      "32"
+    ],
+    "explanation": "32 = 2⁵, па 5 · 3 часа.",
+    "en": {
+      "question": "Bacteria double every 3 hours. After how many hours are there 32 times as many?",
+      "answer": "15",
+      "wrong": [
+        "96",
+        "10",
+        "32"
+      ],
+      "explanation": "32 = 2⁵, so 5 · 3 hours."
+    }
+  },
+  {
+    "category": "Логаритми",
+    "question": "Земјотрес со магнитуда 7 има колку пати поголема амплитуда од 5 (логаритамска скала со основа 10)?",
+    "answer": "100",
+    "wrong": [
+      "2",
+      "20",
+      "1,4"
+    ],
+    "explanation": "10^(7 − 5) = 100.",
+    "en": {
+      "question": "How many times larger is the amplitude of a magnitude 7 quake than a magnitude 5 (base-10 log scale)?",
+      "answer": "100",
+      "wrong": [
+        "2",
+        "20",
+        "1.4"
+      ],
+      "explanation": "10^(7 − 5) = 100."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "f(x) = (2x + 1)/(x − 3). Која вредност f никогаш не ја добива?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "−1/2",
+      "0"
+    ],
+    "explanation": "Од 2x + 1 = 2(x − 3) следува 1 = −6, што не е можно.",
+    "en": {
+      "question": "f(x) = (2x + 1)/(x − 3). Which value does f never take?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "−1/2",
+        "0"
+      ],
+      "explanation": "2x + 1 = 2(x − 3) gives 1 = −6, which is impossible."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "За f важи f(x + y) = f(x) + f(y) и f(1) = 4. Колку е f(5)?",
+    "answer": "20",
+    "wrong": [
+      "9",
+      "5",
+      "1024"
+    ],
+    "explanation": "f(5) = 5 · f(1).",
+    "en": {
+      "question": "f satisfies f(x + y) = f(x) + f(y) and f(1) = 4. What is f(5)?",
+      "answer": "20",
+      "wrong": [
+        "9",
+        "5",
+        "1024"
+      ],
+      "explanation": "f(5) = 5 · f(1)."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Која функција е непарна?",
+    "answer": "x³ − x",
+    "wrong": [
+      "x² + 1",
+      "x³ + 1",
+      "x⁴"
+    ],
+    "explanation": "f(−x) = −f(x).",
+    "en": {
+      "question": "Which function is odd?",
+      "answer": "x³ − x",
+      "wrong": [
+        "x² + 1",
+        "x³ + 1",
+        "x⁴"
+      ],
+      "explanation": "f(−x) = −f(x)."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Ако f(2x − 1) = 6x + 1, колку е f(5)?",
+    "answer": "19",
+    "wrong": [
+      "31",
+      "25",
+      "11"
+    ],
+    "explanation": "2x − 1 = 5 дава x = 3, а 6 · 3 + 1 = 19.",
+    "en": {
+      "question": "If f(2x − 1) = 6x + 1, what is f(5)?",
+      "answer": "19",
+      "wrong": [
+        "31",
+        "25",
+        "11"
+      ],
+      "explanation": "2x − 1 = 5 gives x = 3, and 6 · 3 + 1 = 19."
+    }
+  }
+]

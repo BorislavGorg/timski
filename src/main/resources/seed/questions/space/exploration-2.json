@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Ракети",
+    "question": "Зошто ракетите имаат повеќе степени?",
+    "answer": "За да ја отфрлат непотребната маса",
+    "wrong": [
+      "За да бидат поубави",
+      "За повеќе патници",
+      "За да летаат наназад"
+    ],
+    "explanation": "Помалку маса бара помалку гориво.",
+    "en": {
+      "question": "Why do rockets have several stages?",
+      "answer": "To drop mass they no longer need",
+      "wrong": [
+        "To look nicer",
+        "To carry more passengers",
+        "To fly backwards"
+      ],
+      "explanation": "Less mass needs less fuel."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Колкава брзина е потребна за ниска орбита околу Земјата?",
+    "answer": "Околу 7,8 km/s",
+    "wrong": [
+      "Околу 1 km/s",
+      "Околу 300 km/h",
+      "Околу 300 000 km/s"
+    ],
+    "explanation": "Прва космичка брзина, околу 28 000 km/h.",
+    "en": {
+      "question": "What speed is needed for low Earth orbit?",
+      "answer": "About 7.8 km/s",
+      "wrong": [
+        "About 1 km/s",
+        "About 300 km/h",
+        "About 300,000 km/s"
+      ],
+      "explanation": "About 28,000 km/h."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Кој руски учител се смета за теоретски татко на ракетите?",
+    "answer": "Константин Циолковски",
+    "wrong": [
+      "Сергеј Королјов",
+      "Јуриј Гагарин",
+      "Дмитриј Менделеев"
+    ],
+    "explanation": "Равенката за ракети од 1903 година.",
+    "en": {
+      "question": "Which Russian teacher is considered the theoretical father of rocketry?",
+      "answer": "Konstantin Tsiolkovsky",
+      "wrong": [
+        "Sergei Korolev",
+        "Yuri Gagarin",
+        "Dmitri Mendeleev"
+      ],
+      "explanation": "His rocket equation dates from 1903."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Кој ја лансирал првата ракета со течно гориво во 1926 година?",
+    "answer": "Роберт Годард",
+    "wrong": [
+      "Вернер фон Браун",
+      "Херман Оберт",
+      "Нил Армстронг"
+    ],
+    "explanation": "Полетала 12 метри во височина.",
+    "en": {
+      "question": "Who launched the first liquid-fuel rocket in 1926?",
+      "answer": "Robert Goddard",
+      "wrong": [
+        "Wernher von Braun",
+        "Hermann Oberth",
+        "Neil Armstrong"
+      ],
+      "explanation": "It rose about 12 metres."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Главниот конструктор на ракетата „Сатурн V“ бил:",
+    "answer": "Вернер фон Браун",
+    "wrong": [
+      "Роберт Годард",
+      "Сергеј Королјов",
+      "Илон Маск"
+    ],
+    "explanation": "Порано ја развил германската V-2.",
+    "en": {
+      "question": "The chief architect of Saturn V was:",
+      "answer": "Wernher von Braun",
+      "wrong": [
+        "Robert Goddard",
+        "Sergei Korolev",
+        "Elon Musk"
+      ],
+      "explanation": "He had earlier developed the German V-2."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Идентитетот на кој советски конструктор бил тајна до неговата смрт?",
+    "answer": "Сергеј Королјов",
+    "wrong": [
+      "Андреј Туполев",
+      "Јуриј Гагарин",
+      "Константин Циолковски"
+    ],
+    "explanation": "Стоел зад „Спутник“ и Гагарин.",
+    "en": {
+      "question": "Which Soviet chief designer's identity was secret until his death?",
+      "answer": "Sergei Korolev",
+      "wrong": [
+        "Andrei Tupolev",
+        "Yuri Gagarin",
+        "Konstantin Tsiolkovsky"
+      ],
+      "explanation": "He was behind Sputnik and Gagarin."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Зошто ракетите често се лансираат на исток?",
+    "answer": "Ја користат ротацијата на Земјата",
+    "wrong": [
+      "Сонцето е таму",
+      "Ветрот секогаш дува на исток",
+      "За да не ги гледаат"
+    ],
+    "explanation": "Добиваат до околу 460 m/s на екваторот.",
+    "en": {
+      "question": "Why are rockets often launched eastwards?",
+      "answer": "They use Earth's rotation",
+      "wrong": [
+        "The Sun is there",
+        "The wind always blows east",
+        "To hide them"
+      ],
+      "explanation": "They gain up to about 460 m/s at the equator."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Зошто Европа лансира од Куру во Француска Гвајана?",
+    "answer": "Близу е до екваторот",
+    "wrong": [
+      "Таму е ладно",
+      "Таму е НАСА",
+      "Нема дожд"
+    ],
+    "explanation": "Поголем „залет“ од ротацијата.",
+    "en": {
+      "question": "Why does Europe launch from Kourou in French Guiana?",
+      "answer": "It is near the equator",
+      "wrong": [
+        "It is cold there",
+        "NASA is there",
+        "It never rains"
+      ],
+      "explanation": "Rotation gives a bigger boost."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Топлинскиот штит на капсула е потребен при:",
+    "answer": "враќање низ атмосферата",
+    "wrong": [
+      "лансирање од рампа",
+      "престој во орбита",
+      "спиење"
+    ],
+    "explanation": "Воздухот пред неа се загрева на илјадници степени.",
+    "en": {
+      "question": "A capsule's heat shield is needed during:",
+      "answer": "re-entry through the atmosphere",
+      "wrong": [
+        "standing on the pad",
+        "staying in orbit",
+        "sleeping"
+      ],
+      "explanation": "Air ahead of it heats to thousands of degrees."
+    }
+  },
+  {
+    "category": "Програма „Аполо“",
+    "question": "Која мисија првпат ги однесе луѓето во орбита околу Месечината, во 1968 година?",
+    "answer": "„Аполо 8“",
+    "wrong": [
+      "„Аполо 11“",
+      "„Џемини 4“",
+      "„Аполо 17“"
+    ],
+    "explanation": "Тогаш е снимен „Изгревот на Земјата“.",
+    "en": {
+      "question": "Which mission first took people into lunar orbit, in 1968?",
+      "answer": "Apollo 8",
+      "wrong": [
+        "Apollo 11",
+        "Gemini 4",
+        "Apollo 17"
+      ],
+      "explanation": "The \"Earthrise\" photo was taken then."
+    }
+  },
+  {
+    "category": "Програма „Аполо“",
+    "question": "Кој бил последниот човек што ја напуштил Месечината во 1972 година?",
+    "answer": "Јуџин Сернан",
+    "wrong": [
+      "Баз Олдрин",
+      "Алан Шепард",
+      "Џим Ловел"
+    ],
+    "explanation": "Командант на „Аполо 17“.",
+    "en": {
+      "question": "Who was the last person to leave the Moon in 1972?",
+      "answer": "Eugene Cernan",
+      "wrong": [
+        "Buzz Aldrin",
+        "Alan Shepard",
+        "Jim Lovell"
+      ],
+      "explanation": "Commander of Apollo 17."
+    }
+  },
+  {
+    "category": "Програма „Аполо“",
+    "question": "Што точно експлодирало на „Аполо 13“?",
+    "answer": "Резервоар за кислород",
+    "wrong": [
+      "Главниот мотор",
+      "Компјутерот",
+      "Лунарниот модул"
+    ],
+    "explanation": "Лунарниот модул им послужил како „чамец за спас“.",
+    "en": {
+      "question": "What exploded on Apollo 13?",
+      "answer": "An oxygen tank",
+      "wrong": [
+        "The main engine",
+        "The computer",
+        "The lunar module"
+      ],
+      "explanation": "The lunar module served as a lifeboat."
+    }
+  },
+  {
+    "category": "Програма „Аполо“",
+    "question": "Која програмерка го водела тимот за софтверот на „Аполо“?",
+    "answer": "Маргарет Хамилтон",
+    "wrong": [
+      "Кетрин Џонсон",
+      "Грејс Хопер",
+      "Ада Лавлејс"
+    ],
+    "explanation": "Позната фотографија крај куп испечатен код.",
+    "en": {
+      "question": "Who led the team that wrote Apollo's onboard software?",
+      "answer": "Margaret Hamilton",
+      "wrong": [
+        "Katherine Johnson",
+        "Grace Hopper",
+        "Ada Lovelace"
+      ],
+      "explanation": "A famous photo shows her beside stacks of code."
+    }
+  },
+  {
+    "category": "Програма „Аполо“",
+    "question": "Кетрин Џонсон во НАСА е позната по:",
+    "answer": "рачни пресметки на орбити",
+    "wrong": [
+      "првиот лет на жена",
+      "дизајн на скафандери",
+      "сликање на Земјата"
+    ],
+    "explanation": "Филмот „Скриени бројки“.",
+    "en": {
+      "question": "Katherine Johnson is known at NASA for:",
+      "answer": "hand-calculating trajectories",
+      "wrong": [
+        "the first female flight",
+        "designing spacesuits",
+        "photographing Earth"
+      ],
+      "explanation": "The film \"Hidden Figures\"."
+    }
+  },
+  {
+    "category": "Програма „Аполо“",
+    "question": "Која програма претходела на „Аполо“ со двајца астронаути во капсула?",
+    "answer": "„Џемини“",
+    "wrong": [
+      "„Меркјури“",
+      "„Скајлаб“",
+      "„Артемис“"
+    ],
+    "explanation": "„Меркјури“ била со еден.",
+    "en": {
+      "question": "Which programme with two-person capsules came before Apollo?",
+      "answer": "Gemini",
+      "wrong": [
+        "Mercury",
+        "Skylab",
+        "Artemis"
+      ],
+      "explanation": "Mercury carried one."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Која била првата вселенска станица, лансирана во 1971 година?",
+    "answer": "„Салјут 1“",
+    "wrong": [
+      "„Мир“",
+      "„Скајлаб“",
+      "„Тјангонг“"
+    ],
+    "explanation": "Советска станица.",
+    "en": {
+      "question": "What was the first space station, launched in 1971?",
+      "answer": "Salyut 1",
+      "wrong": [
+        "Mir",
+        "Skylab",
+        "Tiangong"
+      ],
+      "explanation": "A Soviet station."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Од која година на Меѓународната вселенска станица постојано има луѓе?",
+    "answer": "2000",
+    "wrong": [
+      "1986",
+      "2011",
+      "1998"
+    ],
+    "explanation": "Првиот дел е лансиран во 1998 година.",
+    "en": {
+      "question": "Since which year have people lived continuously on the International Space Station?",
+      "answer": "2000",
+      "wrong": [
+        "1986",
+        "2011",
+        "1998"
+      ],
+      "explanation": "Its first module flew in 1998."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Како се вика кинеската вселенска станица?",
+    "answer": "„Тјангонг“",
+    "wrong": [
+      "„Шенџоу“",
+      "„Чанге“",
+      "„Џуронг“"
+    ],
+    "explanation": "Значи „Небесна палата“.",
+    "en": {
+      "question": "What is China's space station called?",
+      "answer": "Tiangong",
+      "wrong": [
+        "Shenzhou",
+        "Chang'e",
+        "Zhurong"
+      ],
+      "explanation": "It means \"Heavenly Palace\"."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Која станица беше намерно срушена во Пацификот во 2001 година?",
+    "answer": "„Мир“",
+    "wrong": [
+      "„Скајлаб“",
+      "„Салјут 1“",
+      "ISS"
+    ],
+    "explanation": "Работела 15 години.",
+    "en": {
+      "question": "Which station was deliberately brought down in the Pacific in 2001?",
+      "answer": "Mir",
+      "wrong": [
+        "Skylab",
+        "Salyut 1",
+        "The ISS"
+      ],
+      "explanation": "It worked for 15 years."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Кој го држи рекордот за најдолг непрекинат лет, 437 дена на „Мир“?",
+    "answer": "Валериј Полјаков",
+    "wrong": [
+      "Скот Кели",
+      "Јуриј Гагарин",
+      "Пеги Витсон"
+    ],
+    "explanation": "Од 1994 до 1995 година.",
+    "en": {
+      "question": "Who holds the record for the longest single flight, 437 days on Mir?",
+      "answer": "Valeri Polyakov",
+      "wrong": [
+        "Scott Kelly",
+        "Yuri Gagarin",
+        "Peggy Whitson"
+      ],
+      "explanation": "From 1994 to 1995."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Од каде доаѓа голем дел од водата за пиење на станицата?",
+    "answer": "Од рециклирана урина и пот",
+    "wrong": [
+      "Од мраз од комети",
+      "Од дожд",
+      "Од Месечината"
+    ],
+    "explanation": "Се рециклираат над 90%.",
+    "en": {
+      "question": "Where does much of the station's drinking water come from?",
+      "answer": "Recycled urine and sweat",
+      "wrong": [
+        "Comet ice",
+        "Rain",
+        "The Moon"
+      ],
+      "explanation": "Over 90% is recycled."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Како на станицата се добива кислород?",
+    "answer": "Со електролиза на вода",
+    "wrong": [
+      "Со отворање прозорец",
+      "Од горење",
+      "Од растенија само"
+    ],
+    "explanation": "Водата се разделува на водород и кислород.",
+    "en": {
+      "question": "How is oxygen made on the station?",
+      "answer": "By electrolysis of water",
+      "wrong": [
+        "By opening a window",
+        "By burning fuel",
+        "Only by plants"
+      ],
+      "explanation": "Water splits into hydrogen and oxygen."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Близначката студија на НАСА ги споредувала:",
+    "answer": "Скот и Марк Кели",
+    "wrong": [
+      "Баз и Нил",
+      "Белка и Стрелка",
+      "Гагарин и Титов"
+    ],
+    "explanation": "Едниот бил во вселена 340 дена.",
+    "en": {
+      "question": "NASA's Twins Study compared:",
+      "answer": "Scott and Mark Kelly",
+      "wrong": [
+        "Buzz and Neil",
+        "Belka and Strelka",
+        "Gagarin and Titov"
+      ],
+      "explanation": "One spent 340 days in space."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "На која висина се геостационарните сателити?",
+    "answer": "Околу 36 000 km",
+    "wrong": [
+      "400 km",
+      "2 000 km",
+      "384 000 km"
+    ],
+    "explanation": "Изгледаат неподвижни на небото.",
+    "en": {
+      "question": "At what altitude are geostationary satellites?",
+      "answer": "About 36,000 km",
+      "wrong": [
+        "400 km",
+        "2,000 km",
+        "384,000 km"
+      ],
+      "explanation": "They seem fixed in the sky."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Колку GPS-сателити најмалку се потребни за точна тридимензионална положба?",
+    "answer": "4",
+    "wrong": [
+      "1",
+      "2",
+      "10"
+    ],
+    "explanation": "Три за положба и еден за време.",
+    "en": {
+      "question": "What is the minimum number of GPS satellites for a precise 3D position?",
+      "answer": "4",
+      "wrong": [
+        "1",
+        "2",
+        "10"
+      ],
+      "explanation": "Three for position and one for time."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Европскиот систем за навигација се вика:",
+    "answer": "„Галилео“",
+    "wrong": [
+      "ГЛОНАСС",
+      "„Беиду“",
+      "„Хабл“"
+    ],
+    "explanation": "ГЛОНАСС е руски, „Беиду“ кинески.",
+    "en": {
+      "question": "The European navigation system is called:",
+      "answer": "Galileo",
+      "wrong": [
+        "GLONASS",
+        "BeiDou",
+        "Hubble"
+      ],
+      "explanation": "GLONASS is Russian, BeiDou Chinese."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Што овозможува мрежата „Старлинк“?",
+    "answer": "Интернет преку илјадници сателити",
+    "wrong": [
+      "Гледање филмови од Месечината",
+      "Временска прогноза на Марс",
+      "Лет на туристи"
+    ],
+    "explanation": "Во ниска орбита, па со мало доцнење.",
+    "en": {
+      "question": "What does the Starlink network provide?",
+      "answer": "Internet via thousands of satellites",
+      "wrong": [
+        "Films from the Moon",
+        "Weather on Mars",
+        "Tourist flights"
+      ],
+      "explanation": "They are in low orbit, so delay is small."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Програмата „Ландсат“ од 1972 година служи за:",
+    "answer": "снимање на копното и промените на Земјата",
+    "wrong": [
+      "слетување на Месечината",
+      "мерење на Сонцето",
+      "радио музика"
+    ],
+    "explanation": "Следи шуми, градови и глечери.",
+    "en": {
+      "question": "Since 1972 the Landsat programme has been:",
+      "answer": "imaging land and changes on Earth",
+      "wrong": [
+        "landing on the Moon",
+        "measuring the Sun",
+        "broadcasting music"
+      ],
+      "explanation": "It tracks forests, cities and glaciers."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Кеслеровиот синдром е:",
+    "answer": "верижна реакција од судири на вселенски отпад",
+    "wrong": [
+      "болест на астронаути",
+      "грешка на сензор",
+      "вид гориво"
+    ],
+    "explanation": "Опасност за идни летови.",
+    "en": {
+      "question": "Kessler syndrome is:",
+      "answer": "a chain reaction of debris collisions",
+      "wrong": [
+        "an astronaut illness",
+        "a sensor fault",
+        "a type of fuel"
+      ],
+      "explanation": "A danger to future flights."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "Која е сега најоддалечената сонда од Земјата?",
+    "answer": "„Војаџер 1“",
+    "wrong": [
+      "„Њу Хорајзонс“",
+      "„Касини“",
+      "„Јунона“"
+    ],
+    "explanation": "Лансирана во 1977 година.",
+    "en": {
+      "question": "Which probe is now the farthest from Earth?",
+      "answer": "Voyager 1",
+      "wrong": [
+        "New Horizons",
+        "Cassini",
+        "Juno"
+      ],
+      "explanation": "Launched in 1977."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "Сликата „Бледа сина точка“ од 1990 година ја прикажува:",
+    "answer": "Земјата од 6 милијарди km",
+    "wrong": [
+      "Нептун",
+      "Уран",
+      "Месечината"
+    ],
+    "explanation": "По идеја на Карл Саган.",
+    "en": {
+      "question": "The 1990 \"Pale Blue Dot\" photo shows:",
+      "answer": "Earth from 6 billion km",
+      "wrong": [
+        "Neptune",
+        "Uranus",
+        "the Moon"
+      ],
+      "explanation": "It was Carl Sagan's idea."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "Сондата „Паркер“ проучува:",
+    "answer": "Сонцето",
+    "wrong": [
+      "Плутон",
+      "Марс",
+      "Титан"
+    ],
+    "explanation": "Минува низ Сончевата корона.",
+    "en": {
+      "question": "The Parker probe studies:",
+      "answer": "the Sun",
+      "wrong": [
+        "Pluto",
+        "Mars",
+        "Titan"
+      ],
+      "explanation": "It flies through the solar corona."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "„Маринер 4“ во 1965 година прв прати слики од близина на:",
+    "answer": "Марс",
+    "wrong": [
+      "Венера",
+      "Јупитер",
+      "Меркур"
+    ],
+    "explanation": "Се виделе кратери, а не канали.",
+    "en": {
+      "question": "In 1965 Mariner 4 sent the first close-up images of:",
+      "answer": "Mars",
+      "wrong": [
+        "Venus",
+        "Jupiter",
+        "Mercury"
+      ],
+      "explanation": "They showed craters, not canals."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "Јапонската „Хајабуса“ во 2010 година прва донела на Земјата:",
+    "answer": "зрна од астероид",
+    "wrong": [
+      "мраз од Европа",
+      "прстен од Сатурн",
+      "месечев камен"
+    ],
+    "explanation": "Од астероидот Итокава.",
+    "en": {
+      "question": "In 2010 Japan's Hayabusa was the first to bring back:",
+      "answer": "grains from an asteroid",
+      "wrong": [
+        "ice from Europa",
+        "a piece of Saturn's rings",
+        "a Moon rock"
+      ],
+      "explanation": "From asteroid Itokawa."
+    }
+  },
+  {
+    "category": "Несреќи и безбедност",
+    "question": "Зошто експлодираше шатлот „Чаленџер“ во 1986 година?",
+    "answer": "Гумен прстен откажа на студ",
+    "wrong": [
+      "Удри метеорит",
+      "Грешка на пилотот",
+      "Сончева бура"
+    ],
+    "explanation": "Физичарот Фејнман тоа го покажал со чаша мраз.",
+    "en": {
+      "question": "Why did the shuttle Challenger break up in 1986?",
+      "answer": "A rubber O-ring failed in the cold",
+      "wrong": [
+        "A meteorite hit",
+        "Pilot error",
+        "A solar storm"
+      ],
+      "explanation": "Physicist Feynman showed it with a glass of ice."
+    }
+  },
+  {
+    "category": "Несреќи и безбедност",
+    "question": "Шатлот „Колумбија“ загина при враќање во 2003 година поради:",
+    "answer": "оштетен топлински штит",
+    "wrong": [
+      "недостиг на гориво",
+      "судир со сателит",
+      "пожар во кабината"
+    ],
+    "explanation": "Пена го удрила крилото при лансирање.",
+    "en": {
+      "question": "The shuttle Columbia was lost on re-entry in 2003 due to:",
+      "answer": "a damaged heat shield",
+      "wrong": [
+        "lack of fuel",
+        "a satellite collision",
+        "a cabin fire"
+      ],
+      "explanation": "Foam struck its wing at launch."
+    }
+  },
+  {
+    "category": "Несреќи и безбедност",
+    "question": "Во 1967 година екипажот на „Аполо 1“ загина во:",
+    "answer": "пожар при проба на земја",
+    "wrong": [
+      "судир со сателит",
+      "слетување на Месечината",
+      "експлозија во орбита"
+    ],
+    "explanation": "Кабината била полна со чист кислород.",
+    "en": {
+      "question": "The crew of Apollo 1 died in 1967 in:",
+      "answer": "a fire during a ground test",
+      "wrong": [
+        "a satellite collision",
+        "a Moon landing",
+        "an explosion in orbit"
+      ],
+      "explanation": "The cabin was filled with pure oxygen."
+    }
+  },
+  {
+    "category": "Несреќи и безбедност",
+    "question": "За што служи кулата за спас на врвот од ракетата?",
+    "answer": "Да ја оттргне капсулата при опасност",
+    "wrong": [
+      "Да фаќа сигнал од Земјата",
+      "Да ја држи ракетата исправена",
+      "Да осветлува ноќе"
+    ],
+    "explanation": "Мала ракета што работи само по потреба.",
+    "en": {
+      "question": "What is the escape tower on top of a rocket for?",
+      "answer": "Pulling the capsule away in danger",
+      "wrong": [
+        "Catching signals from Earth",
+        "Keeping the rocket upright",
+        "Lighting it at night"
+      ],
+      "explanation": "A small rocket used only if needed."
+    }
+  },
+  {
+    "category": "Несреќи и безбедност",
+    "question": "Како слетуваат капсулите „Сојуз“?",
+    "answer": "Со падобран на степата во Казахстан",
+    "wrong": [
+      "На писта како авион",
+      "Во Атлантикот",
+      "На брод со мотори"
+    ],
+    "explanation": "Непосредно пред допирот палат мали ракети.",
+    "en": {
+      "question": "How do Soyuz capsules land?",
+      "answer": "By parachute on the Kazakh steppe",
+      "wrong": [
+        "On a runway like a plane",
+        "In the Atlantic",
+        "On a ship using engines"
+      ],
+      "explanation": "Small rockets fire just before touchdown."
+    }
+  },
+  {
+    "category": "Несреќи и безбедност",
+    "question": "Капсулата „Дрегон“ на SpaceX со луѓе обично слетува:",
+    "answer": "во море, со падобрани",
+    "wrong": [
+      "на аеродром",
+      "на покрив",
+      "во пустина на тркала"
+    ],
+    "explanation": "Потоа ја зема брод.",
+    "en": {
+      "question": "SpaceX's Dragon capsule with people usually lands:",
+      "answer": "in the sea by parachute",
+      "wrong": [
+        "at an airport",
+        "on a roof",
+        "in a desert on wheels"
+      ],
+      "explanation": "A ship then picks it up."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Во која година беше лансиран телескопот „Хабл“?",
+    "answer": "1990",
+    "wrong": [
+      "1969",
+      "2005",
+      "2021"
+    ],
+    "explanation": "Го однесе шатлот „Дискавери“.",
+    "en": {
+      "question": "In which year was the Hubble telescope launched?",
+      "answer": "1990",
+      "wrong": [
+        "1969",
+        "2005",
+        "2021"
+      ],
+      "explanation": "The shuttle Discovery carried it."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Кој проблем го имаше „Хабл“ веднаш по лансирањето?",
+    "answer": "Огледалото беше погрешно обликувано",
+    "wrong": [
+      "Немаше батерии",
+      "Загуби радиоврска",
+      "Падна во море"
+    ],
+    "explanation": "Астронаутите го поправија во 1993 година.",
+    "en": {
+      "question": "What was wrong with Hubble right after launch?",
+      "answer": "Its mirror had the wrong shape",
+      "wrong": [
+        "It had no batteries",
+        "It lost radio contact",
+        "It fell into the sea"
+      ],
+      "explanation": "Astronauts fixed it in 1993."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Каде се наоѓа телескопот „Џејмс Веб“?",
+    "answer": "Околу точката L2, 1,5 милиони km од Земјата",
+    "wrong": [
+      "На Месечината",
+      "На 400 km над Земјата",
+      "На врв на планина"
+    ],
+    "explanation": "Таму е ладно и стабилно.",
+    "en": {
+      "question": "Where is the James Webb telescope?",
+      "answer": "Around the L2 point, 1.5 million km from Earth",
+      "wrong": [
+        "On the Moon",
+        "400 km above Earth",
+        "On a mountain top"
+      ],
+      "explanation": "It is cold and stable there."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Зошто „Џејмс Веб“ има голем штит колку тениско игралиште?",
+    "answer": "За да остане многу ладен",
+    "wrong": [
+      "За да лови ветер",
+      "За да ја осветлува Земјата",
+      "За украс"
+    ],
+    "explanation": "Топлината би ги замаглила инфрацрвените слики.",
+    "en": {
+      "question": "Why does James Webb have a tennis-court-sized shield?",
+      "answer": "To stay very cold",
+      "wrong": [
+        "To catch wind",
+        "To light up Earth",
+        "For decoration"
+      ],
+      "explanation": "Heat would blur its infrared images."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Зошто лицето на астронаутите отекува на почетокот?",
+    "answer": "Течностите се качуваат кон главата",
+    "wrong": [
+      "Јадат премногу сол",
+      "Скафандерот стега",
+      "Воздухот е сув"
+    ],
+    "explanation": "Во вселената крвта не ја влече надолу.",
+    "en": {
+      "question": "Why do astronauts' faces swell at first?",
+      "answer": "Fluids move towards the head",
+      "wrong": [
+        "They eat too much salt",
+        "The suit is tight",
+        "The air is dry"
+      ],
+      "explanation": "Blood is not pulled down in space."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Зошто на станицата се одбегнува леб со трошки?",
+    "answer": "Трошките лебдат и може да ја оштетат опремата",
+    "wrong": [
+      "Лебот таму мрзне",
+      "Лебот е премногу тежок",
+      "Нема доволно квасец"
+    ],
+    "explanation": "Наместо него јадат тортиљи.",
+    "en": {
+      "question": "Why is crumbly bread avoided on the station?",
+      "answer": "Crumbs float and may harm equipment",
+      "wrong": [
+        "Bread freezes there",
+        "Bread is too heavy",
+        "There is not enough yeast"
+      ],
+      "explanation": "They eat tortillas instead."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Колку коскена маса приближно губи астронаут месечно без вежбање?",
+    "answer": "1–1,5%",
+    "wrong": [
+      "20%",
+      "0%",
+      "50%"
+    ],
+    "explanation": "Најмногу од колковите и нозете.",
+    "en": {
+      "question": "About how much bone mass does an astronaut lose a month without exercise?",
+      "answer": "1–1.5%",
+      "wrong": [
+        "20%",
+        "0%",
+        "50%"
+      ],
+      "explanation": "Mostly from hips and legs."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Која опасност за здравјето е поголема надвор од Земјиното магнетно поле?",
+    "answer": "Космичкото зрачење",
+    "wrong": [
+      "Недостигот на звук",
+      "Премногу дожд",
+      "Силниот ветер"
+    ],
+    "explanation": "Важно е за патување до Марс.",
+    "en": {
+      "question": "Which health danger grows outside Earth's magnetic field?",
+      "answer": "Cosmic radiation",
+      "wrong": [
+        "Lack of sound",
+        "Too much rain",
+        "Strong wind"
+      ],
+      "explanation": "It matters for a trip to Mars."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Како астронаутите ја мијат косата?",
+    "answer": "Користат шампон без плакнење",
+    "wrong": [
+      "Одат под туш",
+      "Ја мијат само на Земјата",
+      "Ја бричат секој ден"
+    ],
+    "explanation": "Водата се движи во топчиња.",
+    "en": {
+      "question": "How do astronauts wash their hair?",
+      "answer": "With no-rinse shampoo",
+      "wrong": [
+        "In a shower",
+        "Only back on Earth",
+        "They shave it daily"
+      ],
+      "explanation": "Water moves in blobs."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Која земја го испрати првиот платен вселенски турист, Денис Тито, во 2001 година?",
+    "answer": "Русија",
+    "wrong": [
+      "Кина",
+      "Франција",
+      "Јапонија"
+    ],
+    "explanation": "Летал со „Сојуз“ до станицата.",
+    "en": {
+      "question": "Which country flew the first paying space tourist, Dennis Tito, in 2001?",
+      "answer": "Russia",
+      "wrong": [
+        "China",
+        "France",
+        "Japan"
+      ],
+      "explanation": "He flew on a Soyuz to the station."
+    }
+  }
+]

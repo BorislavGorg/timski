@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Возраст",
+    "question": "Ана има 8 години, а брат ѝ е 3 години постар. Колку години ќе има братот по 5 години?",
+    "answer": "16",
+    "wrong": [
+      "11",
+      "13",
+      "15"
+    ],
+    "explanation": "8 + 3 + 5.",
+    "en": {
+      "question": "Ana is 8 and her brother is 3 years older. How old will the brother be in 5 years?",
+      "answer": "16",
+      "wrong": [
+        "11",
+        "13",
+        "15"
+      ],
+      "explanation": "8 + 3 + 5."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Мајката има 36 години, а ќерката 12. Колку пати е мајката постара?",
+    "answer": "3",
+    "wrong": [
+      "24",
+      "2",
+      "4"
+    ],
+    "explanation": "36 : 12.",
+    "en": {
+      "question": "A mother is 36 and her daughter 12. How many times older is the mother?",
+      "answer": "3",
+      "wrong": [
+        "24",
+        "2",
+        "4"
+      ],
+      "explanation": "36 ÷ 12."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Збирот на годините на две близначки е 18. Колку има секоја?",
+    "answer": "9",
+    "wrong": [
+      "18",
+      "6",
+      "8"
+    ],
+    "explanation": "18 : 2.",
+    "en": {
+      "question": "The ages of twin sisters add up to 18. How old is each?",
+      "answer": "9",
+      "wrong": [
+        "18",
+        "6",
+        "8"
+      ],
+      "explanation": "18 ÷ 2."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Пред 4 години Петар имал 10. Колку ќе има по 4 години?",
+    "answer": "18",
+    "wrong": [
+      "14",
+      "16",
+      "22"
+    ],
+    "explanation": "Сега има 14.",
+    "en": {
+      "question": "Four years ago Petar was 10. How old will he be in 4 years?",
+      "answer": "18",
+      "wrong": [
+        "14",
+        "16",
+        "22"
+      ],
+      "explanation": "He is 14 now."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Разликата во години меѓу сестра и брат е 4. Колкава ќе биде по 20 години?",
+    "answer": "4",
+    "wrong": [
+      "24",
+      "20",
+      "16"
+    ],
+    "explanation": "Разликата не се менува.",
+    "en": {
+      "question": "A sister and brother are 4 years apart. How far apart will they be in 20 years?",
+      "answer": "4",
+      "wrong": [
+        "24",
+        "20",
+        "16"
+      ],
+      "explanation": "The difference never changes."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Филм почнува во 19:40 и трае 95 минути. Кога завршува?",
+    "answer": "21:15",
+    "wrong": [
+      "21:05",
+      "20:35",
+      "21:35"
+    ],
+    "explanation": "95 мин. = 1 ч. 35 мин.",
+    "en": {
+      "question": "A film starts at 19:40 and lasts 95 minutes. When does it end?",
+      "answer": "21:15",
+      "wrong": [
+        "21:05",
+        "20:35",
+        "21:35"
+      ],
+      "explanation": "95 min = 1 h 35 min."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Часовник отчукува онолку пати колку што е часот. Колку отчукувања има од 1 до 4 часот вкупно?",
+    "answer": "10",
+    "wrong": [
+      "4",
+      "8",
+      "12"
+    ],
+    "explanation": "1 + 2 + 3 + 4.",
+    "en": {
+      "question": "A clock strikes as many times as the hour. How many strikes are there in total from 1 to 4 o'clock?",
+      "answer": "10",
+      "wrong": [
+        "4",
+        "8",
+        "12"
+      ],
+      "explanation": "1 + 2 + 3 + 4."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Три таблети се земаат на секои половина час. Колку време поминува од првата до последната?",
+    "answer": "1 час",
+    "wrong": [
+      "1 час и 30 мин.",
+      "2 часа",
+      "30 мин."
+    ],
+    "explanation": "Меѓу три таблети има две паузи.",
+    "en": {
+      "question": "Three tablets are taken one every half hour. How long is it from the first to the last?",
+      "answer": "1 hour",
+      "wrong": [
+        "1 hour 30 min",
+        "2 hours",
+        "30 min"
+      ],
+      "explanation": "There are two gaps between three tablets."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Пет мачки ловат 5 глувци за 5 минути. За колку минути 100 мачки ловат 100 глувци?",
+    "answer": "5",
+    "wrong": [
+      "100",
+      "20",
+      "1"
+    ],
+    "explanation": "Секоја мачка лови еден глушец за 5 минути.",
+    "en": {
+      "question": "Five cats catch 5 mice in 5 minutes. How long do 100 cats take to catch 100 mice?",
+      "answer": "5",
+      "wrong": [
+        "100",
+        "20",
+        "1"
+      ],
+      "explanation": "Each cat catches one mouse in 5 minutes."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Колку пати во денот (24 ч.) часовникот со стрелки покажува точно 3:00?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "24"
+    ],
+    "explanation": "Во 3 и во 15 часот.",
+    "en": {
+      "question": "How many times in a 24-hour day does an analogue clock show exactly 3:00?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "24"
+      ],
+      "explanation": "At 3 am and 3 pm."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Возот доцни 25 минути и стигнал во 14:10. Кога требало да стигне?",
+    "answer": "13:45",
+    "wrong": [
+      "14:35",
+      "13:35",
+      "13:55"
+    ],
+    "explanation": "14:10 − 0:25.",
+    "en": {
+      "question": "A train was 25 minutes late and arrived at 14:10. When was it due?",
+      "answer": "13:45",
+      "wrong": [
+        "14:35",
+        "13:35",
+        "13:55"
+      ],
+      "explanation": "14:10 − 0:25."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Мислам на број. Го удвојувам и додавам 6; добивам 20. Кој број е?",
+    "answer": "7",
+    "wrong": [
+      "13",
+      "10",
+      "8"
+    ],
+    "explanation": "(20 − 6) : 2.",
+    "en": {
+      "question": "I think of a number, double it and add 6; I get 20. What is it?",
+      "answer": "7",
+      "wrong": [
+        "13",
+        "10",
+        "8"
+      ],
+      "explanation": "(20 − 6) ÷ 2."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Кој е најголемиот трицифрен број со различни цифри?",
+    "answer": "987",
+    "wrong": [
+      "999",
+      "978",
+      "989"
+    ],
+    "explanation": "Од најголемата цифра кон помалите.",
+    "en": {
+      "question": "What is the largest three-digit number with different digits?",
+      "answer": "987",
+      "wrong": [
+        "999",
+        "978",
+        "989"
+      ],
+      "explanation": "From the largest digit down."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Збирот на три последователни броеви е 30. Кој е средниот?",
+    "answer": "10",
+    "wrong": [
+      "9",
+      "11",
+      "15"
+    ],
+    "explanation": "30 : 3; тоа се 9, 10 и 11.",
+    "en": {
+      "question": "Three consecutive numbers add up to 30. What is the middle one?",
+      "answer": "10",
+      "wrong": [
+        "9",
+        "11",
+        "15"
+      ],
+      "explanation": "30 ÷ 3; they are 9, 10 and 11."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Колку пати се појавува цифрата 1 кога се пишуваат броевите од 1 до 20?",
+    "answer": "12",
+    "wrong": [
+      "11",
+      "10",
+      "2"
+    ],
+    "explanation": "1, 10, 11 (двапати), 12–19.",
+    "en": {
+      "question": "How often does the digit 1 appear when writing the numbers 1 to 20?",
+      "answer": "12",
+      "wrong": [
+        "11",
+        "10",
+        "2"
+      ],
+      "explanation": "1, 10, 11 (twice), 12–19."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Кои знаци треба да стојат во 8 ? 4 ? 2 за резултатот да биде 4, ако се пресметува одлево надесно?",
+    "answer": ": и ·",
+    "wrong": [
+      "+ и −",
+      "· и :",
+      "+ и +"
+    ],
+    "explanation": "8 : 4 = 2, а 2 · 2 = 4.",
+    "en": {
+      "question": "Which signs make 8 ? 4 ? 2 equal 4 (working left to right)?",
+      "answer": "÷ and ×",
+      "wrong": [
+        "+ and −",
+        "× and ÷",
+        "+ and +"
+      ],
+      "explanation": "8 ÷ 4 = 2 and 2 × 2 = 4."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Половина од бројот е 24. Колку е една четвртина од него?",
+    "answer": "12",
+    "wrong": [
+      "6",
+      "48",
+      "8"
+    ],
+    "explanation": "Бројот е 48.",
+    "en": {
+      "question": "Half of a number is 24. What is a quarter of it?",
+      "answer": "12",
+      "wrong": [
+        "6",
+        "48",
+        "8"
+      ],
+      "explanation": "The number is 48."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Кој број е ист и кога ќе се прочита наназад?",
+    "answer": "343",
+    "wrong": [
+      "342",
+      "134",
+      "210"
+    ],
+    "explanation": "Таквите броеви се викаат палиндроми.",
+    "en": {
+      "question": "Which number reads the same backwards?",
+      "answer": "343",
+      "wrong": [
+        "342",
+        "134",
+        "210"
+      ],
+      "explanation": "Such numbers are called palindromes."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Два броја имаат збир 10 и производ 21. Кои се?",
+    "answer": "3 и 7",
+    "wrong": [
+      "4 и 6",
+      "1 и 21",
+      "5 и 5"
+    ],
+    "explanation": "3 + 7 = 10, 3 · 7 = 21.",
+    "en": {
+      "question": "Two numbers have sum 10 and product 21. What are they?",
+      "answer": "3 and 7",
+      "wrong": [
+        "4 and 6",
+        "1 and 21",
+        "5 and 5"
+      ],
+      "explanation": "3 + 7 = 10, 3 · 7 = 21."
+    }
+  },
+  {
+    "category": "Пари",
+    "question": "Молив и гума чинат 22 денари. Моливот е за 10 денари поскап. Колку чини гумата?",
+    "answer": "6",
+    "wrong": [
+      "12",
+      "11",
+      "16"
+    ],
+    "explanation": "6 + 16 = 22.",
+    "en": {
+      "question": "A pencil and an eraser cost 22 denars. The pencil costs 10 more. How much is the eraser?",
+      "answer": "6",
+      "wrong": [
+        "12",
+        "11",
+        "16"
+      ],
+      "explanation": "6 + 16 = 22."
+    }
+  },
+  {
+    "category": "Пари",
+    "question": "Три чоколади чинат 90 денари. Колку чинат пет?",
+    "answer": "150",
+    "wrong": [
+      "120",
+      "180",
+      "450"
+    ],
+    "explanation": "90 : 3 · 5.",
+    "en": {
+      "question": "Three chocolates cost 90 denars. How much do five cost?",
+      "answer": "150",
+      "wrong": [
+        "120",
+        "180",
+        "450"
+      ],
+      "explanation": "90 ÷ 3 · 5."
+    }
+  },
+  {
+    "category": "Пари",
+    "question": "Имаш 7 монети од по 5 и 2 од по 10 денари. Колку пари имаш?",
+    "answer": "55",
+    "wrong": [
+      "45",
+      "90",
+      "135"
+    ],
+    "explanation": "35 + 20.",
+    "en": {
+      "question": "You have 7 coins of 5 and 2 coins of 10 denars. How much do you have?",
+      "answer": "55",
+      "wrong": [
+        "45",
+        "90",
+        "135"
+      ],
+      "explanation": "35 + 20."
+    }
+  },
+  {
+    "category": "Пари",
+    "question": "Нуда: „купи 2, третата е бесплатна“. Една маица е 400 денари. Колку чинат 6 маици?",
+    "answer": "1 600",
+    "wrong": [
+      "2 400",
+      "2 000",
+      "1 200"
+    ],
+    "explanation": "Се плаќаат 4 маици.",
+    "en": {
+      "question": "Offer: \"buy 2, get the third free\". A T-shirt is 400 denars. How much do 6 cost?",
+      "answer": "1,600",
+      "wrong": [
+        "2,400",
+        "2,000",
+        "1,200"
+      ],
+      "explanation": "You pay for 4 shirts."
+    }
+  },
+  {
+    "category": "Пари",
+    "question": "Со колку најмалку монети од 1, 2, 5 и 10 денари се плаќаат 18 денари?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ],
+    "explanation": "10 + 5 + 2 + 1.",
+    "en": {
+      "question": "What is the least number of coins of 1, 2, 5 and 10 denars that makes 18?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "explanation": "10 + 5 + 2 + 1."
+    }
+  },
+  {
+    "category": "Животни и предмети",
+    "question": "Во двор има 3 кокошки и 2 овци. Колку нозе има вкупно?",
+    "answer": "14",
+    "wrong": [
+      "10",
+      "20",
+      "12"
+    ],
+    "explanation": "3 · 2 + 2 · 4.",
+    "en": {
+      "question": "A yard has 3 hens and 2 sheep. How many legs are there?",
+      "answer": "14",
+      "wrong": [
+        "10",
+        "20",
+        "12"
+      ],
+      "explanation": "3 · 2 + 2 · 4."
+    }
+  },
+  {
+    "category": "Животни и предмети",
+    "question": "На гранка стојат 9 врапчиња. Ловец пука и паѓа едно. Колку остануваат на гранката?",
+    "answer": "0",
+    "wrong": [
+      "8",
+      "9",
+      "1"
+    ],
+    "explanation": "Другите одлетуваат од звукот.",
+    "en": {
+      "question": "Nine sparrows sit on a branch. A hunter shoots one. How many stay on the branch?",
+      "answer": "0",
+      "wrong": [
+        "8",
+        "9",
+        "1"
+      ],
+      "explanation": "The others fly off at the noise."
+    }
+  },
+  {
+    "category": "Животни и предмети",
+    "question": "Свеќи: од 10 запалени, 3 изгаснале од ветрот и прозорецот е затворен. Колку ќе останат утре?",
+    "answer": "3",
+    "wrong": [
+      "7",
+      "10",
+      "0"
+    ],
+    "explanation": "Другите 7 целосно изгоруваат.",
+    "en": {
+      "question": "Of 10 burning candles 3 are blown out and the window is closed. How many are left tomorrow?",
+      "answer": "3",
+      "wrong": [
+        "7",
+        "10",
+        "0"
+      ],
+      "explanation": "The other 7 burn down completely."
+    }
+  },
+  {
+    "category": "Животни и предмети",
+    "question": "Во соба има 4 агли. Во секој седи по една мачка, а секоја гледа 3 мачки. Колку мачки има?",
+    "answer": "4",
+    "wrong": [
+      "12",
+      "16",
+      "7"
+    ],
+    "explanation": "Секоја ги гледа другите три.",
+    "en": {
+      "question": "A room has 4 corners with a cat in each, and each cat sees 3 cats. How many cats are there?",
+      "answer": "4",
+      "wrong": [
+        "12",
+        "16",
+        "7"
+      ],
+      "explanation": "Each sees the other three."
+    }
+  },
+  {
+    "category": "Животни и предмети",
+    "question": "На паркинг има автомобили и мотоцикли, вкупно 5 возила и 16 тркала. Колку се автомобилите?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "3 · 4 + 2 · 2 = 16.",
+    "en": {
+      "question": "A car park has cars and motorcycles: 5 vehicles and 16 wheels. How many are cars?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "3 · 4 + 2 · 2 = 16."
+    }
+  },
+  {
+    "category": "Сечење и растојанија",
+    "question": "Стебло се сече на 5 делови. Колку сечења се потребни?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "6",
+      "10"
+    ],
+    "explanation": "Секое сечење додава еден дел.",
+    "en": {
+      "question": "A log is cut into 5 pieces. How many cuts are needed?",
+      "answer": "4",
+      "wrong": [
+        "5",
+        "6",
+        "10"
+      ],
+      "explanation": "Each cut adds one piece."
+    }
+  },
+  {
+    "category": "Сечење и растојанија",
+    "question": "Едно сечење трае 3 минути. За колку минути стебло се сече на 4 дела?",
+    "answer": "9",
+    "wrong": [
+      "12",
+      "6",
+      "3"
+    ],
+    "explanation": "Потребни се 3 сечења.",
+    "en": {
+      "question": "One cut takes 3 minutes. How long does it take to cut a log into 4 pieces?",
+      "answer": "9",
+      "wrong": [
+        "12",
+        "6",
+        "3"
+      ],
+      "explanation": "3 cuts are needed."
+    }
+  },
+  {
+    "category": "Сечење и растојанија",
+    "question": "Дрвја се садат на секои 10 m покрај пат од 100 m, и на двата краја. Колку дрвја има?",
+    "answer": "11",
+    "wrong": [
+      "10",
+      "9",
+      "12"
+    ],
+    "explanation": "10 растојанија, па 11 дрвја.",
+    "en": {
+      "question": "Trees are planted every 10 m along a 100 m road, including both ends. How many trees are there?",
+      "answer": "11",
+      "wrong": [
+        "10",
+        "9",
+        "12"
+      ],
+      "explanation": "10 gaps, so 11 trees."
+    }
+  },
+  {
+    "category": "Сечење и растојанија",
+    "question": "До третиот кат има 40 скали (од приземје). Колку скали има до шестиот ако катовите се еднакви?",
+    "answer": "80",
+    "wrong": [
+      "60",
+      "100",
+      "120"
+    ],
+    "explanation": "Двојно повеќе катови, двојно повеќе скали.",
+    "en": {
+      "question": "There are 40 steps from the ground floor to floor 3. How many to floor 6 if all floors are equal?",
+      "answer": "80",
+      "wrong": [
+        "60",
+        "100",
+        "120"
+      ],
+      "explanation": "Twice the floors, twice the steps."
+    }
+  },
+  {
+    "category": "Сечење и растојанија",
+    "question": "Квадратна градина има столб во секој агол и вкупно по 4 столба на секоја страна. Колку столбови има?",
+    "answer": "12",
+    "wrong": [
+      "16",
+      "8",
+      "14"
+    ],
+    "explanation": "4 · 4 − 4; аглите се заеднички.",
+    "en": {
+      "question": "A square garden has a post in each corner and 4 posts on every side. How many posts are there?",
+      "answer": "12",
+      "wrong": [
+        "16",
+        "8",
+        "14"
+      ],
+      "explanation": "4 · 4 − 4; the corners are shared."
+    }
+  },
+  {
+    "category": "Делови од целото",
+    "question": "Пица е исечена на 8 парчиња. Изедени се 2. Кој дел останал?",
+    "answer": "3/4",
+    "wrong": [
+      "1/4",
+      "2/8",
+      "6/10"
+    ],
+    "explanation": "6/8 = 3/4.",
+    "en": {
+      "question": "A pizza is cut into 8 slices and 2 are eaten. What part is left?",
+      "answer": "3/4",
+      "wrong": [
+        "1/4",
+        "2/8",
+        "6/10"
+      ],
+      "explanation": "6/8 = 3/4."
+    }
+  },
+  {
+    "category": "Делови од целото",
+    "question": "Шише со вода е полно до половина. Се испива половина од водата. Колкав дел од шишето е полн?",
+    "answer": "1/4",
+    "wrong": [
+      "1/2",
+      "0",
+      "3/4"
+    ],
+    "explanation": "Половина од половина.",
+    "en": {
+      "question": "A bottle is half full. Half of the water is drunk. What part of the bottle is full?",
+      "answer": "1/4",
+      "wrong": [
+        "1/2",
+        "0",
+        "3/4"
+      ],
+      "explanation": "Half of a half."
+    }
+  },
+  {
+    "category": "Делови од целото",
+    "question": "Од 24 бонбони Ева јаде третина, а Лука четвртина од сите. Колку остануваат?",
+    "answer": "10",
+    "wrong": [
+      "12",
+      "14",
+      "6"
+    ],
+    "explanation": "24 − 8 − 6.",
+    "en": {
+      "question": "Of 24 sweets Eva eats a third and Luka a quarter of all. How many are left?",
+      "answer": "10",
+      "wrong": [
+        "12",
+        "14",
+        "6"
+      ],
+      "explanation": "24 − 8 − 6."
+    }
+  },
+  {
+    "category": "Делови од целото",
+    "question": "Во кошница има 5 јаболка. Како се делат на 5 деца, а едно да остане во кошницата?",
+    "answer": "Едно дете го добива јаболкото со кошницата",
+    "wrong": [
+      "Едно дете не добива",
+      "Се сече едно јаболко",
+      "Не е можно"
+    ],
+    "explanation": "И јаболкото во кошницата е поделено.",
+    "en": {
+      "question": "A basket has 5 apples. How do you give one to each of 5 children and leave one in the basket?",
+      "answer": "One child gets the apple in the basket",
+      "wrong": [
+        "One child gets none",
+        "Cut one apple",
+        "It is impossible"
+      ],
+      "explanation": "The apple in the basket is given away too."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Колку квадрати има на мрежа 2 × 2?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "9"
+    ],
+    "explanation": "4 мали и 1 голем.",
+    "en": {
+      "question": "How many squares are in a 2 × 2 grid?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "9"
+      ],
+      "explanation": "4 small and 1 large."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Колку страни има фигура составена од два споени еднакви квадрати (правоаголник)?",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "6",
+      "7"
+    ],
+    "explanation": "Споената страна исчезнува.",
+    "en": {
+      "question": "Two equal squares are joined into a rectangle. How many sides does it have?",
+      "answer": "4",
+      "wrong": [
+        "8",
+        "6",
+        "7"
+      ],
+      "explanation": "The joined side disappears."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Коцка е обоена однадвор и исечена на 8 еднакви коцкички. Колку обоени страни има секоја?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "6"
+    ],
+    "explanation": "Секоја е во агол на големата коцка.",
+    "en": {
+      "question": "A cube is painted outside and cut into 8 equal cubes. How many painted faces does each have?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "6"
+      ],
+      "explanation": "Each is at a corner of the large cube."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Од колку чкорчиња најмалку се прават 2 триаголници што делат страна?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "4",
+      "3"
+    ],
+    "explanation": "Заедничката страна се брои еднаш.",
+    "en": {
+      "question": "How many matches make 2 triangles that share a side?",
+      "answer": "5",
+      "wrong": [
+        "6",
+        "4",
+        "3"
+      ],
+      "explanation": "The shared side counts once."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Со три прави сечења, на колку најмногу делови се дели торта (гледана одозгора)?",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "8",
+      "4"
+    ],
+    "explanation": "Секое ново сечење ги пресекува сите претходни.",
+    "en": {
+      "question": "With three straight cuts, what is the most pieces of a cake (seen from above)?",
+      "answer": "7",
+      "wrong": [
+        "6",
+        "8",
+        "4"
+      ],
+      "explanation": "Each new cut crosses all the earlier ones."
+    }
+  },
+  {
+    "category": "Тежина",
+    "question": "Тула тежи 1 kg и уште половина тула. Колку тежи тулата?",
+    "answer": "2 kg",
+    "wrong": [
+      "1,5 kg",
+      "1 kg",
+      "3 kg"
+    ],
+    "explanation": "Половина тула е 1 kg.",
+    "en": {
+      "question": "A brick weighs 1 kg plus half a brick. How much does it weigh?",
+      "answer": "2 kg",
+      "wrong": [
+        "1.5 kg",
+        "1 kg",
+        "3 kg"
+      ],
+      "explanation": "Half a brick is 1 kg."
+    }
+  },
+  {
+    "category": "Тежина",
+    "question": "Две јаболка тежат колку една круша, а две круши колку еден ананас. На колку јаболка е еднаков ананасот?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "6",
+      "3"
+    ],
+    "explanation": "2 круши = 4 јаболка.",
+    "en": {
+      "question": "Two apples weigh as much as one pear, and two pears as one pineapple. How many apples equal a pineapple?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "6",
+        "3"
+      ],
+      "explanation": "2 pears = 4 apples."
+    }
+  },
+  {
+    "category": "Тежина",
+    "question": "Полна тегла мед тежи 500 g, а полупразна 300 g. Колку тежи празната тегла?",
+    "answer": "100 g",
+    "wrong": [
+      "200 g",
+      "150 g",
+      "50 g"
+    ],
+    "explanation": "Половина мед е 200 g, целиот 400 g.",
+    "en": {
+      "question": "A full jar of honey weighs 500 g and a half-empty one 300 g. How much is the empty jar?",
+      "answer": "100 g",
+      "wrong": [
+        "200 g",
+        "150 g",
+        "50 g"
+      ],
+      "explanation": "Half the honey is 200 g, all of it 400 g."
+    }
+  },
+  {
+    "category": "Тежина",
+    "question": "Теразијата е во рамнотежа: 3 коцки = 6 топчиња. На колку топчиња е еднаква една коцка?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "9"
+    ],
+    "explanation": "6 : 3.",
+    "en": {
+      "question": "A balance is level: 3 cubes = 6 balls. How many balls equal one cube?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "9"
+      ],
+      "explanation": "6 ÷ 3."
+    }
+  },
+  {
+    "category": "Тежина",
+    "question": "Имаш тегови од 1, 2 и 4 kg. Која маса НЕ може да се измери со нив на едната страна?",
+    "answer": "8 kg",
+    "wrong": [
+      "3 kg",
+      "5 kg",
+      "7 kg"
+    ],
+    "explanation": "Најмногу се 1 + 2 + 4 = 7.",
+    "en": {
+      "question": "You have weights of 1, 2 and 4 kg. Which mass can NOT be made from them?",
+      "answer": "8 kg",
+      "wrong": [
+        "3 kg",
+        "5 kg",
+        "7 kg"
+      ],
+      "explanation": "The most is 1 + 2 + 4 = 7."
+    }
+  },
+  {
+    "category": "Тежина",
+    "question": "Торба со 6 еднакви книги тежи 5 kg, а празна 0,5 kg. Колку тежи една книга?",
+    "answer": "750 g",
+    "wrong": [
+      "900 g",
+      "833 g",
+      "500 g"
+    ],
+    "explanation": "4,5 kg : 6.",
+    "en": {
+      "question": "A bag with 6 equal books weighs 5 kg and 0.5 kg when empty. How much is one book?",
+      "answer": "750 g",
+      "wrong": [
+        "900 g",
+        "833 g",
+        "500 g"
+      ],
+      "explanation": "4.5 kg ÷ 6."
+    }
+  },
+  {
+    "category": "Тежина",
+    "question": "Четири еднакви кутии тежат 12 kg. Колку тежат седум такви?",
+    "answer": "21 kg",
+    "wrong": [
+      "19 kg",
+      "24 kg",
+      "28 kg"
+    ],
+    "explanation": "По 3 kg секоја.",
+    "en": {
+      "question": "Four equal boxes weigh 12 kg. How much do seven of them weigh?",
+      "answer": "21 kg",
+      "wrong": [
+        "19 kg",
+        "24 kg",
+        "28 kg"
+      ],
+      "explanation": "3 kg each."
+    }
+  }
+]

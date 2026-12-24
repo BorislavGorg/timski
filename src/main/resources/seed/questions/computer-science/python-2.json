@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Сечење и текст",
+    "question": "Што враќа `\"programiranje\"[0:4]`?",
+    "answer": "\"prog\"",
+    "wrong": [
+      "\"progr\"",
+      "\"rogr\"",
+      "\"pro\""
+    ],
+    "explanation": "Горната граница не е вклучена, па се земаат знаците со индекси од 0 до 3.",
+    "en": {
+      "question": "What does `\"programming\"[0:4]` return?",
+      "answer": "\"prog\"",
+      "wrong": [
+        "\"progr\"",
+        "\"rogr\"",
+        "\"pro\""
+      ],
+      "explanation": "The upper limit is excluded, so characters 0 to 3 are taken."
+    }
+  },
+  {
+    "category": "Сечење и текст",
+    "question": "Што враќа `[1, 2, 3, 4, 5][::2]`?",
+    "answer": "[1, 3, 5]",
+    "wrong": [
+      "[2, 4]",
+      "[1, 2]",
+      "[5, 3, 1]"
+    ],
+    "explanation": "Чекор 2 значи секој втор елемент, почнувајќи од првиот.",
+    "en": {
+      "question": "What does `[1, 2, 3, 4, 5][::2]` return?",
+      "answer": "[1, 3, 5]",
+      "wrong": [
+        "[2, 4]",
+        "[1, 2]",
+        "[5, 3, 1]"
+      ],
+      "explanation": "A step of 2 takes every second element, starting from the first."
+    }
+  },
+  {
+    "category": "Сечење и текст",
+    "question": "Кој израз го превртува текстот `s`?",
+    "answer": "`s[::-1]`",
+    "wrong": [
+      "`s.reverse()`",
+      "`s[-1:0]`",
+      "`reverse(s)`"
+    ],
+    "explanation": "Текстот нема метод `reverse`, а чекорот −1 оди наназад.",
+    "en": {
+      "question": "Which expression reverses the string `s`?",
+      "answer": "`s[::-1]`",
+      "wrong": [
+        "`s.reverse()`",
+        "`s[-1:0]`",
+        "`reverse(s)`"
+      ],
+      "explanation": "Strings have no `reverse` method; a step of −1 goes backwards."
+    }
+  },
+  {
+    "category": "Сечење и текст",
+    "question": "Што враќа `\"-\".join([\"a\", \"b\", \"c\"])`?",
+    "answer": "\"a-b-c\"",
+    "wrong": [
+      "\"-a-b-c\"",
+      "[\"a-\", \"b-\", \"c\"]",
+      "\"abc-\""
+    ],
+    "explanation": "Текстот пред точката се става меѓу елементите.",
+    "en": {
+      "question": "What does `\"-\".join([\"a\", \"b\", \"c\"])` return?",
+      "answer": "\"a-b-c\"",
+      "wrong": [
+        "\"-a-b-c\"",
+        "[\"a-\", \"b-\", \"c\"]",
+        "\"abc-\""
+      ],
+      "explanation": "The text before the dot goes between the elements."
+    }
+  },
+  {
+    "category": "Сечење и текст",
+    "question": "Што враќа `\"  текст \".strip()`?",
+    "answer": "\"текст\"",
+    "wrong": [
+      "\"  текст\"",
+      "\"текст \"",
+      "\" текст \""
+    ],
+    "explanation": "`strip` ги отстранува празните места од двата краја.",
+    "en": {
+      "question": "What does `\"  text \".strip()` return?",
+      "answer": "\"text\"",
+      "wrong": [
+        "\"  text\"",
+        "\"text \"",
+        "\" text \""
+      ],
+      "explanation": "`strip` removes whitespace from both ends."
+    }
+  },
+  {
+    "category": "Сечење и текст",
+    "question": "Што ќе се случи?\n```\ns = \"маса\"\ns[0] = \"к\"\n```",
+    "answer": "Грешка: текстот не може да се менува",
+    "wrong": [
+      "s станува \"каса\"",
+      "s станува \"кмаса\"",
+      "Ништо не се менува"
+    ],
+    "explanation": "Текстовите се непроменливи; нов текст се прави со `\"к\" + s[1:]`.",
+    "en": {
+      "question": "What happens?\n```\ns = \"mat\"\ns[0] = \"c\"\n```",
+      "answer": "An error: strings cannot be modified",
+      "wrong": [
+        "s becomes \"cat\"",
+        "s becomes \"cmat\"",
+        "Nothing changes"
+      ],
+      "explanation": "Strings are immutable; a new one is made with `\"c\" + s[1:]`."
+    }
+  },
+  {
+    "category": "Сечење и текст",
+    "question": "Што враќа `f\"{3.14159:.2f}\"`?",
+    "answer": "\"3.14\"",
+    "wrong": [
+      "\"3.142\"",
+      "\"3.1\"",
+      "\"03.14\""
+    ],
+    "explanation": "`.2f` значи две децимали.",
+    "en": {
+      "question": "What does `f\"{3.14159:.2f}\"` return?",
+      "answer": "\"3.14\"",
+      "wrong": [
+        "\"3.142\"",
+        "\"3.1\"",
+        "\"03.14\""
+      ],
+      "explanation": "`.2f` means two decimal places."
+    }
+  },
+  {
+    "category": "Сечење и текст",
+    "question": "Што враќа `\"banana\".count(\"an\")`?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "6"
+    ],
+    "explanation": "„an“ се јавува на позициите 1 и 3.",
+    "en": {
+      "question": "What does `\"banana\".count(\"an\")` return?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "6"
+      ],
+      "explanation": "\"an\" appears at positions 1 and 3."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Која е главната разлика меѓу торка (tuple) и листа?",
+    "answer": "Торката не може да се менува",
+    "wrong": [
+      "Торката може да содржи само броеви",
+      "Листата нема индекси",
+      "Торката е секогаш подредена по големина"
+    ],
+    "explanation": "Поради тоа торката може да биде и клуч во речник.",
+    "en": {
+      "question": "What is the main difference between a tuple and a list?",
+      "answer": "A tuple cannot be modified",
+      "wrong": [
+        "A tuple can contain only numbers",
+        "A list has no indexes",
+        "A tuple is always sorted"
+      ],
+      "explanation": "That is why a tuple can also be a dictionary key."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што враќа `len({1, 2, 2, 3, 3, 3})`?",
+    "answer": "3",
+    "wrong": [
+      "6",
+      "2",
+      "1"
+    ],
+    "explanation": "Множеството ги чува само различните елементи.",
+    "en": {
+      "question": "What does `len({1, 2, 2, 3, 3, 3})` return?",
+      "answer": "3",
+      "wrong": [
+        "6",
+        "2",
+        "1"
+      ],
+      "explanation": "A set keeps only distinct elements."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што враќа `{1, 2, 3} & {2, 3, 4}`?",
+    "answer": "{2, 3}",
+    "wrong": [
+      "{1, 2, 3, 4}",
+      "{1, 4}",
+      "{1}"
+    ],
+    "explanation": "`&` е пресек, а `-` разлика.",
+    "en": {
+      "question": "What does `{1, 2, 3} & {2, 3, 4}` return?",
+      "answer": "{2, 3}",
+      "wrong": [
+        "{1, 2, 3, 4}",
+        "{1, 4}",
+        "{1}"
+      ],
+      "explanation": "`&` is intersection and `-` is difference."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што враќа `d.get(\"x\", 0)` ако клучот \"x\" не постои?",
+    "answer": "0",
+    "wrong": [
+      "None",
+      "KeyError",
+      "\"x\""
+    ],
+    "explanation": "Вториот аргумент е стандардната вредност кога клучот го нема.",
+    "en": {
+      "question": "What does `d.get(\"x\", 0)` return if the key \"x\" does not exist?",
+      "answer": "0",
+      "wrong": [
+        "None",
+        "KeyError",
+        "\"x\""
+      ],
+      "explanation": "The second argument is the default when the key is missing."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што ќе се испечати?\n```\nd = {\"a\": 1, \"b\": 2}\nfor k in d:\n    print(k, end=\" \")\n```",
+    "answer": "a b",
+    "wrong": [
+      "1 2",
+      "a 1 b 2",
+      "('a', 1) ('b', 2)"
+    ],
+    "explanation": "Изминувањето речник ги дава клучевите; за парови се користи `items()`.",
+    "en": {
+      "question": "What is printed?\n```\nd = {\"a\": 1, \"b\": 2}\nfor k in d:\n    print(k, end=\" \")\n```",
+      "answer": "a b",
+      "wrong": [
+        "1 2",
+        "a 1 b 2",
+        "('a', 1) ('b', 2)"
+      ],
+      "explanation": "Iterating a dictionary gives its keys; use `items()` for pairs."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што враќа `[x * x for x in range(4)]`?",
+    "answer": "[0, 1, 4, 9]",
+    "wrong": [
+      "[1, 4, 9, 16]",
+      "[0, 2, 4, 6]",
+      "[0, 1, 4, 9, 16]"
+    ],
+    "explanation": "`range(4)` ги дава 0, 1, 2 и 3.",
+    "en": {
+      "question": "What does `[x * x for x in range(4)]` return?",
+      "answer": "[0, 1, 4, 9]",
+      "wrong": [
+        "[1, 4, 9, 16]",
+        "[0, 2, 4, 6]",
+        "[0, 1, 4, 9, 16]"
+      ],
+      "explanation": "`range(4)` gives 0, 1, 2 and 3."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што враќа `[n for n in [3, 8, 5, 10] if n > 5]`?",
+    "answer": "[8, 10]",
+    "wrong": [
+      "[3, 5]",
+      "[5, 8, 10]",
+      "[True, True]"
+    ],
+    "explanation": "Условот на крајот ги филтрира елементите.",
+    "en": {
+      "question": "What does `[n for n in [3, 8, 5, 10] if n > 5]` return?",
+      "answer": "[8, 10]",
+      "wrong": [
+        "[3, 5]",
+        "[5, 8, 10]",
+        "[True, True]"
+      ],
+      "explanation": "The condition at the end filters the elements."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што прави `a.pop()` кај листа?",
+    "answer": "Го отстранува и враќа последниот елемент",
+    "wrong": [
+      "Го враќа последниот елемент без да го отстрани",
+      "Ги брише сите елементи",
+      "Додава празен елемент"
+    ],
+    "explanation": "Со `pop(0)` се отстранува првиот елемент.",
+    "en": {
+      "question": "What does `a.pop()` do on a list?",
+      "answer": "It removes and returns the last element",
+      "wrong": [
+        "It returns the last element without removing it",
+        "It deletes all elements",
+        "It adds an empty element"
+      ],
+      "explanation": "`pop(0)` removes the first element."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што ќе се испечати?\n```\na = [1, 2, 3]\nb = a[:]\nb.append(4)\nprint(a)\n```",
+    "answer": "[1, 2, 3]",
+    "wrong": [
+      "[1, 2, 3, 4]",
+      "[4]",
+      "[]"
+    ],
+    "explanation": "`a[:]` прави копија, па промената на b не ја менува a.",
+    "en": {
+      "question": "What is printed?\n```\na = [1, 2, 3]\nb = a[:]\nb.append(4)\nprint(a)\n```",
+      "answer": "[1, 2, 3]",
+      "wrong": [
+        "[1, 2, 3, 4]",
+        "[4]",
+        "[]"
+      ],
+      "explanation": "`a[:]` makes a copy, so changing b does not affect a."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што враќа `list(zip([1, 2], [\"a\", \"b\"]))`?",
+    "answer": "[(1, 'a'), (2, 'b')]",
+    "wrong": [
+      "[1, 2, 'a', 'b']",
+      "[(1, 2), ('a', 'b')]",
+      "{1: 'a', 2: 'b'}"
+    ],
+    "explanation": "`zip` ги спарува елементите со ист индекс.",
+    "en": {
+      "question": "What does `list(zip([1, 2], [\"a\", \"b\"]))` return?",
+      "answer": "[(1, 'a'), (2, 'b')]",
+      "wrong": [
+        "[1, 2, 'a', 'b']",
+        "[(1, 2), ('a', 'b')]",
+        "{1: 'a', 2: 'b'}"
+      ],
+      "explanation": "`zip` pairs up elements with the same index."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Што ќе се испечати?\n```\nfor i, v in enumerate([\"x\", \"y\"]):\n    print(i, v, end=\" \")\n```",
+    "answer": "0 x 1 y",
+    "wrong": [
+      "1 x 2 y",
+      "x 0 y 1",
+      "0 1 x y"
+    ],
+    "explanation": "`enumerate` ги дава индексот и вредноста, почнувајќи од 0.",
+    "en": {
+      "question": "What is printed?\n```\nfor i, v in enumerate([\"x\", \"y\"]):\n    print(i, v, end=\" \")\n```",
+      "answer": "0 x 1 y",
+      "wrong": [
+        "1 x 2 y",
+        "x 0 y 1",
+        "0 1 x y"
+      ],
+      "explanation": "`enumerate` gives the index and the value, starting from 0."
+    }
+  },
+  {
+    "category": "Збирки",
+    "question": "Која е разликата меѓу `sorted(a)` и `a.sort()`?",
+    "answer": "sorted враќа нова листа, sort ја менува постојната",
+    "wrong": [
+      "sorted работи само со броеви, sort со сè",
+      "sort враќа нова листа, sorted ја менува постојната",
+      "sorted подредува опаѓачки, sort растечки"
+    ],
+    "explanation": "`a.sort()` враќа `None`, па `b = a.sort()` е честа грешка.",
+    "en": {
+      "question": "What is the difference between `sorted(a)` and `a.sort()`?",
+      "answer": "sorted returns a new list, sort changes the existing one",
+      "wrong": [
+        "sorted works only with numbers, sort with anything",
+        "sort returns a new list, sorted changes the existing one",
+        "sorted is descending, sort ascending"
+      ],
+      "explanation": "`a.sort()` returns `None`, so `b = a.sort()` is a common mistake."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што ќе се испечати?\n```\ndef f(a, b=10):\n    return a + b\nprint(f(5), f(5, 1))\n```",
+    "answer": "15 6",
+    "wrong": [
+      "15 15",
+      "6 6",
+      "Грешка"
+    ],
+    "explanation": "Кога b не е зададено, се користи стандардната вредност 10.",
+    "en": {
+      "question": "What is printed?\n```\ndef f(a, b=10):\n    return a + b\nprint(f(5), f(5, 1))\n```",
+      "answer": "15 6",
+      "wrong": [
+        "15 15",
+        "6 6",
+        "An error"
+      ],
+      "explanation": "When b is not given, the default value 10 is used."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што е `lambda x: x + 1`?",
+    "answer": "Мала функција без име",
+    "wrong": [
+      "Променлива со вредност 1",
+      "Циклус",
+      "Коментар"
+    ],
+    "explanation": "Најчесто се користи како аргумент, на пример во `sorted(..., key=...)`.",
+    "en": {
+      "question": "What is `lambda x: x + 1`?",
+      "answer": "A small function without a name",
+      "wrong": [
+        "A variable with the value 1",
+        "A loop",
+        "A comment"
+      ],
+      "explanation": "It is mostly used as an argument, for example in `sorted(..., key=...)`."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што собира параметарот `*args`?",
+    "answer": "Сите останати позициски аргументи во торка",
+    "wrong": [
+      "Само еден аргумент",
+      "Сите именувани аргументи во речник",
+      "Сите глобални променливи"
+    ],
+    "explanation": "Именуваните аргументи ги собира `**kwargs`.",
+    "en": {
+      "question": "What does the parameter `*args` collect?",
+      "answer": "All remaining positional arguments in a tuple",
+      "wrong": [
+        "Only a single argument",
+        "All named arguments in a dictionary",
+        "All global variables"
+      ],
+      "explanation": "Named arguments are collected by `**kwargs`."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што ќе се испечати?\n```\ndef f():\n    return 1, 2\na, b = f()\nprint(b)\n```",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "(1, 2)",
+      "Грешка"
+    ],
+    "explanation": "Функцијата враќа торка што се распакува во две променливи.",
+    "en": {
+      "question": "What is printed?\n```\ndef f():\n    return 1, 2\na, b = f()\nprint(b)\n```",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "(1, 2)",
+        "An error"
+      ],
+      "explanation": "The function returns a tuple that is unpacked into two variables."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што враќа `sorted([\"fig\", \"banana\", \"apple\"], key=len)[-1]`?",
+    "answer": "\"banana\"",
+    "wrong": [
+      "\"fig\"",
+      "\"apple\"",
+      "6"
+    ],
+    "explanation": "Зборовите се подредени по должина: 3, 5 и 6 букви, па најдолгиот е последен.",
+    "en": {
+      "question": "What does `sorted([\"fig\", \"banana\", \"apple\"], key=len)[-1]` return?",
+      "answer": "\"banana\"",
+      "wrong": [
+        "\"fig\"",
+        "\"apple\"",
+        "6"
+      ],
+      "explanation": "The words are ordered by length: 3, 5 and 6 letters, so the longest is last."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што прави клучниот збор `global` во функција?",
+    "answer": "Дозволува функцијата да менува глобална променлива",
+    "wrong": [
+      "Ја прави функцијата достапна на интернет",
+      "Ги брише локалните променливи",
+      "Ја забрзува функцијата"
+    ],
+    "explanation": "Без него доделувањето создава нова локална променлива.",
+    "en": {
+      "question": "What does the keyword `global` do inside a function?",
+      "answer": "It lets the function modify a global variable",
+      "wrong": [
+        "It makes the function available online",
+        "It deletes local variables",
+        "It speeds up the function"
+      ],
+      "explanation": "Without it, assignment creates a new local variable."
+    }
+  },
+  {
+    "category": "Датотеки и исклучоци",
+    "question": "Зошто се препорачува `with open(\"a.txt\") as f:`?",
+    "answer": "Датотеката се затвора сама, дури и при грешка",
+    "wrong": [
+      "Датотеката се чита побрзо",
+      "Датотеката се заклучува со лозинка",
+      "Датотеката се создава ако не постои"
+    ],
+    "explanation": "`with` ја повикува постапката за затворање на крајот од блокот.",
+    "en": {
+      "question": "Why is `with open(\"a.txt\") as f:` recommended?",
+      "answer": "The file is closed automatically, even on an error",
+      "wrong": [
+        "The file is read faster",
+        "The file is locked with a password",
+        "The file is created if it does not exist"
+      ],
+      "explanation": "`with` runs the closing procedure at the end of the block."
+    }
+  },
+  {
+    "category": "Датотеки и исклучоци",
+    "question": "Кој режим на `open` додава текст на крајот без да ја избрише содржината?",
+    "answer": "\"a\"",
+    "wrong": [
+      "\"w\"",
+      "\"r\"",
+      "\"x\""
+    ],
+    "explanation": "\"w\" ја брише постојната содржина, а \"x\" создава само нова датотека.",
+    "en": {
+      "question": "Which `open` mode appends text without erasing the contents?",
+      "answer": "\"a\"",
+      "wrong": [
+        "\"w\"",
+        "\"r\"",
+        "\"x\""
+      ],
+      "explanation": "\"w\" erases the existing contents and \"x\" only creates a new file."
+    }
+  },
+  {
+    "category": "Датотеки и исклучоци",
+    "question": "Кој исклучок го дава `int(\"абв\")`?",
+    "answer": "ValueError",
+    "wrong": [
+      "TypeError",
+      "NameError",
+      "KeyError"
+    ],
+    "explanation": "Типот е во ред (текст), но вредноста не може да се претвори во број.",
+    "en": {
+      "question": "Which exception does `int(\"abc\")` raise?",
+      "answer": "ValueError",
+      "wrong": [
+        "TypeError",
+        "NameError",
+        "KeyError"
+      ],
+      "explanation": "The type is fine (a string), but the value cannot be converted to a number."
+    }
+  },
+  {
+    "category": "Датотеки и исклучоци",
+    "question": "Што ќе се испечати?\n```\ntry:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"X\")\nelse:\n    print(\"Y\")\n```",
+    "answer": "X",
+    "wrong": [
+      "Y",
+      "X Y",
+      "0"
+    ],
+    "explanation": "Блокот `else` се извршува само ако нема исклучок.",
+    "en": {
+      "question": "What is printed?\n```\ntry:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"X\")\nelse:\n    print(\"Y\")\n```",
+      "answer": "X",
+      "wrong": [
+        "Y",
+        "X Y",
+        "0"
+      ],
+      "explanation": "The `else` block runs only if there was no exception."
+    }
+  },
+  {
+    "category": "Датотеки и исклучоци",
+    "question": "Со која наредба сам предизвикуваш исклучок?",
+    "answer": "`raise`",
+    "wrong": [
+      "`throw`",
+      "`error`",
+      "`except`"
+    ],
+    "explanation": "На пример `raise ValueError(\"Негативна возраст\")`.",
+    "en": {
+      "question": "Which statement do you use to trigger an exception yourself?",
+      "answer": "`raise`",
+      "wrong": [
+        "`throw`",
+        "`error`",
+        "`except`"
+      ],
+      "explanation": "For example `raise ValueError(\"Negative age\")`."
+    }
+  },
+  {
+    "category": "Датотеки и исклучоци",
+    "question": "Кој модул се користи за читање JSON?",
+    "answer": "json",
+    "wrong": [
+      "csv",
+      "re",
+      "os"
+    ],
+    "explanation": "`json.loads` чита од текст, а `json.load` од датотека.",
+    "en": {
+      "question": "Which module is used to read JSON?",
+      "answer": "json",
+      "wrong": [
+        "csv",
+        "re",
+        "os"
+      ],
+      "explanation": "`json.loads` reads from a string and `json.load` from a file."
+    }
+  },
+  {
+    "category": "Класи",
+    "question": "Што е `self` во методите на класа?",
+    "answer": "Објектот врз кој е повикан методот",
+    "wrong": [
+      "Името на класата",
+      "Надкласата",
+      "Резервиран збор за константа"
+    ],
+    "explanation": "При `a.metod()` Python сам го предава `a` како прв аргумент.",
+    "en": {
+      "question": "What is `self` in class methods?",
+      "answer": "The object the method was called on",
+      "wrong": [
+        "The name of the class",
+        "The superclass",
+        "A reserved word for a constant"
+      ],
+      "explanation": "On `a.method()` Python passes `a` as the first argument itself."
+    }
+  },
+  {
+    "category": "Класи",
+    "question": "Кој метод се извршува при создавање на објект?",
+    "answer": "`__init__`",
+    "wrong": [
+      "`__start__`",
+      "`create`",
+      "`__str__`"
+    ],
+    "explanation": "Во него обично се поставуваат почетните полиња.",
+    "en": {
+      "question": "Which method runs when an object is created?",
+      "answer": "`__init__`",
+      "wrong": [
+        "`__start__`",
+        "`create`",
+        "`__str__`"
+      ],
+      "explanation": "It usually sets the initial fields."
+    }
+  },
+  {
+    "category": "Класи",
+    "question": "Што ќе се испечати?\n```\nclass A:\n    def __str__(self):\n        return \"јас сум A\"\nprint(A())\n```",
+    "answer": "јас сум A",
+    "wrong": [
+      "A",
+      "<A object>",
+      "None"
+    ],
+    "explanation": "`print` го користи методот `__str__` ако е дефиниран.",
+    "en": {
+      "question": "What is printed?\n```\nclass A:\n    def __str__(self):\n        return \"I am A\"\nprint(A())\n```",
+      "answer": "I am A",
+      "wrong": [
+        "A",
+        "<A object>",
+        "None"
+      ],
+      "explanation": "`print` uses the `__str__` method if it is defined."
+    }
+  },
+  {
+    "category": "Класи",
+    "question": "Како класата `B` наследува од `A`?",
+    "answer": "`class B(A):`",
+    "wrong": [
+      "`class B extends A:`",
+      "`class B : A`",
+      "`class A -> B:`"
+    ],
+    "explanation": "Надкласата се пишува во загради.",
+    "en": {
+      "question": "How does class `B` inherit from `A`?",
+      "answer": "`class B(A):`",
+      "wrong": [
+        "`class B extends A:`",
+        "`class B : A`",
+        "`class A -> B:`"
+      ],
+      "explanation": "The superclass is written in parentheses."
+    }
+  },
+  {
+    "category": "Класи",
+    "question": "За што служи `super().__init__()`?",
+    "answer": "За повикување на конструкторот на надкласата",
+    "wrong": [
+      "За создавање втор објект",
+      "За бришење на објектот",
+      "За промена на името на класата"
+    ],
+    "explanation": "Така полињата на надкласата се поставуваат пред сопствените.",
+    "en": {
+      "question": "What is `super().__init__()` for?",
+      "answer": "Calling the superclass constructor",
+      "wrong": [
+        "Creating a second object",
+        "Deleting the object",
+        "Renaming the class"
+      ],
+      "explanation": "This sets the superclass fields before the class's own."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nprint(1 < 2 < 3, 3 > 2 > 2)\n```",
+    "answer": "True False",
+    "wrong": [
+      "True True",
+      "False False",
+      "False True"
+    ],
+    "explanation": "Python дозволува синџир од споредби: 3 > 2 важи, но 2 > 2 не важи.",
+    "en": {
+      "question": "What is printed?\n```\nprint(1 < 2 < 3, 3 > 2 > 2)\n```",
+      "answer": "True False",
+      "wrong": [
+        "True True",
+        "False False",
+        "False True"
+      ],
+      "explanation": "Python allows chained comparisons: 3 > 2 holds, but 2 > 2 does not."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nx = \"5\"\ny = x * 2\nprint(int(y) + 1)\n```",
+    "answer": "56",
+    "wrong": [
+      "11",
+      "26",
+      "Грешка"
+    ],
+    "explanation": "\"5\" * 2 дава \"55\", а 55 + 1 = 56.",
+    "en": {
+      "question": "What is printed?\n```\nx = \"5\"\ny = x * 2\nprint(int(y) + 1)\n```",
+      "answer": "56",
+      "wrong": [
+        "11",
+        "26",
+        "An error"
+      ],
+      "explanation": "\"5\" * 2 gives \"55\", and 55 + 1 = 56."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nprint([] or \"празно\")\n```",
+    "answer": "празно",
+    "wrong": [
+      "[]",
+      "True",
+      "False"
+    ],
+    "explanation": "`or` ја враќа првата вредност што се смета за точна; празна листа е неточна.",
+    "en": {
+      "question": "What is printed?\n```\nprint([] or \"empty\")\n```",
+      "answer": "empty",
+      "wrong": [
+        "[]",
+        "True",
+        "False"
+      ],
+      "explanation": "`or` returns the first value that counts as true; an empty list is false."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа `any([0, \"\", None, 3])`?",
+    "answer": "True",
+    "wrong": [
+      "False",
+      "3",
+      "None"
+    ],
+    "explanation": "Доволно е еден елемент да се смета за точен, а тоа е 3.",
+    "en": {
+      "question": "What does `any([0, \"\", None, 3])` return?",
+      "answer": "True",
+      "wrong": [
+        "False",
+        "3",
+        "None"
+      ],
+      "explanation": "One truthy element is enough, and here it is 3."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\na, *b = [1, 2, 3, 4]\nprint(b)\n```",
+    "answer": "[2, 3, 4]",
+    "wrong": [
+      "[1, 2, 3, 4]",
+      "2",
+      "(2, 3, 4)"
+    ],
+    "explanation": "Ѕвездичката ги собира преостанатите елементи во листа.",
+    "en": {
+      "question": "What is printed?\n```\na, *b = [1, 2, 3, 4]\nprint(b)\n```",
+      "answer": "[2, 3, 4]",
+      "wrong": [
+        "[1, 2, 3, 4]",
+        "2",
+        "(2, 3, 4)"
+      ],
+      "explanation": "The star collects the remaining elements into a list."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа `-7 // 2`?",
+    "answer": "−4",
+    "wrong": [
+      "−3",
+      "−3.5",
+      "3"
+    ],
+    "explanation": "`//` заокружува надолу, кон помалиот број, а не кон нулата.",
+    "en": {
+      "question": "What does `-7 // 2` return?",
+      "answer": "−4",
+      "wrong": [
+        "−3",
+        "−3.5",
+        "3"
+      ],
+      "explanation": "`//` rounds down, towards the smaller number, not towards zero."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nprint(\"да\" if 0 else \"не\")\n```",
+    "answer": "не",
+    "wrong": [
+      "да",
+      "0",
+      "True"
+    ],
+    "explanation": "Нулата се смета за неточна вредност.",
+    "en": {
+      "question": "What is printed?\n```\nprint(\"yes\" if 0 else \"no\")\n```",
+      "answer": "no",
+      "wrong": [
+        "yes",
+        "0",
+        "True"
+      ],
+      "explanation": "Zero counts as a false value."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа `sum(1 for c in \"Makedonija\" if c in \"aeiou\")`?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "10",
+      "3"
+    ],
+    "explanation": "Самогласки се a, e, o, i, a: пет на број.",
+    "en": {
+      "question": "What does `sum(1 for c in \"Makedonija\" if c in \"aeiou\")` return?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "10",
+        "3"
+      ],
+      "explanation": "The vowels are a, e, o, i, a: five of them."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nfor i in range(3):\n    pass\nprint(i)\n```",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "0",
+      "Грешка"
+    ],
+    "explanation": "Променливата од циклусот останува со последната вредност.",
+    "en": {
+      "question": "What is printed?\n```\nfor i in range(3):\n    pass\nprint(i)\n```",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "0",
+        "An error"
+      ],
+      "explanation": "The loop variable keeps its last value."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "За што служи виртуелна околина (`venv`)?",
+    "answer": "Пакетите на проектот да бидат одвоени од другите проекти",
+    "wrong": [
+      "Кодот да се извршува во облак",
+      "Да се симулира друг оперативен систем",
+      "Програмата да работи без Python"
+    ],
+    "explanation": "Така два проекта можат да користат различни верзии на иста библиотека.",
+    "en": {
+      "question": "What is a virtual environment (`venv`) for?",
+      "answer": "Keeping a project's packages separate from other projects",
+      "wrong": [
+        "Running code in the cloud",
+        "Simulating another operating system",
+        "Running a program without Python"
+      ],
+      "explanation": "Two projects can then use different versions of the same library."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "Која библиотека е најпозната за работа со табеларни податоци?",
+    "answer": "pandas",
+    "wrong": [
+      "Flask",
+      "pygame",
+      "pytest"
+    ],
+    "explanation": "Нејзината главна структура е DataFrame.",
+    "en": {
+      "question": "Which library is best known for working with tabular data?",
+      "answer": "pandas",
+      "wrong": [
+        "Flask",
+        "pygame",
+        "pytest"
+      ],
+      "explanation": "Its main structure is the DataFrame."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "Што значи условот `if __name__ == \"__main__\":`?",
+    "answer": "Кодот се извршува само кога датотеката е директно стартувана",
+    "wrong": [
+      "Кодот се извршува само при првото отворање",
+      "Датотеката мора да се вика main.py",
+      "Програмата бара администраторски права"
+    ],
+    "explanation": "При увоз од друга датотека тој дел се прескокнува.",
+    "en": {
+      "question": "What does `if __name__ == \"__main__\":` mean?",
+      "answer": "The code runs only when the file is started directly",
+      "wrong": [
+        "The code runs only the first time",
+        "The file must be called main.py",
+        "The program needs administrator rights"
+      ],
+      "explanation": "When imported from another file that part is skipped."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "Со која алатка се пишуваат автоматски тестови како функции `test_...` со обичен `assert`?",
+    "answer": "pytest",
+    "wrong": [
+      "pandas",
+      "pip",
+      "black"
+    ],
+    "explanation": "Кога `assert` не важи, pytest ги покажува вредностите што се разликуваат.",
+    "en": {
+      "question": "Which tool lets you write automated tests as `test_...` functions with a plain `assert`?",
+      "answer": "pytest",
+      "wrong": [
+        "pandas",
+        "pip",
+        "black"
+      ],
+      "explanation": "When an `assert` fails, pytest shows the values that differ."
+    }
+  }
+]

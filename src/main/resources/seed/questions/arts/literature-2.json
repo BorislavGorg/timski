@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Антика и среден век",
+    "question": "Кој римски поет ја напишал „Енеида“?",
+    "answer": "Вергилиј",
+    "wrong": [
+      "Овидиј",
+      "Хорациј",
+      "Сенека"
+    ],
+    "explanation": "Епот раскажува за тројанецот Енеј, легендарен предок на Римјаните.",
+    "en": {
+      "question": "Which Roman poet wrote the \"Aeneid\"?",
+      "answer": "Virgil",
+      "wrong": [
+        "Ovid",
+        "Horace",
+        "Seneca"
+      ],
+      "explanation": "The epic tells of the Trojan Aeneas, the legendary ancestor of the Romans."
+    }
+  },
+  {
+    "category": "Антика и среден век",
+    "question": "Кој римски поет ги напишал „Метаморфози“?",
+    "answer": "Овидиј",
+    "wrong": [
+      "Вергилиј",
+      "Хорациј",
+      "Лукрециј"
+    ],
+    "explanation": "Делото препејува околу 250 митови за преобразби.",
+    "en": {
+      "question": "Which Roman poet wrote the \"Metamorphoses\"?",
+      "answer": "Ovid",
+      "wrong": [
+        "Virgil",
+        "Horace",
+        "Lucretius"
+      ],
+      "explanation": "The work retells about 250 myths of transformation."
+    }
+  },
+  {
+    "category": "Антика и среден век",
+    "question": "Кој старогрчки трагичар ја напишал трагедијата „Цар Едип“?",
+    "answer": "Софокле",
+    "wrong": [
+      "Есхил",
+      "Еврипид",
+      "Аристофан"
+    ],
+    "explanation": "Едип, без да знае, го убива својот татко и се жени со својата мајка.",
+    "en": {
+      "question": "Which ancient Greek tragedian wrote the tragedy \"Oedipus Rex\"?",
+      "answer": "Sophocles",
+      "wrong": [
+        "Aeschylus",
+        "Euripides",
+        "Aristophanes"
+      ],
+      "explanation": "Without knowing it, Oedipus kills his father and marries his mother."
+    }
+  },
+  {
+    "category": "Антика и среден век",
+    "question": "Кој старогрчки комедиограф ги напишал „Облаците“ и „Жабите“?",
+    "answer": "Аристофан",
+    "wrong": [
+      "Менандар",
+      "Софокле",
+      "Еврипид"
+    ],
+    "explanation": "Во „Облаците“ го исмева филозофот Сократ.",
+    "en": {
+      "question": "Which ancient Greek comic playwright wrote \"The Clouds\" and \"The Frogs\"?",
+      "answer": "Aristophanes",
+      "wrong": [
+        "Menander",
+        "Sophocles",
+        "Euripides"
+      ],
+      "explanation": "In \"The Clouds\" he makes fun of the philosopher Socrates."
+    }
+  },
+  {
+    "category": "Антика и среден век",
+    "question": "Кој италијански писател ја напишал збирката раскази „Декамерон“?",
+    "answer": "Џовани Бокачо",
+    "wrong": [
+      "Данте Алигиери",
+      "Франческо Петрарка",
+      "Николо Макијавели"
+    ],
+    "explanation": "Десет млади луѓе, бегајќи од чумата, раскажуваат по десет приказни.",
+    "en": {
+      "question": "Which Italian writer wrote the story collection \"The Decameron\"?",
+      "answer": "Giovanni Boccaccio",
+      "wrong": [
+        "Dante Alighieri",
+        "Francesco Petrarca",
+        "Niccolò Machiavelli"
+      ],
+      "explanation": "Ten young people fleeing the plague tell ten stories each."
+    }
+  },
+  {
+    "category": "Антика и среден век",
+    "question": "Кој англиски поет ги напишал „Кентербериски раскази“?",
+    "answer": "Џефри Чосер",
+    "wrong": [
+      "Џон Милтон",
+      "Едмунд Спенсер",
+      "Вилијам Блејк"
+    ],
+    "explanation": "Аџии на пат кон Кентербери си раскажуваат приказни.",
+    "en": {
+      "question": "Which English poet wrote \"The Canterbury Tales\"?",
+      "answer": "Geoffrey Chaucer",
+      "wrong": [
+        "John Milton",
+        "Edmund Spenser",
+        "William Blake"
+      ],
+      "explanation": "Pilgrims on their way to Canterbury tell each other stories."
+    }
+  },
+  {
+    "category": "Антика и среден век",
+    "question": "Кој италијански поет ги посветил своите сонети на Лаура?",
+    "answer": "Франческо Петрарка",
+    "wrong": [
+      "Данте Алигиери",
+      "Џовани Бокачо",
+      "Торквато Тасо"
+    ],
+    "explanation": "Петрарка се смета за еден од првите ренесансни хуманисти.",
+    "en": {
+      "question": "Which Italian poet dedicated his sonnets to Laura?",
+      "answer": "Francesco Petrarca",
+      "wrong": [
+        "Dante Alighieri",
+        "Giovanni Boccaccio",
+        "Torquato Tasso"
+      ],
+      "explanation": "Petrarca is considered one of the first Renaissance humanists."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Кој англиски поет го напишал епот „Изгубениот рај“?",
+    "answer": "Џон Милтон",
+    "wrong": [
+      "Џефри Чосер",
+      "Џон Дон",
+      "Вилијам Вордсворт"
+    ],
+    "explanation": "Милтон го диктирал епот, бидејќи бил слеп.",
+    "en": {
+      "question": "Which English poet wrote the epic \"Paradise Lost\"?",
+      "answer": "John Milton",
+      "wrong": [
+        "Geoffrey Chaucer",
+        "John Donne",
+        "William Wordsworth"
+      ],
+      "explanation": "Milton dictated the epic because he was blind."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Кој англиски поет-романтичар загинал во борбата за грчката независност во 1824 година?",
+    "answer": "Џорџ Гордон Бајрон",
+    "wrong": [
+      "Перси Шели",
+      "Џон Китс",
+      "Вилијам Вордсворт"
+    ],
+    "explanation": "Бајрон умрел од треска во Месолонги.",
+    "en": {
+      "question": "Which English Romantic poet died while supporting the struggle for Greek independence in 1824?",
+      "answer": "George Gordon Byron",
+      "wrong": [
+        "Percy Shelley",
+        "John Keats",
+        "William Wordsworth"
+      ],
+      "explanation": "Byron died of a fever in Missolonghi."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Кој англиски поет-романтичар ја напишал „Ода на славејот“?",
+    "answer": "Џон Китс",
+    "wrong": [
+      "Џорџ Гордон Бајрон",
+      "Перси Шели",
+      "Семјуел Тејлор Колриџ"
+    ],
+    "explanation": "Китс починал од туберкулоза на само 25 години.",
+    "en": {
+      "question": "Which English Romantic poet wrote \"Ode to a Nightingale\"?",
+      "answer": "John Keats",
+      "wrong": [
+        "George Gordon Byron",
+        "Percy Shelley",
+        "Samuel Taylor Coleridge"
+      ],
+      "explanation": "Keats died of tuberculosis at the age of only 25."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Која од сестрите Бронте го напишала романот „Оркански височини“?",
+    "answer": "Емили Бронте",
+    "wrong": [
+      "Шарлота Бронте",
+      "Ен Бронте",
+      "Џејн Остин"
+    ],
+    "explanation": "Тоа е единствениот роман што го напишала.",
+    "en": {
+      "question": "Which of the Brontë sisters wrote the novel \"Wuthering Heights\"?",
+      "answer": "Emily Brontë",
+      "wrong": [
+        "Charlotte Brontë",
+        "Anne Brontë",
+        "Jane Austen"
+      ],
+      "explanation": "It is the only novel she wrote."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Која англиска писателка го напишала романот „Госпоѓа Даловеј“?",
+    "answer": "Вирџинија Вулф",
+    "wrong": [
+      "Џорџ Елиот",
+      "Џејн Остин",
+      "Мери Шели"
+    ],
+    "explanation": "Целото дејство на романот се случува во еден ден во Лондон.",
+    "en": {
+      "question": "Which English writer wrote the novel \"Mrs Dalloway\"?",
+      "answer": "Virginia Woolf",
+      "wrong": [
+        "George Eliot",
+        "Jane Austen",
+        "Mary Shelley"
+      ],
+      "explanation": "All the action of the novel takes place on a single day in London."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Кој ирски писател го напишал „Одисеј“, роман чие дејство се случува во еден ден во Даблин?",
+    "answer": "Џејмс Џојс",
+    "wrong": [
+      "Самјуел Бекет",
+      "Оскар Вајлд",
+      "Вилијам Батлер Јејтс"
+    ],
+    "explanation": "Денот, 16 јуни, во Даблин се слави како „Блумсдеј“.",
+    "en": {
+      "question": "Which Irish writer wrote \"Ulysses\", a novel set on a single day in Dublin?",
+      "answer": "James Joyce",
+      "wrong": [
+        "Samuel Beckett",
+        "Oscar Wilde",
+        "William Butler Yeats"
+      ],
+      "explanation": "The day, 16 June, is celebrated in Dublin as \"Bloomsday\"."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Која драма на Самјуел Бекет прикажува двајца што чекаат некој што никогаш не доаѓа?",
+    "answer": "„Чекајќи го Годо“",
+    "wrong": [
+      "„Ќелавата пејачка“",
+      "„Носорог“",
+      "„Затворени врати“"
+    ],
+    "explanation": "Драмата е важно дело на театарот на апсурдот.",
+    "en": {
+      "question": "Which play by Samuel Beckett shows two men waiting for someone who never comes?",
+      "answer": "\"Waiting for Godot\"",
+      "wrong": [
+        "\"The Bald Soprano\"",
+        "\"Rhinoceros\"",
+        "\"No Exit\""
+      ],
+      "explanation": "The play is an important work of the theatre of the absurd."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Кој Шекспиров лик е маврски генерал што ја убива својата сопруга Дездемона?",
+    "answer": "Отело",
+    "wrong": [
+      "Макбет",
+      "Хамлет",
+      "Кралот Лир"
+    ],
+    "explanation": "Отело е измамен од својот заставник Јаго.",
+    "en": {
+      "question": "Which Shakespearean character is a Moorish general who kills his wife Desdemona?",
+      "answer": "Othello",
+      "wrong": [
+        "Macbeth",
+        "Hamlet",
+        "King Lear"
+      ],
+      "explanation": "Othello is deceived by his ensign Iago."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Која Шекспирова трагедија раскажува за шкотски благородник што, по пророштвото на три вештерки, го убива кралот?",
+    "answer": "„Макбет“",
+    "wrong": [
+      "„Хамлет“",
+      "„Кралот Лир“",
+      "„Отело“"
+    ],
+    "explanation": "Меѓу актерите постои суеверие дека насловот на драмата не треба да се изговара во театар.",
+    "en": {
+      "question": "Which Shakespearean tragedy tells of a Scottish nobleman who kills the king after a prophecy by three witches?",
+      "answer": "\"Macbeth\"",
+      "wrong": [
+        "\"Hamlet\"",
+        "\"King Lear\"",
+        "\"Othello\""
+      ],
+      "explanation": "There is a superstition among actors that the title of the play should not be spoken in a theatre."
+    }
+  },
+  {
+    "category": "Англиска и ирска книжевност",
+    "question": "Кој роман на Олдус Хаксли прикажува иднина во која луѓето се контролирани со задоволства?",
+    "answer": "„Прекрасен нов свет“",
+    "wrong": [
+      "„1984“",
+      "„Фаренхајт 451“",
+      "„Портокал со навивање“"
+    ],
+    "explanation": "Романот е објавен во 1932 година.",
+    "en": {
+      "question": "Which novel by Aldous Huxley shows a future in which people are controlled by pleasure?",
+      "answer": "\"Brave New World\"",
+      "wrong": [
+        "\"1984\"",
+        "\"Fahrenheit 451\"",
+        "\"A Clockwork Orange\""
+      ],
+      "explanation": "The novel was published in 1932."
+    }
+  },
+  {
+    "category": "Руска книжевност",
+    "question": "Кој руски писател го напишал романот „Мајсторот и Маргарита“?",
+    "answer": "Михаил Булгаков",
+    "wrong": [
+      "Борис Пастернак",
+      "Александар Солженицин",
+      "Владимир Набоков"
+    ],
+    "explanation": "Во романот ѓаволот Воланд доаѓа во Москва.",
+    "en": {
+      "question": "Which Russian writer wrote the novel \"The Master and Margarita\"?",
+      "answer": "Mikhail Bulgakov",
+      "wrong": [
+        "Boris Pasternak",
+        "Aleksandr Solzhenitsyn",
+        "Vladimir Nabokov"
+      ],
+      "explanation": "In the novel the devil Woland comes to Moscow."
+    }
+  },
+  {
+    "category": "Руска книжевност",
+    "question": "Кој руски писател и лекар е познат по драмите „Галебот“ и „Вишновата градина“?",
+    "answer": "Антон Чехов",
+    "wrong": [
+      "Николај Гогољ",
+      "Максим Горки",
+      "Иван Тургењев"
+    ],
+    "explanation": "Чехов е мајстор и на кусиот расказ.",
+    "en": {
+      "question": "Which Russian writer and doctor is known for the plays \"The Seagull\" and \"The Cherry Orchard\"?",
+      "answer": "Anton Chekhov",
+      "wrong": [
+        "Nikolai Gogol",
+        "Maxim Gorky",
+        "Ivan Turgenev"
+      ],
+      "explanation": "Chekhov is also a master of the short story."
+    }
+  },
+  {
+    "category": "Руска книжевност",
+    "question": "Кој руски писател ги напишал „Мртви души“ и комедијата „Ревизор“?",
+    "answer": "Николај Гогољ",
+    "wrong": [
+      "Антон Чехов",
+      "Иван Гончаров",
+      "Александар Пушкин"
+    ],
+    "explanation": "Гогољ бил роден во денешна Украина.",
+    "en": {
+      "question": "Which Russian writer wrote \"Dead Souls\" and the comedy \"The Government Inspector\"?",
+      "answer": "Nikolai Gogol",
+      "wrong": [
+        "Anton Chekhov",
+        "Ivan Goncharov",
+        "Alexander Pushkin"
+      ],
+      "explanation": "Gogol was born in today's Ukraine."
+    }
+  },
+  {
+    "category": "Руска книжевност",
+    "question": "Кој роман на Лав Толстој почнува со реченицата „Сите среќни семејства се слични едно на друго“?",
+    "answer": "„Ана Каренина“",
+    "wrong": [
+      "„Војна и мир“",
+      "„Воскресение“",
+      "„Смртта на Иван Илич“"
+    ],
+    "explanation": "Романот е објавен во 1877 година.",
+    "en": {
+      "question": "Which novel by Leo Tolstoy begins with the sentence \"All happy families are alike\"?",
+      "answer": "\"Anna Karenina\"",
+      "wrong": [
+        "\"War and Peace\"",
+        "\"Resurrection\"",
+        "\"The Death of Ivan Ilyich\""
+      ],
+      "explanation": "The novel was published in 1877."
+    }
+  },
+  {
+    "category": "Руска книжевност",
+    "question": "Кој руски писател бил принуден да ја одбие Нобеловата награда, доделена во 1958 година, а е автор на „Доктор Живаго“?",
+    "answer": "Борис Пастернак",
+    "wrong": [
+      "Александар Солженицин",
+      "Иван Бунин",
+      "Михаил Шолохов"
+    ],
+    "explanation": "Романот првпат бил објавен во Италија.",
+    "en": {
+      "question": "Which Russian writer, the author of \"Doctor Zhivago\", was forced to decline the Nobel Prize awarded in 1958?",
+      "answer": "Boris Pasternak",
+      "wrong": [
+        "Aleksandr Solzhenitsyn",
+        "Ivan Bunin",
+        "Mikhail Sholokhov"
+      ],
+      "explanation": "The novel was first published in Italy."
+    }
+  },
+  {
+    "category": "Француска и германска книжевност",
+    "question": "Кој француски писател го напишал романот „Мадам Бовари“?",
+    "answer": "Гистав Флобер",
+    "wrong": [
+      "Оноре де Балзак",
+      "Стендал",
+      "Емил Зола"
+    ],
+    "explanation": "Флобер бил суден за неморал поради романот, но бил ослободен.",
+    "en": {
+      "question": "Which French writer wrote the novel \"Madame Bovary\"?",
+      "answer": "Gustave Flaubert",
+      "wrong": [
+        "Honoré de Balzac",
+        "Stendhal",
+        "Émile Zola"
+      ],
+      "explanation": "Flaubert was tried for immorality because of the novel but was acquitted."
+    }
+  },
+  {
+    "category": "Француска и германска книжевност",
+    "question": "Кој француски писател и филозоф ги напишал „Странецот“ и „Чумата“?",
+    "answer": "Албер Ками",
+    "wrong": [
+      "Жан-Пол Сартр",
+      "Симон де Бовоар",
+      "Андре Жид"
+    ],
+    "explanation": "Ками ја добил Нобеловата награда во 1957 година.",
+    "en": {
+      "question": "Which French writer and philosopher wrote \"The Stranger\" and \"The Plague\"?",
+      "answer": "Albert Camus",
+      "wrong": [
+        "Jean-Paul Sartre",
+        "Simone de Beauvoir",
+        "André Gide"
+      ],
+      "explanation": "Camus received the Nobel Prize in 1957."
+    }
+  },
+  {
+    "category": "Француска и германска книжевност",
+    "question": "Кој француски поет во 1857 година ја објавил збирката „Цвеќињата на злото“?",
+    "answer": "Шарл Бодлер",
+    "wrong": [
+      "Артур Рембо",
+      "Пол Верлен",
+      "Стефан Маларме"
+    ],
+    "explanation": "Шест песни од збирката биле забранети поради неморал.",
+    "en": {
+      "question": "Which French poet published the collection \"The Flowers of Evil\" in 1857?",
+      "answer": "Charles Baudelaire",
+      "wrong": [
+        "Arthur Rimbaud",
+        "Paul Verlaine",
+        "Stéphane Mallarmé"
+      ],
+      "explanation": "Six poems from the collection were banned for immorality."
+    }
+  },
+  {
+    "category": "Француска и германска книжевност",
+    "question": "Кој германски писател ги напишал „Волшебната планина“ и „Буденброкови“?",
+    "answer": "Томас Ман",
+    "wrong": [
+      "Херман Хесе",
+      "Гинтер Грас",
+      "Бертолт Брехт"
+    ],
+    "explanation": "Ман ја добил Нобеловата награда во 1929 година.",
+    "en": {
+      "question": "Which German writer wrote \"The Magic Mountain\" and \"Buddenbrooks\"?",
+      "answer": "Thomas Mann",
+      "wrong": [
+        "Hermann Hesse",
+        "Günter Grass",
+        "Bertolt Brecht"
+      ],
+      "explanation": "Mann received the Nobel Prize in 1929."
+    }
+  },
+  {
+    "category": "Француска и германска книжевност",
+    "question": "Кој германско-швајцарски писател ги напишал „Степскиот волк“ и „Сидарта“?",
+    "answer": "Херман Хесе",
+    "wrong": [
+      "Томас Ман",
+      "Франц Кафка",
+      "Фридрих Дирнмат"
+    ],
+    "explanation": "Хесе ја добил Нобеловата награда во 1946 година.",
+    "en": {
+      "question": "Which German-Swiss writer wrote \"Steppenwolf\" and \"Siddhartha\"?",
+      "answer": "Hermann Hesse",
+      "wrong": [
+        "Thomas Mann",
+        "Franz Kafka",
+        "Friedrich Dürrenmatt"
+      ],
+      "explanation": "Hesse received the Nobel Prize in 1946."
+    }
+  },
+  {
+    "category": "Француска и германска книжевност",
+    "question": "Кој роман на Ерих Марија Ремарк ја прикажува Првата светска војна низ очите на млад германски војник?",
+    "answer": "„На Западниот фронт ништо ново“",
+    "wrong": [
+      "„Три другари“",
+      "„Лимениот тапан“",
+      "„Триумфалната капија“"
+    ],
+    "explanation": "Нацистите ја забранија и ја гореа книгата.",
+    "en": {
+      "question": "Which novel by Erich Maria Remarque shows the First World War through the eyes of a young German soldier?",
+      "answer": "\"All Quiet on the Western Front\"",
+      "wrong": [
+        "\"Three Comrades\"",
+        "\"The Tin Drum\"",
+        "\"Arch of Triumph\""
+      ],
+      "explanation": "The Nazis banned and burned the book."
+    }
+  },
+  {
+    "category": "Американска книжевност",
+    "question": "Кој американски писател го напишал романот „Големиот Гетсби“?",
+    "answer": "Ф. Скот Фицџералд",
+    "wrong": [
+      "Ернест Хемингвеј",
+      "Џон Стајнбек",
+      "Вилијам Фокнер"
+    ],
+    "explanation": "Романот го прикажува раскошот на Њујорк во 1920-тите.",
+    "en": {
+      "question": "Which American writer wrote the novel \"The Great Gatsby\"?",
+      "answer": "F. Scott Fitzgerald",
+      "wrong": [
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "William Faulkner"
+      ],
+      "explanation": "The novel shows the luxury of New York in the 1920s."
+    }
+  },
+  {
+    "category": "Американска книжевност",
+    "question": "Кој американски писател го напишал романот „Гроздовите на гневот“?",
+    "answer": "Џон Стајнбек",
+    "wrong": [
+      "Ф. Скот Фицџералд",
+      "Вилијам Фокнер",
+      "Ернест Хемингвеј"
+    ],
+    "explanation": "Романот раскажува за сиромашно семејство за време на Големата депресија.",
+    "en": {
+      "question": "Which American writer wrote the novel \"The Grapes of Wrath\"?",
+      "answer": "John Steinbeck",
+      "wrong": [
+        "F. Scott Fitzgerald",
+        "William Faulkner",
+        "Ernest Hemingway"
+      ],
+      "explanation": "The novel tells of a poor family during the Great Depression."
+    }
+  },
+  {
+    "category": "Американска книжевност",
+    "question": "Која американска писателка го напишала романот „Да убиеш птица потсмевачка“?",
+    "answer": "Харпер Ли",
+    "wrong": [
+      "Тони Морисон",
+      "Маргарет Мичел",
+      "Силвија Плат"
+    ],
+    "explanation": "Романот ја доби Пулицеровата награда во 1961 година.",
+    "en": {
+      "question": "Which American writer wrote the novel \"To Kill a Mockingbird\"?",
+      "answer": "Harper Lee",
+      "wrong": [
+        "Toni Morrison",
+        "Margaret Mitchell",
+        "Sylvia Plath"
+      ],
+      "explanation": "The novel won the Pulitzer Prize in 1961."
+    }
+  },
+  {
+    "category": "Американска книжевност",
+    "question": "Кој роман на Ернест Хемингвеј се одвива за време на Шпанската граѓанска војна?",
+    "answer": "„За кого бие ѕвоното“",
+    "wrong": [
+      "„Збогум, оружје“",
+      "„И сонцето изгрева“",
+      "„Старецот и морето“"
+    ],
+    "explanation": "Хемингвеј бил воен известувач во Шпанија.",
+    "en": {
+      "question": "Which novel by Ernest Hemingway is set during the Spanish Civil War?",
+      "answer": "\"For Whom the Bell Tolls\"",
+      "wrong": [
+        "\"A Farewell to Arms\"",
+        "\"The Sun Also Rises\"",
+        "\"The Old Man and the Sea\""
+      ],
+      "explanation": "Hemingway was a war correspondent in Spain."
+    }
+  },
+  {
+    "category": "Американска книжевност",
+    "question": "Кој роман на Реј Бредбери прикажува општество во кое пожарникарите горат книги?",
+    "answer": "„Фаренхајт 451“",
+    "wrong": [
+      "„1984“",
+      "„Прекрасен нов свет“",
+      "„Марсовски хроники“"
+    ],
+    "explanation": "Насловот е температурата на која, според авторот, се пали хартијата.",
+    "en": {
+      "question": "Which novel by Ray Bradbury shows a society in which firemen burn books?",
+      "answer": "\"Fahrenheit 451\"",
+      "wrong": [
+        "\"1984\"",
+        "\"Brave New World\"",
+        "\"The Martian Chronicles\""
+      ],
+      "explanation": "The title is the temperature at which, according to the author, paper catches fire."
+    }
+  },
+  {
+    "category": "Американска книжевност",
+    "question": "Кој американски писател ги напишал расказите „Последниот лист“ и „Дарот на мудреците“, познати по изненадувачкиот крај?",
+    "answer": "О. Хенри",
+    "wrong": [
+      "Марк Твен",
+      "Едгар Алан По",
+      "Џек Лондон"
+    ],
+    "explanation": "О. Хенри е псевдоним на Вилијам Сидни Портер.",
+    "en": {
+      "question": "Which American writer wrote the stories \"The Last Leaf\" and \"The Gift of the Magi\", known for their surprise endings?",
+      "answer": "O. Henry",
+      "wrong": [
+        "Mark Twain",
+        "Edgar Allan Poe",
+        "Jack London"
+      ],
+      "explanation": "O. Henry is the pen name of William Sydney Porter."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој роман на Габриел Гарсија Маркес ја раскажува историјата на семејството Буендија во градот Макондо?",
+    "answer": "„Сто години самотија“",
+    "wrong": [
+      "„Љубов во време на колера“",
+      "„Хроника на најавената смрт“",
+      "„Есента на патријархот“"
+    ],
+    "explanation": "Романот е објавен во 1967 година.",
+    "en": {
+      "question": "Which novel by Gabriel García Márquez tells the story of the Buendía family in the town of Macondo?",
+      "answer": "\"One Hundred Years of Solitude\"",
+      "wrong": [
+        "\"Love in the Time of Cholera\"",
+        "\"Chronicle of a Death Foretold\"",
+        "\"The Autumn of the Patriarch\""
+      ],
+      "explanation": "The novel was published in 1967."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Од која земја потекнува Габриел Гарсија Маркес?",
+    "answer": "Колумбија",
+    "wrong": [
+      "Мексико",
+      "Аргентина",
+      "Перу"
+    ],
+    "explanation": "Тој ја добил Нобеловата награда во 1982 година.",
+    "en": {
+      "question": "Which country was Gabriel García Márquez from?",
+      "answer": "Colombia",
+      "wrong": [
+        "Mexico",
+        "Argentina",
+        "Peru"
+      ],
+      "explanation": "He received the Nobel Prize in 1982."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој бразилски писател го напишал романот „Алхемичарот“?",
+    "answer": "Пауло Коељо",
+    "wrong": [
+      "Жоржи Амаду",
+      "Хорхе Луис Борхес",
+      "Марио Варгас Љоса"
+    ],
+    "explanation": "Романот е меѓу најпреведуваните книги на светот.",
+    "en": {
+      "question": "Which Brazilian writer wrote the novel \"The Alchemist\"?",
+      "answer": "Paulo Coelho",
+      "wrong": [
+        "Jorge Amado",
+        "Jorge Luis Borges",
+        "Mario Vargas Llosa"
+      ],
+      "explanation": "The novel is among the most translated books in the world."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој аргентински писател е познат по збирките раскази „Фикции“ и „Алеф“?",
+    "answer": "Хорхе Луис Борхес",
+    "wrong": [
+      "Хулио Кортасар",
+      "Ернесто Сабато",
+      "Пабло Неруда"
+    ],
+    "explanation": "Борхес долго време бил директор на Националната библиотека.",
+    "en": {
+      "question": "Which Argentine writer is known for the story collections \"Fictions\" and \"The Aleph\"?",
+      "answer": "Jorge Luis Borges",
+      "wrong": [
+        "Julio Cortázar",
+        "Ernesto Sabato",
+        "Pablo Neruda"
+      ],
+      "explanation": "Borges was director of the National Library for a long time."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој чилеански поет ја добил Нобеловата награда за книжевност во 1971 година?",
+    "answer": "Пабло Неруда",
+    "wrong": [
+      "Октавио Паз",
+      "Сесар Ваљехо",
+      "Хорхе Луис Борхес"
+    ],
+    "explanation": "Неговото вистинско име било Рикардо Елиесер Нефтали Рејес Басоалто.",
+    "en": {
+      "question": "Which Chilean poet received the Nobel Prize in Literature in 1971?",
+      "answer": "Pablo Neruda",
+      "wrong": [
+        "Octavio Paz",
+        "César Vallejo",
+        "Jorge Luis Borges"
+      ],
+      "explanation": "His real name was Ricardo Eliécer Neftalí Reyes Basoalto."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој италијански писател и професор го напишал романот „Името на розата“?",
+    "answer": "Умберто Еко",
+    "wrong": [
+      "Итало Калвино",
+      "Алберто Моравија",
+      "Луиџи Пирандело"
+    ],
+    "explanation": "Дејството се одвива во средновековен манастир.",
+    "en": {
+      "question": "Which Italian writer and professor wrote the novel \"The Name of the Rose\"?",
+      "answer": "Umberto Eco",
+      "wrong": [
+        "Italo Calvino",
+        "Alberto Moravia",
+        "Luigi Pirandello"
+      ],
+      "explanation": "The story takes place in a medieval monastery."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој чешки писател го напишал романот „Неподносливата леснотија на постоењето“?",
+    "answer": "Милан Кундера",
+    "wrong": [
+      "Вацлав Хавел",
+      "Богумил Храбал",
+      "Јарослав Хашек"
+    ],
+    "explanation": "Кундера од 1975 година живеел во Франција.",
+    "en": {
+      "question": "Which Czech writer wrote the novel \"The Unbearable Lightness of Being\"?",
+      "answer": "Milan Kundera",
+      "wrong": [
+        "Václav Havel",
+        "Bohumil Hrabal",
+        "Jaroslav Hašek"
+      ],
+      "explanation": "Kundera lived in France from 1975."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој чешки писател ги создал авантурите на добриот војник Швејк?",
+    "answer": "Јарослав Хашек",
+    "wrong": [
+      "Милан Кундера",
+      "Франц Кафка",
+      "Карел Чапек"
+    ],
+    "explanation": "Швејк е симбол на малиот човек што ја исмева војничката бирократија.",
+    "en": {
+      "question": "Which Czech writer created the adventures of the good soldier Švejk?",
+      "answer": "Jaroslav Hašek",
+      "wrong": [
+        "Milan Kundera",
+        "Franz Kafka",
+        "Karel Čapek"
+      ],
+      "explanation": "Švejk is a symbol of the little man who mocks military bureaucracy."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој чешки писател го измислил зборот „робот“, во својата драма „R.U.R.“?",
+    "answer": "Карел Чапек",
+    "wrong": [
+      "Јарослав Хашек",
+      "Милан Кундера",
+      "Вацлав Хавел"
+    ],
+    "explanation": "Зборот, всушност, го смислил неговиот брат Јозеф, сликар.",
+    "en": {
+      "question": "Which Czech writer introduced the word \"robot\" in his play \"R.U.R.\"?",
+      "answer": "Karel Čapek",
+      "wrong": [
+        "Jaroslav Hašek",
+        "Milan Kundera",
+        "Václav Havel"
+      ],
+      "explanation": "The word was actually thought up by his brother Josef, a painter."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој индиски поет во 1913 година станал првиот неевропски добитник на Нобеловата награда за книжевност?",
+    "answer": "Рабиндранат Тагоре",
+    "wrong": [
+      "Салман Ружди",
+      "Нагиб Махфуз",
+      "Јасунари Кавабата"
+    ],
+    "explanation": "Тагоре ги напишал химните на Индија и на Бангладеш.",
+    "en": {
+      "question": "Which Indian poet became the first non-European winner of the Nobel Prize in Literature in 1913?",
+      "answer": "Rabindranath Tagore",
+      "wrong": [
+        "Salman Rushdie",
+        "Naguib Mahfouz",
+        "Yasunari Kawabata"
+      ],
+      "explanation": "Tagore wrote the national anthems of India and Bangladesh."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој јапонски писател ги напишал „Норвешка шума“ и „Кафка на брегот“?",
+    "answer": "Харуки Мураками",
+    "wrong": [
+      "Јасунари Кавабата",
+      "Јукио Мишима",
+      "Кензабуро Ое"
+    ],
+    "explanation": "Мураками е еден од најчитаните современи писатели.",
+    "en": {
+      "question": "Which Japanese writer wrote \"Norwegian Wood\" and \"Kafka on the Shore\"?",
+      "answer": "Haruki Murakami",
+      "wrong": [
+        "Yasunari Kawabata",
+        "Yukio Mishima",
+        "Kenzaburō Ōe"
+      ],
+      "explanation": "Murakami is one of the most widely read contemporary writers."
+    }
+  },
+  {
+    "category": "Латинска Америка и светот",
+    "question": "Кој шпански поет и драматург бил убиен на почетокот на Шпанската граѓанска војна во 1936 година?",
+    "answer": "Федерико Гарсија Лорка",
+    "wrong": [
+      "Антонио Мачадо",
+      "Мигел де Унамуно",
+      "Рафаел Алберти"
+    ],
+    "explanation": "Негови познати драми се „Крвава свадба“ и „Домот на Бернарда Алба“.",
+    "en": {
+      "question": "Which Spanish poet and playwright was killed at the beginning of the Spanish Civil War in 1936?",
+      "answer": "Federico García Lorca",
+      "wrong": [
+        "Antonio Machado",
+        "Miguel de Unamuno",
+        "Rafael Alberti"
+      ],
+      "explanation": "His well-known plays are \"Blood Wedding\" and \"The House of Bernarda Alba\"."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Кој литературен правец од XIX век настојувал верно да го прикаже секојдневниот живот?",
+    "answer": "Реализам",
+    "wrong": [
+      "Романтизам",
+      "Класицизам",
+      "Надреализам"
+    ],
+    "explanation": "Претставници се Балзак, Флобер и Толстој.",
+    "en": {
+      "question": "Which literary movement of the 19th century aimed to portray everyday life faithfully?",
+      "answer": "Realism",
+      "wrong": [
+        "Romanticism",
+        "Classicism",
+        "Surrealism"
+      ],
+      "explanation": "Its representatives include Balzac, Flaubert and Tolstoy."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Како се вика стилската фигура во која нешто се споредува со помош на зборовите „како“ или „како да“?",
+    "answer": "Споредба",
+    "wrong": [
+      "Метафора",
+      "Хипербола",
+      "Персонификација"
+    ],
+    "explanation": "Пример: „брз како ветер“.",
+    "en": {
+      "question": "What is the figure of speech in which something is compared using the words \"like\" or \"as\" called?",
+      "answer": "Simile",
+      "wrong": [
+        "Metaphor",
+        "Hyperbole",
+        "Personification"
+      ],
+      "explanation": "Example: \"as fast as the wind\"."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Како се вика стилската фигура со која предметите и животните добиваат човечки особини?",
+    "answer": "Персонификација",
+    "wrong": [
+      "Метафора",
+      "Ономатопеја",
+      "Алегорија"
+    ],
+    "explanation": "Пример: „ветерот шепоти“.",
+    "en": {
+      "question": "What is the figure of speech in which objects and animals are given human qualities called?",
+      "answer": "Personification",
+      "wrong": [
+        "Metaphor",
+        "Onomatopoeia",
+        "Allegory"
+      ],
+      "explanation": "Example: \"the wind whispers\"."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Како се вика јапонската песна од три стиха со 5, 7 и 5 слогови?",
+    "answer": "Хаику",
+    "wrong": [
+      "Танка",
+      "Сонет",
+      "Газела"
+    ],
+    "explanation": "Најпознат мајстор на хаикуто е Мацуо Башо.",
+    "en": {
+      "question": "What is the Japanese poem of three lines with 5, 7 and 5 syllables called?",
+      "answer": "Haiku",
+      "wrong": [
+        "Tanka",
+        "Sonnet",
+        "Ghazal"
+      ],
+      "explanation": "The best-known master of the haiku is Matsuo Bashō."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Релативност",
+    "question": "Две основни претпоставки на специјалната релативност се: еднакви закони во сите инерцијални системи и:",
+    "answer": "постојана брзина на светлината во вакуум",
+    "wrong": [
+      "постојана маса на телата",
+      "апсолутно време",
+      "постоење на етер"
+    ],
+    "explanation": "Од нив следуваат сите ефекти.",
+    "en": {
+      "question": "Special relativity assumes equal laws in all inertial frames and:",
+      "answer": "a constant speed of light in vacuum",
+      "wrong": [
+        "a constant mass of bodies",
+        "absolute time",
+        "the existence of an ether"
+      ],
+      "explanation": "All its effects follow from these."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Возило со 0,5c пали фарови. Колкава брзина на светлината мери набљудувач покрај патот?",
+    "answer": "c",
+    "wrong": [
+      "1,5c",
+      "0,5c",
+      "2c"
+    ],
+    "explanation": "Брзината на светлината е иста за сите.",
+    "en": {
+      "question": "A vehicle at 0.5c turns on its headlights. How fast does a roadside observer measure the light?",
+      "answer": "c",
+      "wrong": [
+        "1.5c",
+        "0.5c",
+        "2c"
+      ],
+      "explanation": "The speed of light is the same for everyone."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "За v = 0,6c факторот γ е 1,25. На бродот минува 4 години. Колку минува на Земјата?",
+    "answer": "5 години",
+    "wrong": [
+      "3,2 години",
+      "4 години",
+      "6,4 години"
+    ],
+    "explanation": "γ · t.",
+    "en": {
+      "question": "At v = 0.6c the factor γ is 1.25. The ship's clock shows 4 years. How long passes on Earth?",
+      "answer": "5 years",
+      "wrong": [
+        "3.2 years",
+        "4 years",
+        "6.4 years"
+      ],
+      "explanation": "γ · t."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Прачка долга 1 m лета со 0,8c (γ = 5/3) по должина. Колку изгледа долга?",
+    "answer": "0,6 m",
+    "wrong": [
+      "1,67 m",
+      "0,8 m",
+      "1 m"
+    ],
+    "explanation": "L = L₀ / γ.",
+    "en": {
+      "question": "A 1 m rod flies lengthwise at 0.8c (γ = 5/3). How long is it measured to be?",
+      "answer": "0.6 m",
+      "wrong": [
+        "1.67 m",
+        "0.8 m",
+        "1 m"
+      ],
+      "explanation": "L = L₀ / γ."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Парадокс на близнаци: оној што патувал со голема брзина и се вратил е:",
+    "answer": "помлад",
+    "wrong": [
+      "постар",
+      "ист",
+      "двојно постар"
+    ],
+    "explanation": "Тој го менувал инерцијалниот систем.",
+    "en": {
+      "question": "The twin paradox: the twin who travelled fast and returned is:",
+      "answer": "younger",
+      "wrong": [
+        "older",
+        "the same age",
+        "twice as old"
+      ],
+      "explanation": "That twin changed inertial frames."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Колку енергија одговара на 1 g маса (c = 3 · 10⁸ m/s)?",
+    "answer": "9 · 10¹³ J",
+    "wrong": [
+      "3 · 10⁸ J",
+      "9 · 10¹⁶ J",
+      "3 · 10⁵ J"
+    ],
+    "explanation": "0,001 · 9 · 10¹⁶.",
+    "en": {
+      "question": "How much energy corresponds to 1 g of mass (c = 3 · 10⁸ m/s)?",
+      "answer": "9 · 10¹³ J",
+      "wrong": [
+        "3 · 10⁸ J",
+        "9 · 10¹⁶ J",
+        "3 · 10⁵ J"
+      ],
+      "explanation": "0.001 · 9 · 10¹⁶."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Зошто мионите од горната атмосфера стигнуваат до земја?",
+    "answer": "Нивното време тече побавно за нас",
+    "wrong": [
+      "Се потешки од воздухот",
+      "Ги влече магнет",
+      "Не се распаѓаат"
+    ],
+    "explanation": "Инаку би се распаднале по неколку стотици метри.",
+    "en": {
+      "question": "Why do muons from the upper atmosphere reach the ground?",
+      "answer": "Their time runs slower for us",
+      "wrong": [
+        "They are heavier than air",
+        "A magnet pulls them",
+        "They never decay"
+      ],
+      "explanation": "Otherwise they would decay within several hundred metres."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Часовник на врв од планина во споредба со оној на море оди:",
+    "answer": "малку побрзо",
+    "wrong": [
+      "малку побавно",
+      "точно исто",
+      "двојно побрзо"
+    ],
+    "explanation": "Послаба гравитација, побрзо време.",
+    "en": {
+      "question": "A clock on a mountaintop runs, compared with one at sea level:",
+      "answer": "slightly faster",
+      "wrong": [
+        "slightly slower",
+        "exactly the same",
+        "twice as fast"
+      ],
+      "explanation": "Weaker gravity, faster time."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Што потврдило отклонување на ѕвездена светлина за време на затемнувањето во 1919?",
+    "answer": "Општата релативност",
+    "wrong": [
+      "Квантната механика",
+      "Њутновиот закон за ладење",
+      "Големата експлозија"
+    ],
+    "explanation": "Експедицијата ја водел Едингтон.",
+    "en": {
+      "question": "What did the bending of starlight in the 1919 eclipse confirm?",
+      "answer": "General relativity",
+      "wrong": [
+        "Quantum mechanics",
+        "Newton's law of cooling",
+        "The Big Bang"
+      ],
+      "explanation": "Eddington led the expedition."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Што се гравитациските бранови?",
+    "answer": "Брановидни нарушувања на простор-времето",
+    "wrong": [
+      "Морски бранови",
+      "Звук во вселената",
+      "Радиосигнали од сателит"
+    ],
+    "explanation": "Прв пат директно забележани во 2015 година.",
+    "en": {
+      "question": "What are gravitational waves?",
+      "answer": "Ripples in spacetime",
+      "wrong": [
+        "Sea waves",
+        "Sound in space",
+        "Satellite radio signals"
+      ],
+      "explanation": "First detected directly in 2015."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Од што зависи енергијата на фотонот?",
+    "answer": "Од фреквенцијата",
+    "wrong": [
+      "Од интензитетот",
+      "Од растојанието",
+      "Од масата на сијалицата"
+    ],
+    "explanation": "E = h · f.",
+    "en": {
+      "question": "What does a photon's energy depend on?",
+      "answer": "Its frequency",
+      "wrong": [
+        "The intensity",
+        "The distance",
+        "The lamp's mass"
+      ],
+      "explanation": "E = h · f."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Кој фотон има повеќе енергија?",
+    "answer": "Виолетов",
+    "wrong": [
+      "Црвен",
+      "Жолт",
+      "Инфрацрвен"
+    ],
+    "explanation": "Поголема фреквенција.",
+    "en": {
+      "question": "Which photon has more energy?",
+      "answer": "Violet",
+      "wrong": [
+        "Red",
+        "Yellow",
+        "Infrared"
+      ],
+      "explanation": "A higher frequency."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "За што Ајнштајн ја добил Нобеловата награда?",
+    "answer": "За објаснување на фотоефектот",
+    "wrong": [
+      "За релативноста",
+      "За атомската бомба",
+      "За Брауновото движење"
+    ],
+    "explanation": "За 1921 година.",
+    "en": {
+      "question": "What did Einstein receive the Nobel Prize for?",
+      "answer": "Explaining the photoelectric effect",
+      "wrong": [
+        "Relativity",
+        "The atomic bomb",
+        "Brownian motion"
+      ],
+      "explanation": "For the year 1921."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Хајзенберговиот принцип вели дека не може точно истовремено да се знаат:",
+    "answer": "положбата и импулсот",
+    "wrong": [
+      "масата и полнежот",
+      "бојата и обликот",
+      "температурата и притисокот"
+    ],
+    "explanation": "Δx · Δp ≥ ħ/2.",
+    "en": {
+      "question": "Heisenberg's principle says one cannot know exactly at once:",
+      "answer": "position and momentum",
+      "wrong": [
+        "mass and charge",
+        "colour and shape",
+        "temperature and pressure"
+      ],
+      "explanation": "Δx · Δp ≥ ħ/2."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Де Брољ предложил дека честичките имаат:",
+    "answer": "бранова должина",
+    "wrong": [
+      "боја",
+      "вкус",
+      "температура"
+    ],
+    "explanation": "λ = h / p.",
+    "en": {
+      "question": "De Broglie proposed that particles have:",
+      "answer": "a wavelength",
+      "wrong": [
+        "a colour",
+        "a taste",
+        "a temperature"
+      ],
+      "explanation": "λ = h / p."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Зошто не ги забележуваме брановите својства на топка?",
+    "answer": "Брановата должина е неверојатно мала",
+    "wrong": [
+      "Топката е бела",
+      "Топката не се движи",
+      "Таа нема импулс"
+    ],
+    "explanation": "Голема маса, мала λ.",
+    "en": {
+      "question": "Why do we not notice a ball's wave properties?",
+      "answer": "Its wavelength is incredibly small",
+      "wrong": [
+        "The ball is white",
+        "The ball does not move",
+        "It has no momentum"
+      ],
+      "explanation": "Large mass, tiny λ."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Што е квантно тунелирање?",
+    "answer": "Честичка минува низ бариера што класично не може",
+    "wrong": [
+      "Копање тунел со ласер",
+      "Пад низ црна дупка",
+      "Движење во цевка"
+    ],
+    "explanation": "Важно е за фузијата во Сонцето.",
+    "en": {
+      "question": "What is quantum tunnelling?",
+      "answer": "A particle passing a barrier it classically could not",
+      "wrong": [
+        "Laser tunnelling in rock",
+        "Falling into a black hole",
+        "Moving in a pipe"
+      ],
+      "explanation": "It matters for fusion in the Sun."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Што опишува квадратот на брановата функција?",
+    "answer": "Веројатност да се најде честичката",
+    "wrong": [
+      "Масата на честичката",
+      "Брзината на светлината",
+      "Бројот на атоми"
+    ],
+    "explanation": "Толкувањето го дал Борн.",
+    "en": {
+      "question": "What does the squared wave function describe?",
+      "answer": "The probability of finding the particle",
+      "wrong": [
+        "The particle's mass",
+        "The speed of light",
+        "The number of atoms"
+      ],
+      "explanation": "Born gave this interpretation."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Суперпозиција значи дека кубитот е:",
+    "answer": "комбинација од состојбите 0 и 1",
+    "wrong": [
+      "секогаш 0",
+      "секогаш 1",
+      "расипан"
+    ],
+    "explanation": "При мерење се добива само една вредност.",
+    "en": {
+      "question": "Superposition means that a qubit is:",
+      "answer": "a combination of states 0 and 1",
+      "wrong": [
+        "always 0",
+        "always 1",
+        "broken"
+      ],
+      "explanation": "Measurement gives just one value."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Ајнштајн ја нарекол „сабласно дејство на далечина“:",
+    "answer": "квантната поврзаност (заплетканост)",
+    "wrong": [
+      "гравитацијата",
+      "магнетизмот",
+      "радиото"
+    ],
+    "explanation": "Мерењата на парот честички се поврзани.",
+    "en": {
+      "question": "Einstein called this \"spooky action at a distance\":",
+      "answer": "quantum entanglement",
+      "wrong": [
+        "gravity",
+        "magnetism",
+        "radio"
+      ],
+      "explanation": "Measurements on the pair are correlated."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Радерфорд открил дека атомот има:",
+    "answer": "мало густо позитивно јадро",
+    "wrong": [
+      "само електрони",
+      "форма на коцка",
+      "меко тело со суво грозје"
+    ],
+    "explanation": "Со бомбардирање златна фолија.",
+    "en": {
+      "question": "Rutherford found that the atom has:",
+      "answer": "a small, dense positive nucleus",
+      "wrong": [
+        "only electrons",
+        "a cube shape",
+        "no charge at all inside"
+      ],
+      "explanation": "By bombarding gold foil."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Моделот на Томсон се споредува со:",
+    "answer": "пудинг со суво грозје",
+    "wrong": [
+      "Сончев систем",
+      "кромид",
+      "мрежа"
+    ],
+    "explanation": "Електроните се расфрлани во позитивна средина.",
+    "en": {
+      "question": "Thomson's model is compared to:",
+      "answer": "a plum pudding",
+      "wrong": [
+        "the Solar System",
+        "an onion",
+        "a net"
+      ],
+      "explanation": "Electrons are scattered in a positive medium."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Во Боровиот модел електронот емитува фотон кога:",
+    "answer": "преминува на пониско ниво",
+    "wrong": [
+      "преминува на повисоко ниво",
+      "мирува",
+      "се судира со јадрото"
+    ],
+    "explanation": "Енергијата на фотонот е разликата на нивоата.",
+    "en": {
+      "question": "In Bohr's model an electron emits a photon when it:",
+      "answer": "drops to a lower level",
+      "wrong": [
+        "jumps to a higher level",
+        "stays still",
+        "hits the nucleus"
+      ],
+      "explanation": "The photon's energy is the level difference."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Нивоа: E₂ = −3,4 eV, E₁ = −13,6 eV. Колкава енергија има фотонот при премин 2→1?",
+    "answer": "10,2 eV",
+    "wrong": [
+      "17 eV",
+      "3,4 eV",
+      "13,6 eV"
+    ],
+    "explanation": "Разликата.",
+    "en": {
+      "question": "Levels: E₂ = −3.4 eV, E₁ = −13.6 eV. What photon energy comes from 2→1?",
+      "answer": "10.2 eV",
+      "wrong": [
+        "17 eV",
+        "3.4 eV",
+        "13.6 eV"
+      ],
+      "explanation": "The difference."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Зошто секој елемент има свој спектар на линии?",
+    "answer": "Има единствени енергетски нивоа",
+    "wrong": [
+      "Има различна боја на парчето",
+      "Поради тежината",
+      "Случајно"
+    ],
+    "explanation": "Затоа спектарот е како отпечаток.",
+    "en": {
+      "question": "Why does each element have its own line spectrum?",
+      "answer": "It has unique energy levels",
+      "wrong": [
+        "Pieces have different colours",
+        "Because of weight",
+        "By chance"
+      ],
+      "explanation": "So a spectrum is like a fingerprint."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Паулиевиот принцип вели дека два електрона во атом не може да имаат:",
+    "answer": "ист комплет квантни броеви",
+    "wrong": [
+      "иста маса",
+      "ист полнеж",
+      "иста брзина на светлината"
+    ],
+    "explanation": "Затоа постојат електронски обвивки.",
+    "en": {
+      "question": "The Pauli principle says two electrons in an atom cannot have:",
+      "answer": "the same set of quantum numbers",
+      "wrong": [
+        "the same mass",
+        "the same charge",
+        "the same speed of light"
+      ],
+      "explanation": "This is why electron shells exist."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Период на полураспад 5 дена, почеток 80 g. Колку останува по 15 дена?",
+    "answer": "10 g",
+    "wrong": [
+      "20 g",
+      "5 g",
+      "26,7 g"
+    ],
+    "explanation": "80 → 40 → 20 → 10.",
+    "en": {
+      "question": "The half-life is 5 days and you start with 80 g. How much remains after 15 days?",
+      "answer": "10 g",
+      "wrong": [
+        "20 g",
+        "5 g",
+        "26.7 g"
+      ],
+      "explanation": "80 → 40 → 20 → 10."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Што е алфа-честичка?",
+    "answer": "Јадро на хелиум",
+    "wrong": [
+      "Електрон",
+      "Фотон",
+      "Неутрон"
+    ],
+    "explanation": "Два протона и два неутрона.",
+    "en": {
+      "question": "What is an alpha particle?",
+      "answer": "A helium nucleus",
+      "wrong": [
+        "An electron",
+        "A photon",
+        "A neutron"
+      ],
+      "explanation": "Two protons and two neutrons."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Ураниум-238 (Z = 92) испушта алфа-честичка. Што настанува?",
+    "answer": "Ториум-234 (Z = 90)",
+    "wrong": [
+      "Ураниум-234 (Z = 92)",
+      "Радиум-238 (Z = 88)",
+      "Плутониум-242 (Z = 94)"
+    ],
+    "explanation": "A − 4, Z − 2.",
+    "en": {
+      "question": "Uranium-238 (Z = 92) emits an alpha particle. What forms?",
+      "answer": "Thorium-234 (Z = 90)",
+      "wrong": [
+        "Uranium-234 (Z = 92)",
+        "Radium-238 (Z = 88)",
+        "Plutonium-242 (Z = 94)"
+      ],
+      "explanation": "A − 4, Z − 2."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "При бета-минус распад неутронот се претвора во:",
+    "answer": "протон, електрон и антинеутрино",
+    "wrong": [
+      "два протона",
+      "фотон",
+      "алфа-честичка"
+    ],
+    "explanation": "Атомскиот број расте за 1.",
+    "en": {
+      "question": "In beta-minus decay a neutron turns into:",
+      "answer": "a proton, an electron and an antineutrino",
+      "wrong": [
+        "two protons",
+        "a photon",
+        "an alpha particle"
+      ],
+      "explanation": "The atomic number rises by 1."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Изотопите на ист елемент се разликуваат по:",
+    "answer": "бројот на неутрони",
+    "wrong": [
+      "бројот на протони",
+      "хемискиот симбол",
+      "полнежот на јадрото"
+    ],
+    "explanation": "На пример, јаглерод-12 и јаглерод-14.",
+    "en": {
+      "question": "Isotopes of one element differ in:",
+      "answer": "the number of neutrons",
+      "wrong": [
+        "the number of protons",
+        "the chemical symbol",
+        "the nuclear charge"
+      ],
+      "explanation": "For example carbon-12 and carbon-14."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Примерок има четвртина од почетниот јаглерод-14 (T½ ≈ 5 730 г.). Колку е стар?",
+    "answer": "Околу 11 460 години",
+    "wrong": [
+      "Околу 5 730 години",
+      "Околу 22 920 години",
+      "Околу 2 865 години"
+    ],
+    "explanation": "Два периода.",
+    "en": {
+      "question": "A sample has a quarter of its original carbon-14 (T½ ≈ 5,730 y). How old is it?",
+      "answer": "About 11,460 years",
+      "wrong": [
+        "About 5,730 years",
+        "About 22,920 years",
+        "About 2,865 years"
+      ],
+      "explanation": "Two half-lives."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Која единица ја мери активноста (распади во секунда)?",
+    "answer": "Бекерел",
+    "wrong": [
+      "Сиверт",
+      "Греј",
+      "Тесла"
+    ],
+    "explanation": "Сиверт е за биолошката доза.",
+    "en": {
+      "question": "Which unit measures activity (decays per second)?",
+      "answer": "Becquerel",
+      "wrong": [
+        "Sievert",
+        "Gray",
+        "Tesla"
+      ],
+      "explanation": "The sievert is for biological dose."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Кој природен радиоактивен гас се собира во подруми?",
+    "answer": "Радон",
+    "wrong": [
+      "Хелиум",
+      "Азот",
+      "Метан"
+    ],
+    "explanation": "Затоа подрумите треба да се проветруваат.",
+    "en": {
+      "question": "Which natural radioactive gas gathers in cellars?",
+      "answer": "Radon",
+      "wrong": [
+        "Helium",
+        "Nitrogen",
+        "Methane"
+      ],
+      "explanation": "So cellars should be ventilated."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Што е верижна реакција?",
+    "answer": "Неутроните од една фисија предизвикуваат нови фисии",
+    "wrong": [
+      "Синџир од атоми",
+      "Спојување молекули",
+      "Паѓање домино"
+    ],
+    "explanation": "Во реактор се одржува под контрола.",
+    "en": {
+      "question": "What is a chain reaction?",
+      "answer": "Neutrons from one fission cause new fissions",
+      "wrong": [
+        "A chain of atoms",
+        "Joining molecules",
+        "Falling dominoes"
+      ],
+      "explanation": "In a reactor it is kept under control."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "За што служат контролните шипки во реакторот?",
+    "answer": "Впиваат неутрони",
+    "wrong": [
+      "Даваат гориво",
+      "Ја загреваат водата",
+      "Го мерат притисокот"
+    ],
+    "explanation": "Од бор или кадмиум.",
+    "en": {
+      "question": "What are control rods in a reactor for?",
+      "answer": "Absorbing neutrons",
+      "wrong": [
+        "Providing fuel",
+        "Heating water",
+        "Measuring pressure"
+      ],
+      "explanation": "Made of boron or cadmium."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Улогата на модераторот (на пр. вода) е да:",
+    "answer": "ги забави неутроните",
+    "wrong": [
+      "ги забрза неутроните",
+      "ги запре протоните",
+      "произведе ураниум"
+    ],
+    "explanation": "Бавните неутрони полесно предизвикуваат фисија на U-235.",
+    "en": {
+      "question": "A moderator (e.g. water) serves to:",
+      "answer": "slow neutrons down",
+      "wrong": [
+        "speed neutrons up",
+        "stop protons",
+        "produce uranium"
+      ],
+      "explanation": "Slow neutrons cause U-235 fission more easily."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Зошто фузијата е тешка на Земјата?",
+    "answer": "Јадрата се одбиваат, па треба огромна температура",
+    "wrong": [
+      "Нема водород",
+      "Забранета е",
+      "Премногу е ладна"
+    ],
+    "explanation": "Над 100 милиони °C во токамак.",
+    "en": {
+      "question": "Why is fusion hard on Earth?",
+      "answer": "Nuclei repel, so huge temperature is needed",
+      "wrong": [
+        "There is no hydrogen",
+        "It is banned",
+        "It is too cold a process"
+      ],
+      "explanation": "Over 100 million °C in a tokamak."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Кој експериментален фузиски реактор се гради во Франција?",
+    "answer": "ITER",
+    "wrong": [
+      "LIGO",
+      "LHC",
+      "Хабл"
+    ],
+    "explanation": "Меѓународен проект.",
+    "en": {
+      "question": "Which experimental fusion reactor is being built in France?",
+      "answer": "ITER",
+      "wrong": [
+        "LIGO",
+        "LHC",
+        "Hubble"
+      ],
+      "explanation": "An international project."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Јадрото има помала маса од збирот на деловите. Каде е разликата?",
+    "answer": "Во енергијата на врзување",
+    "wrong": [
+      "Во електроните",
+      "Изгубена е засекогаш",
+      "Во температурата"
+    ],
+    "explanation": "Дефект на масата: E = Δm · c².",
+    "en": {
+      "question": "A nucleus has less mass than the sum of its parts. Where is the difference?",
+      "answer": "In the binding energy",
+      "wrong": [
+        "In the electrons",
+        "Lost forever",
+        "In the temperature"
+      ],
+      "explanation": "The mass defect: E = Δm · c²."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Од што се составени протоните и неутроните?",
+    "answer": "Кваркови",
+    "wrong": [
+      "Електрони",
+      "Фотони",
+      "Неутрина"
+    ],
+    "explanation": "По три кварка.",
+    "en": {
+      "question": "What are protons and neutrons made of?",
+      "answer": "Quarks",
+      "wrong": [
+        "Electrons",
+        "Photons",
+        "Neutrinos"
+      ],
+      "explanation": "Three quarks each."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Што е античестичката на електронот?",
+    "answer": "Позитрон",
+    "wrong": [
+      "Протон",
+      "Неутрон",
+      "Мион"
+    ],
+    "explanation": "Иста маса, спротивен полнеж.",
+    "en": {
+      "question": "What is the electron's antiparticle?",
+      "answer": "The positron",
+      "wrong": [
+        "The proton",
+        "The neutron",
+        "The muon"
+      ],
+      "explanation": "Same mass, opposite charge."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Што се случува кога се сретнат електрон и позитрон?",
+    "answer": "Се поништуваат во фотони",
+    "wrong": [
+      "Стануваат протон",
+      "Се одбиваат",
+      "Се забрзуваат заедно"
+    ],
+    "explanation": "На ова работи ПЕТ-скенерот.",
+    "en": {
+      "question": "What happens when an electron meets a positron?",
+      "answer": "They annihilate into photons",
+      "wrong": [
+        "They become a proton",
+        "They repel",
+        "They speed off together"
+      ],
+      "explanation": "PET scanners rely on this."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Која честичка минува низ Земјата речиси без да се забележи?",
+    "answer": "Неутриното",
+    "wrong": [
+      "Протонот",
+      "Електронот",
+      "Алфа-честичката"
+    ],
+    "explanation": "Милијарди минуваат низ нас секоја секунда.",
+    "en": {
+      "question": "Which particle passes through the Earth almost unnoticed?",
+      "answer": "The neutrino",
+      "wrong": [
+        "The proton",
+        "The electron",
+        "The alpha particle"
+      ],
+      "explanation": "Billions pass through us every second."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Кои се четирите основни сили?",
+    "answer": "Гравитациска, електромагнетна, силна и слаба",
+    "wrong": [
+      "Топлинска, звучна, светлинска и воздушна",
+      "Магнетна, еластична, триење и потисок",
+      "Хемиска, јадрена, водна и воздушна"
+    ],
+    "explanation": "Силната ги држи кварковите заедно.",
+    "en": {
+      "question": "What are the four fundamental forces?",
+      "answer": "Gravity, electromagnetic, strong and weak",
+      "wrong": [
+        "Heat, sound, light and air",
+        "Magnetic, elastic, friction and buoyancy",
+        "Chemical, nuclear, water and air"
+      ],
+      "explanation": "The strong force holds quarks together."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Која основна сила е најслаба?",
+    "answer": "Гравитацијата",
+    "wrong": [
+      "Силната",
+      "Електромагнетната",
+      "Слабата"
+    ],
+    "explanation": "Но делува на огромни растојанија.",
+    "en": {
+      "question": "Which fundamental force is the weakest?",
+      "answer": "Gravity",
+      "wrong": [
+        "The strong force",
+        "The electromagnetic force",
+        "The weak force"
+      ],
+      "explanation": "But it acts over huge distances."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "Што открил Хабл за галаксиите во 1929 година?",
+    "answer": "Подалечните се оддалечуваат побрзо",
+    "wrong": [
+      "Сите се доближуваат",
+      "Мируваат",
+      "Се вртат околу Земјата"
+    ],
+    "explanation": "Доказ за ширењето на вселената.",
+    "en": {
+      "question": "What did Hubble discover about galaxies in 1929?",
+      "answer": "Farther ones recede faster",
+      "wrong": [
+        "They all approach",
+        "They stand still",
+        "They orbit the Earth"
+      ],
+      "explanation": "Evidence for the expanding universe."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "Темната материја се открива според:",
+    "answer": "нејзината гравитација",
+    "wrong": [
+      "нејзината боја",
+      "звукот",
+      "мирисот"
+    ],
+    "explanation": "Галаксиите се вртат побрзо отколку што дозволува видливата маса.",
+    "en": {
+      "question": "Dark matter is detected by:",
+      "answer": "its gravity",
+      "wrong": [
+        "its colour",
+        "its sound",
+        "its smell"
+      ],
+      "explanation": "Galaxies spin faster than visible mass allows."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "Границата околу црна дупка од која нема враќање се вика:",
+    "answer": "хоризонт на настани",
+    "wrong": [
+      "корона",
+      "екватор",
+      "магнетосфера"
+    ],
+    "explanation": "Внатре втората космичка брзина е поголема од c.",
+    "en": {
+      "question": "The boundary of no return around a black hole is the:",
+      "answer": "event horizon",
+      "wrong": [
+        "corona",
+        "equator",
+        "magnetosphere"
+      ],
+      "explanation": "Inside, escape velocity exceeds c."
+    }
+  },
+  {
+    "category": "Технологија",
+    "question": "Како ПЕТ-скенерот добива слика?",
+    "answer": "Со гама-зраци од поништување на позитрони",
+    "wrong": [
+      "Со звук",
+      "Со обична камера",
+      "Со магнет без зрачење"
+    ],
+    "explanation": "Се внесува слабо радиоактивна супстанца.",
+    "en": {
+      "question": "How does a PET scanner make an image?",
+      "answer": "From gamma rays of positron annihilation",
+      "wrong": [
+        "With sound",
+        "With an ordinary camera",
+        "With a magnet alone"
+      ],
+      "explanation": "A weakly radioactive substance is given."
+    }
+  }
+]

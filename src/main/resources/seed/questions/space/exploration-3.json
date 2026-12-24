@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Ракети",
+    "question": "Според равенката на Циолковски, Δv зависи од брзината на издувните гасови и од:",
+    "answer": "односот на почетната и крајната маса",
+    "wrong": [
+      "бојата на ракетата",
+      "бројот на астронаути",
+      "висината на рампата"
+    ],
+    "explanation": "Δv = vₑ · ln(m₀/m₁).",
+    "en": {
+      "question": "In the Tsiolkovsky equation, Δv depends on exhaust speed and:",
+      "answer": "the ratio of initial to final mass",
+      "wrong": [
+        "the rocket's colour",
+        "the number of astronauts",
+        "the height of the pad"
+      ],
+      "explanation": "Δv = vₑ · ln(m₀/m₁)."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Ракета има vₑ = 3 km/s и однос на маси e² (≈ 7,4). Колку е Δv?",
+    "answer": "6 km/s",
+    "wrong": [
+      "3 km/s",
+      "22 km/s",
+      "9 km/s"
+    ],
+    "explanation": "ln(e²) = 2.",
+    "en": {
+      "question": "A rocket has vₑ = 3 km/s and mass ratio e² (≈ 7.4). What is Δv?",
+      "answer": "6 km/s",
+      "wrong": [
+        "3 km/s",
+        "22 km/s",
+        "9 km/s"
+      ],
+      "explanation": "ln(e²) = 2."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Што мери специфичниот импулс (Isp)?",
+    "answer": "Ефикасност на моторот",
+    "wrong": [
+      "Тежина на товарот",
+      "Бучава при лансирање",
+      "Температура на гасот"
+    ],
+    "explanation": "Поголем Isp значи помалку гориво за иста Δv.",
+    "en": {
+      "question": "What does specific impulse (Isp) measure?",
+      "answer": "Engine efficiency",
+      "wrong": [
+        "Payload weight",
+        "Launch noise",
+        "Gas temperature"
+      ],
+      "explanation": "Higher Isp means less propellant for the same Δv."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Кој пар горива дава најголем специфичен импулс меѓу вообичаените хемиски?",
+    "answer": "Течен водород и кислород",
+    "wrong": [
+      "Керозин и кислород",
+      "Цврсто гориво",
+      "Хидразин сам"
+    ],
+    "explanation": "Околу 450 секунди во вакуум.",
+    "en": {
+      "question": "Which common chemical propellants give the highest specific impulse?",
+      "answer": "Liquid hydrogen and oxygen",
+      "wrong": [
+        "Kerosene and oxygen",
+        "Solid fuel",
+        "Hydrazine alone"
+      ],
+      "explanation": "About 450 seconds in vacuum."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Јонскиот мотор во споредба со хемискиот има:",
+    "answer": "мал потисок, но голема ефикасност",
+    "wrong": [
+      "голем потисок и мала ефикасност",
+      "ист потисок и иста ефикасност",
+      "потисок само во воздух"
+    ],
+    "explanation": "Работи со месеци и користи ксенон.",
+    "en": {
+      "question": "Compared with a chemical engine, an ion engine has:",
+      "answer": "low thrust but high efficiency",
+      "wrong": [
+        "high thrust but low efficiency",
+        "the same thrust and efficiency",
+        "thrust only in air"
+      ],
+      "explanation": "It runs for months on xenon."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Обликот на млазницата „ѕвоно“ служи за:",
+    "answer": "претворање на топлината на гасот во брзина",
+    "wrong": [
+      "намалување на масата на горивото",
+      "заштита од дожд",
+      "читање на притисокот"
+    ],
+    "explanation": "Де Лавалова млазница.",
+    "en": {
+      "question": "A bell nozzle is shaped to:",
+      "answer": "turn the gas's heat into speed",
+      "wrong": [
+        "reduce propellant mass",
+        "keep out rain",
+        "read the pressure"
+      ],
+      "explanation": "A de Laval nozzle."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "„Max Q“ при лансирање е моментот на:",
+    "answer": "најголем аеродинамички притисок",
+    "wrong": [
+      "најголема висина",
+      "гаснење на моторот",
+      "одвојување на товарот"
+    ],
+    "explanation": "Моторите често привремено го намалуваат потисокот.",
+    "en": {
+      "question": "\"Max Q\" during a launch is the moment of:",
+      "answer": "greatest aerodynamic pressure",
+      "wrong": [
+        "greatest altitude",
+        "engine shutdown",
+        "payload release"
+      ],
+      "explanation": "Engines are often throttled down then."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Кое гориво го користи ракетата „Старшип“?",
+    "answer": "Течен метан и кислород",
+    "wrong": [
+      "Керозин и кислород",
+      "Течен водород",
+      "Цврсто гориво"
+    ],
+    "explanation": "Метанот би можел да се прави и на Марс.",
+    "en": {
+      "question": "Which propellants does Starship use?",
+      "answer": "Liquid methane and oxygen",
+      "wrong": [
+        "Kerosene and oxygen",
+        "Liquid hydrogen",
+        "Solid fuel"
+      ],
+      "explanation": "Methane could also be made on Mars."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Зошто цврстите бустери се ризични во споредба со течните мотори?",
+    "answer": "Кога ќе се запалат, тешко се гаснат",
+    "wrong": [
+      "Секогаш се побавни",
+      "Немаат потисок",
+      "Работат само во вакуум"
+    ],
+    "explanation": "Затоа пак се едноставни и моќни.",
+    "en": {
+      "question": "Why are solid boosters risky compared with liquid engines?",
+      "answer": "Once lit they are hard to shut down",
+      "wrong": [
+        "They are always slower",
+        "They have no thrust",
+        "They work only in vacuum"
+      ],
+      "explanation": "On the other hand they are simple and powerful."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Хомановиот трансфер е:",
+    "answer": "елиптична патека меѓу две кружни орбити со мала потрошувачка",
+    "wrong": [
+      "најбрз пат по права линија",
+      "кружење околу L2",
+      "слетување без мотор"
+    ],
+    "explanation": "Бара два импулса.",
+    "en": {
+      "question": "A Hohmann transfer is:",
+      "answer": "an elliptical path between two circular orbits using little fuel",
+      "wrong": [
+        "the fastest straight path",
+        "a loop around L2",
+        "an engineless landing"
+      ],
+      "explanation": "It needs two burns."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Зошто при доближување до станица астронаутот прво „кочи“ за да ја стигне?",
+    "answer": "Пониска орбита е побрза",
+    "wrong": [
+      "Кочењето ја крева орбитата",
+      "Нема друг начин за вртење",
+      "Станицата стои на место"
+    ],
+    "explanation": "Чудниот резултат од орбиталната механика.",
+    "en": {
+      "question": "Why does a craft \"brake\" to catch up with a station ahead?",
+      "answer": "A lower orbit is faster",
+      "wrong": [
+        "Braking raises the orbit",
+        "There is no other way to turn",
+        "The station stands still"
+      ],
+      "explanation": "An odd result of orbital mechanics."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Сончево-синхрона орбита е корисна бидејќи:",
+    "answer": "сателитот минува над место во исто локално време",
+    "wrong": [
+      "сателитот стои над екваторот",
+      "сателитот кружи околу Сонцето",
+      "нема отпор на воздух"
+    ],
+    "explanation": "Сенките се споредливи на сите слики.",
+    "en": {
+      "question": "A Sun-synchronous orbit is useful because:",
+      "answer": "the satellite passes a place at the same local time",
+      "wrong": [
+        "the satellite hovers over the equator",
+        "the satellite circles the Sun",
+        "there is no air drag"
+      ],
+      "explanation": "Shadows are comparable in all images."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Орбитата „Молнија“ е погодна за Русија бидејќи:",
+    "answer": "сателитот долго се задржува над север",
+    "wrong": [
+      "е точно над екваторот",
+      "е најниска можна",
+      "не бара гориво"
+    ],
+    "explanation": "Силно издолжена и наклонета 63,4°.",
+    "en": {
+      "question": "A Molniya orbit suits Russia because:",
+      "answer": "the satellite lingers over the north",
+      "wrong": [
+        "it is exactly over the equator",
+        "it is the lowest possible",
+        "it needs no fuel"
+      ],
+      "explanation": "Highly elongated and tilted 63.4°."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Колкава е приближно втората космичка брзина од површината на Земјата?",
+    "answer": "11,2 km/s",
+    "wrong": [
+      "7,8 km/s",
+      "3,1 km/s",
+      "42 km/s"
+    ],
+    "explanation": "√2 пати повеќе од првата.",
+    "en": {
+      "question": "What is Earth's approximate escape velocity from the surface?",
+      "answer": "11.2 km/s",
+      "wrong": [
+        "7.8 km/s",
+        "3.1 km/s",
+        "42 km/s"
+      ],
+      "explanation": "√2 times orbital speed."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Зошто Меѓународната вселенска станица мора повремено да ја крева орбитата?",
+    "answer": "Ја кочи ретката горна атмосфера",
+    "wrong": [
+      "Ја влече Месечината",
+      "Сонцето ја турка надолу",
+      "Астронаутите додаваат тежина"
+    ],
+    "explanation": "Губи околу 2 km месечно.",
+    "en": {
+      "question": "Why must the International Space Station be reboosted?",
+      "answer": "The thin upper atmosphere slows it",
+      "wrong": [
+        "The Moon pulls it down",
+        "Sunlight pushes it down",
+        "The crew adds weight"
+      ],
+      "explanation": "It loses about 2 km a month."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Во која точка е сместен SOHO за непрекинато набљудување на Сонцето?",
+    "answer": "L1",
+    "wrong": [
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "explanation": "Меѓу Земјата и Сонцето.",
+    "en": {
+      "question": "At which point does SOHO sit to watch the Sun continuously?",
+      "answer": "L1",
+      "wrong": [
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "explanation": "Between Earth and the Sun."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Кој ефект прави сателитите на GPS да бидат побрзи околу 38 микросекунди дневно?",
+    "answer": "Релативноста",
+    "wrong": [
+      "Магнетното поле",
+      "Сончевиот ветер",
+      "Топлината"
+    ],
+    "explanation": "+45 од општата и −7 од специјалната.",
+    "en": {
+      "question": "What makes GPS satellite clocks run about 38 microseconds a day fast?",
+      "answer": "Relativity",
+      "wrong": [
+        "The magnetic field",
+        "The solar wind",
+        "Heat"
+      ],
+      "explanation": "+45 from general and −7 from special relativity."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Станица прави една обиколка за 90 минути. Колку обиколки дневно?",
+    "answer": "16",
+    "wrong": [
+      "24",
+      "12",
+      "15"
+    ],
+    "explanation": "1 440 : 90.",
+    "en": {
+      "question": "A station completes one orbit in 90 minutes. How many orbits a day?",
+      "answer": "16",
+      "wrong": [
+        "24",
+        "12",
+        "15"
+      ],
+      "explanation": "1,440 ÷ 90."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Ракета од 2 000 t има потисок 30 MN (g = 10). Колкаво е почетното забрзување?",
+    "answer": "5 m/s²",
+    "wrong": [
+      "15 m/s²",
+      "10 m/s²",
+      "1,5 m/s²"
+    ],
+    "explanation": "(30 − 20) MN : 2 000 000 kg.",
+    "en": {
+      "question": "A 2,000 t rocket has 30 MN of thrust (g = 10). What is its initial acceleration?",
+      "answer": "5 m/s²",
+      "wrong": [
+        "15 m/s²",
+        "10 m/s²",
+        "1.5 m/s²"
+      ],
+      "explanation": "(30 − 20) MN ÷ 2,000,000 kg."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Радиосигнал од „Војаџер 1“ патува 24 часа. На кое растојание е приближно?",
+    "answer": "26 милијарди km",
+    "wrong": [
+      "2,6 милијарди km",
+      "260 милијарди km",
+      "1 милијарда km"
+    ],
+    "explanation": "300 000 · 86 400 km.",
+    "en": {
+      "question": "A radio signal from Voyager 1 takes 24 hours. Roughly how far away is it?",
+      "answer": "26 billion km",
+      "wrong": [
+        "2.6 billion km",
+        "260 billion km",
+        "1 billion km"
+      ],
+      "explanation": "300,000 · 86,400 km."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Вртлива станица со радиус 90 m треба да даде g = 10 m/s². Колку приближно трае вртењето?",
+    "answer": "19 s",
+    "wrong": [
+      "60 s",
+      "9 s",
+      "5 min"
+    ],
+    "explanation": "T = 2π√(r/g) = 6,28 · 3.",
+    "en": {
+      "question": "A spinning station of radius 90 m should give g = 10 m/s². About how long is one turn?",
+      "answer": "19 s",
+      "wrong": [
+        "60 s",
+        "9 s",
+        "5 min"
+      ],
+      "explanation": "T = 2π√(r/g) = 6.28 · 3."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Сонда оди со 17 km/s. Колку приближно време ѝ треба за една светлосна година?",
+    "answer": "18 000 години",
+    "wrong": [
+      "180 години",
+      "1 700 години",
+      "1,8 милиони години"
+    ],
+    "explanation": "300 000 : 17.",
+    "en": {
+      "question": "A probe travels at 17 km/s. About how long does one light-year take?",
+      "answer": "18,000 years",
+      "wrong": [
+        "180 years",
+        "1,700 years",
+        "1.8 million years"
+      ],
+      "explanation": "300,000 ÷ 17."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Лансирање чини 60 милиони долари и носи 20 t. Колку чини килограм?",
+    "answer": "3 000 долари",
+    "wrong": [
+      "300 долари",
+      "30 000 долари",
+      "1 200 долари"
+    ],
+    "explanation": "60 000 000 : 20 000.",
+    "en": {
+      "question": "A launch costs $60 million and lifts 20 t. What is the cost per kilogram?",
+      "answer": "$3,000",
+      "wrong": [
+        "$300",
+        "$30,000",
+        "$1,200"
+      ],
+      "explanation": "60,000,000 ÷ 20,000."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Кој проблем имаше слетувањето на „Аполо 11“ неколку минути пред допирот?",
+    "answer": "Аларми 1202 на преоптоварен компјутер",
+    "wrong": [
+      "Престана радиоврската засекогаш",
+      "Се отвори вратата",
+      "Загуби еден мотор"
+    ],
+    "explanation": "Софтверот ги отфрли помалку важните задачи.",
+    "en": {
+      "question": "What problem hit Apollo 11 minutes before touchdown?",
+      "answer": "1202 alarms from an overloaded computer",
+      "wrong": [
+        "Radio contact ended for good",
+        "The hatch opened",
+        "An engine was lost"
+      ],
+      "explanation": "The software dropped less important tasks."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Зошто за „Аполо“ беше избран спој во лунарна орбита?",
+    "answer": "Помала маса треба да слета и полета",
+    "wrong": [
+      "Така патувањето трае само еден ден",
+      "Не се потребни ракети во повеќе степени",
+      "Екипажот не мора да носи скафандери"
+    ],
+    "explanation": "Ја бранел инженерот Џон Хуболт.",
+    "en": {
+      "question": "Why was lunar orbit rendezvous chosen for Apollo?",
+      "answer": "Less mass has to land and take off",
+      "wrong": [
+        "The trip then takes only a day",
+        "No multi-stage rocket is needed",
+        "The crew need not wear spacesuits"
+      ],
+      "explanation": "Engineer John Houbolt championed it."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Мисијата „Розета“ во 2014 година прва:",
+    "answer": "кружеше околу комета и спушти модул",
+    "wrong": [
+      "слета на Венера",
+      "донесе примерок од Марс",
+      "го напушти Сончевиот систем"
+    ],
+    "explanation": "Модулот „Филе“ на кометата 67P.",
+    "en": {
+      "question": "In 2014 the Rosetta mission was the first to:",
+      "answer": "orbit a comet and drop a lander",
+      "wrong": [
+        "land on Venus",
+        "return a Mars sample",
+        "leave the Solar System"
+      ],
+      "explanation": "The Philae lander on comet 67P."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "OSIRIS-REx во 2023 година донесе примерок од астероидот:",
+    "answer": "Бену",
+    "wrong": [
+      "Итокава",
+      "Рјугу",
+      "Веста"
+    ],
+    "explanation": "Околу 121 грам.",
+    "en": {
+      "question": "In 2023 OSIRIS-REx delivered a sample from asteroid:",
+      "answer": "Bennu",
+      "wrong": [
+        "Itokawa",
+        "Ryugu",
+        "Vesta"
+      ],
+      "explanation": "About 121 grams."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Mars Climate Orbiter беше загубен во 1999 година поради:",
+    "answer": "мешање на метрички и англиски единици",
+    "wrong": [
+      "удар на метеорит",
+      "празна батерија",
+      "Сончева бура"
+    ],
+    "explanation": "Фунта-секунди наместо њутн-секунди.",
+    "en": {
+      "question": "Mars Climate Orbiter was lost in 1999 because of:",
+      "answer": "mixing metric and English units",
+      "wrong": [
+        "a meteorite strike",
+        "an empty battery",
+        "a solar storm"
+      ],
+      "explanation": "Pound-seconds instead of newton-seconds."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "„Аријана 5“ во 1996 година експлодираше поради:",
+    "answer": "прелевање при претворање на број во софтверот",
+    "wrong": [
+      "протекување на вода",
+      "удар од птица",
+      "погрешно гориво"
+    ],
+    "explanation": "64-битен број во 16-битен.",
+    "en": {
+      "question": "Ariane 5 exploded in 1996 because of:",
+      "answer": "a number conversion overflow in software",
+      "wrong": [
+        "a water leak",
+        "a bird strike",
+        "the wrong fuel"
+      ],
+      "explanation": "A 64-bit number into 16 bits."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Сондата „Дон“ прва кружеше околу две тела надвор од Земјата:",
+    "answer": "Веста и Церера",
+    "wrong": [
+      "Марс и Фобос",
+      "Плутон и Харон",
+      "Јупитер и Европа"
+    ],
+    "explanation": "Благодарение на јонскиот мотор.",
+    "en": {
+      "question": "Dawn was the first probe to orbit two bodies beyond Earth:",
+      "answer": "Vesta and Ceres",
+      "wrong": [
+        "Mars and Phobos",
+        "Pluto and Charon",
+        "Jupiter and Europa"
+      ],
+      "explanation": "Thanks to its ion engine."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Кој опит на роверот „Персивиранс“ произведе кислород на Марс?",
+    "answer": "MOXIE",
+    "wrong": [
+      "SHERLOC",
+      "InSight",
+      "MAVEN"
+    ],
+    "explanation": "Од јаглерод диоксид во атмосферата.",
+    "en": {
+      "question": "Which Perseverance experiment made oxygen on Mars?",
+      "answer": "MOXIE",
+      "wrong": [
+        "SHERLOC",
+        "InSight",
+        "MAVEN"
+      ],
+      "explanation": "From carbon dioxide in the air."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Што му се случува на срцето при долг престој во бестежинска состојба?",
+    "answer": "Слабее и станува потопчесто",
+    "wrong": [
+      "Станува двојно поголемо",
+      "Престанува да се менува",
+      "Се преместува надесно"
+    ],
+    "explanation": "Работи помалку отколку на Земјата.",
+    "en": {
+      "question": "What happens to the heart during long weightlessness?",
+      "answer": "It weakens and becomes rounder",
+      "wrong": [
+        "It doubles in size",
+        "It stops changing",
+        "It moves to the right"
+      ],
+      "explanation": "It works less than on Earth."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Кој проблем со видот се јавува кај некои астронаути по долги летови?",
+    "answer": "Отекување на очниот нерв и сплескување на окото",
+    "wrong": [
+      "Траен далтонизам",
+      "Вишок солзи",
+      "Промена на бојата на очите"
+    ],
+    "explanation": "Синдром SANS.",
+    "en": {
+      "question": "Which vision problem affects some astronauts after long flights?",
+      "answer": "Optic nerve swelling and a flattened eyeball",
+      "wrong": [
+        "Permanent colour blindness",
+        "Too many tears",
+        "A change of eye colour"
+      ],
+      "explanation": "The SANS syndrome."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Во низок притисок (под околу 6 kPa) телесните течности:",
+    "answer": "почнуваат да вријат на 37 °C",
+    "wrong": [
+      "мрзнат веднаш, и на собна температура",
+      "стануваат погусти од медот",
+      "воопшто не се менуваат"
+    ],
+    "explanation": "Армстронгова граница, на околу 19 km.",
+    "en": {
+      "question": "At low pressure (below about 6 kPa) body fluids:",
+      "answer": "begin to boil at 37 °C",
+      "wrong": [
+        "freeze at once, even in a warm room",
+        "become thicker than honey",
+        "do not change in any way"
+      ],
+      "explanation": "The Armstrong limit, at about 19 km."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Зошто астронаутите пред вселенска прошетка дишат чист кислород?",
+    "answer": "За да го исфрлат азотот и да избегнат декомпресија",
+    "wrong": [
+      "За да се загреат пред излегување на студ",
+      "За да им биде појасен говорот на радио",
+      "За да им се намали телесната тежина"
+    ],
+    "explanation": "Скафандерот има низок притисок.",
+    "en": {
+      "question": "Why do astronauts breathe pure oxygen before a spacewalk?",
+      "answer": "To flush out nitrogen and avoid decompression sickness",
+      "wrong": [
+        "To warm up before going into the cold",
+        "To make their speech clearer on the radio",
+        "To reduce their body weight"
+      ],
+      "explanation": "The suit has low pressure."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Кој материјал подобро штити од космичко зрачење по единица маса?",
+    "answer": "Материјали богати со водород, како полиетилен",
+    "wrong": [
+      "Тешки метали со голема густина, како олово",
+      "Тенки слоеви злато на вреќа",
+      "Обично прозорско стакло"
+    ],
+    "explanation": "Оловото создава секундарно зрачење.",
+    "en": {
+      "question": "Which shields better against cosmic rays per unit mass?",
+      "answer": "Hydrogen-rich materials like polyethylene",
+      "wrong": [
+        "Dense heavy metals such as lead",
+        "Thin layers of gold foil",
+        "Ordinary window glass"
+      ],
+      "explanation": "Lead creates secondary radiation."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Системот за животна поддршка со Сабатјеова реакција создава вода од:",
+    "answer": "CO₂ и водород",
+    "wrong": [
+      "азот и кислород",
+      "метан и хелиум",
+      "сол и песок"
+    ],
+    "explanation": "Како отпад се добива метан.",
+    "en": {
+      "question": "A life support system using the Sabatier reaction makes water from:",
+      "answer": "CO₂ and hydrogen",
+      "wrong": [
+        "nitrogen and oxygen",
+        "methane and helium",
+        "salt and sand"
+      ],
+      "explanation": "Methane is the by-product."
+    }
+  },
+  {
+    "category": "Право и иднина",
+    "question": "Договорот за вселената од 1967 година забранува:",
+    "answer": "присвојување на небесни тела и нуклеарно оружје во орбита",
+    "wrong": [
+      "сите летови со луѓе надвор од Земјата",
+      "снимање на туѓи држави од сателит",
+      "приватни компании да градат ракети"
+    ],
+    "explanation": "Го потпишале над 100 држави.",
+    "en": {
+      "question": "The 1967 Outer Space Treaty bans:",
+      "answer": "claiming celestial bodies and nuclear weapons in orbit",
+      "wrong": [
+        "all human flights beyond Earth",
+        "photographing other states by satellite",
+        "private companies building rockets"
+      ],
+      "explanation": "Over 100 states have joined."
+    }
+  },
+  {
+    "category": "Право и иднина",
+    "question": "Зошто мразот на Месечината е важен за идни мисии?",
+    "answer": "Може да даде вода, кислород и гориво",
+    "wrong": [
+      "Ја намалува опасната месечева прашина",
+      "Го зголемува притисокот на воздухот",
+      "Ја штити Месечината од метеорити"
+    ],
+    "explanation": "Со електролиза се добиваат водород и кислород.",
+    "en": {
+      "question": "Why is lunar ice important for future missions?",
+      "answer": "It can provide water, oxygen and fuel",
+      "wrong": [
+        "It cuts down the dangerous lunar dust",
+        "It raises the air pressure",
+        "It protects the Moon from meteorites"
+      ],
+      "explanation": "Electrolysis yields hydrogen and oxygen."
+    }
+  },
+  {
+    "category": "Право и иднина",
+    "question": "Вселенскиот лифт засега не е возможен главно бидејќи:",
+    "answer": "нема доволно цврст и лесен материјал",
+    "wrong": [
+      "Земјата е рамна",
+      "е премногу евтин",
+      "нема струја"
+    ],
+    "explanation": "Би барал кабел долг десетици илјади километри.",
+    "en": {
+      "question": "A space elevator is not yet possible mainly because:",
+      "answer": "no material is strong and light enough",
+      "wrong": [
+        "Earth is flat",
+        "it is too cheap",
+        "there is no electricity"
+      ],
+      "explanation": "It needs a cable tens of thousands of km long."
+    }
+  },
+  {
+    "category": "Право и иднина",
+    "question": "Сончевото едро се движи поради:",
+    "answer": "притисокот на светлината",
+    "wrong": [
+      "електричен мотор",
+      "ветер од Земјата",
+      "магнетен кабел"
+    ],
+    "explanation": "Јапонската IKAROS го докажала во 2010.",
+    "en": {
+      "question": "A solar sail moves because of:",
+      "answer": "light pressure",
+      "wrong": [
+        "an electric motor",
+        "wind from Earth",
+        "a magnetic cable"
+      ],
+      "explanation": "Japan's IKAROS proved it in 2010."
+    }
+  },
+  {
+    "category": "Право и иднина",
+    "question": "„Тераформирање“ значи:",
+    "answer": "менување на планета за да биде населива",
+    "wrong": [
+      "мапирање на терен",
+      "градење ракети",
+      "чистење орбита"
+    ],
+    "explanation": "Засега само идеја.",
+    "en": {
+      "question": "\"Terraforming\" means:",
+      "answer": "changing a planet to make it habitable",
+      "wrong": [
+        "mapping the terrain",
+        "building rockets",
+        "cleaning an orbit"
+      ],
+      "explanation": "It is only an idea so far."
+    }
+  },
+  {
+    "category": "Право и иднина",
+    "question": "Кое е главното правило на „Артемис-договорите“ за Месечината?",
+    "answer": "Мирна употреба и споделување на податоци",
+    "wrong": [
+      "Секоја држава добива по парче земја",
+      "Научните опити таму се забранети",
+      "Една држава управува со сите бази"
+    ],
+    "explanation": "Прв пат потпишани во 2020 година.",
+    "en": {
+      "question": "What is a main principle of the Artemis Accords?",
+      "answer": "Peaceful use and sharing of data",
+      "wrong": [
+        "Each state receives a plot of land",
+        "Scientific experiments are banned there",
+        "One state runs all the bases"
+      ],
+      "explanation": "First signed in 2020."
+    }
+  },
+  {
+    "category": "Право и иднина",
+    "question": "Колку пати треба да се зголеми Δv кај ракета за односот на маси од e да стане e³?",
+    "answer": "3 пати",
+    "wrong": [
+      "9 пати",
+      "2 пати",
+      "e пати"
+    ],
+    "explanation": "Δv е пропорционална на ln(m₀/m₁).",
+    "en": {
+      "question": "By what factor must Δv grow for a rocket's mass ratio to go from e to e³?",
+      "answer": "3 times",
+      "wrong": [
+        "9 times",
+        "2 times",
+        "e times"
+      ],
+      "explanation": "Δv is proportional to ln(m₀/m₁)."
+    }
+  },
+  {
+    "category": "Право и иднина",
+    "question": "Сателит на висина 36 000 km праќа сигнал до Земјата и назад. Колку најмалку трае тоа?",
+    "answer": "0,24 s",
+    "wrong": [
+      "0,12 s",
+      "2,4 s",
+      "0,02 s"
+    ],
+    "explanation": "72 000 : 300 000.",
+    "en": {
+      "question": "A signal goes to a satellite at 36,000 km and back. What is the minimum delay?",
+      "answer": "0.24 s",
+      "wrong": [
+        "0.12 s",
+        "2.4 s",
+        "0.02 s"
+      ],
+      "explanation": "72,000 ÷ 300,000."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "Која граница ја мина „Војаџер 1“ во 2012 година?",
+    "answer": "Хелиопаузата",
+    "wrong": [
+      "Кајперовиот појас",
+      "Ортовиот облак",
+      "Карманова линија"
+    ],
+    "explanation": "Потоа е во меѓуѕвездениот простор.",
+    "en": {
+      "question": "Which boundary did Voyager 1 cross in 2012?",
+      "answer": "The heliopause",
+      "wrong": [
+        "The Kuiper belt",
+        "The Oort cloud",
+        "The Kármán line"
+      ],
+      "explanation": "It is now in interstellar space."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "Кое ретко поставување на планетите овозможило „Големата турнеја“ на „Војаџер 2“?",
+    "answer": "Се случува на околу 175 години",
+    "wrong": [
+      "Се случува секоја година",
+      "На секои 12 години",
+      "Само еднаш досега"
+    ],
+    "explanation": "Посетил четири џинови.",
+    "en": {
+      "question": "How rare was the planetary alignment behind Voyager 2's \"Grand Tour\"?",
+      "answer": "About once in 175 years",
+      "wrong": [
+        "Every year",
+        "Every 12 years",
+        "Only once ever"
+      ],
+      "explanation": "It visited four giants."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "„Пионер 10“ прв:",
+    "answer": "мина низ астероидниот појас и крај Јупитер",
+    "wrong": [
+      "слета на Меркур",
+      "кружеше околу Сатурн",
+      "донесе прашина од комета"
+    ],
+    "explanation": "Во 1973 година.",
+    "en": {
+      "question": "Pioneer 10 was the first to:",
+      "answer": "cross the asteroid belt and pass Jupiter",
+      "wrong": [
+        "land on Mercury",
+        "orbit Saturn",
+        "return comet dust"
+      ],
+      "explanation": "In 1973."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "Мисијата „Стардаст“ користела аерогел за:",
+    "answer": "фаќање честички од комета",
+    "wrong": [
+      "топење мраз",
+      "задвижување",
+      "оладување на камерата"
+    ],
+    "explanation": "Најлесен цврст материјал, речиси само воздух.",
+    "en": {
+      "question": "The Stardust mission used aerogel to:",
+      "answer": "catch comet particles",
+      "wrong": [
+        "melt ice",
+        "propel itself",
+        "cool the camera"
+      ],
+      "explanation": "A very light solid, almost all air."
+    }
+  },
+  {
+    "category": "Сонди",
+    "question": "Зошто сондите со Сончеви панели тешко работат кај Сатурн?",
+    "answer": "Светлината е околу 90 пати послаба",
+    "wrong": [
+      "Прстените ја рефлектираат целата",
+      "Панелите се топат",
+      "Нема радиоврска"
+    ],
+    "explanation": "Опаѓа со квадратот на 9,5.",
+    "en": {
+      "question": "Why do solar-powered probes struggle at Saturn?",
+      "answer": "Sunlight is about 90 times weaker",
+      "wrong": [
+        "The rings reflect it all",
+        "The panels melt",
+        "There is no radio link"
+      ],
+      "explanation": "It falls with the square of 9.5."
+    }
+  }
+]

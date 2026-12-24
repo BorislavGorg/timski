@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Јаглехидрати",
+    "question": "Која е формулата на гликозата?",
+    "answer": "C₆H₁₂O₆",
+    "wrong": [
+      "C₁₂H₂₂O₁₁",
+      "C₂H₅OH",
+      "CH₂O"
+    ],
+    "explanation": "Исто ја има и фруктозата.",
+    "en": {
+      "question": "What is the formula of glucose?",
+      "answer": "C₆H₁₂O₆",
+      "wrong": [
+        "C₁₂H₂₂O₁₁",
+        "C₂H₅OH",
+        "CH₂O"
+      ],
+      "explanation": "Fructose has the same formula."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Од што е составена сахарозата?",
+    "answer": "Гликоза и фруктоза",
+    "wrong": [
+      "Гликоза и галактоза",
+      "Две гликози",
+      "Фруктоза и галактоза"
+    ],
+    "explanation": "Обичен шеќер.",
+    "en": {
+      "question": "What is sucrose made of?",
+      "answer": "Glucose and fructose",
+      "wrong": [
+        "Glucose and galactose",
+        "Two glucoses",
+        "Fructose and galactose"
+      ],
+      "explanation": "Ordinary sugar."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Од што е составена лактозата?",
+    "answer": "Гликоза и галактоза",
+    "wrong": [
+      "Гликоза и фруктоза",
+      "Две гликози",
+      "Две фруктози"
+    ],
+    "explanation": "Млечен шеќер.",
+    "en": {
+      "question": "What is lactose made of?",
+      "answer": "Glucose and galactose",
+      "wrong": [
+        "Glucose and fructose",
+        "Two glucoses",
+        "Two fructoses"
+      ],
+      "explanation": "Milk sugar."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Скробот и целулозата се од гликоза. Зошто целулозата не ја вариме?",
+    "answer": "Врските се поинаку насочени (β)",
+    "wrong": [
+      "Содржи метал",
+      "Е премногу мала",
+      "Нема јаглерод"
+    ],
+    "explanation": "Нашите ензими ги сечат само α-врските.",
+    "en": {
+      "question": "Starch and cellulose are both glucose. Why can we not digest cellulose?",
+      "answer": "Its bonds are oriented differently (β)",
+      "wrong": [
+        "It contains metal",
+        "It is too small",
+        "It has no carbon"
+      ],
+      "explanation": "Our enzymes cut only α bonds."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Кој полисахарид гради оклоп на инсекти и ракови?",
+    "answer": "Хитин",
+    "wrong": [
+      "Гликоген",
+      "Скроб",
+      "Инулин"
+    ],
+    "explanation": "Го има и во клеточниот ѕид на габите.",
+    "en": {
+      "question": "Which polysaccharide forms insect and crab shells?",
+      "answer": "Chitin",
+      "wrong": [
+        "Glycogen",
+        "Starch",
+        "Inulin"
+      ],
+      "explanation": "It is also in fungal cell walls."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Гликемискиот индекс покажува:",
+    "answer": "колку брзо храната го крева шеќерот во крвта",
+    "wrong": [
+      "колку маст има храната",
+      "колку е солена",
+      "колку вода содржи"
+    ],
+    "explanation": "Белиот леб има висок индекс.",
+    "en": {
+      "question": "The glycaemic index shows:",
+      "answer": "how fast food raises blood sugar",
+      "wrong": [
+        "how much fat food has",
+        "how salty it is",
+        "how much water it has"
+      ],
+      "explanation": "White bread has a high index."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Со кој реагенс се докажуваат редуцирачки шеќери како гликоза?",
+    "answer": "Бенедиктов (Фелингов)",
+    "wrong": [
+      "Јод",
+      "Лакмус",
+      "Биуретов"
+    ],
+    "explanation": "Се појавува црвенкав талог.",
+    "en": {
+      "question": "Which reagent detects reducing sugars such as glucose?",
+      "answer": "Benedict's (Fehling's)",
+      "wrong": [
+        "Iodine",
+        "Litmus",
+        "Biuret"
+      ],
+      "explanation": "A brick-red precipitate appears."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Кои елементи ги има во сите аминокиселини?",
+    "answer": "C, H, O и N",
+    "wrong": [
+      "C, H и O само",
+      "C, N и Fe",
+      "H, O и S"
+    ],
+    "explanation": "Некои имаат и сулфур.",
+    "en": {
+      "question": "Which elements are in every amino acid?",
+      "answer": "C, H, O and N",
+      "wrong": [
+        "Only C, H and O",
+        "C, N and Fe",
+        "H, O and S"
+      ],
+      "explanation": "Some also have sulfur."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Колку есенцијални аминокиселини мора да внесе возрасен човек со храна?",
+    "answer": "9",
+    "wrong": [
+      "20",
+      "3",
+      "12"
+    ],
+    "explanation": "Телото не може да ги создаде.",
+    "en": {
+      "question": "How many essential amino acids must an adult get from food?",
+      "answer": "9",
+      "wrong": [
+        "20",
+        "3",
+        "12"
+      ],
+      "explanation": "The body cannot make them."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Примарната структура на протеин е:",
+    "answer": "редоследот на аминокиселини",
+    "wrong": [
+      "целосниот тродимензионален облик",
+      "бројот на протеински ланци",
+      "бојата"
+    ],
+    "explanation": "Од неа зависи и крајниот облик.",
+    "en": {
+      "question": "A protein's primary structure is:",
+      "answer": "its amino acid sequence",
+      "wrong": [
+        "its full 3D shape",
+        "the number of chains",
+        "its colour"
+      ],
+      "explanation": "The final shape depends on it."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "α-спирала и β-плоча се дел од која структура?",
+    "answer": "Секундарна",
+    "wrong": [
+      "Примарна",
+      "Терциерна",
+      "Квартерна"
+    ],
+    "explanation": "Ги држат водородни врски.",
+    "en": {
+      "question": "The α-helix and β-sheet belong to which structure?",
+      "answer": "Secondary",
+      "wrong": [
+        "Primary",
+        "Tertiary",
+        "Quaternary"
+      ],
+      "explanation": "Hydrogen bonds hold them."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Хемоглобинот има четири ланци. Тоа е пример за:",
+    "answer": "квартерна структура",
+    "wrong": [
+      "примарна структура",
+      "мутација",
+      "полисахарид"
+    ],
+    "explanation": "Два α и два β ланци.",
+    "en": {
+      "question": "Haemoglobin has four chains. This is an example of:",
+      "answer": "quaternary structure",
+      "wrong": [
+        "primary structure",
+        "a mutation",
+        "a polysaccharide"
+      ],
+      "explanation": "Two α and two β chains."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Што прави трајната на косата на ниво на молекули?",
+    "answer": "Раскинува и повторно создава дисулфидни врски",
+    "wrong": [
+      "Додава целулоза",
+      "Ја боји ДНК",
+      "Ја отстранува водата засекогаш"
+    ],
+    "explanation": "Меѓу цистеини во кератинот.",
+    "en": {
+      "question": "What does a perm do to hair molecules?",
+      "answer": "It breaks and remakes disulfide bonds",
+      "wrong": [
+        "It adds cellulose",
+        "It dyes DNA",
+        "It removes water forever"
+      ],
+      "explanation": "Between cysteines in keratin."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Српеста анемија е последица на промена на:",
+    "answer": "една аминокиселина во хемоглобинот",
+    "wrong": [
+      "сите аминокиселини",
+      "бројот на коски",
+      "витамин C"
+    ],
+    "explanation": "Глутаминска киселина → валин.",
+    "en": {
+      "question": "Sickle cell anaemia results from a change of:",
+      "answer": "one amino acid in haemoglobin",
+      "wrong": [
+        "all amino acids",
+        "the number of bones",
+        "vitamin C"
+      ],
+      "explanation": "Glutamic acid → valine."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Биуретовиот тест (виолетова боја) докажува:",
+    "answer": "протеини",
+    "wrong": [
+      "скроб",
+      "масти",
+      "шеќер"
+    ],
+    "explanation": "Реагираат пептидните врски.",
+    "en": {
+      "question": "The biuret test (violet colour) detects:",
+      "answer": "proteins",
+      "wrong": [
+        "starch",
+        "fats",
+        "sugar"
+      ],
+      "explanation": "Peptide bonds react."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Моделот „клуч и брава“ опишува:",
+    "answer": "како супстратот се вклопува во ензимот",
+    "wrong": [
+      "како се отвора клетката",
+      "поделба на ДНК",
+      "движење на мускул"
+    ],
+    "explanation": "Активниот центар има посебен облик.",
+    "en": {
+      "question": "The \"lock and key\" model describes:",
+      "answer": "how a substrate fits an enzyme",
+      "wrong": [
+        "how a cell opens",
+        "DNA division",
+        "muscle movement"
+      ],
+      "explanation": "The active site has a specific shape."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Каков е оптималниот pH за пепсинот?",
+    "answer": "Околу 2",
+    "wrong": [
+      "Околу 7",
+      "Околу 9",
+      "Околу 12"
+    ],
+    "explanation": "Работи во киселиот желудник.",
+    "en": {
+      "question": "What is pepsin's optimum pH?",
+      "answer": "About 2",
+      "wrong": [
+        "About 7",
+        "About 9",
+        "About 12"
+      ],
+      "explanation": "It works in the acidic stomach."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Температурата расте од 20 на 37 °C. Активноста на човечки ензим:",
+    "answer": "расте",
+    "wrong": [
+      "опаѓа",
+      "не се менува",
+      "престанува"
+    ],
+    "explanation": "Над околу 45 °C почнува да се денатурира.",
+    "en": {
+      "question": "Temperature rises from 20 to 37 °C. A human enzyme's activity:",
+      "answer": "rises",
+      "wrong": [
+        "falls",
+        "stays the same",
+        "stops"
+      ],
+      "explanation": "Above about 45 °C it starts to denature."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Конкурентен инхибитор:",
+    "answer": "се врзува на активниот центар наместо супстратот",
+    "wrong": [
+      "го зголемува бројот на ензими",
+      "ја крева температурата",
+      "го раскинува супстратот"
+    ],
+    "explanation": "Повеќе супстрат го намалува ефектот.",
+    "en": {
+      "question": "A competitive inhibitor:",
+      "answer": "binds the active site instead of the substrate",
+      "wrong": [
+        "increases the number of enzymes",
+        "raises the temperature",
+        "cuts the substrate"
+      ],
+      "explanation": "More substrate weakens its effect."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Кој ензим го разградува водород пероксидот, па раната пени?",
+    "answer": "Каталаза",
+    "wrong": [
+      "Липаза",
+      "Амилаза",
+      "Пепсин"
+    ],
+    "explanation": "Настануваат вода и кислород.",
+    "en": {
+      "question": "Which enzyme breaks down hydrogen peroxide, making a wound foam?",
+      "answer": "Catalase",
+      "wrong": [
+        "Lipase",
+        "Amylase",
+        "Pepsin"
+      ],
+      "explanation": "Water and oxygen form."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Многу витамини од групата B служат како:",
+    "answer": "коензими",
+    "wrong": [
+      "хормони",
+      "антитела",
+      "резервна храна"
+    ],
+    "explanation": "Им помагаат на ензимите.",
+    "en": {
+      "question": "Many B vitamins act as:",
+      "answer": "coenzymes",
+      "wrong": [
+        "hormones",
+        "antibodies",
+        "food reserves"
+      ],
+      "explanation": "They help enzymes work."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Со која наставка најчесто завршуваат имињата на ензимите?",
+    "answer": "-аза",
+    "wrong": [
+      "-оза",
+      "-ол",
+      "-ан"
+    ],
+    "explanation": "Лактаза е ензим, лактоза шеќер.",
+    "en": {
+      "question": "Which ending do most enzyme names have?",
+      "answer": "-ase",
+      "wrong": [
+        "-ose",
+        "-ol",
+        "-ane"
+      ],
+      "explanation": "Lactase is an enzyme, lactose a sugar."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "Мембраната на клетката главно е од:",
+    "answer": "двоен слој фосфолипиди",
+    "wrong": [
+      "целулоза",
+      "еден слој скроб",
+      "коска"
+    ],
+    "explanation": "Со вметнати протеини.",
+    "en": {
+      "question": "The cell membrane is mainly:",
+      "answer": "a phospholipid bilayer",
+      "wrong": [
+        "cellulose",
+        "a single layer of starch",
+        "bone"
+      ],
+      "explanation": "With embedded proteins."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "Кој дел од фосфолипидот ја „сака“ водата?",
+    "answer": "Фосфатната глава",
+    "wrong": [
+      "Опашките од масни киселини",
+      "Двата",
+      "Ниту еден"
+    ],
+    "explanation": "Опашките се хидрофобни.",
+    "en": {
+      "question": "Which part of a phospholipid \"loves\" water?",
+      "answer": "The phosphate head",
+      "wrong": [
+        "The fatty acid tails",
+        "Both",
+        "Neither"
+      ],
+      "explanation": "The tails are hydrophobic."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "LDL-холестеролот се нарекува „лош“ бидејќи:",
+    "answer": "се таложи во ѕидовите на артериите",
+    "wrong": [
+      "го јаде црниот дроб",
+      "има лош вкус",
+      "го раствора калциумот"
+    ],
+    "explanation": "HDL го враќа во црниот дроб.",
+    "en": {
+      "question": "LDL cholesterol is called \"bad\" because it:",
+      "answer": "builds up in artery walls",
+      "wrong": [
+        "eats the liver",
+        "tastes bad",
+        "dissolves calcium"
+      ],
+      "explanation": "HDL carries it back to the liver."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "Што прави жолчката при варење?",
+    "answer": "Ги дроби мастите на ситни капки",
+    "wrong": [
+      "Ги вари протеините",
+      "Создава скроб",
+      "Го запира варењето"
+    ],
+    "explanation": "Емулгирање, за подобра работа на липазата.",
+    "en": {
+      "question": "What does bile do in digestion?",
+      "answer": "Breaks fats into tiny droplets",
+      "wrong": [
+        "Digests proteins",
+        "Makes starch",
+        "Stops digestion"
+      ],
+      "explanation": "Emulsification helps lipase."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "Од која молекула телото ги создава половите хормони?",
+    "answer": "Од холестерол",
+    "wrong": [
+      "Од целулоза",
+      "Од ДНК",
+      "Од витамин C"
+    ],
+    "explanation": "Тие се стероиди.",
+    "en": {
+      "question": "From which molecule does the body make sex hormones?",
+      "answer": "Cholesterol",
+      "wrong": [
+        "Cellulose",
+        "DNA",
+        "Vitamin C"
+      ],
+      "explanation": "They are steroids."
+    }
+  },
+  {
+    "category": "Метаболизам",
+    "question": "Што е метаболизам?",
+    "answer": "Сите хемиски реакции во организмот",
+    "wrong": [
+      "Само варењето",
+      "Само дишењето",
+      "Тежината на телото"
+    ],
+    "explanation": "Вклучува градење и разградување.",
+    "en": {
+      "question": "What is metabolism?",
+      "answer": "All chemical reactions in an organism",
+      "wrong": [
+        "Only digestion",
+        "Only breathing",
+        "Body weight"
+      ],
+      "explanation": "It includes building up and breaking down."
+    }
+  },
+  {
+    "category": "Метаболизам",
+    "question": "Катаболизам значи:",
+    "answer": "разградување на молекули со ослободување енергија",
+    "wrong": [
+      "градење молекули",
+      "раст на коски",
+      "спиење"
+    ],
+    "explanation": "Анаболизмот е градење.",
+    "en": {
+      "question": "Catabolism means:",
+      "answer": "breaking molecules down, releasing energy",
+      "wrong": [
+        "building molecules",
+        "bone growth",
+        "sleep"
+      ],
+      "explanation": "Anabolism is building up."
+    }
+  },
+  {
+    "category": "Метаболизам",
+    "question": "Гликоза + кислород → јаглерод диоксид + вода + енергија. Кој процес е ова?",
+    "answer": "Клеточно дишење",
+    "wrong": [
+      "Фотосинтеза",
+      "Ферментација",
+      "Осмоза"
+    ],
+    "explanation": "Обратно од фотосинтезата.",
+    "en": {
+      "question": "Glucose + oxygen → carbon dioxide + water + energy. Which process is this?",
+      "answer": "Cellular respiration",
+      "wrong": [
+        "Photosynthesis",
+        "Fermentation",
+        "Osmosis"
+      ],
+      "explanation": "The reverse of photosynthesis."
+    }
+  },
+  {
+    "category": "Метаболизам",
+    "question": "Каде во клетката се создава најмногу ATP?",
+    "answer": "Во митохондриите",
+    "wrong": [
+      "Во јадрото",
+      "Во мембраната",
+      "Во рибозомите"
+    ],
+    "explanation": "При аеробно дишење.",
+    "en": {
+      "question": "Where in a cell is most ATP made?",
+      "answer": "In mitochondria",
+      "wrong": [
+        "In the nucleus",
+        "In the membrane",
+        "In ribosomes"
+      ],
+      "explanation": "During aerobic respiration."
+    }
+  },
+  {
+    "category": "Метаболизам",
+    "question": "Што се добива од анаеробно разградување гликоза во квасец?",
+    "answer": "Етанол и CO₂",
+    "wrong": [
+      "Млечна киселина",
+      "Кислород и вода",
+      "Скроб"
+    ],
+    "explanation": "Алкохолна ферментација.",
+    "en": {
+      "question": "What does yeast get from glucose without oxygen?",
+      "answer": "Ethanol and CO₂",
+      "wrong": [
+        "Lactic acid",
+        "Oxygen and water",
+        "Starch"
+      ],
+      "explanation": "Alcoholic fermentation."
+    }
+  },
+  {
+    "category": "Метаболизам",
+    "question": "Кога ATP се разложува на ADP, се ослободува:",
+    "answer": "фосфат и енергија",
+    "wrong": [
+      "кислород",
+      "гликоза",
+      "протеин"
+    ],
+    "explanation": "Енергијата ја користи клетката.",
+    "en": {
+      "question": "When ATP breaks into ADP, it releases:",
+      "answer": "phosphate and energy",
+      "wrong": [
+        "oxygen",
+        "glucose",
+        "protein"
+      ],
+      "explanation": "The cell uses the energy."
+    }
+  },
+  {
+    "category": "Метаболизам",
+    "question": "При долго гладување телото создава:",
+    "answer": "кетонски тела од масти",
+    "wrong": [
+      "скроб од воздух",
+      "целулоза",
+      "витамин C"
+    ],
+    "explanation": "Здивот може да мириса на ацетон.",
+    "en": {
+      "question": "In long fasting the body makes:",
+      "answer": "ketone bodies from fat",
+      "wrong": [
+        "starch from air",
+        "cellulose",
+        "vitamin C"
+      ],
+      "explanation": "Breath may smell of acetone."
+    }
+  },
+  {
+    "category": "Метаболизам",
+    "question": "Во која форма цицачите го исфрлаат вишокот азот?",
+    "answer": "Уреа",
+    "wrong": [
+      "Амонијак",
+      "Нитрат",
+      "Протеин"
+    ],
+    "explanation": "Се создава во црниот дроб, а се исфрла преку бубрезите.",
+    "en": {
+      "question": "In what form do mammals excrete excess nitrogen?",
+      "answer": "Urea",
+      "wrong": [
+        "Ammonia",
+        "Nitrate",
+        "Protein"
+      ],
+      "explanation": "It is made in the liver and leaves via the kidneys."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Од што се состои нуклеотид?",
+    "answer": "Шеќер, фосфат и база",
+    "wrong": [
+      "Шеќер и маст",
+      "Две аминокиселини",
+      "Фосфат и калциум"
+    ],
+    "explanation": "Градбена единица на ДНК и РНК.",
+    "en": {
+      "question": "What does a nucleotide consist of?",
+      "answer": "A sugar, a phosphate and a base",
+      "wrong": [
+        "A sugar and a fat",
+        "Two amino acids",
+        "Phosphate and calcium"
+      ],
+      "explanation": "The building block of DNA and RNA."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Која база ја има во РНК, а ја нема во ДНК?",
+    "answer": "Урацил",
+    "wrong": [
+      "Тимин",
+      "Аденин",
+      "Гванин"
+    ],
+    "explanation": "Го заменува тиминот.",
+    "en": {
+      "question": "Which base is in RNA but not in DNA?",
+      "answer": "Uracil",
+      "wrong": [
+        "Thymine",
+        "Adenine",
+        "Guanine"
+      ],
+      "explanation": "It replaces thymine."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Во ДНК има 30% аденин. Колку има гванин?",
+    "answer": "20%",
+    "wrong": [
+      "30%",
+      "40%",
+      "70%"
+    ],
+    "explanation": "A = T, G = C: (100 − 60) : 2.",
+    "en": {
+      "question": "DNA has 30% adenine. How much guanine does it have?",
+      "answer": "20%",
+      "wrong": [
+        "30%",
+        "40%",
+        "70%"
+      ],
+      "explanation": "A = T, G = C: (100 − 60) ÷ 2."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Кој шеќер го има во ДНК?",
+    "answer": "Деоксирибоза",
+    "wrong": [
+      "Рибоза",
+      "Гликоза",
+      "Фруктоза"
+    ],
+    "explanation": "Оттаму е и името.",
+    "en": {
+      "question": "Which sugar is in DNA?",
+      "answer": "Deoxyribose",
+      "wrong": [
+        "Ribose",
+        "Glucose",
+        "Fructose"
+      ],
+      "explanation": "Hence the name."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Кои врски ги држат двата ланци на ДНК заедно?",
+    "answer": "Водородни",
+    "wrong": [
+      "Јонски",
+      "Пептидни",
+      "Метални"
+    ],
+    "explanation": "Лесно се раздвојуваат при копирање.",
+    "en": {
+      "question": "Which bonds hold DNA's two strands together?",
+      "answer": "Hydrogen",
+      "wrong": [
+        "Ionic",
+        "Peptide",
+        "Metallic"
+      ],
+      "explanation": "They separate easily for copying."
+    }
+  },
+  {
+    "category": "Витамини и минерали",
+    "question": "Недостиг на витамин D кај деца предизвикува:",
+    "answer": "рахитис",
+    "wrong": [
+      "скорбут",
+      "гушавост",
+      "анемија од железо"
+    ],
+    "explanation": "Меки и криви коски.",
+    "en": {
+      "question": "Vitamin D deficiency in children causes:",
+      "answer": "rickets",
+      "wrong": [
+        "scurvy",
+        "goitre",
+        "iron-deficiency anaemia"
+      ],
+      "explanation": "Soft, bent bones."
+    }
+  },
+  {
+    "category": "Витамини и минерали",
+    "question": "Недостиг на витамин B1 (тиамин) предизвикува:",
+    "answer": "бери-бери",
+    "wrong": [
+      "рахитис",
+      "скорбут",
+      "катаракта"
+    ],
+    "explanation": "Се јавувала кај исхрана само со полиран ориз.",
+    "en": {
+      "question": "Lack of vitamin B1 (thiamine) causes:",
+      "answer": "beriberi",
+      "wrong": [
+        "rickets",
+        "scurvy",
+        "cataract"
+      ],
+      "explanation": "It occurred in diets of polished rice."
+    }
+  },
+  {
+    "category": "Витамини и минерали",
+    "question": "Кој витамин е важен во рана бременост за нервната цевка?",
+    "answer": "Фолна киселина (B9)",
+    "wrong": [
+      "Витамин C",
+      "Витамин K",
+      "Витамин E"
+    ],
+    "explanation": "Се препорачува и пред бременоста.",
+    "en": {
+      "question": "Which vitamin is vital in early pregnancy for the neural tube?",
+      "answer": "Folic acid (B9)",
+      "wrong": [
+        "Vitamin C",
+        "Vitamin K",
+        "Vitamin E"
+      ],
+      "explanation": "It is advised even before pregnancy."
+    }
+  },
+  {
+    "category": "Витамини и минерали",
+    "question": "Витаминот C помага телото подобро да впие:",
+    "answer": "железо од растителна храна",
+    "wrong": [
+      "масти",
+      "јод од воздух",
+      "скроб"
+    ],
+    "explanation": "Затоа лимон на спанаќ е добра идеја.",
+    "en": {
+      "question": "Vitamin C helps the body absorb:",
+      "answer": "iron from plant food",
+      "wrong": [
+        "fats",
+        "iodine from air",
+        "starch"
+      ],
+      "explanation": "So lemon on spinach is a good idea."
+    }
+  },
+  {
+    "category": "Витамини и минерали",
+    "question": "Прекумерно земање на кој витамин може да биде отровно бидејќи се таложи?",
+    "answer": "A",
+    "wrong": [
+      "C",
+      "B2",
+      "B1"
+    ],
+    "explanation": "Растворлив е во маст.",
+    "en": {
+      "question": "Overdose of which vitamin can be toxic since it accumulates?",
+      "answer": "A",
+      "wrong": [
+        "C",
+        "B2",
+        "B1"
+      ],
+      "explanation": "It is fat-soluble."
+    }
+  },
+  {
+    "category": "Хормони",
+    "question": "Кај дијабетес тип 1 панкреасот:",
+    "answer": "создава премалку или воопшто не создава инсулин",
+    "wrong": [
+      "создава премногу инсулин",
+      "создава жолчка",
+      "е отстранет секогаш"
+    ],
+    "explanation": "Тип 2 почесто е отпорност на инсулин.",
+    "en": {
+      "question": "In type 1 diabetes the pancreas:",
+      "answer": "makes little or no insulin",
+      "wrong": [
+        "makes too much insulin",
+        "makes bile",
+        "is always removed"
+      ],
+      "explanation": "Type 2 is more often insulin resistance."
+    }
+  },
+  {
+    "category": "Хормони",
+    "question": "Кој хормон ја крева гликозата кога сме гладни?",
+    "answer": "Глукагон",
+    "wrong": [
+      "Инсулин",
+      "Мелатонин",
+      "Окситоцин"
+    ],
+    "explanation": "Го разградува гликогенот.",
+    "en": {
+      "question": "Which hormone raises glucose when we are hungry?",
+      "answer": "Glucagon",
+      "wrong": [
+        "Insulin",
+        "Melatonin",
+        "Oxytocin"
+      ],
+      "explanation": "It breaks down glycogen."
+    }
+  },
+  {
+    "category": "Хормони",
+    "question": "Кој минерал е потребен за хормоните на штитната жлезда?",
+    "answer": "Јод",
+    "wrong": [
+      "Железо",
+      "Флуор",
+      "Калиум"
+    ],
+    "explanation": "Затоа солта се јодира.",
+    "en": {
+      "question": "Which mineral do thyroid hormones need?",
+      "answer": "Iodine",
+      "wrong": [
+        "Iron",
+        "Fluorine",
+        "Potassium"
+      ],
+      "explanation": "So salt is iodised."
+    }
+  },
+  {
+    "category": "Хормони",
+    "question": "Кој хормон се врзува со стрес на подолг рок?",
+    "answer": "Кортизол",
+    "wrong": [
+      "Инсулин",
+      "Серотонин",
+      "Гастрин"
+    ],
+    "explanation": "Го лачи кората на надбубрежните жлезди.",
+    "en": {
+      "question": "Which hormone is linked with long-term stress?",
+      "answer": "Cortisol",
+      "wrong": [
+        "Insulin",
+        "Serotonin",
+        "Gastrin"
+      ],
+      "explanation": "The adrenal cortex releases it."
+    }
+  },
+  {
+    "category": "Хормони",
+    "question": "Кофеинот нè држи будни бидејќи го блокира дејството на:",
+    "answer": "аденозин",
+    "wrong": [
+      "инсулин",
+      "адреналин",
+      "витамин D"
+    ],
+    "explanation": "Аденозинот создава чувство на замор.",
+    "en": {
+      "question": "Caffeine keeps us awake by blocking:",
+      "answer": "adenosine",
+      "wrong": [
+        "insulin",
+        "adrenaline",
+        "vitamin D"
+      ],
+      "explanation": "Adenosine makes us feel tired."
+    }
+  }
+]

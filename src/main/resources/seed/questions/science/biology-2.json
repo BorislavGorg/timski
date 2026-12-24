@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Клетка",
+    "question": "Која органела е „енергетската централа“ на клетката?",
+    "answer": "Митохондријата",
+    "wrong": [
+      "Рибозомот",
+      "Голџиевиот апарат",
+      "Лизозомот"
+    ],
+    "explanation": "Во митохондриите се одвива клеточното дишење.",
+    "en": {
+      "question": "Which organelle is the \"powerhouse\" of the cell?",
+      "answer": "The mitochondrion",
+      "wrong": [
+        "The ribosome",
+        "The Golgi apparatus",
+        "The lysosome"
+      ],
+      "explanation": "Cellular respiration takes place in the mitochondria."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Во која органела се одвива фотосинтезата?",
+    "answer": "Хлоропластот",
+    "wrong": [
+      "Митохондријата",
+      "Јадрото",
+      "Вакуолата"
+    ],
+    "explanation": "Хлоропластите го содржат пигментот хлорофил.",
+    "en": {
+      "question": "In which organelle does photosynthesis take place?",
+      "answer": "The chloroplast",
+      "wrong": [
+        "The mitochondrion",
+        "The nucleus",
+        "The vacuole"
+      ],
+      "explanation": "Chloroplasts contain the pigment chlorophyll."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Каде во клетката се создаваат протеините?",
+    "answer": "Во рибозомите",
+    "wrong": [
+      "Во лизозомите",
+      "Во вакуолата",
+      "Во клеточниот ѕид"
+    ],
+    "explanation": "Рибозомите го „читаат“ генетскиот запис и според него ги склопуваат протеините.",
+    "en": {
+      "question": "Where in the cell are proteins made?",
+      "answer": "In the ribosomes",
+      "wrong": [
+        "In the lysosomes",
+        "In the vacuole",
+        "In the cell wall"
+      ],
+      "explanation": "Ribosomes \"read\" the genetic code and assemble proteins according to it."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Како се вика делбата на телесна клетка на две исти ќерки-клетки?",
+    "answer": "Митоза",
+    "wrong": [
+      "Мејоза",
+      "Осмоза",
+      "Фагоцитоза"
+    ],
+    "explanation": "Мејозата е делба при која се создаваат полови клетки.",
+    "en": {
+      "question": "What is the division of a body cell into two identical daughter cells called?",
+      "answer": "Mitosis",
+      "wrong": [
+        "Meiosis",
+        "Osmosis",
+        "Phagocytosis"
+      ],
+      "explanation": "Meiosis is the division that produces sex cells."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Како се вика минувањето на водата низ полупропустлива мембрана кон поконцентриран раствор?",
+    "answer": "Осмоза",
+    "wrong": [
+      "Дифузија",
+      "Фагоцитоза",
+      "Транспирација"
+    ],
+    "explanation": "Затоа сувото грозје набабрува кога ќе се стави во вода.",
+    "en": {
+      "question": "What is the passage of water through a semi-permeable membrane towards a more concentrated solution called?",
+      "answer": "Osmosis",
+      "wrong": [
+        "Diffusion",
+        "Phagocytosis",
+        "Transpiration"
+      ],
+      "explanation": "That is why raisins swell when they are put in water."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Како се викаат организмите чии клетки немаат вистинско јадро, како бактериите?",
+    "answer": "Прокариоти",
+    "wrong": [
+      "Еукариоти",
+      "Протисти",
+      "Габи"
+    ],
+    "explanation": "Кај прокариотите ДНК се наоѓа слободно во цитоплазмата.",
+    "en": {
+      "question": "What are organisms whose cells have no true nucleus, such as bacteria, called?",
+      "answer": "Prokaryotes",
+      "wrong": [
+        "Eukaryotes",
+        "Protists",
+        "Fungi"
+      ],
+      "explanation": "In prokaryotes the DNA lies freely in the cytoplasm."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Како се вика молекулата што ги носи наследните информации?",
+    "answer": "ДНК",
+    "wrong": [
+      "АТП",
+      "Хемоглобин",
+      "Холестерол"
+    ],
+    "explanation": "ДНК е кратенка од деоксирибонуклеинска киселина.",
+    "en": {
+      "question": "What is the molecule that carries hereditary information called?",
+      "answer": "DNA",
+      "wrong": [
+        "ATP",
+        "Haemoglobin",
+        "Cholesterol"
+      ],
+      "explanation": "DNA is short for deoxyribonucleic acid."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Каков облик има молекулата на ДНК?",
+    "answer": "Двојна спирала",
+    "wrong": [
+      "Тројна спирала",
+      "Права нишка",
+      "Мрежа од прстени"
+    ],
+    "explanation": "Структурата ја опишале Џејмс Вотсон и Френсис Крик во 1953 година.",
+    "en": {
+      "question": "What shape is the DNA molecule?",
+      "answer": "A double helix",
+      "wrong": [
+        "A triple helix",
+        "A straight thread",
+        "A network of rings"
+      ],
+      "explanation": "The structure was described by James Watson and Francis Crick in 1953."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Колку хромозоми има во телесната клетка на човекот?",
+    "answer": "46",
+    "wrong": [
+      "23",
+      "48",
+      "44"
+    ],
+    "explanation": "Хромозомите се во 23 пара, а половите клетки имаат по 23 хромозоми.",
+    "en": {
+      "question": "How many chromosomes are there in a human body cell?",
+      "answer": "46",
+      "wrong": [
+        "23",
+        "48",
+        "44"
+      ],
+      "explanation": "The chromosomes are arranged in 23 pairs, and sex cells have 23 chromosomes each."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Кои полови хромозоми ги има мажот?",
+    "answer": "XY",
+    "wrong": [
+      "XX",
+      "YY",
+      "X0"
+    ],
+    "explanation": "Жените имаат два X-хромозоми.",
+    "en": {
+      "question": "Which sex chromosomes do men have?",
+      "answer": "XY",
+      "wrong": [
+        "XX",
+        "YY",
+        "X0"
+      ],
+      "explanation": "Women have two X chromosomes."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Кој монах ги открил законите на наследувањето со опити на грашок?",
+    "answer": "Грегор Мендел",
+    "wrong": [
+      "Чарлс Дарвин",
+      "Луј Пастер",
+      "Карл Лине"
+    ],
+    "explanation": "Мендел се смета за основач на генетиката.",
+    "en": {
+      "question": "Which monk discovered the laws of inheritance through experiments with peas?",
+      "answer": "Gregor Mendel",
+      "wrong": [
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Carl Linnaeus"
+      ],
+      "explanation": "Mendel is considered the founder of genetics."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Како се вика трајната промена во ДНК?",
+    "answer": "Мутација",
+    "wrong": [
+      "Адаптација",
+      "Метаморфоза",
+      "Регенерација"
+    ],
+    "explanation": "Мутациите можат да бидат штетни, корисни или неутрални.",
+    "en": {
+      "question": "What is a permanent change in DNA called?",
+      "answer": "Mutation",
+      "wrong": [
+        "Adaptation",
+        "Metamorphosis",
+        "Regeneration"
+      ],
+      "explanation": "Mutations can be harmful, useful or neutral."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Како се вика делот од ДНК што носи упатство за една особина или за еден протеин?",
+    "answer": "Ген",
+    "wrong": [
+      "Хромозом",
+      "Нуклеотид",
+      "Рибозом"
+    ],
+    "explanation": "Човекот има околу 20.000 гени што кодираат протеини.",
+    "en": {
+      "question": "What is the section of DNA that carries the instructions for one trait or one protein called?",
+      "answer": "Gene",
+      "wrong": [
+        "Chromosome",
+        "Nucleotide",
+        "Ribosome"
+      ],
+      "explanation": "Humans have about 20,000 genes that code for proteins."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Кое животно, родено во 1996 година, е првиот цицач клониран од клетка на возрасен организам?",
+    "answer": "Овцата Доли",
+    "wrong": [
+      "Кучето Лајка",
+      "Шимпанзото Хам",
+      "Мајмунката Ејбл"
+    ],
+    "explanation": "Доли е клонирана во Шкотска; Лајка, Хам и Ејбл се познати по летовите во вселената.",
+    "en": {
+      "question": "Which animal, born in 1996, was the first mammal cloned from an adult cell?",
+      "answer": "Dolly the sheep",
+      "wrong": [
+        "Laika the dog",
+        "Ham the chimpanzee",
+        "Able the monkey"
+      ],
+      "explanation": "Dolly was cloned in Scotland; Laika, Ham and Able are known for their flights into space."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој орган ја создава жолчката и го прочистува телото од отровни материи?",
+    "answer": "Црниот дроб",
+    "wrong": [
+      "Панкреасот",
+      "Слезината",
+      "Жолчното ќесе"
+    ],
+    "explanation": "Жолчката се создава во црниот дроб, а се чува во жолчното ќесе.",
+    "en": {
+      "question": "Which organ produces bile and cleans the body of toxic substances?",
+      "answer": "The liver",
+      "wrong": [
+        "The pancreas",
+        "The spleen",
+        "The gallbladder"
+      ],
+      "explanation": "Bile is produced in the liver and stored in the gallbladder."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој хормон го намалува шеќерот во крвта?",
+    "answer": "Инсулин",
+    "wrong": [
+      "Адреналин",
+      "Тироксин",
+      "Тестостерон"
+    ],
+    "explanation": "Инсулинот го лачи панкреасот, а неговиот недостиг предизвикува дијабетес.",
+    "en": {
+      "question": "Which hormone lowers blood sugar?",
+      "answer": "Insulin",
+      "wrong": [
+        "Adrenaline",
+        "Thyroxine",
+        "Testosterone"
+      ],
+      "explanation": "Insulin is released by the pancreas, and a lack of it causes diabetes."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој хормон го лачат надбубрежните жлезди при стрес и опасност?",
+    "answer": "Адреналин",
+    "wrong": [
+      "Инсулин",
+      "Мелатонин",
+      "Естроген"
+    ],
+    "explanation": "Адреналинот го забрзува срцето и дишењето.",
+    "en": {
+      "question": "Which hormone do the adrenal glands release under stress and in danger?",
+      "answer": "Adrenaline",
+      "wrong": [
+        "Insulin",
+        "Melatonin",
+        "Oestrogen"
+      ],
+      "explanation": "Adrenaline speeds up the heart and breathing."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Колку литри крв има возрасен човек, приближно?",
+    "answer": "5",
+    "wrong": [
+      "1",
+      "10",
+      "15"
+    ],
+    "explanation": "Крвта сочинува околу 7–8% од масата на телото.",
+    "en": {
+      "question": "Roughly how many litres of blood does an adult have?",
+      "answer": "5",
+      "wrong": [
+        "1",
+        "10",
+        "15"
+      ],
+      "explanation": "Blood makes up about 7–8% of body mass."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Која е најмалата коска во човечкото тело?",
+    "answer": "Стремето во средното уво",
+    "wrong": [
+      "Чеканчето",
+      "Наковалната",
+      "Опашната коска"
+    ],
+    "explanation": "Стремето е долго околу 3 mm; заедно со чеканчето и наковалната го пренесува звукот.",
+    "en": {
+      "question": "What is the smallest bone in the human body?",
+      "answer": "The stirrup in the middle ear",
+      "wrong": [
+        "The hammer",
+        "The anvil",
+        "The tailbone"
+      ],
+      "explanation": "The stirrup is about 3 mm long; together with the hammer and anvil it transmits sound."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој е најголемиот мускул во човечкото тело?",
+    "answer": "Големиот седален мускул",
+    "wrong": [
+      "Бицепсот",
+      "Дијафрагмата",
+      "Делтоидниот мускул"
+    ],
+    "explanation": "Големиот седален мускул ни овозможува исправено стоење и одење.",
+    "en": {
+      "question": "What is the largest muscle in the human body?",
+      "answer": "The gluteus maximus",
+      "wrong": [
+        "The biceps",
+        "The diaphragm",
+        "The deltoid"
+      ],
+      "explanation": "The gluteus maximus (the large buttock muscle) allows us to stand and walk upright."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Каде се наоѓаат алвеолите, малите воздушни меурчиња?",
+    "answer": "Во белите дробови",
+    "wrong": [
+      "Во бубрезите",
+      "Во црниот дроб",
+      "Во цревата"
+    ],
+    "explanation": "Во алвеолите се врши размена на кислород и јаглерод диоксид.",
+    "en": {
+      "question": "Where are the alveoli, the tiny air sacs, found?",
+      "answer": "In the lungs",
+      "wrong": [
+        "In the kidneys",
+        "In the liver",
+        "In the intestines"
+      ],
+      "explanation": "Oxygen and carbon dioxide are exchanged in the alveoli."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој дел од окото ѝ дава боја на окото и ја менува големината на зеницата?",
+    "answer": "Шареницата (ирисот)",
+    "wrong": [
+      "Рожницата",
+      "Мрежницата",
+      "Леќата"
+    ],
+    "explanation": "Во темница шареницата ја шири зеницата, за да влезе повеќе светлина.",
+    "en": {
+      "question": "Which part of the eye gives it its colour and changes the size of the pupil?",
+      "answer": "The iris",
+      "wrong": [
+        "The cornea",
+        "The retina",
+        "The lens"
+      ],
+      "explanation": "In the dark the iris widens the pupil so that more light can enter."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Каде во окото се наоѓаат стапчињата и чепчињата, клетките осетливи на светлина?",
+    "answer": "Во мрежницата",
+    "wrong": [
+      "Во рожницата",
+      "Во шареницата",
+      "Во леќата"
+    ],
+    "explanation": "Чепчињата ги разликуваат боите, а стапчињата служат за гледање при слаба светлина.",
+    "en": {
+      "question": "Where in the eye are the rods and cones, the light-sensitive cells?",
+      "answer": "In the retina",
+      "wrong": [
+        "In the cornea",
+        "In the iris",
+        "In the lens"
+      ],
+      "explanation": "Cones distinguish colours, and rods are used for seeing in dim light."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Како се викаат крвните садови што ја носат крвта од срцето кон телото?",
+    "answer": "Артерии",
+    "wrong": [
+      "Вени",
+      "Капилари",
+      "Лимфни садови"
+    ],
+    "explanation": "Најголемата артерија е аортата.",
+    "en": {
+      "question": "What are the blood vessels that carry blood from the heart to the body called?",
+      "answer": "Arteries",
+      "wrong": [
+        "Veins",
+        "Capillaries",
+        "Lymph vessels"
+      ],
+      "explanation": "The largest artery is the aorta."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Која крвна група се смета за „универзален давател“ на црвени крвни зрнца?",
+    "answer": "0 негативна",
+    "wrong": [
+      "AB позитивна",
+      "A позитивна",
+      "B негативна"
+    ],
+    "explanation": "AB позитивна, пак, е универзален примател.",
+    "en": {
+      "question": "Which blood group is considered the \"universal donor\" of red blood cells?",
+      "answer": "O negative",
+      "wrong": [
+        "AB positive",
+        "A positive",
+        "B negative"
+      ],
+      "explanation": "AB positive, on the other hand, is the universal recipient."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Колку шуплини (преткомори и комори) има човечкото срце вкупно?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Срцето има две преткомори и две комори.",
+    "en": {
+      "question": "How many chambers (atria and ventricles) does the human heart have in total?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "6"
+      ],
+      "explanation": "The heart has two atria and two ventricles."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој витамин телото го создава во кожата под дејство на сончевата светлина?",
+    "answer": "Витамин D",
+    "wrong": [
+      "Витамин C",
+      "Витамин A",
+      "Витамин K"
+    ],
+    "explanation": "Витаминот D е важен за врзувањето на калциумот во коските.",
+    "en": {
+      "question": "Which vitamin does the body make in the skin under the influence of sunlight?",
+      "answer": "Vitamin D",
+      "wrong": [
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin K"
+      ],
+      "explanation": "Vitamin D is important for building calcium into the bones."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Каде во телото се создаваат крвните клетки?",
+    "answer": "Во коскената срцевина",
+    "wrong": [
+      "Во срцето",
+      "Во бубрезите",
+      "Во белите дробови"
+    ],
+    "explanation": "Коскената срцевина е мекото ткиво во внатрешноста на многу коски.",
+    "en": {
+      "question": "Where in the body are blood cells made?",
+      "answer": "In the bone marrow",
+      "wrong": [
+        "In the heart",
+        "In the kidneys",
+        "In the lungs"
+      ],
+      "explanation": "Bone marrow is the soft tissue inside many bones."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кој гас растенијата го ослободуваат при фотосинтезата?",
+    "answer": "Кислород",
+    "wrong": [
+      "Јаглерод диоксид",
+      "Азот",
+      "Водород"
+    ],
+    "explanation": "Речиси целиот кислород во атмосферата потекнува од фотосинтезата.",
+    "en": {
+      "question": "Which gas do plants release during photosynthesis?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "explanation": "Almost all the oxygen in the atmosphere comes from photosynthesis."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Како се вика испарувањето на водата низ листовите на растенијата?",
+    "answer": "Транспирација",
+    "wrong": [
+      "Фотосинтеза",
+      "Осмоза",
+      "Респирација"
+    ],
+    "explanation": "Најголем дел од водата излегува низ долната страна на листовите.",
+    "en": {
+      "question": "What is the evaporation of water through the leaves of plants called?",
+      "answer": "Transpiration",
+      "wrong": [
+        "Photosynthesis",
+        "Osmosis",
+        "Respiration"
+      ],
+      "explanation": "Most of the water leaves through the underside of the leaves."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Како се вика пренесувањето на поленот до тучникот на цветот?",
+    "answer": "Опрашување",
+    "wrong": [
+      "Оплодување",
+      "Ртење",
+      "Калемење"
+    ],
+    "explanation": "Опрашувањето го вршат ветерот, инсектите, птиците и други животни.",
+    "en": {
+      "question": "What is the transfer of pollen to the pistil of a flower called?",
+      "answer": "Pollination",
+      "wrong": [
+        "Fertilisation",
+        "Germination",
+        "Grafting"
+      ],
+      "explanation": "Pollination is carried out by wind, insects, birds and other animals."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Како се размножуваат папратите?",
+    "answer": "Со спори",
+    "wrong": [
+      "Со семиња",
+      "Со луковици",
+      "Само со калемење"
+    ],
+    "explanation": "Спорите се развиваат во купчиња на долната страна на листовите.",
+    "en": {
+      "question": "How do ferns reproduce?",
+      "answer": "By spores",
+      "wrong": [
+        "By seeds",
+        "By bulbs",
+        "Only by grafting"
+      ],
+      "explanation": "The spores develop in clusters on the underside of the leaves."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кои растенија ги имаат семињата во шишарки, а не во плодови?",
+    "answer": "Голосемените (иглолисните)",
+    "wrong": [
+      "Скриеносемените",
+      "Мововите",
+      "Папратите"
+    ],
+    "explanation": "Борот, елата и смреката се голосемени растенија.",
+    "en": {
+      "question": "Which plants have their seeds in cones rather than in fruits?",
+      "answer": "Gymnosperms (conifers)",
+      "wrong": [
+        "Flowering plants",
+        "Mosses",
+        "Ferns"
+      ],
+      "explanation": "Pine, fir and spruce are gymnosperms."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кое растение е меѓу најбрзорастечките на светот, со раст и до околу 90 cm за еден ден?",
+    "answer": "Бамбусот",
+    "wrong": [
+      "Секвојата",
+      "Пченката",
+      "Еукалиптусот"
+    ],
+    "explanation": "Бамбусот е всушност трева, а не дрво.",
+    "en": {
+      "question": "Which plant is among the fastest growing in the world, growing up to about 90 cm in a day?",
+      "answer": "Bamboo",
+      "wrong": [
+        "Sequoia",
+        "Maize",
+        "Eucalyptus"
+      ],
+      "explanation": "Bamboo is actually a grass, not a tree."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кои организми се составени од габа и алга што живеат заедно?",
+    "answer": "Лишаите",
+    "wrong": [
+      "Мововите",
+      "Папратите",
+      "Коралите"
+    ],
+    "explanation": "Лишаите се класичен пример за симбиоза.",
+    "en": {
+      "question": "Which organisms are made up of a fungus and an alga living together?",
+      "answer": "Lichens",
+      "wrong": [
+        "Mosses",
+        "Ferns",
+        "Corals"
+      ],
+      "explanation": "Lichens are a classic example of symbiosis."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кој е најголемиот копнен цицач?",
+    "answer": "Африканскиот слон",
+    "wrong": [
+      "Белиот носорог",
+      "Нилскиот коњ",
+      "Жирафата"
+    ],
+    "explanation": "Возрасен мажјак може да тежи и над 6 тони.",
+    "en": {
+      "question": "What is the largest land mammal?",
+      "answer": "The African elephant",
+      "wrong": [
+        "The white rhinoceros",
+        "The hippopotamus",
+        "The giraffe"
+      ],
+      "explanation": "An adult male can weigh more than 6 tonnes."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Колку срца има октоподот?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "8"
+    ],
+    "explanation": "Две срца пумпаат крв низ жабрите, а едно низ останатиот дел од телото.",
+    "en": {
+      "question": "How many hearts does an octopus have?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "8"
+      ],
+      "explanation": "Two hearts pump blood through the gills, and one through the rest of the body."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кои цицачи можат вистински да летаат?",
+    "answer": "Лилјаците",
+    "wrong": [
+      "Летечките верверички",
+      "Колибрите",
+      "Летечките риби"
+    ],
+    "explanation": "Летечките верверички само лебдат, колибрите се птици, а летечките риби се риби.",
+    "en": {
+      "question": "Which mammals can truly fly?",
+      "answer": "Bats",
+      "wrong": [
+        "Flying squirrels",
+        "Hummingbirds",
+        "Flying fish"
+      ],
+      "explanation": "Flying squirrels only glide, hummingbirds are birds, and flying fish are fish."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое животно има најдолга бременост меѓу цицачите?",
+    "answer": "Слонот",
+    "wrong": [
+      "Синиот кит",
+      "Жирафата",
+      "Носорогот"
+    ],
+    "explanation": "Бременоста кај слоновите трае околу 22 месеци.",
+    "en": {
+      "question": "Which animal has the longest pregnancy among mammals?",
+      "answer": "The elephant",
+      "wrong": [
+        "The blue whale",
+        "The giraffe",
+        "The rhinoceros"
+      ],
+      "explanation": "Pregnancy in elephants lasts about 22 months."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кои од овие животни се водоземци?",
+    "answer": "Жабите и саламандрите",
+    "wrong": [
+      "Змиите и гуштерите",
+      "Делфините и фоките",
+      "Желките и крокодилите"
+    ],
+    "explanation": "Водоземците живеат и во вода и на копно, а нивните ларви дишат со жабри.",
+    "en": {
+      "question": "Which of these animals are amphibians?",
+      "answer": "Frogs and salamanders",
+      "wrong": [
+        "Snakes and lizards",
+        "Dolphins and seals",
+        "Turtles and crocodiles"
+      ],
+      "explanation": "Amphibians live both in water and on land, and their larvae breathe with gills."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Која птица може да лета и наназад?",
+    "answer": "Колибрито",
+    "wrong": [
+      "Орелот",
+      "Ластовицата",
+      "Бувот"
+    ],
+    "explanation": "Колибрите мавтаат со крилјата многу десетици пати во секунда.",
+    "en": {
+      "question": "Which bird can also fly backwards?",
+      "answer": "The hummingbird",
+      "wrong": [
+        "The eagle",
+        "The swallow",
+        "The owl"
+      ],
+      "explanation": "Hummingbirds beat their wings many dozens of times per second."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Колку очи имаат повеќето пајаци?",
+    "answer": "8",
+    "wrong": [
+      "2",
+      "6",
+      "4"
+    ],
+    "explanation": "Повеќето пајаци имаат осум очи, иако некои видови имаат помалку.",
+    "en": {
+      "question": "How many eyes do most spiders have?",
+      "answer": "8",
+      "wrong": [
+        "2",
+        "6",
+        "4"
+      ],
+      "explanation": "Most spiders have eight eyes, although some species have fewer."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Со што се хранат коалите?",
+    "answer": "Со листови од еукалиптус",
+    "wrong": [
+      "Со бамбус",
+      "Со инсекти",
+      "Со трева"
+    ],
+    "explanation": "Еукалиптусот е отровен за повеќето животни, но коалите можат да го сварат.",
+    "en": {
+      "question": "What do koalas eat?",
+      "answer": "Eucalyptus leaves",
+      "wrong": [
+        "Bamboo",
+        "Insects",
+        "Grass"
+      ],
+      "explanation": "Eucalyptus is poisonous to most animals, but koalas can digest it."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кои морски животни градат гребени од своите варовнички скелети?",
+    "answer": "Коралите",
+    "wrong": [
+      "Медузите",
+      "Морските ѕвезди",
+      "Сунѓерите"
+    ],
+    "explanation": "Големиот корален гребен во Австралија е најголемата структура создадена од живи организми.",
+    "en": {
+      "question": "Which sea animals build reefs from their limestone skeletons?",
+      "answer": "Corals",
+      "wrong": [
+        "Jellyfish",
+        "Starfish",
+        "Sponges"
+      ],
+      "explanation": "The Great Barrier Reef in Australia is the largest structure made by living organisms."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кој цицач несе јајца?",
+    "answer": "Платипусот (птицоклунот)",
+    "wrong": [
+      "Кенгурот",
+      "Коалата",
+      "Делфинот"
+    ],
+    "explanation": "Платипусот и ехидната се единствените цицачи што несат јајца.",
+    "en": {
+      "question": "Which mammal lays eggs?",
+      "answer": "The platypus",
+      "wrong": [
+        "The kangaroo",
+        "The koala",
+        "The dolphin"
+      ],
+      "explanation": "The platypus and the echidna are the only mammals that lay eggs."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Како се вика заеднички живот на два организма во кој и двата имаат корист?",
+    "answer": "Мутуализам",
+    "wrong": [
+      "Паразитизам",
+      "Конкуренција",
+      "Предаторство"
+    ],
+    "explanation": "Пример е опрашувањето: пчелата добива нектар, а цветот е опрашен.",
+    "en": {
+      "question": "What is it called when two organisms live together and both benefit?",
+      "answer": "Mutualism",
+      "wrong": [
+        "Parasitism",
+        "Competition",
+        "Predation"
+      ],
+      "explanation": "Pollination is an example: the bee gets nectar, and the flower is pollinated."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Како се вика организам што живее на друг организам или во него и му штети?",
+    "answer": "Паразит",
+    "wrong": [
+      "Предатор",
+      "Производител",
+      "Разложувач"
+    ],
+    "explanation": "Крлежите, болвите и тенијата се паразити.",
+    "en": {
+      "question": "What is an organism that lives on or in another organism and harms it called?",
+      "answer": "Parasite",
+      "wrong": [
+        "Predator",
+        "Producer",
+        "Decomposer"
+      ],
+      "explanation": "Ticks, fleas and tapeworms are parasites."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Кои организми ги разложуваат мртвите растенија и животни?",
+    "answer": "Разложувачите, како габите и бактериите",
+    "wrong": [
+      "Производителите",
+      "Месојадите",
+      "Тревојадите"
+    ],
+    "explanation": "Разложувачите ги враќаат хранливите материи во почвата.",
+    "en": {
+      "question": "Which organisms break down dead plants and animals?",
+      "answer": "Decomposers, such as fungi and bacteria",
+      "wrong": [
+        "Producers",
+        "Carnivores",
+        "Herbivores"
+      ],
+      "explanation": "Decomposers return nutrients to the soil."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Како се вика заедницата на живите организми со нивната нежива средина на едно место?",
+    "answer": "Екосистем",
+    "wrong": [
+      "Популација",
+      "Вид",
+      "Генофонд"
+    ],
+    "explanation": "Езерото, шумата и ливадата се примери за екосистеми.",
+    "en": {
+      "question": "What is the community of living organisms together with their non-living environment in one place called?",
+      "answer": "Ecosystem",
+      "wrong": [
+        "Population",
+        "Species",
+        "Gene pool"
+      ],
+      "explanation": "A lake, a forest and a meadow are examples of ecosystems."
+    }
+  },
+  {
+    "category": "Научници",
+    "question": "Кој француски научник ја создал вакцината против беснило и постапката пастеризација?",
+    "answer": "Луј Пастер",
+    "wrong": [
+      "Роберт Кох",
+      "Едвард Џенер",
+      "Александар Флеминг"
+    ],
+    "explanation": "Пастеризацијата ги уништува штетните микроорганизми во млекото и во виното.",
+    "en": {
+      "question": "Which French scientist created the rabies vaccine and the process of pasteurisation?",
+      "answer": "Louis Pasteur",
+      "wrong": [
+        "Robert Koch",
+        "Edward Jenner",
+        "Alexander Fleming"
+      ],
+      "explanation": "Pasteurisation destroys harmful microorganisms in milk and wine."
+    }
+  }
+]

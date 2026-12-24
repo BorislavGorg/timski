@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Именување",
+    "question": "Како се вика CH₃–CH₂–CH₃?",
+    "answer": "Пропан",
+    "wrong": [
+      "Етан",
+      "Бутан",
+      "Пропен"
+    ],
+    "explanation": "Три јаглерода, само единечни врски.",
+    "en": {
+      "question": "What is CH₃–CH₂–CH₃ called?",
+      "answer": "Propane",
+      "wrong": [
+        "Ethane",
+        "Butane",
+        "Propene"
+      ],
+      "explanation": "Three carbons, only single bonds."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Како се вика CH₂=CH₂?",
+    "answer": "Етен",
+    "wrong": [
+      "Етан",
+      "Етин",
+      "Метан"
+    ],
+    "explanation": "Познат и како етилен.",
+    "en": {
+      "question": "What is CH₂=CH₂ called?",
+      "answer": "Ethene",
+      "wrong": [
+        "Ethane",
+        "Ethyne",
+        "Methane"
+      ],
+      "explanation": "Also known as ethylene."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Како се вика CH₃–CH₂–OH?",
+    "answer": "Етанол",
+    "wrong": [
+      "Метанол",
+      "Етанал",
+      "Етан"
+    ],
+    "explanation": "Два јаглерода и OH-група.",
+    "en": {
+      "question": "What is CH₃–CH₂–OH called?",
+      "answer": "Ethanol",
+      "wrong": [
+        "Methanol",
+        "Ethanal",
+        "Ethane"
+      ],
+      "explanation": "Two carbons and an OH group."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Како се вика CH₃COOH?",
+    "answer": "Етанска (оцетна) киселина",
+    "wrong": [
+      "Метанска (мравја) киселина",
+      "Етанол",
+      "Пропанон"
+    ],
+    "explanation": "Два јаглерода и карбоксилна група.",
+    "en": {
+      "question": "What is CH₃COOH called?",
+      "answer": "Ethanoic (acetic) acid",
+      "wrong": [
+        "Methanoic (formic) acid",
+        "Ethanol",
+        "Propanone"
+      ],
+      "explanation": "Two carbons and a carboxyl group."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Колку јаглеродни атоми значи коренот „хекс-“?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "8"
+    ],
+    "explanation": "Хексан C₆H₁₄.",
+    "en": {
+      "question": "How many carbon atoms does the root \"hex-\" mean?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "8"
+      ],
+      "explanation": "Hexane C₆H₁₄."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Колку јаглеродни атоми има октанот?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "10",
+      "7"
+    ],
+    "explanation": "C₈H₁₈.",
+    "en": {
+      "question": "How many carbon atoms does octane have?",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "10",
+        "7"
+      ],
+      "explanation": "C₈H₁₈."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Каде е двојната врска во бут-2-ен?",
+    "answer": "Меѓу вториот и третиот јаглерод",
+    "wrong": [
+      "Меѓу првиот и вториот",
+      "На крајот",
+      "Нема двојна врска"
+    ],
+    "explanation": "CH₃–CH=CH–CH₃.",
+    "en": {
+      "question": "Where is the double bond in but-2-ene?",
+      "answer": "Between the second and third carbon",
+      "wrong": [
+        "Between the first and second",
+        "At the end",
+        "There is none"
+      ],
+      "explanation": "CH₃–CH=CH–CH₃."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Што значи „2-метил“ во 2-метилпропан?",
+    "answer": "Група CH₃ на вториот јаглерод",
+    "wrong": [
+      "Два метана",
+      "Двојна врска",
+      "Два алкохола"
+    ],
+    "explanation": "Разгранет изомер на бутанот.",
+    "en": {
+      "question": "What does \"2-methyl\" mean in 2-methylpropane?",
+      "answer": "A CH₃ group on the second carbon",
+      "wrong": [
+        "Two methanes",
+        "A double bond",
+        "Two alcohols"
+      ],
+      "explanation": "A branched isomer of butane."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Пропанон е систематското име на:",
+    "answer": "ацетон",
+    "wrong": [
+      "етер",
+      "оцет",
+      "глицерол"
+    ],
+    "explanation": "Растворувач за лак за нокти.",
+    "en": {
+      "question": "Propanone is the systematic name of:",
+      "answer": "acetone",
+      "wrong": [
+        "ether",
+        "vinegar",
+        "glycerol"
+      ],
+      "explanation": "A nail polish solvent."
+    }
+  },
+  {
+    "category": "Именување",
+    "question": "Како се вика најпростиот алдехид, чиј раствор е формалин?",
+    "answer": "Метанал (формалдехид)",
+    "wrong": [
+      "Етанал",
+      "Пропанон",
+      "Метанол"
+    ],
+    "explanation": "Порано за чување биолошки примероци.",
+    "en": {
+      "question": "What is the simplest aldehyde, whose solution is formalin?",
+      "answer": "Methanal (formaldehyde)",
+      "wrong": [
+        "Ethanal",
+        "Propanone",
+        "Methanol"
+      ],
+      "explanation": "Formerly used to preserve specimens."
+    }
+  },
+  {
+    "category": "Функционални групи",
+    "question": "Која функционална група е –COOH?",
+    "answer": "Карбоксилна",
+    "wrong": [
+      "Хидроксилна",
+      "Амино",
+      "Кето"
+    ],
+    "explanation": "Ја имаат карбоксилните киселини.",
+    "en": {
+      "question": "Which functional group is –COOH?",
+      "answer": "Carboxyl",
+      "wrong": [
+        "Hydroxyl",
+        "Amino",
+        "Keto"
+      ],
+      "explanation": "Carboxylic acids have it."
+    }
+  },
+  {
+    "category": "Функционални групи",
+    "question": "Која функционална група е –NH₂?",
+    "answer": "Амино",
+    "wrong": [
+      "Нитро",
+      "Карбоксилна",
+      "Хидроксилна"
+    ],
+    "explanation": "Ја има во амините и аминокиселините.",
+    "en": {
+      "question": "Which functional group is –NH₂?",
+      "answer": "Amino",
+      "wrong": [
+        "Nitro",
+        "Carboxyl",
+        "Hydroxyl"
+      ],
+      "explanation": "It is in amines and amino acids."
+    }
+  },
+  {
+    "category": "Функционални групи",
+    "question": "По што се разликува алдехид од кетон?",
+    "answer": "Кај алдехидот C=O е на крајот на веригата",
+    "wrong": [
+      "Алдехидот нема кислород",
+      "Кетонот е метал",
+      "Кетонот нема јаглерод"
+    ],
+    "explanation": "Кај кетонот C=O е во внатрешноста.",
+    "en": {
+      "question": "How does an aldehyde differ from a ketone?",
+      "answer": "Its C=O is at the end of the chain",
+      "wrong": [
+        "It has no oxygen",
+        "A ketone is a metal",
+        "A ketone has no carbon"
+      ],
+      "explanation": "In a ketone C=O is inside the chain."
+    }
+  },
+  {
+    "category": "Функционални групи",
+    "question": "Која група ги поврзува аминокиселините во протеин?",
+    "answer": "Пептидна (амидна) врска",
+    "wrong": [
+      "Јонска врска",
+      "Естерска врска",
+      "Метална врска"
+    ],
+    "explanation": "Се ослободува молекула вода.",
+    "en": {
+      "question": "Which bond joins amino acids in a protein?",
+      "answer": "A peptide (amide) bond",
+      "wrong": [
+        "An ionic bond",
+        "An ester bond",
+        "A metallic bond"
+      ],
+      "explanation": "A water molecule is released."
+    }
+  },
+  {
+    "category": "Функционални групи",
+    "question": "Глицеролот има три OH-групи. Тој е:",
+    "answer": "тривалентен алкохол",
+    "wrong": [
+      "киселина",
+      "алдехид",
+      "алкен"
+    ],
+    "explanation": "Гради масти со масни киселини.",
+    "en": {
+      "question": "Glycerol has three OH groups. It is a:",
+      "answer": "trihydric alcohol",
+      "wrong": [
+        "acid",
+        "aldehyde",
+        "alkene"
+      ],
+      "explanation": "It builds fats with fatty acids."
+    }
+  },
+  {
+    "category": "Функционални групи",
+    "question": "Каков мирис типично имаат нижите амини?",
+    "answer": "На риба",
+    "wrong": [
+      "На ванила",
+      "На јаболко",
+      "Немаат мирис"
+    ],
+    "explanation": "Затоа на рибата ѝ се додава лимон.",
+    "en": {
+      "question": "What smell do lower amines typically have?",
+      "answer": "Fishy",
+      "wrong": [
+        "Vanilla",
+        "Apple",
+        "None"
+      ],
+      "explanation": "So lemon is added to fish."
+    }
+  },
+  {
+    "category": "Функционални групи",
+    "question": "Каков раствор даваат карбоксилните киселини во вода?",
+    "answer": "Слабо кисел",
+    "wrong": [
+      "Силно базен",
+      "Неутрален",
+      "Солен"
+    ],
+    "explanation": "Тие се слаби киселини.",
+    "en": {
+      "question": "What solution do carboxylic acids give in water?",
+      "answer": "Weakly acidic",
+      "wrong": [
+        "Strongly basic",
+        "Neutral",
+        "Salty"
+      ],
+      "explanation": "They are weak acids."
+    }
+  },
+  {
+    "category": "Изомери",
+    "question": "Колку структурни изомери има бутанот C₄H₁₀?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "n-бутан и 2-метилпропан.",
+    "en": {
+      "question": "How many structural isomers does butane C₄H₁₀ have?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "n-Butane and 2-methylpropane."
+    }
+  },
+  {
+    "category": "Изомери",
+    "question": "Колку структурни изомери има пентанот C₅H₁₂?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "5",
+      "4"
+    ],
+    "explanation": "n-пентан, 2-метилбутан и 2,2-диметилпропан.",
+    "en": {
+      "question": "How many structural isomers does pentane C₅H₁₂ have?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "5",
+        "4"
+      ],
+      "explanation": "n-Pentane, 2-methylbutane and 2,2-dimethylpropane."
+    }
+  },
+  {
+    "category": "Изомери",
+    "question": "Етанол и диметил етер имаат иста формула C₂H₆O. Тие се:",
+    "answer": "изомери",
+    "wrong": [
+      "изотопи",
+      "алотропи",
+      "полимери"
+    ],
+    "explanation": "Различна структура, различни својства.",
+    "en": {
+      "question": "Ethanol and dimethyl ether share the formula C₂H₆O. They are:",
+      "answer": "isomers",
+      "wrong": [
+        "isotopes",
+        "allotropes",
+        "polymers"
+      ],
+      "explanation": "Different structure, different properties."
+    }
+  },
+  {
+    "category": "Изомери",
+    "question": "Кај цис-изомерот истите групи се:",
+    "answer": "на иста страна од двојната врска",
+    "wrong": [
+      "на спротивни страни",
+      "на различни молекули",
+      "отстранети"
+    ],
+    "explanation": "Кај транс се на спротивни.",
+    "en": {
+      "question": "In a cis isomer the same groups are:",
+      "answer": "on the same side of the double bond",
+      "wrong": [
+        "on opposite sides",
+        "on different molecules",
+        "removed"
+      ],
+      "explanation": "In trans they are opposite."
+    }
+  },
+  {
+    "category": "Изомери",
+    "question": "Кои масти се поврзуваат со поголем ризик за срцето?",
+    "answer": "Транс-мастите",
+    "wrong": [
+      "Маслиновото масло",
+      "Омега-3",
+      "Ниедни"
+    ],
+    "explanation": "Настануваат при делумно хидрогенирање.",
+    "en": {
+      "question": "Which fats are linked to higher heart risk?",
+      "answer": "Trans fats",
+      "wrong": [
+        "Olive oil",
+        "Omega-3",
+        "None"
+      ],
+      "explanation": "They form in partial hydrogenation."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Со што се докажува двојна врска?",
+    "answer": "Обезбојува бромна вода",
+    "wrong": [
+      "Станува сина со јод",
+      "Мириса на оцет",
+      "Ја заматува варовата вода"
+    ],
+    "explanation": "Бромот се додава на врската.",
+    "en": {
+      "question": "How is a double bond detected?",
+      "answer": "It decolourises bromine water",
+      "wrong": [
+        "It turns blue with iodine",
+        "It smells of vinegar",
+        "It clouds limewater"
+      ],
+      "explanation": "Bromine adds across the bond."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Етен + H₂ → етан. Каква реакција е ова?",
+    "answer": "Адиција (хидрогенирање)",
+    "wrong": [
+      "Супституција",
+      "Елиминација",
+      "Горење"
+    ],
+    "explanation": "Двојната врска станува единечна.",
+    "en": {
+      "question": "Ethene + H₂ → ethane. What reaction is this?",
+      "answer": "Addition (hydrogenation)",
+      "wrong": [
+        "Substitution",
+        "Elimination",
+        "Combustion"
+      ],
+      "explanation": "The double bond becomes single."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Метан + Cl₂ → хлорометан + HCl (со светлина). Каква реакција е ова?",
+    "answer": "Супституција",
+    "wrong": [
+      "Адиција",
+      "Полимеризација",
+      "Неутрализација"
+    ],
+    "explanation": "Хлор заменува водород.",
+    "en": {
+      "question": "Methane + Cl₂ → chloromethane + HCl (with light). What reaction is this?",
+      "answer": "Substitution",
+      "wrong": [
+        "Addition",
+        "Polymerisation",
+        "Neutralisation"
+      ],
+      "explanation": "Chlorine replaces hydrogen."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Што се добива од етанол и оцетна киселина (со катализатор)?",
+    "answer": "Етил ацетат и вода",
+    "wrong": [
+      "Етан и кислород",
+      "Метанол и вода",
+      "Сапун"
+    ],
+    "explanation": "Естер со мирис на лепак или круша.",
+    "en": {
+      "question": "What do ethanol and acetic acid give (with a catalyst)?",
+      "answer": "Ethyl acetate and water",
+      "wrong": [
+        "Ethane and oxygen",
+        "Methanol and water",
+        "Soap"
+      ],
+      "explanation": "An ester with a glue- or pear-like smell."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Како маргаринот се добива од масло?",
+    "answer": "Со хидрогенирање",
+    "wrong": [
+      "Со замрзнување",
+      "Со филтрирање",
+      "Со додавање сол"
+    ],
+    "explanation": "Двојните врски се заситуваат.",
+    "en": {
+      "question": "How is margarine traditionally made from oil?",
+      "answer": "By hydrogenation",
+      "wrong": [
+        "By freezing",
+        "By filtering",
+        "By adding salt"
+      ],
+      "explanation": "Double bonds become saturated."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Долгите јаглеводороди се кршат во пократки со:",
+    "answer": "крекување",
+    "wrong": [
+      "дестилација",
+      "ферментација",
+      "кристализација"
+    ],
+    "explanation": "Така се добива повеќе бензин.",
+    "en": {
+      "question": "Long hydrocarbons are broken into shorter ones by:",
+      "answer": "cracking",
+      "wrong": [
+        "distillation",
+        "fermentation",
+        "crystallisation"
+      ],
+      "explanation": "This gives more petrol."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Со оксидација на етанол прво се добива:",
+    "answer": "етанал",
+    "wrong": [
+      "метан",
+      "етен",
+      "глицерол"
+    ],
+    "explanation": "Потоа оцетна киселина.",
+    "en": {
+      "question": "Oxidation of ethanol first gives:",
+      "answer": "ethanal",
+      "wrong": [
+        "methane",
+        "ethene",
+        "glycerol"
+      ],
+      "explanation": "Then acetic acid."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Кој реагенс дава „сребрено огледало“ со алдехиди?",
+    "answer": "Толенсов реагенс",
+    "wrong": [
+      "Јоден раствор",
+      "Варова вода",
+      "Лакмус"
+    ],
+    "explanation": "Кетоните обично не реагираат.",
+    "en": {
+      "question": "Which reagent gives a \"silver mirror\" with aldehydes?",
+      "answer": "Tollens' reagent",
+      "wrong": [
+        "Iodine solution",
+        "Limewater",
+        "Litmus"
+      ],
+      "explanation": "Ketones usually do not react."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Колку мола O₂ се потребни за согорување на 1 mol пропан C₃H₈?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "4",
+      "8"
+    ],
+    "explanation": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
+    "en": {
+      "question": "How many moles of O₂ burn 1 mol of propane C₃H₈?",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "4",
+        "8"
+      ],
+      "explanation": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O."
+    }
+  },
+  {
+    "category": "Нафта и горива",
+    "question": "Што значи октанскиот број на бензинот?",
+    "answer": "Отпорност на самозапалување",
+    "wrong": [
+      "Количество осум-јаглеродни молекули",
+      "Цена по литар",
+      "Густина"
+    ],
+    "explanation": "Повисок број, помало детонирање.",
+    "en": {
+      "question": "What does petrol's octane number mean?",
+      "answer": "Resistance to knocking",
+      "wrong": [
+        "The number of eight-carbon molecules",
+        "Price per litre",
+        "Density"
+      ],
+      "explanation": "A higher number, less knocking."
+    }
+  },
+  {
+    "category": "Нафта и горива",
+    "question": "Која фракција од нафтата врие на највисока температура?",
+    "answer": "Битумен",
+    "wrong": [
+      "Бензин",
+      "Керозин",
+      "Гас"
+    ],
+    "explanation": "Се користи за асфалт.",
+    "en": {
+      "question": "Which crude oil fraction boils at the highest temperature?",
+      "answer": "Bitumen",
+      "wrong": [
+        "Petrol",
+        "Kerosene",
+        "Gas"
+      ],
+      "explanation": "It is used for asphalt."
+    }
+  },
+  {
+    "category": "Нафта и горива",
+    "question": "Кој дел од нафтата се користи за млазни авиони?",
+    "answer": "Керозин",
+    "wrong": [
+      "Битумен",
+      "Бензин",
+      "Парафин"
+    ],
+    "explanation": "Мрзне на многу ниска температура.",
+    "en": {
+      "question": "Which oil fraction powers jet aircraft?",
+      "answer": "Kerosene",
+      "wrong": [
+        "Bitumen",
+        "Petrol",
+        "Paraffin wax"
+      ],
+      "explanation": "It freezes at a very low temperature."
+    }
+  },
+  {
+    "category": "Нафта и горива",
+    "question": "Од што се прави биодизелот?",
+    "answer": "Од растителни масла и метанол",
+    "wrong": [
+      "Од јаглен и вода",
+      "Од песок и сол",
+      "Од железо"
+    ],
+    "explanation": "Со трансестерификација.",
+    "en": {
+      "question": "What is biodiesel made from?",
+      "answer": "Vegetable oils and methanol",
+      "wrong": [
+        "Coal and water",
+        "Sand and salt",
+        "Iron"
+      ],
+      "explanation": "By transesterification."
+    }
+  },
+  {
+    "category": "Нафта и горива",
+    "question": "Како се менува точката на вриење со подолга верига кај алканите?",
+    "answer": "Расте",
+    "wrong": [
+      "Опаѓа",
+      "Не се менува",
+      "Станува нула"
+    ],
+    "explanation": "Посилни меѓумолекулски сили.",
+    "en": {
+      "question": "How does the boiling point change with chain length in alkanes?",
+      "answer": "It rises",
+      "wrong": [
+        "It falls",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "explanation": "Stronger intermolecular forces."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Каде најчесто се користи PVC?",
+    "answer": "За цевки и прозорци",
+    "wrong": [
+      "За шишиња за вода",
+      "За батерии",
+      "За хартија"
+    ],
+    "explanation": "Поливинил хлорид.",
+    "en": {
+      "question": "Where is PVC mostly used?",
+      "answer": "Pipes and window frames",
+      "wrong": [
+        "Water bottles",
+        "Batteries",
+        "Paper"
+      ],
+      "explanation": "Polyvinyl chloride."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "По што се разликува термопластика од термореактивна пластика?",
+    "answer": "Може повторно да се стопи и обликува",
+    "wrong": [
+      "Не може да се стопи",
+      "Содржи метал",
+      "Е секогаш црна"
+    ],
+    "explanation": "Бакелитот е термореактивен.",
+    "en": {
+      "question": "How does a thermoplastic differ from a thermoset?",
+      "answer": "It can be melted and reshaped",
+      "wrong": [
+        "It cannot be melted",
+        "It contains metal",
+        "It is always black"
+      ],
+      "explanation": "Bakelite is a thermoset."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Од кој материјал се влакната во непробојни елеци?",
+    "answer": "Кевлар",
+    "wrong": [
+      "Памук",
+      "Вискоза",
+      "Волна"
+    ],
+    "explanation": "Ароматичен полиамид.",
+    "en": {
+      "question": "Which fibre is used in bulletproof vests?",
+      "answer": "Kevlar",
+      "wrong": [
+        "Cotton",
+        "Viscose",
+        "Wool"
+      ],
+      "explanation": "An aromatic polyamide."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "При поликондензација, покрај полимерот, се добива и:",
+    "answer": "мала молекула како вода",
+    "wrong": [
+      "злато",
+      "кислород",
+      "ништо"
+    ],
+    "explanation": "Така настануваат најлонот и PET.",
+    "en": {
+      "question": "Condensation polymerisation gives, besides the polymer:",
+      "answer": "a small molecule such as water",
+      "wrong": [
+        "gold",
+        "oxygen",
+        "nothing"
+      ],
+      "explanation": "Nylon and PET form this way."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Тефлонот е отпорен бидејќи врските меѓу јаглерод и ___ се многу силни.",
+    "answer": "флуор",
+    "wrong": [
+      "водород",
+      "железо",
+      "натриум"
+    ],
+    "explanation": "Затоа храната не се лепи.",
+    "en": {
+      "question": "Teflon is resistant because the bonds between carbon and ___ are very strong.",
+      "answer": "fluorine",
+      "wrong": [
+        "hydrogen",
+        "iron",
+        "sodium"
+      ],
+      "explanation": "So food does not stick."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Кој биоразградлив полимер се добива од пченкарен скроб и се користи за 3D-печатење?",
+    "answer": "PLA",
+    "wrong": [
+      "PVC",
+      "PTFE",
+      "PS"
+    ],
+    "explanation": "Полимлечна киселина.",
+    "en": {
+      "question": "Which biodegradable polymer from maize starch is used for 3D printing?",
+      "answer": "PLA",
+      "wrong": [
+        "PVC",
+        "PTFE",
+        "PS"
+      ],
+      "explanation": "Polylactic acid."
+    }
+  },
+  {
+    "category": "Ароматични соединенија",
+    "question": "Која е формулата на бензенот?",
+    "answer": "C₆H₆",
+    "wrong": [
+      "C₆H₁₂",
+      "C₆H₁₄",
+      "C₅H₁₀"
+    ],
+    "explanation": "Прстен со делокализирани електрони.",
+    "en": {
+      "question": "What is the formula of benzene?",
+      "answer": "C₆H₆",
+      "wrong": [
+        "C₆H₁₂",
+        "C₆H₁₄",
+        "C₅H₁₀"
+      ],
+      "explanation": "A ring with delocalised electrons."
+    }
+  },
+  {
+    "category": "Ароматични соединенија",
+    "question": "Зошто бензенот денес се избегнува во производи?",
+    "answer": "Предизвикува рак",
+    "wrong": [
+      "Мириса на риба",
+      "Прескап е",
+      "Не се раствора во ништо"
+    ],
+    "explanation": "Докажан канцероген.",
+    "en": {
+      "question": "Why is benzene avoided in products today?",
+      "answer": "It causes cancer",
+      "wrong": [
+        "It smells of fish",
+        "It is too expensive",
+        "It dissolves in nothing"
+      ],
+      "explanation": "A proven carcinogen."
+    }
+  },
+  {
+    "category": "Ароматични соединенија",
+    "question": "Бензенов прстен со OH-група е:",
+    "answer": "фенол",
+    "wrong": [
+      "толуен",
+      "анилин",
+      "нафталин"
+    ],
+    "explanation": "Некогаш се користел како антисептик.",
+    "en": {
+      "question": "A benzene ring with an OH group is:",
+      "answer": "phenol",
+      "wrong": [
+        "toluene",
+        "aniline",
+        "naphthalene"
+      ],
+      "explanation": "It was once used as an antiseptic."
+    }
+  },
+  {
+    "category": "Ароматични соединенија",
+    "question": "Експлозивот TNT е изведен од:",
+    "answer": "толуен",
+    "wrong": [
+      "метан",
+      "глицерол",
+      "ацетон"
+    ],
+    "explanation": "Тринитротолуен.",
+    "en": {
+      "question": "The explosive TNT is derived from:",
+      "answer": "toluene",
+      "wrong": [
+        "methane",
+        "glycerol",
+        "acetone"
+      ],
+      "explanation": "Trinitrotoluene."
+    }
+  },
+  {
+    "category": "Ароматични соединенија",
+    "question": "Белите топчиња против молци некогаш биле од:",
+    "answer": "нафталин",
+    "wrong": [
+      "сапун",
+      "шеќер",
+      "парафин"
+    ],
+    "explanation": "Два споени бензенови прстени.",
+    "en": {
+      "question": "Mothballs were once made of:",
+      "answer": "naphthalene",
+      "wrong": [
+        "soap",
+        "sugar",
+        "paraffin"
+      ],
+      "explanation": "Two fused benzene rings."
+    }
+  },
+  {
+    "category": "Масти и сапуни",
+    "question": "Од што е составена молекула на маст (триглицерид)?",
+    "answer": "Глицерол и три масни киселини",
+    "wrong": [
+      "Три аминокиселини",
+      "Два шеќера",
+      "Етанол и сол"
+    ],
+    "explanation": "Поврзани се со естерски врски.",
+    "en": {
+      "question": "What does a fat molecule (triglyceride) consist of?",
+      "answer": "Glycerol and three fatty acids",
+      "wrong": [
+        "Three amino acids",
+        "Two sugars",
+        "Ethanol and salt"
+      ],
+      "explanation": "They are joined by ester bonds."
+    }
+  },
+  {
+    "category": "Масти и сапуни",
+    "question": "Незаситените масни киселини имаат:",
+    "answer": "барем една двојна врска",
+    "wrong": [
+      "само единечни врски",
+      "само азот",
+      "метален јон"
+    ],
+    "explanation": "Затоа маслата се течни.",
+    "en": {
+      "question": "Unsaturated fatty acids have:",
+      "answer": "at least one double bond",
+      "wrong": [
+        "only single bonds",
+        "only nitrogen",
+        "a metal ion"
+      ],
+      "explanation": "So oils are liquid."
+    }
+  },
+  {
+    "category": "Масти и сапуни",
+    "question": "Зошто сапунот лошо пени во тврда вода?",
+    "answer": "Создава нерастворлива сол со Ca²⁺ и Mg²⁺",
+    "wrong": [
+      "Водата е премногу студена",
+      "Водата нема кислород",
+      "Сапунот станува киселина"
+    ],
+    "explanation": "Детергентите подобро се снаоѓаат.",
+    "en": {
+      "question": "Why does soap lather poorly in hard water?",
+      "answer": "It forms insoluble salts with Ca²⁺ and Mg²⁺",
+      "wrong": [
+        "The water is too cold",
+        "The water has no oxygen",
+        "Soap becomes an acid"
+      ],
+      "explanation": "Detergents cope better."
+    }
+  }
+]

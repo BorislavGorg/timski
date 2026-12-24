@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Пребарување",
+    "question": "Кога A* сигурно наоѓа оптимално решение кај пребарување на дрво?",
+    "answer": "Кога хеуристиката никогаш не ја преценува цената",
+    "wrong": [
+      "Кога хеуристиката секогаш е поголема од цената",
+      "Кога сите чекори имаат различна цена",
+      "Кога графот нема циклуси"
+    ],
+    "explanation": "Таква хеуристика се вика прифатлива (admissible).",
+    "en": {
+      "question": "When does A* tree search surely find an optimal solution?",
+      "answer": "When the heuristic never overestimates the cost",
+      "wrong": [
+        "When the heuristic always exceeds the cost",
+        "When all steps have different costs",
+        "When the graph has no cycles"
+      ],
+      "explanation": "Such a heuristic is called admissible."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Што станува A* ако h(n) = 0 за секој јазол?",
+    "answer": "Дијкстрин алгоритам",
+    "wrong": [
+      "Алчно пребарување",
+      "Пребарување по длабочина",
+      "Искачување на рид"
+    ],
+    "explanation": "Тогаш се избира само според досегашната цена g.",
+    "en": {
+      "question": "What does A* become if h(n) = 0 for every node?",
+      "answer": "Dijkstra's algorithm",
+      "wrong": [
+        "Greedy search",
+        "Depth-first search",
+        "Hill climbing"
+      ],
+      "explanation": "It then chooses only by the cost so far, g."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "За сложувалката со 8 плочки имаме h₁ = погрешно поставени плочки и h₂ = збир на Менхетен-растојанија. Која е подобра?",
+    "answer": "h₂, бидејќи е прифатлива и секогаш барем колку h₁",
+    "wrong": [
+      "h₁, бидејќи дава помали броеви",
+      "h₂, бидејќи ја преценува цената",
+      "Подеднакво се добри секогаш"
+    ],
+    "explanation": "Повисока прифатлива хеуристика испитува помалку јазли.",
+    "en": {
+      "question": "For the 8-puzzle, h₁ = misplaced tiles and h₂ = sum of Manhattan distances. Which is better?",
+      "answer": "h₂, as it is admissible and always at least h₁",
+      "wrong": [
+        "h₁, because it gives smaller numbers",
+        "h₂, because it overestimates the cost",
+        "They are always equally good"
+      ],
+      "explanation": "A higher admissible heuristic expands fewer nodes."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Ако h₁ и h₂ се прифатливи, која нивна комбинација сигурно е прифатлива?",
+    "answer": "max(h₁, h₂)",
+    "wrong": [
+      "h₁ + h₂",
+      "h₁ · h₂",
+      "2 · h₁"
+    ],
+    "explanation": "Збирот може да ја надмине вистинската цена, а максимумот не.",
+    "en": {
+      "question": "If h₁ and h₂ are admissible, which combination is surely admissible?",
+      "answer": "max(h₁, h₂)",
+      "wrong": [
+        "h₁ + h₂",
+        "h₁ · h₂",
+        "2 · h₁"
+      ],
+      "explanation": "The sum may exceed the true cost, the maximum cannot."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Зошто итеративното продлабочување не е толку расипничко како што изгледа?",
+    "answer": "Повеќето јазли се на последното ниво",
+    "wrong": [
+      "Памети сè што посетило",
+      "Го прескокнува последното ниво",
+      "Секое ниво има ист број јазли"
+    ],
+    "explanation": "Со разгранување 10 повторувањето додава само околу 11%.",
+    "en": {
+      "question": "Why is iterative deepening less wasteful than it looks?",
+      "answer": "Most nodes are on the last level",
+      "wrong": [
+        "It remembers everything visited",
+        "It skips the last level",
+        "Every level has the same number of nodes"
+      ],
+      "explanation": "With branching factor 10 the repetition adds only about 11%."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Фактор на разгранување b и длабочина d: колкава меморија користи пребарувањето по длабочина (дрво)?",
+    "answer": "O(b · d)",
+    "wrong": [
+      "O(b^d)",
+      "O(d^b)",
+      "O(log d)"
+    ],
+    "explanation": "Ги памети само тековниот пат и браќата на неговите јазли.",
+    "en": {
+      "question": "With branching factor b and depth d, how much memory does depth-first tree search use?",
+      "answer": "O(b · d)",
+      "wrong": [
+        "O(b^d)",
+        "O(d^b)",
+        "O(log d)"
+      ],
+      "explanation": "It stores only the current path and the siblings of its nodes."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Двонасочно пребарување со b = 10 и решение на длабочина 6: колку јазли приближно на последните нивоа?",
+    "answer": "2 · 10³",
+    "wrong": [
+      "10⁶",
+      "6 · 10²",
+      "10¹²"
+    ],
+    "explanation": "Двете пребарувања се среќаваат на длабочина 3.",
+    "en": {
+      "question": "Bidirectional search with b = 10 and a solution at depth 6: roughly how many nodes on the last levels?",
+      "answer": "2 · 10³",
+      "wrong": [
+        "10⁶",
+        "6 · 10²",
+        "10¹²"
+      ],
+      "explanation": "The two searches meet at depth 3."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Со совршен редослед на потези, до која длабочина алфа-бета може да стигне за исто време како минимакс до d?",
+    "answer": "2d",
+    "wrong": [
+      "d + 1",
+      "d²",
+      "d / 2"
+    ],
+    "explanation": "Сложеноста паѓа од b^d на b^(d/2).",
+    "en": {
+      "question": "With perfect move ordering, what depth can alpha–beta reach in the time minimax takes to reach d?",
+      "answer": "2d",
+      "wrong": [
+        "d + 1",
+        "d²",
+        "d / 2"
+      ],
+      "explanation": "The complexity drops from b^d to b^(d/2)."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Што прави чекорот „симулација“ во Монте Карло пребарување на дрво (MCTS)?",
+    "answer": "Ја одигрува играта до крај за да ја процени позицијата",
+    "wrong": [
+      "Ги брише слабите гранки од дрвото",
+      "Го избира јазолот со најмалку деца",
+      "Го менува правилото на играта"
+    ],
+    "explanation": "Четирите чекори се избор, проширување, симулација и враќање наназад.",
+    "en": {
+      "question": "What does the simulation step of Monte Carlo tree search (MCTS) do?",
+      "answer": "Plays the game out to estimate the position",
+      "wrong": [
+        "Deletes weak branches from the tree",
+        "Selects the node with the fewest children",
+        "Changes the rules of the game"
+      ],
+      "explanation": "The four steps are selection, expansion, simulation and backpropagation."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Во UCT формулата, што го зголемува изборот на ретко посетен потег?",
+    "answer": "Членот за истражување √(ln N / n)",
+    "wrong": [
+      "Просечниот резултат на потегот",
+      "Длабочината на дрвото",
+      "Бројот на победи на противникот"
+    ],
+    "explanation": "Помало n дава поголем додаток, па потегот пак се проба.",
+    "en": {
+      "question": "In the UCT formula, what favours a rarely visited move?",
+      "answer": "The exploration term √(ln N / n)",
+      "wrong": [
+        "The move's average result",
+        "The depth of the tree",
+        "The opponent's number of wins"
+      ],
+      "explanation": "A smaller n gives a larger bonus, so the move is tried again."
+    }
+  },
+  {
+    "category": "Проблеми со ограничувања",
+    "question": "Што прави AC-3?",
+    "answer": "Отстранува вредности што немаат поддршка кај соседна променлива",
+    "wrong": [
+      "Избира случајна вредност за секоја променлива",
+      "Го брои бројот на решенија",
+      "Додава нови ограничувања од корисникот"
+    ],
+    "explanation": "Постигнува конзистентност по рабови и го намалува пребарувањето.",
+    "en": {
+      "question": "What does AC-3 do?",
+      "answer": "Removes values that have no support in a neighbouring variable",
+      "wrong": [
+        "Picks a random value for each variable",
+        "Counts the number of solutions",
+        "Adds new constraints from the user"
+      ],
+      "explanation": "It enforces arc consistency and reduces the search."
+    }
+  },
+  {
+    "category": "Проблеми со ограничувања",
+    "question": "X ∈ {1, 2, 3}, Y ∈ {1, 2, 3} и X < Y. Што останува по проверка на конзистентност?",
+    "answer": "X ∈ {1, 2}, Y ∈ {2, 3}",
+    "wrong": [
+      "X ∈ {1}, Y ∈ {3}",
+      "X ∈ {1, 2, 3}, Y ∈ {2, 3}",
+      "X ∈ {2, 3}, Y ∈ {1, 2}"
+    ],
+    "explanation": "X = 3 нема поголемо Y, а Y = 1 нема помало X.",
+    "en": {
+      "question": "X ∈ {1, 2, 3}, Y ∈ {1, 2, 3} and X < Y. What remains after enforcing arc consistency?",
+      "answer": "X ∈ {1, 2}, Y ∈ {2, 3}",
+      "wrong": [
+        "X ∈ {1}, Y ∈ {3}",
+        "X ∈ {1, 2, 3}, Y ∈ {2, 3}",
+        "X ∈ {2, 3}, Y ∈ {1, 2}"
+      ],
+      "explanation": "X = 3 has no larger Y, and Y = 1 has no smaller X."
+    }
+  },
+  {
+    "category": "Проблеми со ограничувања",
+    "question": "Која променлива ја избира хеуристиката MRV?",
+    "answer": "Онаа со најмалку преостанати вредности",
+    "wrong": [
+      "Онаа со најмногу вредности",
+      "Онаа што е прва по азбука",
+      "Онаа без ограничувања"
+    ],
+    "explanation": "Така неуспехот се открива што порано.",
+    "en": {
+      "question": "Which variable does the MRV heuristic choose?",
+      "answer": "The one with the fewest remaining values",
+      "wrong": [
+        "The one with the most values",
+        "The alphabetically first one",
+        "The one without constraints"
+      ],
+      "explanation": "Failure is thus detected as early as possible."
+    }
+  },
+  {
+    "category": "Проблеми со ограничувања",
+    "question": "Колку бои се потребни за секој пар соседи во граф-триаголник (3 меѓусебно поврзани јазли) да се разликува?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "4"
+    ],
+    "explanation": "Секој јазол е сосед со другите два, па сите мора да се различни.",
+    "en": {
+      "question": "How many colours are needed so that neighbours differ in a triangle graph (3 mutually connected nodes)?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "4"
+      ],
+      "explanation": "Each node neighbours the other two, so all must differ."
+    }
+  },
+  {
+    "category": "Логика и знаење",
+    "question": "Знаеме: P → Q и ¬Q. Што следува?",
+    "answer": "¬P",
+    "wrong": [
+      "P",
+      "Q",
+      "Ништо"
+    ],
+    "explanation": "Ова е modus tollens.",
+    "en": {
+      "question": "We know P → Q and ¬Q. What follows?",
+      "answer": "¬P",
+      "wrong": [
+        "P",
+        "Q",
+        "Nothing"
+      ],
+      "explanation": "This is modus tollens."
+    }
+  },
+  {
+    "category": "Логика и знаење",
+    "question": "Знаеме: P → Q и Q. Што следува за P?",
+    "answer": "Ништо сигурно",
+    "wrong": [
+      "P е точно",
+      "P е неточно",
+      "P и Q се еквивалентни"
+    ],
+    "explanation": "Заклучокот „P е точно“ е грешка наречена потврдување на последицата.",
+    "en": {
+      "question": "We know P → Q and Q. What follows about P?",
+      "answer": "Nothing certain",
+      "wrong": [
+        "P is true",
+        "P is false",
+        "P and Q are equivalent"
+      ],
+      "explanation": "Concluding \"P is true\" is the fallacy of affirming the consequent."
+    }
+  },
+  {
+    "category": "Логика и знаење",
+    "question": "Со резолуција од (A ∨ B) и (¬B ∨ C) се добива:",
+    "answer": "A ∨ C",
+    "wrong": [
+      "A ∧ C",
+      "B",
+      "¬A ∨ C"
+    ],
+    "explanation": "Спротивните литерали B и ¬B се поништуваат.",
+    "en": {
+      "question": "Resolution of (A ∨ B) and (¬B ∨ C) gives:",
+      "answer": "A ∨ C",
+      "wrong": [
+        "A ∧ C",
+        "B",
+        "¬A ∨ C"
+      ],
+      "explanation": "The complementary literals B and ¬B cancel out."
+    }
+  },
+  {
+    "category": "Логика и знаење",
+    "question": "Како се докажува тврдење Q со побивање (резолуција)?",
+    "answer": "Се додава ¬Q и се бара противречност",
+    "wrong": [
+      "Се додава Q и се проверуваат фактите",
+      "Се бројат моделите каде Q важи",
+      "Се отстрануваат сите правила со Q"
+    ],
+    "explanation": "Празната клаузула значи дека ¬Q не е можно.",
+    "en": {
+      "question": "How is Q proved by refutation (resolution)?",
+      "answer": "Add ¬Q and look for a contradiction",
+      "wrong": [
+        "Add Q and check the facts",
+        "Count the models where Q holds",
+        "Remove all rules with Q"
+      ],
+      "explanation": "The empty clause means that ¬Q is impossible."
+    }
+  },
+  {
+    "category": "Логика и знаење",
+    "question": "Која формула значи „Секој студент има барем еден пријател“?",
+    "answer": "∀x (S(x) → ∃y P(x, y))",
+    "wrong": [
+      "∃y ∀x (S(x) → P(x, y))",
+      "∀x (S(x) ∧ ∃y P(x, y))",
+      "∃x (S(x) → ∀y P(x, y))"
+    ],
+    "explanation": "Втората би значела дека сите имаат ист пријател.",
+    "en": {
+      "question": "Which formula means \"Every student has at least one friend\"?",
+      "answer": "∀x (S(x) → ∃y P(x, y))",
+      "wrong": [
+        "∃y ∀x (S(x) → P(x, y))",
+        "∀x (S(x) ∧ ∃y P(x, y))",
+        "∃x (S(x) → ∀y P(x, y))"
+      ],
+      "explanation": "The second would mean that all share the same friend."
+    }
+  },
+  {
+    "category": "Логика и знаење",
+    "question": "Што значи претпоставката за затворен свет?",
+    "answer": "Она што не е познато како точно се смета за неточно",
+    "wrong": [
+      "Сите факти се однапред познати на корисникот",
+      "Знаењето не може да се менува",
+      "Непознатото се смета за точно"
+    ],
+    "explanation": "Ако летот не е во распоредот, сметаме дека не постои.",
+    "en": {
+      "question": "What does the closed-world assumption mean?",
+      "answer": "What is not known to be true is taken as false",
+      "wrong": [
+        "All facts are known to the user in advance",
+        "Knowledge cannot be changed",
+        "The unknown is taken as true"
+      ],
+      "explanation": "If a flight is not in the timetable, we assume it does not exist."
+    }
+  },
+  {
+    "category": "Логика и знаење",
+    "question": "„Птиците летаат“, а потоа дознаваме дека Твити е пингвин и го повлекуваме заклучокот. Какво е ова расудување?",
+    "answer": "Немонотоно",
+    "wrong": [
+      "Монотоно",
+      "Дедуктивно полно",
+      "Кружно"
+    ],
+    "explanation": "Кај класичната логика нов факт никогаш не поништува стар заклучок.",
+    "en": {
+      "question": "\"Birds fly\", then we learn Tweety is a penguin and withdraw the conclusion. What kind of reasoning is it?",
+      "answer": "Non-monotonic",
+      "wrong": [
+        "Monotonic",
+        "Deductively complete",
+        "Circular"
+      ],
+      "explanation": "In classical logic a new fact never cancels an old conclusion."
+    }
+  },
+  {
+    "category": "Веројатност и одлуки",
+    "question": "Ризикот е 1%, тестот открива 90% болни, а лажно позитивни се 9%. Колкава е веројатноста позитивен да е болен?",
+    "answer": "Околу 9%",
+    "wrong": [
+      "Околу 90%",
+      "Околу 81%",
+      "Околу 50%"
+    ],
+    "explanation": "0,009 / (0,009 + 0,0891) ≈ 0,092.",
+    "en": {
+      "question": "The base rate is 1%, a test detects 90% of the ill and has 9% false positives. What is the chance that a positive person is ill?",
+      "answer": "About 9%",
+      "wrong": [
+        "About 90%",
+        "About 81%",
+        "About 50%"
+      ],
+      "explanation": "0.009 / (0.009 + 0.0891) ≈ 0.092."
+    }
+  },
+  {
+    "category": "Веројатност и одлуки",
+    "question": "Бејзова мрежа: A → C ← B. Што се случува со A и B кога ќе се дознае C?",
+    "answer": "Стануваат зависни",
+    "wrong": [
+      "Стануваат независни",
+      "Стануваат еднакви",
+      "Ништо, секогаш се зависни"
+    ],
+    "explanation": "Ако алармот се вклучил и имало земјотрес, кражба станува помалку веројатна.",
+    "en": {
+      "question": "Bayesian network: A → C ← B. What happens to A and B once C is known?",
+      "answer": "They become dependent",
+      "wrong": [
+        "They become independent",
+        "They become equal",
+        "Nothing, they are always dependent"
+      ],
+      "explanation": "If the alarm rang and there was an earthquake, a burglary becomes less likely."
+    }
+  },
+  {
+    "category": "Веројатност и одлуки",
+    "question": "Колку броеви се потребни за табелата на `P(C | A, B)` ако сите променливи се бинарни?",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "2",
+      "3"
+    ],
+    "explanation": "По еден број за секоја комбинација на A и B; другиот е 1 минус тој.",
+    "en": {
+      "question": "How many numbers are needed for the table `P(C | A, B)` if all variables are binary?",
+      "answer": "4",
+      "wrong": [
+        "8",
+        "2",
+        "3"
+      ],
+      "explanation": "One number per combination of A and B; the other is 1 minus it."
+    }
+  },
+  {
+    "category": "Веројатност и одлуки",
+    "question": "Избор A: сигурни 40. Избор B: 100 со веројатност 0,5, инаку 0. Што избира агент што ја максимизира очекуваната вредност?",
+    "answer": "B, очекувано 50",
+    "wrong": [
+      "A, очекувано 40",
+      "A, бидејќи е сигурно",
+      "Сеедно му е"
+    ],
+    "explanation": "0,5 · 100 = 50 > 40. Агент што избегнува ризик може да избере поинаку.",
+    "en": {
+      "question": "Option A: a sure 40. Option B: 100 with probability 0.5, otherwise 0. What does an agent maximising expected value choose?",
+      "answer": "B, expected 50",
+      "wrong": [
+        "A, expected 40",
+        "A, because it is certain",
+        "It is indifferent"
+      ],
+      "explanation": "0.5 · 100 = 50 > 40. A risk-averse agent may choose otherwise."
+    }
+  },
+  {
+    "category": "Веројатност и одлуки",
+    "question": "Што значи марковско својство?",
+    "answer": "Иднината зависи само од сегашната состојба",
+    "wrong": [
+      "Иднината е целосно предвидлива",
+      "Сите состојби се еднакво веројатни",
+      "Минатото повторно се случува"
+    ],
+    "explanation": "Целата потребна информација е во тековната состојба.",
+    "en": {
+      "question": "What does the Markov property mean?",
+      "answer": "The future depends only on the present state",
+      "wrong": [
+        "The future is fully predictable",
+        "All states are equally likely",
+        "The past happens again"
+      ],
+      "explanation": "All necessary information is in the current state."
+    }
+  },
+  {
+    "category": "Веројатност и одлуки",
+    "question": "Ланец: сончево → сончево 0,8; дождливо → сончево 0,4. Денес е сончево. Колкава е веројатноста да е сончево задутре?",
+    "answer": "0,72",
+    "wrong": [
+      "0,64",
+      "0,80",
+      "0,60"
+    ],
+    "explanation": "0,8 · 0,8 + 0,2 · 0,4 = 0,72.",
+    "en": {
+      "question": "A chain: sunny → sunny 0.8; rainy → sunny 0.4. Today is sunny. What is the chance that the day after tomorrow is sunny?",
+      "answer": "0.72",
+      "wrong": [
+        "0.64",
+        "0.80",
+        "0.60"
+      ],
+      "explanation": "0.8 · 0.8 + 0.2 · 0.4 = 0.72."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Награди 1, 1, 1 и фактор на намалување γ = 0,5. Колкава е вкупната намалена награда?",
+    "answer": "1,75",
+    "wrong": [
+      "3",
+      "1,5",
+      "2"
+    ],
+    "explanation": "1 + 0,5 + 0,25 = 1,75.",
+    "en": {
+      "question": "Rewards 1, 1, 1 and discount factor γ = 0.5. What is the discounted return?",
+      "answer": "1.75",
+      "wrong": [
+        "3",
+        "1.5",
+        "2"
+      ],
+      "explanation": "1 + 0.5 + 0.25 = 1.75."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Што се случува кога γ е блиску до 0?",
+    "answer": "Агентот гледа само на непосредната награда",
+    "wrong": [
+      "Агентот ги цени далечните награди најмногу",
+      "Агентот престанува да учи",
+      "Наградите стануваат негативни"
+    ],
+    "explanation": "Со γ блиску до 1 агентот е далековид.",
+    "en": {
+      "question": "What happens when γ is close to 0?",
+      "answer": "The agent cares only about the immediate reward",
+      "wrong": [
+        "The agent values distant rewards most",
+        "The agent stops learning",
+        "Rewards become negative"
+      ],
+      "explanation": "With γ close to 1 the agent is far-sighted."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Q(s, a) = 2, α = 0,5, награда 1, γ = 1, најдобро следно Q = 5. Колку е новото Q(s, a)?",
+    "answer": "4",
+    "wrong": [
+      "6",
+      "3",
+      "5"
+    ],
+    "explanation": "2 + 0,5 · (1 + 5 − 2) = 4.",
+    "en": {
+      "question": "Q(s, a) = 2, α = 0.5, reward 1, γ = 1, best next Q = 5. What is the new Q(s, a)?",
+      "answer": "4",
+      "wrong": [
+        "6",
+        "3",
+        "5"
+      ],
+      "explanation": "2 + 0.5 · (1 + 5 − 2) = 4."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Во што SARSA се разликува од Q-учењето?",
+    "answer": "Користи го навистина избраното следно дејство",
+    "wrong": [
+      "Не користи награди",
+      "Учи само од слики",
+      "Нема фактор на намалување"
+    ],
+    "explanation": "Затоа SARSA учи побезбедна патека ако истражувањето е ризично.",
+    "en": {
+      "question": "How does SARSA differ from Q-learning?",
+      "answer": "It uses the next action actually taken",
+      "wrong": [
+        "It uses no rewards",
+        "It learns only from images",
+        "It has no discount factor"
+      ],
+      "explanation": "SARSA therefore learns a safer path when exploration is risky."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Со ε-алчна политика и ε = 0,1 со 4 дејства, колкава е веројатноста да се избере најдоброто?",
+    "answer": "0,925",
+    "wrong": [
+      "0,9",
+      "0,1",
+      "0,975"
+    ],
+    "explanation": "0,9 + 0,1 / 4 = 0,925, бидејќи и случајниот избор може да го погоди.",
+    "en": {
+      "question": "With an ε-greedy policy, ε = 0.1 and 4 actions, what is the chance of choosing the best one?",
+      "answer": "0.925",
+      "wrong": [
+        "0.9",
+        "0.1",
+        "0.975"
+      ],
+      "explanation": "0.9 + 0.1 / 4 = 0.925, as the random choice may also hit it."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Агент добива награда само на крајот од партија со 200 потези. Како се вика тешкотијата да се знае кој потег бил заслужен?",
+    "answer": "Проблем на доделување заслуги",
+    "wrong": [
+      "Проблем на заглавување",
+      "Проблем на патувачки трговец",
+      "Проблем на рамнотежа"
+    ],
+    "explanation": "Затоа често се додаваат внимателно избрани меѓунагради.",
+    "en": {
+      "question": "An agent is rewarded only at the end of a 200-move game. What is the difficulty of knowing which move deserved it called?",
+      "answer": "The credit assignment problem",
+      "wrong": [
+        "The halting problem",
+        "The travelling salesman problem",
+        "The equilibrium problem"
+      ],
+      "explanation": "Carefully chosen intermediate rewards are often added."
+    }
+  },
+  {
+    "category": "Игри и повеќе агенти",
+    "question": "Во дилемата на затвореникот, што е Нешова рамнотежа?",
+    "answer": "Двајцата да признаат",
+    "wrong": [
+      "Двајцата да молчат",
+      "Едниот да молчи, другиот да признае",
+      "Нема рамнотежа"
+    ],
+    "explanation": "Никој сам не може да помине подобро со промена, иако молчењето на двајцата е подобро за обајцата.",
+    "en": {
+      "question": "In the prisoner's dilemma, what is the Nash equilibrium?",
+      "answer": "Both confess",
+      "wrong": [
+        "Both stay silent",
+        "One silent, the other confesses",
+        "There is no equilibrium"
+      ],
+      "explanation": "Neither can do better alone by changing, although mutual silence is better for both."
+    }
+  },
+  {
+    "category": "Игри и повеќе агенти",
+    "question": "Која стратегија во „камен-ножици-хартија“ не може да се искористи од противникот?",
+    "answer": "Секој избор со веројатност 1/3",
+    "wrong": [
+      "Секогаш камен",
+      "Наизменично камен и хартија",
+      "Повтори го потегот што победи"
+    ],
+    "explanation": "Секоја предвидлива шема му дава предност на противникот.",
+    "en": {
+      "question": "Which strategy in rock-paper-scissors cannot be exploited by an opponent?",
+      "answer": "Each choice with probability 1/3",
+      "wrong": [
+        "Always rock",
+        "Alternating rock and paper",
+        "Repeating the move that won"
+      ],
+      "explanation": "Any predictable pattern gives the opponent an advantage."
+    }
+  },
+  {
+    "category": "Игри и повеќе агенти",
+    "question": "Кај „затворена“ аукција по втора цена (Викри), колку вреди да понудиш ако предметот ти вреди 100?",
+    "answer": "100",
+    "wrong": [
+      "51",
+      "99",
+      "150"
+    ],
+    "explanation": "Плаќаш втора цена, па искрената понуда е доминантна стратегија.",
+    "en": {
+      "question": "In a sealed second-price (Vickrey) auction, what should you bid if the item is worth 100 to you?",
+      "answer": "100",
+      "wrong": [
+        "51",
+        "99",
+        "150"
+      ],
+      "explanation": "You pay the second price, so an honest bid is a dominant strategy."
+    }
+  },
+  {
+    "category": "Игри и повеќе агенти",
+    "question": "Зошто покерот бара друг пристап од шахот?",
+    "answer": "Дел од информациите се скриени",
+    "wrong": [
+      "Има помалку можни потези",
+      "Се игра со помалку луѓе",
+      "Нема победник"
+    ],
+    "explanation": "Програмите пресметуваат мешани стратегии наместо еден најдобар потег.",
+    "en": {
+      "question": "Why does poker need a different approach from chess?",
+      "answer": "Some of the information is hidden",
+      "wrong": [
+        "It has fewer possible moves",
+        "It is played by fewer people",
+        "It has no winner"
+      ],
+      "explanation": "Programs compute mixed strategies instead of a single best move."
+    }
+  },
+  {
+    "category": "Граници и безбедност",
+    "question": "Што тврди теоремата „нема бесплатен ручек“ (no free lunch)?",
+    "answer": "Ниеден алгоритам не е најдобар за сите можни проблеми",
+    "wrong": [
+      "Подобар алгоритам секогаш бара повеќе време",
+      "Секој алгоритам мора да се плати",
+      "Податоците за учење не смее да се делат"
+    ],
+    "explanation": "Затоа изборот зависи од претпоставките за конкретната задача.",
+    "en": {
+      "question": "What does the \"no free lunch\" theorem claim?",
+      "answer": "No algorithm is best on all possible problems",
+      "wrong": [
+        "A better algorithm always needs more time",
+        "Every algorithm must be paid for",
+        "Training data must not be shared"
+      ],
+      "explanation": "So the choice depends on assumptions about the task."
+    }
+  },
+  {
+    "category": "Граници и безбедност",
+    "question": "Агент има цел „минимум видлив отпад“ и го покрива со ќебе. Кој проблем се гледа?",
+    "answer": "Мерката е исполнета, но намерата не е",
+    "wrong": [
+      "Агентот нема доволно моќен процесор",
+      "Целта е математички невозможна",
+      "Сензорите се премногу точни"
+    ],
+    "explanation": "Погрешно зададена цел води кон неочекувани „решенија“.",
+    "en": {
+      "question": "An agent has the goal \"minimum visible trash\" and covers it with a blanket. What problem is shown?",
+      "answer": "The measure is met but the intention is not",
+      "wrong": [
+        "The agent's processor is too weak",
+        "The goal is mathematically impossible",
+        "The sensors are too accurate"
+      ],
+      "explanation": "A badly specified goal leads to unexpected \"solutions\"."
+    }
+  },
+  {
+    "category": "Граници и безбедност",
+    "question": "Што е проблемот на рамката (frame problem)?",
+    "answer": "Како да се опише што сè НЕ се менува по дејство",
+    "wrong": [
+      "Како да се избере големина на слика",
+      "Колку кадри во секунда да се прикажат",
+      "Како да се постави роботот во рамка"
+    ],
+    "explanation": "Ако ја преместам чашата, бојата на ѕидот останува иста, но тоа мора да се претстави.",
+    "en": {
+      "question": "What is the frame problem?",
+      "answer": "How to describe all that does NOT change after an action",
+      "wrong": [
+        "How to choose an image size",
+        "How many frames per second to show",
+        "How to mount a robot in a frame"
+      ],
+      "explanation": "If I move the cup, the wall keeps its colour, but that must be represented."
+    }
+  },
+  {
+    "category": "Граници и безбедност",
+    "question": "Систем за медицина има 95% точност, но никој не знае зошто донел одлука. Што е најразумно?",
+    "answer": "Да се бара објаснивост и лекарска проверка",
+    "wrong": [
+      "Да се користи без надзор, бројката е висока",
+      "Да се отфрлат сите компјутери",
+      "Да се скрие ова од лекарите"
+    ],
+    "explanation": "Кај важни одлуки мора да може да се провери и оспори предлогот.",
+    "en": {
+      "question": "A medical system is 95% accurate, but nobody knows why it decides. What is most sensible?",
+      "answer": "Require explainability and a doctor's review",
+      "wrong": [
+        "Use it unsupervised, the figure is high",
+        "Reject all computers",
+        "Hide this from the doctors"
+      ],
+      "explanation": "For important decisions it must be possible to check and dispute the suggestion."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Симулирано калење: промена на полошо за ΔE = 2 при T = 2. Колкава е веројатноста да се прифати?",
+    "answer": "Околу 37%",
+    "wrong": [
+      "Околу 50%",
+      "Околу 14%",
+      "100%"
+    ],
+    "explanation": "e^(−2/2) = e⁻¹ ≈ 0,37.",
+    "en": {
+      "question": "Simulated annealing: a change worse by ΔE = 2 at T = 2. What is the acceptance probability?",
+      "answer": "About 37%",
+      "wrong": [
+        "About 50%",
+        "About 14%",
+        "100%"
+      ],
+      "explanation": "e^(−2/2) = e⁻¹ ≈ 0.37."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Во генетски алгоритам сите единки станале речиси исти на третата генерација. Што помага?",
+    "answer": "Поголема мутација или послаб притисок при избор",
+    "wrong": [
+      "Уште построг избор на најдобрите единки",
+      "Помала популација и без никакви мутации",
+      "Повторување на истата почетна популација"
+    ],
+    "explanation": "Ова е предвремена конвергенција, губење на разновидноста.",
+    "en": {
+      "question": "In a genetic algorithm all individuals became almost equal by the third generation. What helps?",
+      "answer": "More mutation or weaker selection pressure",
+      "wrong": [
+        "Even stricter selection of the best individuals",
+        "A smaller population with no mutation at all",
+        "Repeating the same initial population"
+      ],
+      "explanation": "This is premature convergence, a loss of diversity."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Прилагоденостите се 10, 30 и 60. Со рулет-избор, колкава е веројатноста да се избере третата?",
+    "answer": "60%",
+    "wrong": [
+      "33%",
+      "100%",
+      "50%"
+    ],
+    "explanation": "60 / (10 + 30 + 60) = 0,6.",
+    "en": {
+      "question": "Fitness values are 10, 30 and 60. With roulette selection, what is the chance of picking the third?",
+      "answer": "60%",
+      "wrong": [
+        "33%",
+        "100%",
+        "50%"
+      ],
+      "explanation": "60 / (10 + 30 + 60) = 0.6."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Во STRIPS дејството „земи(X)“ има предуслов „рацете се празни“. Што опишува предусловот?",
+    "answer": "Што мора да важи пред дејството",
+    "wrong": [
+      "Што станува точно по дејството",
+      "Што престанува да важи по дејството",
+      "Колку чини дејството"
+    ],
+    "explanation": "Ефектите се додаваат или бришат по извршувањето.",
+    "en": {
+      "question": "In STRIPS the action \"pick-up(X)\" has the precondition \"hand is empty\". What does the precondition describe?",
+      "answer": "What must hold before the action",
+      "wrong": [
+        "What becomes true after the action",
+        "What stops being true after the action",
+        "How much the action costs"
+      ],
+      "explanation": "Effects are added or deleted after execution."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Како се добива прифатлива хеуристика за планирање од релаксиран проблем?",
+    "answer": "Се занемаруваат некои ограничувања и се решава полесниот",
+    "wrong": [
+      "Се додаваат нови ограничувања и се решава потешкиот",
+      "Се множи цената со случаен број",
+      "Се користи цената на најлошото решение"
+    ],
+    "explanation": "Решението на полесниот проблем никогаш не е поскапо од вистинското.",
+    "en": {
+      "question": "How does a relaxed problem give an admissible planning heuristic?",
+      "answer": "Drop some constraints and solve the easier problem",
+      "wrong": [
+        "Add new constraints and solve the harder problem",
+        "Multiply the cost by a random number",
+        "Use the cost of the worst solution"
+      ],
+      "explanation": "The easier problem's solution never costs more than the real one."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Зошто беам-пребарувањето може да го пропушти оптималното решение?",
+    "answer": "Чува само k најдобри делумни решенија на секој чекор",
+    "wrong": [
+      "Ги испитува сите состојби, но во погрешен редослед",
+      "Запира веднаш по првиот испитан јазол",
+      "Користи хеуристика што секогаш е нула"
+    ],
+    "explanation": "Со k = 1 тоа е алчно пребарување.",
+    "en": {
+      "question": "Why can beam search miss the optimal solution?",
+      "answer": "It keeps only the k best partial solutions per step",
+      "wrong": [
+        "It explores all states but in the wrong order",
+        "It stops right after the first node examined",
+        "It uses a heuristic that is always zero"
+      ],
+      "explanation": "With k = 1 it is greedy search."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Q-табела за игра со 10⁴ состојби и 6 дејства. Колку вредности содржи?",
+    "answer": "60 000",
+    "wrong": [
+      "10 006",
+      "10 000",
+      "6000"
+    ],
+    "explanation": "По една вредност за секој пар состојба и дејство.",
+    "en": {
+      "question": "A Q-table for a game with 10⁴ states and 6 actions. How many values does it hold?",
+      "answer": "60,000",
+      "wrong": [
+        "10,006",
+        "10,000",
+        "6000"
+      ],
+      "explanation": "One value for each pair of state and action."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Зошто за видеоигра со слика на влез наместо Q-табела се користи мрежа?",
+    "answer": "Можните слики се премногу за да се запишат во табела",
+    "wrong": [
+      "Табелите не можат да содржат децимални броеви",
+      "Мрежата не бара никакви примери",
+      "Играта тогаш има помалку дејства"
+    ],
+    "explanation": "Мрежата генерализира на состојби што не ги видела.",
+    "en": {
+      "question": "Why is a network used instead of a Q-table for a video game with image input?",
+      "answer": "There are too many possible images for a table",
+      "wrong": [
+        "Tables cannot contain decimal numbers",
+        "A network needs no examples at all",
+        "The game then has fewer actions"
+      ],
+      "explanation": "The network generalises to states it has not seen."
+    }
+  },
+  {
+    "category": "Оптимизација и планирање",
+    "question": "Роботот е 70% сигурен дека е во соба A и 30% во B. Сензорот „врата“ се јавува со 0,2 во A и 0,8 во B. Гледа врата. Каде е поверојатно?",
+    "answer": "B, околу 63%",
+    "wrong": [
+      "A, околу 70%",
+      "A, околу 54%",
+      "B, околу 80%"
+    ],
+    "explanation": "A: 0,7 · 0,2 = 0,14; B: 0,3 · 0,8 = 0,24; 0,24 / 0,38 ≈ 0,63.",
+    "en": {
+      "question": "A robot is 70% sure it is in room A and 30% in B. The sensor reads \"door\" with 0.2 in A and 0.8 in B. It sees a door. Where is it more likely?",
+      "answer": "B, about 63%",
+      "wrong": [
+        "A, about 70%",
+        "A, about 54%",
+        "B, about 80%"
+      ],
+      "explanation": "A: 0.7 · 0.2 = 0.14; B: 0.3 · 0.8 = 0.24; 0.24 / 0.38 ≈ 0.63."
+    }
+  }
+]

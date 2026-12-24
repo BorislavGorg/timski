@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Факт или мислење",
+    "question": "Која реченица е факт?",
+    "answer": "Водата врие на 100 °C на морско ниво.",
+    "wrong": [
+      "Летото е најубавото годишно време.",
+      "Математиката е здодевна.",
+      "Фудбалот е подобар од кошарката."
+    ],
+    "explanation": "Може да се провери со мерење.",
+    "en": {
+      "question": "Which sentence is a fact?",
+      "answer": "Water boils at 100 °C at sea level.",
+      "wrong": [
+        "Summer is the loveliest season.",
+        "Maths is boring.",
+        "Football is better than basketball."
+      ],
+      "explanation": "It can be checked by measurement."
+    }
+  },
+  {
+    "category": "Факт или мислење",
+    "question": "Која реченица е мислење?",
+    "answer": "Овој филм е најдобриот досега.",
+    "wrong": [
+      "Филмот трае 120 минути.",
+      "Филмот е снимен во 2010 година.",
+      "Филмот има три главни улоги."
+    ],
+    "explanation": "„Најдобар“ зависи од вкусот.",
+    "en": {
+      "question": "Which sentence is an opinion?",
+      "answer": "This film is the best ever.",
+      "wrong": [
+        "The film lasts 120 minutes.",
+        "The film was shot in 2010.",
+        "The film has three main roles."
+      ],
+      "explanation": "\"Best\" depends on taste."
+    }
+  },
+  {
+    "category": "Факт или мислење",
+    "question": "Како најдобро се проверува дали нешто е факт?",
+    "answer": "Со проверлив извор или мерење",
+    "wrong": [
+      "Со гласање меѓу пријатели",
+      "Според тоа колку гласно е кажано",
+      "Според бројот на споделувања"
+    ],
+    "explanation": "Популарноста не е доказ.",
+    "en": {
+      "question": "What is the best way to check whether something is a fact?",
+      "answer": "With a verifiable source or measurement",
+      "wrong": [
+        "By a vote among friends",
+        "By how loudly it is said",
+        "By the number of shares"
+      ],
+      "explanation": "Popularity is not proof."
+    }
+  },
+  {
+    "category": "Факт или мислење",
+    "question": "Рекламата вели: „Највкусниот сок!“ Што е тоа?",
+    "answer": "Мислење",
+    "wrong": [
+      "Научен факт",
+      "Мерење",
+      "Дефиниција"
+    ],
+    "explanation": "Вкусот е различен за секого.",
+    "en": {
+      "question": "An advert says: \"The tastiest juice!\" What is it?",
+      "answer": "An opinion",
+      "wrong": [
+        "A scientific fact",
+        "A measurement",
+        "A definition"
+      ],
+      "explanation": "Taste differs from person to person."
+    }
+  },
+  {
+    "category": "Факт или мислење",
+    "question": "Која реченица може да се провери?",
+    "answer": "Во паркот има 40 клупи.",
+    "wrong": [
+      "Паркот е прекрасен.",
+      "Сите го сакаат паркот.",
+      "Паркот би требало да е поголем."
+    ],
+    "explanation": "Клупите може да се избројат.",
+    "en": {
+      "question": "Which sentence can be checked?",
+      "answer": "The park has 40 benches.",
+      "wrong": [
+        "The park is gorgeous.",
+        "Everyone loves the park.",
+        "The park ought to be bigger."
+      ],
+      "explanation": "The benches can be counted."
+    }
+  },
+  {
+    "category": "Читање податоци",
+    "question": "Во понеделник се продадени 20 леба, во вторник 35. За колку повеќе се продадени во вторник?",
+    "answer": "15",
+    "wrong": [
+      "55",
+      "20",
+      "35"
+    ],
+    "explanation": "35 − 20.",
+    "en": {
+      "question": "A bakery sold 20 loaves on Monday and 35 on Tuesday. How many more on Tuesday?",
+      "answer": "15",
+      "wrong": [
+        "55",
+        "20",
+        "35"
+      ],
+      "explanation": "35 − 20."
+    }
+  },
+  {
+    "category": "Читање податоци",
+    "question": "Температури: пон. 12°, вто. 15°, сре. 9°, чет. 14°. Кој ден бил најстуден?",
+    "answer": "Среда",
+    "wrong": [
+      "Понеделник",
+      "Вторник",
+      "Четврток"
+    ],
+    "explanation": "Најмала вредност е 9°.",
+    "en": {
+      "question": "Temperatures: Mon 12°, Tue 15°, Wed 9°, Thu 14°. Which day was coldest?",
+      "answer": "Wednesday",
+      "wrong": [
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ],
+      "explanation": "The lowest value is 9°."
+    }
+  },
+  {
+    "category": "Читање податоци",
+    "question": "Од 50 гласови А доби 30. Колку проценти се тоа?",
+    "answer": "60%",
+    "wrong": [
+      "30%",
+      "50%",
+      "20%"
+    ],
+    "explanation": "30 / 50.",
+    "en": {
+      "question": "A received 30 of 50 votes. What percentage is that?",
+      "answer": "60%",
+      "wrong": [
+        "30%",
+        "50%",
+        "20%"
+      ],
+      "explanation": "30 / 50."
+    }
+  },
+  {
+    "category": "Читање податоци",
+    "question": "Столбовите на графикот се 5, 10 и 20. Колку пати е највисокиот повисок од најнискиот?",
+    "answer": "4",
+    "wrong": [
+      "15",
+      "2",
+      "5"
+    ],
+    "explanation": "20 : 5.",
+    "en": {
+      "question": "A chart has bars of 5, 10 and 20. How many times taller is the highest than the lowest?",
+      "answer": "4",
+      "wrong": [
+        "15",
+        "2",
+        "5"
+      ],
+      "explanation": "20 ÷ 5."
+    }
+  },
+  {
+    "category": "Читање податоци",
+    "question": "Линијата на графикот оди надолу. Што значи тоа?",
+    "answer": "Вредноста се намалува",
+    "wrong": [
+      "Вредноста расте",
+      "Вредноста е иста",
+      "Нема податоци"
+    ],
+    "explanation": "Надолна линија = пад.",
+    "en": {
+      "question": "The line on a chart goes down. What does it mean?",
+      "answer": "The value is falling",
+      "wrong": [
+        "The value is rising",
+        "The value is constant",
+        "There is no data"
+      ],
+      "explanation": "A downward line means a fall."
+    }
+  },
+  {
+    "category": "Читање податоци",
+    "question": "Во легендата на картата зелено означува шума. Што означува големо зелено поле?",
+    "answer": "Голема шума",
+    "wrong": [
+      "Езеро",
+      "Град",
+      "Планина со снег"
+    ],
+    "explanation": "Легендата објаснува бои и знаци.",
+    "en": {
+      "question": "On a map's legend green means forest. What does a large green area mean?",
+      "answer": "A large forest",
+      "wrong": [
+        "A lake",
+        "A city",
+        "A snowy mountain"
+      ],
+      "explanation": "A legend explains colours and signs."
+    }
+  },
+  {
+    "category": "Читање податоци",
+    "question": "Магазин има 80 производи: 50 храна, 20 пијалаци, а остатокот хигиена. Колку се хигиена?",
+    "answer": "10",
+    "wrong": [
+      "30",
+      "20",
+      "15"
+    ],
+    "explanation": "80 − 70.",
+    "en": {
+      "question": "A shop has 80 products: 50 food, 20 drinks and the rest hygiene. How many are hygiene?",
+      "answer": "10",
+      "wrong": [
+        "30",
+        "20",
+        "15"
+      ],
+      "explanation": "80 − 70."
+    }
+  },
+  {
+    "category": "Читање податоци",
+    "question": "Посети: јан. 100, фев. 120, март 140. Ако растот продолжи исто, колку во април?",
+    "answer": "160",
+    "wrong": [
+      "150",
+      "180",
+      "140"
+    ],
+    "explanation": "Секој месец + 20.",
+    "en": {
+      "question": "Visits: Jan 100, Feb 120, Mar 140. If growth continues the same, how many in April?",
+      "answer": "160",
+      "wrong": [
+        "150",
+        "180",
+        "140"
+      ],
+      "explanation": "+ 20 each month."
+    }
+  },
+  {
+    "category": "Причина и последица",
+    "question": "Земјата е сува и растението венее. Која е најверојатната причина?",
+    "answer": "Недостиг на вода",
+    "wrong": [
+      "Премногу вода",
+      "Музика во собата",
+      "Нова саксија"
+    ],
+    "explanation": "Сувата почва укажува на тоа.",
+    "en": {
+      "question": "The soil is dry and the plant is wilting. What is the most likely cause?",
+      "answer": "Lack of water",
+      "wrong": [
+        "Too much water",
+        "Music in the room",
+        "A new pot"
+      ],
+      "explanation": "The dry soil points to it."
+    }
+  },
+  {
+    "category": "Причина и последица",
+    "question": "Што е последица во реченицата „Поради магла летот доцни“?",
+    "answer": "Доцнењето на летот",
+    "wrong": [
+      "Маглата",
+      "Аеродромот",
+      "Пилотот"
+    ],
+    "explanation": "Маглата е причината.",
+    "en": {
+      "question": "What is the effect in \"The flight is late because of fog\"?",
+      "answer": "The late flight",
+      "wrong": [
+        "The fog",
+        "The airport",
+        "The pilot"
+      ],
+      "explanation": "The fog is the cause."
+    }
+  },
+  {
+    "category": "Причина и последица",
+    "question": "Петелот пее пред изгрејсонце. Дали пеењето го предизвикува изгревот?",
+    "answer": "Не, само се случува пред него",
+    "wrong": [
+      "Да, секогаш",
+      "Да, во лето",
+      "Само ако пее гласно"
+    ],
+    "explanation": "Редоследот не значи причина.",
+    "en": {
+      "question": "A rooster crows before sunrise. Does crowing cause the sunrise?",
+      "answer": "No, it only comes before it",
+      "wrong": [
+        "Yes, always",
+        "Yes, in summer",
+        "Only if it is loud"
+      ],
+      "explanation": "Sequence does not mean cause."
+    }
+  },
+  {
+    "category": "Причина и последица",
+    "question": "Светлото изгасна во целата зграда. Што е најверојатно?",
+    "answer": "Прекин на струја",
+    "wrong": [
+      "Изгорела една сијалица",
+      "Некој го заборавил прекинувачот",
+      "Расипан телевизор"
+    ],
+    "explanation": "Проблемот е насекаде истовремено.",
+    "en": {
+      "question": "The lights went out in the whole building. What is most likely?",
+      "answer": "A power cut",
+      "wrong": [
+        "One burnt-out bulb",
+        "Someone forgot a switch",
+        "A broken TV"
+      ],
+      "explanation": "The problem is everywhere at once."
+    }
+  },
+  {
+    "category": "Причина и последица",
+    "question": "Телефонот не се полни со кабел А, а се полни со кабел Б. Што е расипано?",
+    "answer": "Кабелот А",
+    "wrong": [
+      "Телефонот",
+      "Полначот",
+      "Батеријата"
+    ],
+    "explanation": "Само кабелот е сменет.",
+    "en": {
+      "question": "A phone does not charge with cable A but does with cable B. What is broken?",
+      "answer": "Cable A",
+      "wrong": [
+        "The phone",
+        "The charger",
+        "The battery"
+      ],
+      "explanation": "Only the cable was changed."
+    }
+  },
+  {
+    "category": "Причина и последица",
+    "question": "Ана спиела 4 часа и е уморна. Што би помогнало да се провери причината?",
+    "answer": "Да спие повеќе и да се види разликата",
+    "wrong": [
+      "Да купи нов кревет",
+      "Да праша кој друг е уморен",
+      "Да пие кафе"
+    ],
+    "explanation": "Се менува едно нешто и се набљудува.",
+    "en": {
+      "question": "Ana slept 4 hours and is tired. What would help check the cause?",
+      "answer": "Sleeping more and seeing the difference",
+      "wrong": [
+        "Buying a new bed",
+        "Asking who else is tired",
+        "Drinking coffee"
+      ],
+      "explanation": "Change one thing and observe."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Што е поевтино: 3 јогурти за 60 или 5 за 90 денари?",
+    "answer": "5 за 90",
+    "wrong": [
+      "3 за 60",
+      "Исто е",
+      "Не може да се одреди"
+    ],
+    "explanation": "18 наспроти 20 денари по јогурт.",
+    "en": {
+      "question": "Which is cheaper: 3 yogurts for 60 or 5 for 90 denars?",
+      "answer": "5 for 90",
+      "wrong": [
+        "3 for 60",
+        "The same",
+        "It cannot be determined"
+      ],
+      "explanation": "18 against 20 denars each."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Кој бил побрз: А минал 10 km за 1 час, Б 6 km за половина час?",
+    "answer": "Б",
+    "wrong": [
+      "А",
+      "Исти се",
+      "Не може да се одреди"
+    ],
+    "explanation": "12 km/h наспроти 10 km/h.",
+    "en": {
+      "question": "Who was faster: A covered 10 km in 1 hour, B 6 km in half an hour?",
+      "answer": "B",
+      "wrong": [
+        "A",
+        "Equal",
+        "It cannot be determined"
+      ],
+      "explanation": "12 km/h against 10 km/h."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Се споредуваат два детергента. Што треба да е исто за пробата да е фер?",
+    "answer": "Видот на дамката и перењето",
+    "wrong": [
+      "Бојата на пакувањето",
+      "Името на производителот",
+      "Цената"
+    ],
+    "explanation": "Се менува само она што се споредува.",
+    "en": {
+      "question": "Two detergents are compared. What should be the same for a fair test?",
+      "answer": "The type of stain and washing",
+      "wrong": [
+        "The colour of the box",
+        "The maker's name",
+        "The price"
+      ],
+      "explanation": "Only the compared thing should change."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Екипа А победила во 8 од 10 натпревари, Б во 12 од 20. Која е поуспешна според процент?",
+    "answer": "А",
+    "wrong": [
+      "Б",
+      "Исти се",
+      "Не може да се одреди"
+    ],
+    "explanation": "80% наспроти 60%.",
+    "en": {
+      "question": "Team A won 8 of 10 matches, B 12 of 20. Which is better by percentage?",
+      "answer": "A",
+      "wrong": [
+        "B",
+        "Equal",
+        "It cannot be determined"
+      ],
+      "explanation": "80% against 60%."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Две мапи: едната вели 5 km, другата 5 000 m до врвот. Која покажува подолг пат?",
+    "answer": "Исти се",
+    "wrong": [
+      "Првата",
+      "Втората",
+      "Не може да се одреди"
+    ],
+    "explanation": "5 km = 5000 m.",
+    "en": {
+      "question": "Two maps: one says 5 km, the other 5,000 m to the summit. Which shows the longer way?",
+      "answer": "They are equal",
+      "wrong": [
+        "The first",
+        "The second",
+        "It cannot be determined"
+      ],
+      "explanation": "5 km = 5000 m."
+    }
+  },
+  {
+    "category": "Донесување одлуки",
+    "question": "Што е добар прв чекор пред важна одлука?",
+    "answer": "Да се собераат потребните информации",
+    "wrong": [
+      "Да се одлучи веднаш",
+      "Да се избере најскапото",
+      "Да се почека некој друг да одлучи"
+    ],
+    "explanation": "Без податоци изборот е погодување.",
+    "en": {
+      "question": "What is a good first step before an important decision?",
+      "answer": "Gathering the information needed",
+      "wrong": [
+        "Deciding at once",
+        "Choosing the most expensive",
+        "Waiting for someone else to decide"
+      ],
+      "explanation": "Without data the choice is a guess."
+    }
+  },
+  {
+    "category": "Донесување одлуки",
+    "question": "За што служи список „за и против“?",
+    "answer": "Да се споредат добрите и лошите страни",
+    "wrong": [
+      "Да се запомнат имиња",
+      "Да се одложи одлуката",
+      "Да се докаже дека сме во право"
+    ],
+    "explanation": "Ги прави аргументите видливи.",
+    "en": {
+      "question": "What is a \"pros and cons\" list for?",
+      "answer": "Comparing the good and bad sides",
+      "wrong": [
+        "Remembering names",
+        "Delaying the decision",
+        "Proving we are right"
+      ],
+      "explanation": "It makes the arguments visible."
+    }
+  },
+  {
+    "category": "Донесување одлуки",
+    "question": "Имаш 500 денари и сакаш книга од 400 и игра од 300. Што мора да се направи?",
+    "answer": "Да се избере едно",
+    "wrong": [
+      "Да се купат двете",
+      "Да се купи поскапото и пак поевтиното",
+      "Да се плати 700"
+    ],
+    "explanation": "Вкупно се потребни 700.",
+    "en": {
+      "question": "You have 500 denars and want a book for 400 and a game for 300. What must you do?",
+      "answer": "Choose one",
+      "wrong": [
+        "Buy both",
+        "Buy the dearer and then the cheaper",
+        "Pay 700"
+      ],
+      "explanation": "Both would cost 700."
+    }
+  },
+  {
+    "category": "Донесување одлуки",
+    "question": "Прогнозата вели 80% дожд. Што е разумно?",
+    "answer": "Да се понесе чадор",
+    "wrong": [
+      "Да се откаже сè за недела дена",
+      "Да се игнорира",
+      "Да се оди без јакна"
+    ],
+    "explanation": "Веројатноста е голема, а чадорот малку чини.",
+    "en": {
+      "question": "The forecast says 80% chance of rain. What is sensible?",
+      "answer": "Taking an umbrella",
+      "wrong": [
+        "Cancelling everything for a week",
+        "Ignoring it",
+        "Going without a jacket"
+      ],
+      "explanation": "The chance is high and an umbrella costs little."
+    }
+  },
+  {
+    "category": "Донесување одлуки",
+    "question": "Две обврски: тест утре и роденден за две недели. За што прво се подготвуваш?",
+    "answer": "За тестот",
+    "wrong": [
+      "За роденденот",
+      "За двете истовремено",
+      "За ниту едно"
+    ],
+    "explanation": "Рокот е поблиску.",
+    "en": {
+      "question": "You have a test tomorrow and a birthday in two weeks. What do you prepare for first?",
+      "answer": "The test",
+      "wrong": [
+        "The birthday",
+        "Both at once",
+        "Neither"
+      ],
+      "explanation": "Its deadline is closer."
+    }
+  },
+  {
+    "category": "Проверка на извори",
+    "question": "Кој извор е најсигурен за тоа колку жители има градот?",
+    "answer": "Официјален попис",
+    "wrong": [
+      "Коментар на форум",
+      "Стара разгледница",
+      "Гласина"
+    ],
+    "explanation": "Пописот е систематски изброен.",
+    "en": {
+      "question": "Which source is most reliable for a city's population?",
+      "answer": "An official census",
+      "wrong": [
+        "A forum comment",
+        "An old postcard",
+        "A rumour"
+      ],
+      "explanation": "A census is a systematic count."
+    }
+  },
+  {
+    "category": "Проверка на извори",
+    "question": "Веста нема автор, датум ни извор. Што правиш?",
+    "answer": "Ја проверувам на друго место",
+    "wrong": [
+      "Веднаш ја споделувам",
+      "Ја сметам за точна",
+      "Ја препишувам"
+    ],
+    "explanation": "Недостигаат основни податоци за проверка.",
+    "en": {
+      "question": "A news item has no author, date or source. What do you do?",
+      "answer": "Check it elsewhere",
+      "wrong": [
+        "Share it at once",
+        "Accept it as true",
+        "Copy it"
+      ],
+      "explanation": "The basic details for checking are missing."
+    }
+  },
+  {
+    "category": "Проверка на извори",
+    "question": "Зошто е корисно да се прочитаат два независни извора?",
+    "answer": "Се открива дали се согласуваат",
+    "wrong": [
+      "Текстот е подолг",
+      "Едниот секогаш лаже",
+      "За да се помине време"
+    ],
+    "explanation": "Согласноста на независни извори ја зголемува довербата.",
+    "en": {
+      "question": "Why is it useful to read two independent sources?",
+      "answer": "To see whether they agree",
+      "wrong": [
+        "The text is longer",
+        "One always lies",
+        "To pass the time"
+      ],
+      "explanation": "Agreement of independent sources raises trust."
+    }
+  },
+  {
+    "category": "Проверка на извори",
+    "question": "Компанија тврди дека нејзиниот крем е најдобар „според наше истражување“. Што е проблем?",
+    "answer": "Компанијата има интерес од резултатот",
+    "wrong": [
+      "Кремот е бел",
+      "Истражувањето е кратко",
+      "Нема проблем"
+    ],
+    "explanation": "Подобро е независно истражување.",
+    "en": {
+      "question": "A company claims its cream is best \"according to our study\". What is the problem?",
+      "answer": "The company benefits from the result",
+      "wrong": [
+        "The cream is white",
+        "The study is short",
+        "There is no problem"
+      ],
+      "explanation": "An independent study is better."
+    }
+  },
+  {
+    "category": "Проверка на извори",
+    "question": "Слика покажува ајкула на улица по поплава. Што прво треба да се посомнева?",
+    "answer": "Дали сликата е монтирана",
+    "wrong": [
+      "Дали ајкулата е гладна",
+      "Која улица е",
+      "Колку е часот"
+    ],
+    "explanation": "Лажни слики често се шират по катастрофи.",
+    "en": {
+      "question": "A picture shows a shark on a street after a flood. What should be questioned first?",
+      "answer": "Whether the picture is edited",
+      "wrong": [
+        "Whether the shark is hungry",
+        "Which street it is",
+        "What time it is"
+      ],
+      "explanation": "Fake pictures often spread after disasters."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Подот е влажен, а кофата и метлата се до вратата. Што најверојатно се случило?",
+    "answer": "Некој го миел подот",
+    "wrong": [
+      "Врнело во собата",
+      "Пукнала цевка",
+      "Подот е нов"
+    ],
+    "explanation": "Сите траги укажуваат на тоа.",
+    "en": {
+      "question": "The floor is wet and a mop and bucket stand by the door. What most likely happened?",
+      "answer": "Someone washed the floor",
+      "wrong": [
+        "It rained in the room",
+        "A pipe burst",
+        "The floor is new"
+      ],
+      "explanation": "All the clues point to it."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Во собата има торта, балони и подароци. Што се слави?",
+    "answer": "Роденден",
+    "wrong": [
+      "Нова година",
+      "Крај на училиште",
+      "Не се слави ништо"
+    ],
+    "explanation": "Најверојатно објаснување на сите траги.",
+    "en": {
+      "question": "A room has a cake with candles, balloons and presents. What is most likely celebrated?",
+      "answer": "A birthday",
+      "wrong": [
+        "New Year",
+        "The end of school",
+        "Nothing"
+      ],
+      "explanation": "It best explains all the clues."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Еден ученик од класот висок е 190 cm. Дали сите во класот се високи?",
+    "answer": "Не може да се заклучи од еден",
+    "wrong": [
+      "Да",
+      "Не, сите се ниски",
+      "Да, ако е машко"
+    ],
+    "explanation": "Еден пример не го опишува целото.",
+    "en": {
+      "question": "One pupil in the class is 190 cm tall. Are all pupils in it tall?",
+      "answer": "One case is not enough to conclude",
+      "wrong": [
+        "Yes",
+        "No, all are short",
+        "Yes, if it is a boy"
+      ],
+      "explanation": "One example does not describe the whole."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "„Секогаш кога го миам автомобилот, врне.“ Што е најверојатно?",
+    "answer": "Се паметат само совпаѓањата",
+    "wrong": [
+      "Миењето предизвикува дожд",
+      "Автомобилот привлекува облаци",
+      "Тоа е закон на природата"
+    ],
+    "explanation": "Сувите денови по миење се забораваат.",
+    "en": {
+      "question": "\"Whenever I wash the car, it rains.\" What is most likely?",
+      "answer": "Only the coincidences are remembered",
+      "wrong": [
+        "Washing causes rain",
+        "The car attracts clouds",
+        "It is a law of nature"
+      ],
+      "explanation": "Dry days after washing are forgotten."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Која информација е непотребна: „Воз оди 80 km/h, син е, и вози 2 часа. Колку km минал?“",
+    "answer": "Дека е син",
+    "wrong": [
+      "Брзината",
+      "Времето",
+      "Сите се потребни"
+    ],
+    "explanation": "Бојата не влијае на растојанието.",
+    "en": {
+      "question": "Which information is unnecessary: \"A train goes 80 km/h, is blue and runs for 2 hours. How far does it go?\"",
+      "answer": "That it is blue",
+      "wrong": [
+        "The speed",
+        "The time",
+        "All are needed"
+      ],
+      "explanation": "Colour does not affect distance."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Што недостига: „Купив 3 тетратки. Колку платив?“",
+    "answer": "Цената на една тетратка",
+    "wrong": [
+      "Бојата на тетратките",
+      "Името на продавницата",
+      "Ништо"
+    ],
+    "explanation": "Без цената не може да се пресмета.",
+    "en": {
+      "question": "What is missing: \"I bought 3 notebooks. How much did I pay?\"",
+      "answer": "The price of one notebook",
+      "wrong": [
+        "The colour of the notebooks",
+        "The name of the shop",
+        "Nothing"
+      ],
+      "explanation": "Without the price it cannot be worked out."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Кое прашање е најкорисно пред да се купи половен телефон?",
+    "answer": "Во каква состојба е батеријата?",
+    "wrong": [
+      "Која е омилената боја на продавачот?",
+      "Кој бил првиот телефон во светот?",
+      "Колку луѓе имаат телефон?"
+    ],
+    "explanation": "Одговорот директно влијае на одлуката.",
+    "en": {
+      "question": "Which question is most useful before buying a used phone?",
+      "answer": "What condition is the battery in?",
+      "wrong": [
+        "What is the seller's favourite colour?",
+        "What was the world's first phone?",
+        "How many people own a phone?"
+      ],
+      "explanation": "The answer directly affects the decision."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Табела: Ана 3 книги, Бојан 5, Вера 4. Колку книги прочитале вкупно?",
+    "answer": "12",
+    "wrong": [
+      "9",
+      "11",
+      "15"
+    ],
+    "explanation": "3 + 5 + 4.",
+    "en": {
+      "question": "A table: Ana 3 books, Bojan 5, Vera 4. How many books did they read in total?",
+      "answer": "12",
+      "wrong": [
+        "9",
+        "11",
+        "15"
+      ],
+      "explanation": "3 + 5 + 4."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Половина од кружен дијаграм е сина. Колкав процент е тоа?",
+    "answer": "50%",
+    "wrong": [
+      "25%",
+      "75%",
+      "2%"
+    ],
+    "explanation": "Половина = 50%.",
+    "en": {
+      "question": "Half of a pie chart is blue. What percentage is that?",
+      "answer": "50%",
+      "wrong": [
+        "25%",
+        "75%",
+        "2%"
+      ],
+      "explanation": "A half = 50%."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Секој цртеж на јаболко значи 10 јаболка. Нацртани се 4 и пол. Колку јаболка се тоа?",
+    "answer": "45",
+    "wrong": [
+      "40",
+      "14",
+      "50"
+    ],
+    "explanation": "4,5 · 10.",
+    "en": {
+      "question": "Each apple drawn stands for 10 apples. Four and a half are drawn. How many apples is that?",
+      "answer": "45",
+      "wrong": [
+        "40",
+        "14",
+        "50"
+      ],
+      "explanation": "4.5 · 10."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Оската на графикот почнува од 90, а столбовите се 95 и 100. Зошто изгледаат многу различно?",
+    "answer": "Скалата не почнува од нула",
+    "wrong": [
+      "Вредностите се многу различни",
+      "Боите се различни",
+      "Столбовите се погрешни"
+    ],
+    "explanation": "Од 0 разликата би изгледала мала.",
+    "en": {
+      "question": "A chart's axis starts at 90 and its bars are 95 and 100. Why do they look so different?",
+      "answer": "The scale does not start at zero",
+      "wrong": [
+        "The values differ greatly",
+        "The colours differ",
+        "The bars are wrong"
+      ],
+      "explanation": "From 0 the difference would look small."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Во распоредот возот А тргнува во 8:10 и стигнува во 9:00, а Б тргнува во 8:20 и стигнува во 9:05. Кој патува пократко?",
+    "answer": "Б",
+    "wrong": [
+      "А",
+      "Исто патуваат",
+      "Не може да се одреди"
+    ],
+    "explanation": "45 наспроти 50 минути.",
+    "en": {
+      "question": "In the timetable train A leaves at 8:10 and arrives at 9:00; B leaves at 8:20 and arrives at 9:05. Which trip is shorter?",
+      "answer": "B",
+      "wrong": [
+        "A",
+        "They are equal",
+        "It cannot be determined"
+      ],
+      "explanation": "45 against 50 minutes."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Анкета: 10 деца сакаат сладолед, 6 торта, 4 овошје. Колкав дел сакаат сладолед?",
+    "answer": "Половина",
+    "wrong": [
+      "Третина",
+      "Четвртина",
+      "Десетина"
+    ],
+    "explanation": "10 од 20.",
+    "en": {
+      "question": "A survey: 10 children like ice cream, 6 cake and 4 fruit. What part like ice cream?",
+      "answer": "Half",
+      "wrong": [
+        "A third",
+        "A quarter",
+        "A tenth"
+      ],
+      "explanation": "10 of 20."
+    }
+  },
+  {
+    "category": "Групирање",
+    "question": "Која група е правилно составена?",
+    "answer": "Куче, коњ, крава — цицачи",
+    "wrong": [
+      "Орел, врапче, лилјак — птици",
+      "Кит, скуша, пастрмка — риби",
+      "Пајак, мува, пчела — инсекти"
+    ],
+    "explanation": "Лилјакот и китот се цицачи, а пајакот не е инсект.",
+    "en": {
+      "question": "Which group is correct?",
+      "answer": "Dog, horse, cow: mammals",
+      "wrong": [
+        "Eagle, sparrow, bat: birds",
+        "Whale, mackerel, trout: fish",
+        "Spider, fly, bee: insects"
+      ],
+      "explanation": "Bats and whales are mammals and spiders are not insects."
+    }
+  },
+  {
+    "category": "Групирање",
+    "question": "Според што се поделени: {авион, автобус, брод} и {леб, сирење, јаболко}?",
+    "answer": "Превоз и храна",
+    "wrong": [
+      "Мало и големо",
+      "Старо и ново",
+      "Скапо и евтино"
+    ],
+    "explanation": "Секоја група има заедничка намена.",
+    "en": {
+      "question": "What divides {plane, bus, ship} and {bread, cheese, apple}?",
+      "answer": "Transport and food",
+      "wrong": [
+        "Small and large",
+        "Old and new",
+        "Dear and cheap"
+      ],
+      "explanation": "Each group shares a purpose."
+    }
+  },
+  {
+    "category": "Групирање",
+    "question": "Кој поим ги опфаќа: стол, маса, кревет, шкаф?",
+    "answer": "Мебел",
+    "wrong": [
+      "Кујна",
+      "Дрво",
+      "Соба"
+    ],
+    "explanation": "Сите се предмети за опремување дом.",
+    "en": {
+      "question": "Which term covers chair, table, bed and wardrobe?",
+      "answer": "Furniture",
+      "wrong": [
+        "Kitchen",
+        "Wood",
+        "Room"
+      ],
+      "explanation": "All are items that furnish a home."
+    }
+  }
+]

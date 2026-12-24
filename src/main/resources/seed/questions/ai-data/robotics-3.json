@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Трансформации",
+    "question": "Точката (1, 0) се ротира за 90° околу почетокот. Каде оди?",
+    "answer": "(0, 1)",
+    "wrong": [
+      "(0, −1)",
+      "(−1, 0)",
+      "(1, 1)"
+    ],
+    "explanation": "Позитивната ротација е спротивно од стрелките на часовникот.",
+    "en": {
+      "question": "The point (1, 0) is rotated by 90° about the origin. Where does it go?",
+      "answer": "(0, 1)",
+      "wrong": [
+        "(0, −1)",
+        "(−1, 0)",
+        "(1, 1)"
+      ],
+      "explanation": "A positive rotation is counterclockwise."
+    }
+  },
+  {
+    "category": "Трансформации",
+    "question": "Роботот е во (2, 3) со насока 90°. Предмет е 1 m право пред него. Каде е предметот на картата?",
+    "answer": "(2, 4)",
+    "wrong": [
+      "(3, 3)",
+      "(1, 3)",
+      "(3, 4)"
+    ],
+    "explanation": "Насоката 90° е позитивната оска y.",
+    "en": {
+      "question": "A robot is at (2, 3) with heading 90°. An object is 1 m straight ahead. Where is it on the map?",
+      "answer": "(2, 4)",
+      "wrong": [
+        "(3, 3)",
+        "(1, 3)",
+        "(3, 4)"
+      ],
+      "explanation": "Heading 90° is the positive y-axis."
+    }
+  },
+  {
+    "category": "Трансформации",
+    "question": "Роботот е во (2, 3) со насока 180°. Сензорот гледа предмет 2 m лево од него. Каде е на картата?",
+    "answer": "(2, 1)",
+    "wrong": [
+      "(2, 5)",
+      "(0, 3)",
+      "(4, 3)"
+    ],
+    "explanation": "Лево од насока 180° е насока 270°, односно −y.",
+    "en": {
+      "question": "A robot is at (2, 3) with heading 180°. Its sensor sees an object 2 m to its left. Where is it on the map?",
+      "answer": "(2, 1)",
+      "wrong": [
+        "(2, 5)",
+        "(0, 3)",
+        "(4, 3)"
+      ],
+      "explanation": "Left of heading 180° is direction 270°, i.e. −y."
+    }
+  },
+  {
+    "category": "Трансформации",
+    "question": "Колку броеви има хомогена матрица за трансформација во 3D?",
+    "answer": "16 (4 × 4)",
+    "wrong": [
+      "9 (3 × 3)",
+      "12 (3 × 4) секогаш",
+      "6"
+    ],
+    "explanation": "Ги спојува ротацијата 3 × 3 и поместувањето.",
+    "en": {
+      "question": "What size is a homogeneous transformation matrix in 3D?",
+      "answer": "16 entries (4 × 4)",
+      "wrong": [
+        "9 entries (3 × 3)",
+        "Always 12 entries (3 × 4)",
+        "6 entries"
+      ],
+      "explanation": "It combines a 3 × 3 rotation with a translation."
+    }
+  },
+  {
+    "category": "Трансформации",
+    "question": "Зошто е лесно да се најде инверзна матрица на ротација?",
+    "answer": "Еднаква е на транспонираната",
+    "wrong": [
+      "Еднаква е на самата матрица",
+      "Сите елементи се делат со 2",
+      "Не постои инверзна"
+    ],
+    "explanation": "Ротациските матрици се ортогонални: RᵀR = I.",
+    "en": {
+      "question": "Why is a rotation matrix easy to invert?",
+      "answer": "Its inverse equals its transpose",
+      "wrong": [
+        "Its inverse equals itself",
+        "All entries are divided by 2",
+        "It has no inverse"
+      ],
+      "explanation": "Rotation matrices are orthogonal: RᵀR = I."
+    }
+  },
+  {
+    "category": "Трансформации",
+    "question": "Прво ротација, па поместување наспроти прво поместување, па ротација. Што важи?",
+    "answer": "Резултатите обично се различни",
+    "wrong": [
+      "Резултатите секогаш се исти",
+      "Поместувањето се губи",
+      "Ротацијата не е можна по поместување"
+    ],
+    "explanation": "Множењето на матрици не е комутативно.",
+    "en": {
+      "question": "Rotate then translate versus translate then rotate. What holds?",
+      "answer": "The results usually differ",
+      "wrong": [
+        "The results are always equal",
+        "The translation is lost",
+        "Rotation is impossible after translation"
+      ],
+      "explanation": "Matrix multiplication is not commutative."
+    }
+  },
+  {
+    "category": "Трансформации",
+    "question": "Што е „gimbal lock“ кај Ојлерови агли?",
+    "answer": "Губење на еден степен на слобода кога две оски се поклопуваат",
+    "wrong": [
+      "Механичка брава на моторот за безбедност",
+      "Блокирање на тркалата на скали",
+      "Премала меморија за три агли"
+    ],
+    "explanation": "Кватернионите го избегнуваат овој проблем.",
+    "en": {
+      "question": "What is gimbal lock with Euler angles?",
+      "answer": "Losing a degree of freedom when two axes align",
+      "wrong": [
+        "A mechanical motor lock for safety",
+        "Wheels blocking on stairs",
+        "Too little memory for three angles"
+      ],
+      "explanation": "Quaternions avoid this problem."
+    }
+  },
+  {
+    "category": "Трансформации",
+    "question": "Колку параметри има кватернион за ротација и кој услов важи?",
+    "answer": "4, со должина 1",
+    "wrong": [
+      "3, со збир 0",
+      "9, со детерминанта 0",
+      "4, со збир 1"
+    ],
+    "explanation": "Затоа има само 3 независни степени.",
+    "en": {
+      "question": "How many parameters does a rotation quaternion have and what condition holds?",
+      "answer": "4, with unit length",
+      "wrong": [
+        "3, with sum 0",
+        "9, with determinant 0",
+        "4, with sum 1"
+      ],
+      "explanation": "It therefore has only 3 independent degrees."
+    }
+  },
+  {
+    "category": "Кинематика на рака",
+    "question": "Рака со два дела од по 1 m, агли θ₁ = 0°, θ₂ = 90° (релативно). Каде е врвот?",
+    "answer": "(1, 1)",
+    "wrong": [
+      "(2, 0)",
+      "(0, 2)",
+      "(1, 0)"
+    ],
+    "explanation": "Првиот дел до (1, 0), а вториот оди нагоре за 1.",
+    "en": {
+      "question": "A two-link arm of 1 m links with θ₁ = 0°, θ₂ = 90° (relative). Where is the tip?",
+      "answer": "(1, 1)",
+      "wrong": [
+        "(2, 0)",
+        "(0, 2)",
+        "(1, 0)"
+      ],
+      "explanation": "The first link reaches (1, 0) and the second goes up by 1."
+    }
+  },
+  {
+    "category": "Кинематика на рака",
+    "question": "Рамнинска рака со два зглоба. Колку решенија обично има за точка во внатрешноста на работниот простор?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "0",
+      "Бесконечно"
+    ],
+    "explanation": "„Лакт горе“ и „лакт долу“.",
+    "en": {
+      "question": "A planar two-joint arm. How many solutions are there usually for a point inside the workspace?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "0",
+        "Infinitely many"
+      ],
+      "explanation": "\"Elbow up\" and \"elbow down\"."
+    }
+  },
+  {
+    "category": "Кинематика на рака",
+    "question": "Деловите се 3 и 1. Дали раката може да стигне точка на растојание 1,5 од основата?",
+    "answer": "Не, најмалото растојание е 2",
+    "wrong": [
+      "Да, бидејќи 1,5 е помало од 4",
+      "Да, со исправен лакт",
+      "Не, најголемото растојание е 1"
+    ],
+    "explanation": "Досегот е од 3 − 1 = 2 до 3 + 1 = 4.",
+    "en": {
+      "question": "The links are 3 and 1. Can the arm reach a point 1.5 from the base?",
+      "answer": "No, the smallest distance is 2",
+      "wrong": [
+        "Yes, since 1.5 is less than 4",
+        "Yes, with a straight elbow",
+        "No, the largest distance is 1"
+      ],
+      "explanation": "The reach is from 3 − 1 = 2 to 3 + 1 = 4."
+    }
+  },
+  {
+    "category": "Кинематика на рака",
+    "question": "Што поврзува Јакобијанот кај роботска рака?",
+    "answer": "Брзини на зглобовите со брзина на врвот",
+    "wrong": [
+      "Маса на раката со бојата",
+      "Напон на моторот со температурата",
+      "Број на зглобови со цената"
+    ],
+    "explanation": "v = J(q) · q̇.",
+    "en": {
+      "question": "What does an arm's Jacobian relate?",
+      "answer": "Joint velocities to the tip velocity",
+      "wrong": [
+        "The arm's mass to its colour",
+        "Motor voltage to temperature",
+        "The number of joints to the price"
+      ],
+      "explanation": "v = J(q) · q̇."
+    }
+  },
+  {
+    "category": "Кинематика на рака",
+    "question": "Што се случува во сингуларна положба?",
+    "answer": "Врвот не може да се движи во некоја насока",
+    "wrong": [
+      "Моторите автоматски се исклучуваат",
+      "Сите зглобови се на 45°",
+      "Раката станува подолга"
+    ],
+    "explanation": "Детерминантата на Јакобијанот е 0, на пример кога раката е испружена.",
+    "en": {
+      "question": "What happens in a singular configuration?",
+      "answer": "The tip cannot move in some direction",
+      "wrong": [
+        "The motors switch off automatically",
+        "All joints are at 45°",
+        "The arm becomes longer"
+      ],
+      "explanation": "The Jacobian determinant is 0, for example when the arm is stretched out."
+    }
+  },
+  {
+    "category": "Кинематика на рака",
+    "question": "Рака со 7 зглобови во 3D простор. Која е предноста?",
+    "answer": "Може да го смени лактот без да го помести врвот",
+    "wrong": [
+      "Може да работи без ниту еден мотор",
+      "Секогаш има точно едно решение",
+      "Потребен ѝ е помалку простор за контролер"
+    ],
+    "explanation": "Ова е кинематска излишност (redundancy).",
+    "en": {
+      "question": "A 7-joint arm in 3D space. What is its advantage?",
+      "answer": "It can move the elbow without moving the tip",
+      "wrong": [
+        "It can work without any motor",
+        "It always has exactly one solution",
+        "It needs less controller space"
+      ],
+      "explanation": "This is kinematic redundancy."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Две мерења на иста должина: 10 (варијанса 1) и 12 (варијанса 1). Која е најдобрата проценка?",
+    "answer": "11",
+    "wrong": [
+      "10",
+      "12",
+      "22"
+    ],
+    "explanation": "При еднаква доверба се зема просек.",
+    "en": {
+      "question": "Two measurements of one length: 10 (variance 1) and 12 (variance 1). What is the best estimate?",
+      "answer": "11",
+      "wrong": [
+        "10",
+        "12",
+        "22"
+      ],
+      "explanation": "With equal trust the mean is taken."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Мерења 10 (варијанса 1) и 13 (варијанса 2). Која е оптималната проценка?",
+    "answer": "11",
+    "wrong": [
+      "11,5",
+      "12",
+      "10"
+    ],
+    "explanation": "Тежини 2/3 и 1/3: (2 · 10 + 13) / 3 = 11.",
+    "en": {
+      "question": "Measurements 10 (variance 1) and 13 (variance 2). What is the optimal estimate?",
+      "answer": "11",
+      "wrong": [
+        "11.5",
+        "12",
+        "10"
+      ],
+      "explanation": "Weights 2/3 and 1/3: (2 · 10 + 13) / 3 = 11."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Колкава е варијансата по спојување на мерења со варијанси 1 и 2?",
+    "answer": "2/3",
+    "wrong": [
+      "1,5",
+      "3",
+      "1"
+    ],
+    "explanation": "1 / (1/1 + 1/2) = 2/3, помала од секоја поединечно.",
+    "en": {
+      "question": "What is the variance after fusing measurements with variances 1 and 2?",
+      "answer": "2/3",
+      "wrong": [
+        "1.5",
+        "3",
+        "1"
+      ],
+      "explanation": "1 / (1/1 + 1/2) = 2/3, smaller than either one."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Кои два чекора ги повторува Калмановиот филтер?",
+    "answer": "Предвидување и корекција со мерење",
+    "wrong": [
+      "Сортирање и бришење на мерењата",
+      "Полнење и празнење на батеријата",
+      "Кодирање и декодирање"
+    ],
+    "explanation": "Предвидувањето ја зголемува неизвесноста, а мерењето ја намалува.",
+    "en": {
+      "question": "Which two steps does a Kalman filter repeat?",
+      "answer": "Prediction and correction by measurement",
+      "wrong": [
+        "Sorting and deleting measurements",
+        "Charging and discharging the battery",
+        "Encoding and decoding"
+      ],
+      "explanation": "Prediction increases uncertainty and measurement reduces it."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Калманова добивка K = 0,8, предвидено 20, измерено 25. Колку е новата проценка?",
+    "answer": "24",
+    "wrong": [
+      "21",
+      "25",
+      "22,5"
+    ],
+    "explanation": "20 + 0,8 · (25 − 20) = 24.",
+    "en": {
+      "question": "Kalman gain K = 0.8, predicted 20, measured 25. What is the new estimate?",
+      "answer": "24",
+      "wrong": [
+        "21",
+        "25",
+        "22.5"
+      ],
+      "explanation": "20 + 0.8 · (25 − 20) = 24."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Сензорот станува многу шумен. Што се случува со Калмановата добивка?",
+    "answer": "Опаѓа, па повеќе му се верува на моделот",
+    "wrong": [
+      "Расте, па повеќе му се верува на сензорот",
+      "Станува точно 1",
+      "Останува иста секогаш"
+    ],
+    "explanation": "K = P / (P + R), а R расте.",
+    "en": {
+      "question": "A sensor becomes very noisy. What happens to the Kalman gain?",
+      "answer": "It falls, so the model is trusted more",
+      "wrong": [
+        "It rises, so the sensor is trusted more",
+        "It becomes exactly 1",
+        "It always stays the same"
+      ],
+      "explanation": "K = P / (P + R) and R grows."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Кога се користи проширен Калманов филтер (EKF)?",
+    "answer": "Кога моделот е нелинеарен, па се линеаризира",
+    "wrong": [
+      "Кога сите мерења се точни",
+      "Кога роботот има повеќе од два мотора",
+      "Кога картата е напишана на хартија"
+    ],
+    "explanation": "Користи Јакобијан во тековната проценка.",
+    "en": {
+      "question": "When is an extended Kalman filter (EKF) used?",
+      "answer": "When the model is non-linear and is linearised",
+      "wrong": [
+        "When all measurements are exact",
+        "When the robot has more than two motors",
+        "When the map is on paper"
+      ],
+      "explanation": "It uses the Jacobian at the current estimate."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Роботот може да е во еден од три слични ходници. Зошто филтер со честички е подобар од Калманов?",
+    "answer": "Може да претстави повеќе можни места",
+    "wrong": [
+      "Не користи мерења",
+      "Дава секогаш точна положба",
+      "Работи само на права линија"
+    ],
+    "explanation": "Калмановиот филтер има една нормална распределба со еден врв.",
+    "en": {
+      "question": "A robot may be in one of three similar corridors. Why is a particle filter better than a Kalman filter?",
+      "answer": "It can represent several possible places",
+      "wrong": [
+        "It uses no measurements",
+        "It always gives the exact position",
+        "It works only on a straight line"
+      ],
+      "explanation": "A Kalman filter has one normal distribution with a single peak."
+    }
+  },
+  {
+    "category": "Филтрирање и проценка",
+    "question": "Што е „киднапиран робот“ во локализација?",
+    "answer": "Робот преместен без да знае, со погрешна проценка",
+    "wrong": [
+      "Робот украден од лабораторија",
+      "Робот со исклучена батерија",
+      "Робот заробен во лифт"
+    ],
+    "explanation": "Помага додавање на случајни честички.",
+    "en": {
+      "question": "What is the \"kidnapped robot\" problem in localisation?",
+      "answer": "A robot moved without knowing it, with a wrong estimate",
+      "wrong": [
+        "A robot stolen from a laboratory",
+        "A robot with a dead battery",
+        "A robot trapped in a lift"
+      ],
+      "explanation": "Adding random particles helps."
+    }
+  },
+  {
+    "category": "Планирање на движење",
+    "question": "Што е конфигурациски простор?",
+    "answer": "Простор на сите можни вредности на зглобовите",
+    "wrong": [
+      "Просторија за склопување роботи",
+      "Меморија со поставки на контролерот",
+      "Список на сите алатки"
+    ],
+    "explanation": "Во него целиот робот е една точка.",
+    "en": {
+      "question": "What is configuration space?",
+      "answer": "The space of all possible joint values",
+      "wrong": [
+        "A room for assembling robots",
+        "Memory holding controller settings",
+        "A list of all tools"
+      ],
+      "explanation": "In it the whole robot is a single point."
+    }
+  },
+  {
+    "category": "Планирање на движење",
+    "question": "Зошто за рака со 7 зглобови не се користи A* на густа мрежа?",
+    "answer": "Бројот на полиња расте експоненцијално",
+    "wrong": [
+      "A* работи само за шах",
+      "Раката не може да мирува",
+      "Мрежата нема почеток"
+    ],
+    "explanation": "Со 100 вредности по зглоб има 100⁷ = 10¹⁴ полиња.",
+    "en": {
+      "question": "Why is A* on a dense grid not used for a 7-joint arm?",
+      "answer": "The number of cells grows exponentially",
+      "wrong": [
+        "A* works only for chess",
+        "The arm cannot stay still",
+        "The grid has no start"
+      ],
+      "explanation": "With 100 values per joint there are 100⁷ = 10¹⁴ cells."
+    }
+  },
+  {
+    "category": "Планирање на движење",
+    "question": "Како RRT ја испитува околината?",
+    "answer": "Расте дрво кон случајно избрани точки",
+    "wrong": [
+      "Ги испитува сите полиња по ред",
+      "Црта права до целта и чека",
+      "Го следи претходниот робот"
+    ],
+    "explanation": "Брзо го покрива просторот, но патот не е најкраток.",
+    "en": {
+      "question": "How does RRT explore space?",
+      "answer": "It grows a tree toward random points",
+      "wrong": [
+        "It examines all cells in order",
+        "It draws a line to the goal and waits",
+        "It follows the previous robot"
+      ],
+      "explanation": "It covers space quickly, but the path is not shortest."
+    }
+  },
+  {
+    "category": "Планирање на движење",
+    "question": "Што додава RRT* на RRT?",
+    "answer": "Преповрзување што го скратува патот со повеќе примероци",
+    "wrong": [
+      "Втор робот што ја проверува патеката",
+      "Камера за гледање пречки",
+      "Враќање на почеток по секој чекор"
+    ],
+    "explanation": "Асимптотски се приближува до оптималниот пат.",
+    "en": {
+      "question": "What does RRT* add to RRT?",
+      "answer": "Rewiring that shortens the path with more samples",
+      "wrong": [
+        "A second robot that checks the path",
+        "A camera for seeing obstacles",
+        "Returning to the start after each step"
+      ],
+      "explanation": "It approaches the optimal path asymptotically."
+    }
+  },
+  {
+    "category": "Планирање на движење",
+    "question": "Метод со потенцијални полиња: целта привлекува, пречките одбиваат. Кој е недостатокот?",
+    "answer": "Роботот може да заглави во локален минимум",
+    "wrong": [
+      "Роботот не може да се движи напред",
+      "Потребни се вистински магнети",
+      "Работи само во темнина"
+    ],
+    "explanation": "На пример, во пречка со облик на буквата U.",
+    "en": {
+      "question": "Potential fields: the goal attracts, obstacles repel. What is the drawback?",
+      "answer": "The robot may get stuck in a local minimum",
+      "wrong": [
+        "The robot cannot move forward",
+        "Real magnets are needed",
+        "It works only in the dark"
+      ],
+      "explanation": "For example inside a U-shaped obstacle."
+    }
+  },
+  {
+    "category": "Планирање на движење",
+    "question": "Автомобил не може да се движи странично, а сепак се паркира. Како се вика такво ограничување?",
+    "answer": "Нехолономно",
+    "wrong": [
+      "Холономно",
+      "Статичко",
+      "Симетрично"
+    ],
+    "explanation": "Ограничена е брзината, а не достапните положби.",
+    "en": {
+      "question": "A car cannot move sideways, yet it can park. What is such a constraint called?",
+      "answer": "Non-holonomic",
+      "wrong": [
+        "Holonomic",
+        "Static",
+        "Symmetric"
+      ],
+      "explanation": "It limits velocity, not the reachable positions."
+    }
+  },
+  {
+    "category": "Планирање на движење",
+    "question": "Трапезоиден профил: забрзување 1 m/s², најголема брзина 2 m/s, пат 8 m (исто успорување). Колку трае?",
+    "answer": "6 s",
+    "wrong": [
+      "4 s",
+      "8 s",
+      "5 s"
+    ],
+    "explanation": "Забрзување 2 s (2 m), успорување 2 s (2 m), 4 m со 2 m/s = 2 s.",
+    "en": {
+      "question": "Trapezoidal profile: acceleration 1 m/s², top speed 2 m/s, path 8 m (equal deceleration). How long does it take?",
+      "answer": "6 s",
+      "wrong": [
+        "4 s",
+        "8 s",
+        "5 s"
+      ],
+      "explanation": "Acceleration 2 s (2 m), deceleration 2 s (2 m), 4 m at 2 m/s = 2 s."
+    }
+  },
+  {
+    "category": "Напредно управување",
+    "question": "Што е „интегрално заситување“ (windup) кај PID?",
+    "answer": "Интегралот расте додека моторот е на максимум, па следи голем пречекор",
+    "wrong": [
+      "Моторот се намотува со жица при работа",
+      "Сензорот достигнува најниска вредност",
+      "Програмата го брише интегралот на секој чекор"
+    ],
+    "explanation": "Се спречува со ограничување на интегралот.",
+    "en": {
+      "question": "What is integral windup in a PID controller?",
+      "answer": "The integral grows while the motor is at its limit, then overshoot follows",
+      "wrong": [
+        "The motor winds wire while running",
+        "The sensor reaches its lowest value",
+        "The program clears the integral at every step"
+      ],
+      "explanation": "It is prevented by clamping the integral."
+    }
+  },
+  {
+    "category": "Напредно управување",
+    "question": "Зошто на D-членот често му се додава нископропусен филтер?",
+    "answer": "Изводот го засилува шумот од сензорот",
+    "wrong": [
+      "Филтерот ја зголемува масата",
+      "Без филтер D е секогаш нула",
+      "За да се удвои добивката"
+    ],
+    "explanation": "Брзи мали скокови даваат огромен извод.",
+    "en": {
+      "question": "Why is a low-pass filter often added to the D term?",
+      "answer": "The derivative amplifies sensor noise",
+      "wrong": [
+        "The filter increases the mass",
+        "Without a filter D is always zero",
+        "To double the gain"
+      ],
+      "explanation": "Fast small jumps give a huge derivative."
+    }
+  },
+  {
+    "category": "Напредно управување",
+    "question": "Во што MPC (предиктивно управување) се разликува од PID?",
+    "answer": "Оптимизира идни чекори со модел и ограничувања",
+    "wrong": [
+      "Не користи никаков модел на системот",
+      "Реагира само на минатата грешка",
+      "Работи само без сензори"
+    ],
+    "explanation": "Од целиот план се извршува само првиот чекор, па се планира пак.",
+    "en": {
+      "question": "How does MPC differ from PID?",
+      "answer": "It optimises future steps using a model and constraints",
+      "wrong": [
+        "It uses no model of the system",
+        "It reacts only to the past error",
+        "It works only without sensors"
+      ],
+      "explanation": "Only the first step of the plan is executed, then it replans."
+    }
+  },
+  {
+    "category": "Напредно управување",
+    "question": "Шетачки робот е статички стабилен кога:",
+    "answer": "проекцијата на тежиштето е во потпорната површина",
+    "wrong": [
+      "сите нозе се во воздух",
+      "брзината му е најголема",
+      "тежиштето е што повисоко"
+    ],
+    "explanation": "Со 6 нозе тоа е лесно: 3 секогаш се на подот.",
+    "en": {
+      "question": "A walking robot is statically stable when:",
+      "answer": "its centre of mass projects inside the support polygon",
+      "wrong": [
+        "all its legs are in the air",
+        "its speed is highest",
+        "its centre of mass is as high as possible"
+      ],
+      "explanation": "With 6 legs this is easy: 3 are always on the ground."
+    }
+  },
+  {
+    "category": "Напредно управување",
+    "question": "Квадкоптер сака да се сврти околу вертикалната оска. Што прави?",
+    "answer": "Го менува односот на брзините на двата пара спротивни пропелери",
+    "wrong": [
+      "Ги запира сите пропелери",
+      "Ги забрзува сите пропелери еднакво",
+      "Ги забрзува само двата предни"
+    ],
+    "explanation": "Двата пара се вртат спротивно, па моментот повеќе не се поништува.",
+    "en": {
+      "question": "A quadcopter wants to yaw about the vertical axis. What does it do?",
+      "answer": "Changes the speed ratio between the two counter-rotating pairs",
+      "wrong": [
+        "Stops all propellers",
+        "Speeds up all propellers equally",
+        "Speeds up only the two front ones"
+      ],
+      "explanation": "The pairs spin oppositely, so the torque no longer cancels."
+    }
+  },
+  {
+    "category": "Учење и перцепција",
+    "question": "Што е „sim-to-real gap“?",
+    "answer": "Политика научена во симулатор е полоша кај вистински робот",
+    "wrong": [
+      "Растојание меѓу два робота во фабрика",
+      "Разлика во цената на симулаторот и роботот",
+      "Време за преземање на симулаторот"
+    ],
+    "explanation": "Помага случајно менување на масите, триењето и светлото во симулација.",
+    "en": {
+      "question": "What is the \"sim-to-real gap\"?",
+      "answer": "A policy learned in simulation does worse on a real robot",
+      "wrong": [
+        "The distance between two robots in a factory",
+        "The price difference between simulator and robot",
+        "The time needed to download the simulator"
+      ],
+      "explanation": "Randomising masses, friction and light in simulation helps."
+    }
+  },
+  {
+    "category": "Учење и перцепција",
+    "question": "Стерео камери: жаришна далечина 700 px, растојание меѓу камерите 0,1 m, диспаритет 35 px. Колкава е длабочината?",
+    "answer": "2 m",
+    "wrong": [
+      "0,5 m",
+      "20 m",
+      "3,5 m"
+    ],
+    "explanation": "Z = f · B / d = 700 · 0,1 / 35.",
+    "en": {
+      "question": "Stereo cameras: focal length 700 px, baseline 0.1 m, disparity 35 px. What is the depth?",
+      "answer": "2 m",
+      "wrong": [
+        "0.5 m",
+        "20 m",
+        "3.5 m"
+      ],
+      "explanation": "Z = f · B / d = 700 · 0.1 / 35."
+    }
+  },
+  {
+    "category": "Учење и перцепција",
+    "question": "Што прави алгоритмот ICP?",
+    "answer": "Порамнува два облака точки",
+    "wrong": [
+      "Пресметува интеграл на грешка",
+      "Ги брои тркалата",
+      "Го преведува говорот"
+    ],
+    "explanation": "Повторува: најди најблиски парови, пресметај поместување.",
+    "en": {
+      "question": "What does the ICP algorithm do?",
+      "answer": "It aligns two point clouds",
+      "wrong": [
+        "It computes the error integral",
+        "It counts the wheels",
+        "It translates speech"
+      ],
+      "explanation": "It repeats: find nearest pairs, compute the transform."
+    }
+  },
+  {
+    "category": "Учење и перцепција",
+    "question": "Зошто е важно „затворање на циклус“ (loop closure) во SLAM?",
+    "answer": "Препознато место ја поправа натрупаната грешка",
+    "wrong": [
+      "Роботот мора да заврши на полначот",
+      "Кабелот мора да биде поврзан во круг",
+      "Програмата мора да нема циклуси"
+    ],
+    "explanation": "Целата карта потоа се усогласува.",
+    "en": {
+      "question": "Why is loop closure important in SLAM?",
+      "answer": "A recognised place corrects accumulated error",
+      "wrong": [
+        "The robot must end at the charger",
+        "The cable must form a loop",
+        "The program must contain no loops"
+      ],
+      "explanation": "The whole map is then adjusted."
+    }
+  },
+  {
+    "category": "Учење и перцепција",
+    "question": "Учење од демонстрација: роботот малку скршнува и не знае како да се врати. Зошто?",
+    "answer": "Во примерите немало такви состојби",
+    "wrong": [
+      "Човекот зборувал премногу брзо",
+      "Роботот нема GPS",
+      "Моторите се премногу силни"
+    ],
+    "explanation": "Ова е промена на распределбата; помагаат дополнителни поправки од учителот (DAgger).",
+    "en": {
+      "question": "Learning from demonstration: the robot drifts slightly and cannot recover. Why?",
+      "answer": "The examples contained no such states",
+      "wrong": [
+        "The human spoke too fast",
+        "The robot has no GPS",
+        "The motors are too strong"
+      ],
+      "explanation": "This is distribution shift; extra corrections from the teacher (DAgger) help."
+    }
+  },
+  {
+    "category": "Динамика и сили",
+    "question": "Колкава сила долж рампата држи робот од 50 kg да мирува на наклон од 30° (g = 10 m/s²)?",
+    "answer": "250 N",
+    "wrong": [
+      "500 N",
+      "433 N",
+      "0 N"
+    ],
+    "explanation": "m · g · sin 30° = 50 · 10 · 0,5.",
+    "en": {
+      "question": "What force along the slope holds a 50 kg robot still on a 30° ramp (g = 10 m/s²)?",
+      "answer": "250 N",
+      "wrong": [
+        "500 N",
+        "433 N",
+        "0 N"
+      ],
+      "explanation": "m · g · sin 30° = 50 · 10 · 0.5."
+    }
+  },
+  {
+    "category": "Динамика и сили",
+    "question": "Мотор дава 2 Nm при 100 rad/s. Колкава е механичката моќност?",
+    "answer": "200 W",
+    "wrong": [
+      "50 W",
+      "102 W",
+      "2000 W"
+    ],
+    "explanation": "P = τ · ω = 2 · 100.",
+    "en": {
+      "question": "A motor delivers 2 Nm at 100 rad/s. What is the mechanical power?",
+      "answer": "200 W",
+      "wrong": [
+        "50 W",
+        "102 W",
+        "2000 W"
+      ],
+      "explanation": "P = τ · ω = 2 · 100."
+    }
+  },
+  {
+    "category": "Динамика и сили",
+    "question": "Редуктор N:1 го намалува влијанието на инерцијата на товарот врз моторот за:",
+    "answer": "N² пати",
+    "wrong": [
+      "N пати",
+      "√N пати",
+      "2N пати"
+    ],
+    "explanation": "Затоа со голем преносен однос моторот речиси не ја „чувствува“ раката.",
+    "en": {
+      "question": "An N:1 gearbox reduces the load inertia seen by the motor by a factor of:",
+      "answer": "N²",
+      "wrong": [
+        "N",
+        "√N",
+        "2N"
+      ],
+      "explanation": "With a high ratio the motor hardly \"feels\" the arm."
+    }
+  },
+  {
+    "category": "Динамика и сили",
+    "question": "Што овозможува управување со импеданса?",
+    "answer": "Раката се однесува како пружина и попушта при допир",
+    "wrong": [
+      "Моторот троши струја само ноќе",
+      "Зглобовите се заклучуваат по секој потег",
+      "Раката секогаш притиска со најголема сила"
+    ],
+    "explanation": "Се користи за вметнување делови и за работа покрај луѓе.",
+    "en": {
+      "question": "What does impedance control allow?",
+      "answer": "The arm behaves like a spring and yields on contact",
+      "wrong": [
+        "The motor uses power only at night",
+        "The joints lock after every move",
+        "The arm always pushes with maximum force"
+      ],
+      "explanation": "It is used for inserting parts and working beside people."
+    }
+  },
+  {
+    "category": "Динамика и сили",
+    "question": "Робот оди на две нозе „паѓајќи нанапред“ и потпирајќи се на време. Како се вика рамнотежата?",
+    "answer": "Динамичка",
+    "wrong": [
+      "Статичка",
+      "Хидраулична",
+      "Магнетна"
+    ],
+    "explanation": "Во некои моменти тежиштето е надвор од потпорната површина.",
+    "en": {
+      "question": "A biped walks by \"falling forward\" and catching itself in time. What kind of balance is it?",
+      "answer": "Dynamic",
+      "wrong": [
+        "Static",
+        "Hydraulic",
+        "Magnetic"
+      ],
+      "explanation": "At times the centre of mass is outside the support area."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Лево тркало минало 1,0 m, десно 1,2 m, растојание меѓу нив 0,4 m. За колку се свртел роботот?",
+    "answer": "0,5 rad налево",
+    "wrong": [
+      "0,2 rad налево",
+      "0,5 rad надесно",
+      "2 rad налево"
+    ],
+    "explanation": "(1,2 − 1,0) / 0,4 = 0,5; десната страна минала повеќе.",
+    "en": {
+      "question": "The left wheel travelled 1.0 m, the right 1.2 m, wheelbase 0.4 m. How much did the robot turn?",
+      "answer": "0.5 rad left",
+      "wrong": [
+        "0.2 rad left",
+        "0.5 rad right",
+        "2 rad left"
+      ],
+      "explanation": "(1.2 − 1.0) / 0.4 = 0.5; the right side travelled farther."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Жироскопот има постојана грешка од 0,1° во секунда. Колкава е грешката по 10 минути?",
+    "answer": "60°",
+    "wrong": [
+      "1°",
+      "6°",
+      "0,1°"
+    ],
+    "explanation": "0,1 · 600 = 60. Затоа се комбинира со други сензори.",
+    "en": {
+      "question": "A gyroscope has a constant bias of 0.1° per second. What is the error after 10 minutes?",
+      "answer": "60°",
+      "wrong": [
+        "1°",
+        "6°",
+        "0.1°"
+      ],
+      "explanation": "0.1 · 600 = 60. It is therefore combined with other sensors."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Командата доцни 0,2 s, а роботот се движи со 3 m/s. Колку помина пред да реагира?",
+    "answer": "0,6 m",
+    "wrong": [
+      "1,5 m",
+      "0,06 m",
+      "15 m"
+    ],
+    "explanation": "3 · 0,2 = 0,6. Доцнењето може да предизвика и осцилации.",
+    "en": {
+      "question": "A command is delayed by 0.2 s while the robot moves at 3 m/s. How far does it go before reacting?",
+      "answer": "0.6 m",
+      "wrong": [
+        "1.5 m",
+        "0.06 m",
+        "15 m"
+      ],
+      "explanation": "3 · 0.2 = 0.6. Delay can also cause oscillation."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Сензорот A откажува во 10% случаи, независно и B во 10%. Колку често барем еден работи?",
+    "answer": "99%",
+    "wrong": [
+      "81%",
+      "90%",
+      "80%"
+    ],
+    "explanation": "1 − 0,1 · 0,1 = 0,99. Затоа важните системи имаат резервни сензори.",
+    "en": {
+      "question": "Sensor A fails 10% of the time and, independently, so does B. How often does at least one work?",
+      "answer": "99%",
+      "wrong": [
+        "81%",
+        "90%",
+        "80%"
+      ],
+      "explanation": "1 − 0.1 · 0.1 = 0.99. Critical systems therefore have backup sensors."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Енкодерот е на моторот, а раката сепак трепери на врвот. Што не мери енкодерот?",
+    "answer": "Свиткувањето и празниот од во преносот",
+    "wrong": [
+      "Бројот на вртежи на моторот",
+      "Насоката на вртење",
+      "Моменталниот агол на моторот"
+    ],
+    "explanation": "Затоа понекогаш се додава сензор и на страната на товарот.",
+    "en": {
+      "question": "The encoder is on the motor, yet the arm's tip shakes. What does the encoder not measure?",
+      "answer": "Flex and backlash in the transmission",
+      "wrong": [
+        "The motor's number of turns",
+        "The direction of rotation",
+        "The motor's current angle"
+      ],
+      "explanation": "A second sensor is sometimes added on the load side."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Светлина",
+    "question": "Колкава е брзината на светлината во вакуум?",
+    "answer": "Околу 300 000 km/s",
+    "wrong": [
+      "Околу 300 km/s",
+      "Околу 340 m/s",
+      "Околу 30 000 km/s"
+    ],
+    "explanation": "Ништо не се движи побрзо.",
+    "en": {
+      "question": "What is the speed of light in a vacuum?",
+      "answer": "About 300,000 km/s",
+      "wrong": [
+        "About 300 km/s",
+        "About 340 m/s",
+        "About 30,000 km/s"
+      ],
+      "explanation": "Nothing travels faster."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Колку време приближно патува светлината од Сонцето до Земјата?",
+    "answer": "8 минути",
+    "wrong": [
+      "8 секунди",
+      "8 часа",
+      "1 ден"
+    ],
+    "explanation": "Растојанието е околу 150 милиони km.",
+    "en": {
+      "question": "About how long does light take from the Sun to the Earth?",
+      "answer": "8 minutes",
+      "wrong": [
+        "8 seconds",
+        "8 hours",
+        "1 day"
+      ],
+      "explanation": "The distance is about 150 million km."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Како се движи светлината во хомогена средина?",
+    "answer": "Праволиниски",
+    "wrong": [
+      "Во круг",
+      "Цик-цак",
+      "Само надолу"
+    ],
+    "explanation": "Затоа настануваат остри сенки.",
+    "en": {
+      "question": "How does light travel in a uniform medium?",
+      "answer": "In straight lines",
+      "wrong": [
+        "In circles",
+        "In zigzags",
+        "Only downwards"
+      ],
+      "explanation": "That is why shadows are sharp."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Што прво се забележува при грмотевица?",
+    "answer": "Молњата",
+    "wrong": [
+      "Громот",
+      "Истовремено се",
+      "Зависи од бојата"
+    ],
+    "explanation": "Светлината е многу побрза од звукот.",
+    "en": {
+      "question": "What do we notice first in a thunderstorm?",
+      "answer": "The lightning",
+      "wrong": [
+        "The thunder",
+        "Both at once",
+        "It depends on colour"
+      ],
+      "explanation": "Light is much faster than sound."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Кој од овие е извор на светлина?",
+    "answer": "Сонцето",
+    "wrong": [
+      "Месечината",
+      "Огледалото",
+      "Белиот ѕид"
+    ],
+    "explanation": "Месечината само одбива сончева светлина.",
+    "en": {
+      "question": "Which of these is a light source?",
+      "answer": "The Sun",
+      "wrong": [
+        "The Moon",
+        "A mirror",
+        "A white wall"
+      ],
+      "explanation": "The Moon only reflects sunlight."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Како ги гледаме предметите што не светат?",
+    "answer": "Одбиваат светлина во окото",
+    "wrong": [
+      "Очите испуштаат зраци",
+      "Топлината ги покажува",
+      "Со звук"
+    ],
+    "explanation": "Во целосен мрак не ги гледаме.",
+    "en": {
+      "question": "How do we see objects that do not shine?",
+      "answer": "They reflect light into the eye",
+      "wrong": [
+        "Eyes send out rays",
+        "Heat reveals them",
+        "By sound"
+      ],
+      "explanation": "In total darkness we cannot see them."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Како се вика материјал што целосно ја пропушта светлината?",
+    "answer": "Провиден",
+    "wrong": [
+      "Непровиден",
+      "Матен",
+      "Црн"
+    ],
+    "explanation": "На пример, чисто стакло.",
+    "en": {
+      "question": "What is a material that lets light through fully called?",
+      "answer": "Transparent",
+      "wrong": [
+        "Opaque",
+        "Matt",
+        "Black"
+      ],
+      "explanation": "For example clear glass."
+    }
+  },
+  {
+    "category": "Сенки",
+    "question": "Што е сенка?",
+    "answer": "Област каде светлината е запрена",
+    "wrong": [
+      "Одраз во вода",
+      "Црна боја",
+      "Студен воздух"
+    ],
+    "explanation": "Непровидно тело ја запира светлината.",
+    "en": {
+      "question": "What is a shadow?",
+      "answer": "An area where light is blocked",
+      "wrong": [
+        "A reflection in water",
+        "Black paint",
+        "Cold air"
+      ],
+      "explanation": "An opaque body blocks the light."
+    }
+  },
+  {
+    "category": "Сенки",
+    "question": "Кога сенката на човек на сонце е најкратка?",
+    "answer": "Околу пладне",
+    "wrong": [
+      "Наутро",
+      "Навечер",
+      "Секогаш е иста"
+    ],
+    "explanation": "Сонцето е највисоко.",
+    "en": {
+      "question": "When is a person's shadow shortest in sunlight?",
+      "answer": "Around midday",
+      "wrong": [
+        "In the morning",
+        "In the evening",
+        "It never changes"
+      ],
+      "explanation": "The Sun is highest."
+    }
+  },
+  {
+    "category": "Сенки",
+    "question": "Што се случува со сенката кога ќе ја приближиш раката до сијалицата?",
+    "answer": "Се зголемува",
+    "wrong": [
+      "Се намалува",
+      "Исчезнува",
+      "Станува бела"
+    ],
+    "explanation": "Раката запира поширок сноп.",
+    "en": {
+      "question": "What happens to the shadow when your hand gets closer to the lamp?",
+      "answer": "It grows",
+      "wrong": [
+        "It shrinks",
+        "It disappears",
+        "It turns white"
+      ],
+      "explanation": "The hand blocks a wider beam."
+    }
+  },
+  {
+    "category": "Сенки",
+    "question": "При затемнување на Сонцето, меѓу Земјата и Сонцето е:",
+    "answer": "Месечината",
+    "wrong": [
+      "Марс",
+      "Облак",
+      "Венера"
+    ],
+    "explanation": "Нејзината сенка паѓа на Земјата.",
+    "en": {
+      "question": "In a solar eclipse, what is between the Earth and the Sun?",
+      "answer": "The Moon",
+      "wrong": [
+        "Mars",
+        "A cloud",
+        "Venus"
+      ],
+      "explanation": "Its shadow falls on the Earth."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Зрак паѓа на рамно огледало под агол 30° кон нормалата. Под кој агол се одбива?",
+    "answer": "30°",
+    "wrong": [
+      "60°",
+      "90°",
+      "15°"
+    ],
+    "explanation": "Упадниот и одбивниот агол се еднакви.",
+    "en": {
+      "question": "A ray hits a flat mirror at 30° to the normal. At what angle is it reflected?",
+      "answer": "30°",
+      "wrong": [
+        "60°",
+        "90°",
+        "15°"
+      ],
+      "explanation": "The angles of incidence and reflection are equal."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Стоиш на 2 m од рамно огледало. Колку си оддалечен од својот лик?",
+    "answer": "4 m",
+    "wrong": [
+      "2 m",
+      "1 m",
+      "0 m"
+    ],
+    "explanation": "Ликот е исто толку зад огледалото.",
+    "en": {
+      "question": "You stand 2 m from a flat mirror. How far are you from your image?",
+      "answer": "4 m",
+      "wrong": [
+        "2 m",
+        "1 m",
+        "0 m"
+      ],
+      "explanation": "The image is equally far behind the mirror."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Зошто на возило на брза помош натписот напред е напишан обратно?",
+    "answer": "За да се чита правилно во ретровизор",
+    "wrong": [
+      "По грешка",
+      "За украс",
+      "За да не се чита"
+    ],
+    "explanation": "Огледалото ги заменува страните.",
+    "en": {
+      "question": "Why is AMBULANCE written backwards on the front of the vehicle?",
+      "answer": "To read correctly in a rear-view mirror",
+      "wrong": [
+        "By mistake",
+        "For decoration",
+        "So it cannot be read"
+      ],
+      "explanation": "A mirror appears to swap sides."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Каков лик дава рамно огледало?",
+    "answer": "Исправен и ист по големина",
+    "wrong": [
+      "Превртен и помал",
+      "Превртен и поголем",
+      "Исправен и двојно поголем"
+    ],
+    "explanation": "Ликот е привиден.",
+    "en": {
+      "question": "What image does a flat mirror give?",
+      "answer": "Upright and the same size",
+      "wrong": [
+        "Inverted and smaller",
+        "Inverted and larger",
+        "Upright and twice as large"
+      ],
+      "explanation": "The image is virtual."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Какво огледало се користи на опасни кривини на патот?",
+    "answer": "Испакнато",
+    "wrong": [
+      "Вдлабнато",
+      "Рамно",
+      "Провидно"
+    ],
+    "explanation": "Дава поширок поглед.",
+    "en": {
+      "question": "What mirror is used at dangerous road bends?",
+      "answer": "Convex",
+      "wrong": [
+        "Concave",
+        "Flat",
+        "Transparent"
+      ],
+      "explanation": "It gives a wider view."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Какво огледало го зголемува лицето при бричење?",
+    "answer": "Вдлабнато",
+    "wrong": [
+      "Испакнато",
+      "Рамно",
+      "Црно"
+    ],
+    "explanation": "Само кога сме доволно блиску.",
+    "en": {
+      "question": "What mirror enlarges the face when shaving?",
+      "answer": "Concave",
+      "wrong": [
+        "Convex",
+        "Flat",
+        "Black"
+      ],
+      "explanation": "Only when we are close enough."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Мазна површина дава јасен одраз, а рапава:",
+    "answer": "ја расејува светлината",
+    "wrong": [
+      "ја запира",
+      "ја прави посилна",
+      "ја претвора во звук"
+    ],
+    "explanation": "Затоа хартијата не е огледало.",
+    "en": {
+      "question": "A smooth surface gives a clear reflection; a rough one:",
+      "answer": "scatters the light",
+      "wrong": [
+        "stops it",
+        "makes it stronger",
+        "turns it into sound"
+      ],
+      "explanation": "That is why paper is not a mirror."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Моливот во чаша вода изгледа скршен. Зошто?",
+    "answer": "Светлината се прекршува",
+    "wrong": [
+      "Водата го витка",
+      "Чашата е крива",
+      "Моливот е мек"
+    ],
+    "explanation": "Брзината на светлината се менува на границата.",
+    "en": {
+      "question": "A pencil in a glass of water looks bent. Why?",
+      "answer": "Light is refracted",
+      "wrong": [
+        "Water bends it",
+        "The glass is crooked",
+        "The pencil is soft"
+      ],
+      "explanation": "The speed of light changes at the boundary."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Базенот изгледа поплиток отколку што е. Причината е:",
+    "answer": "прекршување на светлината",
+    "wrong": [
+      "бојата на плочките",
+      "топлата вода",
+      "ветрот"
+    ],
+    "explanation": "Затоа внимавај пред скок.",
+    "en": {
+      "question": "A swimming pool looks shallower than it is because of:",
+      "answer": "refraction of light",
+      "wrong": [
+        "tile colour",
+        "warm water",
+        "the wind"
+      ],
+      "explanation": "So be careful before diving."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Каде светлината се движи најбавно?",
+    "answer": "Во дијамант",
+    "wrong": [
+      "Во воздух",
+      "Во вода",
+      "Во вакуум"
+    ],
+    "explanation": "Индексот на прекршување е околу 2,4.",
+    "en": {
+      "question": "Where does light travel slowest?",
+      "answer": "In diamond",
+      "wrong": [
+        "In air",
+        "In water",
+        "In a vacuum"
+      ],
+      "explanation": "Its refractive index is about 2.4."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Што настанува кога сончева светлина минува низ стаклена призма?",
+    "answer": "Се разложува на бои",
+    "wrong": [
+      "Станува црна",
+      "Исчезнува",
+      "Станува звук"
+    ],
+    "explanation": "Њутн го изучувал ова.",
+    "en": {
+      "question": "What happens to sunlight passing through a glass prism?",
+      "answer": "It splits into colours",
+      "wrong": [
+        "It turns black",
+        "It vanishes",
+        "It becomes sound"
+      ],
+      "explanation": "Newton studied this."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Кога гледаме виножито?",
+    "answer": "Кога има дожд и сонце зад нас",
+    "wrong": [
+      "Само ноќе",
+      "Кога врне снег",
+      "Кога нема облаци"
+    ],
+    "explanation": "Капките ја разложуваат светлината.",
+    "en": {
+      "question": "When do we see a rainbow?",
+      "answer": "With rain and the Sun behind us",
+      "wrong": [
+        "Only at night",
+        "When it snows",
+        "When there are no clouds"
+      ],
+      "explanation": "Drops split the light."
+    }
+  },
+  {
+    "category": "Бои",
+    "question": "Колку бои традиционално се набројуваат во виножитото?",
+    "answer": "7",
+    "wrong": [
+      "5",
+      "6",
+      "10"
+    ],
+    "explanation": "Од црвена до виолетова.",
+    "en": {
+      "question": "How many colours are traditionally listed in the rainbow?",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "6",
+        "10"
+      ],
+      "explanation": "From red to violet."
+    }
+  },
+  {
+    "category": "Бои",
+    "question": "Која боја е на надворешниот раб на обичното виножито?",
+    "answer": "Црвена",
+    "wrong": [
+      "Виолетова",
+      "Зелена",
+      "Сина"
+    ],
+    "explanation": "Виолетовата е внатре.",
+    "en": {
+      "question": "Which colour is on the outer edge of an ordinary rainbow?",
+      "answer": "Red",
+      "wrong": [
+        "Violet",
+        "Green",
+        "Blue"
+      ],
+      "explanation": "Violet is on the inside."
+    }
+  },
+  {
+    "category": "Бои",
+    "question": "Кои се основните бои на светлината кај екраните?",
+    "answer": "Црвена, зелена и сина",
+    "wrong": [
+      "Црвена, жолта и сина",
+      "Црна и бела",
+      "Жолта, виолетова и зелена"
+    ],
+    "explanation": "Ознака RGB.",
+    "en": {
+      "question": "What are the primary colours of light on screens?",
+      "answer": "Red, green and blue",
+      "wrong": [
+        "Red, yellow and blue",
+        "Black and white",
+        "Yellow, violet and green"
+      ],
+      "explanation": "Known as RGB."
+    }
+  },
+  {
+    "category": "Бои",
+    "question": "Што се добива со мешање црвена, зелена и сина светлина?",
+    "answer": "Бела",
+    "wrong": [
+      "Црна",
+      "Кафеава",
+      "Сива"
+    ],
+    "explanation": "Кај боите за сликање е поинаку.",
+    "en": {
+      "question": "What do you get by mixing red, green and blue light?",
+      "answer": "White",
+      "wrong": [
+        "Black",
+        "Brown",
+        "Grey"
+      ],
+      "explanation": "Paints behave differently."
+    }
+  },
+  {
+    "category": "Бои",
+    "question": "Зошто тревата изгледа зелена?",
+    "answer": "Ја одбива зелената светлина",
+    "wrong": [
+      "Ја впива зелената светлина",
+      "Свети сама",
+      "Содржи вода"
+    ],
+    "explanation": "Другите бои главно ги впива.",
+    "en": {
+      "question": "Why does grass look green?",
+      "answer": "It reflects green light",
+      "wrong": [
+        "It absorbs green light",
+        "It glows",
+        "It contains water"
+      ],
+      "explanation": "It mainly absorbs the other colours."
+    }
+  },
+  {
+    "category": "Бои",
+    "question": "Како изгледа црвено јаболко под само сина светлина?",
+    "answer": "Речиси црно",
+    "wrong": [
+      "Црвено",
+      "Жолто",
+      "Бело"
+    ],
+    "explanation": "Нема црвена светлина што би се одбила.",
+    "en": {
+      "question": "How does a red apple look under only blue light?",
+      "answer": "Almost black",
+      "wrong": [
+        "Red",
+        "Yellow",
+        "White"
+      ],
+      "explanation": "There is no red light to reflect."
+    }
+  },
+  {
+    "category": "Бои",
+    "question": "Зошто небото е сино дење?",
+    "answer": "Воздухот повеќе ја расејува сината светлина",
+    "wrong": [
+      "Го одразува морето",
+      "Вселената е сина",
+      "Поради озонот само"
+    ],
+    "explanation": "Релеево расејување.",
+    "en": {
+      "question": "Why is the sky blue by day?",
+      "answer": "Air scatters blue light more",
+      "wrong": [
+        "It reflects the sea",
+        "Space is blue",
+        "Only because of ozone"
+      ],
+      "explanation": "Rayleigh scattering."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Каква леќа е лупата?",
+    "answer": "Собирна",
+    "wrong": [
+      "Растурна",
+      "Рамна",
+      "Црна"
+    ],
+    "explanation": "Подебела е во средината.",
+    "en": {
+      "question": "What kind of lens is a magnifying glass?",
+      "answer": "Converging",
+      "wrong": [
+        "Diverging",
+        "Flat",
+        "Black"
+      ],
+      "explanation": "It is thicker in the middle."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Во која точка собирната леќа ги собира паралелните зраци?",
+    "answer": "Фокус (жариште)",
+    "wrong": [
+      "Центар на гравитација",
+      "Пол",
+      "Теме"
+    ],
+    "explanation": "Со лупа на сонце таму може да се запали хартија.",
+    "en": {
+      "question": "At which point does a converging lens gather parallel rays?",
+      "answer": "The focus",
+      "wrong": [
+        "The centre of gravity",
+        "The pole",
+        "The vertex"
+      ],
+      "explanation": "With a magnifier in sunlight paper can catch fire there."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Кој дел од окото дејствува како леќа што се приспособува?",
+    "answer": "Очната леќа",
+    "wrong": [
+      "Зеницата",
+      "Капакот",
+      "Трепките"
+    ],
+    "explanation": "Ја менува дебелината за да фокусира.",
+    "en": {
+      "question": "Which part of the eye acts as an adjustable lens?",
+      "answer": "The crystalline lens",
+      "wrong": [
+        "The pupil",
+        "The eyelid",
+        "The lashes"
+      ],
+      "explanation": "It changes thickness to focus."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Кој дел од окото го прима ликот?",
+    "answer": "Мрежницата",
+    "wrong": [
+      "Шареницата",
+      "Белката",
+      "Зеницата"
+    ],
+    "explanation": "Таму се стапчињата и чепчињата.",
+    "en": {
+      "question": "Which part of the eye receives the image?",
+      "answer": "The retina",
+      "wrong": [
+        "The iris",
+        "The sclera",
+        "The pupil"
+      ],
+      "explanation": "The rods and cones are there."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Што прави зеницата на силна светлина?",
+    "answer": "Се стеснува",
+    "wrong": [
+      "Се шири",
+      "Не се менува",
+      "Затвора"
+    ],
+    "explanation": "Така во окото влегува помалку светлина.",
+    "en": {
+      "question": "What does the pupil do in bright light?",
+      "answer": "It narrows",
+      "wrong": [
+        "It widens",
+        "It stays the same",
+        "It closes fully"
+      ],
+      "explanation": "Less light enters the eye."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Кратковид човек лошо гледа:",
+    "answer": "далеку",
+    "wrong": [
+      "блиску",
+      "бои",
+      "ноќе само"
+    ],
+    "explanation": "Помагаат растурни леќи.",
+    "en": {
+      "question": "A short-sighted person sees poorly:",
+      "answer": "far away",
+      "wrong": [
+        "up close",
+        "colours",
+        "only at night"
+      ],
+      "explanation": "Diverging lenses help."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Со кој уред се гледаат бактерии?",
+    "answer": "Микроскоп",
+    "wrong": [
+      "Телескоп",
+      "Двоглед",
+      "Перископ"
+    ],
+    "explanation": "Зголемува многу ситни предмети.",
+    "en": {
+      "question": "Which device lets us see bacteria?",
+      "answer": "A microscope",
+      "wrong": [
+        "A telescope",
+        "Binoculars",
+        "A periscope"
+      ],
+      "explanation": "It magnifies tiny objects."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Со кој уред се гледаат далечни планети?",
+    "answer": "Телескоп",
+    "wrong": [
+      "Микроскоп",
+      "Лупа",
+      "Стетоскоп"
+    ],
+    "explanation": "Галилеј прв го свртел кон небото за систематски набљудувања.",
+    "en": {
+      "question": "Which device shows distant planets?",
+      "answer": "A telescope",
+      "wrong": [
+        "A microscope",
+        "A magnifier",
+        "A stethoscope"
+      ],
+      "explanation": "Galileo pioneered its use on the sky."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Кој уред во подморница овозможува поглед над водата?",
+    "answer": "Перископ",
+    "wrong": [
+      "Микроскоп",
+      "Сонар",
+      "Барометар"
+    ],
+    "explanation": "Користи огледала или призми.",
+    "en": {
+      "question": "Which device in a submarine lets you see above water?",
+      "answer": "A periscope",
+      "wrong": [
+        "A microscope",
+        "Sonar",
+        "A barometer"
+      ],
+      "explanation": "It uses mirrors or prisms."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Што служи како „мрежница“ во дигиталниот фотоапарат?",
+    "answer": "Сензорот",
+    "wrong": [
+      "Батеријата",
+      "Блицот",
+      "Екранот"
+    ],
+    "explanation": "Ја претвора светлината во електрични сигнали.",
+    "en": {
+      "question": "What acts as the \"retina\" of a digital camera?",
+      "answer": "The sensor",
+      "wrong": [
+        "The battery",
+        "The flash",
+        "The screen"
+      ],
+      "explanation": "It turns light into electrical signals."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Што го контролира количеството светлина во фотоапарат, како зеницата?",
+    "answer": "Блендата",
+    "wrong": [
+      "Меморијата",
+      "Стативот",
+      "Батеријата"
+    ],
+    "explanation": "Поголем отвор, повеќе светлина.",
+    "en": {
+      "question": "What controls the amount of light in a camera, like a pupil?",
+      "answer": "The aperture",
+      "wrong": [
+        "The memory card",
+        "The tripod",
+        "The battery"
+      ],
+      "explanation": "A larger opening lets in more light."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Каде се користи оптичкото влакно?",
+    "answer": "За брз интернет",
+    "wrong": [
+      "За греење",
+      "За носење вода",
+      "За кочење"
+    ],
+    "explanation": "Светлината патува низ тенко стакло.",
+    "en": {
+      "question": "Where are optical fibres used?",
+      "answer": "For fast internet",
+      "wrong": [
+        "For heating",
+        "For carrying water",
+        "For braking"
+      ],
+      "explanation": "Light travels through thin glass."
+    }
+  },
+  {
+    "category": "Око и вид",
+    "question": "Зошто имаме две очи наместо едно?",
+    "answer": "За подобра проценка на растојание",
+    "wrong": [
+      "За да гледаме повеќе бои",
+      "За да спиеме",
+      "За да мижиме"
+    ],
+    "explanation": "Секое око гледа од малку друг агол.",
+    "en": {
+      "question": "Why do we have two eyes instead of one?",
+      "answer": "To judge distance better",
+      "wrong": [
+        "To see more colours",
+        "To sleep",
+        "To blink"
+      ],
+      "explanation": "Each eye sees from a slightly different angle."
+    }
+  },
+  {
+    "category": "Око и вид",
+    "question": "Далекувид човек лошо гледа:",
+    "answer": "блиску",
+    "wrong": [
+      "далеку",
+      "само црвено",
+      "само ноќе"
+    ],
+    "explanation": "Помагаат собирни леќи.",
+    "en": {
+      "question": "A long-sighted person sees poorly:",
+      "answer": "up close",
+      "wrong": [
+        "far away",
+        "only red",
+        "only at night"
+      ],
+      "explanation": "Converging lenses help."
+    }
+  },
+  {
+    "category": "Око и вид",
+    "question": "Како се вика неможноста да се разликуваат некои бои?",
+    "answer": "Далтонизам",
+    "wrong": [
+      "Астигматизам",
+      "Катаракта",
+      "Кратковидост"
+    ],
+    "explanation": "Најчесто се мешаат црвена и зелена.",
+    "en": {
+      "question": "What is the inability to tell some colours apart called?",
+      "answer": "Colour blindness",
+      "wrong": [
+        "Astigmatism",
+        "Cataract",
+        "Short-sightedness"
+      ],
+      "explanation": "Red and green are most often confused."
+    }
+  },
+  {
+    "category": "Око и вид",
+    "question": "Зошто во мрак тешко се разликуваат бои?",
+    "answer": "Клетките за боја бараат повеќе светлина",
+    "wrong": [
+      "Боите исчезнуваат навистина",
+      "Воздухот е црн",
+      "Зеницата е затворена"
+    ],
+    "explanation": "Чепчињата работат на силна светлина.",
+    "en": {
+      "question": "Why is it hard to tell colours in the dark?",
+      "answer": "Colour cells need more light",
+      "wrong": [
+        "Colours truly vanish",
+        "The air is black",
+        "The pupil is closed"
+      ],
+      "explanation": "Cones work in bright light."
+    }
+  },
+  {
+    "category": "Око и вид",
+    "question": "Што гледаме како „оптичка илузија“?",
+    "answer": "Слика што го лаже мозокот",
+    "wrong": [
+      "Скршено огледало",
+      "Многу темна соба",
+      "Далечна ѕвезда"
+    ],
+    "explanation": "Мозокот погрешно ја толкува сликата.",
+    "en": {
+      "question": "What is an \"optical illusion\"?",
+      "answer": "An image that tricks the brain",
+      "wrong": [
+        "A broken mirror",
+        "A very dark room",
+        "A distant star"
+      ],
+      "explanation": "The brain misinterprets the picture."
+    }
+  },
+  {
+    "category": "Невидлива светлина",
+    "question": "Кое зрачење од Сонцето предизвикува изгореници на кожата?",
+    "answer": "Ултравиолетово",
+    "wrong": [
+      "Инфрацрвено",
+      "Радиобранови",
+      "Зелена светлина"
+    ],
+    "explanation": "Затоа се користи крема за сончање.",
+    "en": {
+      "question": "Which solar radiation causes sunburn?",
+      "answer": "Ultraviolet",
+      "wrong": [
+        "Infrared",
+        "Radio waves",
+        "Green light"
+      ],
+      "explanation": "That is why we use sunscreen."
+    }
+  },
+  {
+    "category": "Невидлива светлина",
+    "question": "Со кое зрачење работи далечинскиот управувач за телевизор најчесто?",
+    "answer": "Инфрацрвено",
+    "wrong": [
+      "Рендгенско",
+      "Ултравиолетово",
+      "Гама"
+    ],
+    "explanation": "Човечкото око не го гледа.",
+    "en": {
+      "question": "Which radiation do most TV remote controls use?",
+      "answer": "Infrared",
+      "wrong": [
+        "X-rays",
+        "Ultraviolet",
+        "Gamma"
+      ],
+      "explanation": "The human eye cannot see it."
+    }
+  },
+  {
+    "category": "Невидлива светлина",
+    "question": "Со кое зрачење се снимаат скршени коски?",
+    "answer": "Рендгенско",
+    "wrong": [
+      "Инфрацрвено",
+      "Радиобранови",
+      "Видлива светлина"
+    ],
+    "explanation": "Поминува низ меко ткиво, а коските го запираат.",
+    "en": {
+      "question": "Which radiation shows broken bones?",
+      "answer": "X-rays",
+      "wrong": [
+        "Infrared",
+        "Radio waves",
+        "Visible light"
+      ],
+      "explanation": "It passes through soft tissue, while bone stops it."
+    }
+  }
+]

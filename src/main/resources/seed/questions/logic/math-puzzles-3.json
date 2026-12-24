@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Возраст",
+    "question": "„Имам двојно повеќе години отколку што ти имаше кога јас имав колку ти сега. Заедно имаме 63.“ Колку има говорникот?",
+    "answer": "36",
+    "wrong": [
+      "42",
+      "27",
+      "45"
+    ],
+    "explanation": "x − y = y − x/2, па x : y = 4 : 3.",
+    "en": {
+      "question": "\"I am twice as old as you were when I was as old as you are now. Together we are 63.\" How old is the speaker?",
+      "answer": "36",
+      "wrong": [
+        "42",
+        "27",
+        "45"
+      ],
+      "explanation": "x − y = y − x/2, so x : y = 4 : 3."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Личност родена во 19AB година во 1999 имала онолку години колкав е збирот на цифрите на годината на раѓање. Која е годината?",
+    "answer": "1976",
+    "wrong": [
+      "1981",
+      "1972",
+      "1967"
+    ],
+    "explanation": "1 + 9 + 7 + 6 = 23 = 1999 − 1976.",
+    "en": {
+      "question": "A person born in 19AB was in 1999 as old as the digit sum of the birth year. What year is it?",
+      "answer": "1976",
+      "wrong": [
+        "1981",
+        "1972",
+        "1967"
+      ],
+      "explanation": "1 + 9 + 7 + 6 = 23 = 1999 − 1976."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Во година n² човек имал n години, а роден е во 19. век. Која година е роден?",
+    "answer": "1806",
+    "wrong": [
+      "1849",
+      "1892",
+      "1764"
+    ],
+    "explanation": "43² = 1849, а 1849 − 43 = 1806 (Де Морган).",
+    "en": {
+      "question": "In the year n² a man was n years old, and he was born in the 19th century. When was he born?",
+      "answer": "1806",
+      "wrong": [
+        "1849",
+        "1892",
+        "1764"
+      ],
+      "explanation": "43² = 1849 and 1849 − 43 = 1806 (De Morgan)."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Просекот на годините на 11 играчи е 22. Кога еден се повредил, просекот на 10 е 21. Колку имал повредениот?",
+    "answer": "32",
+    "wrong": [
+      "22",
+      "33",
+      "31"
+    ],
+    "explanation": "242 − 210.",
+    "en": {
+      "question": "Eleven players average 22 years. When one is injured, the other 10 average 21. How old is the injured one?",
+      "answer": "32",
+      "wrong": [
+        "22",
+        "33",
+        "31"
+      ],
+      "explanation": "242 − 210."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Првата половина од патот со 30 km/h. Со која брзина треба втората за просек 60 km/h?",
+    "answer": "Не е можно",
+    "wrong": [
+      "90 km/h",
+      "120 km/h",
+      "60 km/h"
+    ],
+    "explanation": "Целото дозволено време веќе е потрошено.",
+    "en": {
+      "question": "Half the route is driven at 30 km/h. How fast must the rest be for a 60 km/h average?",
+      "answer": "It is impossible",
+      "wrong": [
+        "90 km/h",
+        "120 km/h",
+        "60 km/h"
+      ],
+      "explanation": "All the allowed time has already been used."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Човек се качува по подвижни скали што се движат: со 1 скала/s брои 20, со 2 скали/s брои 32. Колку скали се видливи кога стојат?",
+    "answer": "80",
+    "wrong": [
+      "52",
+      "64",
+      "40"
+    ],
+    "explanation": "20(1 + v) = 16(2 + v), v = 3.",
+    "en": {
+      "question": "On a moving escalator a man climbing 1 step/s counts 20, at 2 steps/s he counts 32. How many steps are visible when it stands?",
+      "answer": "80",
+      "wrong": [
+        "52",
+        "64",
+        "40"
+      ],
+      "explanation": "20(1 + v) = 16(2 + v), v = 3."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Двајца трчаат по кружна патека од 400 m во ист правец со 5 и 3 m/s. По колку секунди побрзиот го стигнува другиот?",
+    "answer": "200",
+    "wrong": [
+      "50",
+      "80",
+      "100"
+    ],
+    "explanation": "400 : (5 − 3).",
+    "en": {
+      "question": "Two people run the same way round a 400 m track at 5 and 3 m/s. After how many seconds does the faster lap the slower?",
+      "answer": "200",
+      "wrong": [
+        "50",
+        "80",
+        "100"
+      ],
+      "explanation": "400 ÷ (5 − 3)."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Куче на 50 m од зајак: кучето 10 m/s, зајакот 8 m/s. Колку метри трча кучето додека го стигне?",
+    "answer": "250",
+    "wrong": [
+      "200",
+      "100",
+      "500"
+    ],
+    "explanation": "50 : 2 = 25 s.",
+    "en": {
+      "question": "A dog 50 m behind a hare runs 10 m/s, the hare 8 m/s. How far does the dog run to catch it?",
+      "answer": "250",
+      "wrong": [
+        "200",
+        "100",
+        "500"
+      ],
+      "explanation": "50 ÷ 2 = 25 s."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Два чамца тргнуваат од спротивни брегови, се среќаваат на 700 m од едниот, а по вртењето на 400 m од другиот. Колку е широка реката?",
+    "answer": "1 700 m",
+    "wrong": [
+      "1 100 m",
+      "1 500 m",
+      "2 100 m"
+    ],
+    "explanation": "До втората средба првиот минал 3 · 700 = 2100 = ширина + 400.",
+    "en": {
+      "question": "Two boats leave opposite banks, meet 700 m from one, and after turning meet again 400 m from the other. How wide is the river?",
+      "answer": "1,700 m",
+      "wrong": [
+        "1,100 m",
+        "1,500 m",
+        "2,100 m"
+      ],
+      "explanation": "By the second meeting the first has gone 3 · 700 = 2100 = width + 400."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Планинар се качува од 8 до 16 ч., а следниот ден се симнува по истиот пат од 8 до 16 ч. Дали бил на исто место во исто време?",
+    "answer": "Да, сигурно барем еднаш",
+    "wrong": [
+      "Не, освен случајно",
+      "Само на врвот",
+      "Само ако оди со иста брзина"
+    ],
+    "explanation": "Замислете двајца планинари во ист ден: мора да се сретнат.",
+    "en": {
+      "question": "A hiker climbs from 8 to 16 h and descends the same path the next day from 8 to 16 h. Was he at some point at the same place at the same time?",
+      "answer": "Yes, at least once for certain",
+      "wrong": [
+        "No, except by chance",
+        "Only at the summit",
+        "Only at equal speeds"
+      ],
+      "explanation": "Imagine two hikers on one day: they must meet."
+    }
+  },
+  {
+    "category": "Мешавини и проценти",
+    "question": "Чаша вино и чаша вода: лажица вино оди во водата, се меша, лажица мешавина се враќа. Што е повеќе: вода во виното или вино во водата?",
+    "answer": "Еднакви се",
+    "wrong": [
+      "Вино во водата",
+      "Вода во виното",
+      "Зависи од мешањето"
+    ],
+    "explanation": "Двете чаши на крај имаат ист волумен како на почеток.",
+    "en": {
+      "question": "A glass of wine and one of water: a spoon of wine goes into the water, is mixed, and a spoon of the mix returns. Which is greater: water in wine or wine in water?",
+      "answer": "They are equal",
+      "wrong": [
+        "Wine in water",
+        "Water in wine",
+        "It depends on the mixing"
+      ],
+      "explanation": "Both glasses end with their original volume."
+    }
+  },
+  {
+    "category": "Мешавини и проценти",
+    "question": "Легура од 40 kg има 45% бакар. Колку чист бакар се додава за 60%?",
+    "answer": "15 kg",
+    "wrong": [
+      "6 kg",
+      "24 kg",
+      "10 kg"
+    ],
+    "explanation": "18 + x = 0,6(40 + x).",
+    "en": {
+      "question": "A 40 kg alloy has 45% copper. How much pure copper gives 60%?",
+      "answer": "15 kg",
+      "wrong": [
+        "6 kg",
+        "24 kg",
+        "10 kg"
+      ],
+      "explanation": "18 + x = 0.6(40 + x)."
+    }
+  },
+  {
+    "category": "Мешавини и проценти",
+    "question": "Акции паѓаат 50%, потоа растат 50%, па пак 50%. Каква е вредноста споредена со почетната?",
+    "answer": "112,5%",
+    "wrong": [
+      "150%",
+      "100%",
+      "75%"
+    ],
+    "explanation": "0,5 · 1,5 · 1,5.",
+    "en": {
+      "question": "Shares fall 50%, then rise 50% and again 50%. What is the value compared with the start?",
+      "answer": "112.5%",
+      "wrong": [
+        "150%",
+        "100%",
+        "75%"
+      ],
+      "explanation": "0.5 · 1.5 · 1.5."
+    }
+  },
+  {
+    "category": "Мешавини и проценти",
+    "question": "Од буре со 100 l вино трипати се вади по 10 l и се долева вода. Колку вино останува?",
+    "answer": "72,9 l",
+    "wrong": [
+      "70 l",
+      "81 l",
+      "73,5 l"
+    ],
+    "explanation": "100 · 0,9³.",
+    "en": {
+      "question": "From a 100 l wine barrel 10 l is taken three times and replaced by water. How much wine remains?",
+      "answer": "72.9 l",
+      "wrong": [
+        "70 l",
+        "81 l",
+        "73.5 l"
+      ],
+      "explanation": "100 · 0.9³."
+    }
+  },
+  {
+    "category": "Диофантови загатки",
+    "question": "За 100 денари 100 птици: петел 5, кокошка 3, а 3 пилиња за 1. Колку кокошки ако петли се 12?",
+    "answer": "4",
+    "wrong": [
+      "11",
+      "18",
+      "8"
+    ],
+    "explanation": "60 + 12 + 84/3 = 100, а 12 + 4 + 84 = 100.",
+    "en": {
+      "question": "100 coins buy 100 birds: a rooster 5, a hen 3, three chicks for 1. How many hens if there are 12 roosters?",
+      "answer": "4",
+      "wrong": [
+        "11",
+        "18",
+        "8"
+      ],
+      "explanation": "60 + 12 + 84/3 = 100 and 12 + 4 + 84 = 100."
+    }
+  },
+  {
+    "category": "Диофантови загатки",
+    "question": "Морнари и кокоси: тројца по ред фрлаат 1 на мајмунот и скриваат третина; наутро остатокот е делив со 3. Кој е најмалиот број?",
+    "answer": "25",
+    "wrong": [
+      "27",
+      "22",
+      "79"
+    ],
+    "explanation": "25 → 16 → 10 → 6.",
+    "en": {
+      "question": "Sailors and coconuts: three in turn give 1 to a monkey and hide a third; in the morning the rest divides by 3. What is the least number?",
+      "answer": "25",
+      "wrong": [
+        "27",
+        "22",
+        "79"
+      ],
+      "explanation": "25 → 16 → 10 → 6."
+    }
+  },
+  {
+    "category": "Диофантови загатки",
+    "question": "Што можеш да платиш само со монети од 3 и 5 (без кусур)?",
+    "answer": "Сè освен 1, 2, 4 и 7",
+    "wrong": [
+      "Само броеви деливи со 15",
+      "Само непарни",
+      "Сè од 5 нагоре"
+    ],
+    "explanation": "Од 8 нагоре секој износ е можен.",
+    "en": {
+      "question": "What can be paid using only 3s and 5s (no change)?",
+      "answer": "Everything except 1, 2, 4 and 7",
+      "wrong": [
+        "Only multiples of 15",
+        "Only odd amounts",
+        "Everything from 5 up"
+      ],
+      "explanation": "From 8 on every amount is possible."
+    }
+  },
+  {
+    "category": "Диофантови загатки",
+    "question": "Четирицифрен полн квадрат има облик AABB. Кој е?",
+    "answer": "7744",
+    "wrong": [
+      "1144",
+      "5566",
+      "8800"
+    ],
+    "explanation": "88² = 7744.",
+    "en": {
+      "question": "A four-digit perfect square has the form AABB. What is it?",
+      "answer": "7744",
+      "wrong": [
+        "1144",
+        "5566",
+        "8800"
+      ],
+      "explanation": "88² = 7744."
+    }
+  },
+  {
+    "category": "Диофантови загатки",
+    "question": "Најмалиот број што е збир на два куба на два различни начина (Рамануџан) е:",
+    "answer": "1 729",
+    "wrong": [
+      "1 000",
+      "4 104",
+      "1 331"
+    ],
+    "explanation": "1³ + 12³ = 9³ + 10³.",
+    "en": {
+      "question": "The least number that is a sum of two cubes in two ways (Ramanujan) is:",
+      "answer": "1,729",
+      "wrong": [
+        "1,000",
+        "4,104",
+        "1,331"
+      ],
+      "explanation": "1³ + 12³ = 9³ + 10³."
+    }
+  },
+  {
+    "category": "Диофантови загатки",
+    "question": "SEND + MORE = MONEY. Која цифра е M?",
+    "answer": "1",
+    "wrong": [
+      "9",
+      "0",
+      "2"
+    ],
+    "explanation": "Преносот во најголемото место може да биде само 1.",
+    "en": {
+      "question": "SEND + MORE = MONEY. Which digit is M?",
+      "answer": "1",
+      "wrong": [
+        "9",
+        "0",
+        "2"
+      ],
+      "explanation": "The carry into the leading place can only be 1."
+    }
+  },
+  {
+    "category": "Диофантови загатки",
+    "question": "Во истата загатка SEND + MORE = MONEY, која цифра е S?",
+    "answer": "9",
+    "wrong": [
+      "8",
+      "1",
+      "7"
+    ],
+    "explanation": "9567 + 1085 = 10652.",
+    "en": {
+      "question": "In the same puzzle SEND + MORE = MONEY, which digit is S?",
+      "answer": "9",
+      "wrong": [
+        "8",
+        "1",
+        "7"
+      ],
+      "explanation": "9567 + 1085 = 10652."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Две јајца и 100 ката: колку најмалку фрлања во најлош случај го наоѓаат критичниот кат?",
+    "answer": "14",
+    "wrong": [
+      "10",
+      "19",
+      "50"
+    ],
+    "explanation": "14 + 13 + … + 1 = 105 ≥ 100.",
+    "en": {
+      "question": "Two eggs and 100 floors: what least number of worst-case drops finds the critical floor?",
+      "answer": "14",
+      "wrong": [
+        "10",
+        "19",
+        "50"
+      ],
+      "explanation": "14 + 13 + … + 1 = 105 ≥ 100."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "25 коњи, по 5 во трка, без штоперица. Со колку трки се наоѓаат најбрзите 3?",
+    "answer": "7",
+    "wrong": [
+      "5",
+      "6",
+      "11"
+    ],
+    "explanation": "5 групи, трка на победници и уште една со 5 кандидати.",
+    "en": {
+      "question": "25 horses, 5 per race, no stopwatch. How many races find the fastest 3?",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "6",
+        "11"
+      ],
+      "explanation": "5 heats, a winners' race and one more with 5 candidates."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "100 шкафчиња и 100 ученици: ученик k ја менува состојбата на секое k-то. Колку на крај се отворени?",
+    "answer": "10",
+    "wrong": [
+      "50",
+      "25",
+      "1"
+    ],
+    "explanation": "Само квадратите имаат непарен број делители.",
+    "en": {
+      "question": "100 lockers and 100 pupils: pupil k toggles every kth. How many end up open?",
+      "answer": "10",
+      "wrong": [
+        "50",
+        "25",
+        "1"
+      ],
+      "explanation": "Only squares have an odd number of divisors."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Јозефов круг со 41 лице, испаѓа секој трет. На кое место последен останува еден?",
+    "answer": "31",
+    "wrong": [
+      "16",
+      "41",
+      "19"
+    ],
+    "explanation": "Јосиф Флавиј наводно го избрал токму тоа место.",
+    "en": {
+      "question": "Josephus circle of 41, every third drops out. Which position survives last?",
+      "answer": "31",
+      "wrong": [
+        "16",
+        "41",
+        "19"
+      ],
+      "explanation": "Josephus allegedly chose exactly that place."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Ханојски кули со 64 диска, 1 потег во секунда. Колку приближно трае?",
+    "answer": "585 милијарди години",
+    "wrong": [
+      "64 години",
+      "585 години",
+      "2 милиони години"
+    ],
+    "explanation": "2⁶⁴ − 1 секунди.",
+    "en": {
+      "question": "Towers of Hanoi with 64 discs, one move a second. About how long does it take?",
+      "answer": "585 billion years",
+      "wrong": [
+        "64 years",
+        "585 years",
+        "2 million years"
+      ],
+      "explanation": "2⁶⁴ − 1 seconds."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "10 вреќи монети, во една се лажни (9 g наместо 10 g). Со колку мерења на дигитална вага се наоѓа?",
+    "answer": "1",
+    "wrong": [
+      "9",
+      "4",
+      "10"
+    ],
+    "explanation": "Се земаат 1, 2, 3, … монети од секоја вреќа.",
+    "en": {
+      "question": "Ten bags of coins, one with fakes (9 g instead of 10 g). How many digital weighings find it?",
+      "answer": "1",
+      "wrong": [
+        "9",
+        "4",
+        "10"
+      ],
+      "explanation": "Take 1, 2, 3, … coins from the bags."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Плочки 1–15 (игра 15): само 14 и 15 се заменети. Дали е решливо?",
+    "answer": "Не, парноста на пермутацијата е погрешна",
+    "wrong": [
+      "Да, со околу 80 потези",
+      "Да, но само со празно поле долу",
+      "Не, бидејќи полињата се 16"
+    ],
+    "explanation": "Сем Лојд нудел награда за нерешливата верзија.",
+    "en": {
+      "question": "The 15 puzzle with only 14 and 15 swapped: is it solvable?",
+      "answer": "No, the permutation parity is wrong",
+      "wrong": [
+        "Yes, in about 80 moves",
+        "Yes, but only with the gap at the bottom",
+        "No, because there are 16 cells"
+      ],
+      "explanation": "Sam Loyd offered a prize for the unsolvable version."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Со најмногу колку потези се решава која било состојба на Рубиковата коцка (вртење 180° се брои како еден)?",
+    "answer": "20",
+    "wrong": [
+      "100",
+      "43",
+      "26"
+    ],
+    "explanation": "„Божји број“, докажан во 2010 година.",
+    "en": {
+      "question": "How many moves at most are needed for any Rubik's Cube position (a half turn counts as one)?",
+      "answer": "20",
+      "wrong": [
+        "100",
+        "43",
+        "26"
+      ],
+      "explanation": "\"God's number\", proved in 2010."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Колку квадрати од сите големини има шаховската табла?",
+    "answer": "204",
+    "wrong": [
+      "64",
+      "65",
+      "196"
+    ],
+    "explanation": "1² + 2² + … + 8².",
+    "en": {
+      "question": "How many squares of all sizes are on a chessboard?",
+      "answer": "204",
+      "wrong": [
+        "64",
+        "65",
+        "196"
+      ],
+      "explanation": "1² + 2² + … + 8²."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Колку правоаголници има на шаховска табла 8 × 8?",
+    "answer": "1 296",
+    "wrong": [
+      "204",
+      "784",
+      "64"
+    ],
+    "explanation": "C(9, 2)² = 36².",
+    "en": {
+      "question": "How many rectangles are on an 8 × 8 chessboard?",
+      "answer": "1,296",
+      "wrong": [
+        "204",
+        "784",
+        "64"
+      ],
+      "explanation": "C(9, 2)² = 36²."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Пајак во соба 30 × 12 × 12 оди по ѕидови до мува на спротивниот ѕид (1 од таванот, 1 од подот, на средина). Најкраток пат?",
+    "answer": "40",
+    "wrong": [
+      "42",
+      "45",
+      "37"
+    ],
+    "explanation": "Со развиткување на собата: √(32² + 24²) (Дудени).",
+    "en": {
+      "question": "A spider in a 30 × 12 × 12 room walks to a fly on the opposite wall (1 from the ceiling, 1 from the floor, mid-width). What is the shortest path?",
+      "answer": "40",
+      "wrong": [
+        "42",
+        "45",
+        "37"
+      ],
+      "explanation": "Unfold the room: √(32² + 24²) (Dudeney)."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "На колку области n точки на круг со сите тетиви го делат кругот за n = 6?",
+    "answer": "31",
+    "wrong": [
+      "32",
+      "30",
+      "36"
+    ],
+    "explanation": "Низата 1, 2, 4, 8, 16, 31 не продолжува со степени на 2.",
+    "en": {
+      "question": "Six points on a circle are joined by all chords. How many regions result at most?",
+      "answer": "31",
+      "wrong": [
+        "32",
+        "30",
+        "36"
+      ],
+      "explanation": "The sequence 1, 2, 4, 8, 16, 31 leaves the powers of 2."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Триаголник 13 × 5 се пресложува и се појавува дупка од 1 поле. Зошто?",
+    "answer": "„Хипотенузата“ не е права",
+    "wrong": [
+      "Плоштината се создава",
+      "Деловите се истегнуваат",
+      "Мрежата е неточна"
+    ],
+    "explanation": "Наклоните 2/5 и 3/8 малку се разликуваат.",
+    "en": {
+      "question": "A 13 × 5 triangle is rearranged and a 1-cell hole appears. Why?",
+      "answer": "The \"hypotenuse\" is not straight",
+      "wrong": [
+        "Area is created",
+        "The pieces stretch",
+        "The grid is wrong"
+      ],
+      "explanation": "The slopes 2/5 and 3/8 differ slightly."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Коцка 3 × 3 × 3 се сече на 27 коцкички. Колку најмалку сечења се потребни, дури и со преместување?",
+    "answer": "6",
+    "wrong": [
+      "9",
+      "5",
+      "8"
+    ],
+    "explanation": "Средната коцкичка има 6 страни и секоја бара посебно сечење.",
+    "en": {
+      "question": "A 3 × 3 × 3 cube is cut into 27 cubes. What least number of cuts is needed, even with stacking?",
+      "answer": "6",
+      "wrong": [
+        "9",
+        "5",
+        "8"
+      ],
+      "explanation": "The central cube has 6 faces, each needing its own cut."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Кој е следниот член: 1, 11, 21, 1211, 111221, …?",
+    "answer": "312211",
+    "wrong": [
+      "122221",
+      "111231",
+      "212211"
+    ],
+    "explanation": "„Погледни и кажи“: три единици, две двојки, една единица.",
+    "en": {
+      "question": "What comes next: 1, 11, 21, 1211, 111221, …?",
+      "answer": "312211",
+      "wrong": [
+        "122221",
+        "111231",
+        "212211"
+      ],
+      "explanation": "\"Look and say\": three ones, two twos, one one."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Десетцифрен број: првата цифра кажува колку нули има, втората колку единици и така натаму. Кој е?",
+    "answer": "6210001000",
+    "wrong": [
+      "7100000100",
+      "5211000000",
+      "6200010001"
+    ],
+    "explanation": "Има 6 нули, 2 единици, 1 двојка и 1 шестка.",
+    "en": {
+      "question": "A ten-digit number: the first digit counts its zeros, the second its ones and so on. What is it?",
+      "answer": "6210001000",
+      "wrong": [
+        "7100000100",
+        "5211000000",
+        "6200010001"
+      ],
+      "explanation": "It has 6 zeros, 2 ones, 1 two and 1 six."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Колку е 1 − 2 + 3 − 4 + … + 99 − 100?",
+    "answer": "−50",
+    "wrong": [
+      "50",
+      "−100",
+      "0"
+    ],
+    "explanation": "50 пара по −1.",
+    "en": {
+      "question": "What is 1 − 2 + 3 − 4 + … + 99 − 100?",
+      "answer": "−50",
+      "wrong": [
+        "50",
+        "−100",
+        "0"
+      ],
+      "explanation": "50 pairs of −1."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Со четири четворки се добива 10. Кој израз е точен?",
+    "answer": "(44 − 4) : 4",
+    "wrong": [
+      "4 · 4 − 4 : 4",
+      "4 + 4 + 4 : 4",
+      "(4 + 4) · 4 : 4"
+    ],
+    "explanation": "40 : 4 = 10.",
+    "en": {
+      "question": "Ten is made from four fours. Which expression is right?",
+      "answer": "(44 − 4) ÷ 4",
+      "wrong": [
+        "4 · 4 − 4 ÷ 4",
+        "4 + 4 + 4 ÷ 4",
+        "(4 + 4) · 4 ÷ 4"
+      ],
+      "explanation": "40 ÷ 4 = 10."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Постапка на Капрекар: четирицифрен број, цифри во опаѓачки минус во растечки редослед. Каде секогаш завршува (не сите цифри исти)?",
+    "answer": "6174",
+    "wrong": [
+      "9999",
+      "1089",
+      "4321"
+    ],
+    "explanation": "7641 − 1467 = 6174.",
+    "en": {
+      "question": "Kaprekar's routine: take a four-digit number, digits descending minus ascending. Where does it always end (digits not all equal)?",
+      "answer": "6174",
+      "wrong": [
+        "9999",
+        "1089",
+        "4321"
+      ],
+      "explanation": "7641 − 1467 = 6174."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Од 732 одземи го бројот напишан наопаку, па на резултатот додај го неговиот превртен број. Што се добива?",
+    "answer": "1089",
+    "wrong": [
+      "999",
+      "1001",
+      "1100"
+    ],
+    "explanation": "732 − 237 = 495, 495 + 594 = 1089.",
+    "en": {
+      "question": "Take 732, subtract its reverse, then add the reverse of the result. What do you get?",
+      "answer": "1089",
+      "wrong": [
+        "999",
+        "1001",
+        "1100"
+      ],
+      "explanation": "732 − 237 = 495, 495 + 594 = 1089."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Кој е најмалиот природен број делив со сите броеви од 1 до 10?",
+    "answer": "2 520",
+    "wrong": [
+      "5 040",
+      "1 260",
+      "3 628 800"
+    ],
+    "explanation": "2³ · 3² · 5 · 7.",
+    "en": {
+      "question": "What is the least natural number divisible by all numbers from 1 to 10?",
+      "answer": "2,520",
+      "wrong": [
+        "5,040",
+        "1,260",
+        "3,628,800"
+      ],
+      "explanation": "2³ · 3² · 5 · 7."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Збир на неколку природни броеви е 10. Колкав е најголемиот можен производ?",
+    "answer": "36",
+    "wrong": [
+      "25",
+      "32",
+      "30"
+    ],
+    "explanation": "3 · 3 · 4.",
+    "en": {
+      "question": "Several natural numbers sum to 10. What is the greatest possible product?",
+      "answer": "36",
+      "wrong": [
+        "25",
+        "32",
+        "30"
+      ],
+      "explanation": "3 · 3 · 4."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Часовник доцни 5 минути на час. Точно е наместен напладне. Колку е навистина кога покажува 17:30?",
+    "answer": "18:00",
+    "wrong": [
+      "17:55",
+      "18:05",
+      "17:35"
+    ],
+    "explanation": "55 минути покажани = 60 вистински; 330 : 55 · 60 = 360 мин.",
+    "en": {
+      "question": "A clock loses 5 minutes an hour and was set right at noon. What is the true time when it shows 17:30?",
+      "answer": "18:00",
+      "wrong": [
+        "17:55",
+        "18:05",
+        "17:35"
+      ],
+      "explanation": "55 shown minutes = 60 real; 330 ÷ 55 · 60 = 360 min."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Кога првпат по 12:00 стрелките се под прав агол?",
+    "answer": "Околу 12:16",
+    "wrong": [
+      "12:15",
+      "12:20",
+      "3:00"
+    ],
+    "explanation": "90 : 5,5 = 16,36 минути.",
+    "en": {
+      "question": "When are the clock hands first at a right angle after 12:00?",
+      "answer": "About 12:16",
+      "wrong": [
+        "12:15",
+        "12:20",
+        "3:00"
+      ],
+      "explanation": "90 ÷ 5.5 = 16.36 minutes."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Часовник без бројки, со еднакви стрелки. Колку пати во 12 часа не може да се одреди времето?",
+    "answer": "132",
+    "wrong": [
+      "11",
+      "22",
+      "143"
+    ],
+    "explanation": "Има 143 позиции што се разменливи, а 11 се поклопувања.",
+    "en": {
+      "question": "A clock's two hands look the same. How many times in 12 hours is the time ambiguous?",
+      "answer": "132",
+      "wrong": [
+        "11",
+        "22",
+        "143"
+      ],
+      "explanation": "143 positions are interchangeable, and 11 of them are coincidences."
+    }
+  },
+  {
+    "category": "Време",
+    "question": "Часовник отчукува 6 пати за 5 секунди. За колку секунди отчукува 12 пати?",
+    "answer": "11",
+    "wrong": [
+      "10",
+      "12",
+      "60"
+    ],
+    "explanation": "Меѓу 6 удари има 5 паузи, а меѓу 12 — 11.",
+    "en": {
+      "question": "A clock strikes 6 times in 5 seconds. How long does it take to strike 12 times?",
+      "answer": "11",
+      "wrong": [
+        "10",
+        "12",
+        "60"
+      ],
+      "explanation": "There are 5 gaps between 6 strikes and 11 between 12."
+    }
+  },
+  {
+    "category": "Заедничка работа",
+    "question": "Трева расте рамномерно: 10 крави ја јадат за 20 дена, 15 крави за 10 дена. За колку дена 25 крави?",
+    "answer": "5",
+    "wrong": [
+      "8",
+      "6",
+      "4"
+    ],
+    "explanation": "Почетна 100, раст 5/ден: 100 + 5t = 25t (Њутнова загатка).",
+    "en": {
+      "question": "Grass grows steadily: 10 cows eat it in 20 days, 15 cows in 10 days. How long for 25 cows?",
+      "answer": "5",
+      "wrong": [
+        "8",
+        "6",
+        "4"
+      ],
+      "explanation": "Initially 100, growth 5/day: 100 + 5t = 25t (Newton's puzzle)."
+    }
+  },
+  {
+    "category": "Заедничка работа",
+    "question": "А и Б ја завршуваат работата за 10 дена, Б и В за 15, А и В за 12. За колку дена сите заедно?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "9",
+      "12,3"
+    ],
+    "explanation": "2(а + б + в) = 1/10 + 1/15 + 1/12 = 1/4.",
+    "en": {
+      "question": "A and B finish a job in 10 days, B and C in 15, A and C in 12. How long do all three take?",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "9",
+        "12.3"
+      ],
+      "explanation": "2(a + b + c) = 1/10 + 1/15 + 1/12 = 1/4."
+    }
+  },
+  {
+    "category": "Заедничка работа",
+    "question": "Кокошка и пол снесува јајце и пол за ден и пол. Колку јајца снесуваат 6 кокошки за 6 дена?",
+    "answer": "24",
+    "wrong": [
+      "6",
+      "36",
+      "9"
+    ],
+    "explanation": "Една кокошка: 2/3 јајце дневно; 6 · 6 · 2/3.",
+    "en": {
+      "question": "A hen and a half lays an egg and a half in a day and a half. How many eggs do 6 hens lay in 6 days?",
+      "answer": "24",
+      "wrong": [
+        "6",
+        "36",
+        "9"
+      ],
+      "explanation": "One hen: 2/3 egg a day; 6 · 6 · 2/3."
+    }
+  }
+]

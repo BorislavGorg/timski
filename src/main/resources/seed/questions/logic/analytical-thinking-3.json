@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Статистички замки",
+    "question": "Лек А има подобар успех и кај мажи и кај жени, а вкупно полош. Како се вика појавата?",
+    "answer": "Симпсонов парадокс",
+    "wrong": [
+      "Парадокс на Монти Хол",
+      "Ефект на Хоторн",
+      "Бенфордов закон"
+    ],
+    "explanation": "Групите имаат различна големина и тежина на случаите.",
+    "en": {
+      "question": "Drug A does better for both men and women but worse overall. What is this called?",
+      "answer": "Simpson's paradox",
+      "wrong": [
+        "The Monty Hall paradox",
+        "The Hawthorne effect",
+        "Benford's law"
+      ],
+      "explanation": "The groups differ in size and severity."
+    }
+  },
+  {
+    "category": "Статистички замки",
+    "question": "Испитани се 100 безначајни фактори со праг p < 0,05. Колку приближно лажни „откритија“ се очекуваат?",
+    "answer": "5",
+    "wrong": [
+      "0",
+      "50",
+      "1"
+    ],
+    "explanation": "100 · 0,05; затоа се користат корекции.",
+    "en": {
+      "question": "A study tests 100 irrelevant factors at p < 0.05. About how many false \"discoveries\" are expected?",
+      "answer": "5",
+      "wrong": [
+        "0",
+        "50",
+        "1"
+      ],
+      "explanation": "100 · 0.05; hence corrections are used."
+    }
+  },
+  {
+    "category": "Статистички замки",
+    "question": "Што навистина значи p = 0,03?",
+    "answer": "Вака екстремен податок е редок ако нема ефект",
+    "wrong": [
+      "Веројатноста дека нема никаков ефект е точно 3%",
+      "Големината на откриениот ефект е точно 3%",
+      "Резултатот ќе се повтори во 97% од обидите"
+    ],
+    "explanation": "p се пресметува под претпоставка дека нема ефект.",
+    "en": {
+      "question": "What does p = 0.03 really mean?",
+      "answer": "Such extreme data is rare if there is no effect",
+      "wrong": [
+        "The probability that there is no effect is exactly 3%",
+        "The size of the discovered effect is exactly 3%",
+        "The result will replicate in 97% of attempts"
+      ],
+      "explanation": "p is computed assuming there is no effect."
+    }
+  },
+  {
+    "category": "Статистички замки",
+    "question": "Со милион учесници разлика од 0,1% е „статистички значајна“. Што уште треба да се праша?",
+    "answer": "Дали разликата е практично важна",
+    "wrong": [
+      "Дали примерокот е премал",
+      "Дали p е еднакво на 1",
+      "Дали има учесници"
+    ],
+    "explanation": "Голем примерок открива и неважни разлики.",
+    "en": {
+      "question": "With a million participants a 0.1% difference is \"statistically significant\". What else should be asked?",
+      "answer": "Whether it matters in practice",
+      "wrong": [
+        "Whether the sample is too small",
+        "Whether p equals 1",
+        "Whether there were participants"
+      ],
+      "explanation": "Large samples detect even trivial differences."
+    }
+  },
+  {
+    "category": "Статистички замки",
+    "question": "Кој закон предвидува дека во многу природни податоци првата цифра е 1 во околу 30% случаи?",
+    "answer": "Бенфордов",
+    "wrong": [
+      "Мурфиев",
+      "Паретов",
+      "Гаусов"
+    ],
+    "explanation": "Се користи за откривање измислени сметки.",
+    "en": {
+      "question": "Which law predicts that in many natural data sets the first digit is 1 about 30% of the time?",
+      "answer": "Benford's",
+      "wrong": [
+        "Murphy's",
+        "Pareto's",
+        "Gauss's"
+      ],
+      "explanation": "It is used to detect faked accounts."
+    }
+  },
+  {
+    "category": "Статистички замки",
+    "question": "Работниците работеле подобро само затоа што знаеле дека ги набљудуваат. Како се вика ова?",
+    "answer": "Хоторнов ефект",
+    "wrong": [
+      "Плацебо-ефект",
+      "Данинг–Кругеров ефект",
+      "Ефект на ореол"
+    ],
+    "explanation": "Именуван по фабриката Хоторн.",
+    "en": {
+      "question": "Workers performed better just because they knew they were observed. What is this called?",
+      "answer": "The Hawthorne effect",
+      "wrong": [
+        "The placebo effect",
+        "The Dunning–Kruger effect",
+        "The halo effect"
+      ],
+      "explanation": "Named after the Hawthorne plant."
+    }
+  },
+  {
+    "category": "Статистички замки",
+    "question": "Болница прима најтешки случаи и има повисока смртност. Како фер се споредува со други?",
+    "answer": "Со прилагодување на тежината на случаите",
+    "wrong": [
+      "Само по вкупна смртност",
+      "По бројот на кревети",
+      "Не смее да се споредува"
+    ],
+    "explanation": "Инаку се казнува онаа што прима тешко болни.",
+    "en": {
+      "question": "A hospital takes the severest cases and has higher mortality. How is it fairly compared?",
+      "answer": "By adjusting for case severity",
+      "wrong": [
+        "Only by overall mortality",
+        "By the number of beds",
+        "It must not be compared"
+      ],
+      "explanation": "Otherwise treating the very ill is punished."
+    }
+  },
+  {
+    "category": "Статистички замки",
+    "question": "Тест за ретка болест (1 на 1 000) има 99% точност. Зошто повеќето позитивни сепак се здрави?",
+    "answer": "Здравите се многу повеќе, па и лажните позитиви",
+    "wrong": [
+      "Тестот е расипан и мора да се замени со нов",
+      "Болните луѓе речиси никогаш не се тестираат",
+      "Точност од 99% не е доволно висока за ништо"
+    ],
+    "explanation": "Околу 10 лажни на 1 вистински позитив.",
+    "en": {
+      "question": "A test for a rare disease (1 in 1,000) is 99% accurate. Why are most positives still healthy?",
+      "answer": "The healthy are so many that false alarms dominate",
+      "wrong": [
+        "The test is broken and must be replaced",
+        "Ill people are almost never tested at all",
+        "99% accuracy is not high enough for anything"
+      ],
+      "explanation": "About 10 false to 1 true positive."
+    }
+  },
+  {
+    "category": "Статистички замки",
+    "question": "Град со најмалку болни од рак на бубрег е мало село, а и оној со најмногу е мало село. Зошто?",
+    "answer": "Малите примероци варираат повеќе",
+    "wrong": [
+      "Селата се нездрави",
+      "Селата се здрави",
+      "Податоците се погрешни"
+    ],
+    "explanation": "Случајноста е поголема кога бројките се мали.",
+    "en": {
+      "question": "The lowest and the highest kidney cancer rates are both found in tiny villages. Why?",
+      "answer": "Small samples vary more",
+      "wrong": [
+        "Villages are unhealthy",
+        "Villages are healthy",
+        "The data is wrong"
+      ],
+      "explanation": "Chance matters more when numbers are small."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Што најдобро ја утврдува причинската врска?",
+    "answer": "Експеримент со случаен распоред",
+    "wrong": [
+      "Висока корелација",
+      "Голем број испитаници",
+      "Убав график"
+    ],
+    "explanation": "Случајниот распоред ги изедначува скриените фактори.",
+    "en": {
+      "question": "What best establishes a causal link?",
+      "answer": "An experiment with random assignment",
+      "wrong": [
+        "A high correlation",
+        "A large number of subjects",
+        "A nice chart"
+      ],
+      "explanation": "Random assignment balances hidden factors."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Кафето е поврзано со болест на срце, но пијачите на кафе почесто пушат. Што е пушењето тука?",
+    "answer": "Збунувачки фактор",
+    "wrong": [
+      "Последица на болеста",
+      "Контролна група",
+      "Плацебо"
+    ],
+    "explanation": "Влијае и на двете величини.",
+    "en": {
+      "question": "Coffee correlates with heart disease, but coffee drinkers smoke more. What is smoking here?",
+      "answer": "A confounder",
+      "wrong": [
+        "A result of the disease",
+        "A control group",
+        "A placebo"
+      ],
+      "explanation": "It is linked to both quantities."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Пожари со повеќе пожарникари имаат поголема штета. Кој заклучок е погрешен?",
+    "answer": "Пожарникарите ја предизвикуваат штетата",
+    "wrong": [
+      "Големите пожари бараат повеќе луѓе",
+      "Големината влијае врз двете",
+      "Корелацијата не е причина"
+    ],
+    "explanation": "Големината на пожарот е заедничка причина.",
+    "en": {
+      "question": "Fires with more firefighters have more damage. Which conclusion is wrong?",
+      "answer": "Firefighters cause the damage",
+      "wrong": [
+        "Big fires need more people",
+        "Size affects both",
+        "Correlation is not cause"
+      ],
+      "explanation": "The size of the fire is the common cause."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Меѓу примените на факултет, талентот и трудот се негативно поврзани, иако инаку не се. Зошто?",
+    "answer": "Изборот бара барем едно од двете",
+    "wrong": [
+      "Талентот со текот на времето го намалува трудот",
+      "Факултетот избира студенти сосема случајно",
+      "Податоците за талентот се секогаш погрешни"
+    ],
+    "explanation": "Берксонов парадокс (пристрасност на изборот).",
+    "en": {
+      "question": "Among admitted students talent and effort correlate negatively, though not in general. Why?",
+      "answer": "Admission requires at least one of them",
+      "wrong": [
+        "Talent gradually reduces a person's effort",
+        "The college picks students completely at random",
+        "Data about talent is always wrong"
+      ],
+      "explanation": "Berkson's paradox (selection bias)."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Закон за појаси е воведен во земја А, а не во слична земја Б. Како се проценува ефектот?",
+    "answer": "Се споредува промената во А со промената во Б",
+    "wrong": [
+      "Се гледа само бројот на несреќи во А по законот",
+      "Се гледа само бројот на несреќи во Б",
+      "Се прашуваат возачите дали се чувствуваат побезбедно"
+    ],
+    "explanation": "Метод „разлика од разлики“.",
+    "en": {
+      "question": "A seat-belt law starts in country A but not in similar country B. How is its effect estimated?",
+      "answer": "Compare the change in A with the change in B",
+      "wrong": [
+        "Look only at accidents in A after the law",
+        "Look only at the number of accidents in B",
+        "Ask drivers whether they feel safer than before"
+      ],
+      "explanation": "The difference-in-differences method."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Хил предложил критериуми за причинност. Кој од овие е нужен?",
+    "answer": "Причината да претходи на последицата",
+    "wrong": [
+      "Врската да е линеарна",
+      "Да има точно една причина",
+      "Да е објавена во весник"
+    ],
+    "explanation": "Временскиот редослед мора да се исполни.",
+    "en": {
+      "question": "Hill proposed criteria for causation. Which of these is essential?",
+      "answer": "The cause comes before the effect",
+      "wrong": [
+        "The relation is linear",
+        "There is exactly one cause",
+        "It was in a newspaper"
+      ],
+      "explanation": "The time order must hold."
+    }
+  },
+  {
+    "category": "Критичко расудување",
+    "question": "„Криминалот падна откако се поставија камери.“ Кој факт најмногу го слабее заклучокот?",
+    "answer": "Криминалот падна исто и во градови без камери",
+    "wrong": [
+      "Камерите беа поскапи отколку што планираше градот",
+      "Граѓаните веднаш ги забележаа новите камери",
+      "Камерите снимаат и ноќе и при слаба светлина"
+    ],
+    "explanation": "Значи дека делувал друг фактор.",
+    "en": {
+      "question": "\"Crime fell after cameras were installed.\" Which fact weakens the conclusion most?",
+      "answer": "Crime fell equally in cities without cameras",
+      "wrong": [
+        "The cameras cost more than the city planned",
+        "Citizens noticed the new cameras at once",
+        "The cameras also record at night in poor light"
+      ],
+      "explanation": "It suggests another factor was at work."
+    }
+  },
+  {
+    "category": "Критичко расудување",
+    "question": "„Приватните училишта имаат подобри резултати, значи наставата е подобра.“ Која претпоставка се прави?",
+    "answer": "Учениците на почеток биле споредливи",
+    "wrong": [
+      "Училиштата се нови",
+      "Резултатите се тајни",
+      "Наставниците се млади"
+    ],
+    "explanation": "Можеби се примаат посилни ученици.",
+    "en": {
+      "question": "\"Private schools have better results, so their teaching is better.\" Which assumption is made?",
+      "answer": "The pupils were comparable at the start",
+      "wrong": [
+        "The schools are new",
+        "The results are secret",
+        "The teachers are young"
+      ],
+      "explanation": "They may simply admit stronger pupils."
+    }
+  },
+  {
+    "category": "Критичко расудување",
+    "question": "„Сите критичари на теоријата имаат лични интереси.“ Зошто ова не ја докажува теоријата?",
+    "answer": "Мотивот не кажува дали критиката е точна",
+    "wrong": [
+      "Критичарите се малку",
+      "Интересите се добри",
+      "Теоријата е стара"
+    ],
+    "explanation": "Генетска заблуда: се суди потеклото, а не содржината.",
+    "en": {
+      "question": "\"All critics of the theory have personal interests.\" Why does this not prove the theory?",
+      "answer": "A motive does not show whether the criticism is right",
+      "wrong": [
+        "The critics are few",
+        "Interests are good",
+        "The theory is old"
+      ],
+      "explanation": "The genetic fallacy: judging origin, not content."
+    }
+  },
+  {
+    "category": "Критичко расудување",
+    "question": "„Нема доказ дека вонземјани не постојат, значи постојат.“ Која грешка е ова?",
+    "answer": "Повикување на незнаење",
+    "wrong": [
+      "Сламен човек",
+      "Лажна дилема",
+      "Потонати трошоци"
+    ],
+    "explanation": "Отсуството на побивање не е доказ.",
+    "en": {
+      "question": "\"There is no proof that aliens do not exist, so they do.\" Which fallacy is this?",
+      "answer": "An appeal to ignorance",
+      "wrong": [
+        "A straw man",
+        "A false dilemma",
+        "Sunk cost"
+      ],
+      "explanation": "A lack of refutation is not proof."
+    }
+  },
+  {
+    "category": "Критичко расудување",
+    "question": "„Ниту еден вистински Шкот не става шеќер во кашата.“ „Мојот чичко е Шкот и става.“ „Тогаш не е вистински.“ Што се прави?",
+    "answer": "Дефиницијата се менува за да се спаси тврдењето",
+    "wrong": [
+      "Се дава валиден доказ за почетното тврдење",
+      "Се користи статистика за сите Шкоти",
+      "Се признава дека тврдењето било погрешно"
+    ],
+    "explanation": "Заблуда „вистински Шкот“.",
+    "en": {
+      "question": "\"No true Scotsman puts sugar on porridge.\" \"My uncle is a Scot and does.\" \"Then he is no true Scot.\" What is happening?",
+      "answer": "The definition is changed to save the claim",
+      "wrong": [
+        "A valid proof of the claim is given",
+        "Statistics about all Scots are used",
+        "The claim is admitted to be wrong"
+      ],
+      "explanation": "The \"no true Scotsman\" fallacy."
+    }
+  },
+  {
+    "category": "Критичко расудување",
+    "question": "Стрелец пука во ѕид, па потоа ја црта метата околу дупките. Што опишува ова?",
+    "answer": "Барање шема по гледањето на податоците",
+    "wrong": [
+      "Прецизно гаѓање",
+      "Случаен распоред",
+      "Контролиран обид"
+    ],
+    "explanation": "Заблуда на тексашкиот стрелец.",
+    "en": {
+      "question": "A marksman shoots at a wall, then paints the target around the holes. What does this describe?",
+      "answer": "Finding a pattern after seeing the data",
+      "wrong": [
+        "Precise shooting",
+        "Random assignment",
+        "A controlled trial"
+      ],
+      "explanation": "The Texas sharpshooter fallacy."
+    }
+  },
+  {
+    "category": "Критичко расудување",
+    "question": "„Ако теоријата е точна, ќе видиме X. Видовме X. Значи, теоријата е точна.“ Што е точната оценка?",
+    "answer": "X ја поддржува, но не ја докажува",
+    "wrong": [
+      "X е валиден и конечен доказ за теоријата",
+      "X ја побива теоријата целосно",
+      "X нема никаква врска со теоријата"
+    ],
+    "explanation": "Потврдување на последицата; и други теории може да предвидат X.",
+    "en": {
+      "question": "\"If the theory is right we will see X. We saw X. So it is right.\" What is the correct assessment?",
+      "answer": "X supports it but does not prove it",
+      "wrong": [
+        "X is a valid and final proof of it",
+        "X completely refutes the theory",
+        "X has nothing to do with the theory"
+      ],
+      "explanation": "Affirming the consequent; other theories may predict X too."
+    }
+  },
+  {
+    "category": "Критичко расудување",
+    "question": "Стилмен (steelman) во дебата значи:",
+    "answer": "да се одговори на најсилната верзија на туѓиот став",
+    "wrong": [
+      "да се зборува најгласно и најдолго од сите",
+      "да се изобличи туѓиот став за да се победи",
+      "да се избегне темата со ново прашање"
+    ],
+    "explanation": "Спротивно од „сламен човек“.",
+    "en": {
+      "question": "To \"steelman\" in a debate means to:",
+      "answer": "answer the strongest version of the other view",
+      "wrong": [
+        "speak louder and longer than everyone",
+        "distort the other view in order to win",
+        "avoid the topic with a new question"
+      ],
+      "explanation": "The opposite of a straw man."
+    }
+  },
+  {
+    "category": "Бајесово размислување",
+    "question": "Почетни шанси 1 : 4, а доказот е 8 пати поверојатен ако хипотезата важи. Колкави се новите шанси?",
+    "answer": "2 : 1",
+    "wrong": [
+      "8 : 1",
+      "1 : 2",
+      "1 : 32"
+    ],
+    "explanation": "(1 · 8) : 4.",
+    "en": {
+      "question": "Prior odds are 1 : 4 and the evidence is 8 times likelier if the hypothesis holds. What are the new odds?",
+      "answer": "2 : 1",
+      "wrong": [
+        "8 : 1",
+        "1 : 2",
+        "1 : 32"
+      ],
+      "explanation": "(1 · 8) : 4."
+    }
+  },
+  {
+    "category": "Бајесово размислување",
+    "question": "„Извонредни тврдења бараат извонредни докази.“ Кој принцип стои зад ова?",
+    "answer": "Ниска почетна веројатност бара силен доказ",
+    "wrong": [
+      "Секое ново тврдење на крајот е лажно",
+      "Доказите секогаш се многу скапи",
+      "Она што е ново обично е погрешно"
+    ],
+    "explanation": "Реченица популаризирана од Карл Сејган.",
+    "en": {
+      "question": "\"Extraordinary claims require extraordinary evidence.\" Which principle lies behind it?",
+      "answer": "A low prior needs strong evidence",
+      "wrong": [
+        "Every new claim turns out to be false",
+        "Evidence is always very expensive",
+        "Whatever is new is usually wrong"
+      ],
+      "explanation": "A phrase popularised by Carl Sagan."
+    }
+  },
+  {
+    "category": "Бајесово размислување",
+    "question": "Стидлив човек сака ред и книги. Зошто сепак е поверојатно да е земјоделец отколку библиотекар?",
+    "answer": "Земјоделците се многу побројни",
+    "wrong": [
+      "Земјоделците читаат повеќе",
+      "Библиотекарите не се стидливи",
+      "Описот е лажен"
+    ],
+    "explanation": "Занемарување на основната стапка.",
+    "en": {
+      "question": "A shy man loves order and books. Why may he still more likely be a farmer than a librarian?",
+      "answer": "Farmers are far more numerous",
+      "wrong": [
+        "Farmers read more",
+        "Librarians are not shy",
+        "The description is false"
+      ],
+      "explanation": "Base-rate neglect."
+    }
+  },
+  {
+    "category": "Бајесово размислување",
+    "question": "„Линда е банкарска службеничка“ или „Линда е банкарска службеничка и феминистка“. Кое е поверојатно?",
+    "answer": "Првото",
+    "wrong": [
+      "Второто",
+      "Подеднакво",
+      "Зависи од описот"
+    ],
+    "explanation": "Конјункција никогаш не е поверојатна од својот дел.",
+    "en": {
+      "question": "\"Linda is a bank teller\" or \"Linda is a bank teller and a feminist\". Which is more probable?",
+      "answer": "The first",
+      "wrong": [
+        "The second",
+        "Equal",
+        "It depends on the description"
+      ],
+      "explanation": "A conjunction is never likelier than its part."
+    }
+  },
+  {
+    "category": "Бајесово размислување",
+    "question": "Доказ што е еднакво веројатен и кога хипотезата е точна и кога не е:",
+    "answer": "не менува ништо",
+    "wrong": [
+      "ја докажува",
+      "ја побива",
+      "ја удвојува шансата"
+    ],
+    "explanation": "Односот на веројатности е 1.",
+    "en": {
+      "question": "Evidence that is equally likely whether or not the hypothesis is true:",
+      "answer": "changes nothing",
+      "wrong": [
+        "proves it",
+        "refutes it",
+        "doubles its odds"
+      ],
+      "explanation": "The likelihood ratio is 1."
+    }
+  },
+  {
+    "category": "Проценки",
+    "question": "Фермиева проценка: колку приближно штимувачи на пијана има во град од милион? Што е добар прв чекор?",
+    "answer": "Да се разложи на помали проценливи делови",
+    "wrong": [
+      "Да се каже „не знам“",
+      "Да се погоди еден број",
+      "Да се побара точен попис"
+    ],
+    "explanation": "Домаќинства → пијана → штимања годишно → работа по лице.",
+    "en": {
+      "question": "A Fermi estimate: how many piano tuners are in a city of a million? What is a good first step?",
+      "answer": "Break it into smaller estimable parts",
+      "wrong": [
+        "Say \"I don't know\"",
+        "Guess one number",
+        "Demand an exact census"
+      ],
+      "explanation": "Households → pianos → tunings a year → work per person."
+    }
+  },
+  {
+    "category": "Проценки",
+    "question": "Приближно колку секунди има една година?",
+    "answer": "30 милиони",
+    "wrong": [
+      "3 милиони",
+      "300 милиони",
+      "30 илјади"
+    ],
+    "explanation": "365 · 86 400 ≈ 31,5 милиони.",
+    "en": {
+      "question": "Roughly how many seconds are in a year?",
+      "answer": "30 million",
+      "wrong": [
+        "3 million",
+        "300 million",
+        "30 thousand"
+      ],
+      "explanation": "365 · 86,400 ≈ 31.5 million."
+    }
+  },
+  {
+    "category": "Проценки",
+    "question": "Срцето чука 70 пати во минута. Приближно колку пати за 70 години?",
+    "answer": "2,5 милијарди",
+    "wrong": [
+      "25 милиони",
+      "250 милиони",
+      "25 милијарди"
+    ],
+    "explanation": "70 · 60 · 24 · 365 · 70 ≈ 2,6 · 10⁹.",
+    "en": {
+      "question": "A heart beats 70 times a minute. Roughly how many times in 70 years?",
+      "answer": "2.5 billion",
+      "wrong": [
+        "25 million",
+        "250 million",
+        "25 billion"
+      ],
+      "explanation": "70 · 60 · 24 · 365 · 70 ≈ 2.6 · 10⁹."
+    }
+  },
+  {
+    "category": "Проценки",
+    "question": "Проценка е „меѓу 10 и 1 000“. Која средина е посоодветна за големини од различен ред?",
+    "answer": "Геометриска: 100",
+    "wrong": [
+      "Аритметичка: 505",
+      "Медијана: 1 000",
+      "Најмалата: 10"
+    ],
+    "explanation": "√(10 · 1000).",
+    "en": {
+      "question": "An estimate is \"between 10 and 1,000\". Which middle suits different orders of magnitude?",
+      "answer": "Geometric: 100",
+      "wrong": [
+        "Arithmetic: 505",
+        "Median: 1,000",
+        "The smallest: 10"
+      ],
+      "explanation": "√(10 · 1000)."
+    }
+  },
+  {
+    "category": "Проценки",
+    "question": "Проектите често траат подолго од планираното и кога луѓето го знаат тоа. Како се вика ова?",
+    "answer": "Заблуда при планирање",
+    "wrong": [
+      "Ефект на ореол",
+      "Потонати трошоци",
+      "Аверзија кон загуба"
+    ],
+    "explanation": "Помага споредба со слични завршени проекти.",
+    "en": {
+      "question": "Projects often overrun even when people know this. What is it called?",
+      "answer": "The planning fallacy",
+      "wrong": [
+        "The halo effect",
+        "Sunk cost",
+        "Loss aversion"
+      ],
+      "explanation": "Comparing with similar finished projects helps."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "Осигурување чини 60, а штета од 10 000 има шанса 0,5%. Колкава е очекуваната штета?",
+    "answer": "50",
+    "wrong": [
+      "60",
+      "500",
+      "5"
+    ],
+    "explanation": "10 000 · 0,005; премијата е цена за сигурност.",
+    "en": {
+      "question": "Insurance costs 60 and a loss of 10,000 has a 0.5% chance. What is the expected loss?",
+      "answer": "50",
+      "wrong": [
+        "60",
+        "500",
+        "5"
+      ],
+      "explanation": "10,000 · 0.005; the premium buys security."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "Минимакс-стратегија избира:",
+    "answer": "најдобар исход во најлош случај",
+    "wrong": [
+      "најголема можна добивка",
+      "случајна опција",
+      "најмал труд"
+    ],
+    "explanation": "Се минимизира најголемата загуба.",
+    "en": {
+      "question": "A minimax strategy chooses:",
+      "answer": "the best outcome in the worst case",
+      "wrong": [
+        "the largest possible gain",
+        "a random option",
+        "the least effort"
+      ],
+      "explanation": "It minimises the maximum loss."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "Дрво на одлуки: А дава 0,6 · 100 − 0,4 · 50; Б дава сигурни 35. Што е подобро по очекувана вредност?",
+    "answer": "А (40)",
+    "wrong": [
+      "Б (35)",
+      "Исти се",
+      "А (60)"
+    ],
+    "explanation": "60 − 20.",
+    "en": {
+      "question": "A decision tree: A gives 0.6 · 100 − 0.4 · 50; B gives a sure 35. Which is better in expected value?",
+      "answer": "A (40)",
+      "wrong": [
+        "B (35)",
+        "Equal",
+        "A (60)"
+      ],
+      "explanation": "60 − 20."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "„Пре-мортем“ анализа пред проект значи:",
+    "answer": "да се замисли дека пропаднал и да се бараат причини",
+    "wrong": [
+      "да се прослави успехот уште пред почетокот",
+      "да се одложи почетокот до следната година",
+      "да се најде виновник за стариот проект"
+    ],
+    "explanation": "Ги открива ризиците додека уште може да се спречат.",
+    "en": {
+      "question": "A \"pre-mortem\" before a project means:",
+      "answer": "imagining that it failed and looking for causes",
+      "wrong": [
+        "celebrating success before the start",
+        "postponing the start until next year",
+        "finding a culprit for the previous project"
+      ],
+      "explanation": "It exposes risks while they can still be prevented."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "Опција што ниту во едно својство не е подобра, а во барем едно е полоша од друга, е:",
+    "answer": "доминирана",
+    "wrong": [
+      "оптимална",
+      "ризична",
+      "независна"
+    ],
+    "explanation": "Може веднаш да се отфрли.",
+    "en": {
+      "question": "An option that is better in no respect and worse in at least one than another is:",
+      "answer": "dominated",
+      "wrong": [
+        "optimal",
+        "risky",
+        "independent"
+      ],
+      "explanation": "It can be discarded at once."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "Кондорсеов парадокс: мнозинството претпочита A пред B, B пред C и C пред A. Што покажува тоа?",
+    "answer": "Колективниот избор може да биде кружен",
+    "wrong": [
+      "Некој гласал двапати",
+      "Гласачите се ирационални",
+      "Гласањето е лажирано"
+    ],
+    "explanation": "Иако секој гласач е доследен.",
+    "en": {
+      "question": "Condorcet's paradox: majorities prefer A to B, B to C and C to A. What does it show?",
+      "answer": "A collective choice can be cyclic",
+      "wrong": [
+        "Someone voted twice",
+        "The voters are irrational",
+        "The vote was rigged"
+      ],
+      "explanation": "Even though each voter is consistent."
+    }
+  },
+  {
+    "category": "Толкување податоци",
+    "question": "Реална плата: платата порасна 8%, цените 10%. Што се случило со куповната моќ?",
+    "answer": "Падна за околу 2%",
+    "wrong": [
+      "Порасна за 8%",
+      "Порасна за 18%",
+      "Не се промени"
+    ],
+    "explanation": "1,08 / 1,10 ≈ 0,982.",
+    "en": {
+      "question": "Wages rose 8% and prices 10%. What happened to purchasing power?",
+      "answer": "It fell by about 2%",
+      "wrong": [
+        "It rose by 8%",
+        "It rose by 18%",
+        "It did not change"
+      ],
+      "explanation": "1.08 / 1.10 ≈ 0.982."
+    }
+  },
+  {
+    "category": "Толкување податоци",
+    "question": "Растот на бројот на заразени се забавува. Што значи тоа?",
+    "answer": "Вкупниот број и натаму расте, но побавно",
+    "wrong": [
+      "Вкупниот број веќе почнал да опаѓа",
+      "Епидемијата е целосно завршена",
+      "Бројот на заразени е еднаков на нула"
+    ],
+    "explanation": "Се разликуваат ниво, раст и забрзување.",
+    "en": {
+      "question": "The growth in the number of infected is slowing. What does it mean?",
+      "answer": "The total still rises, but more slowly",
+      "wrong": [
+        "The total number has begun to fall",
+        "The epidemic is completely over",
+        "The number of infected equals zero"
+      ],
+      "explanation": "Level, growth and acceleration differ."
+    }
+  },
+  {
+    "category": "Толкување податоци",
+    "question": "На логаритамска скала права растечка линија значи:",
+    "answer": "експоненцијален раст",
+    "wrong": [
+      "линеарен раст",
+      "нема раст",
+      "пад"
+    ],
+    "explanation": "Секој еднаков чекор е исто множење.",
+    "en": {
+      "question": "On a logarithmic scale a straight rising line means:",
+      "answer": "exponential growth",
+      "wrong": [
+        "linear growth",
+        "no growth",
+        "decline"
+      ],
+      "explanation": "Each equal step is the same multiplication."
+    }
+  },
+  {
+    "category": "Толкување податоци",
+    "question": "Анкета: 48% за А, 46% за Б, грешка ±3 поени. Што може да се каже?",
+    "answer": "Разликата е во рамки на грешката",
+    "wrong": [
+      "А сигурно води",
+      "Б сигурно води",
+      "Анкетата е невалидна"
+    ],
+    "explanation": "Реалниот редослед може да е и обратен.",
+    "en": {
+      "question": "A poll: 48% for A, 46% for B, margin ±3 points. What can be said?",
+      "answer": "The gap is within the margin",
+      "wrong": [
+        "A surely leads",
+        "B surely leads",
+        "The poll is invalid"
+      ],
+      "explanation": "The true order may even be reversed."
+    }
+  },
+  {
+    "category": "Толкување податоци",
+    "question": "Продажбата падна од 200 на 150, а потоа се врати на 200. Кои се процентите?",
+    "answer": "−25%, па +33%",
+    "wrong": [
+      "−25%, па +25%",
+      "−50%, па +50%",
+      "−33%, па +25%"
+    ],
+    "explanation": "50/200 и 50/150.",
+    "en": {
+      "question": "Sales fell from 200 to 150 and then returned to 200. What are the percentages?",
+      "answer": "−25%, then +33%",
+      "wrong": [
+        "−25%, then +25%",
+        "−50%, then +50%",
+        "−33%, then +25%"
+      ],
+      "explanation": "50/200 and 50/150."
+    }
+  },
+  {
+    "category": "Толкување податоци",
+    "question": "Просечно семејство има 1,7 деца. Што значи тоа?",
+    "answer": "Вкупно деца поделено со број семејства",
+    "wrong": [
+      "Секое семејство има 1 или 2 деца",
+      "Најчесто има 1,7 деца",
+      "Никој нема 3 деца"
+    ],
+    "explanation": "Просекот не мора да е можна вредност.",
+    "en": {
+      "question": "The average family has 1.7 children. What does it mean?",
+      "answer": "Total children divided by families",
+      "wrong": [
+        "Every family has 1 or 2 children",
+        "The most common number is 1.7",
+        "Nobody has 3 children"
+      ],
+      "explanation": "A mean need not be a possible value."
+    }
+  },
+  {
+    "category": "Толкување податоци",
+    "question": "Просечен патник вели дека автобусот е преполн, иако просечниот автобус е полупразен. Кој е во право?",
+    "answer": "И двата просека може да се точни",
+    "wrong": [
+      "Само патникот",
+      "Само превозникот",
+      "Ниту еден"
+    ],
+    "explanation": "Во полн автобус има повеќе луѓе што го доживуваат тоа.",
+    "en": {
+      "question": "The average passenger says buses are packed, though the average bus is half empty. Who is right?",
+      "answer": "Both averages can be true",
+      "wrong": [
+        "Only the passenger",
+        "Only the operator",
+        "Neither"
+      ],
+      "explanation": "A full bus has more people to experience it."
+    }
+  },
+  {
+    "category": "Толкување податоци",
+    "question": "Во болница се лекуваат главно тешки случаи. Дали од тоа може да се процени колку е тешка болеста во населението?",
+    "answer": "Не, лесните случаи недостигаат",
+    "wrong": [
+      "Да, бројот е доволен",
+      "Да, лекарите се стручни",
+      "Не, болеста е ретка"
+    ],
+    "explanation": "Примерокот е избран според тежината.",
+    "en": {
+      "question": "A hospital treats mostly severe cases. Can it show how severe a disease is in the population?",
+      "answer": "No, mild cases are missing",
+      "wrong": [
+        "Yes, the number is sufficient",
+        "Yes, doctors are experts",
+        "No, the disease is rare"
+      ],
+      "explanation": "The sample is selected by severity."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "Нуди се 100 денари денес или 105 утре, но и 100 по година или 105 по година и ден. Многумина бираат различно. Како се вика ова?",
+    "answer": "Хиперболично дисконтирање",
+    "wrong": [
+      "Аверзија кон ризик",
+      "Ефект на сидро",
+      "Групно размислување"
+    ],
+    "explanation": "Блиските чекања изгледаат подолги од далечните.",
+    "en": {
+      "question": "People choose 100 today over 105 tomorrow, but 105 in a year and a day over 100 in a year. What is this called?",
+      "answer": "Hyperbolic discounting",
+      "wrong": [
+        "Risk aversion",
+        "Anchoring",
+        "Groupthink"
+      ],
+      "explanation": "Near delays feel longer than distant ones."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "Два лека: 90% успех за 10 денари или 95% за 1 000 денари. Колку чини секој дополнителен процент успех?",
+    "answer": "198 денари",
+    "wrong": [
+      "990 денари",
+      "10,5 денари",
+      "200 денари"
+    ],
+    "explanation": "990 : 5.",
+    "en": {
+      "question": "Two drugs: 90% success for 10 denars or 95% for 1,000 denars. What does each extra percent of success cost?",
+      "answer": "198 denars",
+      "wrong": [
+        "990 denars",
+        "10.5 denars",
+        "200 denars"
+      ],
+      "explanation": "990 ÷ 5."
+    }
+  },
+  {
+    "category": "Одлуки",
+    "question": "Повратна одлука („врата во два правца“) се донесува:",
+    "answer": "брзо, па се приспособува",
+    "wrong": [
+      "само по долго чекање",
+      "со жрепка",
+      "никогаш"
+    ],
+    "explanation": "Неповратните бараат повеќе анализа.",
+    "en": {
+      "question": "A reversible decision (a \"two-way door\") should be made:",
+      "answer": "quickly, then adjusted",
+      "wrong": [
+        "only after a long wait",
+        "by drawing lots",
+        "never"
+      ],
+      "explanation": "Irreversible ones deserve more analysis."
+    }
+  }
+]

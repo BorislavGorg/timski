@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основи на Python",
+    "question": "Која функција печати текст на екранот во Python?",
+    "answer": "`print()`",
+    "wrong": [
+      "`echo()`",
+      "`write()`",
+      "`show()`"
+    ],
+    "explanation": "На пример `print(\"Здраво\")`.",
+    "en": {
+      "question": "Which function prints text to the screen in Python?",
+      "answer": "`print()`",
+      "wrong": [
+        "`echo()`",
+        "`write()`",
+        "`show()`"
+      ],
+      "explanation": "For example `print(\"Hello\")`."
+    }
+  },
+  {
+    "category": "Основи на Python",
+    "question": "Како се означува блок код во Python?",
+    "answer": "Со вовлекување на редовите",
+    "wrong": [
+      "Со големи загради",
+      "Со зборот `end`",
+      "Со точка-запирка"
+    ],
+    "explanation": "Вообичаено се користат 4 празни места; погрешното вовлекување е грешка.",
+    "en": {
+      "question": "How is a block of code marked in Python?",
+      "answer": "By indenting the lines",
+      "wrong": [
+        "With curly braces",
+        "With the word `end`",
+        "With a semicolon"
+      ],
+      "explanation": "Four spaces are customary; wrong indentation is an error."
+    }
+  },
+  {
+    "category": "Основи на Python",
+    "question": "Со кој знак почнува коментар во еден ред?",
+    "answer": "`#`",
+    "wrong": [
+      "`//`",
+      "`--`",
+      "`/*`"
+    ],
+    "explanation": "Сè по `#` до крајот на редот се прескокнува.",
+    "en": {
+      "question": "Which character starts a single-line comment?",
+      "answer": "`#`",
+      "wrong": [
+        "`//`",
+        "`--`",
+        "`/*`"
+      ],
+      "explanation": "Everything after `#` to the end of the line is ignored."
+    }
+  },
+  {
+    "category": "Основи на Python",
+    "question": "Што враќа `input()`?",
+    "answer": "Секогаш текст",
+    "wrong": [
+      "Секогаш цел број",
+      "Број ако се внесат цифри",
+      "Листа од знаци"
+    ],
+    "explanation": "За пресметки мора да се претвори, на пример `int(input())`.",
+    "en": {
+      "question": "What does `input()` return?",
+      "answer": "Always a string",
+      "wrong": [
+        "Always an integer",
+        "A number if digits are entered",
+        "A list of characters"
+      ],
+      "explanation": "For calculations it must be converted, for example `int(input())`."
+    }
+  },
+  {
+    "category": "Основи на Python",
+    "question": "По кого е наречен јазикот Python?",
+    "answer": "По комичарската група „Монти Пајтон“",
+    "wrong": [
+      "По змијата питон",
+      "По грчкиот бог Аполон",
+      "По градот Питон"
+    ],
+    "explanation": "Авторот Гвидо ван Росум бил обожавател на нивната телевизиска серија.",
+    "en": {
+      "question": "Who is the Python language named after?",
+      "answer": "The comedy group Monty Python",
+      "wrong": [
+        "The python snake",
+        "The Greek god Apollo",
+        "The city of Python"
+      ],
+      "explanation": "Its author Guido van Rossum was a fan of their TV series."
+    }
+  },
+  {
+    "category": "Основи на Python",
+    "question": "Кој го создал јазикот Python?",
+    "answer": "Гвидо ван Росум",
+    "wrong": [
+      "Џејмс Гослинг",
+      "Денис Ричи",
+      "Брендан Ајк"
+    ],
+    "explanation": "Првата верзија излегла во 1991 година.",
+    "en": {
+      "question": "Who created the Python language?",
+      "answer": "Guido van Rossum",
+      "wrong": [
+        "James Gosling",
+        "Dennis Ritchie",
+        "Brendan Eich"
+      ],
+      "explanation": "The first version was released in 1991."
+    }
+  },
+  {
+    "category": "Основи на Python",
+    "question": "Што ќе се испечати?\n```\nprint(\"Ана\", \"Марко\")\n```",
+    "answer": "Ана Марко",
+    "wrong": [
+      "АнаМарко",
+      "Ана, Марко",
+      "\"Ана\" \"Марко\""
+    ],
+    "explanation": "`print` става празно место меѓу аргументите.",
+    "en": {
+      "question": "What is printed?\n```\nprint(\"Ana\", \"Marko\")\n```",
+      "answer": "Ana Marko",
+      "wrong": [
+        "AnaMarko",
+        "Ana, Marko",
+        "\"Ana\" \"Marko\""
+      ],
+      "explanation": "`print` puts a space between its arguments."
+    }
+  },
+  {
+    "category": "Основи на Python",
+    "question": "Која е вообичаената наставка на датотеките со Python код?",
+    "answer": ".py",
+    "wrong": [
+      ".pt",
+      ".python",
+      ".pyc"
+    ],
+    "explanation": "Датотеките `.pyc` се преведен бајткод што го создава самиот Python.",
+    "en": {
+      "question": "What is the usual extension of Python source files?",
+      "answer": ".py",
+      "wrong": [
+        ".pt",
+        ".python",
+        ".pyc"
+      ],
+      "explanation": "`.pyc` files are compiled bytecode created by Python itself."
+    }
+  },
+  {
+    "category": "Броеви и оператори",
+    "question": "Колку е `7 // 2`?",
+    "answer": "3",
+    "wrong": [
+      "3.5",
+      "4",
+      "1"
+    ],
+    "explanation": "`//` е целобројно делење со заокружување надолу.",
+    "en": {
+      "question": "What is `7 // 2`?",
+      "answer": "3",
+      "wrong": [
+        "3.5",
+        "4",
+        "1"
+      ],
+      "explanation": "`//` is floor division."
+    }
+  },
+  {
+    "category": "Броеви и оператори",
+    "question": "Колку е `2 ** 5`?",
+    "answer": "32",
+    "wrong": [
+      "10",
+      "25",
+      "7"
+    ],
+    "explanation": "`**` е степенување: 2 на петти степен.",
+    "en": {
+      "question": "What is `2 ** 5`?",
+      "answer": "32",
+      "wrong": [
+        "10",
+        "25",
+        "7"
+      ],
+      "explanation": "`**` is exponentiation: 2 to the fifth power."
+    }
+  },
+  {
+    "category": "Броеви и оператори",
+    "question": "Што враќа `10 / 5`?",
+    "answer": "2.0",
+    "wrong": [
+      "2",
+      "5",
+      "50"
+    ],
+    "explanation": "Во Python 3 операторот `/` секогаш дава децимален број.",
+    "en": {
+      "question": "What does `10 / 5` return?",
+      "answer": "2.0",
+      "wrong": [
+        "2",
+        "5",
+        "50"
+      ],
+      "explanation": "In Python 3 the `/` operator always gives a float."
+    }
+  },
+  {
+    "category": "Броеви и оператори",
+    "question": "Колку е `23 % 10`?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "2.3",
+      "13"
+    ],
+    "explanation": "Остатокот при делење со 10 е последната цифра.",
+    "en": {
+      "question": "What is `23 % 10`?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "2.3",
+        "13"
+      ],
+      "explanation": "The remainder after dividing by 10 is the last digit."
+    }
+  },
+  {
+    "category": "Броеви и оператори",
+    "question": "Што враќа `type(3.0)`?",
+    "answer": "`<class 'float'>`",
+    "wrong": [
+      "`<class 'int'>`",
+      "`<class 'str'>`",
+      "`<class 'number'>`"
+    ],
+    "explanation": "Децималната точка го прави бројот float, иако вредноста е цела.",
+    "en": {
+      "question": "What does `type(3.0)` return?",
+      "answer": "`<class 'float'>`",
+      "wrong": [
+        "`<class 'int'>`",
+        "`<class 'str'>`",
+        "`<class 'number'>`"
+      ],
+      "explanation": "The decimal point makes the number a float even though the value is whole."
+    }
+  },
+  {
+    "category": "Броеви и оператори",
+    "question": "Што прави `x += 2`?",
+    "answer": "Ја зголемува x за 2",
+    "wrong": [
+      "Ја поставува x на 2",
+      "Проверува дали x е 2",
+      "Ја множи x со 2"
+    ],
+    "explanation": "Исто е како `x = x + 2`.",
+    "en": {
+      "question": "What does `x += 2` do?",
+      "answer": "It increases x by 2",
+      "wrong": [
+        "It sets x to 2",
+        "It checks whether x is 2",
+        "It multiplies x by 2"
+      ],
+      "explanation": "It is the same as `x = x + 2`."
+    }
+  },
+  {
+    "category": "Броеви и оператори",
+    "question": "Колку е `round(3.7)`?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "3.7",
+      "37"
+    ],
+    "explanation": "`round` заокружува на најблискиот цел број.",
+    "en": {
+      "question": "What is `round(3.7)`?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "3.7",
+        "37"
+      ],
+      "explanation": "`round` rounds to the nearest whole number."
+    }
+  },
+  {
+    "category": "Броеви и оператори",
+    "question": "Што враќа `int(\"12\") + 3`?",
+    "answer": "15",
+    "wrong": [
+      "\"123\"",
+      "123",
+      "Грешка"
+    ],
+    "explanation": "`int` го претвора текстот во број, па следи обично собирање.",
+    "en": {
+      "question": "What does `int(\"12\") + 3` return?",
+      "answer": "15",
+      "wrong": [
+        "\"123\"",
+        "123",
+        "An error"
+      ],
+      "explanation": "`int` turns the text into a number, followed by ordinary addition."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `len(\"Охрид\")`?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "10"
+    ],
+    "explanation": "`len` го брои бројот на знаци.",
+    "en": {
+      "question": "What does `len(\"Ohrid\")` return?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "10"
+      ],
+      "explanation": "`len` counts the characters."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"абв\"[0]`?",
+    "answer": "\"а\"",
+    "wrong": [
+      "\"б\"",
+      "\"в\"",
+      "\"абв\""
+    ],
+    "explanation": "Индексите почнуваат од 0.",
+    "en": {
+      "question": "What does `\"xyz\"[0]` return?",
+      "answer": "\"x\"",
+      "wrong": [
+        "\"y\"",
+        "\"z\"",
+        "\"xyz\""
+      ],
+      "explanation": "Indexes start from 0."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"python\".upper()`?",
+    "answer": "\"PYTHON\"",
+    "wrong": [
+      "\"P\"",
+      "\"nohtyp\"",
+      "6"
+    ],
+    "explanation": "`upper` ги претвора сите букви во големи.",
+    "en": {
+      "question": "What does `\"python\".upper()` return?",
+      "answer": "\"PYTHON\"",
+      "wrong": [
+        "\"P\"",
+        "\"nohtyp\"",
+        "6"
+      ],
+      "explanation": "`upper` turns all letters into capitals."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"ха\" * 3`?",
+    "answer": "\"хахаха\"",
+    "wrong": [
+      "\"ха3\"",
+      "\"ха ха ха\"",
+      "Грешка"
+    ],
+    "explanation": "Текст помножен со цел број се повторува.",
+    "en": {
+      "question": "What does `\"ha\" * 3` return?",
+      "answer": "\"hahaha\"",
+      "wrong": [
+        "\"ha3\"",
+        "\"ha ha ha\"",
+        "An error"
+      ],
+      "explanation": "A string multiplied by an integer is repeated."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што ќе се испечати ако `ime = \"Ана\"`?\n```\nprint(f\"Здраво, {ime}!\")\n```",
+    "answer": "Здраво, Ана!",
+    "wrong": [
+      "Здраво, {ime}!",
+      "Здраво, ime!",
+      "fЗдраво, Ана!"
+    ],
+    "explanation": "Во f-текст изразот во заградите се заменува со неговата вредност.",
+    "en": {
+      "question": "What is printed if `name = \"Ana\"`?\n```\nprint(f\"Hello, {name}!\")\n```",
+      "answer": "Hello, Ana!",
+      "wrong": [
+        "Hello, {name}!",
+        "Hello, name!",
+        "fHello, Ana!"
+      ],
+      "explanation": "In an f-string the expression in braces is replaced by its value."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"a,b,c\".split(\",\")`?",
+    "answer": "['a', 'b', 'c']",
+    "wrong": [
+      "'abc'",
+      "('a,b,c')",
+      "['a,b,c']"
+    ],
+    "explanation": "`split` го дели текстот на листа според зададениот знак.",
+    "en": {
+      "question": "What does `\"a,b,c\".split(\",\")` return?",
+      "answer": "['a', 'b', 'c']",
+      "wrong": [
+        "'abc'",
+        "('a,b,c')",
+        "['a,b,c']"
+      ],
+      "explanation": "`split` divides the text into a list at the given character."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"a\" in \"banana\"`?",
+    "answer": "True",
+    "wrong": [
+      "3",
+      "1",
+      "False"
+    ],
+    "explanation": "`in` проверува дали нешто се содржи и враќа логичка вредност.",
+    "en": {
+      "question": "What does `\"a\" in \"banana\"` return?",
+      "answer": "True",
+      "wrong": [
+        "3",
+        "1",
+        "False"
+      ],
+      "explanation": "`in` checks membership and returns a boolean."
+    }
+  },
+  {
+    "category": "Листи",
+    "question": "Како се создава листа со броевите 1, 2 и 3?",
+    "answer": "`[1, 2, 3]`",
+    "wrong": [
+      "`(1, 2, 3)`",
+      "`{1, 2, 3}`",
+      "`<1, 2, 3>`"
+    ],
+    "explanation": "Обичните загради даваат торка, а големите множество.",
+    "en": {
+      "question": "How do you create a list with the numbers 1, 2 and 3?",
+      "answer": "`[1, 2, 3]`",
+      "wrong": [
+        "`(1, 2, 3)`",
+        "`{1, 2, 3}`",
+        "`<1, 2, 3>`"
+      ],
+      "explanation": "Round brackets give a tuple and curly ones a set."
+    }
+  },
+  {
+    "category": "Листи",
+    "question": "Кој метод додава елемент на крајот на листа?",
+    "answer": "`append()`",
+    "wrong": [
+      "`add()`",
+      "`push()`",
+      "`insert_last()`"
+    ],
+    "explanation": "`add()` постои кај множествата, а не кај листите.",
+    "en": {
+      "question": "Which method adds an element to the end of a list?",
+      "answer": "`append()`",
+      "wrong": [
+        "`add()`",
+        "`push()`",
+        "`insert_last()`"
+      ],
+      "explanation": "`add()` exists for sets, not for lists."
+    }
+  },
+  {
+    "category": "Листи",
+    "question": "Што враќа `[5, 8, 9][-1]`?",
+    "answer": "9",
+    "wrong": [
+      "5",
+      "8",
+      "Грешка"
+    ],
+    "explanation": "Негативните индекси бројат од крајот.",
+    "en": {
+      "question": "What does `[5, 8, 9][-1]` return?",
+      "answer": "9",
+      "wrong": [
+        "5",
+        "8",
+        "An error"
+      ],
+      "explanation": "Negative indexes count from the end."
+    }
+  },
+  {
+    "category": "Листи",
+    "question": "Што враќа `sum([2, 4, 6])`?",
+    "answer": "12",
+    "wrong": [
+      "3",
+      "6",
+      "48"
+    ],
+    "explanation": "Вградената функција `sum` ги собира елементите.",
+    "en": {
+      "question": "What does `sum([2, 4, 6])` return?",
+      "answer": "12",
+      "wrong": [
+        "3",
+        "6",
+        "48"
+      ],
+      "explanation": "The built-in function `sum` adds up the elements."
+    }
+  },
+  {
+    "category": "Листи",
+    "question": "Што враќа `max([3, 11, 7])`?",
+    "answer": "11",
+    "wrong": [
+      "3",
+      "7",
+      "2"
+    ],
+    "explanation": "`max` го враќа најголемиот елемент, а не неговиот индекс.",
+    "en": {
+      "question": "What does `max([3, 11, 7])` return?",
+      "answer": "11",
+      "wrong": [
+        "3",
+        "7",
+        "2"
+      ],
+      "explanation": "`max` returns the largest element, not its index."
+    }
+  },
+  {
+    "category": "Листи",
+    "question": "Што ќе се испечати?\n```\na = [3, 1, 2]\na.sort()\nprint(a)\n```",
+    "answer": "[1, 2, 3]",
+    "wrong": [
+      "[3, 1, 2]",
+      "[3, 2, 1]",
+      "None"
+    ],
+    "explanation": "`sort` ја подредува самата листа во растечки редослед.",
+    "en": {
+      "question": "What is printed?\n```\na = [3, 1, 2]\na.sort()\nprint(a)\n```",
+      "answer": "[1, 2, 3]",
+      "wrong": [
+        "[3, 1, 2]",
+        "[3, 2, 1]",
+        "None"
+      ],
+      "explanation": "`sort` orders the list itself in ascending order."
+    }
+  },
+  {
+    "category": "Листи",
+    "question": "Што враќа `[1, 2] + [3]`?",
+    "answer": "[1, 2, 3]",
+    "wrong": [
+      "[4, 2]",
+      "[1, 2, [3]]",
+      "6"
+    ],
+    "explanation": "Собирањето на листи ги спојува.",
+    "en": {
+      "question": "What does `[1, 2] + [3]` return?",
+      "answer": "[1, 2, 3]",
+      "wrong": [
+        "[4, 2]",
+        "[1, 2, [3]]",
+        "6"
+      ],
+      "explanation": "Adding lists joins them."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Како се пишува „инаку ако“ во Python?",
+    "answer": "`elif`",
+    "wrong": [
+      "`else if`",
+      "`elseif`",
+      "`otherwise`"
+    ],
+    "explanation": "`elif` е скратено од else if.",
+    "en": {
+      "question": "How is \"else if\" written in Python?",
+      "answer": "`elif`",
+      "wrong": [
+        "`else if`",
+        "`elseif`",
+        "`otherwise`"
+      ],
+      "explanation": "`elif` is short for else if."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Кој знак стои на крајот од редот со `if`, `for` и `def`?",
+    "answer": "`:`",
+    "wrong": [
+      "`;`",
+      "`{`",
+      "`.`"
+    ],
+    "explanation": "Двете точки најавуваат вовлечен блок.",
+    "en": {
+      "question": "Which character ends a line with `if`, `for` or `def`?",
+      "answer": "`:`",
+      "wrong": [
+        "`;`",
+        "`{`",
+        "`.`"
+      ],
+      "explanation": "The colon announces an indented block."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Кои броеви ги дава `range(4)`?",
+    "answer": "0, 1, 2, 3",
+    "wrong": [
+      "1, 2, 3, 4",
+      "0, 1, 2, 3, 4",
+      "4, 3, 2, 1"
+    ],
+    "explanation": "Горната граница не е вклучена.",
+    "en": {
+      "question": "Which numbers does `range(4)` give?",
+      "answer": "0, 1, 2, 3",
+      "wrong": [
+        "1, 2, 3, 4",
+        "0, 1, 2, 3, 4",
+        "4, 3, 2, 1"
+      ],
+      "explanation": "The upper limit is not included."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Што ќе се испечати?\n```\nfor x in [2, 4]:\n    print(x * 10, end=\" \")\n```",
+    "answer": "20 40",
+    "wrong": [
+      "2 4",
+      "24",
+      "60"
+    ],
+    "explanation": "Циклусот ги зема елементите еден по еден.",
+    "en": {
+      "question": "What is printed?\n```\nfor x in [2, 4]:\n    print(x * 10, end=\" \")\n```",
+      "answer": "20 40",
+      "wrong": [
+        "2 4",
+        "24",
+        "60"
+      ],
+      "explanation": "The loop takes the elements one by one."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Кои се логичките оператори во Python?",
+    "answer": "`and`, `or`, `not`",
+    "wrong": [
+      "`&&`, `||`, `!`",
+      "`both`, `any`, `no`",
+      "`+`, `*`, `-`"
+    ],
+    "explanation": "Python користи зборови наместо знаците од C и Java.",
+    "en": {
+      "question": "What are the logical operators in Python?",
+      "answer": "`and`, `or`, `not`",
+      "wrong": [
+        "`&&`, `||`, `!`",
+        "`both`, `any`, `no`",
+        "`+`, `*`, `-`"
+      ],
+      "explanation": "Python uses words instead of the symbols from C and Java."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Што ќе се испечати?\n```\nx = 8\nif x > 5 and x % 2 == 0:\n    print(\"да\")\nelse:\n    print(\"не\")\n```",
+    "answer": "да",
+    "wrong": [
+      "не",
+      "да не",
+      "True"
+    ],
+    "explanation": "8 е поголемо од 5 и е парен број.",
+    "en": {
+      "question": "What is printed?\n```\nx = 8\nif x > 5 and x % 2 == 0:\n    print(\"yes\")\nelse:\n    print(\"no\")\n```",
+      "answer": "yes",
+      "wrong": [
+        "no",
+        "yes no",
+        "True"
+      ],
+      "explanation": "8 is greater than 5 and is even."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Колкава е вредноста на `n`?\n```\nn = 1\nwhile n < 50:\n    n = n * 3\n```",
+    "answer": "81",
+    "wrong": [
+      "27",
+      "50",
+      "49"
+    ],
+    "explanation": "1, 3, 9, 27, 81: кај 27 условот сè уште важи.",
+    "en": {
+      "question": "What is the value of `n`?\n```\nn = 1\nwhile n < 50:\n    n = n * 3\n```",
+      "answer": "81",
+      "wrong": [
+        "27",
+        "50",
+        "49"
+      ],
+      "explanation": "1, 3, 9, 27, 81: at 27 the condition still holds."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Кои броеви ги дава `range(2, 10, 3)`?",
+    "answer": "2, 5, 8",
+    "wrong": [
+      "2, 5, 8, 11",
+      "3, 6, 9",
+      "2, 3, 10"
+    ],
+    "explanation": "Почнува од 2, чекорот е 3, а 10 е граница што не се достигнува.",
+    "en": {
+      "question": "Which numbers does `range(2, 10, 3)` give?",
+      "answer": "2, 5, 8",
+      "wrong": [
+        "2, 5, 8, 11",
+        "3, 6, 9",
+        "2, 3, 10"
+      ],
+      "explanation": "It starts at 2 with step 3, and 10 is an excluded limit."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Со кој клучен збор се дефинира функција?",
+    "answer": "`def`",
+    "wrong": [
+      "`function`",
+      "`func`",
+      "`define`"
+    ],
+    "explanation": "На пример `def saberi(a, b):`.",
+    "en": {
+      "question": "Which keyword defines a function?",
+      "answer": "`def`",
+      "wrong": [
+        "`function`",
+        "`func`",
+        "`define`"
+      ],
+      "explanation": "For example `def add(a, b):`."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Што враќа функција без наредба `return`?",
+    "answer": "None",
+    "wrong": [
+      "0",
+      "Празен текст",
+      "Грешка"
+    ],
+    "explanation": "`None` означува дека нема вредност.",
+    "en": {
+      "question": "What does a function without a `return` statement return?",
+      "answer": "None",
+      "wrong": [
+        "0",
+        "An empty string",
+        "An error"
+      ],
+      "explanation": "`None` means there is no value."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Како се чита вредноста за клучот \"ime\" од речникот `d`?",
+    "answer": "`d[\"ime\"]`",
+    "wrong": [
+      "`d.ime()`",
+      "`d(ime)`",
+      "`d->ime`"
+    ],
+    "explanation": "Ако клучот не постои, ова дава `KeyError`.",
+    "en": {
+      "question": "How do you read the value for the key \"name\" from the dictionary `d`?",
+      "answer": "`d[\"name\"]`",
+      "wrong": [
+        "`d.name()`",
+        "`d(name)`",
+        "`d->name`"
+      ],
+      "explanation": "If the key does not exist, this raises `KeyError`."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Како се создава празен речник?",
+    "answer": "`{}`",
+    "wrong": [
+      "`[]`",
+      "`()`",
+      "`<>`"
+    ],
+    "explanation": "За празно множество се користи `set()`.",
+    "en": {
+      "question": "How do you create an empty dictionary?",
+      "answer": "`{}`",
+      "wrong": [
+        "`[]`",
+        "`()`",
+        "`<>`"
+      ],
+      "explanation": "An empty set is written `set()`."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Што ќе се испечати?\n```\ndef kvadrat(x):\n    return x * x\nprint(kvadrat(4) + 1)\n```",
+    "answer": "17",
+    "wrong": [
+      "16",
+      "9",
+      "25"
+    ],
+    "explanation": "Функцијата враќа 16, па се додава 1.",
+    "en": {
+      "question": "What is printed?\n```\ndef square(x):\n    return x * x\nprint(square(4) + 1)\n```",
+      "answer": "17",
+      "wrong": [
+        "16",
+        "9",
+        "25"
+      ],
+      "explanation": "The function returns 16, then 1 is added."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Што прави `import math`?",
+    "answer": "Го вчитува модулот со математички функции",
+    "wrong": [
+      "Ги брише сите броеви",
+      "Инсталира калкулатор",
+      "Создава нова датотека math"
+    ],
+    "explanation": "Потоа може да се користи, на пример, `math.sqrt(16)`.",
+    "en": {
+      "question": "What does `import math` do?",
+      "answer": "It loads the module with mathematical functions",
+      "wrong": [
+        "It deletes all numbers",
+        "It installs a calculator",
+        "It creates a new file called math"
+      ],
+      "explanation": "You can then use, for example, `math.sqrt(16)`."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Колку елементи има речникот `{\"а\": 1, \"б\": 2, \"в\": 3}`?",
+    "answer": "3",
+    "wrong": [
+      "6",
+      "2",
+      "1"
+    ],
+    "explanation": "Секој пар клуч и вредност се брои како еден елемент.",
+    "en": {
+      "question": "How many items does the dictionary `{\"a\": 1, \"b\": 2, \"c\": 3}` have?",
+      "answer": "3",
+      "wrong": [
+        "6",
+        "2",
+        "1"
+      ],
+      "explanation": "Each key–value pair counts as one item."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Со која алатка најчесто се инсталираат дополнителни пакети?",
+    "answer": "pip",
+    "wrong": [
+      "npm",
+      "apt-pack",
+      "pyget"
+    ],
+    "explanation": "На пример `pip install requests`.",
+    "en": {
+      "question": "Which tool is normally used to install additional packages?",
+      "answer": "pip",
+      "wrong": [
+        "npm",
+        "apt-pack",
+        "pyget"
+      ],
+      "explanation": "For example `pip install requests`."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Што се случува при `print(ime)` ако `ime` не е дефинирана?",
+    "answer": "Се јавува NameError",
+    "wrong": [
+      "Се печати празен ред",
+      "Се печати „ime“",
+      "Се создава променливата"
+    ],
+    "explanation": "Python не дозволува користење на непостоечка променлива.",
+    "en": {
+      "question": "What happens on `print(name)` if `name` is not defined?",
+      "answer": "A NameError is raised",
+      "wrong": [
+        "An empty line is printed",
+        "The word \"name\" is printed",
+        "The variable is created"
+      ],
+      "explanation": "Python does not allow using a variable that does not exist."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Што враќа `abs(-7)`?",
+    "answer": "7",
+    "wrong": [
+      "−7",
+      "0",
+      "1"
+    ],
+    "explanation": "`abs` ја враќа апсолутната вредност.",
+    "en": {
+      "question": "What does `abs(-7)` return?",
+      "answer": "7",
+      "wrong": [
+        "−7",
+        "0",
+        "1"
+      ],
+      "explanation": "`abs` returns the absolute value."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Што враќа `str(5) + str(2)`?",
+    "answer": "\"52\"",
+    "wrong": [
+      "7",
+      "\"7\"",
+      "52.0"
+    ],
+    "explanation": "`str` ги претвора броевите во текст, а потоа текстовите се спојуваат.",
+    "en": {
+      "question": "What does `str(5) + str(2)` return?",
+      "answer": "\"52\"",
+      "wrong": [
+        "7",
+        "\"7\"",
+        "52.0"
+      ],
+      "explanation": "`str` turns the numbers into text, and the texts are then joined."
+    }
+  },
+  {
+    "category": "Функции и речници",
+    "question": "Што ќе се испечати?\n```\nfor c in \"abc\":\n    print(c, end=\"-\")\n```",
+    "answer": "a-b-c-",
+    "wrong": [
+      "abc-",
+      "a-b-c",
+      "-a-b-c"
+    ],
+    "explanation": "По секој знак се печати цртичка, и по последниот.",
+    "en": {
+      "question": "What is printed?\n```\nfor c in \"abc\":\n    print(c, end=\"-\")\n```",
+      "answer": "a-b-c-",
+      "wrong": [
+        "abc-",
+        "a-b-c",
+        "-a-b-c"
+      ],
+      "explanation": "A dash is printed after every character, including the last."
+    }
+  }
+]

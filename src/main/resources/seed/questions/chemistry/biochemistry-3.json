@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Метаболички патишта",
+    "question": "Колку ATP нето дава гликолизата по молекула гликоза?",
+    "answer": "2",
+    "wrong": [
+      "4",
+      "36",
+      "1"
+    ],
+    "explanation": "Се создаваат 4, а се трошат 2.",
+    "en": {
+      "question": "What is the net ATP yield of glycolysis per glucose?",
+      "answer": "2",
+      "wrong": [
+        "4",
+        "36",
+        "1"
+      ],
+      "explanation": "Four are made and two are used."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Краен производ на гликолизата е:",
+    "answer": "пируват",
+    "wrong": [
+      "ацетил-CoA",
+      "цитрат",
+      "лактоза"
+    ],
+    "explanation": "Две молекули од една гликоза.",
+    "en": {
+      "question": "The end product of glycolysis is:",
+      "answer": "pyruvate",
+      "wrong": [
+        "acetyl-CoA",
+        "citrate",
+        "lactose"
+      ],
+      "explanation": "Two molecules from one glucose."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Во што се претвора пируватот пред Кребсовиот циклус?",
+    "answer": "Ацетил-CoA",
+    "wrong": [
+      "Лактат",
+      "Гликоген",
+      "Уреа"
+    ],
+    "explanation": "Се ослободува CO₂.",
+    "en": {
+      "question": "What does pyruvate become before the Krebs cycle?",
+      "answer": "Acetyl-CoA",
+      "wrong": [
+        "Lactate",
+        "Glycogen",
+        "Urea"
+      ],
+      "explanation": "CO₂ is released."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Каде кај еукариотите се одвива Кребсовиот циклус?",
+    "answer": "Во матриксот на митохондриите",
+    "wrong": [
+      "Во цитоплазмата",
+      "Во јадрото",
+      "На рибозомите"
+    ],
+    "explanation": "Гликолизата е во цитоплазмата.",
+    "en": {
+      "question": "Where does the Krebs cycle take place in eukaryotes?",
+      "answer": "In the mitochondrial matrix",
+      "wrong": [
+        "In the cytoplasm",
+        "In the nucleus",
+        "On ribosomes"
+      ],
+      "explanation": "Glycolysis is in the cytoplasm."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Кој е крајниот примател на електрони во аеробното дишење?",
+    "answer": "Кислород",
+    "wrong": [
+      "Јаглерод диоксид",
+      "NAD⁺",
+      "Гликоза"
+    ],
+    "explanation": "Настанува вода.",
+    "en": {
+      "question": "What is the final electron acceptor in aerobic respiration?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Carbon dioxide",
+        "NAD⁺",
+        "Glucose"
+      ],
+      "explanation": "Water forms."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Што го движи ензимот ATP-синтаза?",
+    "answer": "Проток на протони низ мембраната",
+    "wrong": [
+      "Светлина директно",
+      "Проток на натриум од крвта",
+      "Топлина"
+    ],
+    "explanation": "Хемиосмоза, теорија на Мичел.",
+    "en": {
+      "question": "What drives ATP synthase?",
+      "answer": "A flow of protons through the membrane",
+      "wrong": [
+        "Light directly",
+        "Sodium from the blood",
+        "Heat"
+      ],
+      "explanation": "Chemiosmosis, Mitchell's theory."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Цијанидот е смртоносен бидејќи:",
+    "answer": "го блокира комплексот IV (цитохром c оксидаза)",
+    "wrong": [
+      "ја раствора ДНК во јадрото на секоја клетка",
+      "го згуснува скробот во крвните садови",
+      "го зголемува бројот на црвени клетки"
+    ],
+    "explanation": "Клетките не можат да користат кислород.",
+    "en": {
+      "question": "Cyanide is deadly because it:",
+      "answer": "blocks complex IV (cytochrome c oxidase)",
+      "wrong": [
+        "dissolves the DNA in every cell nucleus",
+        "thickens starch inside the blood vessels",
+        "raises the number of red blood cells"
+      ],
+      "explanation": "Cells cannot use oxygen."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Колку ATP приближно се добива од NADH според современи проценки?",
+    "answer": "2,5",
+    "wrong": [
+      "1",
+      "10",
+      "38"
+    ],
+    "explanation": "А од FADH₂ околу 1,5.",
+    "en": {
+      "question": "About how many ATP come from one NADH by modern estimates?",
+      "answer": "2.5",
+      "wrong": [
+        "1",
+        "10",
+        "38"
+      ],
+      "explanation": "And about 1.5 from FADH₂."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Глуконеогенеза е:",
+    "answer": "создавање гликоза од нејаглехидратни извори",
+    "wrong": [
+      "разградување на гликоген до гликоза",
+      "создавање масти од вишок гликоза",
+      "разградување на гликоза до пируват"
+    ],
+    "explanation": "Главно во црниот дроб.",
+    "en": {
+      "question": "Gluconeogenesis is:",
+      "answer": "making glucose from non-carbohydrate sources",
+      "wrong": [
+        "breaking glycogen down into glucose",
+        "making fats from surplus glucose",
+        "breaking glucose down into pyruvate"
+      ],
+      "explanation": "Mostly in the liver."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "β-оксидацијата на масна киселина со 16 јаглероди дава колку ацетил-CoA?",
+    "answer": "8",
+    "wrong": [
+      "16",
+      "7",
+      "4"
+    ],
+    "explanation": "По два јаглерода.",
+    "en": {
+      "question": "β-oxidation of a 16-carbon fatty acid gives how many acetyl-CoA?",
+      "answer": "8",
+      "wrong": [
+        "16",
+        "7",
+        "4"
+      ],
+      "explanation": "Two carbons each."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Кој пат дава NADPH и рибоза-5-фосфат?",
+    "answer": "Пентозофосфатниот",
+    "wrong": [
+      "Гликолизата",
+      "Кребсовиот циклус",
+      "Циклусот на уреа"
+    ],
+    "explanation": "Потребен за синтеза на масти и нуклеотиди.",
+    "en": {
+      "question": "Which pathway gives NADPH and ribose-5-phosphate?",
+      "answer": "The pentose phosphate pathway",
+      "wrong": [
+        "Glycolysis",
+        "The Krebs cycle",
+        "The urea cycle"
+      ],
+      "explanation": "Needed for fat and nucleotide synthesis."
+    }
+  },
+  {
+    "category": "Метаболички патишта",
+    "question": "Кориевиот циклус поврзува:",
+    "answer": "лактат од мускул со гликоза од црн дроб",
+    "wrong": [
+      "уреа и бубрег",
+      "ДНК и РНК",
+      "фотосинтеза и дишење"
+    ],
+    "explanation": "Лактатот се рециклира.",
+    "en": {
+      "question": "The Cori cycle links:",
+      "answer": "muscle lactate and liver glucose",
+      "wrong": [
+        "urea and the kidney",
+        "DNA and RNA",
+        "photosynthesis and respiration"
+      ],
+      "explanation": "Lactate is recycled."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "Во равенката на Михаелис–Ментен, при `[S] = Km` брзината е:",
+    "answer": "Vmax/2",
+    "wrong": [
+      "Vmax",
+      "2Vmax",
+      "Vmax/4"
+    ],
+    "explanation": "Тоа е и дефиниција на Km.",
+    "en": {
+      "question": "In the Michaelis–Menten equation, at `[S] = Km` the rate is:",
+      "answer": "Vmax/2",
+      "wrong": [
+        "Vmax",
+        "2Vmax",
+        "Vmax/4"
+      ],
+      "explanation": "This defines Km."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "Vmax = 100, Km = 2 mM. Колкава е брзината при 8 mM?",
+    "answer": "80",
+    "wrong": [
+      "50",
+      "100",
+      "400"
+    ],
+    "explanation": "100 · 8/10.",
+    "en": {
+      "question": "Vmax = 100, Km = 2 mM. What is the rate at 8 mM?",
+      "answer": "80",
+      "wrong": [
+        "50",
+        "100",
+        "400"
+      ],
+      "explanation": "100 · 8/10."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "Мала вредност на Km значи:",
+    "answer": "висок афинитет кон супстратот",
+    "wrong": [
+      "низок афинитет",
+      "бавен ензим секогаш",
+      "дека нема активен центар"
+    ],
+    "explanation": "Половина брзина при мала концентрација.",
+    "en": {
+      "question": "A small Km means:",
+      "answer": "high affinity for the substrate",
+      "wrong": [
+        "low affinity",
+        "always a slow enzyme",
+        "no active site"
+      ],
+      "explanation": "Half speed at low concentration."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "Конкурентен инхибитор ги менува:",
+    "answer": "Km расте, Vmax исто",
+    "wrong": [
+      "Km исто, Vmax опаѓа",
+      "двете опаѓаат",
+      "двете растат"
+    ],
+    "explanation": "Неконкурентниот го намалува Vmax.",
+    "en": {
+      "question": "A competitive inhibitor changes:",
+      "answer": "Km rises, Vmax same",
+      "wrong": [
+        "Km same, Vmax falls",
+        "both fall",
+        "both rise"
+      ],
+      "explanation": "A non-competitive one lowers Vmax."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "На Лајнвивер–Берковиот график се црта:",
+    "answer": "1/v наспроти `1/[S]`",
+    "wrong": [
+      "v наспроти `[S]`",
+      "ln v наспроти t",
+      "v наспроти pH"
+    ],
+    "explanation": "Се добива права.",
+    "en": {
+      "question": "A Lineweaver–Burk plot shows:",
+      "answer": "1/v against `1/[S]`",
+      "wrong": [
+        "v against `[S]`",
+        "ln v against t",
+        "v against pH"
+      ],
+      "explanation": "It gives a straight line."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "Сигмоидна крива на брзина укажува на:",
+    "answer": "кооперативност (алостеричен ензим)",
+    "wrong": [
+      "денатурација",
+      "отсуство на супстрат",
+      "грешка во мерењето"
+    ],
+    "explanation": "Слично на врзување кислород кај хемоглобинот.",
+    "en": {
+      "question": "A sigmoidal rate curve indicates:",
+      "answer": "cooperativity (an allosteric enzyme)",
+      "wrong": [
+        "denaturation",
+        "no substrate",
+        "a measuring error"
+      ],
+      "explanation": "Like oxygen binding by haemoglobin."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "Краен производ го инхибира првиот ензим на патот. Ова е:",
+    "answer": "повратна инхибиција",
+    "wrong": [
+      "активација",
+      "мутација",
+      "транскрипција"
+    ],
+    "explanation": "Штеди материјал и енергија.",
+    "en": {
+      "question": "An end product inhibits the first enzyme of its pathway. This is:",
+      "answer": "feedback inhibition",
+      "wrong": [
+        "activation",
+        "mutation",
+        "transcription"
+      ],
+      "explanation": "It saves material and energy."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "Аспиринот трајно го инхибира ензимот:",
+    "answer": "циклооксигеназа (COX)",
+    "wrong": [
+      "амилаза",
+      "ДНК-полимераза",
+      "каталаза"
+    ],
+    "explanation": "Со ацетилирање на серин.",
+    "en": {
+      "question": "Aspirin irreversibly inhibits:",
+      "answer": "cyclooxygenase (COX)",
+      "wrong": [
+        "amylase",
+        "DNA polymerase",
+        "catalase"
+      ],
+      "explanation": "By acetylating a serine."
+    }
+  },
+  {
+    "category": "Ензимска кинетика",
+    "question": "Статините го намалуваат холестеролот со инхибиција на:",
+    "answer": "HMG-CoA редуктаза",
+    "wrong": [
+      "липаза",
+      "пепсин",
+      "лактаза"
+    ],
+    "explanation": "Клучен чекор во синтезата.",
+    "en": {
+      "question": "Statins lower cholesterol by inhibiting:",
+      "answer": "HMG-CoA reductase",
+      "wrong": [
+        "lipase",
+        "pepsin",
+        "lactase"
+      ],
+      "explanation": "The key step in its synthesis."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Кои сили најмногу го движат виткањето на глобуларните протеини?",
+    "answer": "Хидрофобниот ефект",
+    "wrong": [
+      "Металните врски",
+      "Гравитацијата",
+      "Магнетизмот"
+    ],
+    "explanation": "Неполарните остатоци одат внатре.",
+    "en": {
+      "question": "What mainly drives folding of globular proteins?",
+      "answer": "The hydrophobic effect",
+      "wrong": [
+        "Metallic bonds",
+        "Gravity",
+        "Magnetism"
+      ],
+      "explanation": "Non-polar residues go inside."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Кои два остатоци градат дисулфиден мост?",
+    "answer": "Цистеини",
+    "wrong": [
+      "Глицини",
+      "Лизини",
+      "Пролини"
+    ],
+    "explanation": "Две SH-групи.",
+    "en": {
+      "question": "Which two residues form a disulfide bridge?",
+      "answer": "Cysteines",
+      "wrong": [
+        "Glycines",
+        "Lysines",
+        "Prolines"
+      ],
+      "explanation": "Two SH groups."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Која аминокиселина најчесто ја прекинува α-спиралата?",
+    "answer": "Пролин",
+    "wrong": [
+      "Аланин",
+      "Леуцин",
+      "Глутамат"
+    ],
+    "explanation": "Поради крутиот прстен.",
+    "en": {
+      "question": "Which amino acid most often breaks an α-helix?",
+      "answer": "Proline",
+      "wrong": [
+        "Alanine",
+        "Leucine",
+        "Glutamate"
+      ],
+      "explanation": "Because of its rigid ring."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Кои протеини помагаат други протеини правилно да се свиткаат?",
+    "answer": "Шаперони",
+    "wrong": [
+      "Антитела",
+      "Колагени",
+      "Хистони"
+    ],
+    "explanation": "На пример, HSP70.",
+    "en": {
+      "question": "Which proteins help others fold correctly?",
+      "answer": "Chaperones",
+      "wrong": [
+        "Antibodies",
+        "Collagens",
+        "Histones"
+      ],
+      "explanation": "For example HSP70."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Прионите предизвикуваат болест преку:",
+    "answer": "погрешно свиткан протеин",
+    "wrong": [
+      "вирусна РНК",
+      "бактериски токсин",
+      "недостиг на витамин"
+    ],
+    "explanation": "На пример, „болест на луди крави“.",
+    "en": {
+      "question": "Prions cause disease through:",
+      "answer": "a misfolded protein",
+      "wrong": [
+        "viral RNA",
+        "a bacterial toxin",
+        "vitamin deficiency"
+      ],
+      "explanation": "For example \"mad cow disease\"."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Бор-ефектот значи дека хемоглобинот полесно отпушта кислород кога:",
+    "answer": "pH е понизок и има повеќе CO₂",
+    "wrong": [
+      "pH е повисок",
+      "е ладно",
+      "нема CO₂"
+    ],
+    "explanation": "Токму во активни мускули.",
+    "en": {
+      "question": "The Bohr effect: haemoglobin releases oxygen more easily when:",
+      "answer": "pH is lower and CO₂ higher",
+      "wrong": [
+        "pH is higher",
+        "it is cold",
+        "there is no CO₂"
+      ],
+      "explanation": "Exactly in active muscle."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Зошто CO е отровен?",
+    "answer": "Се врзува за хемоглобинот околу 200 пати посилно од O₂",
+    "wrong": [
+      "Го раствора железото во хемоглобинот за неколку секунди",
+      "Ја крева pH-вредноста на крвта до 14",
+      "Ги гори белите дробови при секое вдишување"
+    ],
+    "explanation": "Кислородот не може да се пренесе.",
+    "en": {
+      "question": "Why is CO toxic?",
+      "answer": "It binds haemoglobin about 200 times more strongly than O₂",
+      "wrong": [
+        "It dissolves the iron in haemoglobin within a few seconds",
+        "It raises the pH of the blood up to 14",
+        "It burns the lungs with every single breath"
+      ],
+      "explanation": "Oxygen cannot be carried."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Програмата AlphaFold предвидува:",
+    "answer": "тродимензионална структура на протеини",
+    "wrong": [
+      "време",
+      "цена на лекови",
+      "редослед на гени"
+    ],
+    "explanation": "Нобелова награда за хемија 2024.",
+    "en": {
+      "question": "AlphaFold predicts:",
+      "answer": "the 3D structure of proteins",
+      "wrong": [
+        "the weather",
+        "drug prices",
+        "gene order"
+      ],
+      "explanation": "The 2024 Nobel Prize in Chemistry."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "SDS-PAGE ги разделува протеините според:",
+    "answer": "големина",
+    "wrong": [
+      "боја",
+      "вкус",
+      "магнетизам"
+    ],
+    "explanation": "SDS им дава рамномерен негативен полнеж.",
+    "en": {
+      "question": "SDS-PAGE separates proteins by:",
+      "answer": "size",
+      "wrong": [
+        "colour",
+        "taste",
+        "magnetism"
+      ],
+      "explanation": "SDS gives a uniform negative charge."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Кој пар бази има три водородни врски?",
+    "answer": "G–C",
+    "wrong": [
+      "A–T",
+      "A–U",
+      "G–T"
+    ],
+    "explanation": "Затоа ДНК со многу GC се топи на повисока температура.",
+    "en": {
+      "question": "Which base pair has three hydrogen bonds?",
+      "answer": "G–C",
+      "wrong": [
+        "A–T",
+        "A–U",
+        "G–T"
+      ],
+      "explanation": "So GC-rich DNA melts at a higher temperature."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Во која насока ДНК-полимеразата ја гради новата верига?",
+    "answer": "5′ → 3′",
+    "wrong": [
+      "3′ → 5′",
+      "Во двете",
+      "Од средината"
+    ],
+    "explanation": "Затоа постојат Оказакиеви фрагменти.",
+    "en": {
+      "question": "In which direction does DNA polymerase build?",
+      "answer": "5′ → 3′",
+      "wrong": [
+        "3′ → 5′",
+        "Both",
+        "From the middle"
+      ],
+      "explanation": "Hence Okazaki fragments."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Која аминокиселина ја кодира почетниот кодон AUG?",
+    "answer": "Метионин",
+    "wrong": [
+      "Глицин",
+      "Триптофан",
+      "Лизин"
+    ],
+    "explanation": "UAA, UAG и UGA се стоп-кодони.",
+    "en": {
+      "question": "Which amino acid does the start codon AUG encode?",
+      "answer": "Methionine",
+      "wrong": [
+        "Glycine",
+        "Tryptophan",
+        "Lysine"
+      ],
+      "explanation": "UAA, UAG and UGA are stop codons."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Генетскиот код е „дегенериран“, што значи:",
+    "answer": "повеќе кодони кодираат иста аминокиселина",
+    "wrong": [
+      "со текот на времето кодот се расипува",
+      "еден кодон дава повеќе различни аминокиселини",
+      "во него не постојат стоп-кодони"
+    ],
+    "explanation": "61 кодон за 20 аминокиселини.",
+    "en": {
+      "question": "The genetic code is \"degenerate\", meaning:",
+      "answer": "several codons encode one amino acid",
+      "wrong": [
+        "the code breaks down over time",
+        "one codon gives several different amino acids",
+        "it has no stop codons at all"
+      ],
+      "explanation": "61 codons for 20 amino acids."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Кој ензим создава ДНК од РНК, како кај ХИВ?",
+    "answer": "Реверзна транскриптаза",
+    "wrong": [
+      "РНК-полимераза",
+      "Хеликаза",
+      "Лигаза"
+    ],
+    "explanation": "Се користи и во RT-PCR.",
+    "en": {
+      "question": "Which enzyme makes DNA from RNA, as in HIV?",
+      "answer": "Reverse transcriptase",
+      "wrong": [
+        "RNA polymerase",
+        "Helicase",
+        "Ligase"
+      ],
+      "explanation": "It is also used in RT-PCR."
+    }
+  },
+  {
+    "category": "Нуклеински киселини",
+    "question": "Рибозимите покажаа дека:",
+    "answer": "и РНК може да катализира реакции",
+    "wrong": [
+      "РНК е метал",
+      "ензимите не постојат",
+      "ДНК е протеин"
+    ],
+    "explanation": "Поддршка за „светот на РНК“.",
+    "en": {
+      "question": "Ribozymes showed that:",
+      "answer": "RNA can also catalyse reactions",
+      "wrong": [
+        "RNA is a metal",
+        "enzymes do not exist",
+        "DNA is a protein"
+      ],
+      "explanation": "Support for the \"RNA world\"."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Кој е најзастапениот ензим на Земјата?",
+    "answer": "Рубиско",
+    "wrong": [
+      "Пепсин",
+      "Каталаза",
+      "Липаза"
+    ],
+    "explanation": "Го врзува CO₂ во Калвиновиот циклус.",
+    "en": {
+      "question": "What is the most abundant enzyme on Earth?",
+      "answer": "Rubisco",
+      "wrong": [
+        "Pepsin",
+        "Catalase",
+        "Lipase"
+      ],
+      "explanation": "It fixes CO₂ in the Calvin cycle."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Кои продукти од светлинските реакции ги користи Калвиновиот циклус?",
+    "answer": "ATP и NADPH",
+    "wrong": [
+      "O₂ и вода",
+      "ADP и NAD⁺",
+      "Скроб и CO₂"
+    ],
+    "explanation": "За редукција на CO₂.",
+    "en": {
+      "question": "Which light-reaction products does the Calvin cycle use?",
+      "answer": "ATP and NADPH",
+      "wrong": [
+        "O₂ and water",
+        "ADP and NAD⁺",
+        "Starch and CO₂"
+      ],
+      "explanation": "To reduce CO₂."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Зошто C4-растенијата (пченка) се поефикасни на топло?",
+    "answer": "Го концентрираат CO₂ околу рубиско",
+    "wrong": [
+      "Немаат хлорофил",
+      "Работат само ноќе",
+      "Не трошат вода"
+    ],
+    "explanation": "Помала фотореспирација.",
+    "en": {
+      "question": "Why are C4 plants (maize) more efficient in heat?",
+      "answer": "They concentrate CO₂ around rubisco",
+      "wrong": [
+        "They lack chlorophyll",
+        "They work only at night",
+        "They use no water"
+      ],
+      "explanation": "Less photorespiration."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Кактусите (CAM) го земаат CO₂:",
+    "answer": "ноќе",
+    "wrong": [
+      "само напладне",
+      "низ коренот",
+      "никогаш"
+    ],
+    "explanation": "Така губат помалку вода.",
+    "en": {
+      "question": "Cacti (CAM plants) take in CO₂:",
+      "answer": "at night",
+      "wrong": [
+        "only at noon",
+        "through roots",
+        "never"
+      ],
+      "explanation": "So they lose less water."
+    }
+  },
+  {
+    "category": "Регулација",
+    "question": "Глукагонот дејствува врз црниот дроб така што:",
+    "answer": "разградува гликоген и ја крева гликозата",
+    "wrong": [
+      "создава гликоген и ја намалува гликозата",
+      "создава масти од вишокот гликоза",
+      "го запира лачењето на жолчка"
+    ],
+    "explanation": "Спротивно од инсулинот.",
+    "en": {
+      "question": "Glucagon acts on the liver to:",
+      "answer": "break down glycogen and raise glucose",
+      "wrong": [
+        "build glycogen and lower glucose",
+        "make fats from surplus glucose",
+        "stop the release of bile"
+      ],
+      "explanation": "The opposite of insulin."
+    }
+  },
+  {
+    "category": "Регулација",
+    "question": "Кој е класичниот втор гласник при дејство на адреналин?",
+    "answer": "cAMP",
+    "wrong": [
+      "ATP",
+      "ДНК",
+      "Холестерол"
+    ],
+    "explanation": "Го создава аденилат циклаза.",
+    "en": {
+      "question": "What is the classic second messenger for adrenaline?",
+      "answer": "cAMP",
+      "wrong": [
+        "ATP",
+        "DNA",
+        "Cholesterol"
+      ],
+      "explanation": "Adenylate cyclase makes it."
+    }
+  },
+  {
+    "category": "Регулација",
+    "question": "Стероидните хормони дејствуваат најчесто преку:",
+    "answer": "рецептори внатре во клетката",
+    "wrong": [
+      "рецептори само на забите",
+      "директно сечење ДНК",
+      "воздухот"
+    ],
+    "explanation": "Минуваат низ мембраната.",
+    "en": {
+      "question": "Steroid hormones usually act through:",
+      "answer": "receptors inside the cell",
+      "wrong": [
+        "receptors only on teeth",
+        "cutting DNA directly",
+        "the air"
+      ],
+      "explanation": "They cross the membrane."
+    }
+  },
+  {
+    "category": "Регулација",
+    "question": "Што мери HbA1c?",
+    "answer": "Просечна гликоза во крвта за 2–3 месеци",
+    "wrong": [
+      "Моментално ниво на железо",
+      "Крвна група",
+      "Број на бели клетки"
+    ],
+    "explanation": "Гликозата се врзува за хемоглобин.",
+    "en": {
+      "question": "What does HbA1c measure?",
+      "answer": "Average blood glucose over 2–3 months",
+      "wrong": [
+        "Current iron level",
+        "Blood group",
+        "White cell count"
+      ],
+      "explanation": "Glucose binds to haemoglobin."
+    }
+  },
+  {
+    "category": "Регулација",
+    "question": "Фенилкетонурија настанува поради недостиг на ензим за:",
+    "answer": "фенилаланин",
+    "wrong": [
+      "лактоза",
+      "железо",
+      "витамин C"
+    ],
+    "explanation": "Новородените се тестираат за неа.",
+    "en": {
+      "question": "Phenylketonuria arises from lack of the enzyme for:",
+      "answer": "phenylalanine",
+      "wrong": [
+        "lactose",
+        "iron",
+        "vitamin C"
+      ],
+      "explanation": "Newborns are screened for it."
+    }
+  },
+  {
+    "category": "Липиди",
+    "question": "Омега-3 значи дека првата двојна врска е:",
+    "answer": "на третиот јаглерод од метилниот крај",
+    "wrong": [
+      "на третиот јаглерод од карбоксилната група",
+      "повторена на секој трет јаглерод од веригата",
+      "на средината на веригата"
+    ],
+    "explanation": "На пример, EPA и DHA.",
+    "en": {
+      "question": "Omega-3 means the first double bond is:",
+      "answer": "at the third carbon from the methyl end",
+      "wrong": [
+        "at the third carbon from the carboxyl group",
+        "repeated at every third carbon of the chain",
+        "in the middle of the chain"
+      ],
+      "explanation": "For example EPA and DHA."
+    }
+  },
+  {
+    "category": "Липиди",
+    "question": "Холестеролот во мембраната на животинска клетка:",
+    "answer": "ја регулира нејзината флуидност",
+    "wrong": [
+      "носи кислород",
+      "ја синтетизира ДНК",
+      "ја раствора"
+    ],
+    "explanation": "Делува како пуфер при промена на температурата.",
+    "en": {
+      "question": "Cholesterol in an animal membrane:",
+      "answer": "regulates its fluidity",
+      "wrong": [
+        "carries oxygen",
+        "synthesises DNA",
+        "dissolves it"
+      ],
+      "explanation": "It buffers against temperature changes."
+    }
+  },
+  {
+    "category": "Липиди",
+    "question": "Која молекула ги носи масните киселини во митохондријата?",
+    "answer": "Карнитин",
+    "wrong": [
+      "Хемоглобин",
+      "Инсулин",
+      "Биотин"
+    ],
+    "explanation": "Без него нема β-оксидација на долги киселини.",
+    "en": {
+      "question": "Which molecule carries fatty acids into mitochondria?",
+      "answer": "Carnitine",
+      "wrong": [
+        "Haemoglobin",
+        "Insulin",
+        "Biotin"
+      ],
+      "explanation": "Without it long acids are not oxidised."
+    }
+  },
+  {
+    "category": "Липиди",
+    "question": "Арахидонската киселина е претходник на:",
+    "answer": "простагландини",
+    "wrong": [
+      "инсулин",
+      "ДНК",
+      "гликоген"
+    ],
+    "explanation": "Посредници при воспаление.",
+    "en": {
+      "question": "Arachidonic acid is a precursor of:",
+      "answer": "prostaglandins",
+      "wrong": [
+        "insulin",
+        "DNA",
+        "glycogen"
+      ],
+      "explanation": "Mediators of inflammation."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Пептид има 101 аминокиселина. Колку пептидни врски има?",
+    "answer": "100",
+    "wrong": [
+      "101",
+      "102",
+      "50"
+    ],
+    "explanation": "n − 1.",
+    "en": {
+      "question": "A peptide has 101 amino acids. How many peptide bonds are there?",
+      "answer": "100",
+      "wrong": [
+        "101",
+        "102",
+        "50"
+      ],
+      "explanation": "n − 1."
+    }
+  }
+]

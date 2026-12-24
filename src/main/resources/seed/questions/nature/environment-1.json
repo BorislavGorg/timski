@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Отпад",
+    "question": "Што значи „рециклирање“?",
+    "answer": "Преработка на отпад во нови производи",
+    "wrong": [
+      "Палење на отпад",
+      "Фрлање во река",
+      "Закопување во двор"
+    ],
+    "explanation": "Така се штедат суровини и енергија.",
+    "en": {
+      "question": "What does recycling mean?",
+      "answer": "Turning waste into new products",
+      "wrong": [
+        "Burning waste",
+        "Throwing it into a river",
+        "Burying it in the yard"
+      ],
+      "explanation": "It saves materials and energy."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Во каков контејнер се фрла прочитано списание?",
+    "answer": "За хартија",
+    "wrong": [
+      "За стакло",
+      "За пластика",
+      "За батерии"
+    ],
+    "explanation": "Најчесто означен со сина боја.",
+    "en": {
+      "question": "Which bin should a finished comic go in?",
+      "answer": "Paper",
+      "wrong": [
+        "Glass",
+        "Plastic",
+        "Batteries"
+      ],
+      "explanation": "It is often blue."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Каде треба да се фрлат старите батерии?",
+    "answer": "Во посебна кутија за батерии",
+    "wrong": [
+      "Во тоалет",
+      "Во шума",
+      "Во обична корпа"
+    ],
+    "explanation": "Содржат штетни метали.",
+    "en": {
+      "question": "Where should old batteries go?",
+      "answer": "In a special battery box",
+      "wrong": [
+        "Down the toilet",
+        "In a forest",
+        "In an ordinary bin"
+      ],
+      "explanation": "They contain harmful metals."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Кој материјал најдолго останува во природата?",
+    "answer": "Стакло",
+    "wrong": [
+      "Кора од банана",
+      "Хартија",
+      "Лист од дрво"
+    ],
+    "explanation": "Може да трае илјадници години.",
+    "en": {
+      "question": "Which material lasts longest in nature?",
+      "answer": "Glass",
+      "wrong": [
+        "Banana peel",
+        "Paper",
+        "A tree leaf"
+      ],
+      "explanation": "It may last for thousands of years."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Што од овие е органски отпад?",
+    "answer": "Лушпи од јаболко",
+    "wrong": [
+      "Стаклено шише",
+      "Лименка",
+      "Пластична кеса"
+    ],
+    "explanation": "Може да се компостира.",
+    "en": {
+      "question": "Which of these is organic waste?",
+      "answer": "Apple peel",
+      "wrong": [
+        "A glass bottle",
+        "A can",
+        "A plastic bag"
+      ],
+      "explanation": "It can be composted."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Што се добива од компостирање?",
+    "answer": "Природно ѓубриво",
+    "wrong": [
+      "Бензин",
+      "Пластика",
+      "Стакло"
+    ],
+    "explanation": "Растенијата добро растат во него.",
+    "en": {
+      "question": "What does composting give?",
+      "answer": "Natural fertiliser",
+      "wrong": [
+        "Petrol",
+        "Plastic",
+        "Glass"
+      ],
+      "explanation": "Plants grow well in it."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Што е подобро да се носи во продавница?",
+    "answer": "Платнена торба",
+    "wrong": [
+      "Нова пластична кеса секојпат",
+      "Стаклен сад",
+      "Картонска кутија за еднократна употреба"
+    ],
+    "explanation": "Може да се користи многу пати.",
+    "en": {
+      "question": "What is best to take to the shop?",
+      "answer": "A cloth bag",
+      "wrong": [
+        "A new plastic bag each time",
+        "A glass bowl",
+        "A single-use box"
+      ],
+      "explanation": "It can be used many times."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Што значат три стрелки во круг на пакување?",
+    "answer": "Може да се рециклира",
+    "wrong": [
+      "Опасно за допир",
+      "Храна за животни",
+      "Насока на движење"
+    ],
+    "explanation": "Познатиот симбол е од 1970 година.",
+    "en": {
+      "question": "What do three chasing arrows on packaging mean?",
+      "answer": "It can be recycled",
+      "wrong": [
+        "Dangerous to touch",
+        "Animal feed",
+        "Direction of travel"
+      ],
+      "explanation": "The symbol dates from 1970."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Која постапка е прва по важност според правилото „3 R“?",
+    "answer": "Намали",
+    "wrong": [
+      "Фрли",
+      "Рециклирај",
+      "Запали"
+    ],
+    "explanation": "Намали, повторно користи, рециклирај.",
+    "en": {
+      "question": "Which step comes first in the \"3 Rs\"?",
+      "answer": "Reduce",
+      "wrong": [
+        "Discard",
+        "Recycle",
+        "Burn"
+      ],
+      "explanation": "Reduce, reuse, recycle."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Што правиме за да штедиме вода додека миеме заби?",
+    "answer": "Ја затвораме чешмата",
+    "wrong": [
+      "Ја пуштаме посилно",
+      "Ја оставаме отворена",
+      "Ја загреваме"
+    ],
+    "explanation": "Така се штедат неколку литри на минута.",
+    "en": {
+      "question": "How do we save water while brushing our teeth?",
+      "answer": "Turn off the tap",
+      "wrong": [
+        "Turn it on harder",
+        "Leave it running",
+        "Heat it"
+      ],
+      "explanation": "This saves several litres a minute."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Кој дел од водата на Земјата е солена вода?",
+    "answer": "Најголемиот дел",
+    "wrong": [
+      "Половина",
+      "Многу мал дел",
+      "Ништо"
+    ],
+    "explanation": "Околу 97% е во океаните.",
+    "en": {
+      "question": "How much of Earth's water is salty?",
+      "answer": "Most of it",
+      "wrong": [
+        "Half",
+        "Very little",
+        "None"
+      ],
+      "explanation": "About 97% is in the oceans."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Што ја загадува реката?",
+    "answer": "Отпадни води од фабрики и канализација",
+    "wrong": [
+      "Дождовни капки",
+      "Риби",
+      "Камења"
+    ],
+    "explanation": "Може да ги убие рибите.",
+    "en": {
+      "question": "What pollutes a river?",
+      "answer": "Waste water from factories and sewers",
+      "wrong": [
+        "Raindrops",
+        "Fish",
+        "Stones"
+      ],
+      "explanation": "It can kill fish."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Што троши помалку вода?",
+    "answer": "Кратко туширање",
+    "wrong": [
+      "Полна када",
+      "Отворена чешма цел ден",
+      "Протекување на цевка"
+    ],
+    "explanation": "За туш се доволни неколку минути.",
+    "en": {
+      "question": "What uses less water?",
+      "answer": "A short shower",
+      "wrong": [
+        "A full bath",
+        "A tap left on all day",
+        "A leaking pipe"
+      ],
+      "explanation": "A few minutes are enough for a shower."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Каде може да се собира дождовница за полевање?",
+    "answer": "Во буре под олук",
+    "wrong": [
+      "Во фрижидер",
+      "Во хартиена кеса",
+      "Во печка"
+    ],
+    "explanation": "Бесплатна е и добра за градината.",
+    "en": {
+      "question": "Where can rainwater be collected for watering?",
+      "answer": "In a barrel under a gutter",
+      "wrong": [
+        "In a fridge",
+        "In a paper bag",
+        "In an oven"
+      ],
+      "explanation": "It is free and good for gardens."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Што најмногу го загадува воздухот во градовите?",
+    "answer": "Издувни гасови и греење",
+    "wrong": [
+      "Дрвја",
+      "Дожд",
+      "Пеење на птици"
+    ],
+    "explanation": "Затоа се бројат и честичките PM10.",
+    "en": {
+      "question": "What pollutes city air the most?",
+      "answer": "Exhaust fumes and heating",
+      "wrong": [
+        "Trees",
+        "Rain",
+        "Birdsong"
+      ],
+      "explanation": "That is why PM10 particles are counted."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Кој превоз не го загадува воздухот?",
+    "answer": "Велосипед",
+    "wrong": [
+      "Стар автобус на дизел",
+      "Мотоцикл",
+      "Камион"
+    ],
+    "explanation": "Добар е и за здравјето.",
+    "en": {
+      "question": "Which transport does not pollute the air?",
+      "answer": "A bicycle",
+      "wrong": [
+        "An old diesel bus",
+        "A motorcycle",
+        "A lorry"
+      ],
+      "explanation": "It is good for health too."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Зошто дрвјата се корисни за градот?",
+    "answer": "Го чистат воздухот и прават сенка",
+    "wrong": [
+      "Прават бучава",
+      "Ја зголемуваат жештината",
+      "Привлекуваат смог"
+    ],
+    "explanation": "Создаваат и кислород.",
+    "en": {
+      "question": "Why are trees useful in a city?",
+      "answer": "They clean the air and give shade",
+      "wrong": [
+        "They make noise",
+        "They raise the heat",
+        "They attract smog"
+      ],
+      "explanation": "They also make oxygen."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Зошто не треба да се палат стрништа?",
+    "answer": "Го загадуваат воздухот и ги уништуваат живите суштества",
+    "wrong": [
+      "Премногу се влажни",
+      "Гората расте побрзо",
+      "Прават дожд"
+    ],
+    "explanation": "Огнот може и да се рашири.",
+    "en": {
+      "question": "Why should stubble fields not be burnt?",
+      "answer": "It pollutes the air and kills living things",
+      "wrong": [
+        "They are too wet",
+        "The forest grows faster",
+        "It makes rain"
+      ],
+      "explanation": "The fire may also spread."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Која боја обично значи „опасно загаден воздух“ на картите?",
+    "answer": "Црвена или виолетова",
+    "wrong": [
+      "Зелена",
+      "Бела",
+      "Светлосина"
+    ],
+    "explanation": "Зелената значи добар воздух.",
+    "en": {
+      "question": "Which colour usually marks dangerous air on maps?",
+      "answer": "Red or purple",
+      "wrong": [
+        "Green",
+        "White",
+        "Light blue"
+      ],
+      "explanation": "Green means good air."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Што е смог?",
+    "answer": "Мешавина од чад и магла",
+    "wrong": [
+      "Вид облак над море",
+      "Чист планински воздух",
+      "Снежна бура"
+    ],
+    "explanation": "Зборот доаѓа од англиските smoke и fog.",
+    "en": {
+      "question": "What is smog?",
+      "answer": "A mix of smoke and fog",
+      "wrong": [
+        "A sea cloud",
+        "Clean mountain air",
+        "A snowstorm"
+      ],
+      "explanation": "The word joins \"smoke\" and \"fog\"."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кој извор на енергија е обновлив?",
+    "answer": "Сонцето",
+    "wrong": [
+      "Јагленот",
+      "Нафтата",
+      "Природниот гас"
+    ],
+    "explanation": "Сонцето грее секој ден.",
+    "en": {
+      "question": "Which energy source is renewable?",
+      "answer": "The Sun",
+      "wrong": [
+        "Coal",
+        "Oil",
+        "Natural gas"
+      ],
+      "explanation": "The Sun shines every day."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кога излегуваме од соба, треба да:",
+    "answer": "ја изгаснеме светлината",
+    "wrong": [
+      "ги вклучиме сите светла",
+      "го отвориме фрижидерот",
+      "го засилиме греењето"
+    ],
+    "explanation": "Штеди струја и пари.",
+    "en": {
+      "question": "When leaving a room we should:",
+      "answer": "turn off the light",
+      "wrong": [
+        "turn on all lights",
+        "open the fridge",
+        "turn up the heating"
+      ],
+      "explanation": "It saves electricity and money."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Која сијалица троши најмалку струја?",
+    "answer": "ЛЕД-сијалица",
+    "wrong": [
+      "Стара сијалица со жица",
+      "Халогена сијалица",
+      "Сите исто"
+    ],
+    "explanation": "И трае многу подолго.",
+    "en": {
+      "question": "Which bulb uses the least electricity?",
+      "answer": "An LED bulb",
+      "wrong": [
+        "An old filament bulb",
+        "A halogen bulb",
+        "All the same"
+      ],
+      "explanation": "It also lasts much longer."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Од што работи хидроцентралата?",
+    "answer": "Од силата на водата",
+    "wrong": [
+      "Од јаглен",
+      "Од ветер",
+      "Од сол"
+    ],
+    "explanation": "Кај нас има на Црн Дрим и Вардар.",
+    "en": {
+      "question": "What powers a hydroelectric plant?",
+      "answer": "Moving water",
+      "wrong": [
+        "Coal",
+        "Wind",
+        "Salt"
+      ],
+      "explanation": "Macedonia has some on the Black Drim."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Што ја штити куќата од губење топлина?",
+    "answer": "Изолација на ѕидови",
+    "wrong": [
+      "Отворени прозорци",
+      "Тенки врати",
+      "Бел тепих"
+    ],
+    "explanation": "Помалку греење, помалку загадување.",
+    "en": {
+      "question": "What keeps heat inside a house?",
+      "answer": "Wall insulation",
+      "wrong": [
+        "Open windows",
+        "Thin doors",
+        "A white rug"
+      ],
+      "explanation": "Less heating, less pollution."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Што се случува со просечната температура на Земјата во последните 150 години?",
+    "answer": "Расте",
+    "wrong": [
+      "Опаѓа",
+      "Останува иста",
+      "Скока само зиме"
+    ],
+    "explanation": "Главно поради човечките активности.",
+    "en": {
+      "question": "What has happened to Earth's average temperature in 150 years?",
+      "answer": "It has risen",
+      "wrong": [
+        "It has fallen",
+        "It is the same",
+        "It jumps only in winter"
+      ],
+      "explanation": "Mainly because of human activity."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Кој гас најмногу се спомнува кај климатските промени?",
+    "answer": "Јаглерод диоксид",
+    "wrong": [
+      "Кислород",
+      "Азот",
+      "Хелиум"
+    ],
+    "explanation": "Се ослободува при горење гориво.",
+    "en": {
+      "question": "Which gas is mentioned most with climate change?",
+      "answer": "Carbon dioxide",
+      "wrong": [
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "explanation": "It is released when fuel burns."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Што се случува со глечерите кога станува потопло?",
+    "answer": "Се топат",
+    "wrong": [
+      "Растат",
+      "Стануваат пустина",
+      "Летаат"
+    ],
+    "explanation": "Морското ниво се крева.",
+    "en": {
+      "question": "What happens to glaciers as it gets warmer?",
+      "answer": "They melt",
+      "wrong": [
+        "They grow",
+        "They become deserts",
+        "They turn to salt"
+      ],
+      "explanation": "Sea level rises."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Кое животно често е симбол на топењето на арктичкиот мраз?",
+    "answer": "Поларната мечка",
+    "wrong": [
+      "Камилата",
+      "Лавот",
+      "Коалата"
+    ],
+    "explanation": "Од мразот лови фоки.",
+    "en": {
+      "question": "Which animal often symbolises melting Arctic ice?",
+      "answer": "The polar bear",
+      "wrong": [
+        "The camel",
+        "The lion",
+        "The koala"
+      ],
+      "explanation": "It hunts seals from the ice."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Што може да направи секој за климата?",
+    "answer": "Да штеди енергија и да пешачи повеќе",
+    "wrong": [
+      "Да фрла отпад во река",
+      "Да остава светла вклучени",
+      "Да сече дрвја"
+    ],
+    "explanation": "И малите навики се собираат.",
+    "en": {
+      "question": "What can everyone do for the climate?",
+      "answer": "Save energy and walk more",
+      "wrong": [
+        "Throw waste into rivers",
+        "Leave lights on",
+        "Cut down trees"
+      ],
+      "explanation": "Small habits add up."
+    }
+  },
+  {
+    "category": "Заштита на природата",
+    "question": "Како се вика заштитено подрачје со посебна природа?",
+    "answer": "Национален парк",
+    "wrong": [
+      "Индустриска зона",
+      "Депонија",
+      "Аеродром"
+    ],
+    "explanation": "На пример, Маврово, Пелистер и Галичица.",
+    "en": {
+      "question": "What is a protected area of special nature called?",
+      "answer": "A national park",
+      "wrong": [
+        "An industrial zone",
+        "A landfill",
+        "An airport"
+      ],
+      "explanation": "For example Mavrovo, Pelister and Galičica."
+    }
+  },
+  {
+    "category": "Заштита на природата",
+    "question": "Што НЕ смее да се прави во национален парк?",
+    "answer": "Да се фрла отпад и да се пали оган каде било",
+    "wrong": [
+      "Да се шета по патеки",
+      "Да се слика",
+      "Да се набљудуваат птици"
+    ],
+    "explanation": "Може да настане пожар.",
+    "en": {
+      "question": "What must you NOT do in a national park?",
+      "answer": "Litter and light fires anywhere",
+      "wrong": [
+        "Walk on trails",
+        "Take photos",
+        "Watch birds"
+      ],
+      "explanation": "A wildfire could start."
+    }
+  },
+  {
+    "category": "Заштита на природата",
+    "question": "Кога се одбележува Денот на планетата Земја?",
+    "answer": "22 април",
+    "wrong": [
+      "1 јануари",
+      "8 март",
+      "25 декември"
+    ],
+    "explanation": "Од 1970 година.",
+    "en": {
+      "question": "When is Earth Day?",
+      "answer": "22 April",
+      "wrong": [
+        "1 January",
+        "8 March",
+        "25 December"
+      ],
+      "explanation": "Since 1970."
+    }
+  },
+  {
+    "category": "Заштита на природата",
+    "question": "Што е пошумување?",
+    "answer": "Садење нови дрвја",
+    "wrong": [
+      "Сечење шума",
+      "Палење трева",
+      "Градење пат"
+    ],
+    "explanation": "Ја штити почвата од ерозија.",
+    "en": {
+      "question": "What is afforestation?",
+      "answer": "Planting new trees",
+      "wrong": [
+        "Cutting forests",
+        "Burning grass",
+        "Building roads"
+      ],
+      "explanation": "It protects soil from erosion."
+    }
+  },
+  {
+    "category": "Заштита на природата",
+    "question": "Зошто не треба да се кинат ретки планински цвеќиња?",
+    "answer": "Може да исчезнат од тоа место",
+    "wrong": [
+      "Секогаш се отровни",
+      "Немаат боја",
+      "Тежат премногу"
+    ],
+    "explanation": "Подобро е да се фотографираат.",
+    "en": {
+      "question": "Why should rare mountain flowers not be picked?",
+      "answer": "They may disappear from that place",
+      "wrong": [
+        "They are always poisonous",
+        "They have no colour",
+        "They weigh too much"
+      ],
+      "explanation": "It is better to photograph them."
+    }
+  },
+  {
+    "category": "Заштита на природата",
+    "question": "Што е најдобро да направиш со отпадот по излет во шума?",
+    "answer": "Да го однесам дома или во корпа",
+    "wrong": [
+      "Да го закопам под камен",
+      "Да го запалам",
+      "Да го оставам на клупа"
+    ],
+    "explanation": "Во природа оставаме само стапки.",
+    "en": {
+      "question": "What is best to do with rubbish after a forest picnic?",
+      "answer": "Take it home or to a bin",
+      "wrong": [
+        "Bury it under a stone",
+        "Burn it",
+        "Leave it on a bench"
+      ],
+      "explanation": "Leave only footprints."
+    }
+  },
+  {
+    "category": "Море и почва",
+    "question": "Што најмногу плови како отпад во океаните?",
+    "answer": "Пластика",
+    "wrong": [
+      "Железо",
+      "Стакло",
+      "Хартија"
+    ],
+    "explanation": "Рибите и желките ја голтаат по грешка.",
+    "en": {
+      "question": "What is the most common floating waste in the oceans?",
+      "answer": "Plastic",
+      "wrong": [
+        "Iron",
+        "Glass",
+        "Paper"
+      ],
+      "explanation": "Fish and turtles swallow it by mistake."
+    }
+  },
+  {
+    "category": "Море и почва",
+    "question": "Зошто желките јадат пластични кеси?",
+    "answer": "Личат на медузи",
+    "wrong": [
+      "Им се вкусни",
+      "За да се загреат",
+      "За да ги наострат клуновите"
+    ],
+    "explanation": "Потоа може да угинат.",
+    "en": {
+      "question": "Why do sea turtles eat plastic bags?",
+      "answer": "They look like jellyfish",
+      "wrong": [
+        "They taste good",
+        "To keep warm",
+        "To sharpen their beaks"
+      ],
+      "explanation": "This can kill them."
+    }
+  },
+  {
+    "category": "Море и почва",
+    "question": "Кое ситно животно ја прави почвата растресита?",
+    "answer": "Дождовен црв",
+    "wrong": [
+      "Гулаб",
+      "Полжав во вода",
+      "Пеперутка"
+    ],
+    "explanation": "Копа ходници и ја збогатува.",
+    "en": {
+      "question": "Which small animal loosens the soil?",
+      "answer": "An earthworm",
+      "wrong": [
+        "A pigeon",
+        "A water snail",
+        "A butterfly"
+      ],
+      "explanation": "It digs tunnels and enriches it."
+    }
+  },
+  {
+    "category": "Море и почва",
+    "question": "Што ја „држи“ почвата на стрмен рид?",
+    "answer": "Корените на растенијата",
+    "wrong": [
+      "Камионите",
+      "Ветерот",
+      "Снегот"
+    ],
+    "explanation": "Без нив дождот ја однесува.",
+    "en": {
+      "question": "What holds soil on a steep hill?",
+      "answer": "Plant roots",
+      "wrong": [
+        "Lorries",
+        "Wind",
+        "Snow"
+      ],
+      "explanation": "Without them rain washes it away."
+    }
+  },
+  {
+    "category": "Море и почва",
+    "question": "Што се случува при излевање нафта во море?",
+    "answer": "Страдаат птици и риби",
+    "wrong": [
+      "Водата станува почиста",
+      "Рибите растат",
+      "Морето замрзнува"
+    ],
+    "explanation": "Нафтата го лепи пердувот.",
+    "en": {
+      "question": "What happens after an oil spill at sea?",
+      "answer": "Birds and fish suffer",
+      "wrong": [
+        "The water gets cleaner",
+        "Fish grow",
+        "The sea freezes"
+      ],
+      "explanation": "Oil clogs feathers."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Што е подобро за природата:",
+    "answer": "шише што се полни повторно",
+    "wrong": [
+      "ново пластично шише секој ден",
+      "чаша за еднократна употреба",
+      "пластична сламка"
+    ],
+    "explanation": "Помалку отпад.",
+    "en": {
+      "question": "Which is better for nature?",
+      "answer": "A refillable bottle",
+      "wrong": [
+        "A new plastic bottle daily",
+        "A single-use cup",
+        "A plastic straw"
+      ],
+      "explanation": "It means less waste."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Што да направиме со облека што ни е мала?",
+    "answer": "Да ја подариме или размениме",
+    "wrong": [
+      "Да ја фрлиме во река",
+      "Да ја запалиме",
+      "Да ја закопаме"
+    ],
+    "explanation": "Некој друг може да ја носи.",
+    "en": {
+      "question": "What should we do with clothes that are too small?",
+      "answer": "Give or swap them",
+      "wrong": [
+        "Throw them in a river",
+        "Burn them",
+        "Bury them"
+      ],
+      "explanation": "Someone else can wear them."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Како може да се намали фрлањето храна?",
+    "answer": "Да се купува колку што треба",
+    "wrong": [
+      "Да се купува двојно",
+      "Да се готви без капак",
+      "Да не се јаде леб"
+    ],
+    "explanation": "Списокот за купување помага.",
+    "en": {
+      "question": "How can we waste less food?",
+      "answer": "Buy only what we need",
+      "wrong": [
+        "Buy twice as much",
+        "Cook without a lid",
+        "Stop eating bread"
+      ],
+      "explanation": "A shopping list helps."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Зошто е добро повеќе луѓе да одат со еден автомобил?",
+    "answer": "Помалку гасови и гужва",
+    "wrong": [
+      "Автомобилот оди побрзо",
+      "Троши повеќе гориво",
+      "Гумите траат вечно"
+    ],
+    "explanation": "Се вика и заедничко возење.",
+    "en": {
+      "question": "Why is it good for several people to share one car?",
+      "answer": "Fewer fumes and less traffic",
+      "wrong": [
+        "The car goes faster",
+        "It uses more fuel",
+        "The tyres last forever"
+      ],
+      "explanation": "This is called car sharing."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Од што може да се направи нова тетратка?",
+    "answer": "Од стара хартија",
+    "wrong": [
+      "Од стари батерии",
+      "Од скршена чаша",
+      "Од гума за џвакање"
+    ],
+    "explanation": "Хартијата се рециклира неколку пати.",
+    "en": {
+      "question": "What can a new notebook be made from?",
+      "answer": "Old paper",
+      "wrong": [
+        "Old batteries",
+        "A broken glass",
+        "Chewing gum"
+      ],
+      "explanation": "Paper can be recycled several times."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Кога се одржува светската акција „Час за планетата“, со гаснење на светлата?",
+    "answer": "Во март",
+    "wrong": [
+      "Во август",
+      "Во декември",
+      "Во јуни"
+    ],
+    "explanation": "Обично од 20:30 до 21:30 часот.",
+    "en": {
+      "question": "When is Earth Hour, when lights are switched off worldwide?",
+      "answer": "In March",
+      "wrong": [
+        "In August",
+        "In December",
+        "In June"
+      ],
+      "explanation": "Usually from 8:30 to 9:30 pm."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Што да правиме ако забележиме пожар во шума?",
+    "answer": "Веднаш да јавиме на 112",
+    "wrong": [
+      "Да чекаме до утре",
+      "Да сликаме и да заминеме",
+      "Да додадеме гранки"
+    ],
+    "explanation": "Важна е секоја минута.",
+    "en": {
+      "question": "What should we do if we see a forest fire?",
+      "answer": "Call 112 at once",
+      "wrong": [
+        "Wait until tomorrow",
+        "Take a photo and leave",
+        "Add branches"
+      ],
+      "explanation": "Every minute counts."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Лименка од алуминиум може да се рециклира:",
+    "answer": "повторно и повторно",
+    "wrong": [
+      "само еднаш",
+      "никогаш",
+      "само ако е црвена"
+    ],
+    "explanation": "Штеди до 95% од енергијата.",
+    "en": {
+      "question": "An aluminium can may be recycled:",
+      "answer": "again and again",
+      "wrong": [
+        "only once",
+        "never",
+        "only if it is red"
+      ],
+      "explanation": "It saves up to 95% of the energy."
+    }
+  },
+  {
+    "category": "Секојдневни навики",
+    "question": "Бука од сообраќај и градилишта се вика:",
+    "answer": "загадување со бучава",
+    "wrong": [
+      "природен звук",
+      "ехо",
+      "музика"
+    ],
+    "explanation": "И тоа штети на здравјето.",
+    "en": {
+      "question": "Noise from traffic and building sites is called:",
+      "answer": "noise pollution",
+      "wrong": [
+        "natural sound",
+        "an echo",
+        "music"
+      ],
+      "explanation": "It harms health too."
+    }
+  }
+]

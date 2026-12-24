@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Конволуции",
+    "question": "Влез 28 × 28, филтер 5 × 5, без дополнување, чекор 1. Колкав е излезот?",
+    "answer": "24 × 24",
+    "wrong": [
+      "28 × 28",
+      "23 × 23",
+      "14 × 14"
+    ],
+    "explanation": "28 − 5 + 1 = 24.",
+    "en": {
+      "question": "Input 28 × 28, filter 5 × 5, no padding, stride 1. What is the output size?",
+      "answer": "24 × 24",
+      "wrong": [
+        "28 × 28",
+        "23 × 23",
+        "14 × 14"
+      ],
+      "explanation": "28 − 5 + 1 = 24."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Влез 32 × 32, филтер 3 × 3, дополнување 1, чекор 1. Колкав е излезот?",
+    "answer": "32 × 32",
+    "wrong": [
+      "30 × 30",
+      "34 × 34",
+      "16 × 16"
+    ],
+    "explanation": "(32 + 2 − 3) / 1 + 1 = 32.",
+    "en": {
+      "question": "Input 32 × 32, filter 3 × 3, padding 1, stride 1. What is the output size?",
+      "answer": "32 × 32",
+      "wrong": [
+        "30 × 30",
+        "34 × 34",
+        "16 × 16"
+      ],
+      "explanation": "(32 + 2 − 3) / 1 + 1 = 32."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Влез 64 × 64, филтер 4 × 4, дополнување 1, чекор 2. Колкав е излезот?",
+    "answer": "32 × 32",
+    "wrong": [
+      "31 × 31",
+      "64 × 64",
+      "16 × 16"
+    ],
+    "explanation": "(64 + 2 − 4) / 2 + 1 = 32.",
+    "en": {
+      "question": "Input 64 × 64, filter 4 × 4, padding 1, stride 2. What is the output size?",
+      "answer": "32 × 32",
+      "wrong": [
+        "31 × 31",
+        "64 × 64",
+        "16 × 16"
+      ],
+      "explanation": "(64 + 2 − 4) / 2 + 1 = 32."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Конволуциски слој: 3 влезни канали, 16 филтри 3 × 3, со поместувања. Колку параметри има?",
+    "answer": "448",
+    "wrong": [
+      "432",
+      "144",
+      "160"
+    ],
+    "explanation": "(3 · 3 · 3 + 1) · 16 = 448.",
+    "en": {
+      "question": "A convolutional layer: 3 input channels, 16 filters of 3 × 3, with biases. How many parameters?",
+      "answer": "448",
+      "wrong": [
+        "432",
+        "144",
+        "160"
+      ],
+      "explanation": "(3 · 3 · 3 + 1) · 16 = 448."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Зошто конволуцискиот слој има многу помалку параметри од целосно поврзан?",
+    "answer": "Ист филтер се користи на сите места",
+    "wrong": [
+      "Обработува само црно-бели слики",
+      "Ги прескокнува сите темни пиксели",
+      "Тежините се чуваат како цели броеви"
+    ],
+    "explanation": "Ова се вика споделување на тежини.",
+    "en": {
+      "question": "Why does a convolutional layer have far fewer parameters than a fully connected one?",
+      "answer": "The same filter is used everywhere",
+      "wrong": [
+        "It processes only black-and-white images",
+        "It skips all the dark pixels",
+        "Weights are stored as integers"
+      ],
+      "explanation": "This is called weight sharing."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Колку излезни канали дава слој со 64 филтри?",
+    "answer": "64",
+    "wrong": [
+      "3",
+      "1",
+      "128"
+    ],
+    "explanation": "Секој филтер создава една мапа на карактеристики.",
+    "en": {
+      "question": "How many output channels does a layer with 64 filters give?",
+      "answer": "64",
+      "wrong": [
+        "3",
+        "1",
+        "128"
+      ],
+      "explanation": "Each filter creates one feature map."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Два последователни филтри 3 × 3 (чекор 1): колкаво поле на влезот „гледа“ еден излез?",
+    "answer": "5 × 5",
+    "wrong": [
+      "6 × 6",
+      "9 × 9",
+      "3 × 3"
+    ],
+    "explanation": "Секој нов слој 3 × 3 додава по 2.",
+    "en": {
+      "question": "Two consecutive 3 × 3 filters (stride 1): how large an input field does one output \"see\"?",
+      "answer": "5 × 5",
+      "wrong": [
+        "6 × 6",
+        "9 × 9",
+        "3 × 3"
+      ],
+      "explanation": "Each new 3 × 3 layer adds 2."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Што се менува со конволуција 1 × 1?",
+    "answer": "Бројот на канали",
+    "wrong": [
+      "Ширината на сликата",
+      "Висината на сликата",
+      "Редоследот на пикселите"
+    ],
+    "explanation": "Ги комбинира каналите во секоја точка, без соседни пиксели.",
+    "en": {
+      "question": "What does a 1 × 1 convolution change?",
+      "answer": "The number of channels",
+      "wrong": [
+        "The image's width",
+        "The image's height",
+        "The order of pixels"
+      ],
+      "explanation": "It combines channels at each point without neighbouring pixels."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Филтер [−1, 0, 1] врз ред со исти вредности 7, 7, 7 дава:",
+    "answer": "0",
+    "wrong": [
+      "7",
+      "14",
+      "−7"
+    ],
+    "explanation": "−7 + 0 + 7 = 0. Филтерот реагира само на промена, односно раб.",
+    "en": {
+      "question": "The filter [−1, 0, 1] on a row of equal values 7, 7, 7 gives:",
+      "answer": "0",
+      "wrong": [
+        "7",
+        "14",
+        "−7"
+      ],
+      "explanation": "−7 + 0 + 7 = 0. The filter reacts only to change, i.e. an edge."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Истиот филтер [−1, 0, 1] врз 2, 5, 9 дава:",
+    "answer": "7",
+    "wrong": [
+      "16",
+      "−7",
+      "11"
+    ],
+    "explanation": "−2 + 0 + 9 = 7.",
+    "en": {
+      "question": "The same filter [−1, 0, 1] on 2, 5, 9 gives:",
+      "answer": "7",
+      "wrong": [
+        "16",
+        "−7",
+        "11"
+      ],
+      "explanation": "−2 + 0 + 9 = 7."
+    }
+  },
+  {
+    "category": "Конволуции",
+    "question": "Колку параметри за учење има слој за max pooling?",
+    "answer": "0",
+    "wrong": [
+      "4",
+      "9",
+      "Колку што има канали"
+    ],
+    "explanation": "Само го избира максимумот, нема тежини.",
+    "en": {
+      "question": "How many learnable parameters does a max pooling layer have?",
+      "answer": "0",
+      "wrong": [
+        "4",
+        "9",
+        "As many as channels"
+      ],
+      "explanation": "It only picks the maximum and has no weights."
+    }
+  },
+  {
+    "category": "Архитектури за слики",
+    "question": "Која новина ја воведе ResNet во 2015?",
+    "answer": "Преостанати врски што прескокнуваат слоеви",
+    "wrong": [
+      "Мрежа без ниту една конволуција",
+      "Обука без означени слики",
+      "Филтри со големина 11 × 11"
+    ],
+    "explanation": "Со нив успешно се обучени и мрежи со 152 слоја.",
+    "en": {
+      "question": "What innovation did ResNet introduce in 2015?",
+      "answer": "Residual connections that skip layers",
+      "wrong": [
+        "A network without any convolution",
+        "Training without labelled images",
+        "Filters of size 11 × 11"
+      ],
+      "explanation": "They made it possible to train networks with 152 layers."
+    }
+  },
+  {
+    "category": "Архитектури за слики",
+    "question": "Која архитектура е позната по обликот на буквата U и се користи за медицинска сегментација?",
+    "answer": "U-Net",
+    "wrong": [
+      "VGG",
+      "AlexNet",
+      "LeNet"
+    ],
+    "explanation": "Врските меѓу двете страни ги враќаат ситните детали.",
+    "en": {
+      "question": "Which architecture, known for its U shape, is used in medical segmentation?",
+      "answer": "U-Net",
+      "wrong": [
+        "VGG",
+        "AlexNet",
+        "LeNet"
+      ],
+      "explanation": "Links between the two sides restore fine details."
+    }
+  },
+  {
+    "category": "Архитектури за слики",
+    "question": "Што значи кратенката YOLO кај откривањето објекти?",
+    "answer": "You Only Look Once",
+    "wrong": [
+      "Your Own Learning Output",
+      "You Only Learn Offline",
+      "Yellow Object Localisation"
+    ],
+    "explanation": "Мрежата ги предвидува сите рамки со еден премин.",
+    "en": {
+      "question": "What does YOLO stand for in object detection?",
+      "answer": "You Only Look Once",
+      "wrong": [
+        "Your Own Learning Output",
+        "You Only Learn Offline",
+        "Yellow Object Localisation"
+      ],
+      "explanation": "The network predicts all boxes in a single pass."
+    }
+  },
+  {
+    "category": "Архитектури за слики",
+    "question": "Рамките имаат пресек 20 и унија 50. Колкав е IoU?",
+    "answer": "0,4",
+    "wrong": [
+      "2,5",
+      "0,7",
+      "0,3"
+    ],
+    "explanation": "20 / 50 = 0,4.",
+    "en": {
+      "question": "Two boxes have intersection 20 and union 50. What is the IoU?",
+      "answer": "0.4",
+      "wrong": [
+        "2.5",
+        "0.7",
+        "0.3"
+      ],
+      "explanation": "20 / 50 = 0.4."
+    }
+  },
+  {
+    "category": "Архитектури за слики",
+    "question": "Зошто се користи потиснување на немаксимуми (NMS)?",
+    "answer": "За ист објект да не добие повеќе рамки",
+    "wrong": [
+      "За да се избришат малите објекти",
+      "За да се зголеми контрастот",
+      "За да се забрза обуката"
+    ],
+    "explanation": "Се задржува рамката со најголема сигурност.",
+    "en": {
+      "question": "Why is non-maximum suppression (NMS) used?",
+      "answer": "So that one object does not get several boxes",
+      "wrong": [
+        "To delete small objects",
+        "To increase contrast",
+        "To speed up training"
+      ],
+      "explanation": "The box with the highest confidence is kept."
+    }
+  },
+  {
+    "category": "Архитектури за слики",
+    "question": "Што дава семантичката сегментација?",
+    "answer": "Класа за секој пиксел",
+    "wrong": [
+      "Една ознака за целата слика",
+      "Рамка околу секој објект",
+      "Опис со реченица"
+    ],
+    "explanation": "За разлика од неа, сегментацијата на примероци ги раздвојува и објектите од иста класа.",
+    "en": {
+      "question": "What does semantic segmentation produce?",
+      "answer": "A class for every pixel",
+      "wrong": [
+        "One label for the whole image",
+        "A box around each object",
+        "A description in a sentence"
+      ],
+      "explanation": "Instance segmentation also separates objects of the same class."
+    }
+  },
+  {
+    "category": "Архитектури за слики",
+    "question": "Кој го создал LeNet за читање на рачно напишани цифри?",
+    "answer": "Јан Лекун",
+    "wrong": [
+      "Алан Тјуринг",
+      "Џон Макарти",
+      "Линус Торвалдс"
+    ],
+    "explanation": "Се користел за читање на чекови во 90-тите.",
+    "en": {
+      "question": "Who created LeNet for reading handwritten digits?",
+      "answer": "Yann LeCun",
+      "wrong": [
+        "Alan Turing",
+        "John McCarthy",
+        "Linus Torvalds"
+      ],
+      "explanation": "It was used to read bank cheques in the 1990s."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи",
+    "question": "Што чува скриената состојба кај RNN?",
+    "answer": "Резиме на досега прочитаното",
+    "wrong": [
+      "Лозинки на корисниците",
+      "Сите тежини од обуката",
+      "Списокот на класи"
+    ],
+    "explanation": "Се ажурира на секој чекор.",
+    "en": {
+      "question": "What does an RNN's hidden state hold?",
+      "answer": "A summary of what has been read so far",
+      "wrong": [
+        "Users' passwords",
+        "All the training weights",
+        "The list of classes"
+      ],
+      "explanation": "It is updated at every step."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи",
+    "question": "Зошто е создадена LSTM?",
+    "answer": "За подолго паметење без исчезнување на градиентот",
+    "wrong": [
+      "За побрза обработка на слики од камера",
+      "За да не бидат потребни активациски функции",
+      "За работа само со кратки зборови"
+    ],
+    "explanation": "Портите одлучуваат што да се запамети, а што да се заборави.",
+    "en": {
+      "question": "Why was the LSTM created?",
+      "answer": "For longer memory without vanishing gradients",
+      "wrong": [
+        "For faster processing of camera images",
+        "So that no activation functions are needed",
+        "To work only with short words"
+      ],
+      "explanation": "Gates decide what to remember and what to forget."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи",
+    "question": "Која порта НЕ постои во LSTM?",
+    "answer": "Порта за превод",
+    "wrong": [
+      "Порта за заборавање",
+      "Влезна порта",
+      "Излезна порта"
+    ],
+    "explanation": "LSTM има три порти: за заборавање, влезна и излезна.",
+    "en": {
+      "question": "Which gate does NOT exist in an LSTM?",
+      "answer": "The translation gate",
+      "wrong": [
+        "The forget gate",
+        "The input gate",
+        "The output gate"
+      ],
+      "explanation": "An LSTM has three gates: forget, input and output."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи",
+    "question": "Во што GRU е поедноставна од LSTM?",
+    "answer": "Има помалку порти и нема одделна клетка",
+    "wrong": [
+      "Нема скриена состојба ни тежини",
+      "Чита само еден збор од реченицата",
+      "Не може да се обучува со градиент"
+    ],
+    "explanation": "Често дава слични резултати со помалку параметри.",
+    "en": {
+      "question": "How is a GRU simpler than an LSTM?",
+      "answer": "It has fewer gates and no separate cell state",
+      "wrong": [
+        "It has no hidden state or weights",
+        "It reads only one word of a sentence",
+        "It cannot be trained with gradients"
+      ],
+      "explanation": "It often gives similar results with fewer parameters."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи",
+    "question": "Што чита двонасочна RNN?",
+    "answer": "Редоследот и нанапред и наназад",
+    "wrong": [
+      "Две реченици истовремено",
+      "Секој втор збор",
+      "Само последниот збор"
+    ],
+    "explanation": "Корисна е кога целиот текст е познат, но не и за предвидување следен збор.",
+    "en": {
+      "question": "What does a bidirectional RNN read?",
+      "answer": "The sequence both forwards and backwards",
+      "wrong": [
+        "Two sentences at once",
+        "Every second word",
+        "Only the last word"
+      ],
+      "explanation": "It helps when the whole text is known, but not for predicting the next word."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи",
+    "question": "Како се вика повратното ширење низ чекорите на RNN?",
+    "answer": "Ширење низ времето (BPTT)",
+    "wrong": [
+      "Ширење низ просторот",
+      "Ширење без грешка",
+      "Случајно ширење"
+    ],
+    "explanation": "Мрежата се „одмотува“ како длабока мрежа со исти тежини.",
+    "en": {
+      "question": "What is backpropagation through an RNN's steps called?",
+      "answer": "Backpropagation through time (BPTT)",
+      "wrong": [
+        "Backpropagation through space",
+        "Error-free propagation",
+        "Random propagation"
+      ],
+      "explanation": "The network is unrolled like a deep network with shared weights."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Како се вика трудот од 2017 што ги воведе трансформерите?",
+    "answer": "Attention Is All You Need",
+    "wrong": [
+      "Deep Residual Learning",
+      "ImageNet Classification",
+      "Playing Atari Games"
+    ],
+    "explanation": "Го објавија истражувачи од Google.",
+    "en": {
+      "question": "What is the 2017 paper that introduced transformers called?",
+      "answer": "Attention Is All You Need",
+      "wrong": [
+        "Deep Residual Learning",
+        "ImageNet Classification",
+        "Playing Atari Games"
+      ],
+      "explanation": "It was published by researchers from Google."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Што пресметува механизмот на внимание?",
+    "answer": "Колку секој токен е важен за другите",
+    "wrong": [
+      "Колку букви има во текстот",
+      "Колку долго корисникот гледа во екранот",
+      "Колку пати се повторува збор"
+    ],
+    "explanation": "Излезот е тежински просек од вредностите.",
+    "en": {
+      "question": "What does the attention mechanism compute?",
+      "answer": "How relevant each token is to the others",
+      "wrong": [
+        "How many letters the text has",
+        "How long the user looks at the screen",
+        "How often a word repeats"
+      ],
+      "explanation": "The output is a weighted average of the values."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Кои три вектори ги користи вниманието?",
+    "answer": "Прашање, клуч и вредност",
+    "wrong": [
+      "Влез, излез и грешка",
+      "Почеток, средина и крај",
+      "Збор, реченица и пасус"
+    ],
+    "explanation": "На англиски: query, key и value.",
+    "en": {
+      "question": "Which three vectors does attention use?",
+      "answer": "Query, key and value",
+      "wrong": [
+        "Input, output and error",
+        "Start, middle and end",
+        "Word, sentence and paragraph"
+      ],
+      "explanation": "The dot product of query and key gives the weight."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Зошто на трансформерот му треба позициско кодирање?",
+    "answer": "Самото внимание не го знае редоследот",
+    "wrong": [
+      "Инаку зборовите се предолги",
+      "За да се скрати текстот",
+      "За да се преведат бројките"
+    ],
+    "explanation": "Без него „куче каса човек“ и „човек каса куче“ би изгледале исто.",
+    "en": {
+      "question": "Why does a transformer need positional encoding?",
+      "answer": "Attention alone does not know the order",
+      "wrong": [
+        "Otherwise the words are too long",
+        "To shorten the text",
+        "To translate the numbers"
+      ],
+      "explanation": "Without it \"dog bites man\" and \"man bites dog\" would look the same."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Зошто трансформерите се обучуваат побрзо од RNN на GPU?",
+    "answer": "Сите позиции се обработуваат паралелно",
+    "wrong": [
+      "Имаат само еден параметар",
+      "Текстот го читаат само еднаш во животот",
+      "Не користат матрици"
+    ],
+    "explanation": "RNN мора да чека на претходниот чекор.",
+    "en": {
+      "question": "Why do transformers train faster than RNNs on a GPU?",
+      "answer": "All positions are processed in parallel",
+      "wrong": [
+        "They have only one parameter",
+        "They read the text only once ever",
+        "They use no matrices"
+      ],
+      "explanation": "An RNN must wait for the previous step."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Што прави маската во декодерот?",
+    "answer": "Ги крие идните токени",
+    "wrong": [
+      "Ги крие личните податоци",
+      "Ги брише запирките",
+      "Ги означува грешките"
+    ],
+    "explanation": "Инаку моделот би го „видел“ одговорот при обука.",
+    "en": {
+      "question": "What does the mask in the decoder do?",
+      "answer": "It hides future tokens",
+      "wrong": [
+        "It hides personal data",
+        "It deletes commas",
+        "It marks errors"
+      ],
+      "explanation": "Otherwise the model would \"see\" the answer in training."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Текст од 1000 токени. Колку парови разгледува целосното внимание?",
+    "answer": "1 000 000",
+    "wrong": [
+      "1000",
+      "2000",
+      "10 000"
+    ],
+    "explanation": "1000 · 1000; трошокот расте квадратно.",
+    "en": {
+      "question": "A text of 1000 tokens. How many pairs does full attention consider?",
+      "answer": "1,000,000",
+      "wrong": [
+        "1000",
+        "2000",
+        "10,000"
+      ],
+      "explanation": "1000 · 1000; the cost grows quadratically."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Како ViT (Vision Transformer) ја обработува сликата?",
+    "answer": "Ја дели на парчиња како „зборови“",
+    "wrong": [
+      "Ја чита пиксел по пиксел со LSTM",
+      "Ја претвора прво во опис со текст",
+      "Ја собира во еден просечен пиксел"
+    ],
+    "explanation": "Типична големина на парче е 16 × 16 пиксели.",
+    "en": {
+      "question": "How does a ViT (Vision Transformer) process an image?",
+      "answer": "It splits it into patches like \"words\"",
+      "wrong": [
+        "It reads pixel by pixel with an LSTM",
+        "It first turns it into a text description",
+        "It reduces it to one average pixel"
+      ],
+      "explanation": "A typical patch size is 16 × 16 pixels."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Слика 224 × 224 со парчиња 16 × 16. Колку парчиња има?",
+    "answer": "196",
+    "wrong": [
+      "14",
+      "256",
+      "224"
+    ],
+    "explanation": "(224 / 16)² = 14² = 196.",
+    "en": {
+      "question": "A 224 × 224 image with 16 × 16 patches. How many patches are there?",
+      "answer": "196",
+      "wrong": [
+        "14",
+        "256",
+        "224"
+      ],
+      "explanation": "(224 / 16)² = 14² = 196."
+    }
+  },
+  {
+    "category": "Трансформери",
+    "question": "Која е главната разлика меѓу BERT и GPT?",
+    "answer": "BERT гледа од двете страни, GPT само наназад",
+    "wrong": [
+      "BERT е за слики, GPT за звук",
+      "BERT нема внимание, GPT има",
+      "BERT создава видео, GPT само текст"
+    ],
+    "explanation": "BERT е за разбирање, а GPT за создавање текст.",
+    "en": {
+      "question": "What is the main difference between BERT and GPT?",
+      "answer": "BERT looks both ways, GPT only backwards",
+      "wrong": [
+        "BERT is for images, GPT for sound",
+        "BERT has no attention, GPT does",
+        "BERT makes video, GPT only text"
+      ],
+      "explanation": "BERT is for understanding, GPT for generating text."
+    }
+  },
+  {
+    "category": "Обука во практика",
+    "question": "Имаш 300 слики од два вида цвеќиња. Што е најдобар прв чекор?",
+    "answer": "Обучена мрежа со нов последен слој",
+    "wrong": [
+      "Нова мрежа со 150 слоја од нула",
+      "Собирање милион текстови",
+      "Рачно пишување на филтри"
+    ],
+    "explanation": "Општите карактеристики веќе се научени од милиони слики.",
+    "en": {
+      "question": "You have 300 pictures of two flower species. What is the best first step?",
+      "answer": "A pretrained network with a new last layer",
+      "wrong": [
+        "A new 150-layer network from scratch",
+        "Collecting a million texts",
+        "Writing filters by hand"
+      ],
+      "explanation": "General features have already been learned from millions of images."
+    }
+  },
+  {
+    "category": "Обука во практика",
+    "question": "При дообучување зошто стапката на учење обично е мала?",
+    "answer": "За да не се уништи веќе наученото",
+    "wrong": [
+      "За да се избрише старото знаење",
+      "За да трае обуката еден час",
+      "За да нема потреба од ознаки"
+    ],
+    "explanation": "Големи чекори брзо би ги смениле корисните тежини.",
+    "en": {
+      "question": "Why is the learning rate usually small in fine-tuning?",
+      "answer": "So as not to destroy what was learned",
+      "wrong": [
+        "To erase the old knowledge",
+        "So that training lasts one hour",
+        "So that no labels are needed"
+      ],
+      "explanation": "Large steps would quickly change useful weights."
+    }
+  },
+  {
+    "category": "Обука во практика",
+    "question": "Која трансформација е соодветна за рендгенски снимки на бели дробови?",
+    "answer": "Мала ротација и промена на осветленост",
+    "wrong": [
+      "Превртување наопаку на секоја снимка",
+      "Замена на лево и десно секогаш",
+      "Случајно мешање на делови од снимката"
+    ],
+    "explanation": "Промените треба да личат на стварни разлики меѓу снимки.",
+    "en": {
+      "question": "Which transformation suits chest X-rays?",
+      "answer": "A small rotation and brightness change",
+      "wrong": [
+        "Turning every scan upside down",
+        "Always swapping left and right",
+        "Randomly shuffling parts of the scan"
+      ],
+      "explanation": "Changes should resemble real differences between scans."
+    }
+  },
+  {
+    "category": "Обука во практика",
+    "question": "Загубата на обука паѓа, а на валидација расте. Која мерка е соодветна?",
+    "answer": "Збогатување на податоци и рано запирање",
+    "wrong": [
+      "Поголем модел и повеќе епохи",
+      "Исклучување на валидацијата",
+      "Поголема стапка на учење"
+    ],
+    "explanation": "Ова е знак за пренаучување.",
+    "en": {
+      "question": "Training loss falls while validation loss rises. Which measure fits?",
+      "answer": "Data augmentation and early stopping",
+      "wrong": [
+        "A larger model and more epochs",
+        "Switching off validation",
+        "A larger learning rate"
+      ],
+      "explanation": "This is a sign of overfitting."
+    }
+  },
+  {
+    "category": "Обука во практика",
+    "question": "Сопствен модел за 5 класи дава точност 20%. Како да се разбере?",
+    "answer": "Исто како случајно погодување",
+    "wrong": [
+      "Одличен резултат за 5 класи",
+      "Моделот е пренаучен",
+      "Резултатот е невозможен"
+    ],
+    "explanation": "При 5 еднакви класи случајниот погодок е 1/5.",
+    "en": {
+      "question": "Your model for 5 classes has 20% accuracy. How should it be read?",
+      "answer": "The same as random guessing",
+      "wrong": [
+        "An excellent result for 5 classes",
+        "The model is overfitted",
+        "The result is impossible"
+      ],
+      "explanation": "With 5 equal classes a random guess is right 1/5 of the time."
+    }
+  },
+  {
+    "category": "Обука во практика",
+    "question": "„CUDA out of memory“ при обука. Што е најбрзо решение?",
+    "answer": "Помала група (batch)",
+    "wrong": [
+      "Поголема слика",
+      "Повеќе епохи",
+      "Подолго име на модел"
+    ],
+    "explanation": "Меморијата расте со бројот на примери во групата.",
+    "en": {
+      "question": "\"CUDA out of memory\" during training. What is the quickest fix?",
+      "answer": "A smaller batch",
+      "wrong": [
+        "A larger image",
+        "More epochs",
+        "A longer model name"
+      ],
+      "explanation": "Memory grows with the number of examples in the batch."
+    }
+  },
+  {
+    "category": "Код",
+    "question": "Што пишува кодот?\n```\nx = torch.zeros(4, 3, 32, 32)\nconv = nn.Conv2d(3, 8, kernel_size=3, padding=1)\nprint(conv(x).shape)\n```",
+    "answer": "`[4, 8, 32, 32]`",
+    "wrong": [
+      "`[4, 8, 30, 30]`",
+      "`[8, 3, 32, 32]`",
+      "`[4, 3, 32, 32]`"
+    ],
+    "explanation": "Дополнувањето 1 ја задржува големината, а каналите стануваат 8.",
+    "en": {
+      "question": "What does the code print?\n```\nx = torch.zeros(4, 3, 32, 32)\nconv = nn.Conv2d(3, 8, kernel_size=3, padding=1)\nprint(conv(x).shape)\n```",
+      "answer": "`[4, 8, 32, 32]`",
+      "wrong": [
+        "`[4, 8, 30, 30]`",
+        "`[8, 3, 32, 32]`",
+        "`[4, 3, 32, 32]`"
+      ],
+      "explanation": "Padding 1 keeps the size and the channels become 8."
+    }
+  },
+  {
+    "category": "Код",
+    "question": "Што значи првиот број во обликот `[4, 3, 32, 32]` во PyTorch?",
+    "answer": "Број на слики во групата",
+    "wrong": [
+      "Број на канали",
+      "Висина на сликата",
+      "Број на класи"
+    ],
+    "explanation": "Редоследот е група, канали, висина, ширина.",
+    "en": {
+      "question": "What does the first number in the shape `[4, 3, 32, 32]` mean in PyTorch?",
+      "answer": "The number of images in the batch",
+      "wrong": [
+        "The number of channels",
+        "The image height",
+        "The number of classes"
+      ],
+      "explanation": "The order is batch, channels, height, width."
+    }
+  },
+  {
+    "category": "Код",
+    "question": "По конволуциите излезот е `[4, 16, 8, 8]`. Колку влезови треба да има `nn.Linear` по израмнување?",
+    "answer": "1024",
+    "wrong": [
+      "128",
+      "4096",
+      "64"
+    ],
+    "explanation": "16 · 8 · 8 = 1024; групата не се израмнува.",
+    "en": {
+      "question": "After the convolutions the output is `[4, 16, 8, 8]`. How many inputs does `nn.Linear` need after flattening?",
+      "answer": "1024",
+      "wrong": [
+        "128",
+        "4096",
+        "64"
+      ],
+      "explanation": "16 · 8 · 8 = 1024; the batch is not flattened."
+    }
+  },
+  {
+    "category": "Код",
+    "question": "Што прави `for p in model.parameters(): p.requires_grad = False`?",
+    "answer": "Ги замрзнува сите тежини",
+    "wrong": [
+      "Ги брише сите тежини",
+      "Ги поставува тежините на нула",
+      "Го запира компјутерот"
+    ],
+    "explanation": "Потоа обично се додава нов слој што ќе се учи.",
+    "en": {
+      "question": "What does `for p in model.parameters(): p.requires_grad = False` do?",
+      "answer": "It freezes all weights",
+      "wrong": [
+        "It deletes all weights",
+        "It sets the weights to zero",
+        "It stops the computer"
+      ],
+      "explanation": "A new layer to be trained is then usually added."
+    }
+  },
+  {
+    "category": "Генерирање слики и звук",
+    "question": "Кои две мрежи се натпреваруваат кај GAN?",
+    "answer": "Генератор и дискриминатор",
+    "wrong": [
+      "Кодер и декодер",
+      "Учител и ученик",
+      "Влезна и излезна"
+    ],
+    "explanation": "Генераторот создава лажни примери, а дискриминаторот ги открива.",
+    "en": {
+      "question": "Which two networks compete in a GAN?",
+      "answer": "Generator and discriminator",
+      "wrong": [
+        "Encoder and decoder",
+        "Teacher and student",
+        "Input and output"
+      ],
+      "explanation": "The generator makes fakes and the discriminator tries to spot them."
+    }
+  },
+  {
+    "category": "Генерирање слики и звук",
+    "question": "GAN создава само едно исто лице, без разлика на шумот. Како се вика проблемот?",
+    "answer": "Колапс на модовите",
+    "wrong": [
+      "Исчезнување на податоците",
+      "Пренаучување на пикселите",
+      "Двоен спуст"
+    ],
+    "explanation": "Генераторот нашол еден пример што секогаш поминува.",
+    "en": {
+      "question": "A GAN produces the same face whatever the noise. What is the problem called?",
+      "answer": "Mode collapse",
+      "wrong": [
+        "Data vanishing",
+        "Pixel overfitting",
+        "Double descent"
+      ],
+      "explanation": "The generator found one example that always passes."
+    }
+  },
+  {
+    "category": "Генерирање слики и звук",
+    "question": "Како дифузен модел создава слика?",
+    "answer": "Постепено отстранува шум",
+    "wrong": [
+      "Спојува делови од две фотографии",
+      "Ја бара најсличната слика на интернет",
+      "Црта линија по линија од горе"
+    ],
+    "explanation": "При обука учи да го предвиди додадениот шум.",
+    "en": {
+      "question": "How does a diffusion model create an image?",
+      "answer": "It gradually removes noise",
+      "wrong": [
+        "It joins parts of two photographs",
+        "It finds the most similar picture online",
+        "It draws line by line from the top"
+      ],
+      "explanation": "In training it learns to predict the added noise."
+    }
+  },
+  {
+    "category": "Генерирање слики и звук",
+    "question": "Во што звукот често се претвора за да се обработи со конволуциска мрежа?",
+    "answer": "Во спектрограм",
+    "wrong": [
+      "Во нотен запис",
+      "Во превод",
+      "Во фотографија од певачот"
+    ],
+    "explanation": "Спектрограмот покажува кои фреквенции звучат во секој момент.",
+    "en": {
+      "question": "What is sound often turned into for processing with a convolutional network?",
+      "answer": "A spectrogram",
+      "wrong": [
+        "Sheet music",
+        "A translation",
+        "A photo of the singer"
+      ],
+      "explanation": "A spectrogram shows which frequencies sound at each moment."
+    }
+  },
+  {
+    "category": "Оценување модели",
+    "question": "Што значи „top-5 точност“ кај ImageNet?",
+    "answer": "Точната класа е меѓу 5 најверојатни",
+    "wrong": [
+      "Моделот е меѓу 5 најдобри",
+      "Пет слики се точно препознаени",
+      "Точноста е најмалку 5%"
+    ],
+    "explanation": "Полесна мерка е од top-1.",
+    "en": {
+      "question": "What does \"top-5 accuracy\" mean on ImageNet?",
+      "answer": "The correct class is among the 5 most likely",
+      "wrong": [
+        "The model is among the 5 best",
+        "Five images are correctly recognised",
+        "Accuracy is at least 5%"
+      ],
+      "explanation": "It is an easier measure than top-1."
+    }
+  },
+  {
+    "category": "Оценување модели",
+    "question": "Модел A: 95% точност и 200 ms; модел B: 93% и 10 ms. Кој е подобар за возило што само вози?",
+    "answer": "Веројатно B, бидејќи брзината е пресудна",
+    "wrong": [
+      "Секогаш A, бидејќи точноста е поголема",
+      "Ниту еден, потребна е точност 100%",
+      "A, бидејќи побавните модели се посигурни"
+    ],
+    "explanation": "За 200 ms возило со 100 km/h минува над 5 метри.",
+    "en": {
+      "question": "Model A: 95% accuracy at 200 ms; model B: 93% at 10 ms. Which suits a self-driving car better?",
+      "answer": "Probably B, because speed is crucial",
+      "wrong": [
+        "Always A, because accuracy is higher",
+        "Neither, 100% accuracy is required",
+        "A, because slower models are safer"
+      ],
+      "explanation": "In 200 ms a car at 100 km/h travels over 5 metres."
+    }
+  }
+]

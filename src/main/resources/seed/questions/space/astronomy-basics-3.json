@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Мерење во вселената",
+    "question": "Паралаксата на ѕвезда е 0,1 аголна секунда. Колку е далеку?",
+    "answer": "10 парсеци",
+    "wrong": [
+      "0,1 парсек",
+      "1 парсек",
+      "100 парсеци"
+    ],
+    "explanation": "d = 1/p.",
+    "en": {
+      "question": "A star's parallax is 0.1 arcseconds. How far is it?",
+      "answer": "10 parsecs",
+      "wrong": [
+        "0.1 parsecs",
+        "1 parsec",
+        "100 parsecs"
+      ],
+      "explanation": "d = 1/p."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Разлика од 5 величини значи однос на сјајност:",
+    "answer": "100",
+    "wrong": [
+      "5",
+      "10",
+      "32"
+    ],
+    "explanation": "Една величина е околу 2,512 пати.",
+    "en": {
+      "question": "A difference of 5 magnitudes means a brightness ratio of:",
+      "answer": "100",
+      "wrong": [
+        "5",
+        "10",
+        "32"
+      ],
+      "explanation": "One magnitude is about 2.512 times."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Апсолутната величина е сјајноста на ѕвезда на растојание од:",
+    "answer": "10 парсеци",
+    "wrong": [
+      "1 светлосна година",
+      "1 AU",
+      "100 парсеци"
+    ],
+    "explanation": "Така ѕвездите фер се споредуваат.",
+    "en": {
+      "question": "Absolute magnitude is a star's brightness at a distance of:",
+      "answer": "10 parsecs",
+      "wrong": [
+        "1 light-year",
+        "1 AU",
+        "100 parsecs"
+      ],
+      "explanation": "This compares stars fairly."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Ѕвезда има привидна величина 7 и апсолутна 2. Колку е далеку?",
+    "answer": "100 парсеци",
+    "wrong": [
+      "10 парсеци",
+      "50 парсеци",
+      "1 000 парсеци"
+    ],
+    "explanation": "m − M = 5 значи 10 пати подалеку од 10 pc.",
+    "en": {
+      "question": "A star has apparent magnitude 7 and absolute 2. How far is it?",
+      "answer": "100 parsecs",
+      "wrong": [
+        "10 parsecs",
+        "50 parsecs",
+        "1,000 parsecs"
+      ],
+      "explanation": "m − M = 5 means 10 times 10 pc."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Ако растојанието до ѕвезда се зголеми 3 пати, нејзината сјајност паѓа:",
+    "answer": "9 пати",
+    "wrong": [
+      "3 пати",
+      "6 пати",
+      "27 пати"
+    ],
+    "explanation": "Закон на обратен квадрат.",
+    "en": {
+      "question": "If a star's distance grows 3 times, its brightness falls:",
+      "answer": "9 times",
+      "wrong": [
+        "3 times",
+        "6 times",
+        "27 times"
+      ],
+      "explanation": "The inverse square law."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Кои ѕвезди се „стандардни свеќи“ чиј период ја открива сјајноста?",
+    "answer": "Цефеиди",
+    "wrong": [
+      "Пулсари",
+      "Бели џуџиња",
+      "Црвени џуџиња"
+    ],
+    "explanation": "Откритие на Хенриета Ливит.",
+    "en": {
+      "question": "Which stars are \"standard candles\" whose period reveals luminosity?",
+      "answer": "Cepheids",
+      "wrong": [
+        "Pulsars",
+        "White dwarfs",
+        "Red dwarfs"
+      ],
+      "explanation": "Henrietta Leavitt's discovery."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "За најголемите растојания како стандардна свеќа служат:",
+    "answer": "супернови од тип Ia",
+    "wrong": [
+      "планети",
+      "астероиди",
+      "комети"
+    ],
+    "explanation": "Имаат слична максимална сјајност.",
+    "en": {
+      "question": "For the greatest distances the standard candles are:",
+      "answer": "type Ia supernovae",
+      "wrong": [
+        "planets",
+        "asteroids",
+        "comets"
+      ],
+      "explanation": "They peak at similar luminosity."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Мисијата „Гаја“ на ESA мери:",
+    "answer": "положби и паралакси на над милијарда ѕвезди",
+    "wrong": [
+      "температура на океани",
+      "звук на црни дупки",
+      "вода на Марс"
+    ],
+    "explanation": "Најточна мапа на Млечниот Пат.",
+    "en": {
+      "question": "ESA's Gaia mission measured:",
+      "answer": "positions and parallaxes of over a billion stars",
+      "wrong": [
+        "ocean temperatures",
+        "sounds of black holes",
+        "water on Mars"
+      ],
+      "explanation": "The most precise map of the Milky Way."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Планета е на 4 AU од Сонцето. Колкав е нејзиниот период според Кеплер?",
+    "answer": "8 години",
+    "wrong": [
+      "4 години",
+      "16 години",
+      "64 години"
+    ],
+    "explanation": "T² = a³ = 64.",
+    "en": {
+      "question": "A planet is 4 AU from the Sun. What is its period by Kepler's law?",
+      "answer": "8 years",
+      "wrong": [
+        "4 years",
+        "16 years",
+        "64 years"
+      ],
+      "explanation": "T² = a³ = 64."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Период од 27 години одговара на голема полуоска од:",
+    "answer": "9 AU",
+    "wrong": [
+      "27 AU",
+      "3 AU",
+      "81 AU"
+    ],
+    "explanation": "a³ = 729.",
+    "en": {
+      "question": "A period of 27 years corresponds to a semi-major axis of:",
+      "answer": "9 AU",
+      "wrong": [
+        "27 AU",
+        "3 AU",
+        "81 AU"
+      ],
+      "explanation": "a³ = 729."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Според вториот Кеплеров закон планетата е најбрза во:",
+    "answer": "перихел",
+    "wrong": [
+      "афел",
+      "рамноденица",
+      "секогаш исто"
+    ],
+    "explanation": "За исто време опишува еднаква плоштина.",
+    "en": {
+      "question": "By Kepler's second law a planet is fastest at:",
+      "answer": "perihelion",
+      "wrong": [
+        "aphelion",
+        "equinox",
+        "the same everywhere"
+      ],
+      "explanation": "It sweeps equal areas in equal times."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Ексцентрицитет 0 значи дека орбитата е:",
+    "answer": "кружница",
+    "wrong": [
+      "издолжена елипса",
+      "парабола",
+      "права"
+    ],
+    "explanation": "Земјината е околу 0,017.",
+    "en": {
+      "question": "An eccentricity of 0 means the orbit is:",
+      "answer": "a circle",
+      "wrong": [
+        "a stretched ellipse",
+        "a parabola",
+        "a line"
+      ],
+      "explanation": "Earth's is about 0.017."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Комета има перихел 1 AU и афел 35 AU. Колкава е големата полуоска?",
+    "answer": "18 AU",
+    "wrong": [
+      "36 AU",
+      "17 AU",
+      "34 AU"
+    ],
+    "explanation": "(1 + 35) : 2.",
+    "en": {
+      "question": "A comet has perihelion 1 AU and aphelion 35 AU. What is its semi-major axis?",
+      "answer": "18 AU",
+      "wrong": [
+        "36 AU",
+        "17 AU",
+        "34 AU"
+      ],
+      "explanation": "(1 + 35) ÷ 2."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Што се Лагранжови точки?",
+    "answer": "Места каде гравитациите и движењето се урамнотежени",
+    "wrong": [
+      "Кратери на Месечината",
+      "Полови на Сонцето",
+      "Ѕвезди без планети"
+    ],
+    "explanation": "„Џејмс Веб“ е кај L2.",
+    "en": {
+      "question": "What are Lagrange points?",
+      "answer": "Places where gravity and motion balance",
+      "wrong": [
+        "Craters on the Moon",
+        "The Sun's poles",
+        "Stars without planets"
+      ],
+      "explanation": "James Webb sits at L2."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Колкаво е растојанието од Земјата до точката L2?",
+    "answer": "Околу 1,5 милиони km",
+    "wrong": [
+      "Околу 400 km",
+      "Околу 150 милиони km",
+      "Околу 36 000 km"
+    ],
+    "explanation": "На спротивната страна од Сонцето.",
+    "en": {
+      "question": "How far from Earth is the L2 point?",
+      "answer": "About 1.5 million km",
+      "wrong": [
+        "About 400 km",
+        "About 150 million km",
+        "About 36,000 km"
+      ],
+      "explanation": "On the side away from the Sun."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Прецесијата на Земјината оска трае околу:",
+    "answer": "26 000 години",
+    "wrong": [
+      "365 дена",
+      "100 000 години",
+      "1 000 години"
+    ],
+    "explanation": "Затоа во иднина друга ѕвезда ќе биде „северна“.",
+    "en": {
+      "question": "The precession of Earth's axis takes about:",
+      "answer": "26,000 years",
+      "wrong": [
+        "365 days",
+        "100,000 years",
+        "1,000 years"
+      ],
+      "explanation": "So another star will one day be the \"north star\"."
+    }
+  },
+  {
+    "category": "Закони на движење",
+    "question": "Која ѕвезда ќе биде близу до северниот небесен пол околу 14 000 година?",
+    "answer": "Вега",
+    "wrong": [
+      "Сириус",
+      "Антарес",
+      "Ригел"
+    ],
+    "explanation": "Поради прецесијата.",
+    "en": {
+      "question": "Which star will be near the north celestial pole around the year 14,000?",
+      "answer": "Vega",
+      "wrong": [
+        "Sirius",
+        "Antares",
+        "Rigel"
+      ],
+      "explanation": "Because of precession."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Линија од 500 nm се мери на 505 nm. Колкав е црвениот поместок z?",
+    "answer": "0,01",
+    "wrong": [
+      "0,05",
+      "0,1",
+      "5"
+    ],
+    "explanation": "5 : 500.",
+    "en": {
+      "question": "A 500 nm line is measured at 505 nm. What is the redshift z?",
+      "answer": "0.01",
+      "wrong": [
+        "0.05",
+        "0.1",
+        "5"
+      ],
+      "explanation": "5 ÷ 500."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "z = 0,01 значи дека објектот приближно се оддалечува со:",
+    "answer": "3 000 km/s",
+    "wrong": [
+      "300 km/s",
+      "30 000 km/s",
+      "10 km/s"
+    ],
+    "explanation": "v ≈ z · c.",
+    "en": {
+      "question": "z = 0.01 means the object recedes at about:",
+      "answer": "3,000 km/s",
+      "wrong": [
+        "300 km/s",
+        "30,000 km/s",
+        "10 km/s"
+      ],
+      "explanation": "v ≈ z · c."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Поместување на линиите кон сино значи дека ѕвездата:",
+    "answer": "ни се приближува",
+    "wrong": [
+      "се оддалечува",
+      "се лади",
+      "се гаси"
+    ],
+    "explanation": "Андромеда ни се приближува.",
+    "en": {
+      "question": "A shift of lines towards blue means the star:",
+      "answer": "is approaching us",
+      "wrong": [
+        "is receding",
+        "is cooling",
+        "is dying"
+      ],
+      "explanation": "Andromeda is approaching us."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Кој е редоследот на спектралните класи од најжешка кон најладна?",
+    "answer": "O B A F G K M",
+    "wrong": [
+      "A B C D E F G",
+      "M K G F A B O",
+      "O A B G F M K"
+    ],
+    "explanation": "Сонцето е G2.",
+    "en": {
+      "question": "What is the order of spectral classes from hottest to coolest?",
+      "answer": "O B A F G K M",
+      "wrong": [
+        "A B C D E F G",
+        "M K G F A B O",
+        "O A B G F M K"
+      ],
+      "explanation": "The Sun is G2."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Која астрономка докажала дека ѕвездите се главно од водород?",
+    "answer": "Сесилија Пејн-Гапошкин",
+    "wrong": [
+      "Каролина Хершел",
+      "Вера Рубин",
+      "Џослин Бел"
+    ],
+    "explanation": "Во докторската дисертација од 1925 година.",
+    "en": {
+      "question": "Which astronomer showed that stars are mostly hydrogen?",
+      "answer": "Cecilia Payne-Gaposchkin",
+      "wrong": [
+        "Caroline Herschel",
+        "Vera Rubin",
+        "Jocelyn Bell"
+      ],
+      "explanation": "In her 1925 thesis."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Темните линии во спектарот на Сонцето се викаат:",
+    "answer": "Фраунхоферови",
+    "wrong": [
+      "Лагранжови",
+      "Кеплерови",
+      "Хаблови"
+    ],
+    "explanation": "Настануваат со впивање во атмосферата на Сонцето.",
+    "en": {
+      "question": "The dark lines in the Sun's spectrum are called:",
+      "answer": "Fraunhofer lines",
+      "wrong": [
+        "Lagrange lines",
+        "Kepler lines",
+        "Hubble lines"
+      ],
+      "explanation": "They arise from absorption in the Sun's atmosphere."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Ѕвезда зрачи најсилно на 290 nm. Колкава е нејзината температура? (Виен: λT = 2,9 · 10⁶ nm·K)",
+    "answer": "10 000 K",
+    "wrong": [
+      "5 800 K",
+      "2 900 K",
+      "29 000 K"
+    ],
+    "explanation": "2 900 000 : 290.",
+    "en": {
+      "question": "A star peaks at 290 nm. What is its temperature? (Wien: λT = 2.9 · 10⁶ nm·K)",
+      "answer": "10,000 K",
+      "wrong": [
+        "5,800 K",
+        "2,900 K",
+        "29,000 K"
+      ],
+      "explanation": "2,900,000 ÷ 290."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Две ѕвезди со ист радиус, едната двојно потопла. Колку пати повеќе зрачи?",
+    "answer": "16",
+    "wrong": [
+      "2",
+      "4",
+      "8"
+    ],
+    "explanation": "T⁴.",
+    "en": {
+      "question": "Two stars have the same radius, one twice as hot. How many times more does it radiate?",
+      "answer": "16",
+      "wrong": [
+        "2",
+        "4",
+        "8"
+      ],
+      "explanation": "T⁴."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Радиолинијата на 21 cm потекнува од:",
+    "answer": "неутрален водород",
+    "wrong": [
+      "вода",
+      "хелиум",
+      "железо"
+    ],
+    "explanation": "Со неа се мапира Млечниот Пат.",
+    "en": {
+      "question": "The 21 cm radio line comes from:",
+      "answer": "neutral hydrogen",
+      "wrong": [
+        "water",
+        "helium",
+        "iron"
+      ],
+      "explanation": "It maps the Milky Way."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Од што зависи теориската разделна моќ на телескоп?",
+    "answer": "Од бранова должина и пречник",
+    "wrong": [
+      "Само од зголемувањето",
+      "Од тежината",
+      "Од бојата на цевката"
+    ],
+    "explanation": "θ ≈ 1,22 λ/D.",
+    "en": {
+      "question": "What determines a telescope's theoretical resolution?",
+      "answer": "Wavelength and diameter",
+      "wrong": [
+        "Only magnification",
+        "Weight",
+        "Tube colour"
+      ],
+      "explanation": "θ ≈ 1.22 λ/D."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Адаптивната оптика служи за:",
+    "answer": "поправка на треперењето од атмосферата",
+    "wrong": [
+      "чистење на огледалото",
+      "ладење на камерата",
+      "насочување на куполата"
+    ],
+    "explanation": "Огледалото го менува обликот стотици пати во секунда.",
+    "en": {
+      "question": "Adaptive optics serves to:",
+      "answer": "correct atmospheric blurring",
+      "wrong": [
+        "clean the mirror",
+        "cool the camera",
+        "steer the dome"
+      ],
+      "explanation": "The mirror reshapes hundreds of times a second."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Event Horizon Telescope ја доби првата слика на црна дупка со:",
+    "answer": "мрежа радиотелескопи низ светот",
+    "wrong": [
+      "еден телескоп на Месечината",
+      "„Хабл“",
+      "леќа од 100 m"
+    ],
+    "explanation": "Објавена во април 2019 (M87*).",
+    "en": {
+      "question": "The Event Horizon Telescope imaged a black hole using:",
+      "answer": "a worldwide network of radio telescopes",
+      "wrong": [
+        "one telescope on the Moon",
+        "Hubble",
+        "a 100 m lens"
+      ],
+      "explanation": "Released in April 2019 (M87*)."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Гравитациските бранови првпат беа директно измерени во 2015 година од:",
+    "answer": "LIGO",
+    "wrong": [
+      "„Хабл“",
+      "CERN",
+      "„Кеплер“"
+    ],
+    "explanation": "Од спојување на две црни дупки.",
+    "en": {
+      "question": "Gravitational waves were first directly detected in 2015 by:",
+      "answer": "LIGO",
+      "wrong": [
+        "Hubble",
+        "CERN",
+        "Kepler"
+      ],
+      "explanation": "From the merger of two black holes."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Колку сегменти има главното огледало на „Џејмс Веб“?",
+    "answer": "18",
+    "wrong": [
+      "6",
+      "36",
+      "1"
+    ],
+    "explanation": "Пречник од 6,5 m, позлатено.",
+    "en": {
+      "question": "How many segments does James Webb's main mirror have?",
+      "answer": "18",
+      "wrong": [
+        "6",
+        "36",
+        "1"
+      ],
+      "explanation": "It is 6.5 m wide and gold-coated."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Зошто огледалата на „Веб“ се обложени со злато?",
+    "answer": "Златото одлично ја одбива инфрацрвената светлина",
+    "wrong": [
+      "Златото е најлесно",
+      "За заштита од крадци",
+      "За поубав изглед"
+    ],
+    "explanation": "Набљудува во инфрацрвено подрачје.",
+    "en": {
+      "question": "Why are Webb's mirrors coated with gold?",
+      "answer": "Gold reflects infrared light very well",
+      "wrong": [
+        "Gold is the lightest",
+        "To deter thieves",
+        "To look better"
+      ],
+      "explanation": "It observes in the infrared."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Телескоп од 8 m собира колку пати повеќе светлина од телескоп од 2 m?",
+    "answer": "16",
+    "wrong": [
+      "4",
+      "8",
+      "64"
+    ],
+    "explanation": "(8 : 2)².",
+    "en": {
+      "question": "An 8 m telescope gathers how many times more light than a 2 m one?",
+      "answer": "16",
+      "wrong": [
+        "4",
+        "8",
+        "64"
+      ],
+      "explanation": "(8 ÷ 2)²."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Методот на транзит открива планета преку:",
+    "answer": "мало редовно затемнување на ѕвездата",
+    "wrong": [
+      "директно слетување",
+      "звук",
+      "боја на планетата"
+    ],
+    "explanation": "Така работеше „Кеплер“.",
+    "en": {
+      "question": "The transit method finds a planet through:",
+      "answer": "small regular dimming of its star",
+      "wrong": [
+        "direct landing",
+        "sound",
+        "the planet's colour"
+      ],
+      "explanation": "Kepler worked this way."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Планета со радиус 1/10 од ѕвездата при транзит ја намалува светлината за:",
+    "answer": "1%",
+    "wrong": [
+      "10%",
+      "0,1%",
+      "50%"
+    ],
+    "explanation": "(1/10)².",
+    "en": {
+      "question": "A planet with 1/10 of its star's radius dims the light during transit by:",
+      "answer": "1%",
+      "wrong": [
+        "10%",
+        "0.1%",
+        "50%"
+      ],
+      "explanation": "(1/10)²."
+    }
+  },
+  {
+    "category": "Координати и време",
+    "question": "Ректасцензија и деклинација се слични на:",
+    "answer": "географска должина и ширина",
+    "wrong": [
+      "маса и волумен",
+      "притисок и температура",
+      "ден и ноќ"
+    ],
+    "explanation": "Координати на небото.",
+    "en": {
+      "question": "Right ascension and declination are like:",
+      "answer": "longitude and latitude",
+      "wrong": [
+        "mass and volume",
+        "pressure and temperature",
+        "day and night"
+      ],
+      "explanation": "Coordinates of the sky."
+    }
+  },
+  {
+    "category": "Координати и време",
+    "question": "Ѕвезда со деклинација +60° од Скопје (42°) никогаш не зајдува бидејќи:",
+    "answer": "деклинацијата е поголема од 48°",
+    "wrong": [
+      "е многу сјајна",
+      "е на јужното небо",
+      "се движи со Земјата"
+    ],
+    "explanation": "Циркумполарна: δ > 90° − φ.",
+    "en": {
+      "question": "A star at declination +60° never sets in Skopje (42°) because:",
+      "answer": "its declination exceeds 48°",
+      "wrong": [
+        "it is very bright",
+        "it is in the southern sky",
+        "it moves with Earth"
+      ],
+      "explanation": "Circumpolar: δ > 90° − φ."
+    }
+  },
+  {
+    "category": "Координати и време",
+    "question": "Колкава е највисоката висина на Сонцето во Скопје (42°) на летна долгоденица?",
+    "answer": "Околу 71,4°",
+    "wrong": [
+      "Околу 48°",
+      "90°",
+      "Околу 24,6°"
+    ],
+    "explanation": "90 − 42 + 23,4.",
+    "en": {
+      "question": "What is the Sun's greatest altitude in Skopje (42°) at the summer solstice?",
+      "answer": "About 71.4°",
+      "wrong": [
+        "About 48°",
+        "90°",
+        "About 24.6°"
+      ],
+      "explanation": "90 − 42 + 23.4."
+    }
+  },
+  {
+    "category": "Координати и време",
+    "question": "А на зимска краткоденица во Скопје Сонцето достигнува најмногу:",
+    "answer": "околу 24,6°",
+    "wrong": [
+      "околу 48°",
+      "околу 0°",
+      "околу 71,4°"
+    ],
+    "explanation": "90 − 42 − 23,4.",
+    "en": {
+      "question": "At the winter solstice in Skopje the Sun reaches at most:",
+      "answer": "about 24.6°",
+      "wrong": [
+        "about 48°",
+        "about 0°",
+        "about 71.4°"
+      ],
+      "explanation": "90 − 42 − 23.4."
+    }
+  },
+  {
+    "category": "Координати и време",
+    "question": "Каде Сонцето може да биде точно во зенит?",
+    "answer": "Меѓу тропиците",
+    "wrong": [
+      "На половите",
+      "Во цела Европа",
+      "Над поларниот круг"
+    ],
+    "explanation": "До ширина 23,4°.",
+    "en": {
+      "question": "Where can the Sun be exactly overhead?",
+      "answer": "Between the tropics",
+      "wrong": [
+        "At the poles",
+        "All over Europe",
+        "Above the polar circle"
+      ],
+      "explanation": "Up to latitude 23.4°."
+    }
+  },
+  {
+    "category": "Координати и време",
+    "question": "Разликата меѓу сончевиот и ѕвездениот ден настанува бидејќи Земјата:",
+    "answer": "се движи по орбитата додека се врти",
+    "wrong": [
+      "има месечина",
+      "е сплесната",
+      "понекогаш застанува"
+    ],
+    "explanation": "Разлика околу 4 минути.",
+    "en": {
+      "question": "The solar and sidereal day differ because Earth:",
+      "answer": "moves along its orbit while spinning",
+      "wrong": [
+        "has a moon",
+        "is flattened",
+        "sometimes stops"
+      ],
+      "explanation": "About 4 minutes' difference."
+    }
+  },
+  {
+    "category": "Координати и време",
+    "question": "За колку степени Земјата се врти во еден час?",
+    "answer": "15°",
+    "wrong": [
+      "24°",
+      "1°",
+      "60°"
+    ],
+    "explanation": "360 : 24.",
+    "en": {
+      "question": "By how many degrees does Earth turn in one hour?",
+      "answer": "15°",
+      "wrong": [
+        "24°",
+        "1°",
+        "60°"
+      ],
+      "explanation": "360 ÷ 24."
+    }
+  },
+  {
+    "category": "Набљудување",
+    "question": "Затемнувања од ист „тип“ се повторуваат на околу 18 години и 11 дена. Циклусот се вика:",
+    "answer": "Сарос",
+    "wrong": [
+      "Метонов",
+      "Миланковиќев",
+      "Сончев"
+    ],
+    "explanation": "Го знаеле веќе Вавилонците.",
+    "en": {
+      "question": "Similar eclipses repeat after about 18 years and 11 days. This cycle is called:",
+      "answer": "Saros",
+      "wrong": [
+        "Metonic",
+        "Milankovitch",
+        "Solar"
+      ],
+      "explanation": "The Babylonians already knew it."
+    }
+  },
+  {
+    "category": "Набљудување",
+    "question": "Зошто при целосно затемнување Месечината е црвена?",
+    "answer": "До неа стигнува светлина прекршена низ Земјината атмосфера",
+    "wrong": [
+      "Таа се загрева",
+      "Марс ја осветлува",
+      "Нејзината прашина гори"
+    ],
+    "explanation": "Сината светлина се расејува.",
+    "en": {
+      "question": "Why is the Moon red in a total eclipse?",
+      "answer": "Light bent through Earth's atmosphere reaches it",
+      "wrong": [
+        "It heats up",
+        "Mars lights it",
+        "Its dust burns"
+      ],
+      "explanation": "Blue light is scattered away."
+    }
+  },
+  {
+    "category": "Набљудување",
+    "question": "Ретроградното движење на Марс на небото настанува бидејќи:",
+    "answer": "Земјата го престигнува",
+    "wrong": [
+      "Марс навистина се враќа",
+      "Марс се врти наопаку",
+      "Сонцето го турка"
+    ],
+    "explanation": "Привидно движење наназад.",
+    "en": {
+      "question": "Mars appears to move backwards (retrograde) because:",
+      "answer": "Earth overtakes it",
+      "wrong": [
+        "Mars really turns back",
+        "Mars spins in reverse",
+        "the Sun pushes it"
+      ],
+      "explanation": "It is only apparent."
+    }
+  },
+  {
+    "category": "Набљудување",
+    "question": "Венера има фази како Месечината. Што докажал со тоа Галилео?",
+    "answer": "Венера кружи околу Сонцето",
+    "wrong": [
+      "Венера е ѕвезда",
+      "Земјата е центар",
+      "Венера има вода"
+    ],
+    "explanation": "Доказ против геоцентричниот модел.",
+    "en": {
+      "question": "Venus has phases like the Moon. What did Galileo prove with this?",
+      "answer": "Venus orbits the Sun",
+      "wrong": [
+        "Venus is a star",
+        "Earth is the centre",
+        "Venus has water"
+      ],
+      "explanation": "Evidence against the geocentric model."
+    }
+  },
+  {
+    "category": "Набљудување",
+    "question": "Каталогот со ознаки M1, M31, M42 го составил:",
+    "answer": "Шарл Месје",
+    "wrong": [
+      "Галилео Галилеј",
+      "Едвин Хабл",
+      "Тихо Брахе"
+    ],
+    "explanation": "M31 е галаксијата Андромеда.",
+    "en": {
+      "question": "The catalogue with labels M1, M31, M42 was compiled by:",
+      "answer": "Charles Messier",
+      "wrong": [
+        "Galileo Galilei",
+        "Edwin Hubble",
+        "Tycho Brahe"
+      ],
+      "explanation": "M31 is the Andromeda Galaxy."
+    }
+  },
+  {
+    "category": "Набљудување",
+    "question": "Скалата на Бортл мери:",
+    "answer": "темнина на ноќното небо",
+    "wrong": [
+      "големина на кратер",
+      "јачина на земјотрес",
+      "брзина на ветер"
+    ],
+    "explanation": "1 е најтемно, 9 е центар на град.",
+    "en": {
+      "question": "The Bortle scale measures:",
+      "answer": "the darkness of the night sky",
+      "wrong": [
+        "crater size",
+        "earthquake strength",
+        "wind speed"
+      ],
+      "explanation": "1 is darkest, 9 is a city centre."
+    }
+  },
+  {
+    "category": "Набљудување",
+    "question": "Кога Марс е во опозиција, тој е:",
+    "answer": "најблиску до Земјата и се гледа цела ноќ",
+    "wrong": [
+      "зад Сонцето",
+      "меѓу Земјата и Сонцето",
+      "невидлив"
+    ],
+    "explanation": "Земјата е меѓу Сонцето и Марс.",
+    "en": {
+      "question": "When Mars is at opposition, it is:",
+      "answer": "nearest to Earth and visible all night",
+      "wrong": [
+        "behind the Sun",
+        "between Earth and the Sun",
+        "invisible"
+      ],
+      "explanation": "Earth lies between the Sun and Mars."
+    }
+  },
+  {
+    "category": "Набљудување",
+    "question": "Меркур е тешко да се види бидејќи:",
+    "answer": "секогаш е блиску до Сонцето на небото",
+    "wrong": [
+      "е потемен од ноќта",
+      "е подалеку од Плутон",
+      "нема површина"
+    ],
+    "explanation": "Најмногу до 28° од Сонцето.",
+    "en": {
+      "question": "Mercury is hard to see because it:",
+      "answer": "always stays near the Sun in the sky",
+      "wrong": [
+        "is darker than night",
+        "is farther than Pluto",
+        "has no surface"
+      ],
+      "explanation": "At most 28° from the Sun."
+    }
+  }
+]

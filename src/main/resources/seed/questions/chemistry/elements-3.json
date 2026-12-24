@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Електронска структура",
+    "question": "Која е електронската конфигурација на железото (Z = 26)?",
+    "answer": "[Ar] 3d⁶ 4s²",
+    "wrong": [
+      "[Ar] 3d⁸",
+      "[Ar] 3d⁵ 4s³",
+      "[Kr] 3d⁶ 4s²"
+    ],
+    "explanation": "18 + 6 + 2.",
+    "en": {
+      "question": "What is the electron configuration of iron (Z = 26)?",
+      "answer": "[Ar] 3d⁶ 4s²",
+      "wrong": [
+        "[Ar] 3d⁸",
+        "[Ar] 3d⁵ 4s³",
+        "[Kr] 3d⁶ 4s²"
+      ],
+      "explanation": "18 + 6 + 2."
+    }
+  },
+  {
+    "category": "Електронска структура",
+    "question": "Која е конфигурацијата на хромот (Z = 24)?",
+    "answer": "[Ar] 3d⁵ 4s¹",
+    "wrong": [
+      "[Ar] 3d⁴ 4s²",
+      "[Ar] 3d⁶",
+      "[Ar] 3d³ 4s³"
+    ],
+    "explanation": "Полуполна d-потобвивка е стабилна.",
+    "en": {
+      "question": "What is chromium's configuration (Z = 24)?",
+      "answer": "[Ar] 3d⁵ 4s¹",
+      "wrong": [
+        "[Ar] 3d⁴ 4s²",
+        "[Ar] 3d⁶",
+        "[Ar] 3d³ 4s³"
+      ],
+      "explanation": "A half-filled d subshell is stable."
+    }
+  },
+  {
+    "category": "Електронска структура",
+    "question": "Кои електрони прво ги губи железото кога станува Fe²⁺?",
+    "answer": "4s",
+    "wrong": [
+      "3d",
+      "3p",
+      "1s"
+    ],
+    "explanation": "Fe²⁺ е [Ar] 3d⁶.",
+    "en": {
+      "question": "Which electrons does iron lose first to become Fe²⁺?",
+      "answer": "4s",
+      "wrong": [
+        "3d",
+        "3p",
+        "1s"
+      ],
+      "explanation": "Fe²⁺ is [Ar] 3d⁶."
+    }
+  },
+  {
+    "category": "Електронска структура",
+    "question": "Колку орбитали има во d-потобвивката?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "7",
+      "10"
+    ],
+    "explanation": "Собираат најмногу 10 електрони.",
+    "en": {
+      "question": "How many orbitals are in a d subshell?",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "7",
+        "10"
+      ],
+      "explanation": "They hold up to 10 electrons."
+    }
+  },
+  {
+    "category": "Електронска структура",
+    "question": "Колку неспарени електрони има атомот на азот во основна состојба?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "5",
+      "0"
+    ],
+    "explanation": "Хундово правило: по еден во секоја 2p орбитала.",
+    "en": {
+      "question": "How many unpaired electrons does a ground-state nitrogen atom have?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "5",
+        "0"
+      ],
+      "explanation": "Hund's rule: one in each 2p orbital."
+    }
+  },
+  {
+    "category": "Електронска структура",
+    "question": "Кој пар честички е изоелектронски?",
+    "answer": "Na⁺ и Ne",
+    "wrong": [
+      "Na и Ne",
+      "Cl⁻ и Ne",
+      "Mg²⁺ и Ar"
+    ],
+    "explanation": "Имаат по 10 електрони.",
+    "en": {
+      "question": "Which pair is isoelectronic?",
+      "answer": "Na⁺ and Ne",
+      "wrong": [
+        "Na and Ne",
+        "Cl⁻ and Ne",
+        "Mg²⁺ and Ar"
+      ],
+      "explanation": "Both have 10 electrons."
+    }
+  },
+  {
+    "category": "Електронска структура",
+    "question": "Кој од јоните O²⁻, F⁻, Na⁺, Mg²⁺ е најмал?",
+    "answer": "Mg²⁺",
+    "wrong": [
+      "O²⁻",
+      "F⁻",
+      "Na⁺"
+    ],
+    "explanation": "Сите имаат 10 електрони, а Mg најмногу протони.",
+    "en": {
+      "question": "Which of the ions O²⁻, F⁻, Na⁺, Mg²⁺ is smallest?",
+      "answer": "Mg²⁺",
+      "wrong": [
+        "O²⁻",
+        "F⁻",
+        "Na⁺"
+      ],
+      "explanation": "All have 10 electrons, and Mg has the most protons."
+    }
+  },
+  {
+    "category": "Електронска структура",
+    "question": "Лантаноидите ја полнат потобвивката:",
+    "answer": "4f",
+    "wrong": [
+      "3d",
+      "5p",
+      "6s"
+    ],
+    "explanation": "Актиноидите ја полнат 5f.",
+    "en": {
+      "question": "The lanthanides fill the subshell:",
+      "answer": "4f",
+      "wrong": [
+        "3d",
+        "5p",
+        "6s"
+      ],
+      "explanation": "The actinides fill 5f."
+    }
+  },
+  {
+    "category": "Периодични својства",
+    "question": "Кој елемент има најголема прва енергија на јонизација?",
+    "answer": "Хелиум",
+    "wrong": [
+      "Флуор",
+      "Цезиум",
+      "Неон"
+    ],
+    "explanation": "Мал атом со полна обвивка.",
+    "en": {
+      "question": "Which element has the highest first ionisation energy?",
+      "answer": "Helium",
+      "wrong": [
+        "Fluorine",
+        "Caesium",
+        "Neon"
+      ],
+      "explanation": "A small atom with a full shell."
+    }
+  },
+  {
+    "category": "Периодични својства",
+    "question": "Зошто првата енергија на јонизација на кислородот е помала од онаа на азотот?",
+    "answer": "Парот електрони во 2p се одбива",
+    "wrong": [
+      "Кислородот е полесен",
+      "Азотот е метал",
+      "Кислородот има помалку протони"
+    ],
+    "explanation": "Азотот има стабилна полуполна потобвивка.",
+    "en": {
+      "question": "Why is oxygen's first ionisation energy lower than nitrogen's?",
+      "answer": "A pair of 2p electrons repel",
+      "wrong": [
+        "Oxygen is lighter",
+        "Nitrogen is a metal",
+        "Oxygen has fewer protons"
+      ],
+      "explanation": "Nitrogen has a stable half-filled subshell."
+    }
+  },
+  {
+    "category": "Периодични својства",
+    "question": "Енергии на јонизација: 578, 1 817, 2 745, 11 577 kJ/mol. Во која група е елементот?",
+    "answer": "13",
+    "wrong": [
+      "1",
+      "2",
+      "14"
+    ],
+    "explanation": "Голем скок по третиот електрон: алуминиум.",
+    "en": {
+      "question": "Ionisation energies are 578, 1,817, 2,745, 11,577 kJ/mol. Which group is it in?",
+      "answer": "13",
+      "wrong": [
+        "1",
+        "2",
+        "14"
+      ],
+      "explanation": "A big jump after the third electron: aluminium."
+    }
+  },
+  {
+    "category": "Периодични својства",
+    "question": "Кој елемент има најголем афинитет кон електрон (по апсолутна вредност)?",
+    "answer": "Хлор",
+    "wrong": [
+      "Флуор",
+      "Кислород",
+      "Јод"
+    ],
+    "explanation": "Малиот флуор има посилно одбивање меѓу електроните.",
+    "en": {
+      "question": "Which element has the greatest electron affinity in magnitude?",
+      "answer": "Chlorine",
+      "wrong": [
+        "Fluorine",
+        "Oxygen",
+        "Iodine"
+      ],
+      "explanation": "Small fluorine has stronger electron repulsion."
+    }
+  },
+  {
+    "category": "Периодични својства",
+    "question": "Зошто хафниумот и циркониумот имаат речиси ист радиус?",
+    "answer": "Поради лантаноидната контракција",
+    "wrong": [
+      "Имаат ист број протони",
+      "Во иста периода се",
+      "И двата се гасови"
+    ],
+    "explanation": "4f електроните слабо го заштитуваат јадрото.",
+    "en": {
+      "question": "Why do hafnium and zirconium have nearly equal radii?",
+      "answer": "Because of lanthanide contraction",
+      "wrong": [
+        "They have equal protons",
+        "They are in one period",
+        "Both are gases"
+      ],
+      "explanation": "4f electrons shield the nucleus poorly."
+    }
+  },
+  {
+    "category": "Периодични својства",
+    "question": "Литиумот хемиски наликува на магнезиумот. Како се вика ова?",
+    "answer": "Дијагонална сличност",
+    "wrong": [
+      "Алотропија",
+      "Изомерија",
+      "Изотопија"
+    ],
+    "explanation": "Сличен однос на полнеж и радиус.",
+    "en": {
+      "question": "Lithium chemically resembles magnesium. What is this called?",
+      "answer": "A diagonal relationship",
+      "wrong": [
+        "Allotropy",
+        "Isomerism",
+        "Isotopy"
+      ],
+      "explanation": "A similar charge-to-radius ratio."
+    }
+  },
+  {
+    "category": "Периодични својства",
+    "question": "Оксидот Al₂O₃ реагира и со киселини и со бази. Тој е:",
+    "answer": "амфотерен",
+    "wrong": [
+      "кисел",
+      "неутрален",
+      "базен"
+    ],
+    "explanation": "Исто и ZnO.",
+    "en": {
+      "question": "The oxide Al₂O₃ reacts with both acids and bases. It is:",
+      "answer": "amphoteric",
+      "wrong": [
+        "acidic",
+        "neutral",
+        "basic"
+      ],
+      "explanation": "So is ZnO."
+    }
+  },
+  {
+    "category": "Периодични својства",
+    "question": "Одлево надесно низ третата периода оксидите стануваат:",
+    "answer": "покисели",
+    "wrong": [
+      "побазни",
+      "неутрални",
+      "поцврсти"
+    ],
+    "explanation": "Од Na₂O до Cl₂O₇.",
+    "en": {
+      "question": "Across period 3 the oxides become:",
+      "answer": "more acidic",
+      "wrong": [
+        "more basic",
+        "neutral",
+        "harder"
+      ],
+      "explanation": "From Na₂O to Cl₂O₇."
+    }
+  },
+  {
+    "category": "Изотопи",
+    "question": "Хлорот има 75% ³⁵Cl и 25% ³⁷Cl. Колкава е релативната маса?",
+    "answer": "35,5",
+    "wrong": [
+      "36",
+      "36,5",
+      "35"
+    ],
+    "explanation": "0,75 · 35 + 0,25 · 37.",
+    "en": {
+      "question": "Chlorine is 75% ³⁵Cl and 25% ³⁷Cl. What is its relative mass?",
+      "answer": "35.5",
+      "wrong": [
+        "36",
+        "36.5",
+        "35"
+      ],
+      "explanation": "0.75 · 35 + 0.25 · 37."
+    }
+  },
+  {
+    "category": "Изотопи",
+    "question": "Борот има маса 10,8 и изотопи 10 и 11. Колкав е уделот на ¹¹B?",
+    "answer": "80%",
+    "wrong": [
+      "20%",
+      "50%",
+      "8%"
+    ],
+    "explanation": "10 + x = 10,8.",
+    "en": {
+      "question": "Boron has mass 10.8 and isotopes 10 and 11. What is the share of ¹¹B?",
+      "answer": "80%",
+      "wrong": [
+        "20%",
+        "50%",
+        "8%"
+      ],
+      "explanation": "10 + x = 10.8."
+    }
+  },
+  {
+    "category": "Изотопи",
+    "question": "Како се вика водородниот изотоп со еден неутрон?",
+    "answer": "Деутериум",
+    "wrong": [
+      "Тритиум",
+      "Протиум",
+      "Хелиум"
+    ],
+    "explanation": "„Тешка вода“ е D₂O.",
+    "en": {
+      "question": "What is the hydrogen isotope with one neutron called?",
+      "answer": "Deuterium",
+      "wrong": [
+        "Tritium",
+        "Protium",
+        "Helium"
+      ],
+      "explanation": "\"Heavy water\" is D₂O."
+    }
+  },
+  {
+    "category": "Изотопи",
+    "question": "Кој изотоп на технециумот најмногу се користи во медицинска дијагностика?",
+    "answer": "Tc-99m",
+    "wrong": [
+      "Tc-90",
+      "Tc-120",
+      "Tc-12"
+    ],
+    "explanation": "Полупериод од околу 6 часа.",
+    "en": {
+      "question": "Which technetium isotope is most used in medical imaging?",
+      "answer": "Tc-99m",
+      "wrong": [
+        "Tc-90",
+        "Tc-120",
+        "Tc-12"
+      ],
+      "explanation": "Its half-life is about 6 hours."
+    }
+  },
+  {
+    "category": "Изотопи",
+    "question": "Зошто технециумот се нарекува „вештачки“ елемент?",
+    "answer": "Прв бил создаден вештачки, нема стабилни изотопи",
+    "wrong": [
+      "Направен е од пластика",
+      "Нема протони",
+      "Постои само на хартија"
+    ],
+    "explanation": "Откриен во 1937 година.",
+    "en": {
+      "question": "Why is technetium called \"artificial\"?",
+      "answer": "It was the first made artificially and has no stable isotopes",
+      "wrong": [
+        "It is made of plastic",
+        "It has no protons",
+        "It exists only on paper"
+      ],
+      "explanation": "Discovered in 1937."
+    }
+  },
+  {
+    "category": "Изотопи",
+    "question": "Кој изотоп на јод се користи за лекување на штитната жлезда?",
+    "answer": "I-131",
+    "wrong": [
+      "I-127",
+      "I-100",
+      "I-53"
+    ],
+    "explanation": "Штитната жлезда го собира јодот.",
+    "en": {
+      "question": "Which iodine isotope treats the thyroid?",
+      "answer": "I-131",
+      "wrong": [
+        "I-127",
+        "I-100",
+        "I-53"
+      ],
+      "explanation": "The thyroid concentrates iodine."
+    }
+  },
+  {
+    "category": "Структура на метали",
+    "question": "Колку атоми припаѓаат на елементарна ќелија на површински центрирана кубна решетка (FCC)?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "1",
+      "8"
+    ],
+    "explanation": "8 · 1/8 + 6 · 1/2.",
+    "en": {
+      "question": "How many atoms belong to a face-centred cubic (FCC) unit cell?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "1",
+        "8"
+      ],
+      "explanation": "8 · 1/8 + 6 · 1/2."
+    }
+  },
+  {
+    "category": "Структура на метали",
+    "question": "Колкав е координацискиот број кај просторно центрирана кубна решетка (BCC)?",
+    "answer": "8",
+    "wrong": [
+      "12",
+      "6",
+      "4"
+    ],
+    "explanation": "Кај FCC е 12.",
+    "en": {
+      "question": "What is the coordination number in a body-centred cubic (BCC) lattice?",
+      "answer": "8",
+      "wrong": [
+        "12",
+        "6",
+        "4"
+      ],
+      "explanation": "In FCC it is 12."
+    }
+  },
+  {
+    "category": "Структура на метали",
+    "question": "Алотропија на калај под 13 °C каде металот се распаѓа во прав се вика:",
+    "answer": "калајна чума",
+    "wrong": [
+      "бакарна патина",
+      "'рѓа",
+      "амалгам"
+    ],
+    "explanation": "Бел калај преминува во сив.",
+    "en": {
+      "question": "Tin crumbling to powder below 13 °C by an allotropic change is called:",
+      "answer": "tin pest",
+      "wrong": [
+        "copper patina",
+        "rust",
+        "amalgam"
+      ],
+      "explanation": "White tin turns into grey tin."
+    }
+  },
+  {
+    "category": "Структура на метали",
+    "question": "Зелениот слој на бакарните покриви е:",
+    "answer": "базен бакар карбонат или сулфат",
+    "wrong": [
+      "чист хром",
+      "мов",
+      "железен оксид"
+    ],
+    "explanation": "Патината го заштитува металот.",
+    "en": {
+      "question": "The green layer on copper roofs is:",
+      "answer": "basic copper carbonate or sulfate",
+      "wrong": [
+        "pure chromium",
+        "moss",
+        "iron oxide"
+      ],
+      "explanation": "The patina protects the metal."
+    }
+  },
+  {
+    "category": "Структура на метали",
+    "question": "Кој метал има најголема густина?",
+    "answer": "Осмиум",
+    "wrong": [
+      "Олово",
+      "Злато",
+      "Ураниум"
+    ],
+    "explanation": "Околу 22,6 g/cm³.",
+    "en": {
+      "question": "Which metal is the densest?",
+      "answer": "Osmium",
+      "wrong": [
+        "Lead",
+        "Gold",
+        "Uranium"
+      ],
+      "explanation": "About 22.6 g/cm³."
+    }
+  },
+  {
+    "category": "Структура на метали",
+    "question": "Зошто алуминиумот не кородира лесно иако е реактивен?",
+    "answer": "Создава цврст оксиден слој",
+    "wrong": [
+      "Не реагира со кислород",
+      "Содржи злато",
+      "Е премногу лесен"
+    ],
+    "explanation": "Анодизирањето го задебелува слојот.",
+    "en": {
+      "question": "Why does aluminium resist corrosion although reactive?",
+      "answer": "It forms a tough oxide layer",
+      "wrong": [
+        "It does not react with oxygen",
+        "It contains gold",
+        "It is too light"
+      ],
+      "explanation": "Anodising thickens the layer."
+    }
+  },
+  {
+    "category": "Преодни метали",
+    "question": "Кој е највисокиот оксидациски број на манганот?",
+    "answer": "+7",
+    "wrong": [
+      "+2",
+      "+4",
+      "+5"
+    ],
+    "explanation": "Во KMnO₄.",
+    "en": {
+      "question": "What is manganese's highest oxidation state?",
+      "answer": "+7",
+      "wrong": [
+        "+2",
+        "+4",
+        "+5"
+      ],
+      "explanation": "In KMnO₄."
+    }
+  },
+  {
+    "category": "Преодни метали",
+    "question": "Зошто јоните Sc³⁺ и Zn²⁺ се безбојни?",
+    "answer": "Немаат делумно пополнети d-орбитали",
+    "wrong": [
+      "Се премали",
+      "Се гасови",
+      "Содржат вода"
+    ],
+    "explanation": "Нема d–d премини.",
+    "en": {
+      "question": "Why are Sc³⁺ and Zn²⁺ ions colourless?",
+      "answer": "They have no partly filled d orbitals",
+      "wrong": [
+        "They are too small",
+        "They are gases",
+        "They contain water"
+      ],
+      "explanation": "There are no d–d transitions."
+    }
+  },
+  {
+    "category": "Преодни метали",
+    "question": "Водениот раствор на Cu²⁺ е:",
+    "answer": "син",
+    "wrong": [
+      "црвен",
+      "безбоен",
+      "жолт"
+    ],
+    "explanation": "Комплекс со молекули вода.",
+    "en": {
+      "question": "An aqueous solution of Cu²⁺ is:",
+      "answer": "blue",
+      "wrong": [
+        "red",
+        "colourless",
+        "yellow"
+      ],
+      "explanation": "A complex with water molecules."
+    }
+  },
+  {
+    "category": "Преодни метали",
+    "question": "Калиум дихромат K₂Cr₂O₇ во раствор има боја:",
+    "answer": "портокалова",
+    "wrong": [
+      "зелена",
+      "сина",
+      "виолетова"
+    ],
+    "explanation": "Cr³⁺ е зелен, а перманганатот виолетов.",
+    "en": {
+      "question": "Potassium dichromate K₂Cr₂O₇ in solution is:",
+      "answer": "orange",
+      "wrong": [
+        "green",
+        "blue",
+        "violet"
+      ],
+      "explanation": "Cr³⁺ is green and permanganate violet."
+    }
+  },
+  {
+    "category": "Преодни метали",
+    "question": "Кој процес ја дава највисоката чистота на никел преку Ni(CO)₄?",
+    "answer": "Мондовиот",
+    "wrong": [
+      "Хаберовиот",
+      "Баеровиот",
+      "Кроловиот"
+    ],
+    "explanation": "Никел тетракарбонил се распаѓа на загреана површина.",
+    "en": {
+      "question": "Which process purifies nickel via Ni(CO)₄?",
+      "answer": "The Mond process",
+      "wrong": [
+        "The Haber process",
+        "The Bayer process",
+        "The Kroll process"
+      ],
+      "explanation": "Nickel tetracarbonyl decomposes on a hot surface."
+    }
+  },
+  {
+    "category": "Преодни метали",
+    "question": "Цисплатина е соединение на платина што се користи против:",
+    "answer": "рак",
+    "wrong": [
+      "алергија",
+      "главоболка",
+      "слепило"
+    ],
+    "explanation": "Се врзува за ДНК.",
+    "en": {
+      "question": "Cisplatin is a platinum compound used against:",
+      "answer": "cancer",
+      "wrong": [
+        "allergy",
+        "headache",
+        "blindness"
+      ],
+      "explanation": "It binds to DNA."
+    }
+  },
+  {
+    "category": "Добивање на елементите",
+    "question": "Со кој процес се добива алуминиум од Al₂O₃?",
+    "answer": "Хол–Еруовиот (електролиза во криолит)",
+    "wrong": [
+      "Хаберовиот",
+      "Со дестилација",
+      "Со вулканизација"
+    ],
+    "explanation": "Троши многу електрична енергија.",
+    "en": {
+      "question": "Which process makes aluminium from Al₂O₃?",
+      "answer": "Hall–Héroult (electrolysis in cryolite)",
+      "wrong": [
+        "The Haber process",
+        "Distillation",
+        "Vulcanisation"
+      ],
+      "explanation": "It uses much electricity."
+    }
+  },
+  {
+    "category": "Добивање на елементите",
+    "question": "Во високата печка железниот оксид се редуцира со:",
+    "answer": "јаглерод моноксид",
+    "wrong": [
+      "кислород",
+      "азот",
+      "водена пареа"
+    ],
+    "explanation": "Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+    "en": {
+      "question": "In a blast furnace iron oxide is reduced by:",
+      "answer": "carbon monoxide",
+      "wrong": [
+        "oxygen",
+        "nitrogen",
+        "steam"
+      ],
+      "explanation": "Fe₂O₃ + 3CO → 2Fe + 3CO₂."
+    }
+  },
+  {
+    "category": "Добивање на елементите",
+    "question": "Зошто во високата печка се додава варовник?",
+    "answer": "Ги отстранува примесите како згура",
+    "wrong": [
+      "Го обојува железото",
+      "Го лади железото",
+      "Произведува водород"
+    ],
+    "explanation": "Силициум диоксидот преминува во згура.",
+    "en": {
+      "question": "Why is limestone added to a blast furnace?",
+      "answer": "It removes impurities as slag",
+      "wrong": [
+        "It colours the iron",
+        "It cools the iron",
+        "It makes hydrogen"
+      ],
+      "explanation": "Silica turns into slag."
+    }
+  },
+  {
+    "category": "Добивање на елементите",
+    "question": "Хлор-алкалната индустрија почнува со:",
+    "answer": "саламура (раствор на NaCl)",
+    "wrong": [
+      "песок",
+      "боксит",
+      "нафта"
+    ],
+    "explanation": "Се добиваат Cl₂, H₂ и NaOH.",
+    "en": {
+      "question": "The chlor-alkali industry starts from:",
+      "answer": "brine (NaCl solution)",
+      "wrong": [
+        "sand",
+        "bauxite",
+        "oil"
+      ],
+      "explanation": "It yields Cl₂, H₂ and NaOH."
+    }
+  },
+  {
+    "category": "Добивање на елементите",
+    "question": "Кој метод дава течен кислород и азот од воздух?",
+    "answer": "Фракциона дестилација на втечнет воздух",
+    "wrong": [
+      "Филтрирање",
+      "Електролиза на вода",
+      "Кристализација"
+    ],
+    "explanation": "Азотот врие пониско (−196 °C).",
+    "en": {
+      "question": "Which method gives liquid oxygen and nitrogen from air?",
+      "answer": "Fractional distillation of liquefied air",
+      "wrong": [
+        "Filtration",
+        "Electrolysis of water",
+        "Crystallisation"
+      ],
+      "explanation": "Nitrogen boils lower (−196 °C)."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Кои гасови ги открил Вилијам Ремзи?",
+    "answer": "Аргон, неон, криптон и ксенон",
+    "wrong": [
+      "Кислород и азот",
+      "Хлор и флуор",
+      "Водород и метан"
+    ],
+    "explanation": "Нобелова награда за 1904 година.",
+    "en": {
+      "question": "Which gases did William Ramsay discover?",
+      "answer": "Argon, neon, krypton and xenon",
+      "wrong": [
+        "Oxygen and nitrogen",
+        "Chlorine and fluorine",
+        "Hydrogen and methane"
+      ],
+      "explanation": "The 1904 Nobel Prize."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Во 1962 година Нил Бартлет покажал дека:",
+    "answer": "ксенонот гради соединенија",
+    "wrong": [
+      "златото е гас",
+      "водата е елемент",
+      "хелиумот гори"
+    ],
+    "explanation": "Дотогаш благородните гасови се сметале за потполно инертни.",
+    "en": {
+      "question": "In 1962 Neil Bartlett showed that:",
+      "answer": "xenon forms compounds",
+      "wrong": [
+        "gold is a gas",
+        "water is an element",
+        "helium burns"
+      ],
+      "explanation": "Noble gases had been thought fully inert."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Кој елемент (Z = 118) е наречен по научник што бил жив при именувањето?",
+    "answer": "Оганесон",
+    "wrong": [
+      "Менделевиум",
+      "Кириум",
+      "Нобелиум"
+    ],
+    "explanation": "По Јуриј Оганесјан; пред него бил сиборгиумот.",
+    "en": {
+      "question": "Which element (Z = 118) was named after a living scientist?",
+      "answer": "Oganesson",
+      "wrong": [
+        "Mendelevium",
+        "Curium",
+        "Nobelium"
+      ],
+      "explanation": "After Yuri Oganessian; seaborgium came first."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Глен Сиборг учествувал во откривање на:",
+    "answer": "плутониум и други трансурани",
+    "wrong": [
+      "кислород",
+      "хелиум",
+      "злато"
+    ],
+    "explanation": "По него е сиборгиумот.",
+    "en": {
+      "question": "Glenn Seaborg took part in discovering:",
+      "answer": "plutonium and other transuranics",
+      "wrong": [
+        "oxygen",
+        "helium",
+        "gold"
+      ],
+      "explanation": "Seaborgium honours him."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Кој француски хемичар прв го изолирал флуорот во 1886 година?",
+    "answer": "Анри Моасан",
+    "wrong": [
+      "Луј Пастер",
+      "Мари Кири",
+      "Пјер Бертло"
+    ],
+    "explanation": "Нобелова награда за 1906 година.",
+    "en": {
+      "question": "Which French chemist first isolated fluorine in 1886?",
+      "answer": "Henri Moissan",
+      "wrong": [
+        "Louis Pasteur",
+        "Marie Curie",
+        "Pierre Berthelot"
+      ],
+      "explanation": "The 1906 Nobel Prize."
+    }
+  },
+  {
+    "category": "Елементи во природата",
+    "question": "Каде во вселената настанале елементите потешки од железо?",
+    "answer": "При супернови и судири на неутронски ѕвезди",
+    "wrong": [
+      "Во Земјиното јадро",
+      "Во вулкани",
+      "Во океани"
+    ],
+    "explanation": "Со зафаќање неутрони.",
+    "en": {
+      "question": "Where did elements heavier than iron form in the universe?",
+      "answer": "In supernovae and neutron star mergers",
+      "wrong": [
+        "In the Earth's core",
+        "In volcanoes",
+        "In oceans"
+      ],
+      "explanation": "By neutron capture."
+    }
+  },
+  {
+    "category": "Елементи во природата",
+    "question": "Кој елемент во слој глина укажува на удар на астероид пред 66 милиони години?",
+    "answer": "Иридиум",
+    "wrong": [
+      "Железо",
+      "Јод",
+      "Калциум"
+    ],
+    "explanation": "Редок е на Земјата, чест во астероиди.",
+    "en": {
+      "question": "Which element in a clay layer points to an asteroid impact 66 million years ago?",
+      "answer": "Iridium",
+      "wrong": [
+        "Iron",
+        "Iodine",
+        "Calcium"
+      ],
+      "explanation": "It is rare on Earth, common in asteroids."
+    }
+  },
+  {
+    "category": "Елементи во природата",
+    "question": "Кои три елементи настанале веднаш по Големата експлозија?",
+    "answer": "Водород, хелиум и малку литиум",
+    "wrong": [
+      "Јаглерод, азот и кислород",
+      "Железо, никел и кобалт",
+      "Злато, сребро и платина"
+    ],
+    "explanation": "Останатите настанале во ѕвезди.",
+    "en": {
+      "question": "Which three elements formed right after the Big Bang?",
+      "answer": "Hydrogen, helium and a little lithium",
+      "wrong": [
+        "Carbon, nitrogen and oxygen",
+        "Iron, nickel and cobalt",
+        "Gold, silver and platinum"
+      ],
+      "explanation": "The rest formed in stars."
+    }
+  },
+  {
+    "category": "Елементи во природата",
+    "question": "Рубинот е црвен поради траги од:",
+    "answer": "хром",
+    "wrong": [
+      "бакар",
+      "злато",
+      "јод"
+    ],
+    "explanation": "Корунд Al₂O₃ со Cr³⁺.",
+    "en": {
+      "question": "Ruby is red because of traces of:",
+      "answer": "chromium",
+      "wrong": [
+        "copper",
+        "gold",
+        "iodine"
+      ],
+      "explanation": "Corundum Al₂O₃ with Cr³⁺."
+    }
+  },
+  {
+    "category": "Елементи во природата",
+    "question": "Кој елемент најчесто го чини сафирот син (заедно со титан)?",
+    "answer": "Железо",
+    "wrong": [
+      "Калциум",
+      "Хлор",
+      "Олово"
+    ],
+    "explanation": "Истиот минерал корунд како рубинот.",
+    "en": {
+      "question": "Which element, with titanium, makes sapphire blue?",
+      "answer": "Iron",
+      "wrong": [
+        "Calcium",
+        "Chlorine",
+        "Lead"
+      ],
+      "explanation": "The same mineral corundum as ruby."
+    }
+  },
+  {
+    "category": "Елементи во природата",
+    "question": "Природниот гас содржи хелиум што настанал со:",
+    "answer": "алфа-распад на ураниум и ториум",
+    "wrong": [
+      "горење",
+      "фотосинтеза",
+      "вулканизација"
+    ],
+    "explanation": "Затоа се вади заедно со гасот.",
+    "en": {
+      "question": "Natural gas contains helium formed by:",
+      "answer": "alpha decay of uranium and thorium",
+      "wrong": [
+        "burning",
+        "photosynthesis",
+        "vulcanisation"
+      ],
+      "explanation": "So it is extracted with the gas."
+    }
+  }
+]

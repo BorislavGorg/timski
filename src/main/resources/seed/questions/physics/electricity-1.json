@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Електрични полнежи",
+    "question": "Кои два вида електричен полнеж постојат?",
+    "answer": "Позитивен и негативен",
+    "wrong": [
+      "Топол и ладен",
+      "Северен и јужен",
+      "Лев и десен"
+    ],
+    "explanation": "Електронот е негативен.",
+    "en": {
+      "question": "Which two kinds of electric charge exist?",
+      "answer": "Positive and negative",
+      "wrong": [
+        "Hot and cold",
+        "North and south",
+        "Left and right"
+      ],
+      "explanation": "The electron is negative."
+    }
+  },
+  {
+    "category": "Електрични полнежи",
+    "question": "Што прават два полнежа од ист вид?",
+    "answer": "Се одбиваат",
+    "wrong": [
+      "Се привлекуваат",
+      "Се поништуваат",
+      "Ништо"
+    ],
+    "explanation": "Различните се привлекуваат.",
+    "en": {
+      "question": "What do two like charges do?",
+      "answer": "Repel",
+      "wrong": [
+        "Attract",
+        "Cancel",
+        "Nothing"
+      ],
+      "explanation": "Unlike charges attract."
+    }
+  },
+  {
+    "category": "Електрични полнежи",
+    "question": "Балон се трие од коса и се лепи на ѕид. Зошто?",
+    "answer": "Поради статички електрицитет",
+    "wrong": [
+      "Поради магнетизам",
+      "Поради лепило",
+      "Поради топлина"
+    ],
+    "explanation": "Со триење преминуваат електрони.",
+    "en": {
+      "question": "A balloon rubbed on hair sticks to a wall. Why?",
+      "answer": "Static electricity",
+      "wrong": [
+        "Magnetism",
+        "Glue",
+        "Heat"
+      ],
+      "explanation": "Rubbing moves electrons."
+    }
+  },
+  {
+    "category": "Електрични полнежи",
+    "question": "Што е молња?",
+    "answer": "Големо електрично празнење",
+    "wrong": [
+      "Паднат метеор",
+      "Одблесок од Сонцето",
+      "Горење на облак"
+    ],
+    "explanation": "Меѓу облаци или меѓу облак и земја.",
+    "en": {
+      "question": "What is lightning?",
+      "answer": "A large electric discharge",
+      "wrong": [
+        "A fallen meteor",
+        "A reflection of the Sun",
+        "A burning cloud"
+      ],
+      "explanation": "Between clouds or cloud and ground."
+    }
+  },
+  {
+    "category": "Електрични полнежи",
+    "question": "Кој полнеж го има електронот?",
+    "answer": "Негативен",
+    "wrong": [
+      "Позитивен",
+      "Нема полнеж",
+      "Променлив"
+    ],
+    "explanation": "Протонот е позитивен.",
+    "en": {
+      "question": "What charge does the electron have?",
+      "answer": "Negative",
+      "wrong": [
+        "Positive",
+        "None",
+        "Changing"
+      ],
+      "explanation": "The proton is positive."
+    }
+  },
+  {
+    "category": "Електрични полнежи",
+    "question": "Во која единица се мери полнежот?",
+    "answer": "Кулон",
+    "wrong": [
+      "Волт",
+      "Ампер",
+      "Ом"
+    ],
+    "explanation": "Ознака C.",
+    "en": {
+      "question": "In which unit is charge measured?",
+      "answer": "Coulomb",
+      "wrong": [
+        "Volt",
+        "Ampere",
+        "Ohm"
+      ],
+      "explanation": "Its symbol is C."
+    }
+  },
+  {
+    "category": "Електрични полнежи",
+    "question": "За што служи громобранот?",
+    "answer": "Безбедно ја води молњата во земја",
+    "wrong": [
+      "Привлекува дожд",
+      "Свети ноќе",
+      "Мери ветер"
+    ],
+    "explanation": "Го измислил Бенџамин Френклин.",
+    "en": {
+      "question": "What does a lightning rod do?",
+      "answer": "Leads lightning safely to the ground",
+      "wrong": [
+        "Attracts rain",
+        "Shines at night",
+        "Measures wind"
+      ],
+      "explanation": "Benjamin Franklin invented it."
+    }
+  },
+  {
+    "category": "Струја и напон",
+    "question": "Што е електрична струја?",
+    "answer": "Насочено движење на полнежи",
+    "wrong": [
+      "Мирување на полнежи",
+      "Вид светлина",
+      "Топол воздух"
+    ],
+    "explanation": "Во метали се движат електрони.",
+    "en": {
+      "question": "What is electric current?",
+      "answer": "Directed motion of charges",
+      "wrong": [
+        "Charges at rest",
+        "A kind of light",
+        "Hot air"
+      ],
+      "explanation": "In metals electrons move."
+    }
+  },
+  {
+    "category": "Струја и напон",
+    "question": "Со која единица се мери електричниот напон?",
+    "answer": "Волт",
+    "wrong": [
+      "Ампер",
+      "Џул",
+      "Херц"
+    ],
+    "explanation": "Ознака V.",
+    "en": {
+      "question": "Which unit measures electric voltage?",
+      "answer": "Volt",
+      "wrong": [
+        "Ampere",
+        "Joule",
+        "Hertz"
+      ],
+      "explanation": "Its symbol is V."
+    }
+  },
+  {
+    "category": "Струја и напон",
+    "question": "Колкав е напонот во домашните штекери во Македонија?",
+    "answer": "230 V",
+    "wrong": [
+      "12 V",
+      "1 000 V",
+      "50 V"
+    ],
+    "explanation": "Со фреквенција 50 Hz.",
+    "en": {
+      "question": "What is the mains voltage in homes in North Macedonia?",
+      "answer": "230 V",
+      "wrong": [
+        "12 V",
+        "1,000 V",
+        "50 V"
+      ],
+      "explanation": "At a frequency of 50 Hz."
+    }
+  },
+  {
+    "category": "Струја и напон",
+    "question": "Колкав напон има обична AA батерија?",
+    "answer": "1,5 V",
+    "wrong": [
+      "9 V",
+      "230 V",
+      "12 V"
+    ],
+    "explanation": "Автомобилскиот акумулатор има околу 12 V.",
+    "en": {
+      "question": "What is the voltage of an ordinary AA battery?",
+      "answer": "1.5 V",
+      "wrong": [
+        "9 V",
+        "230 V",
+        "12 V"
+      ],
+      "explanation": "A car battery has about 12 V."
+    }
+  },
+  {
+    "category": "Струја и напон",
+    "question": "Со кој инструмент се мери напон?",
+    "answer": "Волтметар",
+    "wrong": [
+      "Амперметар",
+      "Термометар",
+      "Манометар"
+    ],
+    "explanation": "Се врзува паралелно.",
+    "en": {
+      "question": "Which instrument measures voltage?",
+      "answer": "A voltmeter",
+      "wrong": [
+        "An ammeter",
+        "A thermometer",
+        "A manometer"
+      ],
+      "explanation": "It is connected in parallel."
+    }
+  },
+  {
+    "category": "Струја и напон",
+    "question": "Што мери амперметарот?",
+    "answer": "Јачина на струја",
+    "wrong": [
+      "Напон",
+      "Моќност",
+      "Температура"
+    ],
+    "explanation": "Се врзува редно.",
+    "en": {
+      "question": "What does an ammeter measure?",
+      "answer": "Current",
+      "wrong": [
+        "Voltage",
+        "Power",
+        "Temperature"
+      ],
+      "explanation": "It is connected in series."
+    }
+  },
+  {
+    "category": "Струја и напон",
+    "question": "Каква струја дава батеријата?",
+    "answer": "Еднонасочна",
+    "wrong": [
+      "Наизменична",
+      "Кружна",
+      "Звучна"
+    ],
+    "explanation": "Ознака DC.",
+    "en": {
+      "question": "What kind of current does a battery give?",
+      "answer": "Direct",
+      "wrong": [
+        "Alternating",
+        "Circular",
+        "Sound"
+      ],
+      "explanation": "It is marked DC."
+    }
+  },
+  {
+    "category": "Спроводници",
+    "question": "Кој материјал добро спроведува струја?",
+    "answer": "Бакар",
+    "wrong": [
+      "Дрво",
+      "Гума",
+      "Стакло"
+    ],
+    "explanation": "Затоа каблите се од бакар.",
+    "en": {
+      "question": "Which material conducts electricity well?",
+      "answer": "Copper",
+      "wrong": [
+        "Wood",
+        "Rubber",
+        "Glass"
+      ],
+      "explanation": "That is why cables are made of copper."
+    }
+  },
+  {
+    "category": "Спроводници",
+    "question": "Кој материјал е изолатор?",
+    "answer": "Пластика",
+    "wrong": [
+      "Железо",
+      "Алуминиум",
+      "Сребро"
+    ],
+    "explanation": "Каблите се обвиткани со неа.",
+    "en": {
+      "question": "Which material is an insulator?",
+      "answer": "Plastic",
+      "wrong": [
+        "Iron",
+        "Aluminium",
+        "Silver"
+      ],
+      "explanation": "Cables are coated with it."
+    }
+  },
+  {
+    "category": "Спроводници",
+    "question": "Зошто електричарот носи гумени ракавици?",
+    "answer": "Гумата не спроведува струја",
+    "wrong": [
+      "Гумата е топла",
+      "За да не се валка",
+      "Гумата е магнет"
+    ],
+    "explanation": "Заштита од струен удар.",
+    "en": {
+      "question": "Why does an electrician wear rubber gloves?",
+      "answer": "Rubber does not conduct",
+      "wrong": [
+        "Rubber is warm",
+        "To keep clean",
+        "Rubber is magnetic"
+      ],
+      "explanation": "Protection from electric shock."
+    }
+  },
+  {
+    "category": "Спроводници",
+    "question": "Кој метал е најдобар спроводник на струја на собна температура?",
+    "answer": "Сребро",
+    "wrong": [
+      "Железо",
+      "Олово",
+      "Титан"
+    ],
+    "explanation": "Бакарот е веднаш по него и поевтин.",
+    "en": {
+      "question": "Which metal conducts electricity best at room temperature?",
+      "answer": "Silver",
+      "wrong": [
+        "Iron",
+        "Lead",
+        "Titanium"
+      ],
+      "explanation": "Copper is close behind and cheaper."
+    }
+  },
+  {
+    "category": "Спроводници",
+    "question": "Зошто не смее да се допираат апарати со влажни раце?",
+    "answer": "Водата ја олеснува струјата низ телото",
+    "wrong": [
+      "Апаратот се лади",
+      "Рацете се лизгаат само",
+      "Водата е изолатор"
+    ],
+    "explanation": "Влажната кожа има помал отпор.",
+    "en": {
+      "question": "Why should appliances not be touched with wet hands?",
+      "answer": "Water helps current pass through the body",
+      "wrong": [
+        "The appliance cools",
+        "Hands only slip",
+        "Water is an insulator"
+      ],
+      "explanation": "Wet skin has lower resistance."
+    }
+  },
+  {
+    "category": "Спроводници",
+    "question": "Што е полупроводник?",
+    "answer": "Материјал меѓу спроводник и изолатор",
+    "wrong": [
+      "Скршен кабел",
+      "Половина метар жица",
+      "Вид магнет"
+    ],
+    "explanation": "Силициумот е најпознат.",
+    "en": {
+      "question": "What is a semiconductor?",
+      "answer": "A material between conductor and insulator",
+      "wrong": [
+        "A broken cable",
+        "Half a metre of wire",
+        "A kind of magnet"
+      ],
+      "explanation": "Silicon is the best known."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Што мора да важи за да свети сијалица?",
+    "answer": "Колото да е затворено",
+    "wrong": [
+      "Колото да е отворено",
+      "Батеријата да е празна",
+      "Да нема жици"
+    ],
+    "explanation": "Струјата тече само низ затворено коло.",
+    "en": {
+      "question": "What must be true for a bulb to light?",
+      "answer": "The circuit is closed",
+      "wrong": [
+        "The circuit is open",
+        "The battery is flat",
+        "There are no wires"
+      ],
+      "explanation": "Current flows only in a closed circuit."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Што прави прекинувачот?",
+    "answer": "Го отвора и затвора колото",
+    "wrong": [
+      "Создава струја",
+      "Складира полнеж",
+      "Го мери напонот"
+    ],
+    "explanation": "Со него се пали и гаси светло.",
+    "en": {
+      "question": "What does a switch do?",
+      "answer": "Opens and closes the circuit",
+      "wrong": [
+        "Produces current",
+        "Stores charge",
+        "Measures voltage"
+      ],
+      "explanation": "It turns a light on and off."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Две сијалици се врзани редно. Едната изгорува. Што станува со другата?",
+    "answer": "Гасне",
+    "wrong": [
+      "Свети посилно",
+      "Свети исто",
+      "Експлодира"
+    ],
+    "explanation": "Колото е прекинато.",
+    "en": {
+      "question": "Two bulbs are in series and one burns out. What happens to the other?",
+      "answer": "It goes out",
+      "wrong": [
+        "It gets brighter",
+        "It stays the same",
+        "It explodes"
+      ],
+      "explanation": "The circuit is broken."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Две сијалици се врзани паралелно. Едната изгорува. Што станува со другата?",
+    "answer": "И понатаму свети",
+    "wrong": [
+      "Гасне",
+      "Свети на половина",
+      "Се топи"
+    ],
+    "explanation": "Има своја гранка.",
+    "en": {
+      "question": "Two bulbs are in parallel and one burns out. What happens to the other?",
+      "answer": "It keeps shining",
+      "wrong": [
+        "It goes out",
+        "It shines at half",
+        "It melts"
+      ],
+      "explanation": "It has its own branch."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Како се поврзани штекерите во домот?",
+    "answer": "Паралелно",
+    "wrong": [
+      "Редно",
+      "Не се поврзани",
+      "Во круг без струја"
+    ],
+    "explanation": "Секој уред добива 230 V и работи независно.",
+    "en": {
+      "question": "How are the sockets in a home connected?",
+      "answer": "In parallel",
+      "wrong": [
+        "In series",
+        "Not at all",
+        "In a loop without current"
+      ],
+      "explanation": "Each device gets full voltage and works independently."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "За што служи осигурувачот?",
+    "answer": "Го прекинува колото при преголема струја",
+    "wrong": [
+      "Го зголемува напонот",
+      "Штеди пари",
+      "Ја мери потрошувачката"
+    ],
+    "explanation": "Спречува прегревање и пожар.",
+    "en": {
+      "question": "What is a fuse for?",
+      "answer": "It breaks the circuit if current is too high",
+      "wrong": [
+        "It raises the voltage",
+        "It saves money",
+        "It meters usage"
+      ],
+      "explanation": "It prevents overheating and fire."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Што е краток спој?",
+    "answer": "Струјата тече по пат со многу мал отпор",
+    "wrong": [
+      "Кратка жица",
+      "Празна батерија",
+      "Исклучен уред"
+    ],
+    "explanation": "Струјата станува опасно голема.",
+    "en": {
+      "question": "What is a short circuit?",
+      "answer": "Current takes a path of very low resistance",
+      "wrong": [
+        "A short wire",
+        "An empty battery",
+        "A switched-off device"
+      ],
+      "explanation": "The current becomes dangerously large."
+    }
+  },
+  {
+    "category": "Омов закон",
+    "question": "Во која единица се мери електричниот отпор?",
+    "answer": "Ом",
+    "wrong": [
+      "Волт",
+      "Ампер",
+      "Ват"
+    ],
+    "explanation": "Ознака Ω.",
+    "en": {
+      "question": "In which unit is electrical resistance measured?",
+      "answer": "Ohm",
+      "wrong": [
+        "Volt",
+        "Ampere",
+        "Watt"
+      ],
+      "explanation": "Its symbol is Ω."
+    }
+  },
+  {
+    "category": "Омов закон",
+    "question": "Напон 12 V, отпор 4 Ω. Колкава е струјата?",
+    "answer": "3 A",
+    "wrong": [
+      "48 A",
+      "8 A",
+      "0,33 A"
+    ],
+    "explanation": "I = U / R.",
+    "en": {
+      "question": "The voltage is 12 V and the resistance 4 Ω. What is the current?",
+      "answer": "3 A",
+      "wrong": [
+        "48 A",
+        "8 A",
+        "0.33 A"
+      ],
+      "explanation": "I = V / R."
+    }
+  },
+  {
+    "category": "Омов закон",
+    "question": "Струја 2 A низ отпорник од 5 Ω. Колкав е напонот?",
+    "answer": "10 V",
+    "wrong": [
+      "7 V",
+      "2,5 V",
+      "3 V"
+    ],
+    "explanation": "U = I · R.",
+    "en": {
+      "question": "A current of 2 A flows through 5 Ω. What is the voltage?",
+      "answer": "10 V",
+      "wrong": [
+        "7 V",
+        "2.5 V",
+        "3 V"
+      ],
+      "explanation": "V = I · R."
+    }
+  },
+  {
+    "category": "Омов закон",
+    "question": "Напон 230 V, струја 2 A. Колкав е отпорот?",
+    "answer": "115 Ω",
+    "wrong": [
+      "460 Ω",
+      "232 Ω",
+      "228 Ω"
+    ],
+    "explanation": "R = U / I.",
+    "en": {
+      "question": "The voltage is 230 V and the current 2 A. What is the resistance?",
+      "answer": "115 Ω",
+      "wrong": [
+        "460 Ω",
+        "232 Ω",
+        "228 Ω"
+      ],
+      "explanation": "R = V / I."
+    }
+  },
+  {
+    "category": "Омов закон",
+    "question": "Отпорот се зголемува, а напонот е ист. Што прави струјата?",
+    "answer": "Се намалува",
+    "wrong": [
+      "Се зголемува",
+      "Не се менува",
+      "Станува наизменична"
+    ],
+    "explanation": "I = U / R.",
+    "en": {
+      "question": "Resistance rises at the same voltage. What does the current do?",
+      "answer": "It falls",
+      "wrong": [
+        "It rises",
+        "It stays the same",
+        "It starts alternating"
+      ],
+      "explanation": "I = V / R."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Во која единица се изразува моќноста на бојлерот?",
+    "answer": "Ват",
+    "wrong": [
+      "Волт",
+      "Литар",
+      "Ом"
+    ],
+    "explanation": "На пример, 2 000 W.",
+    "en": {
+      "question": "In which unit is a boiler's power given?",
+      "answer": "Watt",
+      "wrong": [
+        "Volt",
+        "Litre",
+        "Ohm"
+      ],
+      "explanation": "For example 2,000 W."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Уред од 1 000 W работи 2 часа. Колку енергија троши?",
+    "answer": "2 kWh",
+    "wrong": [
+      "500 kWh",
+      "1 002 kWh",
+      "0,5 kWh"
+    ],
+    "explanation": "1 kW · 2 h.",
+    "en": {
+      "question": "A 1,000 W device runs for 2 hours. How much energy does it use?",
+      "answer": "2 kWh",
+      "wrong": [
+        "500 kWh",
+        "1,002 kWh",
+        "0.5 kWh"
+      ],
+      "explanation": "1 kW · 2 h."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Што плаќаме на сметката за струја?",
+    "answer": "Киловат-часови",
+    "wrong": [
+      "Волти",
+      "Ампери",
+      "Оми"
+    ],
+    "explanation": "Тоа е енергија.",
+    "en": {
+      "question": "What do we pay for on an electricity bill?",
+      "answer": "Kilowatt-hours",
+      "wrong": [
+        "Volts",
+        "Amperes",
+        "Ohms"
+      ],
+      "explanation": "It is energy."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Која сијалица троши најмалку за иста светлина?",
+    "answer": "LED",
+    "wrong": [
+      "Со вжарена нишка",
+      "Халогена",
+      "Свеќа"
+    ],
+    "explanation": "Малку се претвора во топлина.",
+    "en": {
+      "question": "Which bulb uses the least for the same light?",
+      "answer": "LED",
+      "wrong": [
+        "Incandescent",
+        "Halogen",
+        "A candle"
+      ],
+      "explanation": "Little is lost as heat."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Кој предмет го привлекува магнетот?",
+    "answer": "Железен клинец",
+    "wrong": [
+      "Дрвено моливче",
+      "Пластична чаша",
+      "Хартија"
+    ],
+    "explanation": "Магнетот привлекува железо, никел и кобалт.",
+    "en": {
+      "question": "Which object does a magnet attract?",
+      "answer": "An iron nail",
+      "wrong": [
+        "A wooden pencil",
+        "A plastic cup",
+        "Paper"
+      ],
+      "explanation": "Magnets attract iron, nickel and cobalt."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Зошто иглата на компасот покажува север?",
+    "answer": "Земјата има магнетно поле",
+    "wrong": [
+      "Северот е студен",
+      "Ѕвездите ја влечат",
+      "Иглата е тешка"
+    ],
+    "explanation": "Земјата е како голем магнет.",
+    "en": {
+      "question": "Why does a compass needle point north?",
+      "answer": "The Earth has a magnetic field",
+      "wrong": [
+        "The north is cold",
+        "Stars pull it",
+        "The needle is heavy"
+      ],
+      "explanation": "The Earth is like a giant magnet."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Магнет се крши на половина. Што се добива?",
+    "answer": "Два магнети, секој со два пола",
+    "wrong": [
+      "Еден северен и еден јужен дел",
+      "Два немагнетни дела",
+      "Еден магнет"
+    ],
+    "explanation": "Половите не може да се раздвојат.",
+    "en": {
+      "question": "A magnet is broken in half. What do you get?",
+      "answer": "Two magnets, each with two poles",
+      "wrong": [
+        "One north and one south piece",
+        "Two non-magnetic pieces",
+        "One magnet"
+      ],
+      "explanation": "The poles cannot be separated."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Што е електромагнет?",
+    "answer": "Калем што е магнет додека тече струја",
+    "wrong": [
+      "Магнет од пластика",
+      "Многу стар магнет",
+      "Батерија"
+    ],
+    "explanation": "Се користи во дигалки за старо железо.",
+    "en": {
+      "question": "What is an electromagnet?",
+      "answer": "A coil that is a magnet while current flows",
+      "wrong": [
+        "A plastic magnet",
+        "A very old magnet",
+        "A battery"
+      ],
+      "explanation": "Used in scrapyard cranes."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Кој уред ја претвора електричната енергија во движење?",
+    "answer": "Електромотор",
+    "wrong": [
+      "Генератор",
+      "Батерија",
+      "Сијалица"
+    ],
+    "explanation": "Генераторот прави обратно.",
+    "en": {
+      "question": "Which device turns electrical energy into motion?",
+      "answer": "An electric motor",
+      "wrong": [
+        "A generator",
+        "A battery",
+        "A bulb"
+      ],
+      "explanation": "A generator does the opposite."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој научник со српско потекло ја развил наизменичната струја?",
+    "answer": "Никола Тесла",
+    "wrong": [
+      "Томас Едисон",
+      "Михајло Пупин",
+      "Руѓер Бошковиќ"
+    ],
+    "explanation": "Работел со компанијата Вестингхаус.",
+    "en": {
+      "question": "Which scientist of Serbian origin developed alternating current systems?",
+      "answer": "Nikola Tesla",
+      "wrong": [
+        "Thomas Edison",
+        "Mihajlo Pupin",
+        "Ruđer Bošković"
+      ],
+      "explanation": "He worked with the Westinghouse company."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој ја направил првата батерија?",
+    "answer": "Алесандро Волта",
+    "wrong": [
+      "Георг Ом",
+      "Ампер",
+      "Кулон"
+    ],
+    "explanation": "Волтиниот столб, 1800 година.",
+    "en": {
+      "question": "Who made the first battery?",
+      "answer": "Alessandro Volta",
+      "wrong": [
+        "Georg Ohm",
+        "Ampère",
+        "Coulomb"
+      ],
+      "explanation": "The voltaic pile, 1800."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Што прво се прави пред замена на сијалица?",
+    "answer": "Се исклучува струјата",
+    "wrong": [
+      "Се навлажнуваат рацете",
+      "Се удира по сијалицата",
+      "Се отвора прозорец"
+    ],
+    "explanation": "Така нема опасност од струен удар.",
+    "en": {
+      "question": "What is done first before changing a light bulb?",
+      "answer": "The power is switched off",
+      "wrong": [
+        "Hands are wetted",
+        "The bulb is tapped",
+        "A window is opened"
+      ],
+      "explanation": "So there is no risk of electric shock."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Некого го тресе струја. Што е првата помош?",
+    "answer": "Да се исклучи напојувањето",
+    "wrong": [
+      "Да се фати за рака",
+      "Да се полее со вода",
+      "Да се чека"
+    ],
+    "explanation": "Допирот би го повредил и спасувачот.",
+    "en": {
+      "question": "Someone is being electrocuted. What is the first step?",
+      "answer": "Cut off the power",
+      "wrong": [
+        "Grab their hand",
+        "Pour water on them",
+        "Wait"
+      ],
+      "explanation": "Touching them would harm the rescuer too."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Зошто не се вклучуваат премногу уреди во ист продолжен кабел?",
+    "answer": "Кабелот може да се прегрее",
+    "wrong": [
+      "Уредите се мешаат",
+      "Напонот се удвојува",
+      "Кабелот се скратува"
+    ],
+    "explanation": "Струјата се собира.",
+    "en": {
+      "question": "Why not plug too many devices into one extension lead?",
+      "answer": "The cable may overheat",
+      "wrong": [
+        "The devices mix up",
+        "The voltage doubles",
+        "The cable shrinks"
+      ],
+      "explanation": "The currents add up."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Која жица ја штити личноста од струен удар при дефект?",
+    "answer": "Заземјувањето",
+    "wrong": [
+      "Фазата",
+      "Нулата",
+      "Антената"
+    ],
+    "explanation": "Обично е жолто-зелена.",
+    "en": {
+      "question": "Which wire protects people from shock when a fault occurs?",
+      "answer": "The earth wire",
+      "wrong": [
+        "The live wire",
+        "The neutral wire",
+        "The aerial"
+      ],
+      "explanation": "It is usually yellow and green."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Каде е најбезбедно за време на грмотевици?",
+    "answer": "Во затворен автомобил или куќа",
+    "wrong": [
+      "Под осамено дрво",
+      "Во езеро",
+      "На врв од рид"
+    ],
+    "explanation": "Металната каросерија ја спроведува струјата околу нас.",
+    "en": {
+      "question": "Where is it safest during a thunderstorm?",
+      "answer": "In a closed car or house",
+      "wrong": [
+        "Under a lone tree",
+        "In a lake",
+        "On a hilltop"
+      ],
+      "explanation": "The metal body leads the current around us."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Кога северен пол се доближува до јужен пол, тие:",
+    "answer": "се привлекуваат",
+    "wrong": [
+      "се одбиваат",
+      "се топат",
+      "не реагираат"
+    ],
+    "explanation": "Спротивните полови се привлекуваат.",
+    "en": {
+      "question": "When a north pole approaches a south pole they:",
+      "answer": "attract",
+      "wrong": [
+        "repel",
+        "melt",
+        "do nothing"
+      ],
+      "explanation": "Opposite poles attract."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Кој метал НЕ го привлекува обичен магнет?",
+    "answer": "Алуминиум",
+    "wrong": [
+      "Железо",
+      "Никел",
+      "Кобалт"
+    ],
+    "explanation": "Затоа лименките од алуминиум не се лепат.",
+    "en": {
+      "question": "Which metal is NOT attracted by an ordinary magnet?",
+      "answer": "Aluminium",
+      "wrong": [
+        "Iron",
+        "Nickel",
+        "Cobalt"
+      ],
+      "explanation": "That is why aluminium cans do not stick."
+    }
+  }
+]

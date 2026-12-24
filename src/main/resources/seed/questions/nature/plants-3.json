@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Растителни хормони",
+    "question": "Кој хормон го поттикнува издолжувањето на клетките и виткањето кон светлина?",
+    "answer": "Ауксин",
+    "wrong": [
+      "Етилен",
+      "Апсцисинска киселина",
+      "Цитокинин"
+    ],
+    "explanation": "Се собира на темната страна.",
+    "en": {
+      "question": "Which hormone drives cell elongation and bending towards light?",
+      "answer": "Auxin",
+      "wrong": [
+        "Ethylene",
+        "Abscisic acid",
+        "Cytokinin"
+      ],
+      "explanation": "It gathers on the shaded side."
+    }
+  },
+  {
+    "category": "Растителни хормони",
+    "question": "Кој хормон ги затвора стомите при суша?",
+    "answer": "Апсцисинска киселина",
+    "wrong": [
+      "Ауксин",
+      "Гиберелин",
+      "Цитокинин"
+    ],
+    "explanation": "Клетките-чувари го губат тургорот.",
+    "en": {
+      "question": "Which hormone closes stomata in drought?",
+      "answer": "Abscisic acid",
+      "wrong": [
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin"
+      ],
+      "explanation": "Guard cells lose turgor."
+    }
+  },
+  {
+    "category": "Растителни хормони",
+    "question": "Гиберелините се открити преку болест на оризот што предизвикувала:",
+    "answer": "претерано издолжување на стеблото",
+    "wrong": [
+      "сини листови",
+      "губење на корен",
+      "рано цутење"
+    ],
+    "explanation": "Габата Gibberella во Јапонија.",
+    "en": {
+      "question": "Gibberellins were found through a rice disease causing:",
+      "answer": "overly long stems",
+      "wrong": [
+        "blue leaves",
+        "loss of roots",
+        "early flowering"
+      ],
+      "explanation": "The fungus Gibberella in Japan."
+    }
+  },
+  {
+    "category": "Растителни хормони",
+    "question": "Ако се отсече врвот на стеблото:",
+    "answer": "почнуваат да растат страничните гранки",
+    "wrong": [
+      "растението веднаш умира",
+      "коренот се претвора во стебло",
+      "листовите паѓаат"
+    ],
+    "explanation": "Престанува апикалната доминација.",
+    "en": {
+      "question": "If the tip of a stem is cut off:",
+      "answer": "side branches start to grow",
+      "wrong": [
+        "the plant dies at once",
+        "the root becomes a stem",
+        "all leaves drop"
+      ],
+      "explanation": "Apical dominance ends."
+    }
+  },
+  {
+    "category": "Растителни хормони",
+    "question": "Однос со многу цитокинин и малку ауксин во култура на ткиво поттикнува:",
+    "answer": "развој на изданоци",
+    "wrong": [
+      "развој на корен",
+      "смрт на клетки",
+      "плодови"
+    ],
+    "explanation": "Обратниот однос дава корени.",
+    "en": {
+      "question": "In tissue culture, high cytokinin and low auxin favour:",
+      "answer": "shoots",
+      "wrong": [
+        "roots",
+        "cell death",
+        "fruit"
+      ],
+      "explanation": "The reverse ratio gives roots."
+    }
+  },
+  {
+    "category": "Растителни хормони",
+    "question": "Во складиштата за јаболка се користи 1-метилциклопропен за да:",
+    "answer": "го блокираат дејството на етиленот",
+    "wrong": [
+      "го забрзаат зреењето",
+      "ги обојат плодовите",
+      "ги уништат семките"
+    ],
+    "explanation": "Плодовите остануваат свежи подолго.",
+    "en": {
+      "question": "Apple stores use 1-methylcyclopropene to:",
+      "answer": "block the action of ethylene",
+      "wrong": [
+        "speed up ripening",
+        "colour the fruit",
+        "destroy the seeds"
+      ],
+      "explanation": "The fruit stays fresh longer."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Пченката и шеќерната трска користат:",
+    "answer": "C4-фотосинтеза",
+    "wrong": [
+      "C3-фотосинтеза",
+      "CAM-фотосинтеза",
+      "хемосинтеза"
+    ],
+    "explanation": "Поефикасна на топло и силна светлина.",
+    "en": {
+      "question": "Maize and sugar cane use:",
+      "answer": "C4 photosynthesis",
+      "wrong": [
+        "C3 photosynthesis",
+        "CAM photosynthesis",
+        "chemosynthesis"
+      ],
+      "explanation": "It is more efficient in heat and bright light."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Кактусите ги отвораат стомите ноќе. Како се вика тој тип фотосинтеза?",
+    "answer": "CAM",
+    "wrong": [
+      "C3",
+      "C4",
+      "Анаеробна"
+    ],
+    "explanation": "CO₂ се складира како јаболчна киселина.",
+    "en": {
+      "question": "Cacti open their stomata at night. Which type of photosynthesis is this?",
+      "answer": "CAM",
+      "wrong": [
+        "C3",
+        "C4",
+        "Anaerobic"
+      ],
+      "explanation": "CO₂ is stored as malic acid."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Фотореспирацијата се јавува кога рубиско:",
+    "answer": "врзува кислород наместо CO₂",
+    "wrong": [
+      "се распаѓа во вода",
+      "создава премногу шеќер",
+      "работи ноќе"
+    ],
+    "explanation": "Се зголемува на жештина.",
+    "en": {
+      "question": "Photorespiration occurs when rubisco:",
+      "answer": "binds oxygen instead of CO₂",
+      "wrong": [
+        "dissolves in water",
+        "makes too much sugar",
+        "works at night"
+      ],
+      "explanation": "It rises in hot weather."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Компензациската точка е јачина на светлина при која:",
+    "answer": "фотосинтезата и дишењето се изедначени",
+    "wrong": [
+      "растението престанува да дише",
+      "листот гори",
+      "стомите се затвораат засекогаш"
+    ],
+    "explanation": "Нема нето-размена на CO₂.",
+    "en": {
+      "question": "The light compensation point is where:",
+      "answer": "photosynthesis equals respiration",
+      "wrong": [
+        "the plant stops respiring",
+        "the leaf burns",
+        "stomata close for good"
+      ],
+      "explanation": "There is no net CO₂ exchange."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Клетките на венечната обвивка (bundle sheath) кај C4-растенијата служат за:",
+    "answer": "концентрирање CO₂ околу рубиско",
+    "wrong": [
+      "складирање вода",
+      "заштита од инсекти",
+      "создавање полен"
+    ],
+    "explanation": "„Кранц“-анатомија.",
+    "en": {
+      "question": "Bundle sheath cells in C4 plants:",
+      "answer": "concentrate CO₂ around rubisco",
+      "wrong": [
+        "store water",
+        "protect from insects",
+        "make pollen"
+      ],
+      "explanation": "This is Kranz anatomy."
+    }
+  },
+  {
+    "category": "Фотосинтеза",
+    "question": "Растение во затворен сад со светлина ослободува 6 mg O₂/h, а во мрак троши 2 mg/h. Колкава е вкупната фотосинтеза?",
+    "answer": "8 mg/h",
+    "wrong": [
+      "4 mg/h",
+      "6 mg/h",
+      "12 mg/h"
+    ],
+    "explanation": "Нето плус дишење.",
+    "en": {
+      "question": "In light a plant releases 6 mg O₂/h; in the dark it uses 2 mg/h. What is gross photosynthesis?",
+      "answer": "8 mg/h",
+      "wrong": [
+        "4 mg/h",
+        "6 mg/h",
+        "12 mg/h"
+      ],
+      "explanation": "Net plus respiration."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Водата се крева до врвот на високо дрво главно поради:",
+    "answer": "влечење од испарувањето во листовите",
+    "wrong": [
+      "пумпање на коренот со ритмично стегање",
+      "притисок од ветрот врз круната",
+      "привлекување од Месечината ноќе"
+    ],
+    "explanation": "Теорија на кохезија и тензија.",
+    "en": {
+      "question": "Water rises to the top of a tall tree mainly because of:",
+      "answer": "pull from evaporation in the leaves",
+      "wrong": [
+        "rhythmic pumping by the roots",
+        "wind pressure on the crown",
+        "the pull of the Moon at night"
+      ],
+      "explanation": "The cohesion–tension theory."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Кавитацијата (емболија) во ксилемот е:",
+    "answer": "прекин на водниот столб со меур од воздух",
+    "wrong": [
+      "вишок шеќер",
+      "раст на корен",
+      "напад на инсект"
+    ],
+    "explanation": "Почеста при суша и мраз.",
+    "en": {
+      "question": "Cavitation (embolism) in xylem is:",
+      "answer": "an air bubble breaking the water column",
+      "wrong": [
+        "excess sugar",
+        "root growth",
+        "an insect attack"
+      ],
+      "explanation": "It is common in drought and frost."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Каспариевата лента во коренот:",
+    "answer": "ја принудува водата да мине низ клетките",
+    "wrong": [
+      "складира скроб за зимата",
+      "ги создава новите корени",
+      "ја впива светлината под земја"
+    ],
+    "explanation": "Контролира што влегува во ксилемот.",
+    "en": {
+      "question": "The Casparian strip in roots:",
+      "answer": "forces water to pass through cells",
+      "wrong": [
+        "stores starch for the winter",
+        "produces the new roots",
+        "absorbs light underground"
+      ],
+      "explanation": "It controls what enters the xylem."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Според хипотезата на Минх, сокот во флоемот се движи поради:",
+    "answer": "разлика во притисок меѓу извор и потрошувач",
+    "wrong": [
+      "треперење на листот",
+      "гравитација само",
+      "ветер"
+    ],
+    "explanation": "Шеќерите ја влечат водата со осмоза.",
+    "en": {
+      "question": "By Münch's hypothesis, phloem sap moves because of:",
+      "answer": "a pressure difference between source and sink",
+      "wrong": [
+        "the leaf shaking",
+        "gravity alone",
+        "wind"
+      ],
+      "explanation": "Sugars draw water in by osmosis."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Гутацијата е:",
+    "answer": "истиснување капки вода на работ од листот наутро",
+    "wrong": [
+      "нагло паѓање на листовите во суша",
+      "отворање на цветовите само ноќе",
+      "лачење на нектар за пчелите"
+    ],
+    "explanation": "Поради коренов притисок.",
+    "en": {
+      "question": "Guttation is:",
+      "answer": "water drops pushed out at leaf edges in the morning",
+      "wrong": [
+        "sudden leaf fall in a drought",
+        "flowers opening only at night",
+        "secretion of nectar for bees"
+      ],
+      "explanation": "It is caused by root pressure."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Прстен кора отстранет околу целото стебло го убива дрвото бидејќи:",
+    "answer": "шеќерот не стигнува до коренот",
+    "wrong": [
+      "водата веќе не може да се качува",
+      "низ раната влегува премногу воздух",
+      "стеблото станува премногу лесно"
+    ],
+    "explanation": "Прекинат е флоемот.",
+    "en": {
+      "question": "Removing a full ring of bark kills a tree because:",
+      "answer": "sugar no longer reaches the roots",
+      "wrong": [
+        "water can no longer rise",
+        "too much air enters the wound",
+        "the trunk becomes too light"
+      ],
+      "explanation": "The phloem is cut."
+    }
+  },
+  {
+    "category": "Размножување",
+    "question": "Двојно оплодување кај цветните растенија дава:",
+    "answer": "зигот и ендосперм",
+    "wrong": [
+      "два ембриони",
+      "две шишарки",
+      "два корена"
+    ],
+    "explanation": "Ендоспермот е триплоиден.",
+    "en": {
+      "question": "Double fertilisation in flowering plants gives:",
+      "answer": "a zygote and endosperm",
+      "wrong": [
+        "two embryos",
+        "two cones",
+        "two roots"
+      ],
+      "explanation": "The endosperm is triploid."
+    }
+  },
+  {
+    "category": "Размножување",
+    "question": "Што јадеме кај белото зрно ориз?",
+    "answer": "Ендосперм",
+    "wrong": [
+      "Ембрион",
+      "Семена обвивка",
+      "Котиледон"
+    ],
+    "explanation": "Обвивката и никулецот се отстранети.",
+    "en": {
+      "question": "What do we eat in a white rice grain?",
+      "answer": "Endosperm",
+      "wrong": [
+        "The embryo",
+        "The seed coat",
+        "The cotyledon"
+      ],
+      "explanation": "The bran and germ are removed."
+    }
+  },
+  {
+    "category": "Размножување",
+    "question": "Смената на генерациите значи наизменично:",
+    "answer": "хаплоиден гаметофит и диплоиден спорофит",
+    "wrong": [
+      "машки и женски години",
+      "зимски и летни листови",
+      "корен и стебло"
+    ],
+    "explanation": "Кај мововите преовладува гаметофитот.",
+    "en": {
+      "question": "Alternation of generations means switching between:",
+      "answer": "haploid gametophyte and diploid sporophyte",
+      "wrong": [
+        "male and female years",
+        "winter and summer leaves",
+        "root and stem"
+      ],
+      "explanation": "In mosses the gametophyte dominates."
+    }
+  },
+  {
+    "category": "Размножување",
+    "question": "Самонекомпатибилноста кај растенијата:",
+    "answer": "спречува оплодување со сопствен полен",
+    "wrong": [
+      "ги убива опрашувачите",
+      "забранува цутење",
+      "го зголемува семето"
+    ],
+    "explanation": "Овозможува поголема разновидност.",
+    "en": {
+      "question": "Self-incompatibility in plants:",
+      "answer": "prevents fertilisation by own pollen",
+      "wrong": [
+        "kills pollinators",
+        "stops flowering",
+        "enlarges the seed"
+      ],
+      "explanation": "It promotes diversity."
+    }
+  },
+  {
+    "category": "Размножување",
+    "question": "Растенија со краток ден, како хризантемата, цветаат кога:",
+    "answer": "ноќта е доволно долга",
+    "wrong": [
+      "денот е најдолг",
+      "има дожд",
+      "температурата е над 30 °C"
+    ],
+    "explanation": "Пресудна е должината на непрекинатата темнина.",
+    "en": {
+      "question": "Short-day plants such as chrysanthemums flower when:",
+      "answer": "the night is long enough",
+      "wrong": [
+        "the day is longest",
+        "it rains",
+        "it is above 30 °C"
+      ],
+      "explanation": "Unbroken darkness is what counts."
+    }
+  },
+  {
+    "category": "Размножување",
+    "question": "Кој пигмент ја мери должината на ноќта?",
+    "answer": "Фитохром",
+    "wrong": [
+      "Хлорофил a",
+      "Антоцијанин",
+      "Каротен"
+    ],
+    "explanation": "Постои во форми Pr и Pfr.",
+    "en": {
+      "question": "Which pigment measures night length?",
+      "answer": "Phytochrome",
+      "wrong": [
+        "Chlorophyll a",
+        "Anthocyanin",
+        "Carotene"
+      ],
+      "explanation": "It has Pr and Pfr forms."
+    }
+  },
+  {
+    "category": "Размножување",
+    "question": "Вернализација значи:",
+    "answer": "студен период потребен за цутење",
+    "wrong": [
+      "сушење на семе",
+      "повторно садење",
+      "опрашување со рака"
+    ],
+    "explanation": "На пример, зимската пченица.",
+    "en": {
+      "question": "Vernalisation means:",
+      "answer": "a cold period needed for flowering",
+      "wrong": [
+        "seed drying",
+        "replanting",
+        "hand pollination"
+      ],
+      "explanation": "For example winter wheat."
+    }
+  },
+  {
+    "category": "Размножување",
+    "question": "Семе со дебела обвивка што 'рти дури по пожар е пример за:",
+    "answer": "мирување (дормантност)",
+    "wrong": [
+      "мутација",
+      "паразитизам",
+      "хибридизација"
+    ],
+    "explanation": "Топлината или чадот го прекинуваат.",
+    "en": {
+      "question": "A seed that germinates only after fire shows:",
+      "answer": "dormancy",
+      "wrong": [
+        "mutation",
+        "parasitism",
+        "hybridisation"
+      ],
+      "explanation": "Heat or smoke breaks it."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Лебната пченица е:",
+    "answer": "хексаплоидна (6n)",
+    "wrong": [
+      "диплоидна (2n)",
+      "хаплоидна (n)",
+      "триплоидна (3n)"
+    ],
+    "explanation": "Настанала од три предци.",
+    "en": {
+      "question": "Bread wheat is:",
+      "answer": "hexaploid (6n)",
+      "wrong": [
+        "diploid (2n)",
+        "haploid (n)",
+        "triploid (3n)"
+      ],
+      "explanation": "It came from three ancestors."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Комерцијалните банани немаат семки бидејќи се:",
+    "answer": "триплоидни",
+    "wrong": [
+      "диплоидни",
+      "генетски без ДНК",
+      "незрели"
+    ],
+    "explanation": "Се размножуваат бесполово, па се ранливи.",
+    "en": {
+      "question": "Commercial bananas are seedless because they are:",
+      "answer": "triploid",
+      "wrong": [
+        "diploid",
+        "without DNA",
+        "unripe"
+      ],
+      "explanation": "They are cloned, so they are vulnerable."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Кељ, брокула, карфиол и прокељ се:",
+    "answer": "сорти на ист вид",
+    "wrong": [
+      "четири различни фамилии",
+      "хибриди на компир",
+      "видови мов"
+    ],
+    "explanation": "Brassica oleracea.",
+    "en": {
+      "question": "Kale, broccoli, cauliflower and Brussels sprouts are:",
+      "answer": "varieties of the same species",
+      "wrong": [
+        "four different families",
+        "potato hybrids",
+        "types of moss"
+      ],
+      "explanation": "Brassica oleracea."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Кој научник е „татко на Зелената револуција“ со нискостеблена пченица?",
+    "answer": "Норман Борлог",
+    "wrong": [
+      "Грегор Мендел",
+      "Лутер Бербанк",
+      "Николај Вавилов"
+    ],
+    "explanation": "Нобелова награда за мир 1970.",
+    "en": {
+      "question": "Who is the \"father of the Green Revolution\" with dwarf wheat?",
+      "answer": "Norman Borlaug",
+      "wrong": [
+        "Gregor Mendel",
+        "Luther Burbank",
+        "Nikolai Vavilov"
+      ],
+      "explanation": "The 1970 Nobel Peace Prize."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Вавилов е познат по:",
+    "answer": "центри на потекло на културните растенија",
+    "wrong": [
+      "откривање на хлорофил",
+      "првиот стакленик",
+      "ГМО-соја"
+    ],
+    "explanation": "Создал и огромна банка на семиња.",
+    "en": {
+      "question": "Vavilov is known for:",
+      "answer": "centres of origin of crop plants",
+      "wrong": [
+        "discovering chlorophyll",
+        "the first greenhouse",
+        "GM soybeans"
+      ],
+      "explanation": "He also built a vast seed bank."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Светскиот трезор за семиња се наоѓа во:",
+    "answer": "Свалбард, Норвешка",
+    "wrong": [
+      "Сахара",
+      "Њујорк",
+      "Мадагаскар"
+    ],
+    "explanation": "Во вечен мраз, отворен во 2008 година.",
+    "en": {
+      "question": "The Global Seed Vault is in:",
+      "answer": "Svalbard, Norway",
+      "wrong": [
+        "the Sahara",
+        "New York",
+        "Madagascar"
+      ],
+      "explanation": "In permafrost, opened in 2008."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Bt-пченката е изменета за да:",
+    "answer": "произведува протеин отровен за некои гасеници",
+    "wrong": [
+      "расте под вода",
+      "свети ноќе",
+      "има повеќе вода"
+    ],
+    "explanation": "Генот е од Bacillus thuringiensis.",
+    "en": {
+      "question": "Bt maize is modified to:",
+      "answer": "make a protein toxic to some caterpillars",
+      "wrong": [
+        "grow under water",
+        "glow at night",
+        "hold more water"
+      ],
+      "explanation": "The gene is from Bacillus thuringiensis."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Златниот ориз е создаден за да обезбеди:",
+    "answer": "провитамин A",
+    "wrong": [
+      "двојно повеќе витамин C",
+      "повеќе скроб и шеќер",
+      "протеин како во месото"
+    ],
+    "explanation": "Бојата е од бета-каротен.",
+    "en": {
+      "question": "Golden rice was made to provide:",
+      "answer": "provitamin A",
+      "wrong": [
+        "twice as much vitamin C",
+        "more starch and sugar",
+        "protein like that in meat"
+      ],
+      "explanation": "Its colour comes from beta-carotene."
+    }
+  },
+  {
+    "category": "Генетика и селекција",
+    "question": "Гладта во Ирска од 1845 година ја предизвикал:",
+    "answer": "пламеницата на компирот",
+    "wrong": [
+      "град",
+      "скакулци",
+      "суша на пченица"
+    ],
+    "explanation": "Phytophthora infestans.",
+    "en": {
+      "question": "The Irish famine from 1845 was caused by:",
+      "answer": "potato blight",
+      "wrong": [
+        "hail",
+        "locusts",
+        "a wheat drought"
+      ],
+      "explanation": "Phytophthora infestans."
+    }
+  },
+  {
+    "category": "Прилагодување",
+    "question": "Алелопатија е кога растение:",
+    "answer": "со хемикалии го попречува растот на други",
+    "wrong": [
+      "лови инсекти",
+      "се качува на дрво",
+      "цвета ноќе"
+    ],
+    "explanation": "На пример, оревот со југлон.",
+    "en": {
+      "question": "Allelopathy is when a plant:",
+      "answer": "hampers others with chemicals",
+      "wrong": [
+        "hunts insects",
+        "climbs a tree",
+        "flowers at night"
+      ],
+      "explanation": "For example walnut with juglone."
+    }
+  },
+  {
+    "category": "Прилагодување",
+    "question": "Некои орхидеи личат на женка од пчела за да:",
+    "answer": "го измамат мажјакот да пренесе полен",
+    "wrong": [
+      "ги исплашат птиците",
+      "фатат плен",
+      "ја зачуваат водата"
+    ],
+    "explanation": "Полова измама.",
+    "en": {
+      "question": "Some orchids resemble a female bee to:",
+      "answer": "trick males into carrying pollen",
+      "wrong": [
+        "scare birds",
+        "catch prey",
+        "save water"
+      ],
+      "explanation": "Sexual deception."
+    }
+  },
+  {
+    "category": "Прилагодување",
+    "question": "Акациите во Африка често имаат мравки што:",
+    "answer": "ги бранат од тревопасни животни",
+    "wrong": [
+      "ги јадат корените",
+      "ги носат семињата во море",
+      "го намалуваат дождот"
+    ],
+    "explanation": "Дрвото им дава дом и нектар.",
+    "en": {
+      "question": "African acacias often host ants that:",
+      "answer": "defend them from grazers",
+      "wrong": [
+        "eat their roots",
+        "carry seeds to sea",
+        "bring less rain"
+      ],
+      "explanation": "The tree gives them homes and nectar."
+    }
+  },
+  {
+    "category": "Прилагодување",
+    "question": "Растенијата приспособени на солена почва се викаат:",
+    "answer": "халофити",
+    "wrong": [
+      "ксерофити",
+      "хидрофити",
+      "епифити"
+    ],
+    "explanation": "На пример, соленката.",
+    "en": {
+      "question": "Plants adapted to salty soil are:",
+      "answer": "halophytes",
+      "wrong": [
+        "xerophytes",
+        "hydrophytes",
+        "epiphytes"
+      ],
+      "explanation": "For example glasswort."
+    }
+  },
+  {
+    "category": "Прилагодување",
+    "question": "Ксерофитите често имаат стоми:",
+    "answer": "вдлабнати во листот",
+    "wrong": [
+      "само на цветот",
+      "на коренот",
+      "поголеми од листот"
+    ],
+    "explanation": "Околу нив се задржува влажен воздух.",
+    "en": {
+      "question": "Xerophytes often have stomata that are:",
+      "answer": "sunken in the leaf",
+      "wrong": [
+        "only on the flower",
+        "on the root",
+        "larger than the leaf"
+      ],
+      "explanation": "Moist air stays around them."
+    }
+  },
+  {
+    "category": "Прилагодување",
+    "question": "Стомите кај водните лилјани се наоѓаат:",
+    "answer": "на горната страна од листот",
+    "wrong": [
+      "на долната страна",
+      "на коренот",
+      "ги нема воопшто"
+    ],
+    "explanation": "Долната страна е во вода.",
+    "en": {
+      "question": "Stomata of water lilies are:",
+      "answer": "on the upper leaf surface",
+      "wrong": [
+        "on the lower surface",
+        "on the root",
+        "completely absent"
+      ],
+      "explanation": "The lower side is in water."
+    }
+  },
+  {
+    "category": "Прилагодување",
+    "question": "Никотинот во тутунот му служи на растението за:",
+    "answer": "одбрана од инсекти",
+    "wrong": [
+      "привлекување птици",
+      "боја",
+      "складирање вода"
+    ],
+    "explanation": "Природен инсектицид.",
+    "en": {
+      "question": "Nicotine serves the tobacco plant for:",
+      "answer": "defence against insects",
+      "wrong": [
+        "attracting birds",
+        "colour",
+        "storing water"
+      ],
+      "explanation": "It is a natural insecticide."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Кој бил најверојатно предок на копнените растенија?",
+    "answer": "Зелена алга",
+    "wrong": [
+      "Габа",
+      "Кафеава алга",
+      "Модрозелена бактерија"
+    ],
+    "explanation": "Пред околу 470 милиони години.",
+    "en": {
+      "question": "What was the likely ancestor of land plants?",
+      "answer": "A green alga",
+      "wrong": [
+        "A fungus",
+        "A brown alga",
+        "A cyanobacterium"
+      ],
+      "explanation": "About 470 million years ago."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Камениот јаглен настанал главно од:",
+    "answer": "огромни папратовидни растенија во мочуришта",
+    "wrong": [
+      "остатоци од големи диносауруси",
+      "слоеви мртви морски риби",
+      "оладена вулканска лава"
+    ],
+    "explanation": "Карбон, пред околу 300 милиони години.",
+    "en": {
+      "question": "Coal formed mainly from:",
+      "answer": "giant fern-like plants in swamps",
+      "wrong": [
+        "remains of large dinosaurs",
+        "layers of dead sea fish",
+        "cooled volcanic lava"
+      ],
+      "explanation": "In the Carboniferous, about 300 million years ago."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Цветните растенија станале бројни во:",
+    "answer": "креда",
+    "wrong": [
+      "камбриум",
+      "карбон",
+      "квартар"
+    ],
+    "explanation": "Заедно со опрашувачите.",
+    "en": {
+      "question": "Flowering plants became abundant in the:",
+      "answer": "Cretaceous",
+      "wrong": [
+        "Cambrian",
+        "Carboniferous",
+        "Quaternary"
+      ],
+      "explanation": "Together with pollinators."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Кој процес довел хлоропластите да се слични на цијанобактерии?",
+    "answer": "Ендосимбиоза",
+    "wrong": [
+      "Транспирација",
+      "Мејоза",
+      "Вернализација"
+    ],
+    "explanation": "Имаат своја ДНК и рибозоми.",
+    "en": {
+      "question": "Which process explains why chloroplasts resemble cyanobacteria?",
+      "answer": "Endosymbiosis",
+      "wrong": [
+        "Transpiration",
+        "Meiosis",
+        "Vernalisation"
+      ],
+      "explanation": "They have their own DNA and ribosomes."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Лигнинот бил клучен за копнените растенија бидејќи:",
+    "answer": "дава цврстина и овозможува висок раст",
+    "wrong": [
+      "ги бои цветовите",
+      "привлекува пчели",
+      "ја впива светлината"
+    ],
+    "explanation": "Ги зајакнува спроводните садови.",
+    "en": {
+      "question": "Lignin was vital for land plants because it:",
+      "answer": "gives stiffness and allows tall growth",
+      "wrong": [
+        "colours flowers",
+        "attracts bees",
+        "absorbs light"
+      ],
+      "explanation": "It strengthens conducting vessels."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Цветовите со долга цевка и пеперутките со долго рилче се пример за:",
+    "answer": "коеволуција",
+    "wrong": [
+      "генетски дрифт",
+      "вештачка селекција",
+      "конвергенција"
+    ],
+    "explanation": "Дарвин предвидел таква пеперутка кај орхидеја од Мадагаскар.",
+    "en": {
+      "question": "Long-tubed flowers and long-tongued moths are an example of:",
+      "answer": "coevolution",
+      "wrong": [
+        "genetic drift",
+        "artificial selection",
+        "convergence"
+      ],
+      "explanation": "Darwin predicted such a moth for a Madagascan orchid."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Кактусите во Америка и млечките во Африка личат поради:",
+    "answer": "конвергентна еволуција",
+    "wrong": [
+      "блиско сродство",
+      "хибридизација",
+      "случајно пренесени гени"
+    ],
+    "explanation": "Слични услови во пустина.",
+    "en": {
+      "question": "American cacti and African euphorbias look alike because of:",
+      "answer": "convergent evolution",
+      "wrong": [
+        "close kinship",
+        "hybridisation",
+        "gene transfer"
+      ],
+      "explanation": "Similar desert conditions."
+    }
+  },
+  {
+    "category": "Ботаника во практика",
+    "question": "Растение има пожолтени стари листови, а младите се зелени. Најверојатно му недостига:",
+    "answer": "азот",
+    "wrong": [
+      "калциум",
+      "железо",
+      "бор"
+    ],
+    "explanation": "Азотот се преместува во младите листови.",
+    "en": {
+      "question": "A plant's old leaves turn yellow while young ones stay green. It most likely lacks:",
+      "answer": "nitrogen",
+      "wrong": [
+        "calcium",
+        "iron",
+        "boron"
+      ],
+      "explanation": "Nitrogen is moved to the young leaves."
+    }
+  }
+]

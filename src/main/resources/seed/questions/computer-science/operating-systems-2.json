@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Процеси и нишки",
+    "question": "Која е главната разлика меѓу процес и нишка?",
+    "answer": "Нишките од ист процес делат меморија, процесите не",
+    "wrong": [
+      "Процесите делат меморија, нишките не",
+      "Нишка може да постои без процес",
+      "Процесот е побрз од нишката"
+    ],
+    "explanation": "Затоа комуникацијата меѓу нишки е побрза, но е потребна синхронизација.",
+    "en": {
+      "question": "What is the main difference between a process and a thread?",
+      "answer": "Threads of one process share memory, processes do not",
+      "wrong": [
+        "Processes share memory, threads do not",
+        "A thread can exist without a process",
+        "A process is faster than a thread"
+      ],
+      "explanation": "Thread communication is therefore faster but needs synchronisation."
+    }
+  },
+  {
+    "category": "Процеси и нишки",
+    "question": "Што има секоја нишка посебно за себе?",
+    "answer": "Стек и регистри",
+    "wrong": [
+      "Глобални променливи",
+      "Отворени датотеки",
+      "Динамичка меморија (heap)"
+    ],
+    "explanation": "Heap, кодот и отворените датотеки се заеднички за целиот процес.",
+    "en": {
+      "question": "What does each thread have of its own?",
+      "answer": "A stack and registers",
+      "wrong": [
+        "Global variables",
+        "Open files",
+        "Dynamic memory (heap)"
+      ],
+      "explanation": "The heap, code and open files are shared by the whole process."
+    }
+  },
+  {
+    "category": "Процеси и нишки",
+    "question": "Што е промена на контекст (context switch)?",
+    "answer": "Зачувување на состојбата на еден процес и вчитување на друг",
+    "wrong": [
+      "Преместување на сите податоци од дискот во меморијата",
+      "Менување на корисникот без одјавување од системот",
+      "Прекинување на сите програми освен најважната"
+    ],
+    "explanation": "Премногу чести промени трошат време без корисна работа.",
+    "en": {
+      "question": "What is a context switch?",
+      "answer": "Saving the state of one process and loading another",
+      "wrong": [
+        "Moving all data from the disk into memory",
+        "Switching the user without logging out",
+        "Stopping all programs except the most important one"
+      ],
+      "explanation": "Switching too often wastes time without useful work."
+    }
+  },
+  {
+    "category": "Процеси и нишки",
+    "question": "Процесот чека податоци од диск. Во која состојба е?",
+    "answer": "Блокиран (чека)",
+    "wrong": [
+      "Активен",
+      "Подготвен",
+      "Завршен"
+    ],
+    "explanation": "Кога ќе пристигнат податоците, преминува во состојба „подготвен“.",
+    "en": {
+      "question": "A process is waiting for data from the disk. What state is it in?",
+      "answer": "Blocked (waiting)",
+      "wrong": [
+        "Running",
+        "Ready",
+        "Terminated"
+      ],
+      "explanation": "When the data arrives it moves to the \"ready\" state."
+    }
+  },
+  {
+    "category": "Процеси и нишки",
+    "question": "Што прави системскиот повик fork() во Unix?",
+    "answer": "Создава копија на тековниот процес",
+    "wrong": [
+      "Го завршува процесот",
+      "Отвора датотека",
+      "Ја ослободува меморијата"
+    ],
+    "explanation": "Кај детето враќа 0, а кај родителот бројот на детето (PID).",
+    "en": {
+      "question": "What does the Unix system call fork() do?",
+      "answer": "It creates a copy of the current process",
+      "wrong": [
+        "It ends the process",
+        "It opens a file",
+        "It frees memory"
+      ],
+      "explanation": "It returns 0 in the child and the child's number (PID) in the parent."
+    }
+  },
+  {
+    "category": "Процеси и нишки",
+    "question": "Колку пати ќе се испечати „a“?\n```\nfork();\nfork();\nprintf(\"a\");\n```",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "8"
+    ],
+    "explanation": "По првиот fork има 2 процеси, по вториот 4, а секој печати еднаш.",
+    "en": {
+      "question": "How many times is \"a\" printed?\n```\nfork();\nfork();\nprintf(\"a\");\n```",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "8"
+      ],
+      "explanation": "After the first fork there are 2 processes, after the second 4, and each prints once."
+    }
+  },
+  {
+    "category": "Процеси и нишки",
+    "question": "Што е „зомби“ процес во Unix?",
+    "answer": "Завршен процес чиј статус родителот уште не го прочитал",
+    "wrong": [
+      "Процес што троши цел процесор и не може да се запре",
+      "Скриен процес што го стартувал вирус",
+      "Процес што чека одговор од мрежата"
+    ],
+    "explanation": "Не користи меморија, но останува во табелата на процеси.",
+    "en": {
+      "question": "What is a zombie process in Unix?",
+      "answer": "A finished process whose status the parent has not yet read",
+      "wrong": [
+        "A process that uses a whole CPU and cannot be stopped",
+        "A hidden process started by a virus",
+        "A process waiting for a reply from the network"
+      ],
+      "explanation": "It uses no memory but stays in the process table."
+    }
+  },
+  {
+    "category": "Процеси и нишки",
+    "question": "Која е предноста на прелистувач што секоја картичка ја држи во посебен процес?",
+    "answer": "Ако една картичка падне, другите продолжуваат",
+    "wrong": [
+      "Вкупно се троши многу помалку работна меморија",
+      "Сите картички може да ги делат најавите",
+      "Страниците се вчитуваат и без интернет"
+    ],
+    "explanation": "Цената е поголема потрошувачка на меморија.",
+    "en": {
+      "question": "What is the advantage of a browser that keeps each tab in a separate process?",
+      "answer": "If one tab crashes, the others continue",
+      "wrong": [
+        "Much less memory is used overall",
+        "All tabs can share their logins",
+        "Pages load even without the internet"
+      ],
+      "explanation": "The price is higher memory use."
+    }
+  },
+  {
+    "category": "Распоредување",
+    "question": "Што прави распоредувачот (scheduler)?",
+    "answer": "Одлучува кој процес следен ќе го добие процесорот",
+    "wrong": [
+      "Одредува каде на дискот ќе се запише датотеката",
+      "Го закажува времето за надградба на системот",
+      "Ги подредува прозорците на работната површина"
+    ],
+    "explanation": "Тој се обидува процесорот да е искористен, а корисникот да не чека.",
+    "en": {
+      "question": "What does the scheduler do?",
+      "answer": "It decides which process gets the CPU next",
+      "wrong": [
+        "It decides where on the disk a file is written",
+        "It schedules when the system is updated",
+        "It arranges the windows on the desktop"
+      ],
+      "explanation": "It tries to keep the CPU busy without making the user wait."
+    }
+  },
+  {
+    "category": "Распоредување",
+    "question": "Кај Round Robin секој процес добива:",
+    "answer": "еднаков дел од времето, па оди на крајот од редот",
+    "wrong": [
+      "процесор сè додека не заврши",
+      "време според големината на датотеката",
+      "случаен број чекори"
+    ],
+    "explanation": "Погодно е за системи со многу корисници што чекаат одговор.",
+    "en": {
+      "question": "In Round Robin each process gets:",
+      "answer": "an equal time slice and then goes to the end of the queue",
+      "wrong": [
+        "the CPU until it finishes",
+        "time according to its file size",
+        "a random number of steps"
+      ],
+      "explanation": "It suits systems with many users waiting for a response."
+    }
+  },
+  {
+    "category": "Распоредување",
+    "question": "Процесите траат 24, 3 и 3 ms и доаѓаат по тој ред. Колку е просечното чекање кај FCFS?",
+    "answer": "17 ms",
+    "wrong": [
+      "3 ms",
+      "27 ms",
+      "10 ms"
+    ],
+    "explanation": "Чекањата се 0, 24 и 27, а просекот е 51 / 3.",
+    "en": {
+      "question": "Processes take 24, 3 and 3 ms and arrive in that order. What is the average waiting time with FCFS?",
+      "answer": "17 ms",
+      "wrong": [
+        "3 ms",
+        "27 ms",
+        "10 ms"
+      ],
+      "explanation": "The waits are 0, 24 and 27, so the average is 51 / 3."
+    }
+  },
+  {
+    "category": "Распоредување",
+    "question": "Истите процеси (24, 3, 3 ms) се извршуваат по принципот „најкраткиот прв“. Колку е просечното чекање?",
+    "answer": "3 ms",
+    "wrong": [
+      "17 ms",
+      "10 ms",
+      "6 ms"
+    ],
+    "explanation": "Чекањата се 0, 3 и 6: просекот е 9 / 3.",
+    "en": {
+      "question": "The same processes (24, 3, 3 ms) run \"shortest job first\". What is the average waiting time?",
+      "answer": "3 ms",
+      "wrong": [
+        "17 ms",
+        "10 ms",
+        "6 ms"
+      ],
+      "explanation": "The waits are 0, 3 and 6: the average is 9 / 3."
+    }
+  },
+  {
+    "category": "Распоредување",
+    "question": "Што е изгладнување (starvation)?",
+    "answer": "Процес со низок приоритет никогаш не доаѓа на ред",
+    "wrong": [
+      "Процес што бара повеќе меморија отколку што има",
+      "Два процеса што засекогаш се чекаат еден со друг",
+      "Процесор што работи со намалена брзина"
+    ],
+    "explanation": "Помага „стареење“: приоритетот расте со времето на чекање.",
+    "en": {
+      "question": "What is starvation?",
+      "answer": "A low-priority process never gets its turn",
+      "wrong": [
+        "A process asks for more memory than exists",
+        "Two processes wait for each other forever",
+        "The processor runs at reduced speed"
+      ],
+      "explanation": "\"Ageing\" helps: priority grows with waiting time."
+    }
+  },
+  {
+    "category": "Распоредување",
+    "question": "Што е претприемно (preemptive) распоредување?",
+    "answer": "Системот може да му го одземе процесорот на процесот",
+    "wrong": [
+      "Процесот сам одлучува кога ќе застане",
+      "Секој процес работи до крај",
+      "Процесите се избираат рачно"
+    ],
+    "explanation": "Така една заглавена програма не го блокира целиот компјутер.",
+    "en": {
+      "question": "What is preemptive scheduling?",
+      "answer": "The system can take the CPU away from a process",
+      "wrong": [
+        "A process decides for itself when to stop",
+        "Every process runs to completion",
+        "Processes are chosen by hand"
+      ],
+      "explanation": "That way one stuck program does not block the whole computer."
+    }
+  },
+  {
+    "category": "Меморија",
+    "question": "Што овозможува виртуелната меморија?",
+    "answer": "Секој процес гледа сопствен адресен простор",
+    "wrong": [
+      "Податоците остануваат и по исклучување на струјата",
+      "Процесорот извршува повеќе наредби одеднаш",
+      "Датотеките се читаат без да се отворат"
+    ],
+    "explanation": "Може да се користи и повеќе меморија отколку што физички има.",
+    "en": {
+      "question": "What does virtual memory provide?",
+      "answer": "Each process sees its own address space",
+      "wrong": [
+        "Data survives when the power is turned off",
+        "The processor executes several instructions at once",
+        "Files are read without being opened"
+      ],
+      "explanation": "It also allows more memory to be used than physically exists."
+    }
+  },
+  {
+    "category": "Меморија",
+    "question": "Што се случува при „page fault“?",
+    "answer": "Страницата не е во RAM, па системот ја вчитува",
+    "wrong": [
+      "Страницата е оштетена, па програмата секогаш паѓа",
+      "Процесорот ја прескокнува наредбата и продолжува",
+      "Системот ја брише страницата од дискот"
+    ],
+    "explanation": "По вчитувањето наредбата се повторува и програмата продолжува.",
+    "en": {
+      "question": "What happens on a page fault?",
+      "answer": "The page is not in RAM, so the system loads it",
+      "wrong": [
+        "The page is damaged, so the program always crashes",
+        "The processor skips the instruction and goes on",
+        "The system deletes the page from the disk"
+      ],
+      "explanation": "After loading, the instruction is repeated and the program continues."
+    }
+  },
+  {
+    "category": "Меморија",
+    "question": "Колку страници од 4 KB зафаќа програма од 18 KB?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "4,5",
+      "18"
+    ],
+    "explanation": "18 / 4 = 4,5, а страниците се цели, па се потребни 5.",
+    "en": {
+      "question": "How many 4 KB pages does an 18 KB program take?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "4.5",
+        "18"
+      ],
+      "explanation": "18 / 4 = 4.5, and pages are whole, so 5 are needed."
+    }
+  },
+  {
+    "category": "Меморија",
+    "question": "Што е „thrashing“?",
+    "answer": "Системот повеќе време преместува страници отколку што работи",
+    "wrong": [
+      "Вирус што ги брише датотеките",
+      "Брзо вртење на вентилаторот",
+      "Чистење на дискот"
+    ],
+    "explanation": "Се јавува кога активните програми бараат многу повеќе меморија од достапната.",
+    "en": {
+      "question": "What is thrashing?",
+      "answer": "The system spends more time moving pages than working",
+      "wrong": [
+        "A virus that deletes files",
+        "A fast-spinning fan",
+        "Cleaning the disk"
+      ],
+      "explanation": "It occurs when active programs need far more memory than is available."
+    }
+  },
+  {
+    "category": "Меморија",
+    "question": "Што е истекување на меморија (memory leak)?",
+    "answer": "Програмата зазема меморија и не ја ослободува",
+    "wrong": [
+      "Програмата чита меморија што ѝ припаѓа на друга",
+      "Меморијата се празни кога ќе снема струја",
+      "Податоците од меморијата се праќаат на интернет"
+    ],
+    "explanation": "Програмата постепено станува побавна додека не се рестартира.",
+    "en": {
+      "question": "What is a memory leak?",
+      "answer": "A program takes memory and does not release it",
+      "wrong": [
+        "A program reads memory that belongs to another",
+        "Memory empties when the power fails",
+        "Data in memory is sent over the internet"
+      ],
+      "explanation": "The program gradually slows down until it is restarted."
+    }
+  },
+  {
+    "category": "Меморија",
+    "question": "Кој дел од меморијата се користи за локални променливи и повици на функции?",
+    "answer": "Стек",
+    "wrong": [
+      "Heap",
+      "Кеш на дискот",
+      "BIOS"
+    ],
+    "explanation": "Со премногу длабока рекурзија стекот се преполнува.",
+    "en": {
+      "question": "Which part of memory is used for local variables and function calls?",
+      "answer": "The stack",
+      "wrong": [
+        "The heap",
+        "The disk cache",
+        "BIOS"
+      ],
+      "explanation": "Too deep a recursion overflows the stack."
+    }
+  },
+  {
+    "category": "Меморија",
+    "question": "Што значи грешката „Segmentation fault“?",
+    "answer": "Програмата пристапила до меморија што не ѝ припаѓа",
+    "wrong": [
+      "Програмата се обидела да отвори непостоечка датотека",
+      "Дискот е погрешно поделен на партиции",
+      "Програмата е компајлирана за друг систем"
+    ],
+    "explanation": "Најчеста причина е покажувач со погрешна адреса.",
+    "en": {
+      "question": "What does the error \"Segmentation fault\" mean?",
+      "answer": "The program accessed memory that does not belong to it",
+      "wrong": [
+        "The program tried to open a file that does not exist",
+        "The disk is partitioned incorrectly",
+        "The program was compiled for another system"
+      ],
+      "explanation": "The most common cause is a pointer with a wrong address."
+    }
+  },
+  {
+    "category": "Датотечни системи",
+    "question": "Кој датотечен систем стандардно го користи Windows?",
+    "answer": "NTFS",
+    "wrong": [
+      "ext4",
+      "APFS",
+      "HFS+"
+    ],
+    "explanation": "ext4 е чест на Linux, а APFS на Mac.",
+    "en": {
+      "question": "Which file system does Windows use by default?",
+      "answer": "NTFS",
+      "wrong": [
+        "ext4",
+        "APFS",
+        "HFS+"
+      ],
+      "explanation": "ext4 is common on Linux and APFS on Mac."
+    }
+  },
+  {
+    "category": "Датотечни системи",
+    "question": "Филм од 6 GB не се копира на USB со FAT32 иако има место. Зошто?",
+    "answer": "FAT32 дозволува датотека до 4 GB",
+    "wrong": [
+      "USB-то е заштитено со лозинка",
+      "Филмовите не смеат да се копираат",
+      "FAT32 чува само текст"
+    ],
+    "explanation": "Решение е exFAT или NTFS.",
+    "en": {
+      "question": "A 6 GB film will not copy to a FAT32 USB stick although there is room. Why?",
+      "answer": "FAT32 allows files up to 4 GB",
+      "wrong": [
+        "The stick is password-protected",
+        "Films may not be copied",
+        "FAT32 stores only text"
+      ],
+      "explanation": "The solution is exFAT or NTFS."
+    }
+  },
+  {
+    "category": "Датотечни системи",
+    "question": "Што значат дозволите `rwxr-x---` на Linux?",
+    "answer": "Сопственикот сè, групата чита и извршува, другите ништо",
+    "wrong": [
+      "Сите може сè",
+      "Само групата може да чита",
+      "Другите може да пишуваат"
+    ],
+    "explanation": "Трите групи по три знака се за сопственик, група и други.",
+    "en": {
+      "question": "What do the permissions `rwxr-x---` mean on Linux?",
+      "answer": "The owner everything, the group read and execute, others nothing",
+      "wrong": [
+        "Everyone everything",
+        "Only the group can read",
+        "Others can write"
+      ],
+      "explanation": "The three groups of three characters are for owner, group and others."
+    }
+  },
+  {
+    "category": "Датотечни системи",
+    "question": "Кој број одговара на `rwxr-xr-x`?",
+    "answer": "755",
+    "wrong": [
+      "777",
+      "644",
+      "700"
+    ],
+    "explanation": "r = 4, w = 2, x = 1: 7, 5 и 5.",
+    "en": {
+      "question": "Which number corresponds to `rwxr-xr-x`?",
+      "answer": "755",
+      "wrong": [
+        "777",
+        "644",
+        "700"
+      ],
+      "explanation": "r = 4, w = 2, x = 1: 7, 5 and 5."
+    }
+  },
+  {
+    "category": "Датотечни системи",
+    "question": "За што служи дневникот (journal) во датотечниот систем?",
+    "answer": "За обновување по ненадеен прекин на струја",
+    "wrong": [
+      "За список на корисници",
+      "За брзо печатење",
+      "За скриени датотеки"
+    ],
+    "explanation": "Промената прво се запишува во дневникот, па недовршените може да се поништат.",
+    "en": {
+      "question": "What is a file system journal for?",
+      "answer": "Recovery after a sudden power cut",
+      "wrong": [
+        "A list of users",
+        "Fast printing",
+        "Hidden files"
+      ],
+      "explanation": "A change is first recorded in the journal, so unfinished ones can be undone."
+    }
+  },
+  {
+    "category": "Датотечни системи",
+    "question": "Што е симболичка врска (symlink) на Linux?",
+    "answer": "Датотека што покажува на патека на друга датотека",
+    "wrong": [
+      "Втора копија на содржината под друго име",
+      "Датотека што може да ја чита само сопственикот",
+      "Папка што автоматски се чисти"
+    ],
+    "explanation": "Ако оригиналот се избрише, врската останува „скршена“.",
+    "en": {
+      "question": "What is a symbolic link on Linux?",
+      "answer": "A file that points to the path of another file",
+      "wrong": [
+        "A second copy of the contents under another name",
+        "A file only the owner can read",
+        "A folder that is cleaned automatically"
+      ],
+      "explanation": "If the original is deleted, the link is left broken."
+    }
+  },
+  {
+    "category": "Датотечни системи",
+    "question": "Зошто пред вадење на USB се користи „безбедно отстрани“?",
+    "answer": "За да се запишат податоците што чекаат во кеш",
+    "wrong": [
+      "За да се провери дали на USB-то има вируси",
+      "За да се избришат привремените датотеки од него",
+      "За да се намали напонот на приклучокот"
+    ],
+    "explanation": "Системот понекогаш го одложува запишувањето за побрза работа.",
+    "en": {
+      "question": "Why use \"safely remove\" before pulling out a USB stick?",
+      "answer": "So that data waiting in the cache is written",
+      "wrong": [
+        "So that the stick is checked for viruses",
+        "So that temporary files on it are deleted",
+        "So that the port's voltage is lowered"
+      ],
+      "explanation": "The system sometimes delays writing in order to work faster."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Што прави `cat log.txt | grep ERROR`?",
+    "answer": "Ги прикажува редовите што содржат ERROR",
+    "wrong": [
+      "Ги брише редовите со ERROR",
+      "Ги брои сите редови",
+      "Создава датотека ERROR"
+    ],
+    "explanation": "Знакот `|` го праќа излезот на првата наредба како влез на втората.",
+    "en": {
+      "question": "What does `cat log.txt | grep ERROR` do?",
+      "answer": "It shows the lines containing ERROR",
+      "wrong": [
+        "It deletes the lines with ERROR",
+        "It counts all lines",
+        "It creates a file ERROR"
+      ],
+      "explanation": "The pipe `|` sends the first command's output as input to the second."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Која е разликата меѓу `>` и `>>` во терминал?",
+    "answer": "`>` ја заменува датотеката, `>>` додава на крајот",
+    "wrong": [
+      "`>>` ја заменува датотеката, `>` додава на крајот",
+      "`>` печати, `>>` брише",
+      "Нема разлика"
+    ],
+    "explanation": "Со `>` лесно по грешка се губи старата содржина.",
+    "en": {
+      "question": "What is the difference between `>` and `>>` in a terminal?",
+      "answer": "`>` replaces the file, `>>` appends to the end",
+      "wrong": [
+        "`>>` replaces the file, `>` appends to the end",
+        "`>` prints, `>>` deletes",
+        "There is no difference"
+      ],
+      "explanation": "With `>` it is easy to lose the old content by mistake."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Што прави `sudo` пред наредба?",
+    "answer": "Ја извршува со администраторски права",
+    "wrong": [
+      "Ја извршува двапати",
+      "Ја извршува утре",
+      "Ја прикажува помошта"
+    ],
+    "explanation": "Треба да се користи само кога навистина е потребно.",
+    "en": {
+      "question": "What does `sudo` before a command do?",
+      "answer": "It runs it with administrator rights",
+      "wrong": [
+        "It runs it twice",
+        "It runs it tomorrow",
+        "It shows its help"
+      ],
+      "explanation": "It should be used only when really needed."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Која наредба испраќа сигнал за завршување на процес со број 1234?",
+    "answer": "`kill 1234`",
+    "wrong": [
+      "`stop 1234`",
+      "`rm 1234`",
+      "`exit 1234`"
+    ],
+    "explanation": "Со `kill -9` процесот се прекинува веднаш, без можност да зачува податоци.",
+    "en": {
+      "question": "Which command sends a termination signal to process 1234?",
+      "answer": "`kill 1234`",
+      "wrong": [
+        "`stop 1234`",
+        "`rm 1234`",
+        "`exit 1234`"
+      ],
+      "explanation": "`kill -9` ends the process at once with no chance to save data."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Што прави `chmod +x skripta.sh`?",
+    "answer": "Дозволува датотеката да се извршува",
+    "wrong": [
+      "Ја брише датотеката",
+      "Ја преименува датотеката",
+      "Ја компресира датотеката"
+    ],
+    "explanation": "Потоа може да се стартува со `./skripta.sh`.",
+    "en": {
+      "question": "What does `chmod +x script.sh` do?",
+      "answer": "It allows the file to be executed",
+      "wrong": [
+        "It deletes the file",
+        "It renames the file",
+        "It compresses the file"
+      ],
+      "explanation": "It can then be run with `./script.sh`."
+    }
+  },
+  {
+    "category": "Синхронизација",
+    "question": "Две нишки истовремено прават `x = x + 1` од почетна вредност 5. Кој резултат е можен освен 7?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "8",
+      "10"
+    ],
+    "explanation": "И двете може да прочитаат 5 и да запишат 6; тоа е трка на податоци.",
+    "en": {
+      "question": "Two threads both do `x = x + 1` starting from 5. Which result is possible besides 7?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "8",
+        "10"
+      ],
+      "explanation": "Both may read 5 and write 6; this is a data race."
+    }
+  },
+  {
+    "category": "Синхронизација",
+    "question": "Што обезбедува мутекс?",
+    "answer": "Само една нишка истовремено да е во критичниот дел",
+    "wrong": [
+      "Сите нишки да почнат заедно",
+      "Побрзо читање од диск",
+      "Нишките да не користат меморија"
+    ],
+    "explanation": "Нишката го заклучува пред и го отклучува по критичниот дел.",
+    "en": {
+      "question": "What does a mutex ensure?",
+      "answer": "Only one thread at a time is in the critical section",
+      "wrong": [
+        "All threads start together",
+        "Faster disk reads",
+        "Threads use no memory"
+      ],
+      "explanation": "A thread locks it before and unlocks it after the critical section."
+    }
+  },
+  {
+    "category": "Синхронизација",
+    "question": "Нишка А држи принтер и чека скенер, а нишка Б држи скенер и чека принтер. Што е тоа?",
+    "answer": "Мртва блокада",
+    "wrong": [
+      "Изгладнување",
+      "Трка на податоци",
+      "Прекин"
+    ],
+    "explanation": "Ниедна не може да продолжи; помага секогаш ист редослед на заземање.",
+    "en": {
+      "question": "Thread A holds the printer and waits for the scanner; thread B holds the scanner and waits for the printer. What is this?",
+      "answer": "A deadlock",
+      "wrong": [
+        "Starvation",
+        "A data race",
+        "An interrupt"
+      ],
+      "explanation": "Neither can continue; always acquiring in the same order helps."
+    }
+  },
+  {
+    "category": "Синхронизација",
+    "question": "Што е семафор во оперативен систем?",
+    "answer": "Бројач што ограничува колку нишки смеат да влезат",
+    "wrong": [
+      "Знак дека процесот завршил",
+      "Список на грешки",
+      "Уред за мрежа"
+    ],
+    "explanation": "Семафор со вредност 3 дозволува три нишки истовремено.",
+    "en": {
+      "question": "What is a semaphore in an operating system?",
+      "answer": "A counter limiting how many threads may enter",
+      "wrong": [
+        "A sign that a process has ended",
+        "A list of errors",
+        "A network device"
+      ],
+      "explanation": "A semaphore with the value 3 allows three threads at once."
+    }
+  },
+  {
+    "category": "Синхронизација",
+    "question": "Како комуницираат процеси што не делат меморија?",
+    "answer": "Преку цевки, сокети или пораки",
+    "wrong": [
+      "Преку локални променливи",
+      "Преку коментари во кодот",
+      "Не можат да комуницираат"
+    ],
+    "explanation": "Операцискиот систем ги пренесува податоците меѓу нив.",
+    "en": {
+      "question": "How do processes that share no memory communicate?",
+      "answer": "Through pipes, sockets or messages",
+      "wrong": [
+        "Through local variables",
+        "Through comments in the code",
+        "They cannot communicate"
+      ],
+      "explanation": "The operating system passes the data between them."
+    }
+  },
+  {
+    "category": "Јадро и уреди",
+    "question": "Што е системски повик?",
+    "answer": "Барање од програма до јадрото за услуга",
+    "wrong": [
+      "Повик од една функција до друга во истата програма",
+      "Порака од јадрото до корисникот при грешка",
+      "Автоматско барање за надградба на системот"
+    ],
+    "explanation": "Читање датотека или создавање процес не може да се направи без него.",
+    "en": {
+      "question": "What is a system call?",
+      "answer": "A program's request to the kernel for a service",
+      "wrong": [
+        "A call from one function to another in the same program",
+        "A kernel message to the user about an error",
+        "An automatic request to update the system"
+      ],
+      "explanation": "Reading a file or creating a process is impossible without one."
+    }
+  },
+  {
+    "category": "Јадро и уреди",
+    "question": "Зошто обичните програми не работат во режим на јадрото?",
+    "answer": "Грешка во програмата би можела да го урне целиот систем",
+    "wrong": [
+      "Во тој режим програмите се извршуваат побавно",
+      "Јадрото може да извршува само една програма",
+      "Програмите тогаш не можат да користат екран"
+    ],
+    "explanation": "Процесорот им забранува опасни наредби во кориснички режим.",
+    "en": {
+      "question": "Why do ordinary programs not run in kernel mode?",
+      "answer": "A bug in a program could crash the whole system",
+      "wrong": [
+        "Programs run more slowly in that mode",
+        "The kernel can run only one program",
+        "Programs could then not use the screen"
+      ],
+      "explanation": "The processor forbids them dangerous instructions in user mode."
+    }
+  },
+  {
+    "category": "Јадро и уреди",
+    "question": "Што е прекин (interrupt)?",
+    "answer": "Сигнал дека на уред му е потребно внимание",
+    "wrong": [
+      "Престанок на струја",
+      "Грешка во текстот",
+      "Затворање на прозорец"
+    ],
+    "explanation": "На пример, тастатурата праќа прекин при секое притиснато копче.",
+    "en": {
+      "question": "What is an interrupt?",
+      "answer": "A signal that a device needs attention",
+      "wrong": [
+        "A power cut",
+        "A mistake in a text",
+        "Closing a window"
+      ],
+      "explanation": "For example, the keyboard sends an interrupt on every key press."
+    }
+  },
+  {
+    "category": "Јадро и уреди",
+    "question": "Зошто прекините се подобри од постојано проверување на уредот?",
+    "answer": "Процесорот работи друго додека уредот не јави",
+    "wrong": [
+      "Прекините работат и кога компјутерот е исклучен",
+      "Уредот со прекини праќа податоци двојно побрзо",
+      "Проверувањето може да го оштети уредот"
+    ],
+    "explanation": "Постојаното проверување (polling) троши време и кога нема нови податоци.",
+    "en": {
+      "question": "Why are interrupts better than constantly checking a device?",
+      "answer": "The processor does other work until the device signals",
+      "wrong": [
+        "Interrupts work even when the computer is off",
+        "A device with interrupts sends data twice as fast",
+        "Checking may damage the device"
+      ],
+      "explanation": "Constant checking (polling) wastes time even when there is no new data."
+    }
+  },
+  {
+    "category": "Јадро и уреди",
+    "question": "Што прави DMA?",
+    "answer": "Пренесува податоци меѓу уред и меморија без процесорот",
+    "wrong": [
+      "Го мери напонот",
+      "Ги шифрира датотеките",
+      "Ги распоредува прозорците"
+    ],
+    "explanation": "Процесорот само го започнува преносот и добива прекин на крајот.",
+    "en": {
+      "question": "What does DMA do?",
+      "answer": "It moves data between a device and memory without the CPU",
+      "wrong": [
+        "It measures voltage",
+        "It encrypts files",
+        "It arranges windows"
+      ],
+      "explanation": "The CPU only starts the transfer and gets an interrupt at the end."
+    }
+  },
+  {
+    "category": "Виртуелизација",
+    "question": "По што контејнер (како Docker) се разликува од виртуелна машина?",
+    "answer": "Го дели јадрото со домаќинот",
+    "wrong": [
+      "Има сопствен хардвер",
+      "Работи само на Windows",
+      "Бара посебен монитор"
+    ],
+    "explanation": "Затоа контејнерите се вклучуваат за дел од секунда и трошат помалку меморија.",
+    "en": {
+      "question": "How does a container (such as Docker) differ from a virtual machine?",
+      "answer": "It shares the kernel with the host",
+      "wrong": [
+        "It has its own hardware",
+        "It works only on Windows",
+        "It needs a separate monitor"
+      ],
+      "explanation": "That is why containers start in a fraction of a second and use less memory."
+    }
+  },
+  {
+    "category": "Виртуелизација",
+    "question": "Како се вика програмата што управува со виртуелни машини?",
+    "answer": "Хипервизор",
+    "wrong": [
+      "Компајлер",
+      "Дебагер",
+      "Распоредувач на печатење"
+    ],
+    "explanation": "Примери се VirtualBox, VMware и Hyper-V.",
+    "en": {
+      "question": "What is the program that manages virtual machines called?",
+      "answer": "A hypervisor",
+      "wrong": [
+        "A compiler",
+        "A debugger",
+        "A print spooler"
+      ],
+      "explanation": "Examples are VirtualBox, VMware and Hyper-V."
+    }
+  },
+  {
+    "category": "Виртуелизација",
+    "question": "Што е снимка (snapshot) на виртуелна машина?",
+    "answer": "Зачувана состојба на која може да се врати",
+    "wrong": [
+      "Слика од екранот",
+      "Запис на звук",
+      "Копија само на поставките за јазик"
+    ],
+    "explanation": "Корисно е пред ризична надградба.",
+    "en": {
+      "question": "What is a snapshot of a virtual machine?",
+      "answer": "A saved state you can return to",
+      "wrong": [
+        "A picture of the screen",
+        "A sound recording",
+        "A copy of only the language settings"
+      ],
+      "explanation": "It is useful before a risky update."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Програма работи кај администраторот, но кај корисникот јавува „Permission denied“. Што е причината?",
+    "answer": "Корисникот нема дозвола за датотеката или папката",
+    "wrong": [
+      "Компјутерот нема меморија",
+      "Програмата е на друг јазик",
+      "Екранот е премал"
+    ],
+    "explanation": "Се проверуваат сопственикот и дозволите, а не се дава веднаш администраторски пристап.",
+    "en": {
+      "question": "A program works for the administrator but a user gets \"Permission denied\". What is the cause?",
+      "answer": "The user has no permission for the file or folder",
+      "wrong": [
+        "The computer has no memory",
+        "The program is in another language",
+        "The screen is too small"
+      ],
+      "explanation": "Check the owner and permissions rather than granting administrator access at once."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Серверот е бавен, а процесорот е 5% зафатен. Каде има смисла да се гледа?",
+    "answer": "Дали се чека диск или мрежа",
+    "wrong": [
+      "Дали процесорот е преслаб",
+      "Дали екранот е вклучен",
+      "Дали има нова тастатура"
+    ],
+    "explanation": "Програмите често не пресметуваат, туку чекаат податоци.",
+    "en": {
+      "question": "A server is slow but its CPU is 5% busy. Where does it make sense to look?",
+      "answer": "Whether it is waiting for the disk or network",
+      "wrong": [
+        "Whether the CPU is too weak",
+        "Whether the screen is on",
+        "Whether there is a new keyboard"
+      ],
+      "explanation": "Programs are often not computing but waiting for data."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Која алатка на Linux автоматски извршува задача секој ден во 3 часот?",
+    "answer": "cron",
+    "wrong": [
+      "grep",
+      "nano",
+      "tar"
+    ],
+    "explanation": "На Windows соодветен е Распоредувачот на задачи (Task Scheduler).",
+    "en": {
+      "question": "Which Linux tool runs a task automatically every day at 3 o'clock?",
+      "answer": "cron",
+      "wrong": [
+        "grep",
+        "nano",
+        "tar"
+      ],
+      "explanation": "The Windows equivalent is Task Scheduler."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Што е swap простор?",
+    "answer": "Дел од дискот што се користи како додаток на RAM",
+    "wrong": [
+      "Место за избришани датотеки",
+      "Простор за размена на лозинки",
+      "Кеш на процесорот"
+    ],
+    "explanation": "Многу е побавен од RAM, па не е замена за доволно меморија.",
+    "en": {
+      "question": "What is swap space?",
+      "answer": "Part of the disk used as an extension of RAM",
+      "wrong": [
+        "A place for deleted files",
+        "Space for exchanging passwords",
+        "The processor's cache"
+      ],
+      "explanation": "It is much slower than RAM, so it does not replace enough memory."
+    }
+  }
+]

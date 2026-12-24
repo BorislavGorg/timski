@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Што е длабоко учење",
+    "question": "Што е длабоко учење?",
+    "answer": "Учење со мрежи што имаат многу слоеви",
+    "wrong": [
+      "Учење до доцна во ноќта",
+      "Учење за океаните",
+      "Учење напамет на долги текстови"
+    ],
+    "explanation": "Тоа е дел од машинското учење.",
+    "en": {
+      "question": "What is deep learning?",
+      "answer": "Learning with networks that have many layers",
+      "wrong": [
+        "Studying late into the night",
+        "Studying the oceans",
+        "Memorising long texts"
+      ],
+      "explanation": "It is a part of machine learning."
+    }
+  },
+  {
+    "category": "Што е длабоко учење",
+    "question": "Кој редослед оди од најширок кон најтесен поим?",
+    "answer": "Вештачка интелигенција, машинско учење, длабоко учење",
+    "wrong": [
+      "Длабоко учење, машинско учење, вештачка интелигенција",
+      "Машинско учење, вештачка интелигенција, длабоко учење",
+      "Длабоко учење, вештачка интелигенција, машинско учење"
+    ],
+    "explanation": "Секој следен поим е дел од претходниот.",
+    "en": {
+      "question": "Which order goes from the broadest to the narrowest term?",
+      "answer": "Artificial intelligence, machine learning, deep learning",
+      "wrong": [
+        "Deep learning, machine learning, artificial intelligence",
+        "Machine learning, artificial intelligence, deep learning",
+        "Deep learning, artificial intelligence, machine learning"
+      ],
+      "explanation": "Each term is part of the previous one."
+    }
+  },
+  {
+    "category": "Што е длабоко учење",
+    "question": "Што обично е потребно за обука на длабока мрежа?",
+    "answer": "Многу податоци и силен хардвер",
+    "wrong": [
+      "Само лист хартија",
+      "Еден пример и калкулатор",
+      "Многу брз принтер"
+    ],
+    "explanation": "Затоа често се користат веќе обучени модели.",
+    "en": {
+      "question": "What does training a deep network usually need?",
+      "answer": "A lot of data and powerful hardware",
+      "wrong": [
+        "Only a sheet of paper",
+        "One example and a calculator",
+        "A very fast printer"
+      ],
+      "explanation": "That is why pretrained models are often used."
+    }
+  },
+  {
+    "category": "Што е длабоко учење",
+    "question": "Која е предноста на длабокото учење пред рачно смислени карактеристики?",
+    "answer": "Мрежата сама открива што е важно",
+    "wrong": [
+      "Не се потребни никакви податоци",
+      "Секогаш работи на стар телефон",
+      "Резултатот никогаш не е погрешен"
+    ],
+    "explanation": "На пример, сама научува рабови, облици и делови од предмети.",
+    "en": {
+      "question": "What is deep learning's advantage over hand-made features?",
+      "answer": "The network itself discovers what matters",
+      "wrong": [
+        "No data is needed at all",
+        "It always works on an old phone",
+        "The result is never wrong"
+      ],
+      "explanation": "For example, it learns edges, shapes and object parts by itself."
+    }
+  },
+  {
+    "category": "Што е длабоко учење",
+    "question": "За кој вид податоци длабокото учење е особено успешно?",
+    "answer": "Слики, звук и текст",
+    "wrong": [
+      "Мали табели со 10 реда",
+      "Списоци со телефонски броеви",
+      "Празни датотеки"
+    ],
+    "explanation": "За мали табели често се подобри поедноставни модели.",
+    "en": {
+      "question": "For which kind of data is deep learning especially successful?",
+      "answer": "Images, sound and text",
+      "wrong": [
+        "Small tables with 10 rows",
+        "Lists of phone numbers",
+        "Empty files"
+      ],
+      "explanation": "For small tables simpler models are often better."
+    }
+  },
+  {
+    "category": "Што е длабоко учење",
+    "question": "Што научуваат првите слоеви на мрежа за слики?",
+    "answer": "Рабови и бои",
+    "wrong": [
+      "Цели автомобили",
+      "Имиња на луѓе",
+      "Датумот на сликата"
+    ],
+    "explanation": "Подлабоките слоеви ги спојуваат во посложени облици.",
+    "en": {
+      "question": "What do the first layers of an image network learn?",
+      "answer": "Edges and colours",
+      "wrong": [
+        "Whole cars",
+        "People's names",
+        "The date of the picture"
+      ],
+      "explanation": "Deeper layers combine them into more complex shapes."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Каква мрежа најчесто се поврзува со анализа на слики?",
+    "answer": "Конволуциска (CNN)",
+    "wrong": [
+      "Телефонска",
+      "Социјална",
+      "Електрична"
+    ],
+    "explanation": "Со мали филтри бара шари на секое место од сликата.",
+    "en": {
+      "question": "Which network is most often linked with image analysis?",
+      "answer": "Convolutional (CNN)",
+      "wrong": [
+        "Telephone",
+        "Social",
+        "Electrical"
+      ],
+      "explanation": "It uses small filters to look for patterns everywhere in the image."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Како компјутерот ја „гледа“ сликата?",
+    "answer": "Како табела со броеви",
+    "wrong": [
+      "Како мирис",
+      "Како една реченица",
+      "Како звук"
+    ],
+    "explanation": "Секој пиксел има бројчана вредност за осветленост или боја.",
+    "en": {
+      "question": "How does a computer \"see\" an image?",
+      "answer": "As a table of numbers",
+      "wrong": [
+        "As a smell",
+        "As a sentence",
+        "As a sound"
+      ],
+      "explanation": "Each pixel has numeric values for brightness or colour."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Кои три бои се комбинираат за секој пиксел на екран?",
+    "answer": "Црвена, зелена и сина",
+    "wrong": [
+      "Црвена, жолта и црна",
+      "Бела, сива и црна",
+      "Виолетова, кафеава и бела"
+    ],
+    "explanation": "Системот се вика RGB.",
+    "en": {
+      "question": "Which three colours are combined for each screen pixel?",
+      "answer": "Red, green and blue",
+      "wrong": [
+        "Red, yellow and black",
+        "White, grey and black",
+        "Purple, brown and white"
+      ],
+      "explanation": "The system is called RGB."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Мрежата кажува „на сликата има велосипед“. Која задача е тоа?",
+    "answer": "Класификација на слика",
+    "wrong": [
+      "Превод",
+      "Препознавање говор",
+      "Компресија"
+    ],
+    "explanation": "Целата слика добива една ознака.",
+    "en": {
+      "question": "A network says \"there is a bicycle in the picture\". Which task is it?",
+      "answer": "Image classification",
+      "wrong": [
+        "Translation",
+        "Speech recognition",
+        "Compression"
+      ],
+      "explanation": "The whole image gets one label."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Мрежата црта рамка околу секој велосипед. Која задача е тоа?",
+    "answer": "Откривање објекти",
+    "wrong": [
+      "Класификација на текст",
+      "Генерирање музика",
+      "Читање баркод"
+    ],
+    "explanation": "Покрај „што“ одговара и на „каде“.",
+    "en": {
+      "question": "A network draws a box around every bicycle. Which task is it?",
+      "answer": "Object detection",
+      "wrong": [
+        "Text classification",
+        "Music generation",
+        "Barcode reading"
+      ],
+      "explanation": "It answers \"where\" as well as \"what\"."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Како се вика препознавање текст од слика?",
+    "answer": "OCR",
+    "wrong": [
+      "GPS",
+      "VPN",
+      "USB"
+    ],
+    "explanation": "Се користи за скенирани документи и таблички на возила.",
+    "en": {
+      "question": "What is recognising text in an image called?",
+      "answer": "OCR",
+      "wrong": [
+        "GPS",
+        "VPN",
+        "USB"
+      ],
+      "explanation": "It is used for scanned documents and licence plates."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Филтер од 3 × 3 колку вредности опфаќа одеднаш?",
+    "answer": "9",
+    "wrong": [
+      "6",
+      "3",
+      "27"
+    ],
+    "explanation": "3 · 3 = 9.",
+    "en": {
+      "question": "How many values does a 3 × 3 filter cover at once?",
+      "answer": "9",
+      "wrong": [
+        "6",
+        "3",
+        "27"
+      ],
+      "explanation": "3 · 3 = 9."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Max pooling на вредностите 1, 5, 3, 2 дава:",
+    "answer": "5",
+    "wrong": [
+      "11",
+      "1",
+      "2,75"
+    ],
+    "explanation": "Се задржува само најголемата вредност.",
+    "en": {
+      "question": "Max pooling of the values 1, 5, 3, 2 gives:",
+      "answer": "5",
+      "wrong": [
+        "11",
+        "1",
+        "2.75"
+      ],
+      "explanation": "Only the largest value is kept."
+    }
+  },
+  {
+    "category": "Компјутерски вид",
+    "question": "Зошто филтерот се „лизга“ по целата слика?",
+    "answer": "Истата шара може да биде на кое било место",
+    "wrong": [
+      "За сликата да се избрише",
+      "За да се промени датумот",
+      "За да се зголеми екранот"
+    ],
+    "explanation": "Мачката е мачка и лево и десно на сликата.",
+    "en": {
+      "question": "Why does the filter \"slide\" over the whole image?",
+      "answer": "The same pattern may be anywhere",
+      "wrong": [
+        "To erase the picture",
+        "To change the date",
+        "To enlarge the screen"
+      ],
+      "explanation": "A cat is a cat on the left or on the right of the image."
+    }
+  },
+  {
+    "category": "Познати модели",
+    "question": "Која мрежа постигна пресврт на натпреварот ImageNet во 2012?",
+    "answer": "AlexNet",
+    "wrong": [
+      "Deep Blue",
+      "ELIZA",
+      "Watson"
+    ],
+    "explanation": "Од тогаш длабокото учење стана главен пристап за слики.",
+    "en": {
+      "question": "Which network made a breakthrough at the 2012 ImageNet contest?",
+      "answer": "AlexNet",
+      "wrong": [
+        "Deep Blue",
+        "ELIZA",
+        "Watson"
+      ],
+      "explanation": "Since then deep learning has been the main approach for images."
+    }
+  },
+  {
+    "category": "Познати модели",
+    "question": "Што е ImageNet?",
+    "answer": "Голема збирка означени слики",
+    "wrong": [
+      "Интернет-провајдер",
+      "Програма за уредување слики",
+      "Социјална мрежа за фотографии"
+    ],
+    "explanation": "Има над 14 милиони слики.",
+    "en": {
+      "question": "What is ImageNet?",
+      "answer": "A large collection of labelled images",
+      "wrong": [
+        "An internet provider",
+        "A photo editing program",
+        "A social network for photos"
+      ],
+      "explanation": "It has over 14 million images."
+    }
+  },
+  {
+    "category": "Познати модели",
+    "question": "Збирката MNIST содржи слики од:",
+    "answer": "рачно напишани цифри",
+    "wrong": [
+      "животни",
+      "лица",
+      "автомобили"
+    ],
+    "explanation": "Често е прв пример за почетници.",
+    "en": {
+      "question": "The MNIST dataset contains pictures of:",
+      "answer": "handwritten digits",
+      "wrong": [
+        "animals",
+        "faces",
+        "cars"
+      ],
+      "explanation": "It is often the first example for beginners."
+    }
+  },
+  {
+    "category": "Познати модели",
+    "question": "AlphaGo користеше длабоки мрежи за да игра:",
+    "answer": "Го",
+    "wrong": [
+      "Шах",
+      "Покер",
+      "Скрабл"
+    ],
+    "explanation": "Го направила компанијата DeepMind.",
+    "en": {
+      "question": "AlphaGo used deep networks to play:",
+      "answer": "Go",
+      "wrong": [
+        "Chess",
+        "Poker",
+        "Scrabble"
+      ],
+      "explanation": "It was made by the company DeepMind."
+    }
+  },
+  {
+    "category": "Познати модели",
+    "question": "Што предвидува AlphaFold?",
+    "answer": "Облик на белковини",
+    "wrong": [
+      "Временска прогноза",
+      "Цени на акции",
+      "Резултати од натпревари"
+    ],
+    "explanation": "Авторите ја поделија Нобеловата награда за хемија во 2024.",
+    "en": {
+      "question": "What does AlphaFold predict?",
+      "answer": "The shape of proteins",
+      "wrong": [
+        "The weather",
+        "Stock prices",
+        "Match results"
+      ],
+      "explanation": "Its creators shared the 2024 Nobel Prize in Chemistry."
+    }
+  },
+  {
+    "category": "Познати модели",
+    "question": "Што прави моделот Whisper?",
+    "answer": "Претвора говор во текст",
+    "wrong": [
+      "Црта слики",
+      "Игра шах",
+      "Препознава растенија"
+    ],
+    "explanation": "Го објави OpenAI во 2022 година.",
+    "en": {
+      "question": "What does the Whisper model do?",
+      "answer": "It turns speech into text",
+      "wrong": [
+        "It draws pictures",
+        "It plays chess",
+        "It identifies plants"
+      ],
+      "explanation": "OpenAI released it in 2022."
+    }
+  },
+  {
+    "category": "Познати модели",
+    "question": "На која архитектура се заснова GPT?",
+    "answer": "Трансформер",
+    "wrong": [
+      "Дрво на одлуки",
+      "Перцептрон со еден слој",
+      "Табела"
+    ],
+    "explanation": "Буквата T во GPT значи „Transformer“.",
+    "en": {
+      "question": "On which architecture is GPT based?",
+      "answer": "The transformer",
+      "wrong": [
+        "A decision tree",
+        "A single-layer perceptron",
+        "A table"
+      ],
+      "explanation": "The letter T in GPT stands for \"Transformer\"."
+    }
+  },
+  {
+    "category": "Јазик и редоследи",
+    "question": "Зошто редоследот на зборовите е важен за моделот?",
+    "answer": "„Кучето ја брка мачката“ не е исто со „Мачката го брка кучето“",
+    "wrong": [
+      "Зборовите мора да се по азбука",
+      "Долгите зборови се поважни од кратките",
+      "Редоследот нема влијание врз значењето"
+    ],
+    "explanation": "Истите зборови во друг редослед имаат друго значење.",
+    "en": {
+      "question": "Why does word order matter to a model?",
+      "answer": "\"The dog chases the cat\" differs from \"The cat chases the dog\"",
+      "wrong": [
+        "Words must be alphabetical",
+        "Long words matter more than short ones",
+        "Order has no effect on meaning"
+      ],
+      "explanation": "The same words in a different order mean something else."
+    }
+  },
+  {
+    "category": "Јазик и редоследи",
+    "question": "Што е пример за податоци во редослед?",
+    "answer": "Температури час по час",
+    "wrong": [
+      "Една фотографија",
+      "Боја на кола",
+      "Број на соби"
+    ],
+    "explanation": "Важно е што било пред, а што потоа.",
+    "en": {
+      "question": "Which is an example of sequential data?",
+      "answer": "Temperatures hour by hour",
+      "wrong": [
+        "A single photograph",
+        "The colour of a car",
+        "The number of rooms"
+      ],
+      "explanation": "It matters what came before and what after."
+    }
+  },
+  {
+    "category": "Јазик и редоследи",
+    "question": "Каква мрежа обработува редослед чекор по чекор и памети претходно?",
+    "answer": "Рекурентна (RNN)",
+    "wrong": [
+      "Конволуциска",
+      "Мрежа без слоеви",
+      "Компјутерска мрежа"
+    ],
+    "explanation": "Резултатот од претходниот чекор се користи во следниот.",
+    "en": {
+      "question": "Which network processes a sequence step by step and remembers the past?",
+      "answer": "Recurrent (RNN)",
+      "wrong": [
+        "Convolutional",
+        "A network without layers",
+        "A computer network"
+      ],
+      "explanation": "The result of the previous step is used in the next."
+    }
+  },
+  {
+    "category": "Јазик и редоследи",
+    "question": "Како зборовите влегуваат во мрежата?",
+    "answer": "Претворени во броеви",
+    "wrong": [
+      "Испечатени на хартија",
+      "Како мелодија",
+      "Со посебен микрофон"
+    ],
+    "explanation": "Зборовите со слично значење добиваат слични вектори.",
+    "en": {
+      "question": "How do words enter a network?",
+      "answer": "Converted into numbers",
+      "wrong": [
+        "Printed on paper",
+        "As a melody",
+        "Through a special microphone"
+      ],
+      "explanation": "Words with similar meaning get similar vectors."
+    }
+  },
+  {
+    "category": "Јазик и редоследи",
+    "question": "Модел чита „Сум гладен, сакам да ___“. Кој збор е најверојатен?",
+    "answer": "јадам",
+    "wrong": [
+      "летам",
+      "заборавам",
+      "пливам"
+    ],
+    "explanation": "Контекстот („гладен“) го насочува изборот.",
+    "en": {
+      "question": "A model reads \"I am hungry, I want to ___\". Which word is most likely?",
+      "answer": "eat",
+      "wrong": [
+        "fly",
+        "forget",
+        "swim"
+      ],
+      "explanation": "The context (\"hungry\") guides the choice."
+    }
+  },
+  {
+    "category": "Обука и трикови",
+    "question": "Од една слика правиме превртена, зголемена и посветла верзија. Како се вика тоа?",
+    "answer": "Збогатување на податоците",
+    "wrong": [
+      "Бришење на податоците",
+      "Преведување",
+      "Шифрирање"
+    ],
+    "explanation": "Мрежата добива повеќе примери без нови фотографии.",
+    "en": {
+      "question": "From one picture we make flipped, zoomed and brighter versions. What is this called?",
+      "answer": "Data augmentation",
+      "wrong": [
+        "Data deletion",
+        "Translation",
+        "Encryption"
+      ],
+      "explanation": "The network gets more examples without new photos."
+    }
+  },
+  {
+    "category": "Обука и трикови",
+    "question": "Што е пренос на учење?",
+    "answer": "Користење на веќе обучен модел за нова задача",
+    "wrong": [
+      "Копирање на лекции од тетратка",
+      "Преместување на компјутерот во друга соба",
+      "Учење на два јазика"
+    ],
+    "explanation": "Штеди време и бара помалку податоци.",
+    "en": {
+      "question": "What is transfer learning?",
+      "answer": "Using an already trained model for a new task",
+      "wrong": [
+        "Copying lessons from a notebook",
+        "Moving a computer to another room",
+        "Learning two languages"
+      ],
+      "explanation": "It saves time and needs less data."
+    }
+  },
+  {
+    "category": "Обука и трикови",
+    "question": "Цифрата 6 превртена наопаку станува 9. Што значи тоа за збогатувањето на податоци?",
+    "answer": "Не секоја промена е дозволена за секоја задача",
+    "wrong": [
+      "Цифрите не може да се препознаат од слика",
+      "Сликите мора секогаш да се превртуваат",
+      "Мрежата не смее да учи цифри 6 и 9"
+    ],
+    "explanation": "Промената не смее да ја смени точната ознака.",
+    "en": {
+      "question": "The digit 6 turned upside down becomes 9. What does it mean for augmentation?",
+      "answer": "Not every change is allowed for every task",
+      "wrong": [
+        "Digits cannot be recognised from pictures",
+        "Pictures must always be flipped",
+        "The network must not learn the digits 6 and 9"
+      ],
+      "explanation": "The change must not alter the correct label."
+    }
+  },
+  {
+    "category": "Обука и трикови",
+    "question": "Мрежа е обучена на дневни фотографии. Каде најверојатно ќе греши?",
+    "answer": "На ноќни фотографии",
+    "wrong": [
+      "На други дневни фотографии",
+      "На фотографиите од обуката",
+      "Никаде"
+    ],
+    "explanation": "Примерите за обука треба да личат на стварните услови.",
+    "en": {
+      "question": "A network was trained on daytime photos. Where will it most likely fail?",
+      "answer": "On night photos",
+      "wrong": [
+        "On other daytime photos",
+        "On the training photos",
+        "Nowhere"
+      ],
+      "explanation": "Training examples should resemble the real conditions."
+    }
+  },
+  {
+    "category": "Обука и трикови",
+    "question": "Со кои процесори најчесто се обучуваат длабоки мрежи?",
+    "answer": "GPU и TPU",
+    "wrong": [
+      "Процесори за дигитрон",
+      "Звучни картички",
+      "Процесори од рутер"
+    ],
+    "explanation": "Тие вршат многу паралелни пресметки.",
+    "en": {
+      "question": "Which processors are most often used to train deep networks?",
+      "answer": "GPUs and TPUs",
+      "wrong": [
+        "Calculator chips",
+        "Sound cards",
+        "Router processors"
+      ],
+      "explanation": "They perform many parallel calculations."
+    }
+  },
+  {
+    "category": "Секојдневна примена",
+    "question": "Телефонот ја заматува позадината зад лицето. Што прво мора да открие?",
+    "answer": "Кои пиксели припаѓаат на лицето",
+    "wrong": [
+      "Колку е часот на телефонот",
+      "Каде е направена фотографијата",
+      "Колку слики има во галеријата"
+    ],
+    "explanation": "Ова е сегментација, одвојување на делови од слика.",
+    "en": {
+      "question": "A phone blurs the background behind a face. What must it detect first?",
+      "answer": "Which pixels belong to the face",
+      "wrong": [
+        "What time the phone shows",
+        "Where the photo was taken",
+        "How many pictures are in the gallery"
+      ],
+      "explanation": "This is segmentation, separating parts of an image."
+    }
+  },
+  {
+    "category": "Секојдневна примена",
+    "question": "Камера на патот чита таблички. Која технологија ја користи?",
+    "answer": "Препознавање на знаци од слика",
+    "wrong": [
+      "Синтеза на говор",
+      "Генерирање слики",
+      "Шифрирање на пораки"
+    ],
+    "explanation": "Прво ја наоѓа табличката, потоа ги чита знаците.",
+    "en": {
+      "question": "A road camera reads licence plates. Which technology does it use?",
+      "answer": "Recognising characters in an image",
+      "wrong": [
+        "Speech synthesis",
+        "Image generation",
+        "Message encryption"
+      ],
+      "explanation": "It first finds the plate and then reads the characters."
+    }
+  },
+  {
+    "category": "Секојдневна примена",
+    "question": "Систем создава природен глас од напишан текст. Како се вика тоа?",
+    "answer": "Синтеза на говор",
+    "wrong": [
+      "Препознавање на говор",
+      "Превод",
+      "Сегментација"
+    ],
+    "explanation": "Се користи во навигација и аудиокниги.",
+    "en": {
+      "question": "A system creates a natural voice from written text. What is it called?",
+      "answer": "Speech synthesis",
+      "wrong": [
+        "Speech recognition",
+        "Translation",
+        "Segmentation"
+      ],
+      "explanation": "It is used in navigation and audiobooks."
+    }
+  },
+  {
+    "category": "Секојдневна примена",
+    "question": "Стара црно-бела фотографија добива бои со мрежа. Дали боите се сигурно вистинските?",
+    "answer": "Не, мрежата ги погодува веројатните бои",
+    "wrong": [
+      "Да, боите се скриени во црно-белата слика",
+      "Да, ако фотографијата е доволно стара",
+      "Не, бидејќи компјутерите немаат бои"
+    ],
+    "explanation": "Небото веројатно е сино, но бојата на фустанот е претпоставка.",
+    "en": {
+      "question": "An old black-and-white photo is coloured by a network. Are the colours surely the real ones?",
+      "answer": "No, the network guesses likely colours",
+      "wrong": [
+        "Yes, the colours are hidden in the photo",
+        "Yes, if the photo is old enough",
+        "No, because computers have no colours"
+      ],
+      "explanation": "The sky is probably blue, but the dress colour is an assumption."
+    }
+  },
+  {
+    "category": "Секојдневна примена",
+    "question": "Мрежа за кожни промени е обучена само на светла кожа. Што е ризикот?",
+    "answer": "Да греши кај луѓе со потемна кожа",
+    "wrong": [
+      "Да работи побавно во лето",
+      "Да ја смени бојата на екранот",
+      "Да не може да чита текст"
+    ],
+    "explanation": "Примерите мора да ги опфатат сите групи што ќе ја користат.",
+    "en": {
+      "question": "A skin-lesion network was trained only on light skin. What is the risk?",
+      "answer": "It errs for people with darker skin",
+      "wrong": [
+        "It works more slowly in summer",
+        "It changes the screen colour",
+        "It cannot read text"
+      ],
+      "explanation": "Examples must cover all groups that will use it."
+    }
+  },
+  {
+    "category": "Мали пресметки",
+    "question": "Слика 32 × 32 во боја (3 канали). Колку броеви ја опишуваат?",
+    "answer": "3072",
+    "wrong": [
+      "1024",
+      "96",
+      "35"
+    ],
+    "explanation": "32 · 32 · 3 = 3072.",
+    "en": {
+      "question": "A 32 × 32 colour image (3 channels). How many numbers describe it?",
+      "answer": "3072",
+      "wrong": [
+        "1024",
+        "96",
+        "35"
+      ],
+      "explanation": "32 · 32 · 3 = 3072."
+    }
+  },
+  {
+    "category": "Мали пресметки",
+    "question": "Средно здружување (average pooling) на 2, 4, 6, 8 дава:",
+    "answer": "5",
+    "wrong": [
+      "8",
+      "20",
+      "2"
+    ],
+    "explanation": "(2 + 4 + 6 + 8) / 4 = 5.",
+    "en": {
+      "question": "Average pooling of 2, 4, 6, 8 gives:",
+      "answer": "5",
+      "wrong": [
+        "8",
+        "20",
+        "2"
+      ],
+      "explanation": "(2 + 4 + 6 + 8) / 4 = 5."
+    }
+  },
+  {
+    "category": "Мали пресметки",
+    "question": "Здружување 2 × 2 ја преполовува и ширината и висината. Колкава станува слика 100 × 60?",
+    "answer": "50 × 30",
+    "wrong": [
+      "98 × 58",
+      "200 × 120",
+      "25 × 15"
+    ],
+    "explanation": "Секоја страна се дели со 2.",
+    "en": {
+      "question": "2 × 2 pooling halves both width and height. What does a 100 × 60 image become?",
+      "answer": "50 × 30",
+      "wrong": [
+        "98 × 58",
+        "200 × 120",
+        "25 × 15"
+      ],
+      "explanation": "Each side is divided by 2."
+    }
+  },
+  {
+    "category": "Мали пресметки",
+    "question": "Обуката трае 10 епохи по 6 минути. Колку трае вкупно?",
+    "answer": "1 час",
+    "wrong": [
+      "16 минути",
+      "10 часа",
+      "6 часа"
+    ],
+    "explanation": "10 · 6 = 60 минути.",
+    "en": {
+      "question": "Training lasts 10 epochs of 6 minutes each. How long is it in total?",
+      "answer": "1 hour",
+      "wrong": [
+        "16 minutes",
+        "10 hours",
+        "6 hours"
+      ],
+      "explanation": "10 · 6 = 60 minutes."
+    }
+  },
+  {
+    "category": "Мали пресметки",
+    "question": "Од 1000 слики правиш по 4 изменети верзии и ги задржуваш оригиналите. Колку слики имаш?",
+    "answer": "5000",
+    "wrong": [
+      "4000",
+      "1004",
+      "1000"
+    ],
+    "explanation": "1000 + 4 · 1000 = 5000.",
+    "en": {
+      "question": "From 1000 pictures you make 4 altered versions each and keep the originals. How many pictures do you have?",
+      "answer": "5000",
+      "wrong": [
+        "4000",
+        "1004",
+        "1000"
+      ],
+      "explanation": "1000 + 4 · 1000 = 5000."
+    }
+  },
+  {
+    "category": "Разбирање на резултати",
+    "question": "Мрежата вели „мачка: 51%, куче: 49%“. Како да го разбереме тоа?",
+    "answer": "Мрежата е многу несигурна",
+    "wrong": [
+      "На сликата има две животни",
+      "Мрежата е сигурна дека е мачка",
+      "Сликата е 51% јасна"
+    ],
+    "explanation": "Вредностите се речиси исти, па одговорот лесно може да е погрешен.",
+    "en": {
+      "question": "A network says \"cat: 51%, dog: 49%\". How should we read this?",
+      "answer": "The network is very unsure",
+      "wrong": [
+        "There are two animals in the picture",
+        "The network is certain it is a cat",
+        "The picture is 51% clear"
+      ],
+      "explanation": "The values are almost equal, so the answer may easily be wrong."
+    }
+  },
+  {
+    "category": "Разбирање на резултати",
+    "question": "Мрежата е 99% сигурна, а одговорот е погрешен. Дали е тоа можно?",
+    "answer": "Да, сигурноста не е гаранција",
+    "wrong": [
+      "Не, 99% значи дека е точно",
+      "Не, тогаш мрежата се исклучува",
+      "Само ако нема струја"
+    ],
+    "explanation": "Моделите понекогаш се премногу самоуверени.",
+    "en": {
+      "question": "A network is 99% sure and the answer is wrong. Is that possible?",
+      "answer": "Yes, confidence is no guarantee",
+      "wrong": [
+        "No, 99% means it is correct",
+        "No, the network then shuts down",
+        "Only if there is no power"
+      ],
+      "explanation": "Models are sometimes overconfident."
+    }
+  },
+  {
+    "category": "Разбирање на резултати",
+    "question": "Зошто длабоките мрежи често се нарекуваат „црна кутија“?",
+    "answer": "Тешко е да се објасни зошто дале одреден одговор",
+    "wrong": [
+      "Се чуваат во кутии со црна боја",
+      "Работат само кога е темно",
+      "Имаат ист уред како авионите"
+    ],
+    "explanation": "Милиони тежини заедно влијаат врз резултатот.",
+    "en": {
+      "question": "Why are deep networks often called a \"black box\"?",
+      "answer": "It is hard to explain why they gave an answer",
+      "wrong": [
+        "They are kept in boxes painted black",
+        "They work only in the dark",
+        "They contain the same device as aeroplanes"
+      ],
+      "explanation": "Millions of weights together affect the result."
+    }
+  },
+  {
+    "category": "Разбирање на резултати",
+    "question": "Мала промена на неколку пиксели ја збунува мрежата да види „ограничување 80“ наместо „стоп“. Зошто е тоа опасно?",
+    "answer": "Возило што само вози може да не застане",
+    "wrong": [
+      "Знакот ќе мора повторно да се обои",
+      "Камерата ќе снима со помала резолуција",
+      "Возачот ќе добие погрешна сметка"
+    ],
+    "explanation": "Затоа важните системи користат повеќе сензори и проверки.",
+    "en": {
+      "question": "A small change to a few pixels makes a network see \"limit 80\" instead of \"stop\". Why is it dangerous?",
+      "answer": "A self-driving car might not stop",
+      "wrong": [
+        "The sign must be repainted",
+        "The camera will record at a lower resolution",
+        "The driver will get a wrong bill"
+      ],
+      "explanation": "That is why critical systems use several sensors and checks."
+    }
+  },
+  {
+    "category": "Разбирање на резултати",
+    "question": "Кога е подобро да се избере едноставен модел наместо длабока мрежа?",
+    "answer": "Кога има малку податоци и решението е доволно добро",
+    "wrong": [
+      "Кога има милиони слики и моќни компјутери",
+      "Кога задачата е препознавање говор",
+      "Кога сакаме што посложен модел"
+    ],
+    "explanation": "Едноставниот модел е побрз, поевтин и полесен за објаснување.",
+    "en": {
+      "question": "When is a simple model better than a deep network?",
+      "answer": "When data is scarce and it works well enough",
+      "wrong": [
+        "When there are millions of images and powerful computers",
+        "When the task is speech recognition",
+        "When we want the most complex model"
+      ],
+      "explanation": "A simple model is faster, cheaper and easier to explain."
+    }
+  },
+  {
+    "category": "Разбирање на резултати",
+    "question": "Што од ова е создадено со генеративна длабока мрежа?",
+    "answer": "Слика од непостоечка личност",
+    "wrong": [
+      "Фотографија од фотоапарат",
+      "Скениран документ",
+      "Снимка од надзорна камера"
+    ],
+    "explanation": "Мрежата ги научила општите особини на лицата и создава ново.",
+    "en": {
+      "question": "Which of these is made by a generative deep network?",
+      "answer": "A picture of a non-existent person",
+      "wrong": [
+        "A photo taken by a camera",
+        "A scanned document",
+        "A security camera recording"
+      ],
+      "explanation": "The network learned the general traits of faces and creates a new one."
+    }
+  },
+  {
+    "category": "Разбирање на резултати",
+    "question": "Кои три луѓе ја добија Тјуринговата награда за 2018 година за длабоко учење?",
+    "answer": "Бенџо, Хинтон и Лекун",
+    "wrong": [
+      "Џобс, Возњак и Гејтс",
+      "Брин, Пејџ и Маск",
+      "Тјуринг, Нојман и Шенон"
+    ],
+    "explanation": "Често ги нарекуваат „кумови на длабокото учење“.",
+    "en": {
+      "question": "Which three people received the 2018 Turing Award for deep learning?",
+      "answer": "Bengio, Hinton and LeCun",
+      "wrong": [
+        "Jobs, Wozniak and Gates",
+        "Brin, Page and Musk",
+        "Turing, Neumann and Shannon"
+      ],
+      "explanation": "They are often called the \"godfathers of deep learning\"."
+    }
+  },
+  {
+    "category": "Разбирање на резултати",
+    "question": "Продавница сака камера што брои купувачи. Кој податок е доволен за таа цел?",
+    "answer": "Бројот на луѓе, без нивен идентитет",
+    "wrong": [
+      "Името и адресата на секој купувач",
+      "Лицето на секој купувач, зачувано трајно",
+      "Телефонскиот број на секој посетител"
+    ],
+    "explanation": "Треба да се собира само она што е потребно.",
+    "en": {
+      "question": "A shop wants a camera that counts customers. Which data is enough for that?",
+      "answer": "The number of people, without their identity",
+      "wrong": [
+        "Every customer's name and address",
+        "Every customer's face, stored permanently",
+        "Every visitor's phone number"
+      ],
+      "explanation": "Only what is needed should be collected."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Повратно ширење",
+    "question": "z = w·x + b, a = σ(z), L = ½(a − y)². Колку е ∂L/∂w?",
+    "answer": "(a − y) · a(1 − a) · x",
+    "wrong": [
+      "(a − y) · x",
+      "(a − y) · a · x",
+      "a(1 − a) · x"
+    ],
+    "explanation": "Се множат изводите ∂L/∂a, ∂a/∂z и ∂z/∂w.",
+    "en": {
+      "question": "z = w·x + b, a = σ(z), L = ½(a − y)². What is ∂L/∂w?",
+      "answer": "(a − y) · a(1 − a) · x",
+      "wrong": [
+        "(a − y) · x",
+        "(a − y) · a · x",
+        "a(1 − a) · x"
+      ],
+      "explanation": "Multiply the derivatives ∂L/∂a, ∂a/∂z and ∂z/∂w."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "Со вкрстена ентропија и сигмоид на излезот, колку е ∂L/∂z?",
+    "answer": "a − y",
+    "wrong": [
+      "(a − y) · a(1 − a)",
+      "y / a",
+      "a · y"
+    ],
+    "explanation": "Факторот a(1 − a) се крати, па учењето не забавува кога невронот е заситен.",
+    "en": {
+      "question": "With cross-entropy and a sigmoid output, what is ∂L/∂z?",
+      "answer": "a − y",
+      "wrong": [
+        "(a − y) · a(1 − a)",
+        "y / a",
+        "a · y"
+      ],
+      "explanation": "The factor a(1 − a) cancels, so learning does not slow when the neuron saturates."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "Колкава е најголемата вредност на изводот на сигмоидот?",
+    "answer": "0,25",
+    "wrong": [
+      "0,5",
+      "1",
+      "2"
+    ],
+    "explanation": "σ(1 − σ) е најголемо за σ = 0,5.",
+    "en": {
+      "question": "What is the largest value of the sigmoid's derivative?",
+      "answer": "0.25",
+      "wrong": [
+        "0.5",
+        "1",
+        "2"
+      ],
+      "explanation": "σ(1 − σ) is largest for σ = 0.5."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "Низ 10 сигмоидни слоја со тежини околу 1, со кој фактор најмногу се смалува градиентот?",
+    "answer": "0,25¹⁰ ≈ 10⁻⁶",
+    "wrong": [
+      "0,5¹⁰ ≈ 10⁻³",
+      "10 · 0,25 = 2,5",
+      "0,25"
+    ],
+    "explanation": "Изводите се множат, па раните слоеви речиси не учат.",
+    "en": {
+      "question": "Through 10 sigmoid layers with weights near 1, by what factor at best does the gradient shrink?",
+      "answer": "0.25¹⁰ ≈ 10⁻⁶",
+      "wrong": [
+        "0.5¹⁰ ≈ 10⁻³",
+        "10 · 0.25 = 2.5",
+        "0.25"
+      ],
+      "explanation": "The derivatives multiply, so early layers barely learn."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "f(x) = x · y + y, x = 2, y = 3. Колку е ∂f/∂y?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "9",
+      "6"
+    ],
+    "explanation": "∂f/∂y = x + 1 = 3. Кога променлива се користи двапати, придонесите се собираат.",
+    "en": {
+      "question": "f(x, y) = x · y + y, x = 2, y = 3. What is ∂f/∂y?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "9",
+        "6"
+      ],
+      "explanation": "∂f/∂y = x + 1 = 3. When a variable is used twice, its contributions add up."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "Јазол „max(a, b)“ со a = 4, b = 7 добива градиент 5 од излезот. Што враќа назад?",
+    "answer": "0 кон a, 5 кон b",
+    "wrong": [
+      "5 кон a, 0 кон b",
+      "2,5 кон секој",
+      "5 кон секој"
+    ],
+    "explanation": "Само поголемиот влез влијаел врз излезот.",
+    "en": {
+      "question": "A node \"max(a, b)\" with a = 4, b = 7 receives gradient 5 from the output. What does it pass back?",
+      "answer": "0 to a, 5 to b",
+      "wrong": [
+        "5 to a, 0 to b",
+        "2.5 to each",
+        "5 to each"
+      ],
+      "explanation": "Only the larger input affected the output."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "Јазол за множење a · b со a = 3, b = −2 добива градиент 4. Колкав градиент оди кон a?",
+    "answer": "−8",
+    "wrong": [
+      "12",
+      "8",
+      "4"
+    ],
+    "explanation": "4 · b = 4 · (−2) = −8.",
+    "en": {
+      "question": "A multiplication node a · b with a = 3, b = −2 receives gradient 4. What gradient goes to a?",
+      "answer": "−8",
+      "wrong": [
+        "12",
+        "8",
+        "4"
+      ],
+      "explanation": "4 · b = 4 · (−2) = −8."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "Како се проверува дали рачно напишан градиент е точен?",
+    "answer": "Со (f(x + h) − f(x − h)) / 2h за мало h",
+    "wrong": [
+      "Со споредба на бројот на параметри",
+      "Со зголемување на стапката на учење",
+      "Со проверка дали загубата е цел број"
+    ],
+    "explanation": "Централната разлика има грешка од ред h².",
+    "en": {
+      "question": "How is a hand-written gradient checked?",
+      "answer": "With (f(x + h) − f(x − h)) / 2h for small h",
+      "wrong": [
+        "By comparing the number of parameters",
+        "By raising the learning rate",
+        "By checking whether the loss is an integer"
+      ],
+      "explanation": "The central difference has an error of order h²."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "Зошто при обука е потребна многу повеќе меморија отколку при употреба?",
+    "answer": "Меѓурезултатите се чуваат за враќањето наназад",
+    "wrong": [
+      "Тежините се чуваат во текстуален облик",
+      "Примерите се копираат во секој слој",
+      "Предвидувањата не се бришат од дискот"
+    ],
+    "explanation": "Затоа постои и checkpointing: дел од нив повторно се пресметува.",
+    "en": {
+      "question": "Why does training need far more memory than inference?",
+      "answer": "Intermediate values are kept for the backward pass",
+      "wrong": [
+        "Weights are stored as text",
+        "Examples are copied into every layer",
+        "Predictions are never deleted from disk"
+      ],
+      "explanation": "Hence checkpointing: some of them are recomputed instead."
+    }
+  },
+  {
+    "category": "Повратно ширење",
+    "question": "Со обратен режим на автоматско диференцирање, колку премини наназад бара градиент на една загуба по милион параметри?",
+    "answer": "1",
+    "wrong": [
+      "1 000 000",
+      "1000",
+      "Колку што има слоеви"
+    ],
+    "explanation": "Затоа обратниот режим е идеален за многу влезови и еден излез.",
+    "en": {
+      "question": "With reverse-mode automatic differentiation, how many backward passes does the gradient of one loss over a million parameters need?",
+      "answer": "1",
+      "wrong": [
+        "1,000,000",
+        "1000",
+        "As many as there are layers"
+      ],
+      "explanation": "Reverse mode is therefore ideal for many inputs and one output."
+    }
+  },
+  {
+    "category": "Иницијализација",
+    "question": "Која иницијализација е создадена за ReLU?",
+    "answer": "Хе (Kaiming), варијанса 2 / n",
+    "wrong": [
+      "Ксавиер, варијанса 1 / n",
+      "Сите тежини еднакви на 1",
+      "Рамномерна меѓу 0 и 100"
+    ],
+    "explanation": "Факторот 2 го надоместува тоа што ReLU гаси околу половина од вредностите.",
+    "en": {
+      "question": "Which initialisation was designed for ReLU?",
+      "answer": "He (Kaiming), variance 2 / n",
+      "wrong": [
+        "Xavier, variance 1 / n",
+        "All weights equal to 1",
+        "Uniform between 0 and 100"
+      ],
+      "explanation": "The factor 2 compensates for ReLU zeroing about half the values."
+    }
+  },
+  {
+    "category": "Иницијализација",
+    "question": "n = 100 влеза со варијанса 1 и тежини со варијанса 1. Колкава е варијансата на збирот?",
+    "answer": "100",
+    "wrong": [
+      "1",
+      "10",
+      "0,01"
+    ],
+    "explanation": "Затоа тежините се избираат со варијанса околу 1 / n.",
+    "en": {
+      "question": "n = 100 inputs with variance 1 and weights with variance 1. What is the variance of the sum?",
+      "answer": "100",
+      "wrong": [
+        "1",
+        "10",
+        "0.01"
+      ],
+      "explanation": "That is why weights are chosen with variance about 1 / n."
+    }
+  },
+  {
+    "category": "Иницијализација",
+    "question": "Сите тежини се иницијализирани на 0,3. Кој проблем настанува?",
+    "answer": "Невроните во слојот остануваат идентични",
+    "wrong": [
+      "Градиентот е секогаш нула",
+      "Загубата не може да се пресмета",
+      "Мрежата веднаш се пренаучува"
+    ],
+    "explanation": "Имаат исти градиенти, па секогаш се менуваат на ист начин.",
+    "en": {
+      "question": "All weights are initialised to 0.3. What problem arises?",
+      "answer": "Neurons in a layer stay identical",
+      "wrong": [
+        "The gradient is always zero",
+        "The loss cannot be computed",
+        "The network overfits immediately"
+      ],
+      "explanation": "They get equal gradients, so they always change in the same way."
+    }
+  },
+  {
+    "category": "Оптимизатори",
+    "question": "Моментум: v = 0,9v + g, w = w − 0,1v. Градиентот е секогаш 1. Кон која вредност се стреми v?",
+    "answer": "10",
+    "wrong": [
+      "1",
+      "0,9",
+      "9"
+    ],
+    "explanation": "v = 1 / (1 − 0,9) = 10, па чекорот е 10 пати поголем.",
+    "en": {
+      "question": "Momentum: v = 0.9v + g, w = w − 0.1v. The gradient is always 1. What does v converge to?",
+      "answer": "10",
+      "wrong": [
+        "1",
+        "0.9",
+        "9"
+      ],
+      "explanation": "v = 1 / (1 − 0.9) = 10, so the step is 10 times larger."
+    }
+  },
+  {
+    "category": "Оптимизатори",
+    "question": "Зошто Adam има корекција на пристрасност во првите чекори?",
+    "answer": "Просеците почнуваат од нула и се премали",
+    "wrong": [
+      "Првите градиенти секогаш се погрешни",
+      "Мрежата уште нема тежини",
+      "Стапката на учење на почетокот е негативна"
+    ],
+    "explanation": "Се делат со 1 − βᵗ.",
+    "en": {
+      "question": "Why does Adam apply bias correction in the first steps?",
+      "answer": "The averages start at zero and are too small",
+      "wrong": [
+        "The first gradients are always wrong",
+        "The network has no weights yet",
+        "The learning rate is negative at the start"
+      ],
+      "explanation": "They are divided by 1 − βᵗ."
+    }
+  },
+  {
+    "category": "Оптимизатори",
+    "question": "Во што AdamW се разликува од Adam со L2?",
+    "answer": "Намалувањето на тежините се применува одделно од градиентот",
+    "wrong": [
+      "Не користи втор момент на градиентот",
+      "Стапката на учење е иста за сите чекори",
+      "Тежините се заокружуваат по секој чекор"
+    ],
+    "explanation": "Кај Adam со L2 казната се скалира заедно со градиентот.",
+    "en": {
+      "question": "How does AdamW differ from Adam with L2?",
+      "answer": "Weight decay is applied separately from the gradient",
+      "wrong": [
+        "It uses no second moment of the gradient",
+        "The learning rate is the same for all steps",
+        "Weights are rounded after every step"
+      ],
+      "explanation": "In Adam with L2 the penalty is rescaled along with the gradient."
+    }
+  },
+  {
+    "category": "Оптимизатори",
+    "question": "Групата е зголемена од 256 на 1024. Што предлага правилото за линеарно скалирање?",
+    "answer": "4 пати поголема стапка на учење",
+    "wrong": [
+      "4 пати помала стапка на учење",
+      "Иста стапка, 4 пати повеќе епохи",
+      "4 пати повеќе слоеви"
+    ],
+    "explanation": "Градиентот е попрецизен, а ажурирањата се поретки.",
+    "en": {
+      "question": "The batch grew from 256 to 1024. What does the linear scaling rule suggest?",
+      "answer": "A 4 times larger learning rate",
+      "wrong": [
+        "A 4 times smaller learning rate",
+        "The same rate, 4 times more epochs",
+        "4 times more layers"
+      ],
+      "explanation": "The gradient is more precise and updates are rarer."
+    }
+  },
+  {
+    "category": "Оптимизатори",
+    "question": "Што прави „загревањето“ (warm-up)?",
+    "answer": "Стапката на учење постепено расте на почетокот",
+    "wrong": [
+      "Процесорот се загрева пред првата епоха",
+      "Првите епохи се прават без градиенти",
+      "Прво се обучува последниот слој"
+    ],
+    "explanation": "Спречува нестабилност додека тежините се уште случајни.",
+    "en": {
+      "question": "What does warm-up do?",
+      "answer": "The learning rate gradually rises at the start",
+      "wrong": [
+        "The processor heats up before the first epoch",
+        "The first epochs run without gradients",
+        "The last layer is trained first"
+      ],
+      "explanation": "It prevents instability while the weights are still random."
+    }
+  },
+  {
+    "category": "Оптимизатори",
+    "question": "Точка каде градиентот е 0, во еден правец е минимум, а во друг максимум. Што е тоа?",
+    "answer": "Седло",
+    "wrong": [
+      "Глобален минимум",
+      "Локален максимум",
+      "Асимптота"
+    ],
+    "explanation": "Во високи димензии седлата се многу почести од лошите локални минимуми.",
+    "en": {
+      "question": "A point where the gradient is 0, a minimum in one direction and a maximum in another. What is it?",
+      "answer": "A saddle point",
+      "wrong": [
+        "A global minimum",
+        "A local maximum",
+        "An asymptote"
+      ],
+      "explanation": "In high dimensions saddle points are far more common than bad local minima."
+    }
+  },
+  {
+    "category": "Оптимизатори",
+    "question": "Минимумот на L(w) = 50w² бара градиентен спуст со која стапка за да конвергира?",
+    "answer": "Помала од 0,02",
+    "wrong": [
+      "Помала од 0,5",
+      "Поголема од 0,02",
+      "Која било под 1"
+    ],
+    "explanation": "L″ = 100, а условот е η < 2 / 100.",
+    "en": {
+      "question": "Gradient descent on L(w) = 50w² converges for which learning rate?",
+      "answer": "Below 0.02",
+      "wrong": [
+        "Below 0.5",
+        "Above 0.02",
+        "Anything below 1"
+      ],
+      "explanation": "L″ = 100 and the condition is η < 2 / 100."
+    }
+  },
+  {
+    "category": "Нормализација и врски",
+    "question": "Зошто преостанатите врски (residual) помагаат кај длабоки мрежи?",
+    "answer": "Градиентот има директен пат преку собирањето",
+    "wrong": [
+      "Бројот на параметри се намалува за половина",
+      "Излезот на секој слој станува веројатност",
+      "Нема потреба од активациски функции"
+    ],
+    "explanation": "y = F(x) + x, па изводот содржи член 1.",
+    "en": {
+      "question": "Why do residual connections help deep networks?",
+      "answer": "The gradient has a direct path through the addition",
+      "wrong": [
+        "The number of parameters is halved",
+        "Each layer's output becomes a probability",
+        "Activation functions are no longer needed"
+      ],
+      "explanation": "y = F(x) + x, so the derivative contains a term 1."
+    }
+  },
+  {
+    "category": "Нормализација и врски",
+    "question": "Зошто нормализацијата по слој (layer norm) е поудобна од нормализацијата по група за јазични модели?",
+    "answer": "Не зависи од големината на групата и должината",
+    "wrong": [
+      "Не бара никакви пресметки при употреба",
+      "Ги поништува сите поместувања во мрежата",
+      "Работи само со цели броеви"
+    ],
+    "explanation": "Се пресметува одделно за секој пример.",
+    "en": {
+      "question": "Why is layer norm more convenient than batch norm for language models?",
+      "answer": "It does not depend on batch size or length",
+      "wrong": [
+        "It needs no computation at inference",
+        "It cancels all biases in the network",
+        "It works only with integers"
+      ],
+      "explanation": "It is computed separately for each example."
+    }
+  },
+  {
+    "category": "Нормализација и врски",
+    "question": "Што се случува со batch norm при обука со група од само 1 пример?",
+    "answer": "Варијансата е 0, па методот не функционира",
+    "wrong": [
+      "Секогаш се користи просекот од целото множество",
+      "Се користат вредностите од следната група",
+      "Се користи просекот на тежините"
+    ],
+    "explanation": "За мали групи се користи group norm или layer norm.",
+    "en": {
+      "question": "What happens with batch norm in training for a batch of 1 example (per-feature statistics)?",
+      "answer": "The variance is 0, so the method fails",
+      "wrong": [
+        "It always uses the average of the full dataset",
+        "It uses values from the next batch",
+        "It uses the mean of the weights"
+      ],
+      "explanation": "For small batches group norm or layer norm is used."
+    }
+  },
+  {
+    "category": "Нормализација и врски",
+    "question": "Dropout со p = 0,5 при обука (обратен dropout). Со што се множат преостанатите активации?",
+    "answer": "Со 2",
+    "wrong": [
+      "Со 0,5",
+      "Со 1",
+      "Со 4"
+    ],
+    "explanation": "1 / (1 − p) = 2, за очекуваната вредност да остане иста.",
+    "en": {
+      "question": "Dropout with p = 0.5 in training (inverted dropout). By what are the remaining activations multiplied?",
+      "answer": "By 2",
+      "wrong": [
+        "By 0.5",
+        "By 1",
+        "By 4"
+      ],
+      "explanation": "1 / (1 − p) = 2, so that the expected value stays the same."
+    }
+  },
+  {
+    "category": "Нормализација и врски",
+    "question": "Измазнување на ознаки (ε = 0,1, 10 класи): која цел добива точната класа ако ε се дели меѓу сите?",
+    "answer": "0,91",
+    "wrong": [
+      "0,9",
+      "1,0",
+      "0,1"
+    ],
+    "explanation": "1 − 0,1 + 0,1 / 10 = 0,91.",
+    "en": {
+      "question": "Label smoothing (ε = 0.1, 10 classes): what target does the correct class get if ε is shared by all?",
+      "answer": "0.91",
+      "wrong": [
+        "0.9",
+        "1.0",
+        "0.1"
+      ],
+      "explanation": "1 − 0.1 + 0.1 / 10 = 0.91."
+    }
+  },
+  {
+    "category": "Архитектура и капацитет",
+    "question": "Мрежа 784–128–64–10 со поместувања. Колку параметри има првиот слој?",
+    "answer": "100 480",
+    "wrong": [
+      "100 352",
+      "912",
+      "8256"
+    ],
+    "explanation": "784 · 128 + 128 = 100 480.",
+    "en": {
+      "question": "A 784–128–64–10 network with biases. How many parameters does the first layer have?",
+      "answer": "100,480",
+      "wrong": [
+        "100,352",
+        "912",
+        "8256"
+      ],
+      "explanation": "784 · 128 + 128 = 100,480."
+    }
+  },
+  {
+    "category": "Архитектура и капацитет",
+    "question": "Колку скриени ReLU-неврони се доволни за точно да се претстави апсолутна вредност?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "4",
+      "Бесконечно многу"
+    ],
+    "explanation": "`|x| = ReLU(x) + ReLU(−x)`.",
+    "en": {
+      "question": "How many hidden ReLU neurons suffice to represent the absolute value exactly?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "4",
+        "Infinitely many"
+      ],
+      "explanation": "`|x| = ReLU(x) + ReLU(−x)`."
+    }
+  },
+  {
+    "category": "Архитектура и капацитет",
+    "question": "Каква функција претставува мрежа само со ReLU и линеарни слоеви?",
+    "answer": "Дел по дел линеарна",
+    "wrong": [
+      "Полином од втор степен",
+      "Периодична функција",
+      "Мазна експоненцијална функција"
+    ],
+    "explanation": "Поголема длабочина може да даде експоненцијално повеќе линеарни делови.",
+    "en": {
+      "question": "What function does a network of only ReLU and linear layers represent?",
+      "answer": "A piecewise linear one",
+      "wrong": [
+        "A second-degree polynomial",
+        "A periodic function",
+        "A smooth exponential function"
+      ],
+      "explanation": "Greater depth can give exponentially more linear pieces."
+    }
+  },
+  {
+    "category": "Архитектура и капацитет",
+    "question": "Слој 1000 × 1000 се заменува со 1000 × 10 и 10 × 1000. Колку пати се намалени тежините?",
+    "answer": "50 пати",
+    "wrong": [
+      "100 пати",
+      "10 пати",
+      "2 пати"
+    ],
+    "explanation": "1 000 000 наспроти 20 000. На оваа идеја се заснова и LoRA.",
+    "en": {
+      "question": "A 1000 × 1000 layer is replaced by 1000 × 10 and 10 × 1000. By what factor are the weights reduced?",
+      "answer": "50 times",
+      "wrong": [
+        "100 times",
+        "10 times",
+        "2 times"
+      ],
+      "explanation": "1,000,000 versus 20,000. LoRA relies on this idea."
+    }
+  },
+  {
+    "category": "Архитектура и капацитет",
+    "question": "Што пренесува „дестилацијата на знаење“?",
+    "answer": "Меките веројатности на голем модел врз помал",
+    "wrong": [
+      "Тежините на помал модел во поголем",
+      "Податоците од еден диск на друг",
+      "Градиентите од валидацијата во обуката"
+    ],
+    "explanation": "И „погрешните“ веројатности носат корисна информација за сличност.",
+    "en": {
+      "question": "What does knowledge distillation transfer?",
+      "answer": "A large model's soft probabilities to a smaller one",
+      "wrong": [
+        "A small model's weights into a larger one",
+        "Data from one disk to another",
+        "Gradients from validation into training"
+      ],
+      "explanation": "Even the \"wrong\" probabilities carry useful similarity information."
+    }
+  },
+  {
+    "category": "Архитектура и капацитет",
+    "question": "Softmax со температура T: што се случува со излезот кога T расте?",
+    "answer": "Станува порамномерен",
+    "wrong": [
+      "Станува поостар",
+      "Не се менува",
+      "Сите вредности стануваат нула"
+    ],
+    "explanation": "За T → 0 излезот станува избор на најголемата вредност.",
+    "en": {
+      "question": "Softmax with temperature T: what happens to the output as T grows?",
+      "answer": "It becomes more uniform",
+      "wrong": [
+        "It becomes sharper",
+        "It does not change",
+        "All values become zero"
+      ],
+      "explanation": "As T → 0 the output becomes a pick of the largest value."
+    }
+  },
+  {
+    "category": "Архитектура и капацитет",
+    "question": "Софтмакс за (1000, 1001) дава NaN. Како се решава?",
+    "answer": "Се одзема најголемата вредност пред експонентот",
+    "wrong": [
+      "Се зголемува стапката на учење",
+      "Се додава уште еден излезен неврон",
+      "Се менува редоследот на вредностите"
+    ],
+    "explanation": "Резултатот е ист, а e¹⁰⁰⁰ веќе не се пресметува.",
+    "en": {
+      "question": "Softmax of (1000, 1001) gives NaN. How is it solved?",
+      "answer": "Subtract the largest value before the exponential",
+      "wrong": [
+        "Raise the learning rate",
+        "Add another output neuron",
+        "Change the order of the values"
+      ],
+      "explanation": "The result is the same, and e¹⁰⁰⁰ is no longer computed."
+    }
+  },
+  {
+    "category": "Однесување при обука",
+    "question": "Што опишува „двојниот спуст“ (double descent)?",
+    "answer": "Тест-грешката расте, па пак опаѓа со поголем модел",
+    "wrong": [
+      "Загубата опаѓа двапати побрзо со две картички",
+      "Стапката на учење се преполовува на две епохи",
+      "Мрежата учи од два извора на податоци"
+    ],
+    "explanation": "Ова се разликува од класичната U-крива на пристрасност и варијанса.",
+    "en": {
+      "question": "What does \"double descent\" describe?",
+      "answer": "Test error rises, then falls again with a larger model",
+      "wrong": [
+        "Loss falls twice as fast with two cards",
+        "The learning rate is halved every two epochs",
+        "The network learns from two data sources"
+      ],
+      "explanation": "It differs from the classic U-shaped bias–variance curve."
+    }
+  },
+  {
+    "category": "Однесување при обука",
+    "question": "Што е катастрофално заборавање?",
+    "answer": "Учењето нова задача ја брише способноста за старата",
+    "wrong": [
+      "Датотеката со тежините е оштетена на дискот",
+      "Мрежата ги заборава примерите од истата епоха",
+      "Програмерот не го зачувал моделот"
+    ],
+    "explanation": "Помагаат мешање стари примери или казна за промена на важни тежини.",
+    "en": {
+      "question": "What is catastrophic forgetting?",
+      "answer": "Learning a new task erases the ability at the old one",
+      "wrong": [
+        "The weight file is damaged on the disk",
+        "The network forgets examples from the same epoch",
+        "The programmer did not save the model"
+      ],
+      "explanation": "Mixing in old examples or penalising changes to key weights helps."
+    }
+  },
+  {
+    "category": "Однесување при обука",
+    "question": "Мал, за човек невидлив шум ја претвора „панда“ во „гибон“. Како се вика ваков влез?",
+    "answer": "Непријателски пример",
+    "wrong": [
+      "Издвоена вредност",
+      "Мртов неврон",
+      "Празна ознака"
+    ],
+    "explanation": "FGSM го прави со знакот на градиентот по влезот.",
+    "en": {
+      "question": "Small noise invisible to humans turns \"panda\" into \"gibbon\". What is such an input called?",
+      "answer": "An adversarial example",
+      "wrong": [
+        "An outlier",
+        "A dead neuron",
+        "An empty label"
+      ],
+      "explanation": "FGSM creates it from the sign of the gradient with respect to the input."
+    }
+  },
+  {
+    "category": "Однесување при обука",
+    "question": "Во FGSM, x′ = x + ε · sign(∇ₓL). Што се менува со овој чекор?",
+    "answer": "Влезот, за да порасне загубата",
+    "wrong": [
+      "Тежините, за да се намали загубата",
+      "Ознаката, за да стане точна",
+      "Стапката на учење, за да се стабилизира"
+    ],
+    "explanation": "Тежините остануваат исти.",
+    "en": {
+      "question": "In FGSM, x′ = x + ε · sign(∇ₓL). What does this step change?",
+      "answer": "The input, so that the loss grows",
+      "wrong": [
+        "The weights, so that the loss falls",
+        "The label, so that it becomes correct",
+        "The learning rate, to stabilise it"
+      ],
+      "explanation": "The weights stay the same."
+    }
+  },
+  {
+    "category": "Однесување при обука",
+    "question": "Нормата на градиентот е 20, а границата за клипување 5. Што се прави?",
+    "answer": "Градиентот се множи со 0,25",
+    "wrong": [
+      "Градиентот се поставува на нула",
+      "Градиентот се множи со 4",
+      "Обуката се прекинува"
+    ],
+    "explanation": "Насоката останува иста, а нормата станува 5.",
+    "en": {
+      "question": "The gradient norm is 20 and the clipping threshold 5. What is done?",
+      "answer": "The gradient is multiplied by 0.25",
+      "wrong": [
+        "The gradient is set to zero",
+        "The gradient is multiplied by 4",
+        "Training is stopped"
+      ],
+      "explanation": "The direction stays the same and the norm becomes 5."
+    }
+  },
+  {
+    "category": "Однесување при обука",
+    "question": "Меморијата дозволува група од 8, а сакаш ефект на 64. Што правиш?",
+    "answer": "Собирам градиенти од 8 групи пред еден чекор",
+    "wrong": [
+      "Го зголемувам бројот на епохи 8 пати",
+      "Ја намалувам стапката на учење на нула",
+      "Користам 8 пати помалку слоеви"
+    ],
+    "explanation": "Ова е акумулација на градиенти.",
+    "en": {
+      "question": "Memory allows a batch of 8, but you want the effect of 64. What do you do?",
+      "answer": "Accumulate gradients from 8 batches before one step",
+      "wrong": [
+        "Raise the number of epochs 8 times",
+        "Lower the learning rate to zero",
+        "Use 8 times fewer layers"
+      ],
+      "explanation": "This is gradient accumulation."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Што е погрешно?\n```\nout = torch.softmax(net(x), dim=1)\nloss = nn.CrossEntropyLoss()(out, y)\n```",
+    "answer": "Softmax се применува двапати",
+    "wrong": [
+      "Нема активација на влезот",
+      "dim мора секогаш да биде 0",
+      "y мора да биде децимален број"
+    ],
+    "explanation": "`CrossEntropyLoss` очекува сурови резултати (logits).",
+    "en": {
+      "question": "What is wrong?\n```\nout = torch.softmax(net(x), dim=1)\nloss = nn.CrossEntropyLoss()(out, y)\n```",
+      "answer": "Softmax is applied twice",
+      "wrong": [
+        "There is no activation at the input",
+        "dim must always be 0",
+        "y must be a decimal number"
+      ],
+      "explanation": "`CrossEntropyLoss` expects raw scores (logits)."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Зошто при оценување се користи `with torch.no_grad():`?",
+    "answer": "Не се чуваат меѓурезултати, па се штеди меморија",
+    "wrong": [
+      "Dropout автоматски се исклучува",
+      "Тежините привремено стануваат нула",
+      "Точноста се пресметува наместо загубата"
+    ],
+    "explanation": "За dropout е потребно `model.eval()`.",
+    "en": {
+      "question": "Why use `with torch.no_grad():` during evaluation?",
+      "answer": "No intermediate results are kept, saving memory",
+      "wrong": [
+        "Dropout is switched off automatically",
+        "The weights temporarily become zero",
+        "Accuracy is computed instead of the loss"
+      ],
+      "explanation": "Dropout needs `model.eval()`."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Колку параметри печати кодот?\n```\nnet = nn.Sequential(nn.Linear(4, 8), nn.ReLU(),\n                    nn.Linear(8, 2))\nprint(sum(p.numel() for p in net.parameters()))\n```",
+    "answer": "58",
+    "wrong": [
+      "48",
+      "50",
+      "56"
+    ],
+    "explanation": "(4 · 8 + 8) + (8 · 2 + 2) = 40 + 18; ReLU нема параметри.",
+    "en": {
+      "question": "How many parameters does the code print?\n```\nnet = nn.Sequential(nn.Linear(4, 8), nn.ReLU(),\n                    nn.Linear(8, 2))\nprint(sum(p.numel() for p in net.parameters()))\n```",
+      "answer": "58",
+      "wrong": [
+        "48",
+        "50",
+        "56"
+      ],
+      "explanation": "(4 · 8 + 8) + (8 · 2 + 2) = 40 + 18; ReLU has none."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Загубата за 10 класи на почетокот е околу 2,3. Што покажува тоа?",
+    "answer": "Мрежата погодува рамномерно, како што се очекува",
+    "wrong": [
+      "Мрежата веќе научила 23% од податоците",
+      "Стапката на учење е 2,3 пати преголема",
+      "Податоците содржат погрешни ознаки"
+    ],
+    "explanation": "−ln(1/10) ≈ 2,303.",
+    "en": {
+      "question": "The initial loss for 10 classes is about 2.3. What does it show?",
+      "answer": "The network guesses uniformly, as expected",
+      "wrong": [
+        "The network has already learned 23% of the data",
+        "The learning rate is 2.3 times too large",
+        "The data contains wrong labels"
+      ],
+      "explanation": "−ln(1/10) ≈ 2.303."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Мрежата не може да научи ниту 5 примери до загуба блиску до 0. Што е најверојатно?",
+    "answer": "Грешка во кодот или во податоците",
+    "wrong": [
+      "Премногу податоци за обука",
+      "Преголема регуларност на ознаките",
+      "Премногу моќен модел"
+    ],
+    "explanation": "Пренаучување на неколку примери е корисен тест за исправност.",
+    "en": {
+      "question": "A network cannot fit even 5 examples to near-zero loss. What is most likely?",
+      "answer": "A bug in the code or data",
+      "wrong": [
+        "Too much training data",
+        "Labels that are too regular",
+        "A model that is too powerful"
+      ],
+      "explanation": "Overfitting a few examples is a useful sanity test."
+    }
+  },
+  {
+    "category": "Посебни мрежи",
+    "question": "Што минимизира енергијата кај Хопфилдова мрежа?",
+    "answer": "Состојбата се движи кон запаметен образец",
+    "wrong": [
+      "Бројот на неврони постепено се намалува",
+      "Струјата што ја троши компјутерот",
+      "Разликата меѓу две слики од корисникот"
+    ],
+    "explanation": "Мрежата работи како асоцијативна меморија.",
+    "en": {
+      "question": "What happens as energy decreases in a Hopfield network?",
+      "answer": "The state moves toward a stored pattern",
+      "wrong": [
+        "The number of neurons gradually falls",
+        "The computer uses less electricity",
+        "The difference between two user images shrinks"
+      ],
+      "explanation": "The network works as an associative memory."
+    }
+  },
+  {
+    "category": "Посебни мрежи",
+    "question": "Што учи варијациски автоенкодер (VAE) наместо една точка за секој влез?",
+    "answer": "Распределба во скриениот простор",
+    "wrong": [
+      "Листа на најблиски примери",
+      "Дрво на одлуки за секоја класа",
+      "Табела со точни ознаки"
+    ],
+    "explanation": "Затоа од него може да се земаат нови примероци.",
+    "en": {
+      "question": "What does a variational autoencoder (VAE) learn instead of a single point per input?",
+      "answer": "A distribution in latent space",
+      "wrong": [
+        "A list of nearest examples",
+        "A decision tree for each class",
+        "A table of correct labels"
+      ],
+      "explanation": "New samples can therefore be drawn from it."
+    }
+  },
+  {
+    "category": "Посебни мрежи",
+    "question": "Зошто VAE го користи трикот z = μ + σ · ε?",
+    "answer": "За градиентот да може да помине низ случајното земање",
+    "wrong": [
+      "За z да биде секогаш позитивен број",
+      "За да се намали бројот на слоеви во мрежата",
+      "За да не биде потребна функција на загуба"
+    ],
+    "explanation": "Случајноста е изместена во ε, кое не се учи.",
+    "en": {
+      "question": "Why does a VAE use the trick z = μ + σ · ε?",
+      "answer": "So that the gradient can pass through sampling",
+      "wrong": [
+        "So that z is always a positive number",
+        "To reduce the number of layers in the network",
+        "So that no loss function is needed"
+      ],
+      "explanation": "The randomness is moved into ε, which is not learned."
+    }
+  },
+  {
+    "category": "Посебни мрежи",
+    "question": "Сијамска мрежа споредува две лица. Што е заедничко за двете гранки?",
+    "answer": "Имаат исти тежини",
+    "wrong": [
+      "Имаат различни оптимизатори",
+      "Добиваат иста слика",
+      "Имаат спротивни градиенти"
+    ],
+    "explanation": "Исти лица треба да дадат блиски вектори.",
+    "en": {
+      "question": "A Siamese network compares two faces. What do both branches share?",
+      "answer": "The same weights",
+      "wrong": [
+        "Different optimisers",
+        "The same picture",
+        "Opposite gradients"
+      ],
+      "explanation": "The same person should give nearby vectors."
+    }
+  },
+  {
+    "category": "Посебни мрежи",
+    "question": "Триплет-загуба max(0, d(A, P) − d(A, N) + m) со d(A, P) = 0,5, d(A, N) = 1,2, m = 0,3. Колкава е?",
+    "answer": "0",
+    "wrong": [
+      "0,3",
+      "−0,4",
+      "1,0"
+    ],
+    "explanation": "0,5 − 1,2 + 0,3 = −0,4, па се зема 0.",
+    "en": {
+      "question": "Triplet loss max(0, d(A, P) − d(A, N) + m) with d(A, P) = 0.5, d(A, N) = 1.2, m = 0.3. What is it?",
+      "answer": "0",
+      "wrong": [
+        "0.3",
+        "−0.4",
+        "1.0"
+      ],
+      "explanation": "0.5 − 1.2 + 0.3 = −0.4, so 0 is taken."
+    }
+  },
+  {
+    "category": "Посебни мрежи",
+    "question": "Прореден модел има 90% тежини еднакви на нула. Зошто брзината често не расте 10 пати?",
+    "answer": "Обичните матрични пресметки ги множат и нулите",
+    "wrong": [
+      "Нулите зафаќаат повеќе меморија од другите броеви",
+      "Точноста мора да се пресмета одново",
+      "Активациските функции стануваат посложени"
+    ],
+    "explanation": "Потребна е посебна поддршка или бришење на цели неврони.",
+    "en": {
+      "question": "A pruned model has 90% zero weights. Why is it often not 10 times faster?",
+      "answer": "Ordinary matrix routines still multiply the zeros",
+      "wrong": [
+        "Zeros take more memory than other numbers",
+        "Accuracy must be recomputed",
+        "Activation functions become more complex"
+      ],
+      "explanation": "Special support or removing whole neurons is needed."
+    }
+  },
+  {
+    "category": "Посебни мрежи",
+    "question": "Што е „хипотеза за лотариски билет“?",
+    "answer": "Во голема мрежа постои мала подмрежа што може да се обучи подеднакво добро",
+    "wrong": [
+      "Успехот на секоја мрежа зависи само од среќа",
+      "Секоја десетта мрежа е доволно добра",
+      "Случајните ознаки даваат најдобар резултат"
+    ],
+    "explanation": "Подмрежата мора да почне од истите почетни тежини.",
+    "en": {
+      "question": "What is the \"lottery ticket hypothesis\"?",
+      "answer": "A large network contains a small subnetwork that can train equally well",
+      "wrong": [
+        "Every network's success depends only on luck",
+        "Every tenth network is good enough",
+        "Random labels give the best result"
+      ],
+      "explanation": "The subnetwork must start from the same initial weights."
+    }
+  }
+]

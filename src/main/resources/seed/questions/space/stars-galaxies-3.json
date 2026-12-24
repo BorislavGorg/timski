@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Ѕвезди",
+    "question": "Ѕвезда има 10 пати поголема маса од Сонцето (L ~ M³·⁵). Колку приближно пати е посјајна?",
+    "answer": "3 000",
+    "wrong": [
+      "10",
+      "100",
+      "35"
+    ],
+    "explanation": "10³·⁵ ≈ 3 160.",
+    "en": {
+      "question": "A star has 10 times the Sun's mass (L ~ M³·⁵). About how many times more luminous is it?",
+      "answer": "3,000",
+      "wrong": [
+        "10",
+        "100",
+        "35"
+      ],
+      "explanation": "10³·⁵ ≈ 3,160."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Ако L ~ M³·⁵, животниот век t ~ M/L. Колку живее ѕвезда од 4 Сончеви маси (Сонцето: 10 милијарди)?",
+    "answer": "Околу 300 милиони години",
+    "wrong": [
+      "2,5 милијарди години",
+      "40 милијарди години",
+      "10 милиони години"
+    ],
+    "explanation": "4⁻²·⁵ = 1/32.",
+    "en": {
+      "question": "With L ~ M³·⁵ and lifetime t ~ M/L, how long does a 4 solar mass star live (Sun: 10 billion)?",
+      "answer": "About 300 million years",
+      "wrong": [
+        "2.5 billion years",
+        "40 billion years",
+        "10 million years"
+      ],
+      "explanation": "4⁻²·⁵ = 1/32."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Ѕвезда има 2 пати поголема температура и половина од радиусот на Сонцето. Колкав е нејзиниот сјај?",
+    "answer": "4 L☉",
+    "wrong": [
+      "2 L☉",
+      "8 L☉",
+      "1 L☉"
+    ],
+    "explanation": "(1/2)² · 2⁴.",
+    "en": {
+      "question": "A star has twice the Sun's temperature and half its radius. What is its luminosity?",
+      "answer": "4 L☉",
+      "wrong": [
+        "2 L☉",
+        "8 L☉",
+        "1 L☉"
+      ],
+      "explanation": "(1/2)² · 2⁴."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Црвен џин е постуден од Сонцето, а многу посветол. Зошто?",
+    "answer": "Има огромна површина",
+    "wrong": [
+      "Поблиску е",
+      "Има повеќе месечини",
+      "Нема атмосфера"
+    ],
+    "explanation": "L ~ R²T⁴.",
+    "en": {
+      "question": "A red giant is cooler than the Sun yet far brighter. Why?",
+      "answer": "It has a huge surface",
+      "wrong": [
+        "It is nearer",
+        "It has more moons",
+        "It has no atmosphere"
+      ],
+      "explanation": "L ~ R²T⁴."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Кај ѕвезди потешки од околу 1,3 Сонца преовладува:",
+    "answer": "CNO-циклусот",
+    "wrong": [
+      "протон–протонскиот синџир",
+      "распад на ураниум",
+      "s-процесот"
+    ],
+    "explanation": "Силно зависи од температурата.",
+    "en": {
+      "question": "In stars above about 1.3 solar masses, what dominates?",
+      "answer": "The CNO cycle",
+      "wrong": [
+        "The proton–proton chain",
+        "Uranium decay",
+        "The s-process"
+      ],
+      "explanation": "It depends strongly on temperature."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Џинсовата маса одредува кога:",
+    "answer": "облак гас почнува да се собира под гравитација",
+    "wrong": [
+      "ѕвезда експлодира",
+      "планета губи атмосфера",
+      "галаксијата се врти"
+    ],
+    "explanation": "Ладен и густ облак полесно се собира.",
+    "en": {
+      "question": "The Jeans mass tells when:",
+      "answer": "a gas cloud begins to collapse under gravity",
+      "wrong": [
+        "a star explodes",
+        "a planet loses its air",
+        "a galaxy spins"
+      ],
+      "explanation": "Cold dense clouds collapse more easily."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Најмалата маса за водородна фузија е приближно:",
+    "answer": "0,08 Сончеви маси",
+    "wrong": [
+      "0,5 Сончеви маси",
+      "1 Сончева маса",
+      "0,001 Сончеви маси"
+    ],
+    "explanation": "Околу 80 Јупитери.",
+    "en": {
+      "question": "The minimum mass for hydrogen fusion is about:",
+      "answer": "0.08 solar masses",
+      "wrong": [
+        "0.5 solar masses",
+        "1 solar mass",
+        "0.001 solar masses"
+      ],
+      "explanation": "About 80 Jupiters."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Троен алфа-процес создава:",
+    "answer": "јаглерод од три хелиумови јадра",
+    "wrong": [
+      "хелиум од водород",
+      "железо од силициум",
+      "злато"
+    ],
+    "explanation": "Во црвени џинови на околу 100 милиони K.",
+    "en": {
+      "question": "The triple-alpha process makes:",
+      "answer": "carbon from three helium nuclei",
+      "wrong": [
+        "helium from hydrogen",
+        "iron from silicon",
+        "gold"
+      ],
+      "explanation": "In red giants at about 100 million K."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Ѕвездите од Популација II имаат:",
+    "answer": "малку тешки елементи",
+    "wrong": [
+      "многу железо",
+      "само планети",
+      "кратка старост"
+    ],
+    "explanation": "Настанале рано во вселената.",
+    "en": {
+      "question": "Population II stars have:",
+      "answer": "few heavy elements",
+      "wrong": [
+        "plenty of iron",
+        "only planets",
+        "a very young age"
+      ],
+      "explanation": "They formed early in the universe."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Чандрасекаровата граница за бело џуџе е околу:",
+    "answer": "1,4 Сончеви маси",
+    "wrong": [
+      "3 Сончеви маси",
+      "0,5 Сончеви маси",
+      "8 Сончеви маси"
+    ],
+    "explanation": "Над неа не може да се одржи.",
+    "en": {
+      "question": "The Chandrasekhar limit for a white dwarf is about:",
+      "answer": "1.4 solar masses",
+      "wrong": [
+        "3 solar masses",
+        "0.5 solar masses",
+        "8 solar masses"
+      ],
+      "explanation": "Above it, it cannot hold up."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Што го одржува белото џуџе од уривање?",
+    "answer": "Притисок на дегенерирани електрони",
+    "wrong": [
+      "Фузија на водород",
+      "Магнетно поле",
+      "Вртење"
+    ],
+    "explanation": "Квантен ефект по Паулиевото начело.",
+    "en": {
+      "question": "What supports a white dwarf against collapse?",
+      "answer": "Electron degeneracy pressure",
+      "wrong": [
+        "Hydrogen fusion",
+        "A magnetic field",
+        "Rotation"
+      ],
+      "explanation": "A quantum effect from Pauli's principle."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Супернова тип Ia настанува кога:",
+    "answer": "бело џуџе прими маса и термонуклеарно експлодира",
+    "wrong": [
+      "јадрото на масивна ѕвезда се урнува во себе",
+      "две гасовити планети се судрат",
+      "ѕвезда како Сонцето стане црвен џин"
+    ],
+    "explanation": "Затоа максимумот е сличен кај сите.",
+    "en": {
+      "question": "A type Ia supernova occurs when:",
+      "answer": "a white dwarf gains mass and detonates",
+      "wrong": [
+        "the core of a massive star collapses inwards",
+        "two gas planets collide",
+        "a Sun-like star becomes a red giant"
+      ],
+      "explanation": "So all peak at similar brightness."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Колапсот на железното јадро трае:",
+    "answer": "помалку од една секунда",
+    "wrong": [
+      "илјада години",
+      "еден ден",
+      "милион години"
+    ],
+    "explanation": "Се ослободува огромен број неутрина.",
+    "en": {
+      "question": "Collapse of an iron core takes:",
+      "answer": "under a second",
+      "wrong": [
+        "a thousand years",
+        "one day",
+        "a million years"
+      ],
+      "explanation": "A vast number of neutrinos escape."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Од супернова 1987A прво стигнаа:",
+    "answer": "неутрина",
+    "wrong": [
+      "видлива светлина",
+      "гравитациски бранови",
+      "радиобранови"
+    ],
+    "explanation": "Неколку часа пред светлината.",
+    "en": {
+      "question": "From supernova 1987A the first to arrive were:",
+      "answer": "neutrinos",
+      "wrong": [
+        "visible light",
+        "gravitational waves",
+        "radio waves"
+      ],
+      "explanation": "Hours before the light."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Магнетар е:",
+    "answer": "неутронска ѕвезда со исклучително силно магнетно поле",
+    "wrong": [
+      "магнетна планета",
+      "ѕвезда од железо",
+      "вид квазар"
+    ],
+    "explanation": "До 10¹⁵ гауси.",
+    "en": {
+      "question": "A magnetar is:",
+      "answer": "a neutron star with an extreme magnetic field",
+      "wrong": [
+        "a magnetic planet",
+        "a star of iron",
+        "a type of quasar"
+      ],
+      "explanation": "Up to 10¹⁵ gauss."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Зошто неутронските ѕвезди се вртат многу брзо?",
+    "answer": "Запазен е моментот на импулс при собирање",
+    "wrong": [
+      "Ги забрзува притисокот на Сончевиот ветер",
+      "Ги врти магнетното поле на галаксијата",
+      "Губат маса поради силно зрачење"
+    ],
+    "explanation": "Како уметнички лизгач што ги собира рацете.",
+    "en": {
+      "question": "Why do neutron stars spin so fast?",
+      "answer": "Angular momentum is conserved as they shrink",
+      "wrong": [
+        "The solar wind pushes them faster",
+        "The galaxy's magnetic field turns them",
+        "They lose mass through strong radiation"
+      ],
+      "explanation": "Like a skater pulling in the arms."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Јадрото со радиус 7 000 km се собира на 10 km. Колку пати се зголемува брзината на вртење, приближно?",
+    "answer": "490 000",
+    "wrong": [
+      "700",
+      "7 000",
+      "49"
+    ],
+    "explanation": "(700)².",
+    "en": {
+      "question": "A core of radius 7,000 km shrinks to 10 km. By about how many times does its spin rate rise?",
+      "answer": "490,000",
+      "wrong": [
+        "700",
+        "7,000",
+        "49"
+      ],
+      "explanation": "(700)²."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Настанот GW170817 беше посебен бидејќи:",
+    "answer": "се забележани и гравитациски бранови и светлина",
+    "wrong": [
+      "бил првиот откриен судир на црни дупки",
+      "дошол од внатрешноста на Сонцето",
+      "траел неколку недели без прекин"
+    ],
+    "explanation": "Судир на две неутронски ѕвезди.",
+    "en": {
+      "question": "GW170817 was special because:",
+      "answer": "both gravitational waves and light were seen",
+      "wrong": [
+        "it was the first detected black hole merger",
+        "it came from inside the Sun",
+        "it lasted for weeks without a break"
+      ],
+      "explanation": "Two neutron stars merged."
+    }
+  },
+  {
+    "category": "Црни дупки",
+    "question": "Колкав приближно е Шварцшилдовиот радиус на Сонцето?",
+    "answer": "3 km",
+    "wrong": [
+      "700 000 km",
+      "9 mm",
+      "300 km"
+    ],
+    "explanation": "За Земјата е околу 9 mm.",
+    "en": {
+      "question": "What is the approximate Schwarzschild radius of the Sun?",
+      "answer": "3 km",
+      "wrong": [
+        "700,000 km",
+        "9 mm",
+        "300 km"
+      ],
+      "explanation": "For Earth it is about 9 mm."
+    }
+  },
+  {
+    "category": "Црни дупки",
+    "question": "Црна дупка од 10 Сончеви маси има радиус на хоризонт од околу:",
+    "answer": "30 km",
+    "wrong": [
+      "3 km",
+      "300 km",
+      "10 km"
+    ],
+    "explanation": "3 km по Сончева маса.",
+    "en": {
+      "question": "A 10 solar mass black hole has a horizon radius of about:",
+      "answer": "30 km",
+      "wrong": [
+        "3 km",
+        "300 km",
+        "10 km"
+      ],
+      "explanation": "3 km per solar mass."
+    }
+  },
+  {
+    "category": "Црни дупки",
+    "question": "Ако масата на црна дупка се удвои, нејзиниот хоризонт има радиус:",
+    "answer": "двојно поголем",
+    "wrong": [
+      "4 пати поголем",
+      "ист",
+      "8 пати поголем"
+    ],
+    "explanation": "R = 2GM/c².",
+    "en": {
+      "question": "If a black hole's mass doubles, its horizon radius becomes:",
+      "answer": "twice as large",
+      "wrong": [
+        "4 times as large",
+        "the same",
+        "8 times as large"
+      ],
+      "explanation": "R = 2GM/c²."
+    }
+  },
+  {
+    "category": "Црни дупки",
+    "question": "Според Хокинг, кои црни дупки најбрзо испаруваат?",
+    "answer": "Најмалите",
+    "wrong": [
+      "Најголемите",
+      "Сите исто",
+      "Оние што голтаат гас"
+    ],
+    "explanation": "Температурата е обратна на масата.",
+    "en": {
+      "question": "According to Hawking, which black holes evaporate fastest?",
+      "answer": "The smallest",
+      "wrong": [
+        "The largest",
+        "All equally",
+        "Those swallowing gas"
+      ],
+      "explanation": "Temperature is inverse to mass."
+    }
+  },
+  {
+    "category": "Црни дупки",
+    "question": "За далечен набљудувач, предмет што паѓа во црна дупка:",
+    "answer": "се успорува и поцрвенува кај хоризонтот",
+    "wrong": [
+      "забрзува и посинува кај хоризонтот",
+      "станува сè поголем и посјаен",
+      "веднаш се појавува на друго место"
+    ],
+    "explanation": "Гравитациско забавување на времето.",
+    "en": {
+      "question": "To a distant observer, an object falling into a black hole:",
+      "answer": "slows and reddens near the horizon",
+      "wrong": [
+        "speeds up and turns blue near the horizon",
+        "grows ever larger and brighter",
+        "pops up elsewhere at once"
+      ],
+      "explanation": "Gravitational time dilation."
+    }
+  },
+  {
+    "category": "Црни дупки",
+    "question": "Теоремата „без коса“ вели дека црната дупка ја опишуваат:",
+    "answer": "маса, полнеж и вртење",
+    "wrong": [
+      "боја, маса и температура",
+      "возраст и облик",
+      "само име"
+    ],
+    "explanation": "Сè друго се губи.",
+    "en": {
+      "question": "The \"no-hair\" theorem says a black hole is described by:",
+      "answer": "mass, charge and spin",
+      "wrong": [
+        "colour, mass and temperature",
+        "age and shape",
+        "only its name"
+      ],
+      "explanation": "All else is lost."
+    }
+  },
+  {
+    "category": "Црни дупки",
+    "question": "Првата црна дупка силно посочена од набљудувања беше:",
+    "answer": "Лебед X-1",
+    "wrong": [
+      "M87*",
+      "Стрелец A*",
+      "TON 618"
+    ],
+    "explanation": "Хокинг изгубил облог со Кип Торн.",
+    "en": {
+      "question": "The first strong black hole candidate was:",
+      "answer": "Cygnus X-1",
+      "wrong": [
+        "M87*",
+        "Sagittarius A*",
+        "TON 618"
+      ],
+      "explanation": "Hawking lost a bet to Kip Thorne."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Ротациските криви на галаксиите далеку од центарот се:",
+    "answer": "речиси рамни",
+    "wrong": [
+      "опаѓаат како кај планетите",
+      "нула",
+      "експоненцијални"
+    ],
+    "explanation": "Доказ за темна материја.",
+    "en": {
+      "question": "Far from the centre, galaxies' rotation curves are:",
+      "answer": "nearly flat",
+      "wrong": [
+        "falling as for planets",
+        "zero",
+        "exponential"
+      ],
+      "explanation": "Evidence of dark matter."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Кој научник во 1933 година од јатото Кома заклучил дека има „темна материја“?",
+    "answer": "Фриц Цвики",
+    "wrong": [
+      "Едвин Хабл",
+      "Вера Рубин",
+      "Карл Саган"
+    ],
+    "explanation": "Рубин подоцна го потврдила кај спирали.",
+    "en": {
+      "question": "Who in 1933 inferred \"dark matter\" from the Coma cluster?",
+      "answer": "Fritz Zwicky",
+      "wrong": [
+        "Edwin Hubble",
+        "Vera Rubin",
+        "Carl Sagan"
+      ],
+      "explanation": "Rubin later confirmed it in spirals."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Јатото „Куршум“ е важен доказ бидејќи:",
+    "answer": "масата и врелиот гас се раздвоени при судир",
+    "wrong": [
+      "во него нема ниту една видлива ѕвезда",
+      "се движи побрзо од светлината",
+      "тоа е најблиското јато до Земјата"
+    ],
+    "explanation": "Масата е мерена со гравитациски леќи.",
+    "en": {
+      "question": "The Bullet Cluster is key evidence because:",
+      "answer": "mass and hot gas separated in a collision",
+      "wrong": [
+        "it contains no visible stars at all",
+        "it moves faster than light",
+        "it is the closest cluster to Earth"
+      ],
+      "explanation": "Lensing mapped the mass."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Ајнштајнов прстен настанува од:",
+    "answer": "гравитациска леќа со совршено порамнување",
+    "wrong": [
+      "судир на планети",
+      "виножито",
+      "прашина околу ѕвезда"
+    ],
+    "explanation": "Масата ја свиткува светлината.",
+    "en": {
+      "question": "An Einstein ring is caused by:",
+      "answer": "gravitational lensing with perfect alignment",
+      "wrong": [
+        "colliding planets",
+        "a rainbow",
+        "dust around a star"
+      ],
+      "explanation": "Mass bends light."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Краците на спиралните галаксии најдобро се опишуваат како:",
+    "answer": "бранови на густина",
+    "wrong": [
+      "цврсти краци",
+      "реки од метал",
+      "магнетни линии"
+    ],
+    "explanation": "Ѕвездите влегуваат и излегуваат од нив.",
+    "en": {
+      "question": "Spiral arms are best described as:",
+      "answer": "density waves",
+      "wrong": [
+        "solid arms",
+        "rivers of metal",
+        "magnetic lines"
+      ],
+      "explanation": "Stars move in and out of them."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Односот M–сигма поврзува:",
+    "answer": "маса на централна црна дупка и расејување на брзини",
+    "wrong": [
+      "боја и возраст",
+      "планети и ѕвезди",
+      "гас и прашина"
+    ],
+    "explanation": "Укажува на заедничка еволуција.",
+    "en": {
+      "question": "The M–sigma relation links:",
+      "answer": "central black hole mass and velocity dispersion",
+      "wrong": [
+        "colour and age",
+        "planets and stars",
+        "gas and dust"
+      ],
+      "explanation": "It hints at shared evolution."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Активно галактично јадро гледано точно долж млазот се вика:",
+    "answer": "блазар",
+    "wrong": [
+      "пулсар",
+      "магнетар",
+      "цефеида"
+    ],
+    "explanation": "Изгледа многу светло и променливо.",
+    "en": {
+      "question": "An active galactic nucleus seen straight down its jet is:",
+      "answer": "a blazar",
+      "wrong": [
+        "a pulsar",
+        "a magnetar",
+        "a Cepheid"
+      ],
+      "explanation": "It looks very bright and variable."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кога вселената станала проѕирна за светлина?",
+    "answer": "Околу 380 000 години по почетокот",
+    "wrong": [
+      "По 1 секунда",
+      "По 1 милијарда години",
+      "По 3 минути"
+    ],
+    "explanation": "Електроните се врзале за јадрата.",
+    "en": {
+      "question": "When did the universe become transparent to light?",
+      "answer": "About 380,000 years after the start",
+      "wrong": [
+        "After 1 second",
+        "After 1 billion years",
+        "After 3 minutes"
+      ],
+      "explanation": "Electrons joined nuclei."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кои елементи настанале во првите минути по Големата експлозија?",
+    "answer": "Водород, хелиум и малку литиум",
+    "wrong": [
+      "Железо и злато",
+      "Јаглерод и кислород",
+      "Сите"
+    ],
+    "explanation": "Останатите се од ѕвездите.",
+    "en": {
+      "question": "Which elements formed in the first minutes after the Big Bang?",
+      "answer": "Hydrogen, helium and a little lithium",
+      "wrong": [
+        "Iron and gold",
+        "Carbon and oxygen",
+        "All of them"
+      ],
+      "explanation": "The rest come from stars."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Космичката инфлација објаснува зошто вселената е:",
+    "answer": "рамна и рамномерна на големи размери",
+    "wrong": [
+      "црвена",
+      "мала",
+      "стара колку Сонцето"
+    ],
+    "explanation": "Брзо ширење во првиот дел од секундата.",
+    "en": {
+      "question": "Cosmic inflation explains why the universe is:",
+      "answer": "flat and uniform on large scales",
+      "wrong": [
+        "red",
+        "small",
+        "as old as the Sun"
+      ],
+      "explanation": "Rapid expansion in the first fraction of a second."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "„Хаблова тензија“ значи дека:",
+    "answer": "разни методи даваат различна брзина на ширење",
+    "wrong": [
+      "телескопот е расипан",
+      "вселената не се шири",
+      "галаксиите се судираат"
+    ],
+    "explanation": "Околу 67 наспроти 73 km/s/Mpc.",
+    "en": {
+      "question": "The \"Hubble tension\" means that:",
+      "answer": "different methods give different expansion rates",
+      "wrong": [
+        "the telescope is broken",
+        "the universe is static",
+        "galaxies collide"
+      ],
+      "explanation": "About 67 against 73 km/s/Mpc."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Галаксија има z = 1. Колку пати пораснала вселената откако тргнала светлината?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "4",
+      "1,5"
+    ],
+    "explanation": "1 + z.",
+    "en": {
+      "question": "A galaxy has z = 1. By what factor has the universe grown since its light left?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "4",
+        "1.5"
+      ],
+      "explanation": "1 + z."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Температурата на позадинското зрачење била 3 000 K, а сега е 2,7 K. Колку пати се проширила вселената?",
+    "answer": "Околу 1 100",
+    "wrong": [
+      "Околу 11",
+      "Околу 300",
+      "Околу 1 000 000"
+    ],
+    "explanation": "3 000 : 2,7.",
+    "en": {
+      "question": "The background radiation was 3,000 K and is now 2.7 K. By what factor has the universe expanded?",
+      "answer": "About 1,100",
+      "wrong": [
+        "About 11",
+        "About 300",
+        "About 1,000,000"
+      ],
+      "explanation": "3,000 ÷ 2.7."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Радиусот на видливата вселена е околу 46 милијарди светлосни години, а староста 13,8. Како е тоа можно?",
+    "answer": "Просторот се ширел додека светлината патувала",
+    "wrong": [
+      "Светлината порано патувала многу побрзо",
+      "Мерењата на староста се погрешни трипати",
+      "Вселената е постара од своите ѕвезди"
+    ],
+    "explanation": "Растојанието денес е поголемо од патуваното.",
+    "en": {
+      "question": "The observable universe's radius is about 46 billion light-years, yet it is 13.8 billion years old. How?",
+      "answer": "Space expanded while light travelled",
+      "wrong": [
+        "Light used to travel much faster",
+        "The age measurements are off threefold",
+        "The universe is older than its stars"
+      ],
+      "explanation": "Today's distance exceeds the light-travel path."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Каде првпат е откриен хелиумот?",
+    "answer": "Во спектарот на Сонцето",
+    "wrong": [
+      "Во морска вода",
+      "Во метеорит",
+      "На Месечината"
+    ],
+    "explanation": "Во 1868 година, пред да се најде на Земјата.",
+    "en": {
+      "question": "Where was helium first discovered?",
+      "answer": "In the Sun's spectrum",
+      "wrong": [
+        "In sea water",
+        "In a meteorite",
+        "On the Moon"
+      ],
+      "explanation": "In 1868, before it was found on Earth."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Радиална брзина ја дава минималната маса, а транзитот радиусот. Заедно откриваат:",
+    "answer": "густина на планетата",
+    "wrong": [
+      "боја на планетата",
+      "број на жители",
+      "возраст на галаксијата"
+    ],
+    "explanation": "Дали е карпеста или гасовита.",
+    "en": {
+      "question": "Radial velocity gives minimum mass and transit gives radius. Together they reveal:",
+      "answer": "the planet's density",
+      "wrong": [
+        "its colour",
+        "its population",
+        "the galaxy's age"
+      ],
+      "explanation": "Whether it is rocky or gaseous."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Атмосферата на егзопланета се проучува за време на транзит преку:",
+    "answer": "светлина што минува низ нејзиниот раб",
+    "wrong": [
+      "радар",
+      "сонда",
+      "звук"
+    ],
+    "explanation": "Трансмисиска спектроскопија.",
+    "en": {
+      "question": "An exoplanet's atmosphere is studied during transit through:",
+      "answer": "starlight passing its edge",
+      "wrong": [
+        "radar",
+        "a probe",
+        "sound"
+      ],
+      "explanation": "Transmission spectroscopy."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Планета околу ѕвезда со L = 4 L☉ добива светлина како Земјата на растојание:",
+    "answer": "2 AU",
+    "wrong": [
+      "4 AU",
+      "16 AU",
+      "0,5 AU"
+    ],
+    "explanation": "√4.",
+    "en": {
+      "question": "Around a star with L = 4 L☉, a planet gets Earth-like light at:",
+      "answer": "2 AU",
+      "wrong": [
+        "4 AU",
+        "16 AU",
+        "0.5 AU"
+      ],
+      "explanation": "√4."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Дрејковата равенка служи за процена на:",
+    "answer": "бројот на цивилизации во галаксијата",
+    "wrong": [
+      "масата на Сонцето",
+      "брзината на светлината",
+      "возраста на Земјата"
+    ],
+    "explanation": "Повеќето множители се непознати.",
+    "en": {
+      "question": "The Drake equation estimates:",
+      "answer": "the number of civilisations in the galaxy",
+      "wrong": [
+        "the Sun's mass",
+        "the speed of light",
+        "Earth's age"
+      ],
+      "explanation": "Most factors are unknown."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Фермиевиот парадокс прашува:",
+    "answer": "каде се сите, ако животот е чест",
+    "wrong": [
+      "зошто ноќта е темна",
+      "што е пред Големата експлозија",
+      "колку ѕвезди има"
+    ],
+    "explanation": "Прашање од 1950 година.",
+    "en": {
+      "question": "The Fermi paradox asks:",
+      "answer": "where everybody is, if life is common",
+      "wrong": [
+        "why the night is dark",
+        "what came before the Big Bang",
+        "how many stars there are"
+      ],
+      "explanation": "A question from 1950."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Олберсовиот парадокс (зошто ноќта е темна) се решава со тоа што:",
+    "answer": "вселената има конечна старост и се шири",
+    "wrong": [
+      "ѕвездите се малку",
+      "Месечината ја впива светлината",
+      "ноќе ѕвездите се гасат"
+    ],
+    "explanation": "Светлината од далеку уште не стигнала.",
+    "en": {
+      "question": "Olbers' paradox (why the night is dark) is solved because:",
+      "answer": "the universe has a finite age and expands",
+      "wrong": [
+        "there are few stars",
+        "the Moon absorbs light",
+        "stars go out at night"
+      ],
+      "explanation": "Light from far away has not arrived."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Цефеида има апсолутна величина −4 и привидна 16. Колкаво е растојанието?",
+    "answer": "100 000 pc",
+    "wrong": [
+      "10 000 pc",
+      "1 000 pc",
+      "1 000 000 pc"
+    ],
+    "explanation": "m − M = 20, па d = 10 · 10⁴ pc.",
+    "en": {
+      "question": "A Cepheid has absolute magnitude −4 and apparent 16. How far is it?",
+      "answer": "100,000 pc",
+      "wrong": [
+        "10,000 pc",
+        "1,000 pc",
+        "1,000,000 pc"
+      ],
+      "explanation": "m − M = 20, so d = 10 · 10⁴ pc."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Со H₀ = 70 km/s/Mpc, 1/H₀ дава приближна старост на вселената од:",
+    "answer": "14 милијарди години",
+    "wrong": [
+      "4,6 милијарди години",
+      "70 милијарди години",
+      "1 милијарда години"
+    ],
+    "explanation": "Блиску до 13,8.",
+    "en": {
+      "question": "With H₀ = 70 km/s/Mpc, 1/H₀ gives an approximate age of the universe of:",
+      "answer": "14 billion years",
+      "wrong": [
+        "4.6 billion years",
+        "70 billion years",
+        "1 billion years"
+      ],
+      "explanation": "Close to 13.8."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Прашината меѓу ѕвездите прави нивната светлина да изгледа:",
+    "answer": "поцрвена и послаба",
+    "wrong": [
+      "посина и посилна",
+      "зелена",
+      "непроменета"
+    ],
+    "explanation": "Сината светлина повеќе се расејува.",
+    "en": {
+      "question": "Dust between stars makes their light look:",
+      "answer": "redder and dimmer",
+      "wrong": [
+        "bluer and brighter",
+        "green",
+        "unchanged"
+      ],
+      "explanation": "Blue light is scattered more."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Тали–Фишеровата релација кај спирални галаксии го поврзува сјајот со:",
+    "answer": "брзината на вртење",
+    "wrong": [
+      "бројот на краци",
+      "бојата на јадрото",
+      "растојанието до Сонцето"
+    ],
+    "explanation": "Служи за мерење растојанија.",
+    "en": {
+      "question": "The Tully–Fisher relation links a spiral galaxy's luminosity with its:",
+      "answer": "rotation speed",
+      "wrong": [
+        "number of arms",
+        "core colour",
+        "distance from the Sun"
+      ],
+      "explanation": "It is used to measure distances."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Клетка",
+    "question": "Која е најмалата градбена и функционална единица на живите организми?",
+    "answer": "Клетката",
+    "wrong": [
+      "Атомот",
+      "Органот",
+      "Ткивото"
+    ],
+    "explanation": "Сите живи суштества се составени од една или од повеќе клетки.",
+    "en": {
+      "question": "What is the smallest structural and functional unit of living organisms?",
+      "answer": "The cell",
+      "wrong": [
+        "The atom",
+        "The organ",
+        "The tissue"
+      ],
+      "explanation": "All living things are made of one or more cells."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Кој дел од клетката ја содржи наследната материја (ДНК) кај растенијата и животните?",
+    "answer": "Јадрото",
+    "wrong": [
+      "Мембраната",
+      "Цитоплазмата",
+      "Вакуолата"
+    ],
+    "explanation": "Јадрото ги контролира процесите во клетката.",
+    "en": {
+      "question": "Which part of the cell contains the hereditary material (DNA) in plants and animals?",
+      "answer": "The nucleus",
+      "wrong": [
+        "The membrane",
+        "The cytoplasm",
+        "The vacuole"
+      ],
+      "explanation": "The nucleus controls the processes in the cell."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Со кој уред се гледаат клетките, кои се премногу мали за голо око?",
+    "answer": "Микроскоп",
+    "wrong": [
+      "Телескоп",
+      "Перископ",
+      "Стетоскоп"
+    ],
+    "explanation": "Првите клетки ги видел Роберт Хук во 1665 година, во тенко парче плута.",
+    "en": {
+      "question": "Which device is used to see cells, which are too small for the naked eye?",
+      "answer": "Microscope",
+      "wrong": [
+        "Telescope",
+        "Periscope",
+        "Stethoscope"
+      ],
+      "explanation": "Robert Hooke was the first to see cells, in 1665, in a thin slice of cork."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Кој дел го има растителната клетка, а го нема животинската?",
+    "answer": "Клеточен ѕид",
+    "wrong": [
+      "Јадро",
+      "Цитоплазма",
+      "Клеточна мембрана"
+    ],
+    "explanation": "Клеточниот ѕид од целулоза ѝ дава цврстина на растителната клетка.",
+    "en": {
+      "question": "Which part does a plant cell have that an animal cell does not?",
+      "answer": "Cell wall",
+      "wrong": [
+        "Nucleus",
+        "Cytoplasm",
+        "Cell membrane"
+      ],
+      "explanation": "The cellulose cell wall makes the plant cell firm."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој орган ја пумпа крвта низ телото?",
+    "answer": "Срцето",
+    "wrong": [
+      "Белите дробови",
+      "Црниот дроб",
+      "Бубрезите"
+    ],
+    "explanation": "Срцето на возрасен човек во мирување чука околу 60–100 пати во минута.",
+    "en": {
+      "question": "Which organ pumps blood through the body?",
+      "answer": "The heart",
+      "wrong": [
+        "The lungs",
+        "The liver",
+        "The kidneys"
+      ],
+      "explanation": "An adult's heart at rest beats about 60–100 times per minute."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Колку коски има возрасниот човек?",
+    "answer": "206",
+    "wrong": [
+      "106",
+      "306",
+      "186"
+    ],
+    "explanation": "Новороденчињата имаат околу 300 коски, од кои некои подоцна се спојуваат.",
+    "en": {
+      "question": "How many bones does an adult have?",
+      "answer": "206",
+      "wrong": [
+        "106",
+        "306",
+        "186"
+      ],
+      "explanation": "Newborns have about 300 bones, some of which later join together."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Која е најголемата и најдолгата коска во човечкото тело?",
+    "answer": "Бутната коска",
+    "wrong": [
+      "Карлицата",
+      "Рамената коска",
+      "Голеницата"
+    ],
+    "explanation": "Бутната коска (фемур) е и една од најсилните коски во телото.",
+    "en": {
+      "question": "What is the largest and longest bone in the human body?",
+      "answer": "The thigh bone",
+      "wrong": [
+        "The pelvis",
+        "The upper arm bone",
+        "The shin bone"
+      ],
+      "explanation": "The thigh bone (femur) is also one of the strongest bones in the body."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Со кој орган дишеме?",
+    "answer": "Со белите дробови",
+    "wrong": [
+      "Со срцето",
+      "Со желудникот",
+      "Со бубрезите"
+    ],
+    "explanation": "Во белите дробови кислородот преминува во крвта, а јаглерод диоксидот излегува од неа.",
+    "en": {
+      "question": "Which organ do we breathe with?",
+      "answer": "The lungs",
+      "wrong": [
+        "The heart",
+        "The stomach",
+        "The kidneys"
+      ],
+      "explanation": "In the lungs oxygen passes into the blood and carbon dioxide leaves it."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој е најголемиот орган на човечкото тело?",
+    "answer": "Кожата",
+    "wrong": [
+      "Црниот дроб",
+      "Белите дробови",
+      "Мозокот"
+    ],
+    "explanation": "Кожата на возрасен човек има површина од околу 2 m².",
+    "en": {
+      "question": "What is the largest organ of the human body?",
+      "answer": "The skin",
+      "wrong": [
+        "The liver",
+        "The lungs",
+        "The brain"
+      ],
+      "explanation": "An adult's skin has an area of about 2 m²."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој орган ја прочистува крвта и создава урина?",
+    "answer": "Бубрезите",
+    "wrong": [
+      "Црниот дроб",
+      "Слезината",
+      "Желудникот"
+    ],
+    "explanation": "Човекот има два бубрези, а може да живее и само со еден.",
+    "en": {
+      "question": "Which organ cleans the blood and produces urine?",
+      "answer": "The kidneys",
+      "wrong": [
+        "The liver",
+        "The spleen",
+        "The stomach"
+      ],
+      "explanation": "Humans have two kidneys but can live with only one."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Колку сетила има човекот според класичната поделба?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "7"
+    ],
+    "explanation": "Вид, слух, мирис, вкус и допир.",
+    "en": {
+      "question": "How many senses do humans have according to the classic division?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "7"
+      ],
+      "explanation": "Sight, hearing, smell, taste and touch."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој орган управува со целото тело и со мислењето?",
+    "answer": "Мозокот",
+    "wrong": [
+      "Срцето",
+      "'Рбетниот мозок",
+      "Желудникот"
+    ],
+    "explanation": "Мозокот на возрасен човек тежи околу 1,3–1,4 kg.",
+    "en": {
+      "question": "Which organ controls the whole body and thinking?",
+      "answer": "The brain",
+      "wrong": [
+        "The heart",
+        "The spinal cord",
+        "The stomach"
+      ],
+      "explanation": "An adult's brain weighs about 1.3–1.4 kg."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кои крвни клетки го пренесуваат кислородот низ телото?",
+    "answer": "Црвените крвни зрнца",
+    "wrong": [
+      "Белите крвни зрнца",
+      "Крвните плочки",
+      "Нервните клетки"
+    ],
+    "explanation": "Црвената боја им ја дава хемоглобинот.",
+    "en": {
+      "question": "Which blood cells carry oxygen through the body?",
+      "answer": "Red blood cells",
+      "wrong": [
+        "White blood cells",
+        "Platelets",
+        "Nerve cells"
+      ],
+      "explanation": "Haemoglobin gives them their red colour."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кои крвни клетки го бранат телото од бактерии и вируси?",
+    "answer": "Белите крвни зрнца",
+    "wrong": [
+      "Црвените крвни зрнца",
+      "Крвните плочки",
+      "Мускулните клетки"
+    ],
+    "explanation": "Белите крвни зрнца се дел од имунолошкиот систем.",
+    "en": {
+      "question": "Which blood cells defend the body against bacteria and viruses?",
+      "answer": "White blood cells",
+      "wrong": [
+        "Red blood cells",
+        "Platelets",
+        "Muscle cells"
+      ],
+      "explanation": "White blood cells are part of the immune system."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Колку заби има возрасниот човек, заедно со умниците?",
+    "answer": "32",
+    "wrong": [
+      "28",
+      "20",
+      "36"
+    ],
+    "explanation": "Децата имаат 20 млечни заби.",
+    "en": {
+      "question": "How many teeth does an adult have, including wisdom teeth?",
+      "answer": "32",
+      "wrong": [
+        "28",
+        "20",
+        "36"
+      ],
+      "explanation": "Children have 20 milk teeth."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Каде почнува варењето на храната?",
+    "answer": "Во устата",
+    "wrong": [
+      "Во желудникот",
+      "Во тенкото црево",
+      "Во дебелото црево"
+    ],
+    "explanation": "Плунката содржи ензими што почнуваат да го разградуваат скробот.",
+    "en": {
+      "question": "Where does the digestion of food begin?",
+      "answer": "In the mouth",
+      "wrong": [
+        "In the stomach",
+        "In the small intestine",
+        "In the large intestine"
+      ],
+      "explanation": "Saliva contains enzymes that begin to break down starch."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Колку главни крвни групи има во системот AB0?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "8"
+    ],
+    "explanation": "Крвните групи се A, B, AB и 0.",
+    "en": {
+      "question": "How many main blood groups are there in the ABO system?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "8"
+      ],
+      "explanation": "The blood groups are A, B, AB and O."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Како се вика процесот со кој растенијата од светлина, вода и јаглерод диоксид создаваат храна?",
+    "answer": "Фотосинтеза",
+    "wrong": [
+      "Дишење",
+      "Ферментација",
+      "Транспирација"
+    ],
+    "explanation": "Фотосинтезата се одвива главно во листовите.",
+    "en": {
+      "question": "What is the process by which plants make food from light, water and carbon dioxide called?",
+      "answer": "Photosynthesis",
+      "wrong": [
+        "Respiration",
+        "Fermentation",
+        "Transpiration"
+      ],
+      "explanation": "Photosynthesis takes place mainly in the leaves."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кој пигмент им ја дава зелената боја на листовите?",
+    "answer": "Хлорофил",
+    "wrong": [
+      "Хемоглобин",
+      "Меланин",
+      "Каротен"
+    ],
+    "explanation": "Хлорофилот ја впива сончевата светлина потребна за фотосинтезата.",
+    "en": {
+      "question": "Which pigment gives leaves their green colour?",
+      "answer": "Chlorophyll",
+      "wrong": [
+        "Haemoglobin",
+        "Melanin",
+        "Carotene"
+      ],
+      "explanation": "Chlorophyll absorbs the sunlight needed for photosynthesis."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кој дел од растението ги впива водата и минералите од почвата?",
+    "answer": "Коренот",
+    "wrong": [
+      "Листот",
+      "Цветот",
+      "Стеблото"
+    ],
+    "explanation": "Коренот го држи и растението цврсто во почвата.",
+    "en": {
+      "question": "Which part of the plant absorbs water and minerals from the soil?",
+      "answer": "The root",
+      "wrong": [
+        "The leaf",
+        "The flower",
+        "The stem"
+      ],
+      "explanation": "The root also holds the plant firmly in the soil."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кој дел од растението најчесто ги привлекува инсектите опрашувачи?",
+    "answer": "Цветот",
+    "wrong": [
+      "Коренот",
+      "Стеблото",
+      "Семето"
+    ],
+    "explanation": "Пчелите од цветовите собираат нектар и полен.",
+    "en": {
+      "question": "Which part of the plant most often attracts pollinating insects?",
+      "answer": "The flower",
+      "wrong": [
+        "The root",
+        "The stem",
+        "The seed"
+      ],
+      "explanation": "Bees collect nectar and pollen from flowers."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кои инсекти се најпознати опрашувачи, а прават и мед?",
+    "answer": "Пчелите",
+    "wrong": [
+      "Мравките",
+      "Комарците",
+      "Скакулците"
+    ],
+    "explanation": "Пчелите опрашуваат голем дел од овошјето и зеленчукот.",
+    "en": {
+      "question": "Which insects are the best-known pollinators and also make honey?",
+      "answer": "Bees",
+      "wrong": [
+        "Ants",
+        "Mosquitoes",
+        "Grasshoppers"
+      ],
+      "explanation": "Bees pollinate a large share of fruit and vegetables."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Како се вика процесот кога од семето почнува да расте ново растение?",
+    "answer": "Ртење (никнење)",
+    "wrong": [
+      "Опрашување",
+      "Цветање",
+      "Созревање"
+    ],
+    "explanation": "За ртење на семето се потребни вода, воздух и соодветна температура.",
+    "en": {
+      "question": "What is the process called when a new plant starts to grow from a seed?",
+      "answer": "Germination",
+      "wrong": [
+        "Pollination",
+        "Flowering",
+        "Ripening"
+      ],
+      "explanation": "A seed needs water, air and a suitable temperature to germinate."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кој вид дрво е највисок на светот?",
+    "answer": "Крајбрежната секвоја",
+    "wrong": [
+      "Дабот",
+      "Борот",
+      "Баобабот"
+    ],
+    "explanation": "Највисоката позната секвоја, наречена Хиперион, е висока околу 116 m.",
+    "en": {
+      "question": "Which kind of tree is the tallest in the world?",
+      "answer": "Coast redwood",
+      "wrong": [
+        "Oak",
+        "Pine",
+        "Baobab"
+      ],
+      "explanation": "The tallest known redwood, called Hyperion, is about 116 m high."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кои растенија имаат бодли наместо листови и растат во пустини?",
+    "answer": "Кактусите",
+    "wrong": [
+      "Папратите",
+      "Мововите",
+      "Лишаите"
+    ],
+    "explanation": "Бодлите го намалуваат губењето вода.",
+    "en": {
+      "question": "Which plants have spines instead of leaves and grow in deserts?",
+      "answer": "Cacti",
+      "wrong": [
+        "Ferns",
+        "Mosses",
+        "Lichens"
+      ],
+      "explanation": "The spines reduce water loss."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое е најголемото животно што живее на Земјата?",
+    "answer": "Синиот кит",
+    "wrong": [
+      "Африканскиот слон",
+      "Китот-ајкула",
+      "Жирафата"
+    ],
+    "explanation": "Синиот кит може да биде долг над 30 m.",
+    "en": {
+      "question": "What is the largest animal living on Earth?",
+      "answer": "The blue whale",
+      "wrong": [
+        "The African elephant",
+        "The whale shark",
+        "The giraffe"
+      ],
+      "explanation": "The blue whale can be more than 30 m long."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое е најбрзото копнено животно?",
+    "answer": "Гепардот",
+    "wrong": [
+      "Лавот",
+      "Антилопата",
+      "Коњот"
+    ],
+    "explanation": "На кратки растојанија гепардот може да трча побрзо од 100 km/h.",
+    "en": {
+      "question": "What is the fastest land animal?",
+      "answer": "The cheetah",
+      "wrong": [
+        "The lion",
+        "The antelope",
+        "The horse"
+      ],
+      "explanation": "Over short distances a cheetah can run faster than 100 km/h."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое е највисокото животно?",
+    "answer": "Жирафата",
+    "wrong": [
+      "Слонот",
+      "Камилата",
+      "Нојот"
+    ],
+    "explanation": "Жирафата може да биде висока околу 5,5 m.",
+    "en": {
+      "question": "What is the tallest animal?",
+      "answer": "The giraffe",
+      "wrong": [
+        "The elephant",
+        "The camel",
+        "The ostrich"
+      ],
+      "explanation": "A giraffe can be about 5.5 m tall."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кои животни ги хранат своите младенчиња со млеко?",
+    "answer": "Цицачите",
+    "wrong": [
+      "Птиците",
+      "Влекачите",
+      "Рибите"
+    ],
+    "explanation": "Цицачите имаат млечни жлезди.",
+    "en": {
+      "question": "Which animals feed their young with milk?",
+      "answer": "Mammals",
+      "wrong": [
+        "Birds",
+        "Reptiles",
+        "Fish"
+      ],
+      "explanation": "Mammals have mammary glands."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое од овие животни е цицач, иако живее во вода?",
+    "answer": "Делфинот",
+    "wrong": [
+      "Ајкулата",
+      "Туната",
+      "Октоподот"
+    ],
+    "explanation": "Делфините дишат со бели дробови и излегуваат на површината за воздух.",
+    "en": {
+      "question": "Which of these animals is a mammal even though it lives in water?",
+      "answer": "The dolphin",
+      "wrong": [
+        "The shark",
+        "The tuna",
+        "The octopus"
+      ],
+      "explanation": "Dolphins breathe with lungs and come to the surface for air."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Со што дишат рибите?",
+    "answer": "Со жабри",
+    "wrong": [
+      "Со бели дробови",
+      "Со кожа",
+      "Со трахеи"
+    ],
+    "explanation": "Жабрите го земаат кислородот што е растворен во водата.",
+    "en": {
+      "question": "What do fish breathe with?",
+      "answer": "Gills",
+      "wrong": [
+        "Lungs",
+        "Skin",
+        "Tracheae"
+      ],
+      "explanation": "Gills take in the oxygen dissolved in the water."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Колку нозе имаат инсектите?",
+    "answer": "6",
+    "wrong": [
+      "8",
+      "4",
+      "10"
+    ],
+    "explanation": "Пајаците имаат 8 нозе и не се инсекти.",
+    "en": {
+      "question": "How many legs do insects have?",
+      "answer": "6",
+      "wrong": [
+        "8",
+        "4",
+        "10"
+      ],
+      "explanation": "Spiders have 8 legs and are not insects."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Како се вика претворањето на гасеницата во пеперутка?",
+    "answer": "Метаморфоза",
+    "wrong": [
+      "Мутација",
+      "Миграција",
+      "Хибернација"
+    ],
+    "explanation": "Пеперутката минува низ фазите јајце, гасеница, кукла и возрасна пеперутка.",
+    "en": {
+      "question": "What is the change of a caterpillar into a butterfly called?",
+      "answer": "Metamorphosis",
+      "wrong": [
+        "Mutation",
+        "Migration",
+        "Hibernation"
+      ],
+      "explanation": "A butterfly goes through the stages of egg, caterpillar, pupa and adult."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Како се вика долгиот зимски сон на ежот и лилјакот?",
+    "answer": "Хибернација",
+    "wrong": [
+      "Миграција",
+      "Метаморфоза",
+      "Камуфлажа"
+    ],
+    "explanation": "За време на хибернацијата телесната температура и срцевиот ритам многу се намалуваат.",
+    "en": {
+      "question": "What is the long winter sleep of the hedgehog and the bat called?",
+      "answer": "Hibernation",
+      "wrong": [
+        "Migration",
+        "Metamorphosis",
+        "Camouflage"
+      ],
+      "explanation": "During hibernation body temperature and heart rate drop greatly."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Како се вика сезонското селење на птиците на југ пред зимата?",
+    "answer": "Миграција",
+    "wrong": [
+      "Хибернација",
+      "Метаморфоза",
+      "Камуфлажа"
+    ],
+    "explanation": "Штрковите од Македонија зимуваат во Африка.",
+    "en": {
+      "question": "What is the seasonal movement of birds to the south before winter called?",
+      "answer": "Migration",
+      "wrong": [
+        "Hibernation",
+        "Metamorphosis",
+        "Camouflage"
+      ],
+      "explanation": "Storks from Macedonia spend the winter in Africa."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое животно е познато по менувањето на бојата на кожата?",
+    "answer": "Камелеонот",
+    "wrong": [
+      "Жабата",
+      "Змијата",
+      "Желката"
+    ],
+    "explanation": "Камелеонот ја менува бојата за комуникација и при промена на температурата.",
+    "en": {
+      "question": "Which animal is known for changing the colour of its skin?",
+      "answer": "The chameleon",
+      "wrong": [
+        "The frog",
+        "The snake",
+        "The tortoise"
+      ],
+      "explanation": "The chameleon changes colour to communicate and when the temperature changes."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кои животни не одржуваат постојана телесна температура, па мора да се сончаат за да се загреат?",
+    "answer": "Влекачите",
+    "wrong": [
+      "Птиците",
+      "Цицачите",
+      "Китовите"
+    ],
+    "explanation": "Гуштерите и змиите се ладнокрвни животни.",
+    "en": {
+      "question": "Which animals do not keep a constant body temperature, so they have to bask in the sun to warm up?",
+      "answer": "Reptiles",
+      "wrong": [
+        "Birds",
+        "Mammals",
+        "Whales"
+      ],
+      "explanation": "Lizards and snakes are cold-blooded animals."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Која е најголемата птица на светот, која не може да лета?",
+    "answer": "Нојот",
+    "wrong": [
+      "Пингвинот",
+      "Орелот",
+      "Кондорот"
+    ],
+    "explanation": "Нојот може да трча и до 70 km/h.",
+    "en": {
+      "question": "What is the largest bird in the world, which cannot fly?",
+      "answer": "The ostrich",
+      "wrong": [
+        "The penguin",
+        "The eagle",
+        "The condor"
+      ],
+      "explanation": "An ostrich can run at up to 70 km/h."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Што најмногу јаде џиновската панда?",
+    "answer": "Бамбус",
+    "wrong": [
+      "Риба",
+      "Мед",
+      "Овошје"
+    ],
+    "explanation": "Пандата секој ден изедува многу килограми бамбус.",
+    "en": {
+      "question": "What does the giant panda eat most?",
+      "answer": "Bamboo",
+      "wrong": [
+        "Fish",
+        "Honey",
+        "Fruit"
+      ],
+      "explanation": "A panda eats many kilograms of bamboo every day."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое животно се нарекува „крал на животните“?",
+    "answer": "Лавот",
+    "wrong": [
+      "Тигарот",
+      "Слонот",
+      "Орелот"
+    ],
+    "explanation": "Лавовите живеат во групи наречени чопори.",
+    "en": {
+      "question": "Which animal is called the \"king of beasts\"?",
+      "answer": "The lion",
+      "wrong": [
+        "The tiger",
+        "The elephant",
+        "The eagle"
+      ],
+      "explanation": "Lions live in groups called prides."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Како се вика средината во која живее одреден вид, на пример шумата или езерото?",
+    "answer": "Живеалиште (хабитат)",
+    "wrong": [
+      "Популација",
+      "Хранлив синџир",
+      "Клима"
+    ],
+    "explanation": "Секое живеалиште нуди храна, засолниште и вода.",
+    "en": {
+      "question": "What is the environment in which a certain species lives, such as a forest or a lake, called?",
+      "answer": "Habitat",
+      "wrong": [
+        "Population",
+        "Food chain",
+        "Climate"
+      ],
+      "explanation": "Every habitat provides food, shelter and water."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Како се викаат животните што јадат само растенија?",
+    "answer": "Тревојади",
+    "wrong": [
+      "Месојади",
+      "Сештојади",
+      "Мршојадци"
+    ],
+    "explanation": "Кравите, зајаците и елените се тревојади.",
+    "en": {
+      "question": "What are animals that eat only plants called?",
+      "answer": "Herbivores",
+      "wrong": [
+        "Carnivores",
+        "Omnivores",
+        "Scavengers"
+      ],
+      "explanation": "Cows, rabbits and deer are herbivores."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Како се викаат животните што јадат и растенија и месо, како мечката и човекот?",
+    "answer": "Сештојади",
+    "wrong": [
+      "Тревојади",
+      "Месојади",
+      "Паразити"
+    ],
+    "explanation": "Сештојадите имаат заби прилагодени за различна храна.",
+    "en": {
+      "question": "What are animals that eat both plants and meat, like bears and humans, called?",
+      "answer": "Omnivores",
+      "wrong": [
+        "Herbivores",
+        "Carnivores",
+        "Parasites"
+      ],
+      "explanation": "Omnivores have teeth adapted to different kinds of food."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Што стои на почетокот на речиси секој хранлив синџир?",
+    "answer": "Растенијата",
+    "wrong": [
+      "Месојадите",
+      "Габите",
+      "Тревојадите"
+    ],
+    "explanation": "Растенијата сами создаваат храна со фотосинтеза, па се викаат производители.",
+    "en": {
+      "question": "What is at the beginning of almost every food chain?",
+      "answer": "Plants",
+      "wrong": [
+        "Carnivores",
+        "Fungi",
+        "Herbivores"
+      ],
+      "explanation": "Plants make their own food by photosynthesis, so they are called producers."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Што значи кога за еден вид велиме дека е изумрен?",
+    "answer": "Не постои ниту една жива единка",
+    "wrong": [
+      "Живее само во зоолошки градини",
+      "Има многу малку единки",
+      "Се преселил на друг континент"
+    ],
+    "explanation": "На пример, птицата додо од островот Маурициус изумрела во XVII век.",
+    "en": {
+      "question": "What does it mean when we say that a species is extinct?",
+      "answer": "Not a single living individual exists",
+      "wrong": [
+        "It lives only in zoos",
+        "There are very few individuals",
+        "It has moved to another continent"
+      ],
+      "explanation": "For example, the dodo from the island of Mauritius died out in the 17th century."
+    }
+  },
+  {
+    "category": "Микроорганизми и здравје",
+    "question": "Против кои предизвикувачи на болести делуваат антибиотиците?",
+    "answer": "Против бактериите",
+    "wrong": [
+      "Против вирусите",
+      "Против сите микроорганизми",
+      "Против алергиите"
+    ],
+    "explanation": "Антибиотиците не помагаат против вирусни болести, како грипот.",
+    "en": {
+      "question": "Which causes of disease do antibiotics act against?",
+      "answer": "Bacteria",
+      "wrong": [
+        "Viruses",
+        "All microorganisms",
+        "Allergies"
+      ],
+      "explanation": "Antibiotics do not help against viral diseases such as flu."
+    }
+  },
+  {
+    "category": "Микроорганизми и здравје",
+    "question": "Во која група живи суштества спаѓаат печурките?",
+    "answer": "Габи",
+    "wrong": [
+      "Растенија",
+      "Животни",
+      "Бактерии"
+    ],
+    "explanation": "Габите немаат хлорофил и не вршат фотосинтеза.",
+    "en": {
+      "question": "To which group of living things do mushrooms belong?",
+      "answer": "Fungi",
+      "wrong": [
+        "Plants",
+        "Animals",
+        "Bacteria"
+      ],
+      "explanation": "Fungi have no chlorophyll and do not carry out photosynthesis."
+    }
+  },
+  {
+    "category": "Микроорганизми и здравје",
+    "question": "Што е вакцина?",
+    "answer": "Препарат што го учи имунолошкиот систем да се брани од болест",
+    "wrong": [
+      "Лек што ги убива вирусите во крвта",
+      "Витамински додаток",
+      "Антибиотик за деца"
+    ],
+    "explanation": "Вакцините спречуваат многу заразни болести, како мали сипаници и детска парализа.",
+    "en": {
+      "question": "What is a vaccine?",
+      "answer": "A preparation that teaches the immune system to defend itself against a disease",
+      "wrong": [
+        "A medicine that kills viruses in the blood",
+        "A vitamin supplement",
+        "An antibiotic for children"
+      ],
+      "explanation": "Vaccines prevent many infectious diseases, such as measles and polio."
+    }
+  },
+  {
+    "category": "Научници",
+    "question": "Кој научник ја поставил теоријата за еволуција со природен избор?",
+    "answer": "Чарлс Дарвин",
+    "wrong": [
+      "Грегор Мендел",
+      "Луј Пастер",
+      "Исак Њутн"
+    ],
+    "explanation": "Дарвин ја објавил книгата „За потеклото на видовите“ во 1859 година.",
+    "en": {
+      "question": "Which scientist put forward the theory of evolution by natural selection?",
+      "answer": "Charles Darwin",
+      "wrong": [
+        "Gregor Mendel",
+        "Louis Pasteur",
+        "Isaac Newton"
+      ],
+      "explanation": "Darwin published the book \"On the Origin of Species\" in 1859."
+    }
+  },
+  {
+    "category": "Научници",
+    "question": "Кој научник го открил пеницилинот во 1928 година?",
+    "answer": "Александар Флеминг",
+    "wrong": [
+      "Луј Пастер",
+      "Роберт Кох",
+      "Едвард Џенер"
+    ],
+    "explanation": "Пеницилинот е првиот широко користен антибиотик.",
+    "en": {
+      "question": "Which scientist discovered penicillin in 1928?",
+      "answer": "Alexander Fleming",
+      "wrong": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Edward Jenner"
+      ],
+      "explanation": "Penicillin was the first widely used antibiotic."
+    }
+  }
+]

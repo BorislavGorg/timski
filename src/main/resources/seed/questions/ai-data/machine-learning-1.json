@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што е модел во машинското учење?",
+    "answer": "Научена врска меѓу влез и излез",
+    "wrong": [
+      "Макета на компјутер",
+      "Човек што покажува облека",
+      "Кабел меѓу два уреда"
+    ],
+    "explanation": "Моделот за нов влез дава предвидување.",
+    "en": {
+      "question": "What is a model in machine learning?",
+      "answer": "A learned link between input and output",
+      "wrong": [
+        "A miniature computer",
+        "A person who shows clothes",
+        "A cable between two devices"
+      ],
+      "explanation": "For a new input the model gives a prediction."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е карактеристика (feature)?",
+    "answer": "Податок што го опишува примерот",
+    "wrong": [
+      "Конечното предвидување",
+      "Бројот на модели",
+      "Името на програмерот"
+    ],
+    "explanation": "За стан тоа може да се квадратура, кат и населба.",
+    "en": {
+      "question": "What is a feature?",
+      "answer": "A piece of data describing an example",
+      "wrong": [
+        "The final prediction",
+        "The number of models",
+        "The programmer's name"
+      ],
+      "explanation": "For a flat these may be area, floor and neighbourhood."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е ознака (label)?",
+    "answer": "Точниот одговор за примерот",
+    "wrong": [
+      "Налепница на компјутерот",
+      "Името на датотеката",
+      "Редниот број на примерот"
+    ],
+    "explanation": "За слика ознаката може да биде „мачка“.",
+    "en": {
+      "question": "What is a label?",
+      "answer": "The correct answer for an example",
+      "wrong": [
+        "A sticker on the computer",
+        "The file's name",
+        "The example's ordinal number"
+      ],
+      "explanation": "For a picture the label may be \"cat\"."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Предвидуваш цена на стан според квадратура, кат и локација. Што е ознаката?",
+    "answer": "Цената",
+    "wrong": [
+      "Квадратурата",
+      "Катот",
+      "Локацијата"
+    ],
+    "explanation": "Другите три се карактеристики.",
+    "en": {
+      "question": "You predict a flat's price from area, floor and location. What is the label?",
+      "answer": "The price",
+      "wrong": [
+        "The area",
+        "The floor",
+        "The location"
+      ],
+      "explanation": "The other three are features."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што се случува во фазата на обука?",
+    "answer": "Моделот се прилагодува според примерите",
+    "wrong": [
+      "Корисниците учат да ја користат програмата",
+      "Податоците се бришат",
+      "Програмата се продава"
+    ],
+    "explanation": "Целта е предвидувањата да бидат што поблиску до точните одговори.",
+    "en": {
+      "question": "What happens during training?",
+      "answer": "The model is adjusted to the examples",
+      "wrong": [
+        "Users learn to use the program",
+        "The data gets deleted",
+        "The program is sold"
+      ],
+      "explanation": "The goal is for predictions to be close to the correct answers."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Како се вика користењето на веќе научен модел за нови податоци?",
+    "answer": "Предвидување",
+    "wrong": [
+      "Обука",
+      "Чистење",
+      "Означување"
+    ],
+    "explanation": "Стручниот термин е и „инференција“.",
+    "en": {
+      "question": "What is using an already trained model on new data called?",
+      "answer": "Prediction",
+      "wrong": [
+        "Training",
+        "Cleaning",
+        "Labelling"
+      ],
+      "explanation": "The technical term is also \"inference\"."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Во табела со податоци за пациенти, што обично е еден ред?",
+    "answer": "Еден пример",
+    "wrong": [
+      "Една карактеристика",
+      "Еден модел",
+      "Една грешка"
+    ],
+    "explanation": "Колоните се карактеристики, а редовите примери.",
+    "en": {
+      "question": "In a table of patient data, what is usually one row?",
+      "answer": "One example",
+      "wrong": [
+        "One feature",
+        "One model",
+        "One error"
+      ],
+      "explanation": "Columns are features and rows are examples."
+    }
+  },
+  {
+    "category": "Видови учење",
+    "question": "Какво учење користи примери со точни одговори?",
+    "answer": "Надгледувано",
+    "wrong": [
+      "Ненадгледувано",
+      "Случајно",
+      "Скриено"
+    ],
+    "explanation": "Моделот учи од парови влез и точен излез.",
+    "en": {
+      "question": "Which kind of learning uses examples with correct answers?",
+      "answer": "Supervised",
+      "wrong": [
+        "Unsupervised",
+        "Random",
+        "Hidden"
+      ],
+      "explanation": "The model learns from pairs of input and correct output."
+    }
+  },
+  {
+    "category": "Видови учење",
+    "question": "Какво учење бара групи во податоци без ознаки?",
+    "answer": "Ненадгледувано",
+    "wrong": [
+      "Надгледувано",
+      "Рачно",
+      "Задолжително"
+    ],
+    "explanation": "На пример, групирање купувачи според навики.",
+    "en": {
+      "question": "Which kind of learning looks for groups in unlabelled data?",
+      "answer": "Unsupervised",
+      "wrong": [
+        "Supervised",
+        "Manual",
+        "Mandatory"
+      ],
+      "explanation": "For example, grouping customers by habits."
+    }
+  },
+  {
+    "category": "Видови учење",
+    "question": "Програма учи да игра игра преку награди и казни. Какво учење е тоа?",
+    "answer": "Учење со поттикнување",
+    "wrong": [
+      "Надгледувано учење",
+      "Групирање",
+      "Учење напамет"
+    ],
+    "explanation": "Агентот самиот открива кои потези се добри.",
+    "en": {
+      "question": "A program learns a game through rewards and penalties. What kind of learning is it?",
+      "answer": "Reinforcement learning",
+      "wrong": [
+        "Supervised learning",
+        "Clustering",
+        "Rote learning"
+      ],
+      "explanation": "The agent itself discovers which moves are good."
+    }
+  },
+  {
+    "category": "Видови учење",
+    "question": "Дали пораката е спам или не е спам — каква задача е тоа?",
+    "answer": "Класификација",
+    "wrong": [
+      "Регресија",
+      "Групирање",
+      "Подредување"
+    ],
+    "explanation": "Излезот е една од однапред зададени класи.",
+    "en": {
+      "question": "Is a message spam or not — what kind of task is it?",
+      "answer": "Classification",
+      "wrong": [
+        "Regression",
+        "Clustering",
+        "Sorting"
+      ],
+      "explanation": "The output is one of predefined classes."
+    }
+  },
+  {
+    "category": "Видови учење",
+    "question": "Да се предвиди утрешната температура во степени — каква задача е тоа?",
+    "answer": "Регресија",
+    "wrong": [
+      "Класификација",
+      "Групирање",
+      "Преведување"
+    ],
+    "explanation": "Излезот е број.",
+    "en": {
+      "question": "Predicting tomorrow's temperature in degrees is what kind of task?",
+      "answer": "Regression",
+      "wrong": [
+        "Classification",
+        "Clustering",
+        "Translation"
+      ],
+      "explanation": "The output is a number."
+    }
+  },
+  {
+    "category": "Видови учење",
+    "question": "Да се поделат фотографии во групи слични, без имиња на групите — што е тоа?",
+    "answer": "Групирање (кластерирање)",
+    "wrong": [
+      "Регресија",
+      "Класификација со ознаки",
+      "Пребарување по азбука"
+    ],
+    "explanation": "Системот самиот ги наоѓа сличностите.",
+    "en": {
+      "question": "Splitting photos into groups of similar ones with no group names is what?",
+      "answer": "Clustering",
+      "wrong": [
+        "Regression",
+        "Labelled classification",
+        "Alphabetical search"
+      ],
+      "explanation": "The system finds the similarities itself."
+    }
+  },
+  {
+    "category": "Видови учење",
+    "question": "Која од овие задачи е регресија?",
+    "answer": "Предвидување на број продадени сладоледи",
+    "wrong": [
+      "Препознавање куче или мачка",
+      "Одредување јазик на текст",
+      "Препознавање спам"
+    ],
+    "explanation": "Бројот на сладоледи е количина, а другите се категории.",
+    "en": {
+      "question": "Which of these tasks is regression?",
+      "answer": "Predicting the number of ice creams sold",
+      "wrong": [
+        "Recognising a dog or a cat",
+        "Identifying a text's language",
+        "Recognising spam"
+      ],
+      "explanation": "The number of ice creams is a quantity; the others are categories."
+    }
+  },
+  {
+    "category": "Видови учење",
+    "question": "Која од овие задачи е класификација?",
+    "answer": "Одредување дали туморот е добро- или злокачествен",
+    "wrong": [
+      "Предвидување висина во сантиметри",
+      "Проценка на цена на кола",
+      "Предвидување утрешна потрошувачка"
+    ],
+    "explanation": "Излезот е една од две класи.",
+    "en": {
+      "question": "Which of these tasks is classification?",
+      "answer": "Deciding whether a tumour is benign or malignant",
+      "wrong": [
+        "Predicting height in centimetres",
+        "Estimating the price of a car",
+        "Forecasting tomorrow's consumption"
+      ],
+      "explanation": "The output is one of two classes."
+    }
+  },
+  {
+    "category": "Податоци",
+    "question": "Зошто податоците се делат на дел за обука и дел за тестирање?",
+    "answer": "За да се провери моделот на примери што не ги видел",
+    "wrong": [
+      "За да се заштеди простор на дискот",
+      "За да работат двајца програмери одеднаш",
+      "За да се скријат лошите примери"
+    ],
+    "explanation": "Како испит со нови задачи наместо веќе решени.",
+    "en": {
+      "question": "Why is data split into training and test parts?",
+      "answer": "To check the model on examples it has not seen",
+      "wrong": [
+        "To save disk space",
+        "So that two programmers can work at once",
+        "To hide the bad examples"
+      ],
+      "explanation": "It is like an exam with new problems rather than solved ones."
+    }
+  },
+  {
+    "category": "Податоци",
+    "question": "Од 1000 примероци 80% се за обука. Колку остануваат за тест?",
+    "answer": "200",
+    "wrong": [
+      "800",
+      "20",
+      "80"
+    ],
+    "explanation": "1000 − 800 = 200.",
+    "en": {
+      "question": "Of 1000 samples 80% are for training. How many remain for testing?",
+      "answer": "200",
+      "wrong": [
+        "800",
+        "20",
+        "80"
+      ],
+      "explanation": "1000 − 800 = 200."
+    }
+  },
+  {
+    "category": "Податоци",
+    "question": "Во податоците за возраст има вредност 340. Што е најверојатно?",
+    "answer": "Грешка при внесување",
+    "wrong": [
+      "Многу стар човек",
+      "Просек на сите",
+      "Вредноста е во денови"
+    ],
+    "explanation": "Вакви вредности се проверуваат пред обука.",
+    "en": {
+      "question": "Age data contains the value 340. What is most likely?",
+      "answer": "A data entry error",
+      "wrong": [
+        "A very old person",
+        "The average of all",
+        "The value is in days"
+      ],
+      "explanation": "Such values are checked before training."
+    }
+  },
+  {
+    "category": "Податоци",
+    "question": "Што е недостасувачка вредност?",
+    "answer": "Празно поле во податоците",
+    "wrong": [
+      "Најмалата вредност",
+      "Вредноста нула секогаш",
+      "Последниот ред"
+    ],
+    "explanation": "Може да се пополни, на пример со просек, или редот да се изостави.",
+    "en": {
+      "question": "What is a missing value?",
+      "answer": "An empty field in the data",
+      "wrong": [
+        "The smallest value",
+        "Always the value zero",
+        "The last row"
+      ],
+      "explanation": "It can be filled, for example with the mean, or the row left out."
+    }
+  },
+  {
+    "category": "Податоци",
+    "question": "Ист пример се појавува 50 пати поради грешка. Што треба да се направи?",
+    "answer": "Да се отстранат дупликатите",
+    "wrong": [
+      "Да се додадат уште 50",
+      "Да се избрише целата табела",
+      "Да се смени ознаката"
+    ],
+    "explanation": "Инаку моделот му дава преголемо значење на тој пример.",
+    "en": {
+      "question": "The same example appears 50 times by mistake. What should be done?",
+      "answer": "Remove the duplicates",
+      "wrong": [
+        "Add another 50",
+        "Delete the whole table",
+        "Change the label"
+      ],
+      "explanation": "Otherwise the model gives that example too much weight."
+    }
+  },
+  {
+    "category": "Податоци",
+    "question": "Анкетирани се само спортисти, а моделот треба да важи за сите. Што е проблемот?",
+    "answer": "Примероците не ја претставуваат целата група",
+    "wrong": [
+      "Примероците се премногу здрави за компјутер",
+      "Спортистите не смее да се анкетираат",
+      "Податоците се премногу точни"
+    ],
+    "explanation": "Резултатите за другите луѓе ќе бидат погрешни.",
+    "en": {
+      "question": "Only athletes were surveyed, but the model should work for everyone. What is the problem?",
+      "answer": "The samples do not represent the whole group",
+      "wrong": [
+        "The samples are too healthy for a computer",
+        "Athletes must not be surveyed",
+        "The data is too accurate"
+      ],
+      "explanation": "The results for other people will be wrong."
+    }
+  },
+  {
+    "category": "Податоци",
+    "question": "Колоната „боја“ има вредности црвена, сина и зелена. Каков податок е тоа?",
+    "answer": "Категориски",
+    "wrong": [
+      "Бројчан",
+      "Датум",
+      "Логички"
+    ],
+    "explanation": "За многу модели прво мора да се претвори во броеви.",
+    "en": {
+      "question": "The column \"colour\" has the values red, blue and green. What type of data is it?",
+      "answer": "Categorical",
+      "wrong": [
+        "Numeric",
+        "Date",
+        "Boolean"
+      ],
+      "explanation": "Many models first need it converted into numbers."
+    }
+  },
+  {
+    "category": "Едноставни модели",
+    "question": "Кој модел поставува редослед од прашања „да или не“?",
+    "answer": "Дрво на одлуки",
+    "wrong": [
+      "Линеарна регресија",
+      "Групирање",
+      "Калкулатор"
+    ],
+    "explanation": "На секој јазол се проверува еден услов.",
+    "en": {
+      "question": "Which model asks a sequence of yes-or-no questions?",
+      "answer": "A decision tree",
+      "wrong": [
+        "Linear regression",
+        "Clustering",
+        "A calculator"
+      ],
+      "explanation": "Each node checks one condition."
+    }
+  },
+  {
+    "category": "Едноставни модели",
+    "question": "Што наоѓа линеарната регресија?",
+    "answer": "Права што најдобро ги следи точките",
+    "wrong": [
+      "Круг околу сите точки",
+      "Најголемата точка",
+      "Групи од точки"
+    ],
+    "explanation": "Со правата може да се предвиди вредност за нов влез.",
+    "en": {
+      "question": "What does linear regression find?",
+      "answer": "The line that best follows the points",
+      "wrong": [
+        "A circle around all points",
+        "The largest point",
+        "Groups of points"
+      ],
+      "explanation": "The line can predict a value for a new input."
+    }
+  },
+  {
+    "category": "Едноставни модели",
+    "question": "Моделот е цена = 1000 · квадрати + 5000. Колку чини стан од 50 m²?",
+    "answer": "55 000",
+    "wrong": [
+      "50 000",
+      "6000",
+      "60 000"
+    ],
+    "explanation": "1000 · 50 + 5000 = 55 000.",
+    "en": {
+      "question": "The model is price = 1000 · area + 5000. What does a 50 m² flat cost?",
+      "answer": "55,000",
+      "wrong": [
+        "50,000",
+        "6000",
+        "60,000"
+      ],
+      "explanation": "1000 · 50 + 5000 = 55,000."
+    }
+  },
+  {
+    "category": "Едноставни модели",
+    "question": "Како методот „најблиски соседи“ (k-NN) одлучува?",
+    "answer": "Според најсличните познати примери",
+    "wrong": [
+      "Според случаен број",
+      "Според азбучен ред",
+      "Според последниот пример"
+    ],
+    "explanation": "Ако од 5 најслични 4 се мачки, одговорот е мачка.",
+    "en": {
+      "question": "How does the k-nearest neighbours method decide?",
+      "answer": "By the most similar known examples",
+      "wrong": [
+        "By a random number",
+        "By alphabetical order",
+        "By the last example"
+      ],
+      "explanation": "If 4 of the 5 most similar are cats, the answer is cat."
+    }
+  },
+  {
+    "category": "Едноставни модели",
+    "question": "Најблиските 5 соседи се: куче, мачка, куче, куче, мачка. Што одговара k-NN со k = 5?",
+    "answer": "Куче",
+    "wrong": [
+      "Мачка",
+      "И двете",
+      "Ништо"
+    ],
+    "explanation": "Кучето има 3 гласа, а мачката 2.",
+    "en": {
+      "question": "The 5 nearest neighbours are: dog, cat, dog, dog, cat. What does k-NN with k = 5 answer?",
+      "answer": "Dog",
+      "wrong": [
+        "Cat",
+        "Both",
+        "Nothing"
+      ],
+      "explanation": "Dog has 3 votes and cat 2."
+    }
+  },
+  {
+    "category": "Едноставни модели",
+    "question": "Дрво: ако врне → автобус; инаку ако е подалеку од 2 km → велосипед; инаку пешки. Сончево е, 1 km. Што дава?",
+    "answer": "Пешки",
+    "wrong": [
+      "Автобус",
+      "Велосипед",
+      "Кола"
+    ],
+    "explanation": "Не врне и не е подалеку од 2 km.",
+    "en": {
+      "question": "Tree: if raining → bus; else if farther than 2 km → bicycle; else walk. It is sunny, 1 km. What does it give?",
+      "answer": "Walk",
+      "wrong": [
+        "Bus",
+        "Bicycle",
+        "Car"
+      ],
+      "explanation": "It is not raining and it is not farther than 2 km."
+    }
+  },
+  {
+    "category": "Едноставни модели",
+    "question": "Што е „случајна шума“ (random forest)?",
+    "answer": "Многу дрва на одлуки што гласаат заедно",
+    "wrong": [
+      "Слика од дрва за обука",
+      "Модел што секогаш погодува случајно",
+      "Дрво без ниту еден лист"
+    ],
+    "explanation": "Заедничкото гласање обично е посигурно од едно дрво.",
+    "en": {
+      "question": "What is a random forest?",
+      "answer": "Many decision trees that vote together",
+      "wrong": [
+        "A picture of trees for training",
+        "A model that always guesses randomly",
+        "A tree without any leaves"
+      ],
+      "explanation": "A joint vote is usually more reliable than one tree."
+    }
+  },
+  {
+    "category": "Едноставни модели",
+    "question": "Што прави методот k-means?",
+    "answer": "Дели податоци во k групи",
+    "wrong": [
+      "Пресметува k просеци на оценки",
+      "Наоѓа k грешки",
+      "Преведува на k јазици"
+    ],
+    "explanation": "Секој пример оди кај најблискиот центар.",
+    "en": {
+      "question": "What does k-means do?",
+      "answer": "It divides data into k groups",
+      "wrong": [
+        "It computes k average grades",
+        "It finds k errors",
+        "It translates into k languages"
+      ],
+      "explanation": "Each example goes to the nearest centre."
+    }
+  },
+  {
+    "category": "Мерење успех",
+    "question": "Модел точно погодил 90 од 100 примери. Колкава е точноста?",
+    "answer": "90%",
+    "wrong": [
+      "10%",
+      "9%",
+      "100%"
+    ],
+    "explanation": "90 / 100 = 0,9.",
+    "en": {
+      "question": "A model got 90 of 100 examples right. What is its accuracy?",
+      "answer": "90%",
+      "wrong": [
+        "10%",
+        "9%",
+        "100%"
+      ],
+      "explanation": "90 / 100 = 0.9."
+    }
+  },
+  {
+    "category": "Мерење успех",
+    "question": "Предвидено е 20 °C, а вистински е 23 °C. Колкава е грешката?",
+    "answer": "3 степени",
+    "wrong": [
+      "20 степени",
+      "43 степени",
+      "23 степени"
+    ],
+    "explanation": "Разлика меѓу предвидената и вистинската вредност.",
+    "en": {
+      "question": "The prediction is 20 °C and the true value 23 °C. How large is the error?",
+      "answer": "3 degrees",
+      "wrong": [
+        "20 degrees",
+        "43 degrees",
+        "23 degrees"
+      ],
+      "explanation": "It is the difference between predicted and true values."
+    }
+  },
+  {
+    "category": "Мерење успех",
+    "question": "Нормална порака е означена како спам. Како се вика таа грешка?",
+    "answer": "Лажно позитивна",
+    "wrong": [
+      "Лажно негативна",
+      "Точно позитивна",
+      "Точно негативна"
+    ],
+    "explanation": "„Позитивно“ тука значи „спам“, а тоа е погрешно.",
+    "en": {
+      "question": "A normal message was marked as spam. What is this error called?",
+      "answer": "A false positive",
+      "wrong": [
+        "A false negative",
+        "A true positive",
+        "A true negative"
+      ],
+      "explanation": "\"Positive\" here means \"spam\", and that is wrong."
+    }
+  },
+  {
+    "category": "Мерење успех",
+    "question": "Болен пациент добил резултат „здрав“. Каква грешка е тоа?",
+    "answer": "Лажно негативна",
+    "wrong": [
+      "Лажно позитивна",
+      "Точно негативна",
+      "Точно позитивна"
+    ],
+    "explanation": "Болеста постои, а тестот не ја открил.",
+    "en": {
+      "question": "An ill patient got the result \"healthy\". What kind of error is it?",
+      "answer": "A false negative",
+      "wrong": [
+        "A false positive",
+        "A true negative",
+        "A true positive"
+      ],
+      "explanation": "The disease exists but the test missed it."
+    }
+  },
+  {
+    "category": "Мерење успех",
+    "question": "Модел А има точност 85%, модел Б 92% на исти нови податоци. Кој е подобар според оваа мерка?",
+    "answer": "Моделот Б",
+    "wrong": [
+      "Моделот А",
+      "Подеднакви се",
+      "Не може да се споредат"
+    ],
+    "explanation": "Споредбата е фер бидејќи се користат исти податоци.",
+    "en": {
+      "question": "Model A has 85% accuracy and model B 92% on the same new data. Which is better by this measure?",
+      "answer": "Model B",
+      "wrong": [
+        "Model A",
+        "They are equal",
+        "They cannot be compared"
+      ],
+      "explanation": "The comparison is fair because the same data is used."
+    }
+  },
+  {
+    "category": "Мерење успех",
+    "question": "На предвидувањата 10, 20 и 30 им се вистински 12, 20 и 27. Колку изнесува просечната апсолутна грешка?",
+    "answer": "Приближно 1,67",
+    "wrong": [
+      "5",
+      "0",
+      "3"
+    ],
+    "explanation": "(2 + 0 + 3) / 3 = 5 / 3.",
+    "en": {
+      "question": "The predictions 10, 20 and 30 have true values 12, 20 and 27. What is the mean absolute error?",
+      "answer": "About 1.67",
+      "wrong": [
+        "5",
+        "0",
+        "3"
+      ],
+      "explanation": "(2 + 0 + 3) / 3 = 5 / 3."
+    }
+  },
+  {
+    "category": "Пренаучување",
+    "question": "Што е пренаучување (overfitting)?",
+    "answer": "Моделот ги памети примерите, но е слаб на нови",
+    "wrong": [
+      "Моделот е обучуван само ноќе",
+      "Моделот не учи ништо од податоците",
+      "Моделот има премалку памет за работа"
+    ],
+    "explanation": "Личи на ученик што ги научил одговорите напамет.",
+    "en": {
+      "question": "What is overfitting?",
+      "answer": "The model memorises examples but does poorly on new ones",
+      "wrong": [
+        "The model is trained only at night",
+        "The model learns nothing at all from the data",
+        "The model has too little memory to run"
+      ],
+      "explanation": "It resembles a student who memorised the answers."
+    }
+  },
+  {
+    "category": "Пренаучување",
+    "question": "Точност на обука 99%, на тест 60%. Што покажува тоа?",
+    "answer": "Пренаучување",
+    "wrong": [
+      "Одличен модел",
+      "Премалку обука",
+      "Грешка во мониторот"
+    ],
+    "explanation": "Големата разлика значи дека моделот не генерализира.",
+    "en": {
+      "question": "Training accuracy is 99% and test accuracy 60%. What does this show?",
+      "answer": "Overfitting",
+      "wrong": [
+        "An excellent model",
+        "Too little training",
+        "A monitor fault"
+      ],
+      "explanation": "The large gap means the model does not generalise."
+    }
+  },
+  {
+    "category": "Пренаучување",
+    "question": "Точност на обука 55%, на тест 54%. Што покажува тоа?",
+    "answer": "Моделот е премногу едноставен",
+    "wrong": [
+      "Моделот е пренаучен",
+      "Моделот е совршен",
+      "Тестот е премногу лесен"
+    ],
+    "explanation": "Ова е недоволно научување (underfitting).",
+    "en": {
+      "question": "Training accuracy is 55% and test accuracy 54%. What does this show?",
+      "answer": "The model is too simple",
+      "wrong": [
+        "The model is overfitted",
+        "The model is perfect",
+        "The test is too easy"
+      ],
+      "explanation": "This is underfitting."
+    }
+  },
+  {
+    "category": "Пренаучување",
+    "question": "Што често помага против пренаучување?",
+    "answer": "Повеќе разновидни примери",
+    "wrong": [
+      "Помалку примери",
+      "Ист пример повторен 100 пати",
+      "Тестирање на податоците од обуката"
+    ],
+    "explanation": "Со повеќе примери тешко е да се запомни сè напамет.",
+    "en": {
+      "question": "What often helps against overfitting?",
+      "answer": "More varied examples",
+      "wrong": [
+        "Fewer examples",
+        "The same example repeated 100 times",
+        "Testing on the training data"
+      ],
+      "explanation": "With more examples it is hard to memorise everything."
+    }
+  },
+  {
+    "category": "Пренаучување",
+    "question": "Што значи дека моделот добро „генерализира“?",
+    "answer": "Работи добро и на нови примери",
+    "wrong": [
+      "Работи само за генерали",
+      "Дава ист одговор за сè",
+      "Точен е само на податоците од обуката"
+    ],
+    "explanation": "Тоа е главната цел на учењето.",
+    "en": {
+      "question": "What does it mean that a model \"generalises\" well?",
+      "answer": "It also works well on new examples",
+      "wrong": [
+        "It works only for generals",
+        "It gives the same answer for everything",
+        "It is right only on the training data"
+      ],
+      "explanation": "This is the main goal of learning."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "Која библиотека во Python е позната по класични модели за машинско учење?",
+    "answer": "scikit-learn",
+    "wrong": [
+      "Pygame",
+      "Flask",
+      "Tkinter"
+    ],
+    "explanation": "Содржи дрва, регресија, групирање и мерки за оценување.",
+    "en": {
+      "question": "Which Python library is known for classic machine learning models?",
+      "answer": "scikit-learn",
+      "wrong": [
+        "Pygame",
+        "Flask",
+        "Tkinter"
+      ],
+      "explanation": "It contains trees, regression, clustering and evaluation measures."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "Со која наредба моделот во scikit-learn учи?",
+    "answer": "`model.fit(X, y)`",
+    "wrong": [
+      "`model.learn()`",
+      "`model.start(X)`",
+      "`model.open(y)`"
+    ],
+    "explanation": "X се карактеристиките, а y ознаките.",
+    "en": {
+      "question": "Which call trains a model in scikit-learn?",
+      "answer": "`model.fit(X, y)`",
+      "wrong": [
+        "`model.learn()`",
+        "`model.start(X)`",
+        "`model.open(y)`"
+      ],
+      "explanation": "X holds the features and y the labels."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "Што прави `model.predict(X_new)`?",
+    "answer": "Дава предвидувања за нови примери",
+    "wrong": [
+      "Го брише моделот",
+      "Ги подредува примерите",
+      "Повторно го обучува моделот"
+    ],
+    "explanation": "Се користи по `fit`.",
+    "en": {
+      "question": "What does `model.predict(X_new)` do?",
+      "answer": "Gives predictions for new examples",
+      "wrong": [
+        "Deletes the model",
+        "Sorts the examples",
+        "Retrains the model"
+      ],
+      "explanation": "It is used after `fit`."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "Земјоделец сака да знае колку пченица ќе роди. Кои податоци најмногу помагаат?",
+    "answer": "Врнежи, температура и почва од претходни години",
+    "wrong": [
+      "Бројот на трактори во соседната држава",
+      "Бојата на амбарот и оградата",
+      "Имињата на работниците"
+    ],
+    "explanation": "Карактеристиките мора да имаат врска со резултатот.",
+    "en": {
+      "question": "A farmer wants to know the wheat yield. Which data helps most?",
+      "answer": "Rainfall, temperature and soil from past years",
+      "wrong": [
+        "The number of tractors in a neighbouring country",
+        "The colour of the barn and fence",
+        "The workers' names"
+      ],
+      "explanation": "Features must be related to the outcome."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "За која задача машинското учење НЕ е потребно?",
+    "answer": "Претворање километри во метри",
+    "wrong": [
+      "Препознавање рак на снимка",
+      "Препознавање рачно напишани букви",
+      "Предлагање музика"
+    ],
+    "explanation": "Точната формула е позната: се множи со 1000.",
+    "en": {
+      "question": "For which task is machine learning NOT needed?",
+      "answer": "Converting kilometres to metres",
+      "wrong": [
+        "Recognising cancer on a scan",
+        "Recognising handwritten letters",
+        "Suggesting music"
+      ],
+      "explanation": "The exact formula is known: multiply by 1000."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "Моделот за продажба бил одличен во 2019, а во 2020 погрешен. Зошто?",
+    "answer": "Навиките на купувачите се смениле",
+    "wrong": [
+      "Моделот се уморил од работа",
+      "Броевите во 2020 биле поголеми од 2019",
+      "Компјутерот ја заборавил обуката"
+    ],
+    "explanation": "Кога светот се менува, моделот треба повторно да се обучи.",
+    "en": {
+      "question": "A sales model was excellent in 2019 but wrong in 2020. Why?",
+      "answer": "Customers' habits changed",
+      "wrong": [
+        "The model got tired of working",
+        "The numbers in 2020 were larger than 2019",
+        "The computer forgot its training"
+      ],
+      "explanation": "When the world changes, the model must be retrained."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "Лекар му покажува на системот снимки и кажува која е болна. Која е улогата на лекарот?",
+    "answer": "Ги означува примерите",
+    "wrong": [
+      "Го програмира процесорот",
+      "Ги брише здравите снимки",
+      "Го поправа апаратот"
+    ],
+    "explanation": "Точните ознаки се многу важни за надгледувано учење.",
+    "en": {
+      "question": "A doctor shows scans to the system and says which are ill. What is the doctor's role?",
+      "answer": "Labelling the examples",
+      "wrong": [
+        "Programming the processor",
+        "Deleting healthy scans",
+        "Repairing the device"
+      ],
+      "explanation": "Correct labels are very important for supervised learning."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "Моделот предвидува: „утре 70% веројатност за дожд“. Што значи тоа?",
+    "answer": "Во слични ситуации врнело околу 7 од 10 пати",
+    "wrong": [
+      "Ќе врне во 70% од градот",
+      "Дождот ќе трае 70 минути",
+      "Моделот е точен во 70 дена"
+    ],
+    "explanation": "Моделот изразува колку е сигурен.",
+    "en": {
+      "question": "A model predicts \"70% chance of rain tomorrow\". What does it mean?",
+      "answer": "It rained in about 7 of 10 similar situations",
+      "wrong": [
+        "It will rain in 70% of the city",
+        "The rain will last 70 minutes",
+        "The model is right on 70 days"
+      ],
+      "explanation": "The model expresses how certain it is."
+    }
+  },
+  {
+    "category": "Алатки и примена",
+    "question": "Кој чекор обично доаѓа прв во проект за машинско учење?",
+    "answer": "Јасно поставување на проблемот",
+    "wrong": [
+      "Избор на најсложен модел",
+      "Објавување на апликацијата",
+      "Споредба на резултатите"
+    ],
+    "explanation": "Без јасна цел не се знае кои податоци се потребни.",
+    "en": {
+      "question": "Which step usually comes first in a machine learning project?",
+      "answer": "Clearly defining the problem",
+      "wrong": [
+        "Choosing the most complex model",
+        "Publishing the application",
+        "Comparing the results"
+      ],
+      "explanation": "Without a clear goal you cannot know which data is needed."
+    }
+  }
+]

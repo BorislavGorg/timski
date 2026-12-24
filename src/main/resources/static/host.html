@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знајко</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<main class="page">
+  <div class="container" id="app"></div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7.0.0/bundles/stomp.umd.min.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/i18n/mk.js"></script>
+<script src="js/i18n/en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/api.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/live.js"></script>
+<script>
+  initPage({ active: 'host' });
+  setPageTitle(t('nav.live'));
+  const app = document.getElementById('app');
+  let pin = param('pin');
+  let players = [];
+  let stopCountdown = null;
+
+  function show(...nodes) {
+    if (stopCountdown) { stopCountdown(); stopCountdown = null; }
+    app.innerHTML = '';
+    app.append(...nodes);
+    window.scrollTo({ top: 0 });
+  }
+
+  async function post(action, btn) {
+    if (btn) btn.disabled = true;
+    try {
+      await api('/api/games/' + pin + '/' + action, { method: 'POST' });
+    } catch (e) {
+      toast(errorText(e), 'error');
+      if (btn) btn.disabled = false;
+    }
+  }
+
+  function wizard(active) {
+    const steps = [t('host.stepCourse'), t('host.stepQuiz'), t('host.stepLevel'), t('host.stepLobby')];
+    const nodes = [];
+    steps.forEach((label, i) => {
+      if (i) nodes.push(h('span', { class: 'sep' }));
+      const n = i + 1;
+      nodes.push(h('span', { class: 'step' + (n === active ? ' active' : n < active ? ' done' : '') },
+        h('span', { class: 'n' }, n < active ? icon('check', { size: 14, stroke: 3 }) : n), label));
+    });
+    return h('div', { class: 'wizard', 'aria-label': t('host.stepLabel', { n: active, total: steps.length }) }, nodes);
+  }
+
+  function pageHead(lead) {
+    return h('div', {},
+      h('span', { class: 'eyebrow' }, icon('radio', { size: 16 }), t('nav.live')),
+      h('h1', { class: 'title-xl' }, t('host.title')),
+      h('p', { class: 'lead' }, lead));
+  }
+
+  // ---------------------------------------------------------------- избор на курс, квиз и ниво
+  let topicsCache = null;
+
+  async function showChooser() {
+    show(pageHead(t('host.lead')), wizard(1), skeletonCards(3));
+    try {
+      topicsCache = topicsCache || await api('/api/topics');
+    } catch (e) {
+      return show(pageHead(''), errorState(errorText(e), showChooser));
+    }
+    if (!topicsCache.length) {
+      return show(pageHead(''), emptyState({ ic: 'book', title: t('host.noCourses'), text: t('host.noCoursesText') }));
+    }
+    show(
+      pageHead(t('host.lead')),
+      wizard(1),
+      courseCatalog({
+        topics: topicsCache,
+        pageSize: 12,
+        renderCourse: (topic, i) => choice(topic, i, t('unit.quizzes', { n: topicQuizzes(topic).length }), () => showQuizzes(topic, i)),
+        renderQuiz: (topic, quiz, i, qi) => choice(quiz, qi, topic.name, () => showLevels(topic, i, quiz, qi))
+      }));
+  }
+
+  /** Картичка за избор на курс или квиз. */
+  function choice(item, index, note, onclick) {
+    return h('button', { class: 'card card-hover choice-card', onclick },
+      courseIcon(item, index),
+      h('div', { class: 'body' }, h('h3', {}, loc(item.name)), h('p', {}, loc(note))),
+      icon('chevronRight', { size: 20 }));
+  }
+
+  /** Картичка со веќе направениот избор и копче за враќање назад. */
+  function selectedCard(visual, index, label, name, backLabel, onBack) {
+    return h('div', { class: 'card', style: 'display:flex;align-items:center;gap:16px;margin-bottom:20px;padding:16px 20px' },
+      courseIcon(visual, index, 'sm'),
+      h('div', { style: 'flex:1;min-width:0' }, h('div', { class: 'text-muted small' }, label), h('div', { class: 'strong' }, loc(name))),
+      h('button', { class: 'btn btn-ghost btn-sm', onclick: onBack }, icon('arrowLeft', { size: 16 }), backLabel));
+  }
+
+  function showQuizzes(topic, index) {
+    const quizzes = topicQuizzes(topic);
+    show(
+      pageHead(t('host.leadQuiz')),
+      wizard(2),
+      selectedCard(topic, index, t('host.chosenCourse'), topic.name, t('host.changeCourse'), showChooser),
+      quizzes.length
+        ? h('div', { class: 'course-grid' }, quizzes.map((q, i) =>
+            choice(q, i, t('unit.levels', { n: quizLevels(q).length }), () => showLevels(topic, index, q, i))))
+        : emptyState({ ic: 'grid', title: t('host.noQuizzes'), text: t('host.noQuizzesText') }));
+  }
+
+  function showLevels(topic, topicIndex, quiz, quizIndex) {
+    const levels = quizLevels(quiz);
+    show(
+      pageHead(t('host.leadLevel')),
+      wizard(3),
+      selectedCard(quiz, quizIndex, t('host.chosenQuiz'), joinTexts(' · ', topic.name, quiz.name), t('host.changeQuiz'), () => showQuizzes(topic, topicIndex)),
+      h('div', { class: 'level-grid' }, levels.map(l => {
+        const btn = h('button', { class: 'btn btn-primary btn-block', onclick: () => createGame(l.id, btn) },
+          icon('play', { size: 16 }), t('host.create'));
+        return h('article', { class: 'card level-card tier-' + levelTier(l, levels.length) },
+          h('div', { class: 'level-head' },
+            h('div', { class: 'level-num' }, l.number),
+            h('div', { class: 'title' }, h('small', {}, t('common.level', { n: l.number })), h('h3', {}, loc(l.name)))),
+          difficultyMeter(l, levels.length),
+          h('div', { class: 'level-facts cols-2' },
+            h('div', { class: 'fact' }, h('div', { class: 'v' }, icon('help', { size: 15 }), l.quizQuestions), h('div', { class: 'k' }, t('course.factQuestions'))),
+            h('div', { class: 'fact' }, h('div', { class: 'v' }, icon('clock', { size: 15 }), t('time.seconds', { s: l.timeLimitSeconds })), h('div', { class: 'k' }, t('course.factTime')))),
+          h('div', { class: 'level-actions' }, btn));
+      })));
+  }
+
+  async function createGame(levelId, btn) {
+    if (btn) { btn.disabled = true; btn.innerHTML = ''; btn.append(h('span', { class: 'spinner' }), t('host.creating')); }
+    try {
+      const info = await api('/api/games', { method: 'POST', body: { levelId } });
+      pin = info.pin;
+      history.replaceState(null, '', 'host.html?pin=' + pin);
+      players = info.players;
+      showLobby(info);
+      connectGame(pin, onEvent, refreshPlayers);
+    } catch (e) {
+      toast(errorText(e), 'error');
+      if (btn) { btn.disabled = false; btn.innerHTML = ''; btn.append(icon('play', { size: 16 }), t('host.create')); }
+    }
+  }
+
+  // ---------------------------------------------------------------- лоби
+  const playersEl = h('div', { class: 'players', 'aria-live': 'polite' });
+  const countEl = h('span', { class: 'badge badge-soft' });
+  const startBtn = h('button', { class: 'btn btn-primary btn-lg btn-block', onclick: () => post('start', startBtn) },
+    icon('play', { size: 18 }), t('host.start'));
+
+  function renderPlayers() {
+    playersEl.innerHTML = '';
+    if (players.length) {
+      playersEl.append(...players.map(p => h('span', { class: 'player-tag' }, avatarEl(p.avatar), p.nickname)));
+    } else {
+      playersEl.append(h('div', { class: 'players-empty' }, h('div', { class: 'spinner', style: 'width:22px;height:22px;border-width:2px' }),
+        t('host.waitingPlayers')));
+    }
+    setText(countEl, t('unit.players', { n: players.length }));
+    startBtn.disabled = players.length === 0;
+  }
+
+  async function refreshPlayers() {
+    try {
+      const info = await api('/api/games/' + pin);
+      if (info.status === 'LOBBY') {
+        players = info.players;
+        renderPlayers();
+      }
+    } catch (e) {
+      toast(errorText(e), 'error');
+    }
+  }
+
+  function showLobby(info) {
+    renderPlayers();
+    const joinUrl = location.origin + '/play.html';
+    const copyBtn = h('button', { class: 'btn btn-light btn-sm', onclick: async () => {
+        try {
+          await navigator.clipboard.writeText(joinUrl + '?pin=' + info.pin);
+          toast(t('host.copied'), 'success');
+        } catch (e) {
+          toast(t('host.copyFailed'), 'error');
+        }
+      } }, icon('copy', { size: 16 }), t('host.copy'));
+    show(
+      wizard(4),
+      h('div', { class: 'lobby' },
+        h('section', { class: 'pin-display' },
+          h('div', { class: 'badges' },
+            h('span', { class: 'badge badge-glass' }, icon('book', { size: 13 }), loc(info.topicName)),
+            h('span', { class: 'badge badge-glass' }, icon('layers', { size: 13 }), loc(info.levelName)),
+            h('span', { class: 'badge badge-glass' }, icon('help', { size: 13 }), t('unit.questions', { n: info.totalQuestions }))),
+          h('span', { class: 'eyebrow light' }, t('host.pinFor')),
+          h('div', { class: 'big-pin', 'aria-label': 'PIN ' + info.pin.split('').join(' ') }, info.pin),
+          h('div', { class: 'join-url' }, icon('globe', { size: 16 }), h('b', {}, joinUrl), copyBtn),
+          h('p', { class: 'join-help' }, t('host.joinHelp'))),
+        h('section', { class: 'card players-card' },
+          h('div', { class: 'head' }, h('h2', {}, t('host.lobbyPlayers')), countEl),
+          playersEl,
+          h('div', { class: 'mt-lg' }, startBtn),
+          h('p', { class: 'text-muted small center', style: 'margin:12px 0 0' },
+            t('host.lobbyHint')))));
+  }
+
+  // ---------------------------------------------------------------- настани
+  let answeredEl = null;
+
+  function onEvent(event) {
+    const p = event.payload;
+    switch (event.type) {
+      case 'PLAYERS':
+        players = p.players;
+        renderPlayers();
+        break;
+      case 'QUESTION':
+        showQuestion(p);
+        break;
+      case 'ANSWER_COUNT':
+        if (answeredEl) answeredEl.textContent = p.answered + ' / ' + p.totalPlayers;
+        break;
+      case 'QUESTION_RESULT':
+        showResult(p);
+        break;
+      case 'GAME_OVER':
+        showGameOver(p);
+        break;
+    }
+  }
+
+  let currentQuestion = null;
+
+  /** Лента со прашањата; тековното е означено додека трае прашањето. */
+  function stepsBar(index, total, running) {
+    return h('div', { class: 'steps', 'aria-hidden': 'true' },
+      Array.from({ length: total }, (_, i) => h('span', {
+        class: i < index - 1 ? 'done' : i === index - 1 ? (running ? 'current' : 'done') : '' })));
+  }
+
+  function showQuestion(q) {
+    currentQuestion = q;
+    answeredEl = h('b', {}, '0 / ' + players.length);
+    const ring = timerRing(72);
+    const closeBtn = h('button', { class: 'btn btn-secondary btn-sm', onclick: () => post('close', closeBtn) }, icon('hourglass', { size: 16 }), t('host.endQuestion'));
+    show(
+      h('div', { class: 'quiz-header' },
+        h('div', { class: 'info' },
+          h('div', { class: 'quiz-title' }, icon('radio', { size: 15 }), 'PIN ' + pin),
+          h('div', { class: 'quiz-count' }, t('common.questionOf', { n: q.index, total: q.total }))),
+        h('span', { class: 'spacer' }),
+        h('span', { class: 'chip', title: t('host.answered') }, icon('users', { size: 18 }), answeredEl),
+        closeBtn,
+        ring.el),
+      stepsBar(q.index, q.total, true),
+      h('div', { class: 'card question-card' },
+        q.category ? h('span', { class: 'badge badge-soft' }, loc(q.category)) : null,
+        h('h1', { class: 'question-text' }, rich(q.text))),
+      liveOptions(q.options, null));
+    stopCountdown = startTimer(ring, q.endsAt, q.timeLimitSeconds * 1000);
+  }
+
+  function showResult(r) {
+    answeredEl = null;
+    const q = currentQuestion;
+    const options = liveOptions(q ? q.options : [], null);
+    if (q) {
+      q.options.forEach((o, i) => {
+        const tile = options.children[i];
+        const correct = o.id === r.correctOptionId;
+        tile.classList.add(correct ? 'correct' : 'dim');
+        tile.append(h('span', { class: 'count', title: t('host.playersCount') }, icon('user', { size: 16 }), r.optionCounts[o.id] || 0));
+      });
+    }
+    const nextBtn = h('button', { class: 'btn btn-primary btn-lg', onclick: () => post('next', nextBtn) },
+      r.last ? t('host.finalResults') : t('common.nextQuestion'), icon(r.last ? 'trophy' : 'arrowRight', { size: 18 }));
+    show(
+      h('div', { class: 'quiz-header' },
+        h('div', { class: 'info' },
+          h('div', { class: 'quiz-title' }, icon('radio', { size: 15 }), 'PIN ' + pin),
+          h('div', { class: 'quiz-count' }, t('host.resultOf', { n: r.index, total: r.total }))),
+        h('span', { class: 'spacer' }),
+        nextBtn),
+      stepsBar(r.index, r.total, false),
+      q ? h('div', { class: 'card question-card' }, h('h1', { class: 'question-text' }, rich(q.text))) : null,
+      options,
+      r.explanation ? h('div', { class: 'callout mt' }, icon('bulb', { size: 18 }), h('p', {}, rich(r.explanation))) : null,
+      h('section', { class: 'section' },
+        h('div', { class: 'section-head' }, h('div', {}, h('h2', {}, t('host.leaderboard')))),
+        leaderboardList(r.leaderboard)));
+  }
+
+  function showGameOver(p) {
+    show(
+      h('div', { class: 'center' },
+        h('div', { class: 'tile-icon gold', style: 'margin:0 auto 12px' }, icon('trophy', { size: 26 })),
+        h('h1', { class: 'title-xl' }, t('host.gameOver')),
+        h('p', { class: 'lead', style: 'margin:0 auto' }, p.leaderboard.length
+          ? t('host.congrats')
+          : t('host.noPlayers'))),
+      p.leaderboard.length ? podium(p.leaderboard) : null,
+      h('div', { class: 'container narrow', style: 'padding:0' }, leaderboardList(p.leaderboard)),
+      h('div', { class: 'row center mt-lg' },
+        h('a', { class: 'btn btn-primary btn-lg', href: 'host.html' }, icon('refresh', { size: 18 }), t('common.newGame')),
+        h('a', { class: 'btn btn-secondary btn-lg', href: 'index.html' }, icon('home', { size: 18 }), t('common.home'))));
+  }
+
+  // ---------------------------------------------------------------- старт
+  (async function init() {
+    if (!Auth.require()) return;
+    app.append(loadingBlock());
+    try {
+      if (!pin) return showChooser();
+      const info = await api('/api/games/' + pin);
+      if (!info.isHost) throw new AppError(t('host.notHost'));
+      if (info.status === 'FINISHED') {
+        return show(emptyState({ ic: 'flag', title: t('host.finished'), text: t('host.finishedText'),
+          action: h('a', { class: 'btn btn-primary', href: 'host.html' }, icon('refresh', { size: 16 }), t('common.newGame')) }));
+      }
+      players = info.players;
+      if (info.status === 'LOBBY') showLobby(info);
+      else show(h('div', { class: 'card waiting' },
+        h('div', { class: 'waiting-icon' }, icon('radio', { size: 36 })),
+        h('h2', {}, t('host.running')),
+        h('p', { class: 'text-muted' }, t('host.runningText')),
+        h('div', { class: 'mt' }, h('button', { class: 'btn btn-secondary', onclick: e => post('next', e.currentTarget) }, t('common.nextQuestion'), icon('arrowRight', { size: 16 })))));
+      connectGame(pin, onEvent, refreshPlayers);
+    } catch (e) {
+      show(h('div', { class: 'state-box error' },
+        h('div', { class: 'state-icon' }, icon('alert', { size: 28 })),
+        h('h3', {}, t('host.cannotOpen')),
+        h('p', { class: 'text-muted' }, errorText(e)),
+        h('a', { class: 'btn btn-primary', href: 'host.html' }, icon('refresh', { size: 16 }), t('common.newGame'))));
+    }
+  })();
+</script>
+</body>
+</html>

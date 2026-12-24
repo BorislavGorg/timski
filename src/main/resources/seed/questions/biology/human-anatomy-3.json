@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Скелет",
+    "question": "Која коска не се поврзува директно со ниту една друга?",
+    "answer": "Хиоидната",
+    "wrong": [
+      "Пателата",
+      "Лопатката",
+      "Клучната"
+    ],
+    "explanation": "Ја држат мускули и лигаменти под вилицата.",
+    "en": {
+      "question": "Which bone connects directly to no other bone?",
+      "answer": "The hyoid",
+      "wrong": [
+        "The patella",
+        "The scapula",
+        "The clavicle"
+      ],
+      "explanation": "Muscles and ligaments hold it under the jaw."
+    }
+  },
+  {
+    "category": "Скелет",
+    "question": "Кои клетки ја разградуваат коската?",
+    "answer": "Остеокласти",
+    "wrong": [
+      "Остеобласти",
+      "Остеоцити",
+      "Хондроцити"
+    ],
+    "explanation": "Остеобластите ја градат.",
+    "en": {
+      "question": "Which cells break bone down?",
+      "answer": "Osteoclasts",
+      "wrong": [
+        "Osteoblasts",
+        "Osteocytes",
+        "Chondrocytes"
+      ],
+      "explanation": "Osteoblasts build it."
+    }
+  },
+  {
+    "category": "Скелет",
+    "question": "Низ кој отвор минува 'рбетниот мозок од черепот?",
+    "answer": "Foramen magnum",
+    "wrong": [
+      "Foramen ovale",
+      "Турското седло",
+      "Зигоматичниот лак"
+    ],
+    "explanation": "„Голем отвор“ на тилната коска.",
+    "en": {
+      "question": "Through which opening does the spinal cord leave the skull?",
+      "answer": "Foramen magnum",
+      "wrong": [
+        "Foramen ovale",
+        "The sella turcica",
+        "The zygomatic arch"
+      ],
+      "explanation": "The \"great opening\" of the occipital bone."
+    }
+  },
+  {
+    "category": "Скелет",
+    "question": "Во која коска е сместена хипофизата?",
+    "answer": "Клиновидната",
+    "wrong": [
+      "Челната",
+      "Темената",
+      "Слепоочната"
+    ],
+    "explanation": "Во „турското седло“.",
+    "en": {
+      "question": "Which bone houses the pituitary gland?",
+      "answer": "The sphenoid",
+      "wrong": [
+        "The frontal",
+        "The parietal",
+        "The temporal"
+      ],
+      "explanation": "In the sella turcica."
+    }
+  },
+  {
+    "category": "Скелет",
+    "question": "Епифизната плоча кај децата служи за:",
+    "answer": "раст на коската во должина",
+    "wrong": [
+      "создавање жолчка",
+      "врзување тетиви",
+      "чување маст"
+    ],
+    "explanation": "По пубертетот се затвора.",
+    "en": {
+      "question": "The epiphyseal plate in children allows:",
+      "answer": "lengthwise bone growth",
+      "wrong": [
+        "bile production",
+        "tendon attachment",
+        "fat storage"
+      ],
+      "explanation": "It closes after puberty."
+    }
+  },
+  {
+    "category": "Скелет",
+    "question": "Меѓу прешлените се наоѓаат дискови. Што е дискус-хернија?",
+    "answer": "Испакнување на дискот што притиска нерв",
+    "wrong": [
+      "Скршен прешлен",
+      "Инфекција на кожа",
+      "Вишок коска во рака"
+    ],
+    "explanation": "Најчесто во крстот.",
+    "en": {
+      "question": "Discs lie between vertebrae. What is a herniated disc?",
+      "answer": "A bulging disc pressing a nerve",
+      "wrong": [
+        "A broken vertebra",
+        "A skin infection",
+        "Extra bone in the arm"
+      ],
+      "explanation": "Most common in the lower back."
+    }
+  },
+  {
+    "category": "Мускули",
+    "question": "Контракцијата почнува кога Ca²⁺ ќе се врзе за:",
+    "answer": "тропонин",
+    "wrong": [
+      "миоглобин",
+      "колаген",
+      "кератин"
+    ],
+    "explanation": "Тропомиозинот се поместува и ги открива местата на актинот.",
+    "en": {
+      "question": "Contraction starts when Ca²⁺ binds to:",
+      "answer": "troponin",
+      "wrong": [
+        "myoglobin",
+        "collagen",
+        "keratin"
+      ],
+      "explanation": "Tropomyosin shifts and exposes actin sites."
+    }
+  },
+  {
+    "category": "Мускули",
+    "question": "Кој невротрансмитер го активира скелетниот мускул?",
+    "answer": "Ацетилхолин",
+    "wrong": [
+      "Допамин",
+      "Серотонин",
+      "GABA"
+    ],
+    "explanation": "На нервно-мускулната врска.",
+    "en": {
+      "question": "Which neurotransmitter activates skeletal muscle?",
+      "answer": "Acetylcholine",
+      "wrong": [
+        "Dopamine",
+        "Serotonin",
+        "GABA"
+      ],
+      "explanation": "At the neuromuscular junction."
+    }
+  },
+  {
+    "category": "Мускули",
+    "question": "Кои мускулни влакна имаат маратонците во поголем удел?",
+    "answer": "Бавни (тип I)",
+    "wrong": [
+      "Брзи (тип IIx)",
+      "Мазни",
+      "Срцеви"
+    ],
+    "explanation": "Богати со митохондрии и миоглобин.",
+    "en": {
+      "question": "Which muscle fibres do marathon runners have more of?",
+      "answer": "Slow (type I)",
+      "wrong": [
+        "Fast (type IIx)",
+        "Smooth",
+        "Cardiac"
+      ],
+      "explanation": "Rich in mitochondria and myoglobin."
+    }
+  },
+  {
+    "category": "Мускули",
+    "question": "Зошто по смртта настапува мртовечка вкочанетост?",
+    "answer": "Нема ATP за раздвојување на актин и миозин",
+    "wrong": [
+      "Крвта станува коска",
+      "Калциумот исчезнува",
+      "Нервите се скратуваат"
+    ],
+    "explanation": "Започнува по неколку часа.",
+    "en": {
+      "question": "Why does rigor mortis occur after death?",
+      "answer": "No ATP to detach myosin from actin",
+      "wrong": [
+        "Blood turns to bone",
+        "Calcium disappears",
+        "Nerves shorten"
+      ],
+      "explanation": "It begins within hours."
+    }
+  },
+  {
+    "category": "Мускули",
+    "question": "Што прават четирите мускули на ротаторната манжетна?",
+    "answer": "Го стабилизираат рамото",
+    "wrong": [
+      "Го свиткуваат бутот",
+      "Ја креваат петицата",
+      "Го движат лицето"
+    ],
+    "explanation": "Супраспинатус, инфраспинатус, терес минор и субскапуларис.",
+    "en": {
+      "question": "What do the four rotator cuff muscles do?",
+      "answer": "Stabilise the shoulder",
+      "wrong": [
+        "Bend the thigh",
+        "Raise the heel",
+        "Move the face"
+      ],
+      "explanation": "Supraspinatus, infraspinatus, teres minor and subscapularis."
+    }
+  },
+  {
+    "category": "Срце и крв",
+    "question": "Кој е природниот „пејсмејкер“ на срцето?",
+    "answer": "Синусниот (SA) јазол",
+    "wrong": [
+      "AV-јазолот",
+      "Пуркиниевите влакна",
+      "Папиларниот мускул"
+    ],
+    "explanation": "Во ѕидот на десната преткомора.",
+    "en": {
+      "question": "What is the heart's natural pacemaker?",
+      "answer": "The sinoatrial (SA) node",
+      "wrong": [
+        "The AV node",
+        "Purkinje fibres",
+        "A papillary muscle"
+      ],
+      "explanation": "In the wall of the right atrium."
+    }
+  },
+  {
+    "category": "Срце и крв",
+    "question": "Што покажува QRS-комплексот на ЕКГ?",
+    "answer": "Деполаризација на коморите",
+    "wrong": [
+      "Деполаризација на преткоморите",
+      "Полнење со крв",
+      "Затворање на белите дробови"
+    ],
+    "explanation": "P-бранот е за преткоморите.",
+    "en": {
+      "question": "What does the QRS complex on an ECG show?",
+      "answer": "Ventricular depolarisation",
+      "wrong": [
+        "Atrial depolarisation",
+        "Blood filling",
+        "Lungs closing"
+      ],
+      "explanation": "The P wave is for the atria."
+    }
+  },
+  {
+    "category": "Срце и крв",
+    "question": "Пулс 70/мин и ударен волумен 70 mL. Колкав е минутниот волумен?",
+    "answer": "4,9 L/min",
+    "wrong": [
+      "1 L/min",
+      "9,8 L/min",
+      "0,49 L/min"
+    ],
+    "explanation": "70 · 70 mL.",
+    "en": {
+      "question": "Heart rate 70/min and stroke volume 70 mL. What is the cardiac output?",
+      "answer": "4.9 L/min",
+      "wrong": [
+        "1 L/min",
+        "9.8 L/min",
+        "0.49 L/min"
+      ],
+      "explanation": "70 · 70 mL."
+    }
+  },
+  {
+    "category": "Срце и крв",
+    "question": "Меѓу левата преткомора и левата комора се наоѓа:",
+    "answer": "митралната валвула",
+    "wrong": [
+      "трикуспидалната валвула",
+      "аортната валвула",
+      "пулмоналната валвула"
+    ],
+    "explanation": "Има две „ливчиња“.",
+    "en": {
+      "question": "Between the left atrium and left ventricle lies:",
+      "answer": "the mitral valve",
+      "wrong": [
+        "the tricuspid valve",
+        "the aortic valve",
+        "the pulmonary valve"
+      ],
+      "explanation": "It has two leaflets."
+    }
+  },
+  {
+    "category": "Срце и крв",
+    "question": "Првиот срцев тон настанува од затворање на:",
+    "answer": "митралната и трикуспидалната валвула",
+    "wrong": [
+      "аортната и пулмоналната валвула",
+      "вените",
+      "капиларите"
+    ],
+    "explanation": "Вториот е од полумесечестите.",
+    "en": {
+      "question": "The first heart sound comes from the closing of:",
+      "answer": "the mitral and tricuspid valves",
+      "wrong": [
+        "the aortic and pulmonary valves",
+        "the veins",
+        "the capillaries"
+      ],
+      "explanation": "The second is from the semilunar valves."
+    }
+  },
+  {
+    "category": "Срце и крв",
+    "question": "Кој протеин ја создава мрежата при згрутчување на крвта?",
+    "answer": "Фибрин (од фибриноген)",
+    "wrong": [
+      "Албумин",
+      "Хемоглобин",
+      "Инсулин"
+    ],
+    "explanation": "Го создава тромбинот.",
+    "en": {
+      "question": "Which protein forms the mesh of a clot?",
+      "answer": "Fibrin (from fibrinogen)",
+      "wrong": [
+        "Albumin",
+        "Haemoglobin",
+        "Insulin"
+      ],
+      "explanation": "Thrombin makes it."
+    }
+  },
+  {
+    "category": "Срце и крв",
+    "question": "Кај фетусот foramen ovale поврзува:",
+    "answer": "двете преткомори",
+    "wrong": [
+      "двете комори",
+      "аорта и вена",
+      "бронхии"
+    ],
+    "explanation": "Крвта ги заобиколува белите дробови.",
+    "en": {
+      "question": "In the fetus the foramen ovale connects:",
+      "answer": "the two atria",
+      "wrong": [
+        "the two ventricles",
+        "the aorta and a vein",
+        "the bronchi"
+      ],
+      "explanation": "Blood bypasses the lungs."
+    }
+  },
+  {
+    "category": "Срце и крв",
+    "question": "Хормонот што го стимулира создавањето црвени клетки е:",
+    "answer": "еритропоетин",
+    "wrong": [
+      "тироксин",
+      "кортизол",
+      "инсулин"
+    ],
+    "explanation": "Го лачат бубрезите при недостиг на кислород.",
+    "en": {
+      "question": "The hormone that stimulates red cell production is:",
+      "answer": "erythropoietin",
+      "wrong": [
+        "thyroxine",
+        "cortisol",
+        "insulin"
+      ],
+      "explanation": "The kidneys release it when oxygen is low."
+    }
+  },
+  {
+    "category": "Дишење",
+    "question": "Што го намалува површинскиот напон во алвеолите?",
+    "answer": "Сурфактант",
+    "wrong": [
+      "Слуз",
+      "Хемоглобин",
+      "Жолчка"
+    ],
+    "explanation": "Кај предвремено родени бебиња го нема доволно.",
+    "en": {
+      "question": "What lowers surface tension in alveoli?",
+      "answer": "Surfactant",
+      "wrong": [
+        "Mucus",
+        "Haemoglobin",
+        "Bile"
+      ],
+      "explanation": "Premature babies lack enough of it."
+    }
+  },
+  {
+    "category": "Дишење",
+    "question": "Колку воздух приближно се вдишува при мирно дишење одеднаш?",
+    "answer": "0,5 L",
+    "wrong": [
+      "5 L",
+      "0,05 L",
+      "2 L"
+    ],
+    "explanation": "Респираторен волумен.",
+    "en": {
+      "question": "About how much air is taken in one quiet breath?",
+      "answer": "0.5 L",
+      "wrong": [
+        "5 L",
+        "0.05 L",
+        "2 L"
+      ],
+      "explanation": "The tidal volume."
+    }
+  },
+  {
+    "category": "Дишење",
+    "question": "Најсилниот сигнал за дишење во мозокот нормално е:",
+    "answer": "порастот на CO₂",
+    "wrong": [
+      "падот на азот",
+      "гладта",
+      "светлината"
+    ],
+    "explanation": "Преку pH на течноста околу мозокот.",
+    "en": {
+      "question": "The strongest normal drive to breathe is:",
+      "answer": "a rise in CO₂",
+      "wrong": [
+        "a fall in nitrogen",
+        "hunger",
+        "light"
+      ],
+      "explanation": "Via the pH of fluid around the brain."
+    }
+  },
+  {
+    "category": "Дишење",
+    "question": "Колку режњи има десниот бел дроб?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "Левиот има 2.",
+    "en": {
+      "question": "How many lobes does the right lung have?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "The left has 2."
+    }
+  },
+  {
+    "category": "Дишење",
+    "question": "Во која форма се пренесува најголемиот дел од CO₂ во крвта?",
+    "answer": "Како бикарбонат",
+    "wrong": [
+      "Растворен гас",
+      "Врзан за хемоглобин",
+      "Како меурчиња"
+    ],
+    "explanation": "Околу 70%.",
+    "en": {
+      "question": "How is most CO₂ carried in blood?",
+      "answer": "As bicarbonate",
+      "wrong": [
+        "As dissolved gas",
+        "Bound to haemoglobin",
+        "As bubbles"
+      ],
+      "explanation": "About 70%."
+    }
+  },
+  {
+    "category": "Варење",
+    "question": "Кои клетки во желудникот лачат солна киселина?",
+    "answer": "Париеталните",
+    "wrong": [
+      "Главните",
+      "Мукозните",
+      "Бета-клетките"
+    ],
+    "explanation": "Главните лачат пепсиноген.",
+    "en": {
+      "question": "Which stomach cells secrete hydrochloric acid?",
+      "answer": "Parietal cells",
+      "wrong": [
+        "Chief cells",
+        "Mucous cells",
+        "Beta cells"
+      ],
+      "explanation": "Chief cells secrete pepsinogen."
+    }
+  },
+  {
+    "category": "Варење",
+    "question": "Каде главно се впива витаминот B12?",
+    "answer": "Во илеумот",
+    "wrong": [
+      "Во желудникот",
+      "Во дебелото црево",
+      "Во устата"
+    ],
+    "explanation": "Потребен е внатрешен фактор од желудникот.",
+    "en": {
+      "question": "Where is vitamin B12 mainly absorbed?",
+      "answer": "In the ileum",
+      "wrong": [
+        "In the stomach",
+        "In the colon",
+        "In the mouth"
+      ],
+      "explanation": "It needs intrinsic factor from the stomach."
+    }
+  },
+  {
+    "category": "Варење",
+    "question": "Кој хормон го поттикнува жолчното ќесе да се стегне?",
+    "answer": "Холецистокинин",
+    "wrong": [
+      "Гастрин",
+      "Инсулин",
+      "Адреналин"
+    ],
+    "explanation": "Се лачи кога има маст во дванаесетпалачното црево.",
+    "en": {
+      "question": "Which hormone makes the gallbladder contract?",
+      "answer": "Cholecystokinin",
+      "wrong": [
+        "Gastrin",
+        "Insulin",
+        "Adrenaline"
+      ],
+      "explanation": "It is released when fat enters the duodenum."
+    }
+  },
+  {
+    "category": "Варење",
+    "question": "Мастите од цревата најпрво влегуваат во:",
+    "answer": "лимфните садови",
+    "wrong": [
+      "порталната вена",
+      "аортата",
+      "жолчниот канал"
+    ],
+    "explanation": "Како хиломикрони.",
+    "en": {
+      "question": "Fats from the gut first enter:",
+      "answer": "lymph vessels",
+      "wrong": [
+        "the portal vein",
+        "the aorta",
+        "the bile duct"
+      ],
+      "explanation": "As chylomicrons."
+    }
+  },
+  {
+    "category": "Варење",
+    "question": "Жолтица настанува поради вишок на:",
+    "answer": "билирубин",
+    "wrong": [
+      "инсулин",
+      "меланин",
+      "калциум"
+    ],
+    "explanation": "Продукт на разградување на хемоглобинот.",
+    "en": {
+      "question": "Jaundice is caused by excess:",
+      "answer": "bilirubin",
+      "wrong": [
+        "insulin",
+        "melanin",
+        "calcium"
+      ],
+      "explanation": "A breakdown product of haemoglobin."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "Колкав приближно е мембранскиот потенцијал на неврон во мирување?",
+    "answer": "−70 mV",
+    "wrong": [
+      "+70 mV",
+      "0 mV",
+      "−7 V"
+    ],
+    "explanation": "Го одржуваат натриум-калиумските пумпи.",
+    "en": {
+      "question": "What is a neuron's approximate resting potential?",
+      "answer": "−70 mV",
+      "wrong": [
+        "+70 mV",
+        "0 mV",
+        "−7 V"
+      ],
+      "explanation": "Sodium-potassium pumps maintain it."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "Колку јони пренесува Na⁺/K⁺-пумпата по еден ATP?",
+    "answer": "3 Na⁺ надвор, 2 K⁺ внатре",
+    "wrong": [
+      "2 Na⁺ надвор, 3 K⁺ внатре",
+      "1 Na⁺ и 1 K⁺",
+      "3 K⁺ надвор, 2 Na⁺ внатре"
+    ],
+    "explanation": "Затоа внатрешноста е понегативна.",
+    "en": {
+      "question": "How many ions does the Na⁺/K⁺ pump move per ATP?",
+      "answer": "3 Na⁺ out, 2 K⁺ in",
+      "wrong": [
+        "2 Na⁺ out, 3 K⁺ in",
+        "1 Na⁺ and 1 K⁺",
+        "3 K⁺ out, 2 Na⁺ in"
+      ],
+      "explanation": "So the inside is more negative."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "Што овозможува скокање на сигналот меѓу Ранвиеровите јазли?",
+    "answer": "Миелинската обвивка",
+    "wrong": [
+      "Синапсата",
+      "Дендритите",
+      "Јадрото"
+    ],
+    "explanation": "Сигналот е многу побрз.",
+    "en": {
+      "question": "What lets the signal jump between nodes of Ranvier?",
+      "answer": "The myelin sheath",
+      "wrong": [
+        "The synapse",
+        "The dendrites",
+        "The nucleus"
+      ],
+      "explanation": "The signal is much faster."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "При мултиплекс склероза се оштетува:",
+    "answer": "миелинот",
+    "wrong": [
+      "леќата",
+      "коскената срж",
+      "инсулинот"
+    ],
+    "explanation": "Имунолошкиот систем го напаѓа.",
+    "en": {
+      "question": "Multiple sclerosis damages:",
+      "answer": "myelin",
+      "wrong": [
+        "the lens",
+        "bone marrow",
+        "insulin"
+      ],
+      "explanation": "The immune system attacks it."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "Паркинсоновата болест е поврзана со губење неврони што создаваат:",
+    "answer": "допамин",
+    "wrong": [
+      "ацетилхолин",
+      "инсулин",
+      "адреналин"
+    ],
+    "explanation": "Во substantia nigra.",
+    "en": {
+      "question": "Parkinson's disease is linked to loss of neurons making:",
+      "answer": "dopamine",
+      "wrong": [
+        "acetylcholine",
+        "insulin",
+        "adrenaline"
+      ],
+      "explanation": "In the substantia nigra."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "Брокината област кај повеќето луѓе служи за:",
+    "answer": "создавање говор",
+    "wrong": [
+      "гледање",
+      "рамнотежа",
+      "глад"
+    ],
+    "explanation": "Верникеовата е за разбирање.",
+    "en": {
+      "question": "Broca's area in most people serves:",
+      "answer": "producing speech",
+      "wrong": [
+        "seeing",
+        "balance",
+        "hunger"
+      ],
+      "explanation": "Wernicke's is for understanding."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "Кој кранијален нерв е вагусот?",
+    "answer": "Десеттиот (X)",
+    "wrong": [
+      "Првиот (I)",
+      "Вториот (II)",
+      "Дванаесеттиот (XII)"
+    ],
+    "explanation": "Го успорува срцето и го поттикнува варењето.",
+    "en": {
+      "question": "Which cranial nerve is the vagus?",
+      "answer": "The tenth (X)",
+      "wrong": [
+        "The first (I)",
+        "The second (II)",
+        "The twelfth (XII)"
+      ],
+      "explanation": "It slows the heart and aids digestion."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "Во кој режањ е главниот центар за вид?",
+    "answer": "Во тилниот",
+    "wrong": [
+      "Во челниот",
+      "Во слепоочниот",
+      "Во темениот"
+    ],
+    "explanation": "Затоа удар одзади може да влијае врз видот.",
+    "en": {
+      "question": "Which lobe holds the main visual centre?",
+      "answer": "The occipital",
+      "wrong": [
+        "The frontal",
+        "The temporal",
+        "The parietal"
+      ],
+      "explanation": "So a blow to the back may affect vision."
+    }
+  },
+  {
+    "category": "Нервен систем и сетила",
+    "question": "Кои се трите слушни коски по ред од тапанчето?",
+    "answer": "Чеканче, наковална, стремен",
+    "wrong": [
+      "Стремен, чеканче, наковална",
+      "Наковална, стремен, чеканче",
+      "Полжав, чеканче, стремен"
+    ],
+    "explanation": "Малеус, инкус, стапес.",
+    "en": {
+      "question": "What are the ear bones in order from the eardrum?",
+      "answer": "Hammer, anvil, stirrup",
+      "wrong": [
+        "Stirrup, hammer, anvil",
+        "Anvil, stirrup, hammer",
+        "Cochlea, hammer, stirrup"
+      ],
+      "explanation": "Malleus, incus, stapes."
+    }
+  },
+  {
+    "category": "Бубрези и урина",
+    "question": "Каде во нефронот почнува филтрацијата?",
+    "answer": "Во гломерулот",
+    "wrong": [
+      "Во Хенлеовата петелка",
+      "Во собирниот канал",
+      "Во меурот"
+    ],
+    "explanation": "Филтратот оди во Бомановата капсула.",
+    "en": {
+      "question": "Where in the nephron does filtration begin?",
+      "answer": "In the glomerulus",
+      "wrong": [
+        "In the loop of Henle",
+        "In the collecting duct",
+        "In the bladder"
+      ],
+      "explanation": "The filtrate enters Bowman's capsule."
+    }
+  },
+  {
+    "category": "Бубрези и урина",
+    "question": "Антидиуретичниот хормон (ADH) предизвикува:",
+    "answer": "поголемо враќање на водата во крвта",
+    "wrong": [
+      "повеќе урина",
+      "побрзо срце",
+      "раст на коски"
+    ],
+    "explanation": "Алкохолот го намалува неговото лачење.",
+    "en": {
+      "question": "Antidiuretic hormone (ADH) causes:",
+      "answer": "more water returning to the blood",
+      "wrong": [
+        "more urine",
+        "a faster heart",
+        "bone growth"
+      ],
+      "explanation": "Alcohol reduces its release."
+    }
+  },
+  {
+    "category": "Бубрези и урина",
+    "question": "Кој хормон го задржува натриумот во бубрезите?",
+    "answer": "Алдостерон",
+    "wrong": [
+      "Инсулин",
+      "Мелатонин",
+      "Тироксин"
+    ],
+    "explanation": "Дел од системот ренин–ангиотензин.",
+    "en": {
+      "question": "Which hormone makes kidneys keep sodium?",
+      "answer": "Aldosterone",
+      "wrong": [
+        "Insulin",
+        "Melatonin",
+        "Thyroxine"
+      ],
+      "explanation": "Part of the renin–angiotensin system."
+    }
+  },
+  {
+    "category": "Бубрези и урина",
+    "question": "Што НЕ треба да го има во урината на здрав човек?",
+    "answer": "Гликоза",
+    "wrong": [
+      "Уреа",
+      "Вода",
+      "Соли"
+    ],
+    "explanation": "Може да укажува на дијабетес.",
+    "en": {
+      "question": "What should NOT be in a healthy person's urine?",
+      "answer": "Glucose",
+      "wrong": [
+        "Urea",
+        "Water",
+        "Salts"
+      ],
+      "explanation": "It may indicate diabetes."
+    }
+  },
+  {
+    "category": "Жлезди",
+    "question": "Која жлезда ја регулира брзината на метаболизмот?",
+    "answer": "Штитната",
+    "wrong": [
+      "Епифизата",
+      "Плунковната",
+      "Тимусот"
+    ],
+    "explanation": "Со хормоните T3 и T4.",
+    "en": {
+      "question": "Which gland regulates metabolic rate?",
+      "answer": "The thyroid",
+      "wrong": [
+        "The pineal",
+        "The salivary",
+        "The thymus"
+      ],
+      "explanation": "With the hormones T3 and T4."
+    }
+  },
+  {
+    "category": "Жлезди",
+    "question": "Каде созреваат T-лимфоцитите?",
+    "answer": "Во тимусот",
+    "wrong": [
+      "Во слезината",
+      "Во црниот дроб",
+      "Во штитната жлезда"
+    ],
+    "explanation": "Б-лимфоцитите созреваат во коскената срж.",
+    "en": {
+      "question": "Where do T lymphocytes mature?",
+      "answer": "In the thymus",
+      "wrong": [
+        "In the spleen",
+        "In the liver",
+        "In the thyroid"
+      ],
+      "explanation": "B lymphocytes mature in bone marrow."
+    }
+  },
+  {
+    "category": "Жлезди",
+    "question": "Кој хормон го крева калциумот во крвта?",
+    "answer": "Паратироидниот хормон",
+    "wrong": [
+      "Калцитонин",
+      "Инсулин",
+      "Окситоцин"
+    ],
+    "explanation": "Го ослободува од коските.",
+    "en": {
+      "question": "Which hormone raises blood calcium?",
+      "answer": "Parathyroid hormone",
+      "wrong": [
+        "Calcitonin",
+        "Insulin",
+        "Oxytocin"
+      ],
+      "explanation": "It releases it from bone."
+    }
+  },
+  {
+    "category": "Жлезди",
+    "question": "Кој хормон предизвикува контракции при раѓање?",
+    "answer": "Окситоцин",
+    "wrong": [
+      "Кортизол",
+      "Гастрин",
+      "Тироксин"
+    ],
+    "explanation": "Пример за позитивна повратна врска.",
+    "en": {
+      "question": "Which hormone causes contractions in childbirth?",
+      "answer": "Oxytocin",
+      "wrong": [
+        "Cortisol",
+        "Gastrin",
+        "Thyroxine"
+      ],
+      "explanation": "An example of positive feedback."
+    }
+  },
+  {
+    "category": "Анатомски поими",
+    "question": "„Дистално“ значи:",
+    "answer": "подалеку од трупот",
+    "wrong": [
+      "поблиску до трупот",
+      "од предната страна",
+      "во средината"
+    ],
+    "explanation": "Прстите се дистално од лактот.",
+    "en": {
+      "question": "\"Distal\" means:",
+      "answer": "farther from the trunk",
+      "wrong": [
+        "nearer the trunk",
+        "on the front",
+        "in the middle"
+      ],
+      "explanation": "Fingers are distal to the elbow."
+    }
+  },
+  {
+    "category": "Анатомски поими",
+    "question": "Која рамнина го дели телото на лев и десен дел?",
+    "answer": "Сагиталната",
+    "wrong": [
+      "Фронталната",
+      "Трансверзалната",
+      "Хоризонталната"
+    ],
+    "explanation": "Фронталната дели на преден и заден дел.",
+    "en": {
+      "question": "Which plane divides the body into left and right?",
+      "answer": "Sagittal",
+      "wrong": [
+        "Frontal",
+        "Transverse",
+        "Horizontal"
+      ],
+      "explanation": "The frontal one divides front and back."
+    }
+  },
+  {
+    "category": "Анатомски поими",
+    "question": "Кој анатом во 1543 година ја објавил „За градбата на човечкото тело“?",
+    "answer": "Андреас Везалиј",
+    "wrong": [
+      "Гален",
+      "Хипократ",
+      "Леонардо да Винчи"
+    ],
+    "explanation": "Исправил многу грешки на Гален.",
+    "en": {
+      "question": "Which anatomist published \"On the Fabric of the Human Body\" in 1543?",
+      "answer": "Andreas Vesalius",
+      "wrong": [
+        "Galen",
+        "Hippocrates",
+        "Leonardo da Vinci"
+      ],
+      "explanation": "He corrected many of Galen's errors."
+    }
+  },
+  {
+    "category": "Анатомски поими",
+    "question": "Плеврата е обвивка на:",
+    "answer": "белите дробови",
+    "wrong": [
+      "срцето",
+      "мозокот",
+      "бубрезите"
+    ],
+    "explanation": "Срцето има перикард, а мозокот менинги.",
+    "en": {
+      "question": "The pleura is the lining of:",
+      "answer": "the lungs",
+      "wrong": [
+        "the heart",
+        "the brain",
+        "the kidneys"
+      ],
+      "explanation": "The heart has the pericardium, the brain the meninges."
+    }
+  }
+]

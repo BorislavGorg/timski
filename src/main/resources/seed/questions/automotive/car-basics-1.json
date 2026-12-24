@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Делови",
+    "question": "Со што возачот го насочува автомобилот?",
+    "answer": "Со воланот",
+    "wrong": [
+      "Со рачната",
+      "Со бришачите",
+      "Со сирената"
+    ],
+    "explanation": "Воланот ги врти предните тркала.",
+    "en": {
+      "question": "What does the driver use to steer a car?",
+      "answer": "The steering wheel",
+      "wrong": [
+        "The handbrake",
+        "The wipers",
+        "The horn"
+      ],
+      "explanation": "It turns the front wheels."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Кој педал го забавува возилото?",
+    "answer": "Кочница",
+    "wrong": [
+      "Гас",
+      "Спојка",
+      "Стартер"
+    ],
+    "explanation": "Кочницата обично е средниот педал.",
+    "en": {
+      "question": "Which pedal slows the car down?",
+      "answer": "The brake",
+      "wrong": [
+        "The accelerator",
+        "The clutch",
+        "The starter"
+      ],
+      "explanation": "In a manual car it is the middle one."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Кој педал ја зголемува брзината?",
+    "answer": "Гас",
+    "wrong": [
+      "Кочница",
+      "Спојка",
+      "Рачна"
+    ],
+    "explanation": "Се наоѓа најдесно.",
+    "en": {
+      "question": "Which pedal makes the car go faster?",
+      "answer": "The accelerator",
+      "wrong": [
+        "The brake",
+        "The clutch",
+        "The handbrake"
+      ],
+      "explanation": "It is on the far right."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Колку педали има автомобил со рачен менувач?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "4"
+    ],
+    "explanation": "Спојка, кочница и гас.",
+    "en": {
+      "question": "How many pedals does a manual car have?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "4"
+      ],
+      "explanation": "Clutch, brake and accelerator."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Кој педал го нема автомобилот со автоматски менувач?",
+    "answer": "Спојката",
+    "wrong": [
+      "Кочницата",
+      "Гасот",
+      "Ги има сите"
+    ],
+    "explanation": "Има само два педала.",
+    "en": {
+      "question": "Which pedal is missing in an automatic car?",
+      "answer": "The clutch",
+      "wrong": [
+        "The brake",
+        "The accelerator",
+        "None is missing"
+      ],
+      "explanation": "It has only two pedals."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Што покажува брзиномерот?",
+    "answer": "Со колкава брзина се движи возилото",
+    "wrong": [
+      "Колку гориво има",
+      "Колку е часот",
+      "Колку луѓе има"
+    ],
+    "explanation": "Во km/h.",
+    "en": {
+      "question": "What does the speedometer show?",
+      "answer": "How fast the car is moving",
+      "wrong": [
+        "How much fuel is left",
+        "The time",
+        "The number of passengers"
+      ],
+      "explanation": "In km/h."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Каде најчесто е моторот кај обичен автомобил?",
+    "answer": "Напред, под хаубата",
+    "wrong": [
+      "На кровот",
+      "Под задното седиште",
+      "Во вратата"
+    ],
+    "explanation": "Кај некои спортски е позади.",
+    "en": {
+      "question": "Where is the engine in most ordinary cars?",
+      "answer": "At the front, under the bonnet",
+      "wrong": [
+        "On the roof",
+        "Under the rear seat",
+        "In the door"
+      ],
+      "explanation": "In some sports cars it is at the back."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Како се вика просторот за багаж?",
+    "answer": "Багажник",
+    "wrong": [
+      "Хауба",
+      "Кабина",
+      "Каросерија"
+    ],
+    "explanation": "Најчесто е позади.",
+    "en": {
+      "question": "What is the luggage space called?",
+      "answer": "The boot",
+      "wrong": [
+        "The bonnet",
+        "The cabin",
+        "The bodywork"
+      ],
+      "explanation": "It is usually at the back."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Што ги чисти капките од предното стакло?",
+    "answer": "Бришачите",
+    "wrong": [
+      "Мигавците",
+      "Огледалата",
+      "Гумите"
+    ],
+    "explanation": "Гумениот дел треба да се менува.",
+    "en": {
+      "question": "What clears raindrops from the windscreen?",
+      "answer": "The wipers",
+      "wrong": [
+        "The indicators",
+        "The mirrors",
+        "The tyres"
+      ],
+      "explanation": "The rubber blades need replacing."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Кое огледало е внатре во возилото?",
+    "answer": "Ретровизорот",
+    "wrong": [
+      "Бочното лево",
+      "Бочното десно",
+      "Паркинг-огледало"
+    ],
+    "explanation": "Покажува што има зад нас.",
+    "en": {
+      "question": "Which mirror is inside the car?",
+      "answer": "The rear-view mirror",
+      "wrong": [
+        "The left wing mirror",
+        "The right wing mirror",
+        "A parking mirror"
+      ],
+      "explanation": "It shows what is behind."
+    }
+  },
+  {
+    "category": "Светла",
+    "question": "Со што најавуваш дека ќе свртиш?",
+    "answer": "Со мигавец",
+    "wrong": [
+      "Со сирена",
+      "Со долго светло",
+      "Со бришач"
+    ],
+    "explanation": "Трепка портокалово.",
+    "en": {
+      "question": "How do you signal a turn?",
+      "answer": "With the indicator",
+      "wrong": [
+        "With the horn",
+        "With high beam",
+        "With the wiper"
+      ],
+      "explanation": "It flashes orange."
+    }
+  },
+  {
+    "category": "Светла",
+    "question": "Каква боја имаат стоп-светлата?",
+    "answer": "Црвена",
+    "wrong": [
+      "Зелена",
+      "Сина",
+      "Бела"
+    ],
+    "explanation": "Светат кога се кочи.",
+    "en": {
+      "question": "What colour are brake lights?",
+      "answer": "Red",
+      "wrong": [
+        "Green",
+        "Blue",
+        "White"
+      ],
+      "explanation": "They light up when braking."
+    }
+  },
+  {
+    "category": "Светла",
+    "question": "Какво светло се вклучува кога возилото оди наназад?",
+    "answer": "Бело",
+    "wrong": [
+      "Црвено",
+      "Сино",
+      "Зелено"
+    ],
+    "explanation": "Ги предупредува другите.",
+    "en": {
+      "question": "What colour light comes on when a car reverses?",
+      "answer": "White",
+      "wrong": [
+        "Red",
+        "Blue",
+        "Green"
+      ],
+      "explanation": "It warns others."
+    }
+  },
+  {
+    "category": "Светла",
+    "question": "Кои светла се користат ноќе кога друго возило доаѓа во пресрет?",
+    "answer": "Кратките",
+    "wrong": [
+      "Долгите",
+      "Само мигавците",
+      "Внатрешното"
+    ],
+    "explanation": "Долгите заслепуваат.",
+    "en": {
+      "question": "Which headlights should you use at night with oncoming traffic?",
+      "answer": "Dipped (low) beam",
+      "wrong": [
+        "High beam",
+        "Only indicators",
+        "The cabin light"
+      ],
+      "explanation": "High beam dazzles others."
+    }
+  },
+  {
+    "category": "Светла",
+    "question": "Кога ги вклучуваме сите четири мигавци?",
+    "answer": "Кога имаме дефект или опасност",
+    "wrong": [
+      "Секогаш кога врне",
+      "При паркирање дома",
+      "Кога слушаме музика"
+    ],
+    "explanation": "Копчето има црвен триаголник.",
+    "en": {
+      "question": "When do we turn on all four indicators?",
+      "answer": "In a breakdown or danger",
+      "wrong": [
+        "Whenever it rains",
+        "When parked at home",
+        "When playing music"
+      ],
+      "explanation": "The button has a red triangle."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Што значи црвена ламбичка со маслена канта?",
+    "answer": "Низок притисок на масло",
+    "wrong": [
+      "Потребно е миење",
+      "Отворен багажник",
+      "Полн резервоар"
+    ],
+    "explanation": "Веднаш треба да се запре моторот.",
+    "en": {
+      "question": "What does a red oil can light mean?",
+      "answer": "Low oil pressure",
+      "wrong": [
+        "The car needs washing",
+        "The boot is open",
+        "The tank is full"
+      ],
+      "explanation": "Stop the engine at once."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Што значи сликичка на бензинска пумпа што свети?",
+    "answer": "Има малку гориво",
+    "wrong": [
+      "Моторот е прегреан",
+      "Вратата е отворена",
+      "Колата е заклучена"
+    ],
+    "explanation": "Треба да се наполни.",
+    "en": {
+      "question": "What does a lit petrol pump symbol mean?",
+      "answer": "Fuel is low",
+      "wrong": [
+        "The engine is overheating",
+        "A door is open",
+        "The car is locked"
+      ],
+      "explanation": "It is time to refuel."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Сликичка на батерија што свети додека возиме значи дека:",
+    "answer": "батеријата не се полни",
+    "wrong": [
+      "радиото е гласно",
+      "седиштето е топло",
+      "колата е нова"
+    ],
+    "explanation": "Најчесто алтернаторот или ременот.",
+    "en": {
+      "question": "A battery symbol lit while driving means that:",
+      "answer": "the battery is not charging",
+      "wrong": [
+        "the radio is loud",
+        "the seat is warm",
+        "the car is new"
+      ],
+      "explanation": "Often the alternator or its belt."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Термометар во црвено поле означува:",
+    "answer": "прегреан мотор",
+    "wrong": [
+      "студено време",
+      "добра температура",
+      "ладна кабина"
+    ],
+    "explanation": "Треба безбедно да запреш.",
+    "en": {
+      "question": "A temperature gauge in the red means:",
+      "answer": "an overheated engine",
+      "wrong": [
+        "cold weather",
+        "a good temperature",
+        "a cool cabin"
+      ],
+      "explanation": "You should stop safely."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Кој симбол потсетува да се врзе појасот?",
+    "answer": "Човек со коса линија преку градите",
+    "wrong": [
+      "Снегулка",
+      "Куќичка",
+      "Волан со извичник"
+    ],
+    "explanation": "Црвена боја.",
+    "en": {
+      "question": "Which symbol reminds you to belt up?",
+      "answer": "A person with a line across the chest",
+      "wrong": [
+        "A snowflake",
+        "A house",
+        "A wheel with an exclamation mark"
+      ],
+      "explanation": "It is red."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Со што се полнат гумите?",
+    "answer": "Со воздух",
+    "wrong": [
+      "Со вода",
+      "Со масло",
+      "Со песок"
+    ],
+    "explanation": "Некаде и со азот.",
+    "en": {
+      "question": "What are tyres filled with?",
+      "answer": "Air",
+      "wrong": [
+        "Water",
+        "Oil",
+        "Sand"
+      ],
+      "explanation": "Sometimes with nitrogen."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Колку тркала има обичен автомобил на патот?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Некои носат и резервно.",
+    "en": {
+      "question": "How many wheels does an ordinary car have on the road?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "6"
+      ],
+      "explanation": "Some also carry a spare."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Какви гуми треба да имаме зиме?",
+    "answer": "Зимски",
+    "wrong": [
+      "Летни",
+      "Мазни",
+      "Тркачки"
+    ],
+    "explanation": "Помека гума и подлабоки шари.",
+    "en": {
+      "question": "Which tyres do we need in winter?",
+      "answer": "Winter tyres",
+      "wrong": [
+        "Summer tyres",
+        "Smooth tyres",
+        "Racing tyres"
+      ],
+      "explanation": "Softer rubber and deeper tread."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Што менуваме кога гумата е дупната?",
+    "answer": "Тркалото, со резервно",
+    "wrong": [
+      "Воланот",
+      "Моторот",
+      "Предното стакло"
+    ],
+    "explanation": "Потребни се дигалка и клуч.",
+    "en": {
+      "question": "What do we change when a tyre is punctured?",
+      "answer": "The wheel, for a spare",
+      "wrong": [
+        "The steering wheel",
+        "The engine",
+        "The windscreen"
+      ],
+      "explanation": "You need a jack and a wrench."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Зошто гумите имаат шари?",
+    "answer": "За да ја истиснат водата и да се држат за пат",
+    "wrong": [
+      "За украс",
+      "За да се полесни",
+      "За да мирисаат"
+    ],
+    "explanation": "Мазна гума се лизга на дожд.",
+    "en": {
+      "question": "Why do tyres have a tread?",
+      "answer": "To push out water and grip the road",
+      "wrong": [
+        "For decoration",
+        "To be lighter",
+        "To smell nice"
+      ],
+      "explanation": "A bald tyre slides in rain."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Што се точи на бензинска пумпа?",
+    "answer": "Гориво",
+    "wrong": [
+      "Вода за пиење",
+      "Боја",
+      "Песок"
+    ],
+    "explanation": "Бензин, дизел или гас.",
+    "en": {
+      "question": "What do you fill up with at a petrol station?",
+      "answer": "Fuel",
+      "wrong": [
+        "Drinking water",
+        "Paint",
+        "Sand"
+      ],
+      "explanation": "Petrol, diesel or gas."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Зошто во моторот има масло?",
+    "answer": "За да се подмачкуваат деловите",
+    "wrong": [
+      "За да свети",
+      "За вкус",
+      "За да биде потежок"
+    ],
+    "explanation": "Го намалува триењето.",
+    "en": {
+      "question": "Why does an engine contain oil?",
+      "answer": "To lubricate its parts",
+      "wrong": [
+        "To make it shine",
+        "To smell good",
+        "To make it heavier"
+      ],
+      "explanation": "It reduces friction."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Што се случува ако во дизел-автомобил се стави бензин?",
+    "answer": "Може да се расипе моторот",
+    "wrong": [
+      "Оди побрзо",
+      "Троши помалку",
+      "Ништо никогаш"
+    ],
+    "explanation": "Не треба да се стартува.",
+    "en": {
+      "question": "What happens if petrol goes into a diesel car?",
+      "answer": "The engine can be damaged",
+      "wrong": [
+        "It goes faster",
+        "It uses less fuel",
+        "Nothing at all"
+      ],
+      "explanation": "Do not start it."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Каде ги носиме автомобилите на поправка?",
+    "answer": "Во автосервис",
+    "wrong": [
+      "Во пекара",
+      "Во библиотека",
+      "Во аптека"
+    ],
+    "explanation": "Таму работат автомеханичари.",
+    "en": {
+      "question": "Where do we take cars for repair?",
+      "answer": "To a garage",
+      "wrong": [
+        "To a bakery",
+        "To a library",
+        "To a pharmacy"
+      ],
+      "explanation": "Car mechanics work there."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Што се става во садот за миење стакло зиме?",
+    "answer": "Течност што не мрзне",
+    "wrong": [
+      "Мед",
+      "Чиста вода",
+      "Масло за мотор"
+    ],
+    "explanation": "Водата би замрзнала.",
+    "en": {
+      "question": "What goes in the washer bottle in winter?",
+      "answer": "Fluid that does not freeze",
+      "wrong": [
+        "Honey",
+        "Plain water",
+        "Engine oil"
+      ],
+      "explanation": "Water would freeze."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Што мора да врзат сите во автомобилот?",
+    "answer": "Безбедносен појас",
+    "wrong": [
+      "Вратоврска",
+      "Врвци",
+      "Марама"
+    ],
+    "explanation": "И на задното седиште.",
+    "en": {
+      "question": "What must everyone in a car fasten?",
+      "answer": "A seat belt",
+      "wrong": [
+        "A tie",
+        "Shoelaces",
+        "A scarf"
+      ],
+      "explanation": "In the back seat too."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Што излегува при судир за да го заштити возачот?",
+    "answer": "Воздушно перниче",
+    "wrong": [
+      "Чадор",
+      "Резервна гума",
+      "Антена"
+    ],
+    "explanation": "Се надувува за стотинка секунда.",
+    "en": {
+      "question": "What pops out in a crash to protect the driver?",
+      "answer": "An airbag",
+      "wrong": [
+        "An umbrella",
+        "A spare tyre",
+        "An aerial"
+      ],
+      "explanation": "It inflates in hundredths of a second."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Каде треба да седи мало дете во автомобил?",
+    "answer": "Во детско седиште позади",
+    "wrong": [
+      "На скут напред",
+      "На подот",
+      "Во багажник"
+    ],
+    "explanation": "Појасот за возрасни е преголем.",
+    "en": {
+      "question": "Where should a small child sit in a car?",
+      "answer": "In a child seat in the back",
+      "wrong": [
+        "On a lap in front",
+        "On the floor",
+        "In the boot"
+      ],
+      "explanation": "Adult belts are too big."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Кога возиме, телефонот во рака е:",
+    "answer": "забранет и опасен",
+    "wrong": [
+      "задолжителен",
+      "корисен",
+      "дозволен само ноќе"
+    ],
+    "explanation": "Внимание на патот!",
+    "en": {
+      "question": "While driving, holding a phone is:",
+      "answer": "forbidden and dangerous",
+      "wrong": [
+        "compulsory",
+        "useful",
+        "allowed only at night"
+      ],
+      "explanation": "Eyes on the road!"
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Што ставаме на пат зад расипано возило?",
+    "answer": "Сигурносен триаголник",
+    "wrong": [
+      "Столче",
+      "Чадор",
+      "Цвеќе"
+    ],
+    "explanation": "Да го видат другите на време.",
+    "en": {
+      "question": "What do we place behind a broken-down car?",
+      "answer": "A warning triangle",
+      "wrong": [
+        "A chair",
+        "An umbrella",
+        "Flowers"
+      ],
+      "explanation": "So others see it in time."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Дали смее да се вози по пиење алкохол?",
+    "answer": "Не, го намалува вниманието",
+    "wrong": [
+      "Да, ако е ден",
+      "Да, ако патот е празен",
+      "Да, со отворен прозорец"
+    ],
+    "explanation": "Реакцијата станува побавна.",
+    "en": {
+      "question": "Is it OK to drive after drinking alcohol?",
+      "answer": "No, it reduces attention",
+      "wrong": [
+        "Yes, by day",
+        "Yes, on an empty road",
+        "Yes, with a window open"
+      ],
+      "explanation": "Reactions become slower."
+    }
+  },
+  {
+    "category": "Сообраќај",
+    "question": "Што значи црвено светло на семафор?",
+    "answer": "Стој",
+    "wrong": [
+      "Оди",
+      "Забрзај",
+      "Паркирај"
+    ],
+    "explanation": "Се чека пред линијата.",
+    "en": {
+      "question": "What does a red traffic light mean?",
+      "answer": "Stop",
+      "wrong": [
+        "Go",
+        "Speed up",
+        "Park"
+      ],
+      "explanation": "You wait behind the line."
+    }
+  },
+  {
+    "category": "Сообраќај",
+    "question": "На која страна од патот се вози во Македонија?",
+    "answer": "Десна",
+    "wrong": [
+      "Лева",
+      "Средна",
+      "По избор"
+    ],
+    "explanation": "Во Обединетото Кралство се вози лево.",
+    "en": {
+      "question": "On which side of the road do people drive in Macedonia?",
+      "answer": "The right",
+      "wrong": [
+        "The left",
+        "The middle",
+        "Either"
+      ],
+      "explanation": "In the United Kingdom it is the left."
+    }
+  },
+  {
+    "category": "Сообраќај",
+    "question": "Кој има предност на пешачки премин?",
+    "answer": "Пешакот",
+    "wrong": [
+      "Автомобилот",
+      "Мотоциклот",
+      "Камионот"
+    ],
+    "explanation": "Возачот мора да запре.",
+    "en": {
+      "question": "Who has priority on a zebra crossing?",
+      "answer": "The pedestrian",
+      "wrong": [
+        "The car",
+        "The motorcycle",
+        "The lorry"
+      ],
+      "explanation": "The driver must stop."
+    }
+  },
+  {
+    "category": "Сообраќај",
+    "question": "Кој знак има осум агли и бели букви?",
+    "answer": "СТОП",
+    "wrong": [
+      "Паркинг",
+      "Автопат",
+      "Болница"
+    ],
+    "explanation": "Мора целосно да се запре.",
+    "en": {
+      "question": "Which sign has eight sides and white letters?",
+      "answer": "STOP",
+      "wrong": [
+        "Parking",
+        "Motorway",
+        "Hospital"
+      ],
+      "explanation": "You must stop completely."
+    }
+  },
+  {
+    "category": "Сообраќај",
+    "question": "Што правиме кога зад нас доаѓа амбулантно возило со сирена?",
+    "answer": "Се тргаме и му правиме место",
+    "wrong": [
+      "Забрзуваме пред него",
+      "Го следиме",
+      "Запираме на средина"
+    ],
+    "explanation": "Секоја секунда е важна.",
+    "en": {
+      "question": "What do we do when an ambulance with a siren comes from behind?",
+      "answer": "Move aside and let it pass",
+      "wrong": [
+        "Speed up in front of it",
+        "Follow it",
+        "Stop in the middle"
+      ],
+      "explanation": "Every second counts."
+    }
+  },
+  {
+    "category": "Сообраќај",
+    "question": "Колку приближно е најголемата дозволена брзина во населено место во Македонија?",
+    "answer": "50 km/h",
+    "wrong": [
+      "130 km/h",
+      "90 km/h",
+      "10 km/h"
+    ],
+    "explanation": "Во зона на училиште често е помала.",
+    "en": {
+      "question": "What is the usual speed limit in towns in Macedonia?",
+      "answer": "50 km/h",
+      "wrong": [
+        "130 km/h",
+        "90 km/h",
+        "10 km/h"
+      ],
+      "explanation": "Near schools it is often lower."
+    }
+  },
+  {
+    "category": "Возење",
+    "question": "Со што се стартува автомобилот?",
+    "answer": "Со клуч или копче",
+    "wrong": [
+      "Со сирената",
+      "Со мигавец",
+      "Со багажник"
+    ],
+    "explanation": "Многу нови имаат копче Start.",
+    "en": {
+      "question": "How is a car started?",
+      "answer": "With a key or a button",
+      "wrong": [
+        "With the horn",
+        "With the indicator",
+        "With the boot lid"
+      ],
+      "explanation": "Many new cars have a Start button."
+    }
+  },
+  {
+    "category": "Возење",
+    "question": "За што служи рачната кочница?",
+    "answer": "Да го држи возилото паркирано",
+    "wrong": [
+      "Да го забрза",
+      "Да ги запали светлата",
+      "Да ја отвори хаубата"
+    ],
+    "explanation": "Особено важно на удолница.",
+    "en": {
+      "question": "What is the handbrake for?",
+      "answer": "Holding a parked car",
+      "wrong": [
+        "Speeding it up",
+        "Turning on the lights",
+        "Opening the bonnet"
+      ],
+      "explanation": "It matters most on slopes."
+    }
+  },
+  {
+    "category": "Возење",
+    "question": "Која брзина се користи за тргнување од место?",
+    "answer": "Прва",
+    "wrong": [
+      "Петта",
+      "Четврта",
+      "Шеста"
+    ],
+    "explanation": "Дава најголема сила на тркалата.",
+    "en": {
+      "question": "Which gear is used to pull away?",
+      "answer": "First",
+      "wrong": [
+        "Fifth",
+        "Fourth",
+        "Sixth"
+      ],
+      "explanation": "It gives the most force at the wheels."
+    }
+  },
+  {
+    "category": "Возење",
+    "question": "Со која буква на менувачот се означува возење наназад?",
+    "answer": "R",
+    "wrong": [
+      "P",
+      "N",
+      "D"
+    ],
+    "explanation": "Од англискиот збор reverse.",
+    "en": {
+      "question": "Which letter on the gear lever means reverse?",
+      "answer": "R",
+      "wrong": [
+        "P",
+        "N",
+        "D"
+      ],
+      "explanation": "From the word \"reverse\"."
+    }
+  },
+  {
+    "category": "Возење",
+    "question": "Што значи P кај автоматски менувач?",
+    "answer": "Паркирање",
+    "wrong": [
+      "Полна моќност",
+      "Подготовка",
+      "Претекнување"
+    ],
+    "explanation": "Тркалата се блокирани.",
+    "en": {
+      "question": "What does P mean on an automatic gearbox?",
+      "answer": "Park",
+      "wrong": [
+        "Power",
+        "Prepare",
+        "Pass"
+      ],
+      "explanation": "The wheels are locked."
+    }
+  },
+  {
+    "category": "Возење",
+    "question": "Зошто на автопат треба да се држи растојание од возилото пред нас?",
+    "answer": "За да имаме време да запреме",
+    "wrong": [
+      "За да го видиме регистарот",
+      "За да штедиме гуми",
+      "За да слушаме радио"
+    ],
+    "explanation": "Правило: барем 2 секунди.",
+    "en": {
+      "question": "Why keep a distance from the car ahead on a motorway?",
+      "answer": "To have time to stop",
+      "wrong": [
+        "To read its number plate",
+        "To save the tyres",
+        "To hear the radio"
+      ],
+      "explanation": "The rule: at least 2 seconds."
+    }
+  },
+  {
+    "category": "Возење",
+    "question": "Кој документ мора да го има возачот?",
+    "answer": "Возачка дозвола",
+    "wrong": [
+      "Библиотечна картичка",
+      "Диплома",
+      "Пасош за куче"
+    ],
+    "explanation": "И сообраќајна дозвола за возилото.",
+    "en": {
+      "question": "Which document must a driver have?",
+      "answer": "A driving licence",
+      "wrong": [
+        "A library card",
+        "A diploma",
+        "A pet passport"
+      ],
+      "explanation": "And the vehicle's registration papers."
+    }
+  },
+  {
+    "category": "Возење",
+    "question": "Како се вика табличката со броеви и букви на возилото?",
+    "answer": "Регистарска табличка",
+    "wrong": [
+      "Знак за паркинг",
+      "Амблем",
+      "Цена"
+    ],
+    "explanation": "Секое возило има своја.",
+    "en": {
+      "question": "What is the plate with letters and numbers on a car called?",
+      "answer": "The number plate",
+      "wrong": [
+        "The parking sign",
+        "The badge",
+        "The price tag"
+      ],
+      "explanation": "Every vehicle has its own."
+    }
+  }
+]

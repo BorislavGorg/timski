@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Агли",
+    "question": "Колку степени има прав агол?",
+    "answer": "90°",
+    "wrong": [
+      "180°",
+      "45°",
+      "60°"
+    ],
+    "explanation": "Се означува со мало квадратче.",
+    "en": {
+      "question": "How many degrees is a right angle?",
+      "answer": "90°",
+      "wrong": [
+        "180°",
+        "45°",
+        "60°"
+      ],
+      "explanation": "It is marked with a small square."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Каков е агол од 35°?",
+    "answer": "Остар",
+    "wrong": [
+      "Прав",
+      "Тап",
+      "Рамен"
+    ],
+    "explanation": "Острите агли се помали од 90°.",
+    "en": {
+      "question": "What kind of angle is 35°?",
+      "answer": "Acute",
+      "wrong": [
+        "Right",
+        "Obtuse",
+        "Straight"
+      ],
+      "explanation": "Acute angles are less than 90°."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Каков е агол од 120°?",
+    "answer": "Тап",
+    "wrong": [
+      "Остар",
+      "Прав",
+      "Полн"
+    ],
+    "explanation": "Тапите агли се меѓу 90° и 180°.",
+    "en": {
+      "question": "What kind of angle is 120°?",
+      "answer": "Obtuse",
+      "wrong": [
+        "Acute",
+        "Right",
+        "Full"
+      ],
+      "explanation": "Obtuse angles are between 90° and 180°."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Два агли се суплементни, а едниот е 70°. Колкав е другиот?",
+    "answer": "110°",
+    "wrong": [
+      "20°",
+      "290°",
+      "70°"
+    ],
+    "explanation": "Суплементните имаат збир 180°.",
+    "en": {
+      "question": "Two angles are supplementary and one is 70°. What is the other?",
+      "answer": "110°",
+      "wrong": [
+        "20°",
+        "290°",
+        "70°"
+      ],
+      "explanation": "Supplementary angles sum to 180°."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Комплементниот агол на 25° е:",
+    "answer": "65°",
+    "wrong": [
+      "155°",
+      "75°",
+      "25°"
+    ],
+    "explanation": "Комплементните имаат збир 90°.",
+    "en": {
+      "question": "The complement of 25° is:",
+      "answer": "65°",
+      "wrong": [
+        "155°",
+        "75°",
+        "25°"
+      ],
+      "explanation": "Complementary angles sum to 90°."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Колку степени има полн круг?",
+    "answer": "360°",
+    "wrong": [
+      "180°",
+      "100°",
+      "270°"
+    ],
+    "explanation": "Четири прави агли.",
+    "en": {
+      "question": "How many degrees are in a full turn?",
+      "answer": "360°",
+      "wrong": [
+        "180°",
+        "100°",
+        "270°"
+      ],
+      "explanation": "Four right angles."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Две прави се сечат и еден агол е 40°. Колкав е накрсниот агол?",
+    "answer": "40°",
+    "wrong": [
+      "140°",
+      "50°",
+      "90°"
+    ],
+    "explanation": "Накрсните агли се еднакви.",
+    "en": {
+      "question": "Two lines cross and one angle is 40°. What is the vertically opposite angle?",
+      "answer": "40°",
+      "wrong": [
+        "140°",
+        "50°",
+        "90°"
+      ],
+      "explanation": "Vertically opposite angles are equal."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Колкав е збирот на аглите во триаголник?",
+    "answer": "180°",
+    "wrong": [
+      "360°",
+      "90°",
+      "270°"
+    ],
+    "explanation": "Важи за секој триаголник во рамнина.",
+    "en": {
+      "question": "What is the sum of angles in a triangle?",
+      "answer": "180°",
+      "wrong": [
+        "360°",
+        "90°",
+        "270°"
+      ],
+      "explanation": "It holds for every triangle in the plane."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Два агли на триаголник се 50° и 60°. Колкав е третиот?",
+    "answer": "70°",
+    "wrong": [
+      "80°",
+      "110°",
+      "60°"
+    ],
+    "explanation": "180 − 110 = 70.",
+    "en": {
+      "question": "Two angles of a triangle are 50° and 60°. What is the third?",
+      "answer": "70°",
+      "wrong": [
+        "80°",
+        "110°",
+        "60°"
+      ],
+      "explanation": "180 − 110 = 70."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Како се вика триаголник со три еднакви страни?",
+    "answer": "Рамностран",
+    "wrong": [
+      "Рамнокрак",
+      "Разностран",
+      "Правоаголен"
+    ],
+    "explanation": "Сите агли му се по 60°.",
+    "en": {
+      "question": "What is a triangle with three equal sides called?",
+      "answer": "Equilateral",
+      "wrong": [
+        "Isosceles",
+        "Scalene",
+        "Right-angled"
+      ],
+      "explanation": "All its angles are 60°."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Како се вика најдолгата страна во правоаголен триаголник?",
+    "answer": "Хипотенуза",
+    "wrong": [
+      "Катета",
+      "Висина",
+      "Тежишна линија"
+    ],
+    "explanation": "Таа е спроти правиот агол.",
+    "en": {
+      "question": "What is the longest side of a right triangle called?",
+      "answer": "Hypotenuse",
+      "wrong": [
+        "Leg",
+        "Altitude",
+        "Median"
+      ],
+      "explanation": "It lies opposite the right angle."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Катетите се 3 и 4. Колкава е хипотенузата?",
+    "answer": "5",
+    "wrong": [
+      "7",
+      "12",
+      "6"
+    ],
+    "explanation": "9 + 16 = 25, а √25 = 5.",
+    "en": {
+      "question": "The legs are 3 and 4. What is the hypotenuse?",
+      "answer": "5",
+      "wrong": [
+        "7",
+        "12",
+        "6"
+      ],
+      "explanation": "9 + 16 = 25 and √25 = 5."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Триаголник има основа 10 и висина 6. Колкава е плоштината?",
+    "answer": "30",
+    "wrong": [
+      "60",
+      "16",
+      "32"
+    ],
+    "explanation": "10 · 6 : 2.",
+    "en": {
+      "question": "A triangle has base 10 and height 6. What is its area?",
+      "answer": "30",
+      "wrong": [
+        "60",
+        "16",
+        "32"
+      ],
+      "explanation": "10 · 6 ÷ 2."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Кои должини НЕ може да бидат страни на триаголник?",
+    "answer": "2, 3, 6",
+    "wrong": [
+      "3, 4, 5",
+      "5, 5, 5",
+      "4, 6, 7"
+    ],
+    "explanation": "Две страни заедно мора да се подолги од третата: 2 + 3 < 6.",
+    "en": {
+      "question": "Which lengths can NOT form a triangle?",
+      "answer": "2, 3, 6",
+      "wrong": [
+        "3, 4, 5",
+        "5, 5, 5",
+        "4, 6, 7"
+      ],
+      "explanation": "Two sides together must exceed the third: 2 + 3 < 6."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Во рамнокрак триаголник аголот на врвот е 40°. Колкав е секој агол при основата?",
+    "answer": "70°",
+    "wrong": [
+      "40°",
+      "140°",
+      "60°"
+    ],
+    "explanation": "(180 − 40) : 2 = 70.",
+    "en": {
+      "question": "An isosceles triangle has a 40° apex angle. What is each base angle?",
+      "answer": "70°",
+      "wrong": [
+        "40°",
+        "140°",
+        "60°"
+      ],
+      "explanation": "(180 − 40) ÷ 2 = 70."
+    }
+  },
+  {
+    "category": "Четириаголници",
+    "question": "Колкава е плоштината на правоаголник 7 × 5?",
+    "answer": "35",
+    "wrong": [
+      "24",
+      "12",
+      "70"
+    ],
+    "explanation": "7 · 5 = 35.",
+    "en": {
+      "question": "What is the area of a 7 × 5 rectangle?",
+      "answer": "35",
+      "wrong": [
+        "24",
+        "12",
+        "70"
+      ],
+      "explanation": "7 · 5 = 35."
+    }
+  },
+  {
+    "category": "Четириаголници",
+    "question": "Колкав е обемот (периметарот) на правоаголник 7 × 5?",
+    "answer": "24",
+    "wrong": [
+      "35",
+      "12",
+      "48"
+    ],
+    "explanation": "2 · (7 + 5).",
+    "en": {
+      "question": "What is the perimeter of a 7 × 5 rectangle?",
+      "answer": "24",
+      "wrong": [
+        "35",
+        "12",
+        "48"
+      ],
+      "explanation": "2 · (7 + 5)."
+    }
+  },
+  {
+    "category": "Четириаголници",
+    "question": "Квадрат има плоштина 49. Колкава му е страната?",
+    "answer": "7",
+    "wrong": [
+      "12,25",
+      "24,5",
+      "9"
+    ],
+    "explanation": "7 · 7 = 49.",
+    "en": {
+      "question": "A square has area 49. What is its side?",
+      "answer": "7",
+      "wrong": [
+        "12.25",
+        "24.5",
+        "9"
+      ],
+      "explanation": "7 · 7 = 49."
+    }
+  },
+  {
+    "category": "Четириаголници",
+    "question": "Колкав е збирот на аглите во четириаголник?",
+    "answer": "360°",
+    "wrong": [
+      "180°",
+      "540°",
+      "270°"
+    ],
+    "explanation": "Со дијагонала се дели на два триаголника.",
+    "en": {
+      "question": "What is the sum of angles in a quadrilateral?",
+      "answer": "360°",
+      "wrong": [
+        "180°",
+        "540°",
+        "270°"
+      ],
+      "explanation": "A diagonal splits it into two triangles."
+    }
+  },
+  {
+    "category": "Четириаголници",
+    "question": "Четириаголник со само еден пар паралелни страни се вика:",
+    "answer": "трапез",
+    "wrong": [
+      "ромб",
+      "квадрат",
+      "паралелограм"
+    ],
+    "explanation": "Паралелните страни се викаат основи.",
+    "en": {
+      "question": "A quadrilateral with exactly one pair of parallel sides is a:",
+      "answer": "trapezium",
+      "wrong": [
+        "rhombus",
+        "square",
+        "parallelogram"
+      ],
+      "explanation": "The parallel sides are called bases."
+    }
+  },
+  {
+    "category": "Четириаголници",
+    "question": "Која фигура има четири еднакви страни, но аглите не мора да се прави?",
+    "answer": "Ромб",
+    "wrong": [
+      "Правоаголник",
+      "Трапез",
+      "Делтоид"
+    ],
+    "explanation": "Квадратот е посебен ромб.",
+    "en": {
+      "question": "Which figure has four equal sides but not necessarily right angles?",
+      "answer": "A rhombus",
+      "wrong": [
+        "A rectangle",
+        "A trapezium",
+        "A kite"
+      ],
+      "explanation": "A square is a special rhombus."
+    }
+  },
+  {
+    "category": "Круг",
+    "question": "Радиусот е 6 cm. Колкав е дијаметарот?",
+    "answer": "12 cm",
+    "wrong": [
+      "3 cm",
+      "36 cm",
+      "18 cm"
+    ],
+    "explanation": "Дијаметарот е два радиуса.",
+    "en": {
+      "question": "The radius is 6 cm. What is the diameter?",
+      "answer": "12 cm",
+      "wrong": [
+        "3 cm",
+        "36 cm",
+        "18 cm"
+      ],
+      "explanation": "The diameter is two radii."
+    }
+  },
+  {
+    "category": "Круг",
+    "question": "Која е формулата за должина на кружница?",
+    "answer": "2πr",
+    "wrong": [
+      "πr²",
+      "πr",
+      "4πr²"
+    ],
+    "explanation": "Со дијаметар: πd.",
+    "en": {
+      "question": "What is the formula for a circle's circumference?",
+      "answer": "2πr",
+      "wrong": [
+        "πr²",
+        "πr",
+        "4πr²"
+      ],
+      "explanation": "With the diameter: πd."
+    }
+  },
+  {
+    "category": "Круг",
+    "question": "Колкава е плоштината на круг со радиус 3?",
+    "answer": "9π",
+    "wrong": [
+      "6π",
+      "3π",
+      "12π"
+    ],
+    "explanation": "π · 3².",
+    "en": {
+      "question": "What is the area of a circle with radius 3?",
+      "answer": "9π",
+      "wrong": [
+        "6π",
+        "3π",
+        "12π"
+      ],
+      "explanation": "π · 3²."
+    }
+  },
+  {
+    "category": "Круг",
+    "question": "Колку приближно изнесува π?",
+    "answer": "3,14",
+    "wrong": [
+      "2,72",
+      "1,41",
+      "3,41"
+    ],
+    "explanation": "Односот на должината на кружницата и дијаметарот.",
+    "en": {
+      "question": "What is the approximate value of π?",
+      "answer": "3.14",
+      "wrong": [
+        "2.72",
+        "1.41",
+        "3.41"
+      ],
+      "explanation": "It is the ratio of circumference to diameter."
+    }
+  },
+  {
+    "category": "Круг",
+    "question": "Отсечка што спојува две точки од кружница се вика:",
+    "answer": "тетива",
+    "wrong": [
+      "радиус",
+      "тангента",
+      "лак"
+    ],
+    "explanation": "Најдолгата тетива е дијаметарот.",
+    "en": {
+      "question": "A segment joining two points of a circle is called a:",
+      "answer": "chord",
+      "wrong": [
+        "radius",
+        "tangent",
+        "arc"
+      ],
+      "explanation": "The longest chord is the diameter."
+    }
+  },
+  {
+    "category": "Круг",
+    "question": "Права што ја допира кружницата во една точка е:",
+    "answer": "тангента",
+    "wrong": [
+      "секанта",
+      "тетива",
+      "симетрала"
+    ],
+    "explanation": "Таа е нормална на радиусот во допирната точка.",
+    "en": {
+      "question": "A line touching a circle at exactly one point is a:",
+      "answer": "tangent",
+      "wrong": [
+        "secant",
+        "chord",
+        "bisector"
+      ],
+      "explanation": "It is perpendicular to the radius at that point."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Колку страни (ѕидови) има коцка?",
+    "answer": "6",
+    "wrong": [
+      "8",
+      "12",
+      "4"
+    ],
+    "explanation": "Има и 12 рабови и 8 темиња.",
+    "en": {
+      "question": "How many faces does a cube have?",
+      "answer": "6",
+      "wrong": [
+        "8",
+        "12",
+        "4"
+      ],
+      "explanation": "It also has 12 edges and 8 vertices."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Колкав е волуменот на коцка со раб 4?",
+    "answer": "64",
+    "wrong": [
+      "16",
+      "96",
+      "12"
+    ],
+    "explanation": "4 · 4 · 4.",
+    "en": {
+      "question": "What is the volume of a cube with edge 4?",
+      "answer": "64",
+      "wrong": [
+        "16",
+        "96",
+        "12"
+      ],
+      "explanation": "4 · 4 · 4."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Кутија е 5 × 3 × 2 cm. Колкав е волуменот?",
+    "answer": "30 cm³",
+    "wrong": [
+      "10 cm³",
+      "62 cm³",
+      "25 cm³"
+    ],
+    "explanation": "5 · 3 · 2.",
+    "en": {
+      "question": "A box is 5 × 3 × 2 cm. What is its volume?",
+      "answer": "30 cm³",
+      "wrong": [
+        "10 cm³",
+        "62 cm³",
+        "25 cm³"
+      ],
+      "explanation": "5 · 3 · 2."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Конзерва за пијалак има облик на:",
+    "answer": "цилиндар",
+    "wrong": [
+      "конус",
+      "топка",
+      "призма со триаголна основа"
+    ],
+    "explanation": "Две кружни основи и крива површина.",
+    "en": {
+      "question": "A drinks can has the shape of a:",
+      "answer": "cylinder",
+      "wrong": [
+        "cone",
+        "sphere",
+        "triangular prism"
+      ],
+      "explanation": "It has two circular bases and a curved surface."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Кое тело нема ниту еден раб ни теме?",
+    "answer": "Топка",
+    "wrong": [
+      "Коцка",
+      "Пирамида",
+      "Конус"
+    ],
+    "explanation": "Секоја точка на површината е еднакво далеку од центарот.",
+    "en": {
+      "question": "Which solid has no edges or vertices?",
+      "answer": "A sphere",
+      "wrong": [
+        "A cube",
+        "A pyramid",
+        "A cone"
+      ],
+      "explanation": "Every surface point is equally far from the centre."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Египетските пирамиди имаат основа со облик на:",
+    "answer": "квадрат",
+    "wrong": [
+      "триаголник",
+      "круг",
+      "шестаголник"
+    ],
+    "explanation": "Страничните ѕидови се триаголници.",
+    "en": {
+      "question": "The Egyptian pyramids have a base shaped like a:",
+      "answer": "square",
+      "wrong": [
+        "triangle",
+        "circle",
+        "hexagon"
+      ],
+      "explanation": "The side faces are triangles."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Колку литри собира коцка со раб 10 cm?",
+    "answer": "1",
+    "wrong": [
+      "10",
+      "100",
+      "1000"
+    ],
+    "explanation": "1000 cm³ = 1 dm³ = 1 литар.",
+    "en": {
+      "question": "How many litres does a cube with a 10 cm edge hold?",
+      "answer": "1",
+      "wrong": [
+        "10",
+        "100",
+        "1000"
+      ],
+      "explanation": "1000 cm³ = 1 dm³ = 1 litre."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Колку квадратни сантиметри има во 1 m²?",
+    "answer": "10 000",
+    "wrong": [
+      "100",
+      "1 000",
+      "1 000 000"
+    ],
+    "explanation": "100 · 100.",
+    "en": {
+      "question": "How many square centimetres are in 1 m²?",
+      "answer": "10,000",
+      "wrong": [
+        "100",
+        "1,000",
+        "1,000,000"
+      ],
+      "explanation": "100 · 100."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Колку оски на симетрија има квадрат?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "1",
+      "8"
+    ],
+    "explanation": "Две дијагонали и две средни линии.",
+    "en": {
+      "question": "How many lines of symmetry does a square have?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "1",
+        "8"
+      ],
+      "explanation": "Two diagonals and two midlines."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Која буква има вертикална оска на симетрија?",
+    "answer": "А",
+    "wrong": [
+      "Р",
+      "Е",
+      "К"
+    ],
+    "explanation": "Левата и десната половина се еднакви.",
+    "en": {
+      "question": "Which letter has a vertical line of symmetry?",
+      "answer": "A",
+      "wrong": [
+        "R",
+        "E",
+        "K"
+      ],
+      "explanation": "The left and right halves match."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Колку страни има шестаголник?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "8"
+    ],
+    "explanation": "Таков облик имаат ќелиите во саќето.",
+    "en": {
+      "question": "How many sides does a hexagon have?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "8"
+      ],
+      "explanation": "Honeycomb cells have this shape."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Колку дијагонали има петаголник?",
+    "answer": "5",
+    "wrong": [
+      "2",
+      "10",
+      "3"
+    ],
+    "explanation": "5 · (5 − 3) : 2 = 5.",
+    "en": {
+      "question": "How many diagonals does a pentagon have?",
+      "answer": "5",
+      "wrong": [
+        "2",
+        "10",
+        "3"
+      ],
+      "explanation": "5 · (5 − 3) ÷ 2 = 5."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Две прави во рамнина што никогаш не се сечат се:",
+    "answer": "паралелни",
+    "wrong": [
+      "нормални",
+      "коси",
+      "накрсни"
+    ],
+    "explanation": "Пример се шините на права пруга.",
+    "en": {
+      "question": "Two lines in a plane that never meet are:",
+      "answer": "parallel",
+      "wrong": [
+        "perpendicular",
+        "slanted",
+        "crossed"
+      ],
+      "explanation": "Straight railway tracks are an example."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Со кој прибор се мери агол?",
+    "answer": "Агломер",
+    "wrong": [
+      "Шестар",
+      "Линијар",
+      "Вага"
+    ],
+    "explanation": "Има скала од 0° до 180°.",
+    "en": {
+      "question": "Which tool measures an angle?",
+      "answer": "A protractor",
+      "wrong": [
+        "A compass",
+        "A ruler",
+        "A scale"
+      ],
+      "explanation": "It is marked from 0° to 180°."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Со кој прибор се црта кружница?",
+    "answer": "Шестар",
+    "wrong": [
+      "Агломер",
+      "Триаголник",
+      "Термометар"
+    ],
+    "explanation": "Иглата стои во центарот.",
+    "en": {
+      "question": "Which tool draws a circle?",
+      "answer": "A pair of compasses",
+      "wrong": [
+        "A protractor",
+        "A set square",
+        "A thermometer"
+      ],
+      "explanation": "The needle stays at the centre."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Градина 8 × 6 m се оградува со ограда. Колку метри ограда треба?",
+    "answer": "28",
+    "wrong": [
+      "48",
+      "14",
+      "24"
+    ],
+    "explanation": "2 · (8 + 6) = 28.",
+    "en": {
+      "question": "An 8 × 6 m garden is to be fenced. How many metres of fence are needed?",
+      "answer": "28",
+      "wrong": [
+        "48",
+        "14",
+        "24"
+      ],
+      "explanation": "2 · (8 + 6) = 28."
+    }
+  },
+  {
+    "category": "Мерки и симетрија",
+    "question": "Ѕид 4 × 3 m, а литар боја покрива 6 m². Колку литри треба?",
+    "answer": "2",
+    "wrong": [
+      "12",
+      "3",
+      "1"
+    ],
+    "explanation": "12 m² : 6 = 2.",
+    "en": {
+      "question": "A wall is 4 × 3 m and a litre of paint covers 6 m². How many litres are needed?",
+      "answer": "2",
+      "wrong": [
+        "12",
+        "3",
+        "1"
+      ],
+      "explanation": "12 m² ÷ 6 = 2."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој е точниот опис на отсечка?",
+    "answer": "Дел од права меѓу две точки",
+    "wrong": [
+      "Права без крај на двете страни",
+      "Агол помал од 90°",
+      "Крива линија"
+    ],
+    "explanation": "Има почеток и крај, па може да се измери.",
+    "en": {
+      "question": "What is a line segment?",
+      "answer": "A part of a line between two points",
+      "wrong": [
+        "A line endless on both sides",
+        "An angle smaller than 90°",
+        "A curved line"
+      ],
+      "explanation": "It has two ends, so it can be measured."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Колку точки определуваат точно една права?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Низ две различни точки минува само една права.",
+    "en": {
+      "question": "How many points determine exactly one line?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "Only one line passes through two distinct points."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Како се вика книгата на Евклид што ја постави основата на геометријата?",
+    "answer": "„Елементи“",
+    "wrong": [
+      "„Алмагест“",
+      "„Принципија“",
+      "„Република“"
+    ],
+    "explanation": "Напишана е околу 300 година пред нашата ера.",
+    "en": {
+      "question": "What is Euclid's book that laid the foundations of geometry?",
+      "answer": "\"Elements\"",
+      "wrong": [
+        "\"Almagest\"",
+        "\"Principia\"",
+        "\"Republic\""
+      ],
+      "explanation": "It was written around 300 BC."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што значи грчкиот збор „геометрија“?",
+    "answer": "Мерење на земјата",
+    "wrong": [
+      "Цртање на круг",
+      "Наука за ѕвезди",
+      "Броење предмети"
+    ],
+    "explanation": "„Гео“ е земја, а „метрон“ мерка.",
+    "en": {
+      "question": "What does the Greek word \"geometry\" mean?",
+      "answer": "Measuring the earth",
+      "wrong": [
+        "Drawing a circle",
+        "Science of stars",
+        "Counting objects"
+      ],
+      "explanation": "\"Geo\" is earth and \"metron\" is measure."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Точка на средина на отсечка од 14 cm. Колку е далеку од краевите?",
+    "answer": "7 cm",
+    "wrong": [
+      "14 cm",
+      "28 cm",
+      "3,5 cm"
+    ],
+    "explanation": "Средната точка ја дели на два еднакви дела.",
+    "en": {
+      "question": "A point is at the midpoint of a 14 cm segment. How far is it from the ends?",
+      "answer": "7 cm",
+      "wrong": [
+        "14 cm",
+        "28 cm",
+        "3.5 cm"
+      ],
+      "explanation": "The midpoint splits it into two equal parts."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Два триаголника што сосема се поклопуваат се:",
+    "answer": "складни",
+    "wrong": [
+      "слични, но различни",
+      "паралелни",
+      "симетрични само по боја"
+    ],
+    "explanation": "Имаат еднакви страни и еднакви агли.",
+    "en": {
+      "question": "Two triangles that match exactly are:",
+      "answer": "congruent",
+      "wrong": [
+        "similar but different",
+        "parallel",
+        "symmetric only in colour"
+      ],
+      "explanation": "They have equal sides and equal angles."
+    }
+  }
+]

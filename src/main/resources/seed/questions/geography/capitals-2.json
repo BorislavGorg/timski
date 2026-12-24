@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Австралија?",
+    "answer": "Канбера",
+    "wrong": [
+      "Сиднеј",
+      "Мелбурн",
+      "Перт"
+    ],
+    "explanation": "Канбера е изградена наменски како престолнина, како компромис меѓу ривалите Сиднеј и Мелбурн.",
+    "en": {
+      "question": "What is the capital of Australia?",
+      "answer": "Canberra",
+      "wrong": [
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "explanation": "Canberra was purpose-built as the capital, as a compromise between the rivals Sydney and Melbourne."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Канада?",
+    "answer": "Отава",
+    "wrong": [
+      "Торонто",
+      "Ванкувер",
+      "Монтреал"
+    ],
+    "explanation": "Отава е главен град, иако Торонто и Монтреал се поголеми градови.",
+    "en": {
+      "question": "What is the capital of Canada?",
+      "answer": "Ottawa",
+      "wrong": [
+        "Toronto",
+        "Vancouver",
+        "Montreal"
+      ],
+      "explanation": "Ottawa is the capital, although Toronto and Montreal are larger cities."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Бразил?",
+    "answer": "Бразилија",
+    "wrong": [
+      "Рио де Жанеиро",
+      "Сао Паоло",
+      "Салвадор"
+    ],
+    "explanation": "Бразилија е изградена во 1960 година и го замени Рио де Жанеиро како престолнина.",
+    "en": {
+      "question": "What is the capital of Brazil?",
+      "answer": "Brasília",
+      "wrong": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ],
+      "explanation": "Brasília was built in 1960 and replaced Rio de Janeiro as the capital."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Швајцарија?",
+    "answer": "Берн",
+    "wrong": [
+      "Цирих",
+      "Женева",
+      "Базел"
+    ],
+    "explanation": "Берн е седиште на владата и парламентот (сојузен град); Цирих е најголемиот град.",
+    "en": {
+      "question": "What is the capital of Switzerland?",
+      "answer": "Bern",
+      "wrong": [
+        "Zurich",
+        "Geneva",
+        "Basel"
+      ],
+      "explanation": "Bern is the seat of the government and parliament (the federal city); Zurich is the largest city."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Нов Зеланд?",
+    "answer": "Велингтон",
+    "wrong": [
+      "Окланд",
+      "Крајстчерч",
+      "Квинстаун"
+    ],
+    "explanation": "Велингтон е на југот на Северниот Остров; Окланд е најголемиот град.",
+    "en": {
+      "question": "What is the capital of New Zealand?",
+      "answer": "Wellington",
+      "wrong": [
+        "Auckland",
+        "Christchurch",
+        "Queenstown"
+      ],
+      "explanation": "Wellington is in the south of the North Island; Auckland is the largest city."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Мароко?",
+    "answer": "Рабат",
+    "wrong": [
+      "Казабланка",
+      "Маракеш",
+      "Фес"
+    ],
+    "explanation": "Рабат е главен град, а Казабланка е најголемиот град и економски центар.",
+    "en": {
+      "question": "What is the capital of Morocco?",
+      "answer": "Rabat",
+      "wrong": [
+        "Casablanca",
+        "Marrakesh",
+        "Fez"
+      ],
+      "explanation": "Rabat is the capital, while Casablanca is the largest city and economic centre."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Јужна Кореја?",
+    "answer": "Сеул",
+    "wrong": [
+      "Пусан",
+      "Инчеон",
+      "Пјонгјанг"
+    ],
+    "explanation": "Сеул е главен град на Јужна Кореја, а Пјонгјанг на Северна Кореја.",
+    "en": {
+      "question": "What is the capital of South Korea?",
+      "answer": "Seoul",
+      "wrong": [
+        "Busan",
+        "Incheon",
+        "Pyongyang"
+      ],
+      "explanation": "Seoul is the capital of South Korea, and Pyongyang of North Korea."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Аргентина?",
+    "answer": "Буенос Аирес",
+    "wrong": [
+      "Кордоба",
+      "Росарио",
+      "Мендоса"
+    ],
+    "explanation": "Буенос Аирес лежи на реката Рио де ла Плата и е родно место на тангото.",
+    "en": {
+      "question": "What is the capital of Argentina?",
+      "answer": "Buenos Aires",
+      "wrong": [
+        "Córdoba",
+        "Rosario",
+        "Mendoza"
+      ],
+      "explanation": "Buenos Aires lies on the Río de la Plata and is the birthplace of tango."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Мексико?",
+    "answer": "Мексико Сити",
+    "wrong": [
+      "Гвадалахара",
+      "Канкун",
+      "Монтереј"
+    ],
+    "explanation": "Мексико Сити е изграден на местото на ацтечкиот град Теночтитлан.",
+    "en": {
+      "question": "What is the capital of Mexico?",
+      "answer": "Mexico City",
+      "wrong": [
+        "Guadalajara",
+        "Cancún",
+        "Monterrey"
+      ],
+      "explanation": "Mexico City was built on the site of the Aztec city of Tenochtitlan."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Индија?",
+    "answer": "Њу Делхи",
+    "wrong": [
+      "Мумбај",
+      "Калкута",
+      "Бангалор"
+    ],
+    "explanation": "Њу Делхи е главен град, а Мумбај е финансиски центар на Индија.",
+    "en": {
+      "question": "What is the capital of India?",
+      "answer": "New Delhi",
+      "wrong": [
+        "Mumbai",
+        "Kolkata",
+        "Bangalore"
+      ],
+      "explanation": "New Delhi is the capital, while Mumbai is the financial centre of India."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Норвешка?",
+    "answer": "Осло",
+    "wrong": [
+      "Берген",
+      "Трондхајм",
+      "Ставангер"
+    ],
+    "explanation": "Осло лежи на крајот на Ослофјордот. Берген е познат како „портата кон фјордовите“.",
+    "en": {
+      "question": "What is the capital of Norway?",
+      "answer": "Oslo",
+      "wrong": [
+        "Bergen",
+        "Trondheim",
+        "Stavanger"
+      ],
+      "explanation": "Oslo lies at the end of the Oslofjord. Bergen is known as the \"gateway to the fjords\"."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Унгарија?",
+    "answer": "Будимпешта",
+    "wrong": [
+      "Дебрецин",
+      "Сегедин",
+      "Печуј"
+    ],
+    "explanation": "Будимпешта настанала со спојување на градовите Буда и Пешта на двата брега на Дунав.",
+    "en": {
+      "question": "What is the capital of Hungary?",
+      "answer": "Budapest",
+      "wrong": [
+        "Debrecen",
+        "Szeged",
+        "Pécs"
+      ],
+      "explanation": "Budapest was formed by joining the cities of Buda and Pest on the two banks of the Danube."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Романија?",
+    "answer": "Букурешт",
+    "wrong": [
+      "Клуж-Напока",
+      "Темишвар",
+      "Јаши"
+    ],
+    "explanation": "Букурешт е најголемиот град во Романија, а Палатата на парламентот е една од најголемите згради на светот.",
+    "en": {
+      "question": "What is the capital of Romania?",
+      "answer": "Bucharest",
+      "wrong": [
+        "Cluj-Napoca",
+        "Timișoara",
+        "Iași"
+      ],
+      "explanation": "Bucharest is the largest city in Romania, and its Palace of the Parliament is one of the largest buildings in the world."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Украина?",
+    "answer": "Киев",
+    "wrong": [
+      "Харков",
+      "Одеса",
+      "Лавов"
+    ],
+    "explanation": "Киев лежи на реката Днепар и е еден од најстарите градови во источна Европа.",
+    "en": {
+      "question": "What is the capital of Ukraine?",
+      "answer": "Kyiv",
+      "wrong": [
+        "Kharkiv",
+        "Odesa",
+        "Lviv"
+      ],
+      "explanation": "Kyiv lies on the River Dnieper and is one of the oldest cities in Eastern Europe."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Ирска?",
+    "answer": "Даблин",
+    "wrong": [
+      "Корк",
+      "Белфаст",
+      "Голвеј"
+    ],
+    "explanation": "Даблин е главен град на Ирска; Белфаст е главен град на Северна Ирска, дел од Обединетото Кралство.",
+    "en": {
+      "question": "What is the capital of Ireland?",
+      "answer": "Dublin",
+      "wrong": [
+        "Cork",
+        "Belfast",
+        "Galway"
+      ],
+      "explanation": "Dublin is the capital of Ireland; Belfast is the capital of Northern Ireland, which is part of the United Kingdom."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Финска?",
+    "answer": "Хелсинки",
+    "wrong": [
+      "Турку",
+      "Тампере",
+      "Талин"
+    ],
+    "explanation": "Хелсинки е главен град на Финска; Талин е главен град на Естонија, преку заливот.",
+    "en": {
+      "question": "What is the capital of Finland?",
+      "answer": "Helsinki",
+      "wrong": [
+        "Turku",
+        "Tampere",
+        "Tallinn"
+      ],
+      "explanation": "Helsinki is the capital of Finland; Tallinn is the capital of Estonia, across the gulf."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Луксембург?",
+    "answer": "Луксембург",
+    "wrong": [
+      "Еш-сир-Алзет",
+      "Дикирх",
+      "Брисел"
+    ],
+    "explanation": "Главниот град го носи истото име како и државата и е едно од седиштата на ЕУ.",
+    "en": {
+      "question": "What is the capital of Luxembourg?",
+      "answer": "Luxembourg City",
+      "wrong": [
+        "Esch-sur-Alzette",
+        "Diekirch",
+        "Brussels"
+      ],
+      "explanation": "The capital has the same name as the country and is one of the seats of the EU."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Молдавија?",
+    "answer": "Кишинау",
+    "wrong": [
+      "Тираспол",
+      "Балци",
+      "Јаши"
+    ],
+    "explanation": "Кишинау во минатото кај нас бил познат како Кишињев.",
+    "en": {
+      "question": "What is the capital of Moldova?",
+      "answer": "Chișinău",
+      "wrong": [
+        "Tiraspol",
+        "Bălți",
+        "Iași"
+      ],
+      "explanation": "Chișinău used to be widely known by its Russian name, Kishinev."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Обединетите Арапски Емирати?",
+    "answer": "Абу Даби",
+    "wrong": [
+      "Дубаи",
+      "Шарџа",
+      "Доха"
+    ],
+    "explanation": "Дубаи е најголемиот и најпознатиот град, но главен град е Абу Даби.",
+    "en": {
+      "question": "What is the capital of the United Arab Emirates?",
+      "answer": "Abu Dhabi",
+      "wrong": [
+        "Dubai",
+        "Sharjah",
+        "Doha"
+      ],
+      "explanation": "Dubai is the largest and best-known city, but the capital is Abu Dhabi."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Алжир?",
+    "answer": "Алжир",
+    "wrong": [
+      "Оран",
+      "Константин",
+      "Тунис"
+    ],
+    "explanation": "Државата и главниот град го носат истото име.",
+    "en": {
+      "question": "What is the capital of Algeria?",
+      "answer": "Algiers",
+      "wrong": [
+        "Oran",
+        "Constantine",
+        "Tunis"
+      ],
+      "explanation": "In Arabic, the country and its capital have the same name."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Тунис?",
+    "answer": "Тунис",
+    "wrong": [
+      "Сфакс",
+      "Сус",
+      "Картагина"
+    ],
+    "explanation": "Во близина на Тунис се урнатините на древна Картагина.",
+    "en": {
+      "question": "What is the capital of Tunisia?",
+      "answer": "Tunis",
+      "wrong": [
+        "Sfax",
+        "Sousse",
+        "Carthage"
+      ],
+      "explanation": "The ruins of ancient Carthage are close to Tunis."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Гана?",
+    "answer": "Акра",
+    "wrong": [
+      "Кумаси",
+      "Ломе",
+      "Тамале"
+    ],
+    "explanation": "Акра лежи на брегот на Гвинејскиот Залив.",
+    "en": {
+      "question": "What is the capital of Ghana?",
+      "answer": "Accra",
+      "wrong": [
+        "Kumasi",
+        "Lomé",
+        "Tamale"
+      ],
+      "explanation": "Accra lies on the coast of the Gulf of Guinea."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Непал?",
+    "answer": "Катманду",
+    "wrong": [
+      "Покара",
+      "Лалитпур",
+      "Тимпу"
+    ],
+    "explanation": "Катманду е појдовна точка за многу експедиции на Хималаите.",
+    "en": {
+      "question": "What is the capital of Nepal?",
+      "answer": "Kathmandu",
+      "wrong": [
+        "Pokhara",
+        "Lalitpur",
+        "Thimphu"
+      ],
+      "explanation": "Kathmandu is the starting point for many expeditions to the Himalayas."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Малезија?",
+    "answer": "Куала Лумпур",
+    "wrong": [
+      "Путраџаја",
+      "Џорџтаун",
+      "Џохор Бару"
+    ],
+    "explanation": "Владата е преселена во Путраџаја, но главен град според уставот е Куала Лумпур.",
+    "en": {
+      "question": "What is the capital of Malaysia?",
+      "answer": "Kuala Lumpur",
+      "wrong": [
+        "Putrajaya",
+        "George Town",
+        "Johor Bahru"
+      ],
+      "explanation": "The government has moved to Putrajaya, but the capital under the constitution is Kuala Lumpur."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Кувајт?",
+    "answer": "Кувајт",
+    "wrong": [
+      "Ал Ахмади",
+      "Џахра",
+      "Манама"
+    ],
+    "explanation": "Градот Кувајт го носи истото име како и државата.",
+    "en": {
+      "question": "What is the capital of Kuwait?",
+      "answer": "Kuwait City",
+      "wrong": [
+        "Al Ahmadi",
+        "Al Jahra",
+        "Manama"
+      ],
+      "explanation": "Kuwait City has the same name as the country."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Сенегал?",
+    "answer": "Дакар",
+    "wrong": [
+      "Сен Луј",
+      "Тиес",
+      "Бамако"
+    ],
+    "explanation": "Дакар е најзападниот главен град на африканското копно.",
+    "en": {
+      "question": "What is the capital of Senegal?",
+      "answer": "Dakar",
+      "wrong": [
+        "Saint-Louis",
+        "Thiès",
+        "Bamako"
+      ],
+      "explanation": "Dakar is the westernmost capital on the African mainland."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Ангола?",
+    "answer": "Луанда",
+    "wrong": [
+      "Уамбо",
+      "Бенгела",
+      "Мапуто"
+    ],
+    "explanation": "Луанда е еден од најголемите португалскојазични градови во светот.",
+    "en": {
+      "question": "What is the capital of Angola?",
+      "answer": "Luanda",
+      "wrong": [
+        "Huambo",
+        "Benguela",
+        "Maputo"
+      ],
+      "explanation": "Luanda is one of the largest Portuguese-speaking cities in the world."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Бангладеш?",
+    "answer": "Дака",
+    "wrong": [
+      "Читагонг",
+      "Кулна",
+      "Калкута"
+    ],
+    "explanation": "Дака е еден од најгусто населените градови на светот.",
+    "en": {
+      "question": "What is the capital of Bangladesh?",
+      "answer": "Dhaka",
+      "wrong": [
+        "Chittagong",
+        "Khulna",
+        "Kolkata"
+      ],
+      "explanation": "Dhaka is one of the most densely populated cities in the world."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Камбоџа?",
+    "answer": "Пном Пен",
+    "wrong": [
+      "Сием Реап",
+      "Батамбанг",
+      "Виентијан"
+    ],
+    "explanation": "Пном Пен лежи на реката Меконг.",
+    "en": {
+      "question": "What is the capital of Cambodia?",
+      "answer": "Phnom Penh",
+      "wrong": [
+        "Siem Reap",
+        "Battambang",
+        "Vientiane"
+      ],
+      "explanation": "Phnom Penh lies on the River Mekong."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Парагвај?",
+    "answer": "Асунсион",
+    "wrong": [
+      "Сиудад дел Есте",
+      "Енкарнасион",
+      "Монтевидео"
+    ],
+    "explanation": "Асунсион е еден од најстарите градови во Јужна Америка.",
+    "en": {
+      "question": "What is the capital of Paraguay?",
+      "answer": "Asunción",
+      "wrong": [
+        "Ciudad del Este",
+        "Encarnación",
+        "Montevideo"
+      ],
+      "explanation": "Asunción is one of the oldest cities in South America."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Либија?",
+    "answer": "Триполи",
+    "wrong": [
+      "Бенгази",
+      "Мисрата",
+      "Тунис"
+    ],
+    "explanation": "Триполи лежи на брегот на Средоземното Море.",
+    "en": {
+      "question": "What is the capital of Libya?",
+      "answer": "Tripoli",
+      "wrong": [
+        "Benghazi",
+        "Misrata",
+        "Tunis"
+      ],
+      "explanation": "Tripoli lies on the coast of the Mediterranean Sea."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Судан?",
+    "answer": "Картум",
+    "wrong": [
+      "Омдурман",
+      "Порт Судан",
+      "Џуба"
+    ],
+    "explanation": "Во Картум се спојуваат Белиот и Синиот Нил.",
+    "en": {
+      "question": "What is the capital of Sudan?",
+      "answer": "Khartoum",
+      "wrong": [
+        "Omdurman",
+        "Port Sudan",
+        "Juba"
+      ],
+      "explanation": "The White Nile and the Blue Nile meet in Khartoum."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Зимбабве?",
+    "answer": "Хараре",
+    "wrong": [
+      "Булавајо",
+      "Лусака",
+      "Мутаре"
+    ],
+    "explanation": "Хараре порано се викаше Солсбери.",
+    "en": {
+      "question": "What is the capital of Zimbabwe?",
+      "answer": "Harare",
+      "wrong": [
+        "Bulawayo",
+        "Lusaka",
+        "Mutare"
+      ],
+      "explanation": "Harare used to be called Salisbury."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Уганда?",
+    "answer": "Кампала",
+    "wrong": [
+      "Ентебе",
+      "Џинџа",
+      "Најроби"
+    ],
+    "explanation": "Кампала лежи близу брегот на Викториното Езеро.",
+    "en": {
+      "question": "What is the capital of Uganda?",
+      "answer": "Kampala",
+      "wrong": [
+        "Entebbe",
+        "Jinja",
+        "Nairobi"
+      ],
+      "explanation": "Kampala lies near the shore of Lake Victoria."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Демократска Република Конго?",
+    "answer": "Киншаса",
+    "wrong": [
+      "Лубумбаши",
+      "Бразавил",
+      "Гома"
+    ],
+    "explanation": "Киншаса и Бразавил лежат еден спроти друг, од двете страни на реката Конго.",
+    "en": {
+      "question": "What is the capital of the Democratic Republic of the Congo?",
+      "answer": "Kinshasa",
+      "wrong": [
+        "Lubumbashi",
+        "Brazzaville",
+        "Goma"
+      ],
+      "explanation": "Kinshasa and Brazzaville face each other from opposite banks of the River Congo."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Камерун?",
+    "answer": "Јаунде",
+    "wrong": [
+      "Дуала",
+      "Гаруа",
+      "Абуџа"
+    ],
+    "explanation": "Дуала е најголемото пристаниште, но главен град е Јаунде.",
+    "en": {
+      "question": "What is the capital of Cameroon?",
+      "answer": "Yaoundé",
+      "wrong": [
+        "Douala",
+        "Garoua",
+        "Abuja"
+      ],
+      "explanation": "Douala is the largest port, but the capital is Yaoundé."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Ерменија?",
+    "answer": "Ереван",
+    "wrong": [
+      "Гјумри",
+      "Тбилиси",
+      "Ванадзор"
+    ],
+    "explanation": "Од Ереван се гледа планината Арарат.",
+    "en": {
+      "question": "What is the capital of Armenia?",
+      "answer": "Yerevan",
+      "wrong": [
+        "Gyumri",
+        "Tbilisi",
+        "Vanadzor"
+      ],
+      "explanation": "Mount Ararat can be seen from Yerevan."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Андора?",
+    "answer": "Андора ла Веља",
+    "wrong": [
+      "Ескалдес",
+      "Канило",
+      "Сант Жулија"
+    ],
+    "explanation": "Андора ла Веља е највисоко поставениот главен град во Европа.",
+    "en": {
+      "question": "What is the capital of Andorra?",
+      "answer": "Andorra la Vella",
+      "wrong": [
+        "Escaldes",
+        "Canillo",
+        "Sant Julià"
+      ],
+      "explanation": "Andorra la Vella is the highest capital in Europe."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Лихтенштајн?",
+    "answer": "Вадуц",
+    "wrong": [
+      "Шан",
+      "Фелдкирх",
+      "Берн"
+    ],
+    "explanation": "Вадуц лежи на реката Рајна, на границата со Швајцарија.",
+    "en": {
+      "question": "What is the capital of Liechtenstein?",
+      "answer": "Vaduz",
+      "wrong": [
+        "Schaan",
+        "Feldkirch",
+        "Bern"
+      ],
+      "explanation": "Vaduz lies on the River Rhine, on the border with Switzerland."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Костарика?",
+    "answer": "Сан Хосе",
+    "wrong": [
+      "Лимон",
+      "Алахуела",
+      "Манагва"
+    ],
+    "explanation": "Костарика нема војска уште од 1948 година.",
+    "en": {
+      "question": "What is the capital of Costa Rica?",
+      "answer": "San José",
+      "wrong": [
+        "Limón",
+        "Alajuela",
+        "Managua"
+      ],
+      "explanation": "Costa Rica has had no army since 1948."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Доминиканската Република?",
+    "answer": "Санто Доминго",
+    "wrong": [
+      "Сантијаго де лос Кабаљерос",
+      "Пунта Кана",
+      "Порт-о-Пренс"
+    ],
+    "explanation": "Санто Доминго е најстариот европски град во Америка.",
+    "en": {
+      "question": "What is the capital of the Dominican Republic?",
+      "answer": "Santo Domingo",
+      "wrong": [
+        "Santiago de los Caballeros",
+        "Punta Cana",
+        "Port-au-Prince"
+      ],
+      "explanation": "Santo Domingo is the oldest European city in the Americas."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Хаити?",
+    "answer": "Порт-о-Пренс",
+    "wrong": [
+      "Кап-Аитјен",
+      "Санто Доминго",
+      "Гонаив"
+    ],
+    "explanation": "Хаити и Доминиканската Република го делат островот Испањола.",
+    "en": {
+      "question": "What is the capital of Haiti?",
+      "answer": "Port-au-Prince",
+      "wrong": [
+        "Cap-Haïtien",
+        "Santo Domingo",
+        "Gonaïves"
+      ],
+      "explanation": "Haiti and the Dominican Republic share the island of Hispaniola."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Оман?",
+    "answer": "Мускат",
+    "wrong": [
+      "Салала",
+      "Сохар",
+      "Доха"
+    ],
+    "explanation": "Мускат лежи на брегот на Оманскиот Залив.",
+    "en": {
+      "question": "What is the capital of Oman?",
+      "answer": "Muscat",
+      "wrong": [
+        "Salalah",
+        "Sohar",
+        "Doha"
+      ],
+      "explanation": "Muscat lies on the coast of the Gulf of Oman."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Бахреин?",
+    "answer": "Манама",
+    "wrong": [
+      "Мухарак",
+      "Доха",
+      "Рифа"
+    ],
+    "explanation": "Бахреин е островска држава во Персискиот Залив.",
+    "en": {
+      "question": "What is the capital of Bahrain?",
+      "answer": "Manama",
+      "wrong": [
+        "Muharraq",
+        "Doha",
+        "Riffa"
+      ],
+      "explanation": "Bahrain is an island country in the Persian Gulf."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Сомалија?",
+    "answer": "Могадишу",
+    "wrong": [
+      "Харгеиса",
+      "Кисмајо",
+      "Џибути"
+    ],
+    "explanation": "Могадишу лежи на брегот на Индискиот Океан.",
+    "en": {
+      "question": "What is the capital of Somalia?",
+      "answer": "Mogadishu",
+      "wrong": [
+        "Hargeisa",
+        "Kismayo",
+        "Djibouti"
+      ],
+      "explanation": "Mogadishu lies on the coast of the Indian Ocean."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Мадагаскар?",
+    "answer": "Антананариво",
+    "wrong": [
+      "Тоамасина",
+      "Махаџанга",
+      "Мапуто"
+    ],
+    "explanation": "Антананариво е на централната висорамнина на островот.",
+    "en": {
+      "question": "What is the capital of Madagascar?",
+      "answer": "Antananarivo",
+      "wrong": [
+        "Toamasina",
+        "Mahajanga",
+        "Maputo"
+      ],
+      "explanation": "Antananarivo is on the island's central plateau."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Лаос?",
+    "answer": "Виентијан",
+    "wrong": [
+      "Луанг Прабанг",
+      "Пакс",
+      "Пном Пен"
+    ],
+    "explanation": "Виентијан лежи на реката Меконг, на границата со Тајланд.",
+    "en": {
+      "question": "What is the capital of Laos?",
+      "answer": "Vientiane",
+      "wrong": [
+        "Luang Prabang",
+        "Pakse",
+        "Phnom Penh"
+      ],
+      "explanation": "Vientiane lies on the River Mekong, on the border with Thailand."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Замбија?",
+    "answer": "Лусака",
+    "wrong": [
+      "Ндола",
+      "Китве",
+      "Хараре"
+    ],
+    "explanation": "Замбија ги дели Викториините водопади со Зимбабве.",
+    "en": {
+      "question": "What is the capital of Zambia?",
+      "answer": "Lusaka",
+      "wrong": [
+        "Ndola",
+        "Kitwe",
+        "Harare"
+      ],
+      "explanation": "Zambia shares Victoria Falls with Zimbabwe."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Мозамбик?",
+    "answer": "Мапуто",
+    "wrong": [
+      "Беира",
+      "Нампула",
+      "Луанда"
+    ],
+    "explanation": "Мапуто порано се викаше Лоренсо Маркес.",
+    "en": {
+      "question": "What is the capital of Mozambique?",
+      "answer": "Maputo",
+      "wrong": [
+        "Beira",
+        "Nampula",
+        "Luanda"
+      ],
+      "explanation": "Maputo used to be called Lourenço Marques."
+    }
+  },
+  {
+    "category": "Главни градови",
+    "question": "Кој е главниот град на Панама?",
+    "answer": "Панама Сити",
+    "wrong": [
+      "Колон",
+      "Давид",
+      "Сан Хосе"
+    ],
+    "explanation": "Панама Сити лежи на влезот во Панамскиот Канал од страната на Тихиот Океан.",
+    "en": {
+      "question": "What is the capital of Panama?",
+      "answer": "Panama City",
+      "wrong": [
+        "Colón",
+        "David",
+        "San José"
+      ],
+      "explanation": "Panama City lies at the Pacific entrance to the Panama Canal."
+    }
+  }
+]

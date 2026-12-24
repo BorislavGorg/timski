@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Бактерии",
+    "question": "Топчестите бактерии се викаат:",
+    "answer": "коки",
+    "wrong": [
+      "бацили",
+      "спирили",
+      "вибриони"
+    ],
+    "explanation": "Бацилите се стапчести.",
+    "en": {
+      "question": "Spherical bacteria are called:",
+      "answer": "cocci",
+      "wrong": [
+        "bacilli",
+        "spirilla",
+        "vibrios"
+      ],
+      "explanation": "Bacilli are rod-shaped."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Стафилококите под микроскоп изгледаат како:",
+    "answer": "грозд",
+    "wrong": [
+      "синџир",
+      "спирала",
+      "стапче"
+    ],
+    "explanation": "Стрептококите се во синџири.",
+    "en": {
+      "question": "Under a microscope staphylococci look like:",
+      "answer": "a bunch of grapes",
+      "wrong": [
+        "a chain",
+        "a spiral",
+        "a rod"
+      ],
+      "explanation": "Streptococci form chains."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Со што се движат многу бактерии?",
+    "answer": "Со флагели (камшичиња)",
+    "wrong": [
+      "Со мускули",
+      "Со крилја",
+      "Со трепки од целулоза"
+    ],
+    "explanation": "Се вртат како пропелер.",
+    "en": {
+      "question": "How do many bacteria move?",
+      "answer": "With flagella",
+      "wrong": [
+        "With muscles",
+        "With wings",
+        "With cellulose hairs"
+      ],
+      "explanation": "They rotate like propellers."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Како најчесто се размножуваат бактериите?",
+    "answer": "Со проста делба на две",
+    "wrong": [
+      "Со јајца",
+      "Со спори секогаш",
+      "Со мејоза"
+    ],
+    "explanation": "Може и на секои 20 минути.",
+    "en": {
+      "question": "How do bacteria usually reproduce?",
+      "answer": "By splitting in two",
+      "wrong": [
+        "By eggs",
+        "By pollen",
+        "By meiosis"
+      ],
+      "explanation": "Some do so every 20 minutes."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Грам-позитивните бактерии по боење се:",
+    "answer": "виолетови",
+    "wrong": [
+      "розови",
+      "зелени",
+      "безбојни"
+    ],
+    "explanation": "Имаат дебел слој пептидогликан.",
+    "en": {
+      "question": "After staining, Gram-positive bacteria are:",
+      "answer": "purple",
+      "wrong": [
+        "pink",
+        "green",
+        "colourless"
+      ],
+      "explanation": "They have a thick peptidoglycan layer."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Зошто некои бактерии создаваат ендоспори?",
+    "answer": "За да преживеат тешки услови",
+    "wrong": [
+      "За да се движат",
+      "За да фотосинтетизираат",
+      "За да се парат"
+    ],
+    "explanation": "Издржуваат и вриење.",
+    "en": {
+      "question": "Why do some bacteria form endospores?",
+      "answer": "To survive harsh conditions",
+      "wrong": [
+        "To move",
+        "To photosynthesise",
+        "To mate"
+      ],
+      "explanation": "They can withstand boiling."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Ботулизмот го предизвикува токсин на бактерија од:",
+    "answer": "лошо конзервирана храна",
+    "wrong": [
+      "свежо измиено јаболко",
+      "кратко зовриена вода",
+      "крупна морска сол"
+    ],
+    "explanation": "Бактеријата расте без кислород.",
+    "en": {
+      "question": "Botulism is caused by a bacterial toxin in:",
+      "answer": "badly canned food",
+      "wrong": [
+        "a freshly washed apple",
+        "briefly boiled water",
+        "coarse sea salt"
+      ],
+      "explanation": "The bacterium grows without oxygen."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Која бактерија е причина за туберкулоза?",
+    "answer": "Mycobacterium tuberculosis",
+    "wrong": [
+      "Escherichia coli",
+      "Vibrio cholerae",
+      "Lactobacillus"
+    ],
+    "explanation": "Најчесто ги напаѓа белите дробови.",
+    "en": {
+      "question": "Which bacterium causes tuberculosis?",
+      "answer": "Mycobacterium tuberculosis",
+      "wrong": [
+        "Escherichia coli",
+        "Vibrio cholerae",
+        "Lactobacillus"
+      ],
+      "explanation": "It mostly attacks the lungs."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Наслаги од бактерии на забите се пример за:",
+    "answer": "биофилм",
+    "wrong": [
+      "спора",
+      "вирус",
+      "токсин"
+    ],
+    "explanation": "Заедница прицврстена за површина.",
+    "en": {
+      "question": "Bacterial plaque on teeth is an example of:",
+      "answer": "a biofilm",
+      "wrong": [
+        "a spore",
+        "a virus",
+        "a toxin"
+      ],
+      "explanation": "A community stuck to a surface."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Цијанобактериите се важни бидејќи:",
+    "answer": "создале кислород во атмосферата",
+    "wrong": [
+      "ги создале планините со своите лушпи",
+      "ги предизвикуваат грипот и настинката",
+      "живеат само во крвта на животните"
+    ],
+    "explanation": "Вршат фотосинтеза.",
+    "en": {
+      "question": "Cyanobacteria matter because they:",
+      "answer": "produced oxygen in the atmosphere",
+      "wrong": [
+        "built the mountains with their shells",
+        "cause influenza and the common cold",
+        "live only in the blood of animals"
+      ],
+      "explanation": "They photosynthesise."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Од што се состои вирусот?",
+    "answer": "Генетски материјал и протеинска обвивка",
+    "wrong": [
+      "Јадро, рибозоми и клеточен ѕид",
+      "Масти и шеќери без генетски материјал",
+      "Целулоза и вода во заедничка мембрана"
+    ],
+    "explanation": "Некои имаат и надворешна липидна обвивка.",
+    "en": {
+      "question": "What is a virus made of?",
+      "answer": "Genetic material and a protein coat",
+      "wrong": [
+        "A nucleus, ribosomes and a cell wall",
+        "Fats and sugars with no genetic material",
+        "Cellulose and water inside a shared membrane"
+      ],
+      "explanation": "Some also have a lipid envelope."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Зошто сапунот го уништува коронавирусот?",
+    "answer": "Ја раствора неговата мастовидна обвивка",
+    "wrong": [
+      "Го намалува бројот на неговите мутации",
+      "Му дава шеќер што го задушува",
+      "Му ја зголемува тежината за да падне"
+    ],
+    "explanation": "Без обвивка не може да зарази.",
+    "en": {
+      "question": "Why does soap destroy the coronavirus?",
+      "answer": "It dissolves its fatty envelope",
+      "wrong": [
+        "It lowers the number of its mutations",
+        "It gives it sugar that chokes it",
+        "It makes it heavier so that it falls off"
+      ],
+      "explanation": "Without the envelope it cannot infect."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Вирусите што напаѓаат бактерии се викаат:",
+    "answer": "бактериофаги",
+    "wrong": [
+      "макрофаги",
+      "приони",
+      "ретровируси"
+    ],
+    "explanation": "Може да се користат и против отпорни бактерии.",
+    "en": {
+      "question": "Viruses that attack bacteria are called:",
+      "answer": "bacteriophages",
+      "wrong": [
+        "macrophages",
+        "prions",
+        "retroviruses"
+      ],
+      "explanation": "They may be used against resistant bacteria."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Зошто вакцината против грип се обновува секоја година?",
+    "answer": "Вирусот често мутира",
+    "wrong": [
+      "Ампулите се мали",
+      "Имунитетот е забранет",
+      "Вирусот исчезнува"
+    ],
+    "explanation": "Се менуваат површинските протеини.",
+    "en": {
+      "question": "Why is the flu vaccine updated every year?",
+      "answer": "The virus mutates often",
+      "wrong": [
+        "The vials are small",
+        "Immunity is not allowed",
+        "The virus vanishes"
+      ],
+      "explanation": "Its surface proteins change."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "ХИВ ги напаѓа главно:",
+    "answer": "помошничките Т-лимфоцити (CD4)",
+    "wrong": [
+      "црвените крвни клетки",
+      "клетките на кожата",
+      "невроните"
+    ],
+    "explanation": "Без лекување води до СИДА.",
+    "en": {
+      "question": "HIV mainly attacks:",
+      "answer": "helper T cells (CD4)",
+      "wrong": [
+        "red blood cells",
+        "skin cells",
+        "neurons"
+      ],
+      "explanation": "Untreated it leads to AIDS."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Што означува H во ознаката H1N1?",
+    "answer": "Хемаглутинин",
+    "wrong": [
+      "Хидроген",
+      "Хуман",
+      "Хепатитис"
+    ],
+    "explanation": "N е невраминидаза.",
+    "en": {
+      "question": "What does H stand for in H1N1?",
+      "answer": "Haemagglutinin",
+      "wrong": [
+        "Hydrogen",
+        "Human",
+        "Hepatitis"
+      ],
+      "explanation": "N is neuraminidase."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Херпесот на усната повторно се јавува бидејќи:",
+    "answer": "вирусот останува скриен во нервите",
+    "wrong": [
+      "лебот го содржи",
+      "кожата е тенка",
+      "бактериите се враќаат"
+    ],
+    "explanation": "Се буди при стрес или настинка.",
+    "en": {
+      "question": "Cold sores return because the virus:",
+      "answer": "stays hidden in nerves",
+      "wrong": [
+        "is found in bread",
+        "thins the skin",
+        "turns into bacteria"
+      ],
+      "explanation": "It wakes with stress or a cold."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Против кој вирус вакцината спречува рак на грлото на матката?",
+    "answer": "ХПВ",
+    "wrong": [
+      "Грип",
+      "Ротавирус",
+      "Беснило"
+    ],
+    "explanation": "Се препорачува пред почеток на полов живот.",
+    "en": {
+      "question": "Against which virus does a vaccine prevent cervical cancer?",
+      "answer": "HPV",
+      "wrong": [
+        "Influenza",
+        "Rotavirus",
+        "Rabies"
+      ],
+      "explanation": "It is recommended in early adolescence."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Од што е ѕидот на клетките кај габите?",
+    "answer": "Хитин",
+    "wrong": [
+      "Целулоза",
+      "Пептидогликан",
+      "Кератин"
+    ],
+    "explanation": "Ист материјал како кај инсектите.",
+    "en": {
+      "question": "What are fungal cell walls made of?",
+      "answer": "Chitin",
+      "wrong": [
+        "Cellulose",
+        "Peptidoglycan",
+        "Keratin"
+      ],
+      "explanation": "The same material as in insects."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "„Атлетско стапало“ го предизвикува:",
+    "answer": "габа",
+    "wrong": [
+      "вирус",
+      "бактерија",
+      "витамин"
+    ],
+    "explanation": "Се шири во влажни соблекувални.",
+    "en": {
+      "question": "Athlete's foot is caused by:",
+      "answer": "a fungus",
+      "wrong": [
+        "a virus",
+        "a bacterium",
+        "a vitamin"
+      ],
+      "explanation": "It spreads in damp changing rooms."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Причинителот на маларија е:",
+    "answer": "праживотно (плазмодиум)",
+    "wrong": [
+      "вирус",
+      "бактерија",
+      "габа"
+    ],
+    "explanation": "Живее во црвените крвни клетки.",
+    "en": {
+      "question": "The cause of malaria is:",
+      "answer": "a protozoan (Plasmodium)",
+      "wrong": [
+        "a virus",
+        "a bacterium",
+        "a fungus"
+      ],
+      "explanation": "It lives in red blood cells."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Како се хранат габите?",
+    "answer": "Впиваат растворени материи однадвор",
+    "wrong": [
+      "Со фотосинтеза",
+      "Со заби",
+      "Од воздухот само"
+    ],
+    "explanation": "Излачуваат ензими врз храната.",
+    "en": {
+      "question": "How do fungi feed?",
+      "answer": "They absorb dissolved matter from outside",
+      "wrong": [
+        "By photosynthesis",
+        "With teeth",
+        "Only from air"
+      ],
+      "explanation": "They secrete enzymes onto food."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Мрежата од нишки кај габите се вика:",
+    "answer": "мицелиум",
+    "wrong": [
+      "епител",
+      "ксилем",
+      "планктон"
+    ],
+    "explanation": "Печурката е само плодното тело.",
+    "en": {
+      "question": "The network of threads in fungi is called:",
+      "answer": "mycelium",
+      "wrong": [
+        "epithelium",
+        "xylem",
+        "plankton"
+      ],
+      "explanation": "The mushroom is only the fruiting body."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Токсоплазмозата е ризична за бремени и може да се пренесе преку:",
+    "answer": "измет на мачка и недопечено месо",
+    "wrong": [
+      "комарци",
+      "чиста вода",
+      "мирис на цвеќе"
+    ],
+    "explanation": "Затоа се носат ракавици при чистење.",
+    "en": {
+      "question": "Toxoplasmosis is risky in pregnancy and may spread via:",
+      "answer": "cat faeces and undercooked meat",
+      "wrong": [
+        "mosquitoes",
+        "clean water",
+        "flower scent"
+      ],
+      "explanation": "So gloves are worn when cleaning."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Како пеницилинот ги уништува бактериите?",
+    "answer": "Го попречува градењето на клеточниот ѕид",
+    "wrong": [
+      "Ја раствора нивната ДНК со киселина",
+      "Ги претвора во безопасни вируси",
+      "Им го одзема кислородот од воздухот"
+    ],
+    "explanation": "Човечките клетки немаат таков ѕид.",
+    "en": {
+      "question": "How does penicillin kill bacteria?",
+      "answer": "It blocks building of the cell wall",
+      "wrong": [
+        "It dissolves their DNA with acid",
+        "It turns them into harmless viruses",
+        "It removes their oxygen from the air"
+      ],
+      "explanation": "Human cells have no such wall."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Зошто антибиотикот се пие точно како што препишал лекарот?",
+    "answer": "За да се уништат бактериите и да не се развие отпорност",
+    "wrong": [
+      "За лекот да има подобар вкус и мирис",
+      "За да дејствува и против вируси и габи",
+      "За да не остане лек во шишенцето"
+    ],
+    "explanation": "Непотребната употреба ја зголемува отпорноста.",
+    "en": {
+      "question": "Why take antibiotics exactly as prescribed?",
+      "answer": "To clear the bacteria and limit resistance",
+      "wrong": [
+        "So that the medicine tastes and smells better",
+        "So that it also works on viruses and fungi",
+        "So that no medicine is left in the bottle"
+      ],
+      "explanation": "Unneeded use increases resistance."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Што е MRSA?",
+    "answer": "Златен стафилокок отпорен на многу антибиотици",
+    "wrong": [
+      "Вакцина против повеќе бактериски болести",
+      "Вирус на грип отпорен на вакцини",
+      "Апарат за одгледување бактерии"
+    ],
+    "explanation": "Чест проблем во болници.",
+    "en": {
+      "question": "What is MRSA?",
+      "answer": "Staphylococcus aureus resistant to many antibiotics",
+      "wrong": [
+        "A vaccine against several bacterial diseases",
+        "A flu virus resistant to vaccines",
+        "A device for growing bacteria in labs"
+      ],
+      "explanation": "A common hospital problem."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Околу диск со антибиотик на плочка има широк чист круг. Што значи тоа?",
+    "answer": "Бактеријата е осетлива на него",
+    "wrong": [
+      "Бактеријата е отпорна",
+      "Дискот е празен",
+      "Плочката е расипана"
+    ],
+    "explanation": "Во кругот нема раст.",
+    "en": {
+      "question": "A wide clear ring surrounds an antibiotic disc on a plate. What does it mean?",
+      "answer": "The bacterium is sensitive to it",
+      "wrong": [
+        "The bacterium is resistant",
+        "The disc is empty",
+        "The plate has spoiled"
+      ],
+      "explanation": "Nothing grows inside the ring."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Зошто по антибиотик понекогаш се јавува дијареа?",
+    "answer": "Се нарушува цревната микрофлора",
+    "wrong": [
+      "Лекот е лут",
+      "Желудникот расте",
+      "Се создава вирус"
+    ],
+    "explanation": "Страдаат и корисните бактерии.",
+    "en": {
+      "question": "Why do antibiotics sometimes cause diarrhoea?",
+      "answer": "They disturb gut microbes",
+      "wrong": [
+        "The pill is spicy",
+        "The stomach grows",
+        "A virus is created"
+      ],
+      "explanation": "Useful bacteria suffer too."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Како бактериите најбрзо си ја пренесуваат отпорноста?",
+    "answer": "Со размена на плазмиди",
+    "wrong": [
+      "Преку звук",
+      "Со боја",
+      "Со делење храна"
+    ],
+    "explanation": "Конјугација.",
+    "en": {
+      "question": "How do bacteria share resistance fastest?",
+      "answer": "By exchanging plasmids",
+      "wrong": [
+        "By sound",
+        "By colour",
+        "By sharing food"
+      ],
+      "explanation": "This is conjugation."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Кои клетки ги создаваат антителата?",
+    "answer": "Б-лимфоцитите (плазма-клетки)",
+    "wrong": [
+      "Црвените крвни клетки",
+      "Тромбоцитите",
+      "Невроните"
+    ],
+    "explanation": "Т-клетките помагаат и убиваат.",
+    "en": {
+      "question": "Which cells make antibodies?",
+      "answer": "B lymphocytes (plasma cells)",
+      "wrong": [
+        "Red blood cells",
+        "Platelets",
+        "Neurons"
+      ],
+      "explanation": "T cells help and kill."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Што е антиген?",
+    "answer": "Материја што предизвикува имунолошки одговор",
+    "wrong": [
+      "Вид антитело",
+      "Лек против болка",
+      "Хормон"
+    ],
+    "explanation": "На пример, протеин на вирус.",
+    "en": {
+      "question": "What is an antigen?",
+      "answer": "A substance that triggers an immune response",
+      "wrong": [
+        "A kind of antibody",
+        "A painkiller",
+        "A hormone"
+      ],
+      "explanation": "For example a viral protein."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Бебе добива антитела преку мајчиното млеко. Каков имунитет е тоа?",
+    "answer": "Пасивен природен",
+    "wrong": [
+      "Активен природен",
+      "Активен вештачки",
+      "Пасивен вештачки"
+    ],
+    "explanation": "Трае неколку месеци.",
+    "en": {
+      "question": "A baby gets antibodies from breast milk. What kind of immunity is this?",
+      "answer": "Natural passive",
+      "wrong": [
+        "Natural active",
+        "Artificial active",
+        "Artificial passive"
+      ],
+      "explanation": "It lasts a few months."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Вакцинацијата дава:",
+    "answer": "активен вештачки имунитет",
+    "wrong": [
+      "пасивен природен имунитет",
+      "активен природен имунитет",
+      "никаков имунитет"
+    ],
+    "explanation": "Телото само создава антитела.",
+    "en": {
+      "question": "Vaccination gives:",
+      "answer": "artificial active immunity",
+      "wrong": [
+        "natural passive immunity",
+        "natural active immunity",
+        "no immunity"
+      ],
+      "explanation": "The body makes its own antibodies."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Алергијата е:",
+    "answer": "претерана реакција на безопасна материја",
+    "wrong": [
+      "недостиг на витамин",
+      "бактериска болест",
+      "наследен вирус"
+    ],
+    "explanation": "На пример, на полен.",
+    "en": {
+      "question": "An allergy is:",
+      "answer": "an excessive reaction to a harmless substance",
+      "wrong": [
+        "a vitamin deficiency",
+        "a bacterial disease",
+        "an inherited virus"
+      ],
+      "explanation": "For example to pollen."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Кога имунолошкиот систем го напаѓа сопственото тело, станува збор за:",
+    "answer": "автоимуна болест",
+    "wrong": [
+      "епидемија",
+      "вакцинација",
+      "пасивен имунитет"
+    ],
+    "explanation": "На пример, лупус.",
+    "en": {
+      "question": "When the immune system attacks its own body, it is:",
+      "answer": "an autoimmune disease",
+      "wrong": [
+        "an epidemic",
+        "vaccination",
+        "passive immunity"
+      ],
+      "explanation": "For example lupus."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Колективниот имунитет ги штити невакцинираните бидејќи:",
+    "answer": "болеста тешко наоѓа кого да зарази",
+    "wrong": [
+      "вакцината се шири преку воздухот до нив",
+      "вирусот со време станува постар и послаб",
+      "тие по природа се поотпорни од другите"
+    ],
+    "explanation": "За мали сипаници треба околу 95% покриеност.",
+    "en": {
+      "question": "Herd immunity protects unvaccinated people because:",
+      "answer": "the disease struggles to find hosts",
+      "wrong": [
+        "the vaccine reaches them through the air",
+        "the virus becomes older and weaker with time",
+        "they are naturally more resistant than others"
+      ],
+      "explanation": "Measles needs about 95% coverage."
+    }
+  },
+  {
+    "category": "Лабораторија",
+    "question": "Во што се одгледуваат бактерии во лабораторија?",
+    "answer": "На агар во Петриева чинија",
+    "wrong": [
+      "Во чиста вода",
+      "Во песок",
+      "Во масло за јадење"
+    ],
+    "explanation": "Агарот се добива од алги.",
+    "en": {
+      "question": "On what are bacteria grown in a lab?",
+      "answer": "On agar in a Petri dish",
+      "wrong": [
+        "In pure water",
+        "In sand",
+        "In cooking oil"
+      ],
+      "explanation": "Agar comes from algae."
+    }
+  },
+  {
+    "category": "Лабораторија",
+    "question": "Автоклавот стерилизира со:",
+    "answer": "водена пареа под притисок",
+    "wrong": [
+      "сончева светлина",
+      "сол",
+      "мирис"
+    ],
+    "explanation": "121 °C околу 15 минути.",
+    "en": {
+      "question": "An autoclave sterilises with:",
+      "answer": "steam under pressure",
+      "wrong": [
+        "sunlight",
+        "salt",
+        "scent"
+      ],
+      "explanation": "121 °C for about 15 minutes."
+    }
+  },
+  {
+    "category": "Лабораторија",
+    "question": "На плочка има 150 колонии од 0,1 mL разредување 1 : 1 000. Колку бактерии има во 1 mL од примерокот?",
+    "answer": "1 500 000",
+    "wrong": [
+      "150 000",
+      "15 000",
+      "150"
+    ],
+    "explanation": "150 · 10 · 1 000.",
+    "en": {
+      "question": "A plate has 150 colonies from 0.1 mL of a 1 : 1,000 dilution. How many bacteria are in 1 mL of the sample?",
+      "answer": "1,500,000",
+      "wrong": [
+        "150,000",
+        "15,000",
+        "150"
+      ],
+      "explanation": "150 · 10 · 1,000."
+    }
+  },
+  {
+    "category": "Лабораторија",
+    "question": "Што точно докажува PCR-тестот за COVID-19?",
+    "answer": "Генетски материјал на вирусот",
+    "wrong": [
+      "Антитела",
+      "Температура",
+      "Крвна група"
+    ],
+    "explanation": "Брзиот тест бара протеин.",
+    "en": {
+      "question": "What does a COVID-19 PCR test detect?",
+      "answer": "The virus's genetic material",
+      "wrong": [
+        "Antibodies",
+        "Temperature",
+        "Blood group"
+      ],
+      "explanation": "The rapid test looks for a protein."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој научник со опит со шише „гуска“ докажал дека микробите не настануваат сами?",
+    "answer": "Луј Пастер",
+    "wrong": [
+      "Аристотел",
+      "Роберт Хук",
+      "Чарлс Дарвин"
+    ],
+    "explanation": "Ја побил теоријата за спонтана генерација.",
+    "en": {
+      "question": "Who used a swan-neck flask to show microbes do not arise on their own?",
+      "answer": "Louis Pasteur",
+      "wrong": [
+        "Aristotle",
+        "Robert Hooke",
+        "Charles Darwin"
+      ],
+      "explanation": "He disproved spontaneous generation."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Игнац Земелвајс ги намалил смртите на родилки со:",
+    "answer": "миење раце",
+    "wrong": [
+      "вакцина",
+      "антибиотик",
+      "рендген"
+    ],
+    "explanation": "Во Виена, 1847 година.",
+    "en": {
+      "question": "Ignaz Semmelweis cut deaths of new mothers through:",
+      "answer": "hand washing",
+      "wrong": [
+        "a vaccine",
+        "an antibiotic",
+        "X-rays"
+      ],
+      "explanation": "In Vienna, 1847."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој вовел антисептици во хирургијата?",
+    "answer": "Џозеф Листер",
+    "wrong": [
+      "Едвард Џенер",
+      "Александар Флеминг",
+      "Јонас Салк"
+    ],
+    "explanation": "Користел карболна киселина.",
+    "en": {
+      "question": "Who introduced antiseptics into surgery?",
+      "answer": "Joseph Lister",
+      "wrong": [
+        "Edward Jenner",
+        "Alexander Fleming",
+        "Jonas Salk"
+      ],
+      "explanation": "He used carbolic acid."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Јонас Салк е познат по вакцината против:",
+    "answer": "детска парализа",
+    "wrong": [
+      "беснило",
+      "туберкулоза",
+      "сипаници"
+    ],
+    "explanation": "Објавена во 1955 година.",
+    "en": {
+      "question": "Jonas Salk is known for the vaccine against:",
+      "answer": "polio",
+      "wrong": [
+        "rabies",
+        "tuberculosis",
+        "smallpox"
+      ],
+      "explanation": "Announced in 1955."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Кои бактерии помагаат при чистење нафтени дамки во море?",
+    "answer": "Оние што разградуваат јаглеводороди",
+    "wrong": [
+      "Оние од јогуртот",
+      "Причинителите на грип",
+      "Оние од забите"
+    ],
+    "explanation": "Се вика биоремедијација.",
+    "en": {
+      "question": "Which bacteria help clean oil spills at sea?",
+      "answer": "Those that break down hydrocarbons",
+      "wrong": [
+        "Those in yoghurt",
+        "Those that cause flu",
+        "Those on teeth"
+      ],
+      "explanation": "This is called bioremediation."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Биогасот што го создаваат бактерии од ѓубре главно е:",
+    "answer": "метан",
+    "wrong": [
+      "кислород",
+      "хелиум",
+      "азот"
+    ],
+    "explanation": "Се користи за греење и струја.",
+    "en": {
+      "question": "Biogas made by bacteria from waste is mainly:",
+      "answer": "methane",
+      "wrong": [
+        "oxygen",
+        "helium",
+        "nitrogen"
+      ],
+      "explanation": "It is used for heat and electricity."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како се прави оцет од вино?",
+    "answer": "Бактерии го претвораат алкохолот во оцетна киселина",
+    "wrong": [
+      "Се додава сол",
+      "Виното се замрзнува",
+      "Квасецот создава сода"
+    ],
+    "explanation": "Потребен е кислород.",
+    "en": {
+      "question": "How is vinegar made from wine?",
+      "answer": "Bacteria turn alcohol into acetic acid",
+      "wrong": [
+        "Salt is added",
+        "The wine is frozen",
+        "Yeast makes soda"
+      ],
+      "explanation": "Oxygen is needed."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што покажува многу E. coli во вода за пиење?",
+    "answer": "Загадување со фекалии",
+    "wrong": [
+      "Многу минерали",
+      "Дека водата е чиста",
+      "Вишок кислород"
+    ],
+    "explanation": "Таа е показател за хигиена.",
+    "en": {
+      "question": "What does a lot of E. coli in drinking water indicate?",
+      "answer": "Faecal contamination",
+      "wrong": [
+        "Many minerals",
+        "That the water is clean",
+        "Excess oxygen"
+      ],
+      "explanation": "It is a hygiene indicator."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Пастеризацијата на млекото на 72 °C трае околу:",
+    "answer": "15 секунди",
+    "wrong": [
+      "15 минути",
+      "2 часа",
+      "1 ден"
+    ],
+    "explanation": "Потоа брзо се лади.",
+    "en": {
+      "question": "Pasteurising milk at 72 °C takes about:",
+      "answer": "15 seconds",
+      "wrong": [
+        "15 minutes",
+        "2 hours",
+        "1 day"
+      ],
+      "explanation": "It is then cooled quickly."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Агенти и средини",
+    "question": "Што е интелигентен агент?",
+    "answer": "Систем што ја набљудува средината и дејствува кон цел",
+    "wrong": [
+      "Програма што работи само кога корисникот е најавен",
+      "База со знаење без можност за дејство",
+      "Робот со човечко лице и глас"
+    ],
+    "explanation": "Термостат, програма за шах и возило се примери за агенти.",
+    "en": {
+      "question": "What is an intelligent agent?",
+      "answer": "A system that observes its environment and acts toward a goal",
+      "wrong": [
+        "A program that works only when a user is logged in",
+        "A knowledge base unable to act",
+        "A robot with a human face and voice"
+      ],
+      "explanation": "A thermostat, a chess program and a vehicle are all agents."
+    }
+  },
+  {
+    "category": "Агенти и средини",
+    "question": "Кај шахот двајцата играчи ја гледаат целата табла. Каква е средината?",
+    "answer": "Целосно видлива",
+    "wrong": [
+      "Делумно видлива",
+      "Непрекината",
+      "Случајна"
+    ],
+    "explanation": "Покерот е делумно видлив, бидејќи картите на другите се скриени.",
+    "en": {
+      "question": "In chess both players see the whole board. What kind of environment is it?",
+      "answer": "Fully observable",
+      "wrong": [
+        "Partially observable",
+        "Continuous",
+        "Random"
+      ],
+      "explanation": "Poker is partially observable, since others' cards are hidden."
+    }
+  },
+  {
+    "category": "Агенти и средини",
+    "question": "Зошто „Не лути се, човече“ (со коцка) е стохастична средина?",
+    "answer": "Исходот зависи од случајност",
+    "wrong": [
+      "Нема правила",
+      "Играчите не се гледаат",
+      "Трае бесконечно"
+    ],
+    "explanation": "Кај детерминистичка средина истиот потег секогаш дава ист резултат.",
+    "en": {
+      "question": "Why is Ludo (with dice) a stochastic environment?",
+      "answer": "The outcome depends on chance",
+      "wrong": [
+        "It has no rules",
+        "The players cannot see each other",
+        "It lasts forever"
+      ],
+      "explanation": "In a deterministic environment the same move always gives the same result."
+    }
+  },
+  {
+    "category": "Агенти и средини",
+    "question": "Кој агент одлучува само според тековната состојба, со правила „ако — тогаш“?",
+    "answer": "Едноставен рефлексен агент",
+    "wrong": [
+      "Агент заснован на корисност",
+      "Агент што учи",
+      "Агент што планира"
+    ],
+    "explanation": "Тој не памети што се случило претходно.",
+    "en": {
+      "question": "Which agent decides only from the current percept with if–then rules?",
+      "answer": "A simple reflex agent",
+      "wrong": [
+        "A utility-based agent",
+        "A learning agent",
+        "A planning agent"
+      ],
+      "explanation": "It does not remember what happened before."
+    }
+  },
+  {
+    "category": "Агенти и средини",
+    "question": "Што додава агент со функција на корисност наспроти агент со цел?",
+    "answer": "Проценува колку е добра секоја состојба",
+    "wrong": [
+      "Работи без сензори",
+      "Нема потреба од правила",
+      "Секогаш избира случајно"
+    ],
+    "explanation": "Така меѓу два пата до целта може да избере побрз или побезбеден.",
+    "en": {
+      "question": "What does a utility-based agent add over a goal-based one?",
+      "answer": "It rates how good each state is",
+      "wrong": [
+        "It works without sensors",
+        "It needs no rules",
+        "It always chooses at random"
+      ],
+      "explanation": "Between two routes to the goal it can choose the faster or safer one."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Што е „простор на состојби“?",
+    "answer": "Сите ситуации до кои може да се стигне од почетната",
+    "wrong": [
+      "Меморијата што ја зазема програмата додека работи",
+      "Просторијата во која се движи роботот",
+      "Списокот на корисници на системот"
+    ],
+    "explanation": "Пребарувањето е наоѓање пат од почетната до целната состојба.",
+    "en": {
+      "question": "What is a state space?",
+      "answer": "All situations reachable from the initial one",
+      "wrong": [
+        "The memory a program occupies while running",
+        "The room in which the robot moves",
+        "The list of the system's users"
+      ],
+      "explanation": "Search means finding a path from the start to the goal state."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Кој алгоритам гарантира најмал број чекори кога сите чекори чинат исто?",
+    "answer": "Пребарување по широчина",
+    "wrong": [
+      "Пребарување по длабочина",
+      "Случајно одење",
+      "Алчно пребарување"
+    ],
+    "explanation": "Ги испитува прво сите состојби на растојание 1, потоа 2 итн.",
+    "en": {
+      "question": "Which algorithm guarantees the fewest steps when all steps cost the same?",
+      "answer": "Breadth-first search",
+      "wrong": [
+        "Depth-first search",
+        "A random walk",
+        "Greedy search"
+      ],
+      "explanation": "It examines all states at distance 1, then 2 and so on."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Која е главната предност на пребарувањето по длабочина?",
+    "answer": "Троши малку меморија",
+    "wrong": [
+      "Секогаш наоѓа најкраток пат",
+      "Никогаш не заглавува",
+      "Не посетува иста состојба двапати"
+    ],
+    "explanation": "Но може да тргне по бесконечна гранка.",
+    "en": {
+      "question": "What is the main advantage of depth-first search?",
+      "answer": "It uses little memory",
+      "wrong": [
+        "It always finds the shortest path",
+        "It never gets stuck",
+        "It never visits a state twice"
+      ],
+      "explanation": "However, it may follow an infinite branch."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Што е хеуристика?",
+    "answer": "Проценка што го насочува пребарувањето",
+    "wrong": [
+      "Доказ дека решението е сигурно најдобро",
+      "Список на сите можни решенија",
+      "Грешка што го запира пребарувањето"
+    ],
+    "explanation": "На пример, воздушното растојание до целта на карта.",
+    "en": {
+      "question": "What is a heuristic?",
+      "answer": "An estimate that guides the search",
+      "wrong": [
+        "A proof that the solution is surely the best",
+        "A list of all possible solutions",
+        "An error that stops the search"
+      ],
+      "explanation": "For example, the straight-line distance to the goal on a map."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Која формула ја користи A* за избор на јазол?",
+    "answer": "f(n) = g(n) + h(n)",
+    "wrong": [
+      "f(n) = g(n) · h(n)",
+      "f(n) = h(n) − g(n)",
+      "f(n) = g(n)"
+    ],
+    "explanation": "g е досегашната цена, а h проценката до целта.",
+    "en": {
+      "question": "Which formula does A* use to choose a node?",
+      "answer": "f(n) = g(n) + h(n)",
+      "wrong": [
+        "f(n) = g(n) · h(n)",
+        "f(n) = h(n) − g(n)",
+        "f(n) = g(n)"
+      ],
+      "explanation": "g is the cost so far and h is the estimate to the goal."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Јазлите имаат: A (g = 3, h = 5), B (g = 4, h = 2), C (g = 1, h = 8). Кој го избира A*?",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "Сите подеднакво"
+    ],
+    "explanation": "f: A = 8, B = 6, C = 9.",
+    "en": {
+      "question": "Nodes are: A (g = 3, h = 5), B (g = 4, h = 2), C (g = 1, h = 8). Which does A* choose?",
+      "answer": "B",
+      "wrong": [
+        "A",
+        "C",
+        "All equally"
+      ],
+      "explanation": "f: A = 8, B = 6, C = 9."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Истите јазли: кој би го избрало алчното пребарување (само според h)?",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "Оној со најмал g"
+    ],
+    "explanation": "h е најмала кај B (2); алчното пребарување не гледа колку чинел патот.",
+    "en": {
+      "question": "For the same nodes, which would greedy search (by h only) choose?",
+      "answer": "B",
+      "wrong": [
+        "A",
+        "C",
+        "The one with the smallest g"
+      ],
+      "explanation": "h is smallest for B (2); greedy search ignores the cost so far."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Што претставува проблемот „искачување на рид“ (hill climbing) кога ќе застане?",
+    "answer": "Локален максимум",
+    "wrong": [
+      "Глобален минимум",
+      "Празен простор",
+      "Бесконечен циклус"
+    ],
+    "explanation": "Сите соседи се полоши, но некаде подалеку може да има подобро решение.",
+    "en": {
+      "question": "What may hill climbing be stuck in when it stops?",
+      "answer": "A local maximum",
+      "wrong": [
+        "The global minimum",
+        "An empty space",
+        "An infinite loop"
+      ],
+      "explanation": "All neighbours are worse, but a better solution may exist elsewhere."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Секоја состојба има 10 потези. Колку состојби има точно на длабочина 3?",
+    "answer": "1000",
+    "wrong": [
+      "30",
+      "300",
+      "100"
+    ],
+    "explanation": "10³ = 1000. Затоа сложените игри не може целосно да се пребараат.",
+    "en": {
+      "question": "Each state has 10 moves. How many states are there at exactly depth 3?",
+      "answer": "1000",
+      "wrong": [
+        "30",
+        "300",
+        "100"
+      ],
+      "explanation": "10³ = 1000. That is why complex games cannot be searched completely."
+    }
+  },
+  {
+    "category": "Игри",
+    "question": "Што претпоставува алгоритмот минимакс?",
+    "answer": "Противникот секогаш игра најдобро за себе",
+    "wrong": [
+      "Противникот игра случајно",
+      "Двајцата играчи сакаат реми",
+      "Противникот греши во секој втор потег"
+    ],
+    "explanation": "Својот резултат го максимизира, а противникот го минимизира.",
+    "en": {
+      "question": "What does the minimax algorithm assume?",
+      "answer": "The opponent always plays their best",
+      "wrong": [
+        "The opponent plays at random",
+        "Both players want a draw",
+        "The opponent errs every second move"
+      ],
+      "explanation": "You maximise your result while the opponent minimises it."
+    }
+  },
+  {
+    "category": "Игри",
+    "question": "Ти избираш меѓу A и B, а потоа противникот избира најмалото: A = (3, 9), B = (5, 6). Што е најдобро?",
+    "answer": "B, со вредност 5",
+    "wrong": [
+      "A, со вредност 9",
+      "A, со вредност 3",
+      "B, со вредност 6"
+    ],
+    "explanation": "Минимумот е 3 кај A и 5 кај B; се избира поголемиот.",
+    "en": {
+      "question": "You choose A or B, then the opponent picks the minimum: A = (3, 9), B = (5, 6). What is best?",
+      "answer": "B, with value 5",
+      "wrong": [
+        "A, with value 9",
+        "A, with value 3",
+        "B, with value 6"
+      ],
+      "explanation": "The minimum is 3 for A and 5 for B; you take the larger."
+    }
+  },
+  {
+    "category": "Игри",
+    "question": "Што овозможува алфа-бета кастрењето?",
+    "answer": "Исто решение со помалку испитани гранки",
+    "wrong": [
+      "Приближно решение за константно време",
+      "Игра со три играчи",
+      "Решение без проценка на позиции"
+    ],
+    "explanation": "Се прескокнуваат гранки што не можат да го сменат изборот.",
+    "en": {
+      "question": "What does alpha–beta pruning allow?",
+      "answer": "The same result with fewer branches examined",
+      "wrong": [
+        "An approximate result in constant time",
+        "A game with three players",
+        "A solution without evaluating positions"
+      ],
+      "explanation": "Branches that cannot change the choice are skipped."
+    }
+  },
+  {
+    "category": "Игри",
+    "question": "Зошто програмата за шах користи функција за проценка на позиција?",
+    "answer": "Не може да ја испита играта до крајот",
+    "wrong": [
+      "Противникот не смее да ја знае позицијата",
+      "Правилата се менуваат по секој потег",
+      "Фигурите не се видливи за компјутерот"
+    ],
+    "explanation": "Пребарувањето запира на одредена длабочина и таму се проценува.",
+    "en": {
+      "question": "Why does a chess program use an evaluation function?",
+      "answer": "It cannot search to the end of the game",
+      "wrong": [
+        "The opponent must not know the position",
+        "The rules change after every move",
+        "The pieces are invisible to the computer"
+      ],
+      "explanation": "Search stops at some depth and the position is estimated there."
+    }
+  },
+  {
+    "category": "Знаење и логика",
+    "question": "Од што се состои експертски систем?",
+    "answer": "База на знаење и механизам за заклучување",
+    "wrong": [
+      "Камера, микрофон и звучник со висок квалитет",
+      "Невронска мрежа и означени слики",
+      "Табела со корисници и лозинки"
+    ],
+    "explanation": "Правилата ги даваат стручњаци од областа.",
+    "en": {
+      "question": "What does an expert system consist of?",
+      "answer": "A knowledge base and an inference engine",
+      "wrong": [
+        "A high-quality camera, microphone and speaker",
+        "A neural network and labelled images",
+        "A table of users and passwords"
+      ],
+      "explanation": "The rules come from experts in the field."
+    }
+  },
+  {
+    "category": "Знаење и логика",
+    "question": "За што служел познатиот експертски систем MYCIN од 70-тите?",
+    "answer": "За дијагноза на бактериски инфекции",
+    "wrong": [
+      "За играње шах",
+      "За превод на текстови",
+      "За управување со возови"
+    ],
+    "explanation": "Имал околу 600 правила и предлагал антибиотик.",
+    "en": {
+      "question": "What was the famous 1970s expert system MYCIN used for?",
+      "answer": "Diagnosing bacterial infections",
+      "wrong": [
+        "Playing chess",
+        "Translating texts",
+        "Controlling trains"
+      ],
+      "explanation": "It had about 600 rules and suggested an antibiotic."
+    }
+  },
+  {
+    "category": "Знаење и логика",
+    "question": "Правила: ако врне, патот е мокар; ако патот е мокар, вози бавно. Познато е дека врне. Како се вика заклучувањето „вози бавно“?",
+    "answer": "Заклучување нанапред",
+    "wrong": [
+      "Заклучување наназад",
+      "Индукција",
+      "Погодување"
+    ],
+    "explanation": "Од фактите се оди чекор по чекор кон заклучокот.",
+    "en": {
+      "question": "Rules: if it rains, the road is wet; if the road is wet, drive slowly. It is raining. What is concluding \"drive slowly\" called?",
+      "answer": "Forward chaining",
+      "wrong": [
+        "Backward chaining",
+        "Induction",
+        "Guessing"
+      ],
+      "explanation": "You go step by step from facts to the conclusion."
+    }
+  },
+  {
+    "category": "Знаење и логика",
+    "question": "Од „Сите птици имаат пердуви“ и „Врапчето е птица“ следува „Врапчето има пердуви“. Каков заклучок е тоа?",
+    "answer": "Дедуктивен",
+    "wrong": [
+      "Индуктивен",
+      "Случаен",
+      "По аналогија"
+    ],
+    "explanation": "Ако претпоставките се точни, заклучокот мора да е точен.",
+    "en": {
+      "question": "From \"All birds have feathers\" and \"A sparrow is a bird\" follows \"A sparrow has feathers\". What kind of reasoning is it?",
+      "answer": "Deductive",
+      "wrong": [
+        "Inductive",
+        "Random",
+        "By analogy"
+      ],
+      "explanation": "If the premises are true, the conclusion must be true."
+    }
+  },
+  {
+    "category": "Знаење и логика",
+    "question": "Видов 100 бели лебеди и заклучив дека сите се бели. Каков заклучок е тоа?",
+    "answer": "Индуктивен, може да е погрешен",
+    "wrong": [
+      "Дедуктивен, сигурно точен",
+      "Дедуктивен, сигурно погрешен",
+      "Логичка контрадикција"
+    ],
+    "explanation": "Во Австралија навистина живеат црни лебеди.",
+    "en": {
+      "question": "I saw 100 white swans and concluded that all are white. What kind of reasoning is it?",
+      "answer": "Inductive, may be wrong",
+      "wrong": [
+        "Deductive, certainly true",
+        "Deductive, certainly false",
+        "A logical contradiction"
+      ],
+      "explanation": "Black swans do in fact live in Australia."
+    }
+  },
+  {
+    "category": "Знаење и логика",
+    "question": "Што е граф на знаење?",
+    "answer": "Поими поврзани со именувани односи",
+    "wrong": [
+      "График на оценки на ученици",
+      "Слика од мозок",
+      "Табела со броеви без врски"
+    ],
+    "explanation": "На пример: Скопје — главен град на — Македонија.",
+    "en": {
+      "question": "What is a knowledge graph?",
+      "answer": "Concepts linked by named relations",
+      "wrong": [
+        "A chart of students' grades",
+        "A picture of a brain",
+        "A table of numbers without links"
+      ],
+      "explanation": "For example: Skopje — capital of — North Macedonia."
+    }
+  },
+  {
+    "category": "Знаење и логика",
+    "question": "За што е добра нејасната (fuzzy) логика?",
+    "answer": "За поими како „топло“ што имаат степени",
+    "wrong": [
+      "За точни дефиниции на броеви",
+      "За шифрирање на пораки",
+      "За цртање во 3D"
+    ],
+    "explanation": "Температура од 22 степени може да е 0,6 „топла“.",
+    "en": {
+      "question": "What is fuzzy logic good for?",
+      "answer": "Concepts such as \"warm\" that have degrees",
+      "wrong": [
+        "Exact definitions of numbers",
+        "Encrypting messages",
+        "3D drawing"
+      ],
+      "explanation": "A temperature of 22 degrees can be 0.6 \"warm\"."
+    }
+  },
+  {
+    "category": "Неизвесност",
+    "question": "Што опишува Бејзовото правило?",
+    "answer": "Како нов доказ ја менува веројатноста",
+    "wrong": [
+      "Како се пресметува плоштина под крива",
+      "Како се подредуваат податоци по големина",
+      "Како се наоѓа најкраток пат во граф"
+    ],
+    "explanation": "Почетното уверување се ажурира според податоците.",
+    "en": {
+      "question": "What does Bayes' rule describe?",
+      "answer": "How new evidence changes a probability",
+      "wrong": [
+        "How to compute the area under a curve",
+        "How to sort data by size",
+        "How to find the shortest path in a graph"
+      ],
+      "explanation": "An initial belief is updated with the data."
+    }
+  },
+  {
+    "category": "Неизвесност",
+    "question": "80% од спам-пораките содржат „награда“, а 5% од обичните. Половина од пораките се спам. Колкава е веројатноста порака со „награда“ да е спам?",
+    "answer": "Околу 94%",
+    "wrong": [
+      "Околу 80%",
+      "Околу 50%",
+      "Околу 5%"
+    ],
+    "explanation": "0,40 / (0,40 + 0,025) = 0,94.",
+    "en": {
+      "question": "80% of spam messages contain \"prize\" and 5% of normal ones do. Half of all messages are spam. What is the chance that a message with \"prize\" is spam?",
+      "answer": "About 94%",
+      "wrong": [
+        "About 80%",
+        "About 50%",
+        "About 5%"
+      ],
+      "explanation": "0.40 / (0.40 + 0.025) = 0.94."
+    }
+  },
+  {
+    "category": "Неизвесност",
+    "question": "Што прикажува Бејзова мрежа?",
+    "answer": "Зависности меѓу случајни променливи",
+    "wrong": [
+      "Компјутери поврзани со кабел",
+      "Слоеви на неврони",
+      "Патишта меѓу градови"
+    ],
+    "explanation": "На пример, облачно време влијае врз дожд, а дождот врз мокра трева.",
+    "en": {
+      "question": "What does a Bayesian network show?",
+      "answer": "Dependencies between random variables",
+      "wrong": [
+        "Computers connected by cable",
+        "Layers of neurons",
+        "Roads between cities"
+      ],
+      "explanation": "For example, cloudy weather affects rain, and rain affects wet grass."
+    }
+  },
+  {
+    "category": "Неизвесност",
+    "question": "Зошто наивниот Бејзов класификатор се вика „наивен“?",
+    "answer": "Претпоставува дека карактеристиките се независни",
+    "wrong": [
+      "Го направиле студенти без искуство со програмирање",
+      "Секогаш ја избира првата класа од списокот",
+      "Не користи никакви податоци за учење"
+    ],
+    "explanation": "И покрај тоа често добро работи за текст.",
+    "en": {
+      "question": "Why is the naive Bayes classifier called \"naive\"?",
+      "answer": "It assumes the features are independent",
+      "wrong": [
+        "It was made by students with no programming experience",
+        "It always picks the first class in the list",
+        "It uses no training data at all"
+      ],
+      "explanation": "It still often works well for text."
+    }
+  },
+  {
+    "category": "Области",
+    "question": "Која област се занимава со разбирање и создавање на човечки јазик?",
+    "answer": "Обработка на природен јазик (NLP)",
+    "wrong": [
+      "Компјутерски вид",
+      "Роботика",
+      "Компјутерска графика"
+    ],
+    "explanation": "Примери се превод, резиме и одговарање на прашања.",
+    "en": {
+      "question": "Which field deals with understanding and generating human language?",
+      "answer": "Natural language processing (NLP)",
+      "wrong": [
+        "Computer vision",
+        "Robotics",
+        "Computer graphics"
+      ],
+      "explanation": "Examples are translation, summarising and question answering."
+    }
+  },
+  {
+    "category": "Области",
+    "question": "Што прави анализата на чувства (sentiment analysis)?",
+    "answer": "Проценува дали текстот е позитивен или негативен",
+    "wrong": [
+      "Го мери пулсот на авторот додека пишува",
+      "Проверува дали текстот е препишан",
+      "Ги наоѓа правописните грешки"
+    ],
+    "explanation": "Компаниите ја користат за прегледи на производи.",
+    "en": {
+      "question": "What does sentiment analysis do?",
+      "answer": "It judges whether a text is positive or negative",
+      "wrong": [
+        "It measures the author's pulse while writing",
+        "It checks whether the text was copied",
+        "It finds spelling mistakes"
+      ],
+      "explanation": "Companies use it on product reviews."
+    }
+  },
+  {
+    "category": "Области",
+    "question": "Зошто реченицата „Го видов човекот со двоглед“ е тешка за компјутер?",
+    "answer": "Не е јасно кој го има двогледот",
+    "wrong": [
+      "Содржи премногу букви",
+      "Нема глагол",
+      "Зборот „двоглед“ не постои"
+    ],
+    "explanation": "Ваквата двосмисленост луѓето ја решаваат според контекст.",
+    "en": {
+      "question": "Why is the sentence \"I saw the man with the binoculars\" hard for a computer?",
+      "answer": "It is unclear who has the binoculars",
+      "wrong": [
+        "It has too many letters",
+        "It has no verb",
+        "The word \"binoculars\" does not exist"
+      ],
+      "explanation": "People resolve such ambiguity from context."
+    }
+  },
+  {
+    "category": "Области",
+    "question": "Што истражува областа „планирање“ во вештачката интелигенција?",
+    "answer": "Наоѓање редослед на дејства до целта",
+    "wrong": [
+      "Цртање планови за згради со помош на компјутер",
+      "Закажување состаноци преку е-пошта",
+      "Предвидување на времето за следната недела"
+    ],
+    "explanation": "Се користи за роботи, логистика и вселенски мисии.",
+    "en": {
+      "question": "What does the AI field of planning study?",
+      "answer": "Finding a sequence of actions to reach a goal",
+      "wrong": [
+        "Drawing building plans with the help of a computer",
+        "Booking meetings by email",
+        "Forecasting the weather for next week"
+      ],
+      "explanation": "It is used for robots, logistics and space missions."
+    }
+  },
+  {
+    "category": "Области",
+    "question": "Што опишува судоку како проблем со ограничувања (CSP)?",
+    "answer": "Променливи, нивни вредности и правила што мора да важат",
+    "wrong": [
+      "Противник што игра против тебе",
+      "Непозната случајна средина",
+      "Награда за секој потег"
+    ],
+    "explanation": "Полињата се променливи, а броевите 1–9 вредности.",
+    "en": {
+      "question": "What describes Sudoku as a constraint satisfaction problem (CSP)?",
+      "answer": "Variables, their values and rules that must hold",
+      "wrong": [
+        "An opponent playing against you",
+        "An unknown random environment",
+        "A reward for every move"
+      ],
+      "explanation": "Cells are variables and the digits 1–9 are values."
+    }
+  },
+  {
+    "category": "Оптимизација и еволуција",
+    "question": "Од што е инспириран генетскиот алгоритам?",
+    "answer": "Од природната селекција",
+    "wrong": [
+      "Од движењето на планетите",
+      "Од протокот на вода",
+      "Од кристалите"
+    ],
+    "explanation": "Подобрите решенија се комбинираат и малку се менуваат.",
+    "en": {
+      "question": "What inspired the genetic algorithm?",
+      "answer": "Natural selection",
+      "wrong": [
+        "The motion of planets",
+        "The flow of water",
+        "Crystals"
+      ],
+      "explanation": "Better solutions are combined and slightly changed."
+    }
+  },
+  {
+    "category": "Оптимизација и еволуција",
+    "question": "Што прави мутацијата во генетски алгоритам?",
+    "answer": "Внесува случајна промена за нови можности",
+    "wrong": [
+      "Ги брише сите решенија и почнува од почеток",
+      "Го избира најдоброто решение од популацијата",
+      "Го запира алгоритмот по одредено време"
+    ],
+    "explanation": "Без неа популацијата брзо станува еднолична.",
+    "en": {
+      "question": "What does mutation do in a genetic algorithm?",
+      "answer": "It introduces a random change to explore new options",
+      "wrong": [
+        "It deletes all solutions and starts from scratch",
+        "It selects the best solution in the population",
+        "It stops the algorithm after a set time"
+      ],
+      "explanation": "Without it the population quickly becomes uniform."
+    }
+  },
+  {
+    "category": "Оптимизација и еволуција",
+    "question": "Решенијата 111000 и 000111 се вкрстуваат на средина. Кое дете е можно?",
+    "answer": "111111",
+    "wrong": [
+      "101010",
+      "100001",
+      "011110"
+    ],
+    "explanation": "Првата половина е од првото (111), втората од второто (111).",
+    "en": {
+      "question": "Solutions 111000 and 000111 are crossed over in the middle. Which child is possible?",
+      "answer": "111111",
+      "wrong": [
+        "101010",
+        "100001",
+        "011110"
+      ],
+      "explanation": "The first half comes from the first (111), the second from the second (111)."
+    }
+  },
+  {
+    "category": "Оптимизација и еволуција",
+    "question": "Зошто симулираното калење понекогаш прифаќа полошо решение?",
+    "answer": "За да излезе од локален оптимум",
+    "wrong": [
+      "За да заврши порано",
+      "За да заштеди меморија",
+      "Поради грешка во кодот"
+    ],
+    "explanation": "Веројатноста се намалува како што „температурата“ опаѓа.",
+    "en": {
+      "question": "Why does simulated annealing sometimes accept a worse solution?",
+      "answer": "To escape a local optimum",
+      "wrong": [
+        "To finish earlier",
+        "To save memory",
+        "Because of a bug"
+      ],
+      "explanation": "The probability falls as the \"temperature\" drops."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Што е дилемата „истражување наспроти искористување“?",
+    "answer": "Дали да се проба ново или да се користи познатото најдобро",
+    "wrong": [
+      "Дали да се учи дење или ноќе",
+      "Дали да се користи еден или два робота",
+      "Дали да се платат истражувачите"
+    ],
+    "explanation": "Премногу истражување губи поени, а премалку може да пропушти подобро.",
+    "en": {
+      "question": "What is the \"exploration vs exploitation\" dilemma?",
+      "answer": "Whether to try something new or use the best known",
+      "wrong": [
+        "Whether to learn by day or by night",
+        "Whether to use one or two robots",
+        "Whether to pay the researchers"
+      ],
+      "explanation": "Too much exploration loses points, too little may miss something better."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Што е политика (policy) кај учење со поттикнување?",
+    "answer": "Правило кое дејство се избира во секоја состојба",
+    "wrong": [
+      "Закон за роботи",
+      "Вкупен број поени",
+      "Список на грешки"
+    ],
+    "explanation": "Целта е да се најде политика со најголема очекувана награда.",
+    "en": {
+      "question": "What is a policy in reinforcement learning?",
+      "answer": "A rule for which action to take in each state",
+      "wrong": [
+        "A law about robots",
+        "The total number of points",
+        "A list of errors"
+      ],
+      "explanation": "The aim is to find the policy with the greatest expected reward."
+    }
+  },
+  {
+    "category": "Учење со поттикнување",
+    "question": "Агент во игра со чамец се врти во круг собирајќи поени наместо да ја заврши трката. Што е причината?",
+    "answer": "Наградата не ја опишува вистинската цел",
+    "wrong": [
+      "Чамецот е расипан",
+      "Агентот е уморен",
+      "Играта нема крај"
+    ],
+    "explanation": "Ова се вика „измамување на наградата“ (reward hacking).",
+    "en": {
+      "question": "An agent in a boat game circles to collect points instead of finishing the race. What is the cause?",
+      "answer": "The reward does not describe the real goal",
+      "wrong": [
+        "The boat is broken",
+        "The agent is tired",
+        "The game has no end"
+      ],
+      "explanation": "This is called reward hacking."
+    }
+  },
+  {
+    "category": "Историски пресврти",
+    "question": "Кинеска соба: човек следи упатство и одговара на кинески без да го разбира. Што сака да покаже Џон Серл?",
+    "answer": "Следење правила не е исто со разбирање",
+    "wrong": [
+      "Кинескиот е најтежок јазик",
+      "Компјутерите побрзо преведуваат",
+      "Секој може да научи јазик од книга"
+    ],
+    "explanation": "Мисловниот експеримент е од 1980 година и сè уште предизвикува расправи.",
+    "en": {
+      "question": "The Chinese Room: a person follows a manual and answers in Chinese without understanding it. What does John Searle want to show?",
+      "answer": "Following rules is not the same as understanding",
+      "wrong": [
+        "Chinese is the hardest language",
+        "Computers translate faster",
+        "Anyone can learn a language from a book"
+      ],
+      "explanation": "The thought experiment dates from 1980 and is still debated."
+    }
+  },
+  {
+    "category": "Историски пресврти",
+    "question": "Што бил перцептронот на Френк Розенблат (1958)?",
+    "answer": "Рана вештачка невронска мрежа што учи",
+    "wrong": [
+      "Прв робот што оди на две нозе",
+      "Програма за шах",
+      "Прв компјутерски вирус"
+    ],
+    "explanation": "Имал еден слој и можел да раздвојува само линеарно раздвојливи класи.",
+    "en": {
+      "question": "What was Frank Rosenblatt's perceptron (1958)?",
+      "answer": "An early artificial neural network that learns",
+      "wrong": [
+        "The first robot walking on two legs",
+        "A chess program",
+        "The first computer virus"
+      ],
+      "explanation": "It had one layer and could separate only linearly separable classes."
+    }
+  },
+  {
+    "category": "Историски пресврти",
+    "question": "Што забележува „парадоксот на Моравец“?",
+    "answer": "Лесното за дете често е тешко за машина",
+    "wrong": [
+      "Машините се замораат побрзо од луѓето",
+      "Подобар хардвер дава полоши резултати",
+      "Секој робот на крај се расипува"
+    ],
+    "explanation": "Одење и препознавање лица биле потешки од шах.",
+    "en": {
+      "question": "What does Moravec's paradox observe?",
+      "answer": "What is easy for a child is often hard for a machine",
+      "wrong": [
+        "Machines tire faster than people",
+        "Better hardware gives worse results",
+        "Every robot breaks down eventually"
+      ],
+      "explanation": "Walking and recognising faces turned out harder than chess."
+    }
+  },
+  {
+    "category": "Историски пресврти",
+    "question": "Кои два фактора најмногу го овозможија напредокот по 2010 година?",
+    "answer": "Големи податоци и моќни графички процесори",
+    "wrong": [
+      "Помали екрани и подолги кабли",
+      "Помалку корисници и побавен интернет",
+      "Печатени книги и дискети"
+    ],
+    "explanation": "Идеите за невронски мрежи биле постари со децении.",
+    "en": {
+      "question": "Which two factors most enabled progress after 2010?",
+      "answer": "Large datasets and powerful graphics processors",
+      "wrong": [
+        "Smaller screens and longer cables",
+        "Fewer users and slower internet",
+        "Printed books and floppy disks"
+      ],
+      "explanation": "The ideas behind neural networks were decades older."
+    }
+  },
+  {
+    "category": "Историски пресврти",
+    "question": "Што е „општа вештачка интелигенција“ (AGI)?",
+    "answer": "Замислен систем што би решавал задачи како човек во речиси сите области",
+    "wrong": [
+      "Секој систем што може да се купи јавно",
+      "Систем што работи на обичен компјутер",
+      "Систем што го користи општата јавност"
+    ],
+    "explanation": "Нема согласност кога и дали ќе биде постигната.",
+    "en": {
+      "question": "What is \"artificial general intelligence\" (AGI)?",
+      "answer": "An imagined system matching humans across almost all fields",
+      "wrong": [
+        "Any system that can be bought publicly",
+        "A system that runs on an ordinary computer",
+        "A system used by the general public"
+      ],
+      "explanation": "There is no agreement on when or whether it will be achieved."
+    }
+  },
+  {
+    "category": "Избор на пристап",
+    "question": "Треба да се пресмета ДДВ според закон. Кој пристап е најдобар?",
+    "answer": "Обична програма со точни правила",
+    "wrong": [
+      "Невронска мрежа учена од фактури",
+      "Генетски алгоритам",
+      "Учење со поттикнување"
+    ],
+    "explanation": "Кога правилото е точно познато, не е потребно учење.",
+    "en": {
+      "question": "VAT must be calculated according to the law. Which approach is best?",
+      "answer": "An ordinary program with exact rules",
+      "wrong": [
+        "A neural network trained on invoices",
+        "A genetic algorithm",
+        "Reinforcement learning"
+      ],
+      "explanation": "When the rule is known exactly, no learning is needed."
+    }
+  },
+  {
+    "category": "Избор на пристап",
+    "question": "Треба да се препознае рачно напишана цифра. Зошто рачните правила се слаб избор?",
+    "answer": "Секој пишува различно, па правилата би биле безброј",
+    "wrong": [
+      "Цифрите се само десет",
+      "Компјутерот не чита слики",
+      "Правилата се забранети"
+    ],
+    "explanation": "Затоа е подобро системот да учи од примери.",
+    "en": {
+      "question": "A handwritten digit must be recognised. Why are hand-written rules a poor choice?",
+      "answer": "Everyone writes differently, so the rules would be endless",
+      "wrong": [
+        "There are only ten digits",
+        "Computers cannot read images",
+        "Rules are forbidden"
+      ],
+      "explanation": "That is why it is better to learn from examples."
+    }
+  },
+  {
+    "category": "Избор на пристап",
+    "question": "Зошто е корисно да се спореди нов модел со едноставна основа (baseline)?",
+    "answer": "За да се види дали сложеноста навистина помага",
+    "wrong": [
+      "За да се троши повеќе време",
+      "За да се скрие лош резултат",
+      "За да не треба тест-податоци"
+    ],
+    "explanation": "Ако едноставно правило дава ист резултат, сложениот модел не е потребен.",
+    "en": {
+      "question": "Why is it useful to compare a new model with a simple baseline?",
+      "answer": "To see whether the complexity really helps",
+      "wrong": [
+        "To spend more time",
+        "To hide a poor result",
+        "To avoid needing test data"
+      ],
+      "explanation": "If a simple rule gives the same result, the complex model is not needed."
+    }
+  },
+  {
+    "category": "Избор на пристап",
+    "question": "Систем за бројење луѓе греши во 2% од случаите, а човек во 5%. Што може да се заклучи?",
+    "answer": "Системот греши поретко во оваа задача",
+    "wrong": [
+      "Системот е паметен колку човек",
+      "Човекот не е потребен никаде",
+      "Системот нема да згреши"
+    ],
+    "explanation": "Резултатот важи само за таа задача и тие услови.",
+    "en": {
+      "question": "A people-counting system errs in 2% of cases and a human in 5%. What can be concluded?",
+      "answer": "The system errs less often at this task",
+      "wrong": [
+        "The system is as smart as a human",
+        "Humans are not needed anywhere",
+        "The system will never err"
+      ],
+      "explanation": "The result holds only for that task and those conditions."
+    }
+  }
+]

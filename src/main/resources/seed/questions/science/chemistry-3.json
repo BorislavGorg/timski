@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Периоден систем",
+    "question": "Кој е атомскиот број на јаглеродот?",
+    "answer": "6",
+    "wrong": [
+      "12",
+      "8",
+      "4"
+    ],
+    "explanation": "12 е масовниот број на најчестиот изотоп, јаглерод-12, а не атомскиот број.",
+    "en": {
+      "question": "What is the atomic number of carbon?",
+      "answer": "6",
+      "wrong": [
+        "12",
+        "8",
+        "4"
+      ],
+      "explanation": "12 is the mass number of the most common isotope, carbon-12, not the atomic number."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој елемент има најголема електронегативност?",
+    "answer": "Флуор",
+    "wrong": [
+      "Кислород",
+      "Хлор",
+      "Азот"
+    ],
+    "explanation": "Флуорот има вредност од околу 4,0 на Полинговата скала.",
+    "en": {
+      "question": "Which element has the highest electronegativity?",
+      "answer": "Fluorine",
+      "wrong": [
+        "Oxygen",
+        "Chlorine",
+        "Nitrogen"
+      ],
+      "explanation": "Fluorine has a value of about 4.0 on the Pauling scale."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Колку хемиски елементи има во периодниот систем со официјално потврдени имиња?",
+    "answer": "118",
+    "wrong": [
+      "108",
+      "112",
+      "126"
+    ],
+    "explanation": "Последните четири (нихониум, московиум, тенесин и оганесон) добија имиња во 2016 година.",
+    "en": {
+      "question": "How many chemical elements with officially confirmed names are in the periodic table?",
+      "answer": "118",
+      "wrong": [
+        "108",
+        "112",
+        "126"
+      ],
+      "explanation": "The last four (nihonium, moscovium, tennessine and oganesson) were named in 2016."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој елемент е наречен во чест на Дмитриј Менделеев?",
+    "answer": "Менделевиум",
+    "wrong": [
+      "Ајнштајниум",
+      "Нобелиум",
+      "Кириум"
+    ],
+    "explanation": "Менделевиумот има атомски број 101.",
+    "en": {
+      "question": "Which element is named in honour of Dmitri Mendeleev?",
+      "answer": "Mendelevium",
+      "wrong": [
+        "Einsteinium",
+        "Nobelium",
+        "Curium"
+      ],
+      "explanation": "Mendelevium has atomic number 101."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој елемент има најголем атомски број меѓу официјално именуваните?",
+    "answer": "Оганесон",
+    "wrong": [
+      "Тенесин",
+      "Московиум",
+      "Ливерморијум"
+    ],
+    "explanation": "Оганесонот има атомски број 118 и е наречен по рускиот физичар Јуриј Оганесјан.",
+    "en": {
+      "question": "Which officially named element has the highest atomic number?",
+      "answer": "Oganesson",
+      "wrong": [
+        "Tennessine",
+        "Moscovium",
+        "Livermorium"
+      ],
+      "explanation": "Oganesson has atomic number 118 and is named after the Russian physicist Yuri Oganessian."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Во која група на периодниот систем се наоѓаат алкалните метали?",
+    "answer": "Во првата",
+    "wrong": [
+      "Во втората",
+      "Во седумнаесеттата",
+      "Во осумнаесеттата"
+    ],
+    "explanation": "Тоа се литиум, натриум, калиум, рубидиум, цезиум и франциум.",
+    "en": {
+      "question": "In which group of the periodic table are the alkali metals?",
+      "answer": "The first",
+      "wrong": [
+        "The second",
+        "The seventeenth",
+        "The eighteenth"
+      ],
+      "explanation": "They are lithium, sodium, potassium, rubidium, caesium and francium."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Како се викаат елементите од 17-тата група, како флуорот и хлорот?",
+    "answer": "Халогени елементи",
+    "wrong": [
+      "Благородни гасови",
+      "Халкогени елементи",
+      "Лантаниди"
+    ],
+    "explanation": "Името значи „солотворци“, затоа што со металите градат соли.",
+    "en": {
+      "question": "What are the elements of group 17, such as fluorine and chlorine, called?",
+      "answer": "Halogens",
+      "wrong": [
+        "Noble gases",
+        "Chalcogens",
+        "Lanthanides"
+      ],
+      "explanation": "The name means \"salt makers\", because they form salts with metals."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој метал е познат по голема јачина при мала маса и се користи за медицински импланти?",
+    "answer": "Титаниум",
+    "wrong": [
+      "Олово",
+      "Бакар",
+      "Цинк"
+    ],
+    "explanation": "Титаниумот не кородира и добро се поднесува од човечкото тело.",
+    "en": {
+      "question": "Which metal is known for its great strength and low mass and is used for medical implants?",
+      "answer": "Titanium",
+      "wrong": [
+        "Lead",
+        "Copper",
+        "Zinc"
+      ],
+      "explanation": "Titanium does not corrode and is well tolerated by the human body."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој метал се добива од рудата боксит?",
+    "answer": "Алуминиум",
+    "wrong": [
+      "Железо",
+      "Бакар",
+      "Цинк"
+    ],
+    "explanation": "Алуминиумот се добива со електролиза на алуминиум оксид растопен во криолит.",
+    "en": {
+      "question": "Which metal is obtained from the ore bauxite?",
+      "answer": "Aluminium",
+      "wrong": [
+        "Iron",
+        "Copper",
+        "Zinc"
+      ],
+      "explanation": "Aluminium is obtained by the electrolysis of aluminium oxide dissolved in molten cryolite."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Од кој минерал најчесто се добива живата?",
+    "answer": "Цинабарит",
+    "wrong": [
+      "Галенит",
+      "Хематит",
+      "Боксит"
+    ],
+    "explanation": "Галенитот е руда на олово, а хематитот на железо.",
+    "en": {
+      "question": "From which mineral is mercury most often obtained?",
+      "answer": "Cinnabar",
+      "wrong": [
+        "Galena",
+        "Haematite",
+        "Bauxite"
+      ],
+      "explanation": "Galena is an ore of lead, and haematite an ore of iron."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој елемент го издвоил Хенри Кевендиш во 1766 година и го нарекол „запалив воздух“?",
+    "answer": "Водород",
+    "wrong": [
+      "Кислород",
+      "Азот",
+      "Хлор"
+    ],
+    "explanation": "Името водород значи „тој што создава вода“, бидејќи при горењето дава вода.",
+    "en": {
+      "question": "Which element did Henry Cavendish isolate in 1766 and call \"inflammable air\"?",
+      "answer": "Hydrogen",
+      "wrong": [
+        "Oxygen",
+        "Nitrogen",
+        "Chlorine"
+      ],
+      "explanation": "The name hydrogen means \"water former\", because it gives water when it burns."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој шведски хемичар го открил кислородот независно од Џозеф Пристли?",
+    "answer": "Карл Вилхелм Шеле",
+    "wrong": [
+      "Јенс Јакоб Берцелиус",
+      "Алфред Нобел",
+      "Свенте Арениус"
+    ],
+    "explanation": "Шеле го добил кислородот околу 1772 година, но резултатите ги објавил по Пристли.",
+    "en": {
+      "question": "Which Swedish chemist discovered oxygen independently of Joseph Priestley?",
+      "answer": "Carl Wilhelm Scheele",
+      "wrong": [
+        "Jöns Jacob Berzelius",
+        "Alfred Nobel",
+        "Svante Arrhenius"
+      ],
+      "explanation": "Scheele obtained oxygen around 1772 but published his results after Priestley."
+    }
+  },
+  {
+    "category": "Хемиски врски и структура",
+    "question": "Каква е хибридизацијата на јаглеродот во молекулата метан?",
+    "answer": "sp³",
+    "wrong": [
+      "sp²",
+      "sp",
+      "dsp²"
+    ],
+    "explanation": "Четирите врски се насочени кон темињата на тетраедар, со агол од околу 109,5°.",
+    "en": {
+      "question": "What is the hybridisation of carbon in the methane molecule?",
+      "answer": "sp³",
+      "wrong": [
+        "sp²",
+        "sp",
+        "dsp²"
+      ],
+      "explanation": "The four bonds point to the corners of a tetrahedron, with an angle of about 109.5°."
+    }
+  },
+  {
+    "category": "Хемиски врски и структура",
+    "question": "Колкав е аголот меѓу врските во молекулата на водата, приближно?",
+    "answer": "104,5°",
+    "wrong": [
+      "90°",
+      "180°",
+      "120°"
+    ],
+    "explanation": "Слободните електронски парови на кислородот ги „туркаат“ врските, па аголот е помал од тетраедарскиот.",
+    "en": {
+      "question": "What is the approximate angle between the bonds in the water molecule?",
+      "answer": "104.5°",
+      "wrong": [
+        "90°",
+        "180°",
+        "120°"
+      ],
+      "explanation": "The lone electron pairs of oxygen \"push\" the bonds, so the angle is smaller than the tetrahedral one."
+    }
+  },
+  {
+    "category": "Хемиски врски и структура",
+    "question": "Која врска е причина водата да има неочекувано висока точка на вриење?",
+    "answer": "Водородната врска меѓу молекулите",
+    "wrong": [
+      "Јонската врска",
+      "Металната врска",
+      "Ковалентната врска меѓу два атома кислород"
+    ],
+    "explanation": "За раскинување на водородните врски меѓу молекулите е потребна дополнителна енергија.",
+    "en": {
+      "question": "Which bond is the reason why water has an unexpectedly high boiling point?",
+      "answer": "The hydrogen bond between molecules",
+      "wrong": [
+        "The ionic bond",
+        "The metallic bond",
+        "The covalent bond between two oxygen atoms"
+      ],
+      "explanation": "Extra energy is needed to break the hydrogen bonds between the molecules."
+    }
+  },
+  {
+    "category": "Хемиски врски и структура",
+    "question": "Каква е структурата на бензенот, која според легендата му се присонила на хемичарот во облик на змија што си ја гризе опашката?",
+    "answer": "Прстен од шест атоми јаглерод",
+    "wrong": [
+      "Права низа од шест атоми јаглерод",
+      "Тетраедар",
+      "Двоен спирален синџир"
+    ],
+    "explanation": "Структурата ја предложил германскиот хемичар Аугуст Кекуле во 1865 година.",
+    "en": {
+      "question": "What is the structure of benzene, which according to legend came to a chemist in a dream as a snake biting its own tail?",
+      "answer": "A ring of six carbon atoms",
+      "wrong": [
+        "A straight chain of six carbon atoms",
+        "A tetrahedron",
+        "A double spiral chain"
+      ],
+      "explanation": "The structure was proposed by the German chemist August Kekulé in 1865."
+    }
+  },
+  {
+    "category": "Хемиски врски и структура",
+    "question": "Кој облик на јаглерод е составен од само еден слој атоми и за него е доделена Нобелова награда за физика во 2010 година?",
+    "answer": "Графен",
+    "wrong": [
+      "Фулерен",
+      "Графит",
+      "Јаглеродна наноцевка"
+    ],
+    "explanation": "Наградата ја добија Андре Гејм и Константин Новоселов.",
+    "en": {
+      "question": "Which form of carbon consists of a single layer of atoms and brought a Nobel Prize in Physics in 2010?",
+      "answer": "Graphene",
+      "wrong": [
+        "Fullerene",
+        "Graphite",
+        "Carbon nanotube"
+      ],
+      "explanation": "The prize went to Andre Geim and Konstantin Novoselov."
+    }
+  },
+  {
+    "category": "Хемиски врски и структура",
+    "question": "Како се вика молекулата C₆₀, која има облик на фудбалска топка?",
+    "answer": "Фулерен (бакибол)",
+    "wrong": [
+      "Графен",
+      "Бензен",
+      "Циклохексан"
+    ],
+    "explanation": "Наречена е по архитектот Бакминстер Фулер, познат по геодезиските куполи.",
+    "en": {
+      "question": "What is the C₆₀ molecule, which is shaped like a football, called?",
+      "answer": "Fullerene (buckyball)",
+      "wrong": [
+        "Graphene",
+        "Benzene",
+        "Cyclohexane"
+      ],
+      "explanation": "It is named after the architect Buckminster Fuller, known for his geodesic domes."
+    }
+  },
+  {
+    "category": "Хемиски врски и структура",
+    "question": "Што се изомери?",
+    "answer": "Соединенија со иста молекулска формула, а различна структура",
+    "wrong": [
+      "Атоми на ист елемент со различен број неутрони",
+      "Различни облици на ист елемент",
+      "Соединенија со иста структура, а различна маса"
+    ],
+    "explanation": "Етанолот и диметил етерот, на пример, имаат иста формула C₂H₆O.",
+    "en": {
+      "question": "What are isomers?",
+      "answer": "Compounds with the same molecular formula but a different structure",
+      "wrong": [
+        "Atoms of the same element with different numbers of neutrons",
+        "Different forms of the same element",
+        "Compounds with the same structure but a different mass"
+      ],
+      "explanation": "Ethanol and dimethyl ether, for example, have the same formula, C₂H₆O."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Кој принцип вели дека систем во рамнотежа се спротивставува на промената на условите?",
+    "answer": "Ле Шателјеовиот принцип",
+    "wrong": [
+      "Хесовиот закон",
+      "Паулиевиот принцип",
+      "Рауловиот закон"
+    ],
+    "explanation": "Ако се зголеми притисокот, рамнотежата се поместува кон страната со помалку молекули гас.",
+    "en": {
+      "question": "Which principle states that a system in equilibrium opposes a change in conditions?",
+      "answer": "Le Chatelier's principle",
+      "wrong": [
+        "Hess's law",
+        "The Pauli principle",
+        "Raoult's law"
+      ],
+      "explanation": "If the pressure increases, the equilibrium shifts to the side with fewer gas molecules."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Со кој индустриски процес се добива амонијак од азот и водород?",
+    "answer": "Хабер–Бошовиот процес",
+    "wrong": [
+      "Контактниот процес",
+      "Солвеовиот процес",
+      "Оствалдовиот процес"
+    ],
+    "explanation": "Процесот овозможил масовно производство на вештачки ѓубрива; Оствалдовиот процес дава азотна киселина.",
+    "en": {
+      "question": "Which industrial process produces ammonia from nitrogen and hydrogen?",
+      "answer": "The Haber–Bosch process",
+      "wrong": [
+        "The contact process",
+        "The Solvay process",
+        "The Ostwald process"
+      ],
+      "explanation": "The process made mass production of artificial fertilisers possible; the Ostwald process gives nitric acid."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Со кој индустриски процес се добива сулфурна киселина?",
+    "answer": "Контактниот процес",
+    "wrong": [
+      "Хабер–Бошовиот процес",
+      "Солвеовиот процес",
+      "Баеровиот процес"
+    ],
+    "explanation": "Сулфур диоксидот се оксидира во сулфур триоксид со катализатор ванадиум(V) оксид.",
+    "en": {
+      "question": "Which industrial process produces sulphuric acid?",
+      "answer": "The contact process",
+      "wrong": [
+        "The Haber–Bosch process",
+        "The Solvay process",
+        "The Bayer process"
+      ],
+      "explanation": "Sulphur dioxide is oxidised to sulphur trioxide with a vanadium(V) oxide catalyst."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Кој закон вели дека вкупната промена на енталпијата не зависи од патот на реакцијата?",
+    "answer": "Хесовиот закон",
+    "wrong": [
+      "Шарловиот закон",
+      "Законот за дејство на масите",
+      "Фарадеевиот закон"
+    ],
+    "explanation": "Затоа енталпиите на реакциите може да се собираат исто како хемиските равенки.",
+    "en": {
+      "question": "Which law states that the total enthalpy change does not depend on the route of the reaction?",
+      "answer": "Hess's law",
+      "wrong": [
+        "Charles's law",
+        "The law of mass action",
+        "Faraday's law"
+      ],
+      "explanation": "That is why reaction enthalpies can be added together just like chemical equations."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Колку молови кислород се потребни за целосно согорување на еден мол метан?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+    "en": {
+      "question": "How many moles of oxygen are needed for the complete combustion of one mole of methane?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "CH₄ + 2 O₂ → CO₂ + 2 H₂O."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Што е оксидација во поглед на електроните?",
+    "answer": "Губење електрони",
+    "wrong": [
+      "Примање електрони",
+      "Губење протони",
+      "Примање неутрони"
+    ],
+    "explanation": "Редукцијата е примање електрони, а двата процеса секогаш се одвиваат заедно.",
+    "en": {
+      "question": "What is oxidation in terms of electrons?",
+      "answer": "Loss of electrons",
+      "wrong": [
+        "Gain of electrons",
+        "Loss of protons",
+        "Gain of neutrons"
+      ],
+      "explanation": "Reduction is the gain of electrons, and the two processes always take place together."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Колкав е pH на раствор во кој концентрацијата на H⁺ јони е 0,001 mol/L?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "11",
+      "0,001"
+    ],
+    "explanation": "pH е негативен декаден логаритам од концентрацијата: −log(10⁻³) = 3.",
+    "en": {
+      "question": "What is the pH of a solution in which the concentration of H⁺ ions is 0.001 mol/L?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "11",
+        "0.001"
+      ],
+      "explanation": "pH is the negative base-ten logarithm of the concentration: −log(10⁻³) = 3."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Кој научник ги дефинирал киселините како супстанции што во вода даваат H⁺ јони?",
+    "answer": "Свенте Арениус",
+    "wrong": [
+      "Јоханес Бренстед",
+      "Гилберт Луис",
+      "Лајнус Полинг"
+    ],
+    "explanation": "Арениус ја добил Нобеловата награда за хемија за 1903 година за теоријата на електролитичка дисоцијација.",
+    "en": {
+      "question": "Which scientist defined acids as substances that give H⁺ ions in water?",
+      "answer": "Svante Arrhenius",
+      "wrong": [
+        "Johannes Brønsted",
+        "Gilbert Lewis",
+        "Linus Pauling"
+      ],
+      "explanation": "Arrhenius received the Nobel Prize in Chemistry for 1903 for the theory of electrolytic dissociation."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Кој дански хемичар ја вовел pH-скалата во 1909 година?",
+    "answer": "Серен Серенсен",
+    "wrong": [
+      "Нилс Бор",
+      "Јоханес Бренстед",
+      "Хенрик Дам"
+    ],
+    "explanation": "Серенсен ја развил скалата во лабораторијата Карлсберг во Копенхаген.",
+    "en": {
+      "question": "Which Danish chemist introduced the pH scale in 1909?",
+      "answer": "Søren Sørensen",
+      "wrong": [
+        "Niels Bohr",
+        "Johannes Brønsted",
+        "Henrik Dam"
+      ],
+      "explanation": "Sørensen developed the scale at the Carlsberg Laboratory in Copenhagen."
+    }
+  },
+  {
+    "category": "Реакции и рамнотежа",
+    "question": "Колкав е моларниот волумен на идеален гас при нормални услови (0 °C и 101,3 kPa)?",
+    "answer": "Околу 22,4 L",
+    "wrong": [
+      "Околу 1 L",
+      "Околу 6,02 L",
+      "Околу 44,8 L"
+    ],
+    "explanation": "Еден мол од кој било идеален гас при нормални услови зафаќа околу 22,4 литри.",
+    "en": {
+      "question": "What is the molar volume of an ideal gas under standard conditions (0 °C and 101.3 kPa)?",
+      "answer": "About 22.4 L",
+      "wrong": [
+        "About 1 L",
+        "About 6.02 L",
+        "About 44.8 L"
+      ],
+      "explanation": "One mole of any ideal gas under standard conditions takes up about 22.4 litres."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Која функционална група ја имаат сите алкохоли?",
+    "answer": "Хидроксилна (−OH)",
+    "wrong": [
+      "Карбоксилна (−COOH)",
+      "Амино (−NH₂)",
+      "Карбонилна (C=O)"
+    ],
+    "explanation": "Карбоксилната група е карактеристична за органските киселини.",
+    "en": {
+      "question": "Which functional group do all alcohols have?",
+      "answer": "Hydroxyl (−OH)",
+      "wrong": [
+        "Carboxyl (−COOH)",
+        "Amino (−NH₂)",
+        "Carbonyl (C=O)"
+      ],
+      "explanation": "The carboxyl group is typical of organic acids."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кој германски хемичар во 1828 година ја синтетизирал уреата и покажал дека органски соединенија може да се добијат во лабораторија?",
+    "answer": "Фридрих Велер",
+    "wrong": [
+      "Јустус фон Либиг",
+      "Аугуст Кекуле",
+      "Роберт Бунзен"
+    ],
+    "explanation": "Синтезата на уреата го побила верувањето дека за органските супстанции е потребна посебна „животна сила“.",
+    "en": {
+      "question": "Which German chemist synthesised urea in 1828 and showed that organic compounds can be made in a laboratory?",
+      "answer": "Friedrich Wöhler",
+      "wrong": [
+        "Justus von Liebig",
+        "August Kekulé",
+        "Robert Bunsen"
+      ],
+      "explanation": "The synthesis of urea disproved the belief that organic substances need a special \"vital force\"."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Како се вика реакцијата на масти со натриум хидроксид при која се добива сапун?",
+    "answer": "Сапонификација",
+    "wrong": [
+      "Естерификација",
+      "Полимеризација",
+      "Хидрогенизација"
+    ],
+    "explanation": "Покрај сапунот, при реакцијата се добива и глицерол.",
+    "en": {
+      "question": "What is the reaction of fats with sodium hydroxide that produces soap called?",
+      "answer": "Saponification",
+      "wrong": [
+        "Esterification",
+        "Polymerisation",
+        "Hydrogenation"
+      ],
+      "explanation": "Besides soap, the reaction also produces glycerol."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Како се вика реакцијата на киселина и алкохол при која се добива естер?",
+    "answer": "Естерификација",
+    "wrong": [
+      "Сапонификација",
+      "Халогенирање",
+      "Крекинг"
+    ],
+    "explanation": "Естерите често имаат пријатен овошен мирис.",
+    "en": {
+      "question": "What is the reaction of an acid and an alcohol that produces an ester called?",
+      "answer": "Esterification",
+      "wrong": [
+        "Saponification",
+        "Halogenation",
+        "Cracking"
+      ],
+      "explanation": "Esters often have a pleasant fruity smell."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Која е општата формула на алканите?",
+    "answer": "CₙH₂ₙ₊₂",
+    "wrong": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+    ],
+    "explanation": "Алкените имаат општа формула CₙH₂ₙ, а алкините CₙH₂ₙ₋₂.",
+    "en": {
+      "question": "What is the general formula of alkanes?",
+      "answer": "CₙH₂ₙ₊₂",
+      "wrong": [
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₋₂",
+        "CₙHₙ"
+      ],
+      "explanation": "Alkenes have the general formula CₙH₂ₙ, and alkynes CₙH₂ₙ₋₂."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кој јаглеводород се користи со кислород во апаратите за заварување и сечење метали?",
+    "answer": "Ацетилен (етин)",
+    "wrong": [
+      "Етилен (етен)",
+      "Етан",
+      "Пропан"
+    ],
+    "explanation": "Пламенот од ацетилен и кислород достигнува околу 3.000 °C.",
+    "en": {
+      "question": "Which hydrocarbon is used with oxygen in equipment for welding and cutting metal?",
+      "answer": "Acetylene (ethyne)",
+      "wrong": [
+        "Ethylene (ethene)",
+        "Ethane",
+        "Propane"
+      ],
+      "explanation": "The flame of acetylene and oxygen reaches about 3,000 °C."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Од кој мономер се добива пластиката PVC?",
+    "answer": "Винил хлорид",
+    "wrong": [
+      "Етилен",
+      "Стирен",
+      "Пропилен"
+    ],
+    "explanation": "PVC е кратенка за поливинил хлорид.",
+    "en": {
+      "question": "From which monomer is the plastic PVC made?",
+      "answer": "Vinyl chloride",
+      "wrong": [
+        "Ethylene",
+        "Styrene",
+        "Propylene"
+      ],
+      "explanation": "PVC is short for polyvinyl chloride."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кое синтетичко влакно, развиено во компанијата DuPont во 1930-тите, ја заменило свилата кај женските чорапи?",
+    "answer": "Најлон",
+    "wrong": [
+      "Полиестер",
+      "Кевлар",
+      "Акрил"
+    ],
+    "explanation": "Најлонот е полиамид, а првите најлонски чорапи се продавале од 1939–1940 година.",
+    "en": {
+      "question": "Which synthetic fibre, developed at DuPont in the 1930s, replaced silk in women's stockings?",
+      "answer": "Nylon",
+      "wrong": [
+        "Polyester",
+        "Kevlar",
+        "Acrylic"
+      ],
+      "explanation": "Nylon is a polyamide, and the first nylon stockings were sold in 1939–1940."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Која супстанција, откриена случајно во DuPont во 1938 година, се користи за нелеплив слој на тавите?",
+    "answer": "Тефлон (PTFE)",
+    "wrong": [
+      "Најлон",
+      "Бакелит",
+      "Силикон"
+    ],
+    "explanation": "Тефлонот го открил хемичарот Рој Планкет.",
+    "en": {
+      "question": "Which substance, discovered by accident at DuPont in 1938, is used for the non-stick coating of pans?",
+      "answer": "Teflon (PTFE)",
+      "wrong": [
+        "Nylon",
+        "Bakelite",
+        "Silicone"
+      ],
+      "explanation": "Teflon was discovered by the chemist Roy Plunkett."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кој е првиот целосно синтетички пластичен материјал, создаден во 1907 година?",
+    "answer": "Бакелит",
+    "wrong": [
+      "Целулоид",
+      "Полиетилен",
+      "Најлон"
+    ],
+    "explanation": "Бакелитот го создал хемичарот Лео Бакеланд; целулоидот е постар, но е само делумно синтетички.",
+    "en": {
+      "question": "What was the first fully synthetic plastic, created in 1907?",
+      "answer": "Bakelite",
+      "wrong": [
+        "Celluloid",
+        "Polyethylene",
+        "Nylon"
+      ],
+      "explanation": "Bakelite was created by the chemist Leo Baekeland; celluloid is older but only partly synthetic."
+    }
+  },
+  {
+    "category": "Биохемија",
+    "question": "Кој витамин хемиски е аскорбинска киселина?",
+    "answer": "Витамин C",
+    "wrong": [
+      "Витамин A",
+      "Витамин D",
+      "Витамин B12"
+    ],
+    "explanation": "Недостигот од витамин C предизвикува скорбут.",
+    "en": {
+      "question": "Which vitamin is chemically ascorbic acid?",
+      "answer": "Vitamin C",
+      "wrong": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin B12"
+      ],
+      "explanation": "A lack of vitamin C causes scurvy."
+    }
+  },
+  {
+    "category": "Биохемија",
+    "question": "Кој метал се наоѓа во центарот на молекулата хлорофил?",
+    "answer": "Магнезиум",
+    "wrong": [
+      "Железо",
+      "Бакар",
+      "Цинк"
+    ],
+    "explanation": "Во хемоглобинот, пак, централниот атом е железо.",
+    "en": {
+      "question": "Which metal is at the centre of the chlorophyll molecule?",
+      "answer": "Magnesium",
+      "wrong": [
+        "Iron",
+        "Copper",
+        "Zinc"
+      ],
+      "explanation": "In haemoglobin, on the other hand, the central atom is iron."
+    }
+  },
+  {
+    "category": "Биохемија",
+    "question": "Кој метал се наоѓа во молекулата на витаминот B12?",
+    "answer": "Кобалт",
+    "wrong": [
+      "Железо",
+      "Магнезиум",
+      "Цинк"
+    ],
+    "explanation": "Затоа витаминот B12 се вика и кобаламин.",
+    "en": {
+      "question": "Which metal is found in the vitamin B12 molecule?",
+      "answer": "Cobalt",
+      "wrong": [
+        "Iron",
+        "Magnesium",
+        "Zinc"
+      ],
+      "explanation": "That is why vitamin B12 is also called cobalamin."
+    }
+  },
+  {
+    "category": "Хемичари и откритија",
+    "question": "Кој англиски хемичар со електролиза за прв пат ги издвоил натриумот и калиумот во 1807 година?",
+    "answer": "Хамфри Деви",
+    "wrong": [
+      "Мајкл Фарадеј",
+      "Џон Далтон",
+      "Вилијам Ремзи"
+    ],
+    "explanation": "Деви бил учител и покровител на младиот Мајкл Фарадеј.",
+    "en": {
+      "question": "Which English chemist was the first to isolate sodium and potassium by electrolysis, in 1807?",
+      "answer": "Humphry Davy",
+      "wrong": [
+        "Michael Faraday",
+        "John Dalton",
+        "William Ramsay"
+      ],
+      "explanation": "Davy was the teacher and patron of the young Michael Faraday."
+    }
+  },
+  {
+    "category": "Хемичари и откритија",
+    "question": "Кој шкотски хемичар ги открил повеќето благородни гасови и ја добил Нобеловата награда за хемија во 1904 година?",
+    "answer": "Вилијам Ремзи",
+    "wrong": [
+      "Џозеф Блек",
+      "Хамфри Деви",
+      "Ернест Радерфорд"
+    ],
+    "explanation": "Ремзи ги открил аргонот (заедно со Лорд Рејли), неонот, криптонот и ксенонот.",
+    "en": {
+      "question": "Which Scottish chemist discovered most of the noble gases and won the Nobel Prize in Chemistry in 1904?",
+      "answer": "William Ramsay",
+      "wrong": [
+        "Joseph Black",
+        "Humphry Davy",
+        "Ernest Rutherford"
+      ],
+      "explanation": "Ramsay discovered argon (together with Lord Rayleigh), neon, krypton and xenon."
+    }
+  },
+  {
+    "category": "Хемичари и откритија",
+    "question": "Кој американски хемичар добил две самостојни Нобелови награди, за хемија и за мир?",
+    "answer": "Лајнус Полинг",
+    "wrong": [
+      "Глен Сиборг",
+      "Гилберт Луис",
+      "Харолд Јури"
+    ],
+    "explanation": "Полинг ја добил наградата за хемија за 1954 година, а за мир за 1962 година.",
+    "en": {
+      "question": "Which American chemist won two unshared Nobel Prizes, for chemistry and for peace?",
+      "answer": "Linus Pauling",
+      "wrong": [
+        "Glenn Seaborg",
+        "Gilbert Lewis",
+        "Harold Urey"
+      ],
+      "explanation": "Pauling received the Chemistry prize for 1954 and the Peace Prize for 1962."
+    }
+  },
+  {
+    "category": "Хемичари и откритија",
+    "question": "Кој метод за одвојување смеси го измислил ботаничарот Михаил Цвет, проучувајќи ги пигментите на растенијата?",
+    "answer": "Хроматографија",
+    "wrong": [
+      "Дестилација",
+      "Центрифугирање",
+      "Екстракција"
+    ],
+    "explanation": "Името значи „пишување со бои“, бидејќи пигментите се одделувале во обоени ленти.",
+    "en": {
+      "question": "Which method of separating mixtures was invented by the botanist Mikhail Tsvet while studying plant pigments?",
+      "answer": "Chromatography",
+      "wrong": [
+        "Distillation",
+        "Centrifugation",
+        "Extraction"
+      ],
+      "explanation": "The name means \"writing with colours\", because the pigments separated into coloured bands."
+    }
+  },
+  {
+    "category": "Хемичари и откритија",
+    "question": "По кој германски хемичар е наречен лабораторискиот гасен пламеник?",
+    "answer": "Роберт Бунзен",
+    "wrong": [
+      "Јустус фон Либиг",
+      "Фридрих Велер",
+      "Фриц Хабер"
+    ],
+    "explanation": "Бунзен заедно со Густав Кирхоф ја развил и спектралната анализа.",
+    "en": {
+      "question": "After which German chemist is the laboratory gas burner named?",
+      "answer": "Robert Bunsen",
+      "wrong": [
+        "Justus von Liebig",
+        "Friedrich Wöhler",
+        "Fritz Haber"
+      ],
+      "explanation": "Together with Gustav Kirchhoff, Bunsen also developed spectral analysis."
+    }
+  },
+  {
+    "category": "Хемичари и откритија",
+    "question": "Кој елемент е откриен во спектарот на Сонцето пред да биде пронајден на Земјата?",
+    "answer": "Хелиум",
+    "wrong": [
+      "Неон",
+      "Аргон",
+      "Водород"
+    ],
+    "explanation": "Името доаѓа од грчкиот збор helios, што значи сонце.",
+    "en": {
+      "question": "Which element was discovered in the spectrum of the Sun before it was found on Earth?",
+      "answer": "Helium",
+      "wrong": [
+        "Neon",
+        "Argon",
+        "Hydrogen"
+      ],
+      "explanation": "The name comes from the Greek word helios, meaning sun."
+    }
+  },
+  {
+    "category": "Хемичари и откритија",
+    "question": "Која киселина го нагризува стаклото и се користи за гравирање на стакло?",
+    "answer": "Флуороводородна киселина",
+    "wrong": [
+      "Сулфурна киселина",
+      "Азотна киселина",
+      "Солна киселина"
+    ],
+    "explanation": "Флуороводородната киселина реагира со силициум диоксидот од стаклото.",
+    "en": {
+      "question": "Which acid attacks glass and is used for etching it?",
+      "answer": "Hydrofluoric acid",
+      "wrong": [
+        "Sulphuric acid",
+        "Nitric acid",
+        "Hydrochloric acid"
+      ],
+      "explanation": "Hydrofluoric acid reacts with the silicon dioxide in glass."
+    }
+  },
+  {
+    "category": "Хемичари и откритија",
+    "question": "Како се вика смесата од концентрирана азотна и солна киселина што може да го раствори златото?",
+    "answer": "Царска вода",
+    "wrong": [
+      "Тешка вода",
+      "Варова вода",
+      "Бромна вода"
+    ],
+    "explanation": "Царската вода (aqua regia) се прави од азотна и солна киселина во однос 1 : 3.",
+    "en": {
+      "question": "What is the mixture of concentrated nitric and hydrochloric acid that can dissolve gold called?",
+      "answer": "Aqua regia",
+      "wrong": [
+        "Heavy water",
+        "Limewater",
+        "Bromine water"
+      ],
+      "explanation": "Aqua regia (\"royal water\") is made from nitric and hydrochloric acid in a ratio of 1 : 3."
+    }
+  }
+]

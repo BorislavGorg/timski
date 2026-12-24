@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Чекори",
+    "question": "Што е првиот чекор при решавање проблем?",
+    "answer": "Да се разбере што се бара",
+    "wrong": [
+      "Да се напише одговорот",
+      "Да се побара виновник",
+      "Да се избрише задачата"
+    ],
+    "explanation": "Без разбирање решението е случајно.",
+    "en": {
+      "question": "What is the first step in solving a problem?",
+      "answer": "Understanding what is asked",
+      "wrong": [
+        "Writing the answer",
+        "Looking for a culprit",
+        "Deleting the task"
+      ],
+      "explanation": "Without understanding, any solution is luck."
+    }
+  },
+  {
+    "category": "Чекори",
+    "question": "Што се прави по пронаоѓање решение?",
+    "answer": "Се проверува",
+    "wrong": [
+      "Се заборава",
+      "Се повторува истиот проблем",
+      "Се крие"
+    ],
+    "explanation": "Проверката открива грешки.",
+    "en": {
+      "question": "What do you do after finding a solution?",
+      "answer": "Check it",
+      "wrong": [
+        "Forget it",
+        "Repeat the same problem",
+        "Hide it"
+      ],
+      "explanation": "Checking reveals mistakes."
+    }
+  },
+  {
+    "category": "Чекори",
+    "question": "Голема задача изгледа претешка. Што помага?",
+    "answer": "Да се подели на помали делови",
+    "wrong": [
+      "Да се откаже веднаш",
+      "Да се почне од средина без план",
+      "Да се чека да се реши сама"
+    ],
+    "explanation": "Малите делови се полесни за решавање.",
+    "en": {
+      "question": "A big task looks too hard. What helps?",
+      "answer": "Splitting it into smaller parts",
+      "wrong": [
+        "Giving up at once",
+        "Starting in the middle without a plan",
+        "Waiting for it to solve itself"
+      ],
+      "explanation": "Small parts are easier to handle."
+    }
+  },
+  {
+    "category": "Чекори",
+    "question": "По кој редослед се прави чај?",
+    "answer": "Врие вода, се става чај, се чека, се пие",
+    "wrong": [
+      "Се пие, врие вода, се става чај",
+      "Се чека, се пие, врие вода",
+      "Се става чај, се пие, врие вода"
+    ],
+    "explanation": "Секој чекор зависи од претходниот.",
+    "en": {
+      "question": "In what order is tea made?",
+      "answer": "Boil water, add tea, wait, drink",
+      "wrong": [
+        "Drink, boil water, add tea",
+        "Wait, drink, boil water",
+        "Add tea, drink, boil water"
+      ],
+      "explanation": "Each step depends on the one before."
+    }
+  },
+  {
+    "category": "Чекори",
+    "question": "Рецептот е за 2 лица, а имаш 6 гости. Со колку се множат состојките?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "6",
+      "2"
+    ],
+    "explanation": "6 : 2.",
+    "en": {
+      "question": "A recipe serves 2 and you have 6 guests. By what do you multiply the ingredients?",
+      "answer": "3",
+      "wrong": [
+        "4",
+        "6",
+        "2"
+      ],
+      "explanation": "6 ÷ 2."
+    }
+  },
+  {
+    "category": "Чекори",
+    "question": "Првиот обид не успеа. Што е најкорисно?",
+    "answer": "Да се види што не функционирало и да се смени",
+    "wrong": [
+      "Да се повтори сè исто",
+      "Да се обвини алатот",
+      "Да се престане засекогаш"
+    ],
+    "explanation": "Грешката е информација.",
+    "en": {
+      "question": "The first attempt failed. What is most useful?",
+      "answer": "Seeing what did not work and changing it",
+      "wrong": [
+        "Repeating everything the same",
+        "Blaming the tool",
+        "Quitting forever"
+      ],
+      "explanation": "A mistake is information."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Копчето за осветлување не работи. Што прво се проверува?",
+    "answer": "Дали сијалицата е исправна",
+    "wrong": [
+      "Дали ѕидот е бел",
+      "Дали вратата е затворена",
+      "Дали прозорецот е чист"
+    ],
+    "explanation": "Почнува се од наједноставната причина.",
+    "en": {
+      "question": "A light does not turn on. What do you check first?",
+      "answer": "Whether the bulb works",
+      "wrong": [
+        "Whether the wall is white",
+        "Whether the door is closed",
+        "Whether the window is clean"
+      ],
+      "explanation": "Start with the simplest cause."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Таблетот не се вклучува. Кој е најлесниот прв обид?",
+    "answer": "Да се стави на полнење",
+    "wrong": [
+      "Да се купи нов",
+      "Да се расклопи",
+      "Да се фрли"
+    ],
+    "explanation": "Најчесто батеријата е празна.",
+    "en": {
+      "question": "A tablet does not turn on. What is the easiest first try?",
+      "answer": "Charging it",
+      "wrong": [
+        "Buying a new one",
+        "Taking it apart",
+        "Throwing it away"
+      ],
+      "explanation": "The battery is most often empty."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Се изгуби во непознат град, а телефонот е празен. Што е разумно?",
+    "answer": "Да прашаш минувач или полицаец",
+    "wrong": [
+      "Да трчаш во било кој правец",
+      "Да чекаш до утре",
+      "Да влезеш во првиот автобус"
+    ],
+    "explanation": "Луѓето на местото го знаат патот.",
+    "en": {
+      "question": "You are lost in a strange city and your phone is dead. What is sensible?",
+      "answer": "Asking a passer-by or police officer",
+      "wrong": [
+        "Running in any direction",
+        "Waiting until tomorrow",
+        "Boarding the first bus"
+      ],
+      "explanation": "Local people know the way."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Капакот на теглата не се отвора. Што може да помогне?",
+    "answer": "Топла вода преку капакот",
+    "wrong": [
+      "Ладна вода преку капакот",
+      "Тресење на полицата",
+      "Чекање на дожд"
+    ],
+    "explanation": "Металот се шири при загревање.",
+    "en": {
+      "question": "A jar lid will not open. What may help?",
+      "answer": "Warm water over the lid",
+      "wrong": [
+        "Cold water over the lid",
+        "Shaking the shelf",
+        "Waiting for rain"
+      ],
+      "explanation": "Metal expands when heated."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Имаш состанок во 9:00, а патот трае 35 минути. Кога најдоцна тргнуваш?",
+    "answer": "8:25",
+    "wrong": [
+      "8:35",
+      "9:35",
+      "8:15"
+    ],
+    "explanation": "9:00 − 0:35.",
+    "en": {
+      "question": "You have a meeting at 9:00 and the trip takes 35 minutes. When must you leave at the latest?",
+      "answer": "8:25",
+      "wrong": [
+        "8:35",
+        "9:35",
+        "8:15"
+      ],
+      "explanation": "9:00 − 0:35."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Треба да се стават 12 јајца во кутии од по 6. Колку кутии се потребни?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "6",
+      "1"
+    ],
+    "explanation": "12 : 6.",
+    "en": {
+      "question": "Twelve eggs go into boxes of 6. How many boxes are needed?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "6",
+        "1"
+      ],
+      "explanation": "12 ÷ 6."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "26 ученици одат на излет со коли за по 4 ученици. Колку коли се потребни?",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "6,5",
+      "8"
+    ],
+    "explanation": "6 коли собираат 24, па треба уште една.",
+    "en": {
+      "question": "26 pupils travel in cars seating 4 pupils each. How many cars are needed?",
+      "answer": "7",
+      "wrong": [
+        "6",
+        "6.5",
+        "8"
+      ],
+      "explanation": "6 cars take 24, so one more is needed."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Леб чини 40 денари. Имаш 130. Колку леба можеш да купиш?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "3,25",
+      "2"
+    ],
+    "explanation": "3 · 40 = 120, а за четврти нема.",
+    "en": {
+      "question": "A loaf costs 40 denars. You have 130. How many can you buy?",
+      "answer": "3",
+      "wrong": [
+        "4",
+        "3.25",
+        "2"
+      ],
+      "explanation": "3 · 40 = 120, not enough for a fourth."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Дете не го дофаќа копчето во лифтот за 10. кат, туку само до 7. Што може да направи?",
+    "answer": "Да оди до 7. и да се качи пеш",
+    "wrong": [
+      "Да скока до утре",
+      "Да слезе во подрум",
+      "Да се врати дома"
+    ],
+    "explanation": "Преостануваат само три ката.",
+    "en": {
+      "question": "A child cannot reach the lift button for floor 10, only up to 7. What can they do?",
+      "answer": "Ride to 7 and walk up",
+      "wrong": [
+        "Jump until tomorrow",
+        "Go to the cellar",
+        "Go back home"
+      ],
+      "explanation": "Only three floors remain."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Која работа прво се прави: сидање покрив, темел или ѕидови?",
+    "answer": "Темел",
+    "wrong": [
+      "Покрив",
+      "Ѕидови",
+      "Не е важно"
+    ],
+    "explanation": "Темелот ја носи целата куќа.",
+    "en": {
+      "question": "What is built first: roof, foundation or walls?",
+      "answer": "Foundation",
+      "wrong": [
+        "Roof",
+        "Walls",
+        "It does not matter"
+      ],
+      "explanation": "The foundation carries the whole house."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Во што помага список на задачи?",
+    "answer": "Да не се заборави нешто важно",
+    "wrong": [
+      "Да се зголеми бројот на задачи",
+      "Да се избегне работата",
+      "Да се троши хартија"
+    ],
+    "explanation": "Секоја завршена задача се штиклира.",
+    "en": {
+      "question": "What does a to-do list help with?",
+      "answer": "Not forgetting something important",
+      "wrong": [
+        "Increasing the number of tasks",
+        "Avoiding work",
+        "Using up paper"
+      ],
+      "explanation": "Each finished task is ticked off."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Имаш 60 страници за 5 дена. Колку страници дневно?",
+    "answer": "12",
+    "wrong": [
+      "10",
+      "15",
+      "65"
+    ],
+    "explanation": "60 : 5.",
+    "en": {
+      "question": "You have 60 pages for 5 days. How many pages a day?",
+      "answer": "12",
+      "wrong": [
+        "10",
+        "15",
+        "65"
+      ],
+      "explanation": "60 ÷ 5."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Машината пере 1 час, а сушењето трае 2 часа. Колку време е потребно за двете по ред?",
+    "answer": "3 часа",
+    "wrong": [
+      "2 часа",
+      "1 час",
+      "4 часа"
+    ],
+    "explanation": "1 + 2.",
+    "en": {
+      "question": "Washing takes 1 hour and drying 2 hours. How long do both take in a row?",
+      "answer": "3 hours",
+      "wrong": [
+        "2 hours",
+        "1 hour",
+        "4 hours"
+      ],
+      "explanation": "1 + 2."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Додека се вари ручекот 30 минути, ја редиш масата 10 минути. Колку вкупно трае?",
+    "answer": "30 минути",
+    "wrong": [
+      "40 минути",
+      "20 минути",
+      "10 минути"
+    ],
+    "explanation": "Двете работи се прават истовремено.",
+    "en": {
+      "question": "While lunch cooks for 30 minutes you set the table for 10. How long does it all take?",
+      "answer": "30 minutes",
+      "wrong": [
+        "40 minutes",
+        "20 minutes",
+        "10 minutes"
+      ],
+      "explanation": "Both happen at the same time."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Што е добро да се остави во планот за патување?",
+    "answer": "Малку време за непредвидени работи",
+    "wrong": [
+      "Ниту една минута слободна",
+      "Само врвот на листата",
+      "Две патувања истовремено"
+    ],
+    "explanation": "Доцнењата се вообичаени.",
+    "en": {
+      "question": "What is good to leave in a travel plan?",
+      "answer": "Some time for the unexpected",
+      "wrong": [
+        "Not a single free minute",
+        "Only the top of the list",
+        "Two trips at once"
+      ],
+      "explanation": "Delays are common."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Буџет: приход 1 000, трошоци 850. Колку може да се заштеди?",
+    "answer": "150",
+    "wrong": [
+      "850",
+      "1 850",
+      "250"
+    ],
+    "explanation": "1000 − 850.",
+    "en": {
+      "question": "A budget: income 1,000, costs 850. How much can be saved?",
+      "answer": "150",
+      "wrong": [
+        "850",
+        "1,850",
+        "250"
+      ],
+      "explanation": "1000 − 850."
+    }
+  },
+  {
+    "category": "Најкраток пат",
+    "question": "Од А до В преку Б: 3 + 4 km. Директно: 6 km. Кој пат е пократок?",
+    "answer": "Директниот",
+    "wrong": [
+      "Преку Б",
+      "Исти се",
+      "Не може да се знае"
+    ],
+    "explanation": "6 < 7.",
+    "en": {
+      "question": "From A to C via B: 3 + 4 km. Directly: 6 km. Which is shorter?",
+      "answer": "The direct one",
+      "wrong": [
+        "Via B",
+        "They are equal",
+        "It cannot be known"
+      ],
+      "explanation": "6 < 7."
+    }
+  },
+  {
+    "category": "Најкраток пат",
+    "question": "Во мрежа со улици одиш 2 блока на исток и 3 на север. Колку блокови минуваш најмалку?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "3",
+      "2"
+    ],
+    "explanation": "2 + 3.",
+    "en": {
+      "question": "On a street grid you go 2 blocks east and 3 north. What is the least number of blocks?",
+      "answer": "5",
+      "wrong": [
+        "6",
+        "3",
+        "2"
+      ],
+      "explanation": "2 + 3."
+    }
+  },
+  {
+    "category": "Најкраток пат",
+    "question": "Поштар минува низ 4 куќи во ред. Кој редослед е најкраток?",
+    "answer": "Од првата до четвртата по ред",
+    "wrong": [
+      "1, 4, 2, 3",
+      "3, 1, 4, 2",
+      "2, 4, 1, 3"
+    ],
+    "explanation": "Нема враќање назад.",
+    "en": {
+      "question": "A postman visits 4 houses in a row. Which order is shortest?",
+      "answer": "From the first to the fourth in turn",
+      "wrong": [
+        "1, 4, 2, 3",
+        "3, 1, 4, 2",
+        "2, 4, 1, 3"
+      ],
+      "explanation": "There is no going back."
+    }
+  },
+  {
+    "category": "Најкраток пат",
+    "question": "Излез од лавиринт: држиш рака на десниот ѕид. Каква стратегија е тоа?",
+    "answer": "Следење на ѕидот",
+    "wrong": [
+      "Случајно лутање",
+      "Прескокнување",
+      "Броење чекори"
+    ],
+    "explanation": "Работи кога сите ѕидови се поврзани.",
+    "en": {
+      "question": "To leave a maze you keep a hand on the right wall. What strategy is it?",
+      "answer": "Wall following",
+      "wrong": [
+        "Random wandering",
+        "Jumping over",
+        "Counting steps"
+      ],
+      "explanation": "It works when all walls are connected."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Во игра погодување број од 1 до 100 (поголемо/помало). Кој е најдобар прв обид?",
+    "answer": "50",
+    "wrong": [
+      "1",
+      "100",
+      "10"
+    ],
+    "explanation": "Секој пат се отфрла половина.",
+    "en": {
+      "question": "In a number guessing game 1–100 (higher/lower), what is the best first guess?",
+      "answer": "50",
+      "wrong": [
+        "1",
+        "100",
+        "10"
+      ],
+      "explanation": "Half are ruled out each time."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Сложуваш сложувалка. Со кои делови обично е најлесно да се почне?",
+    "answer": "Со рабните",
+    "wrong": [
+      "Со средните",
+      "Со најтемните",
+      "Со последните"
+    ],
+    "explanation": "Имаат рамна страна и ја даваат рамката.",
+    "en": {
+      "question": "You are doing a jigsaw. Which pieces are usually easiest to start with?",
+      "answer": "The edge pieces",
+      "wrong": [
+        "The middle ones",
+        "The darkest ones",
+        "The last ones"
+      ],
+      "explanation": "They have a flat side and give the frame."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Решение се бара со пробање на секој клуч од приврзокот. Како се вика тоа?",
+    "answer": "Систематско пробување",
+    "wrong": [
+      "Погодување без ред",
+      "Анализа на трошоци",
+      "Доказ"
+    ],
+    "explanation": "Секој клуч се проба само еднаш.",
+    "en": {
+      "question": "You try every key on the ring one by one. What is this called?",
+      "answer": "Systematic trial",
+      "wrong": [
+        "Guessing without order",
+        "Cost analysis",
+        "A proof"
+      ],
+      "explanation": "Each key is tried only once."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Го изгуби моливот. Каде е најразумно да се побара прво?",
+    "answer": "Таму каде што последен пат го користеше",
+    "wrong": [
+      "Во соседната куќа",
+      "Во фрижидерот",
+      "Никаде"
+    ],
+    "explanation": "Таму шансата е најголема.",
+    "en": {
+      "question": "You lost your pencil. Where is it most sensible to look first?",
+      "answer": "Where you last used it",
+      "wrong": [
+        "In the neighbour's house",
+        "In the fridge",
+        "Nowhere"
+      ],
+      "explanation": "The chance is greatest there."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Знаеш дека крајот е во 18:00, а сè трае 2 часа. Како го дознаваш почетокот?",
+    "answer": "Се брои наназад од крајот",
+    "wrong": [
+      "Се брои нанапред од 18:00",
+      "Се множи со 2",
+      "Се погодува"
+    ],
+    "explanation": "18 − 2 = 16.",
+    "en": {
+      "question": "You know the end is at 18:00 and everything takes 2 hours. How do you find the start?",
+      "answer": "Count back from the end",
+      "wrong": [
+        "Count forward from 18:00",
+        "Multiply by 2",
+        "Guess"
+      ],
+      "explanation": "18 − 2 = 16."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Што помага кога задачата е опишана нејасно со зборови?",
+    "answer": "Да се нацрта слика или шема",
+    "wrong": [
+      "Да се чита побрзо",
+      "Да се прескокнат броевите",
+      "Да се смени темата"
+    ],
+    "explanation": "Цртежот ги покажува односите.",
+    "en": {
+      "question": "What helps when a word problem is unclear?",
+      "answer": "Drawing a picture or diagram",
+      "wrong": [
+        "Reading faster",
+        "Skipping the numbers",
+        "Changing the subject"
+      ],
+      "explanation": "A drawing shows the relations."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Слична задача веќе си решил. Што е корисно?",
+    "answer": "Да се искористи истиот начин",
+    "wrong": [
+      "Да се заборави старата",
+      "Да се почне без размислување",
+      "Да се избегне"
+    ],
+    "explanation": "Познатите методи штедат време.",
+    "en": {
+      "question": "You have already solved a similar problem. What is useful?",
+      "answer": "Using the same approach",
+      "wrong": [
+        "Forgetting the old one",
+        "Starting without thinking",
+        "Avoiding it"
+      ],
+      "explanation": "Known methods save time."
+    }
+  },
+  {
+    "category": "Тимска работа",
+    "question": "Двајца сакаат ист портокал: еден за сок, друг за кора. Кое решение е најдобро?",
+    "answer": "Едниот ја добива внатрешноста, другиот кората",
+    "wrong": [
+      "Се сече на половина",
+      "Никој не го добива",
+      "Го добива постариот"
+    ],
+    "explanation": "Важно е да се праша зошто некој го сака.",
+    "en": {
+      "question": "Two people want the same orange: one for juice, one for the peel. What is the best solution?",
+      "answer": "One gets the inside, the other the peel",
+      "wrong": [
+        "Cut it in half",
+        "Nobody gets it",
+        "The older one gets it"
+      ],
+      "explanation": "It pays to ask why each wants it."
+    }
+  },
+  {
+    "category": "Тимска работа",
+    "question": "Како двајца фер делат колаче?",
+    "answer": "Едниот сече, другиот избира",
+    "wrong": [
+      "Едниот сече и избира",
+      "Го јаде побрзиот",
+      "Се фрла"
+    ],
+    "explanation": "Оној што сече има причина да сече еднакво.",
+    "en": {
+      "question": "How do two people share a cake fairly?",
+      "answer": "One cuts, the other chooses",
+      "wrong": [
+        "One cuts and chooses",
+        "The faster one eats it",
+        "It is thrown away"
+      ],
+      "explanation": "The cutter has a reason to cut equally."
+    }
+  },
+  {
+    "category": "Тимска работа",
+    "question": "Четворица прават проект. Што е најдобро на почеток?",
+    "answer": "Да се поделат задачите",
+    "wrong": [
+      "Секој да прави сè",
+      "Да работи само еден",
+      "Да не се договараат"
+    ],
+    "explanation": "Јасни улоги спречуваат двојна работа.",
+    "en": {
+      "question": "Four people do a project. What is best at the start?",
+      "answer": "Dividing the tasks",
+      "wrong": [
+        "Everyone doing everything",
+        "Only one working",
+        "Not agreeing on anything"
+      ],
+      "explanation": "Clear roles prevent double work."
+    }
+  },
+  {
+    "category": "Тимска работа",
+    "question": "Двајца од тимот се расправаат за идеја. Што помага?",
+    "answer": "Секој да го објасни својот предлог со причини",
+    "wrong": [
+      "Да победи погласниот",
+      "Да се откаже проектот",
+      "Да се смени темата"
+    ],
+    "explanation": "Причините се споредуваат, а не луѓето.",
+    "en": {
+      "question": "Two team members argue over an idea. What helps?",
+      "answer": "Each explaining their proposal with reasons",
+      "wrong": [
+        "Letting the louder one win",
+        "Dropping the project",
+        "Changing the subject"
+      ],
+      "explanation": "Compare reasons, not people."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Имаш само вага без мерник за волумен. Како мериш 500 ml вода?",
+    "answer": "Измери 500 g вода",
+    "wrong": [
+      "Измери 5 kg вода",
+      "Избројиш капки",
+      "Не е можно"
+    ],
+    "explanation": "1 ml вода има маса од околу 1 g.",
+    "en": {
+      "question": "You have only a scale and no measuring jug. How do you measure 500 ml of water?",
+      "answer": "Weigh 500 g of water",
+      "wrong": [
+        "Weigh 5 kg of water",
+        "Count drops",
+        "It is impossible"
+      ],
+      "explanation": "1 ml of water weighs about 1 g."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Чамецот носи најмногу 100 kg. Луѓето тежат 60, 50 и 40 kg. Кои двајца НЕ смеат заедно?",
+    "answer": "60 и 50",
+    "wrong": [
+      "60 и 40",
+      "50 и 40",
+      "Сите смеат"
+    ],
+    "explanation": "110 > 100.",
+    "en": {
+      "question": "A boat carries at most 100 kg. People weigh 60, 50 and 40 kg. Which two may NOT go together?",
+      "answer": "60 and 50",
+      "wrong": [
+        "60 and 40",
+        "50 and 40",
+        "All may"
+      ],
+      "explanation": "110 > 100."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Имаш 5 l и 2 l кофа. Како добиваш 3 l?",
+    "answer": "Полна 5 l, па истури 2 l во помалата",
+    "wrong": [
+      "Полна 2 l двапати",
+      "Полна 5 l двапати",
+      "Не е можно"
+    ],
+    "explanation": "5 − 2 = 3.",
+    "en": {
+      "question": "You have a 5 l and a 2 l bucket. How do you get 3 l?",
+      "answer": "Fill the 5 and pour 2 into the smaller",
+      "wrong": [
+        "Fill the 2 twice",
+        "Fill the 5 twice",
+        "It is impossible"
+      ],
+      "explanation": "5 − 2 = 3."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Полица од 80 cm, книги дебели по 3 cm. Колку најмногу собираат?",
+    "answer": "26",
+    "wrong": [
+      "27",
+      "24",
+      "30"
+    ],
+    "explanation": "26 · 3 = 78, а 27 · 3 = 81.",
+    "en": {
+      "question": "A shelf is 80 cm long and each book is 3 cm thick. How many fit at most?",
+      "answer": "26",
+      "wrong": [
+        "27",
+        "24",
+        "30"
+      ],
+      "explanation": "26 · 3 = 78, but 27 · 3 = 81."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Диск има 10 GB слободно, а секој филм е 4 GB. Колку филмови собира?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "2,5",
+      "4"
+    ],
+    "explanation": "3 · 4 = 12 > 10.",
+    "en": {
+      "question": "A disk has 10 GB free and each film takes 4 GB. How many films fit?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "2.5",
+        "4"
+      ],
+      "explanation": "3 · 4 = 12 > 10."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Резултатот вели дека човек тежи 7 000 kg. Што треба да се направи?",
+    "answer": "Да се провери пресметката",
+    "wrong": [
+      "Да се прифати",
+      "Да се заокружи",
+      "Да се напише со црвено"
+    ],
+    "explanation": "Резултатот е нереален.",
+    "en": {
+      "question": "A result says a man weighs 7,000 kg. What should be done?",
+      "answer": "Check the calculation",
+      "wrong": [
+        "Accept it",
+        "Round it",
+        "Write it in red"
+      ],
+      "explanation": "The result is unrealistic."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Како брзо се проверува 198 + 304 = 502?",
+    "answer": "200 + 300 е околу 500",
+    "wrong": [
+      "198 · 304 е големо",
+      "304 − 198 = 106",
+      "Не може да се провери"
+    ],
+    "explanation": "Проценката е блиску до резултатот.",
+    "en": {
+      "question": "How do you quickly check 198 + 304 = 502?",
+      "answer": "200 + 300 is about 500",
+      "wrong": [
+        "198 · 304 is large",
+        "304 − 198 = 106",
+        "It cannot be checked"
+      ],
+      "explanation": "The estimate is close to the result."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Реши x + 5 = 12 и доби x = 7. Како го проверуваш?",
+    "answer": "7 + 5 = 12",
+    "wrong": [
+      "12 + 5 = 17",
+      "7 · 5 = 35",
+      "7 − 5 = 2"
+    ],
+    "explanation": "Решението се заменува во равенката.",
+    "en": {
+      "question": "You solved x + 5 = 12 and got x = 7. How do you check?",
+      "answer": "7 + 5 = 12",
+      "wrong": [
+        "12 + 5 = 17",
+        "7 · 5 = 35",
+        "7 − 5 = 2"
+      ],
+      "explanation": "Put the solution back into the equation."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Делиш 50 бонбони на 8 деца и велиш дека секое добива 7. Каде е грешката?",
+    "answer": "За тоа се потребни 56 бонбони",
+    "wrong": [
+      "7 е премалку",
+      "Децата се 7",
+      "Нема грешка"
+    ],
+    "explanation": "Секое добива 6, а остануваат 2.",
+    "en": {
+      "question": "You share 50 sweets among 8 children and say each gets 7. Where is the mistake?",
+      "answer": "That needs 56 sweets",
+      "wrong": [
+        "7 is too few",
+        "There are 7 children",
+        "There is none"
+      ],
+      "explanation": "Each gets 6, with 2 left over."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Како се вика решавање со почеток од целта и враќање чекор по чекор?",
+    "answer": "Работа наназад",
+    "wrong": [
+      "Бура на идеи",
+      "Случаен избор",
+      "Мерење"
+    ],
+    "explanation": "Корисно е кога крајната состојба е позната.",
+    "en": {
+      "question": "What is it called to start from the goal and go back step by step?",
+      "answer": "Working backwards",
+      "wrong": [
+        "Brainstorming",
+        "Random choice",
+        "Measuring"
+      ],
+      "explanation": "It is useful when the final state is known."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Што е бура на идеи (brainstorming)?",
+    "answer": "Собирање многу идеи без критика на почетокот",
+    "wrong": [
+      "Расправија за една идеја",
+      "Гласање за водач",
+      "Пишување извештај"
+    ],
+    "explanation": "Оценувањето доаѓа подоцна.",
+    "en": {
+      "question": "What is brainstorming?",
+      "answer": "Collecting many ideas without criticism at first",
+      "wrong": [
+        "Arguing over one idea",
+        "Voting for a leader",
+        "Writing a report"
+      ],
+      "explanation": "Evaluation comes later."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Во загатка пробуваш број 5 и гледаш дека е премал. Што пробуваш потоа?",
+    "answer": "Поголем број",
+    "wrong": [
+      "Помал број",
+      "Пак 5",
+      "Нула"
+    ],
+    "explanation": "Секој обид дава насока.",
+    "en": {
+      "question": "In a puzzle you try 5 and see that it is too small. What do you try next?",
+      "answer": "A larger number",
+      "wrong": [
+        "A smaller number",
+        "5 again",
+        "Zero"
+      ],
+      "explanation": "Each try gives a direction."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Имаш многу слични предмети за броење. Кој начин е најсигурен?",
+    "answer": "Редење во групи по 10",
+    "wrong": [
+      "Броење наслепо",
+      "Проценка од далеку",
+      "Броење наназад од 100"
+    ],
+    "explanation": "Групите полесно се проверуваат.",
+    "en": {
+      "question": "You have many similar objects to count. Which way is most reliable?",
+      "answer": "Arranging them in groups of 10",
+      "wrong": [
+        "Counting with eyes closed",
+        "Estimating from afar",
+        "Counting back from 100"
+      ],
+      "explanation": "Groups are easier to check."
+    }
+  }
+]

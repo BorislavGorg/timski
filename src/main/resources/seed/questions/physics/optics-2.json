@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Прекршување",
+    "question": "Што е индекс на прекршување n?",
+    "answer": "Однос c/v на брзината во вакуум и во средината",
+    "wrong": [
+      "Агол на огледало",
+      "Моќ на сијалица",
+      "Дебелина на стакло"
+    ],
+    "explanation": "За вода е околу 1,33.",
+    "en": {
+      "question": "What is the refractive index n?",
+      "answer": "The ratio c/v of speeds in vacuum and the medium",
+      "wrong": [
+        "A mirror's angle",
+        "A lamp's power",
+        "Glass thickness"
+      ],
+      "explanation": "For water it is about 1.33."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Стакло има n = 1,5. Колкава е брзината на светлината во него?",
+    "answer": "200 000 km/s",
+    "wrong": [
+      "450 000 km/s",
+      "300 000 km/s",
+      "150 000 km/s"
+    ],
+    "explanation": "300 000 : 1,5.",
+    "en": {
+      "question": "Glass has n = 1.5. How fast does light travel in it?",
+      "answer": "200,000 km/s",
+      "wrong": [
+        "450,000 km/s",
+        "300,000 km/s",
+        "150,000 km/s"
+      ],
+      "explanation": "300,000 ÷ 1.5."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Зрак минува од воздух во вода. Се прекршува:",
+    "answer": "кон нормалата",
+    "wrong": [
+      "од нормалата",
+      "воопшто не",
+      "назад"
+    ],
+    "explanation": "Водата е оптички погуста.",
+    "en": {
+      "question": "A ray passes from air into water. It bends:",
+      "answer": "towards the normal",
+      "wrong": [
+        "away from the normal",
+        "not at all",
+        "backwards"
+      ],
+      "explanation": "Water is optically denser."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Зрак паѓа нормално на стаклена површина. Што се случува?",
+    "answer": "Минува без да ја смени насоката",
+    "wrong": [
+      "Се одбива целосно",
+      "Се прекршува за 45°",
+      "Запира"
+    ],
+    "explanation": "Брзината сепак се менува.",
+    "en": {
+      "question": "A ray hits a glass surface at right angles. What happens?",
+      "answer": "It passes without changing direction",
+      "wrong": [
+        "It is fully reflected",
+        "It bends by 45°",
+        "It stops"
+      ],
+      "explanation": "Its speed still changes."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Кој закон гласи n₁ · sin α = n₂ · sin β?",
+    "answer": "Снеловиот",
+    "wrong": [
+      "Омовиот",
+      "Хуковиот",
+      "Паскаловиот"
+    ],
+    "explanation": "Закон за прекршување.",
+    "en": {
+      "question": "Which law reads n₁ · sin α = n₂ · sin β?",
+      "answer": "Snell's",
+      "wrong": [
+        "Ohm's",
+        "Hooke's",
+        "Pascal's"
+      ],
+      "explanation": "The law of refraction."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Кога настанува целосна внатрешна рефлексија?",
+    "answer": "При премин во поретка средина под голем агол",
+    "wrong": [
+      "При премин во погуста средина",
+      "Само кај огледало",
+      "При нормален пад"
+    ],
+    "explanation": "На ова работи оптичкото влакно.",
+    "en": {
+      "question": "When does total internal reflection occur?",
+      "answer": "Going into a rarer medium at a large angle",
+      "wrong": [
+        "Going into a denser medium",
+        "Only at a mirror",
+        "At normal incidence"
+      ],
+      "explanation": "Optical fibres rely on it."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Што е причина за фатаморгана на жежок пат?",
+    "answer": "Прекршување низ слоеви воздух со различна температура",
+    "wrong": [
+      "Тенок слој вода што останал од дожд",
+      "Умор на очите по долго возење на сонце",
+      "Ситни огледални честички во асфалтот"
+    ],
+    "explanation": "Небото се „одразува“ како вода.",
+    "en": {
+      "question": "What causes a mirage on a hot road?",
+      "answer": "Refraction through air layers of different temperature",
+      "wrong": [
+        "A thin layer of water left by rain",
+        "Eye strain after long driving in the sun",
+        "Tiny mirror-like particles in the asphalt"
+      ],
+      "explanation": "The sky appears \"reflected\" like water."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Зошто дијамантот силно блеска?",
+    "answer": "Има голем индекс и многу внатрешни одбивања",
+    "wrong": [
+      "Содржи метал",
+      "Сам свети",
+      "Е многу тврд"
+    ],
+    "explanation": "И силно ги разложува боите.",
+    "en": {
+      "question": "Why does a diamond sparkle so much?",
+      "answer": "A high index gives many internal reflections",
+      "wrong": [
+        "It contains metal",
+        "It glows itself",
+        "It is very hard"
+      ],
+      "explanation": "It also disperses colours strongly."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Која боја најмногу се прекршува низ призма?",
+    "answer": "Виолетовата",
+    "wrong": [
+      "Црвената",
+      "Зелената",
+      "Сите еднакво"
+    ],
+    "explanation": "Индексот е поголем за пократки бранови.",
+    "en": {
+      "question": "Which colour is bent most by a prism?",
+      "answer": "Violet",
+      "wrong": [
+        "Red",
+        "Green",
+        "All equally"
+      ],
+      "explanation": "The index is larger for shorter waves."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Зошто ѕвездите трепкаат, а планетите речиси не?",
+    "answer": "Ѕвездите се точкести извори, па атмосферата лесно го менува зракот",
+    "wrong": [
+      "Ѕвездите навистина се палат и гаснат неколку пати во секунда",
+      "Планетите се поладни, па затоа не можат да трепкаат",
+      "Очите ни се уморни кога гледаме во темно небо"
+    ],
+    "explanation": "Турбулентниот воздух постојано ја прекршува светлината.",
+    "en": {
+      "question": "Why do stars twinkle but planets hardly?",
+      "answer": "Stars are point sources easily disturbed by the atmosphere",
+      "wrong": [
+        "Stars really switch on and off several times a second",
+        "Planets are colder, so they are unable to twinkle",
+        "Our eyes are tired when we look at a dark sky"
+      ],
+      "explanation": "Turbulent air keeps refracting the light."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Леќа има фокусно растојание 0,5 m. Колкава е оптичката моќ?",
+    "answer": "2 диоптрии",
+    "wrong": [
+      "0,5 диоптрии",
+      "5 диоптрии",
+      "50 диоптрии"
+    ],
+    "explanation": "D = 1 / f.",
+    "en": {
+      "question": "A lens has a focal length of 0.5 m. What is its power?",
+      "answer": "2 dioptres",
+      "wrong": [
+        "0.5 dioptres",
+        "5 dioptres",
+        "50 dioptres"
+      ],
+      "explanation": "D = 1 / f."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Очила со −4 диоптрии. Колкаво е фокусното растојание и видот?",
+    "answer": "−25 cm, растурна",
+    "wrong": [
+      "25 cm, собирна",
+      "−4 m, растурна",
+      "4 cm, собирна"
+    ],
+    "explanation": "1 / (−4) = −0,25 m.",
+    "en": {
+      "question": "Glasses of −4 dioptres. What is the focal length and type?",
+      "answer": "−25 cm, diverging",
+      "wrong": [
+        "25 cm, converging",
+        "−4 m, diverging",
+        "4 cm, converging"
+      ],
+      "explanation": "1 / (−4) = −0.25 m."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Предмет е на 2f од собирна леќа. Каков е ликот?",
+    "answer": "Превртен и ист по големина",
+    "wrong": [
+      "Исправен и поголем",
+      "Превртен и поголем",
+      "Нема лик"
+    ],
+    "explanation": "И тој е на 2f.",
+    "en": {
+      "question": "An object is at 2f from a converging lens. What is the image?",
+      "answer": "Inverted and the same size",
+      "wrong": [
+        "Upright and larger",
+        "Inverted and larger",
+        "There is none"
+      ],
+      "explanation": "It is also at 2f."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Предмет е меѓу фокусот и собирната леќа. Каков е ликот?",
+    "answer": "Исправен, зголемен и привиден",
+    "wrong": [
+      "Превртен и реален",
+      "Превртен и помал",
+      "Исправен и помал"
+    ],
+    "explanation": "Така работи лупата.",
+    "en": {
+      "question": "An object is between the focus and a converging lens. What is the image?",
+      "answer": "Upright, enlarged and virtual",
+      "wrong": [
+        "Inverted and real",
+        "Inverted and smaller",
+        "Upright and smaller"
+      ],
+      "explanation": "This is how a magnifier works."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Каков лик секогаш дава растурна леќа за реален предмет?",
+    "answer": "Исправен, намален и привиден",
+    "wrong": [
+      "Превртен и реален",
+      "Исправен и зголемен",
+      "Превртен и ист"
+    ],
+    "explanation": "На пример, очила за кратковидост.",
+    "en": {
+      "question": "What image does a diverging lens always give of a real object?",
+      "answer": "Upright, smaller and virtual",
+      "wrong": [
+        "Inverted and real",
+        "Upright and larger",
+        "Inverted and the same size"
+      ],
+      "explanation": "For example glasses for short sight."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Собирна леќа f = 10 cm, предмет на 30 cm. Каде е ликот?",
+    "answer": "15 cm",
+    "wrong": [
+      "20 cm",
+      "7,5 cm",
+      "40 cm"
+    ],
+    "explanation": "1/10 − 1/30 = 1/15.",
+    "en": {
+      "question": "A converging lens has f = 10 cm and the object is at 30 cm. Where is the image?",
+      "answer": "15 cm",
+      "wrong": [
+        "20 cm",
+        "7.5 cm",
+        "40 cm"
+      ],
+      "explanation": "1/10 − 1/30 = 1/15."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Колкаво е зголемувањето во истиот случај (30 cm, 15 cm)?",
+    "answer": "0,5",
+    "wrong": [
+      "2",
+      "0,33",
+      "3"
+    ],
+    "explanation": "Ликот е двојно помал.",
+    "en": {
+      "question": "What is the magnification in the same case (30 cm, 15 cm)?",
+      "answer": "0.5",
+      "wrong": [
+        "2",
+        "0.33",
+        "3"
+      ],
+      "explanation": "The image is half the size."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Две леќи од +3 и +2 диоптрии се допрени. Колкава е вкупната моќ?",
+    "answer": "+5",
+    "wrong": [
+      "+6",
+      "+1",
+      "+2,5"
+    ],
+    "explanation": "Моќите се собираат.",
+    "en": {
+      "question": "Two lenses of +3 and +2 dioptres touch. What is their total power?",
+      "answer": "+5",
+      "wrong": [
+        "+6",
+        "+1",
+        "+2.5"
+      ],
+      "explanation": "Powers add."
+    }
+  },
+  {
+    "category": "Леќи",
+    "question": "Што е хроматска аберација?",
+    "answer": "Леќата различно ги фокусира боите",
+    "wrong": [
+      "Леќата е нечиста",
+      "Ликот е премал",
+      "Стаклото е обоено"
+    ],
+    "explanation": "Се намалува со ахроматски дублет.",
+    "en": {
+      "question": "What is chromatic aberration?",
+      "answer": "A lens focuses colours differently",
+      "wrong": [
+        "The lens is dirty",
+        "The image is too small",
+        "The glass is tinted"
+      ],
+      "explanation": "An achromatic doublet reduces it."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Вдлабнато огледало има радиус 40 cm. Колкаво е фокусното растојание?",
+    "answer": "20 cm",
+    "wrong": [
+      "40 cm",
+      "80 cm",
+      "10 cm"
+    ],
+    "explanation": "f = R / 2.",
+    "en": {
+      "question": "A concave mirror has radius 40 cm. What is its focal length?",
+      "answer": "20 cm",
+      "wrong": [
+        "40 cm",
+        "80 cm",
+        "10 cm"
+      ],
+      "explanation": "f = R / 2."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Колкаво огледало е потребно за да се видиш цел, од глава до пети?",
+    "answer": "Половина од твојата висина",
+    "wrong": [
+      "Цела твоја висина",
+      "Четвртина",
+      "Двојна висина"
+    ],
+    "explanation": "Аглите на упад и одбивање се еднакви.",
+    "en": {
+      "question": "How tall must a mirror be to show you from head to toe?",
+      "answer": "Half your height",
+      "wrong": [
+        "Your full height",
+        "A quarter",
+        "Twice your height"
+      ],
+      "explanation": "Angles of incidence and reflection are equal."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Две рамни огледала под агол 90°. Колку ликови се гледаат од предмет меѓу нив?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "360/90 − 1.",
+    "en": {
+      "question": "Two flat mirrors at 90°. How many images of an object between them are seen?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "1"
+      ],
+      "explanation": "360/90 − 1."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "Зошто автомобилските фарови имаат вдлабнат рефлектор?",
+    "answer": "Сијалицата во фокус дава паралелен сноп",
+    "wrong": [
+      "Рефлекторот собира прашина од патот",
+      "Рефлекторот ја лади сијалицата со воздух",
+      "За да се намали звукот на моторот"
+    ],
+    "explanation": "Обратен пат од собирање на зраците.",
+    "en": {
+      "question": "Why do car headlights have a concave reflector?",
+      "answer": "A lamp at the focus gives a parallel beam",
+      "wrong": [
+        "The reflector collects dust from the road",
+        "The reflector cools the lamp with air",
+        "To reduce the sound of the engine"
+      ],
+      "explanation": "The reverse of gathering rays."
+    }
+  },
+  {
+    "category": "Огледала",
+    "question": "„Предметите се поблиску отколку што изгледаат“ пишува на огледало што е:",
+    "answer": "испакнато",
+    "wrong": [
+      "вдлабнато",
+      "рамно",
+      "провидно"
+    ],
+    "explanation": "Ликот е намален.",
+    "en": {
+      "question": "\"Objects are closer than they appear\" is written on a mirror that is:",
+      "answer": "convex",
+      "wrong": [
+        "concave",
+        "flat",
+        "transparent"
+      ],
+      "explanation": "The image is reduced."
+    }
+  },
+  {
+    "category": "Бранови",
+    "question": "Која видлива боја има најголема бранова должина?",
+    "answer": "Црвената",
+    "wrong": [
+      "Виолетовата",
+      "Зелената",
+      "Жолтата"
+    ],
+    "explanation": "Околу 700 nm.",
+    "en": {
+      "question": "Which visible colour has the longest wavelength?",
+      "answer": "Red",
+      "wrong": [
+        "Violet",
+        "Green",
+        "Yellow"
+      ],
+      "explanation": "About 700 nm."
+    }
+  },
+  {
+    "category": "Бранови",
+    "question": "Кој опсег ја покрива видливата светлина?",
+    "answer": "380–750 nm",
+    "wrong": [
+      "10–100 nm",
+      "1–10 mm",
+      "1 000–5 000 nm"
+    ],
+    "explanation": "Од виолетова до црвена.",
+    "en": {
+      "question": "What range does visible light cover?",
+      "answer": "380–750 nm",
+      "wrong": [
+        "10–100 nm",
+        "1–10 mm",
+        "1,000–5,000 nm"
+      ],
+      "explanation": "From violet to red."
+    }
+  },
+  {
+    "category": "Бранови",
+    "question": "Која е врската меѓу брзина, бранова должина и фреквенција?",
+    "answer": "c = λ · f",
+    "wrong": [
+      "c = λ / f",
+      "c = f / λ",
+      "c = λ + f"
+    ],
+    "explanation": "Поголема фреквенција, пократок бран.",
+    "en": {
+      "question": "How are speed, wavelength and frequency related?",
+      "answer": "c = λ · f",
+      "wrong": [
+        "c = λ / f",
+        "c = f / λ",
+        "c = λ + f"
+      ],
+      "explanation": "Higher frequency, shorter wave."
+    }
+  },
+  {
+    "category": "Бранови",
+    "question": "Што НЕ се менува кога светлината влегува во стакло?",
+    "answer": "Фреквенцијата",
+    "wrong": [
+      "Брзината",
+      "Брановата должина",
+      "Насоката при кос пад"
+    ],
+    "explanation": "Затоа бојата останува иста.",
+    "en": {
+      "question": "What does NOT change when light enters glass?",
+      "answer": "Its frequency",
+      "wrong": [
+        "Its speed",
+        "Its wavelength",
+        "Its direction at an oblique angle"
+      ],
+      "explanation": "So the colour stays the same."
+    }
+  },
+  {
+    "category": "Бранови",
+    "question": "Подреди по енергија од најмала:",
+    "answer": "радио, микро, инфрацрвено, видливо",
+    "wrong": [
+      "видливо, радио, микро, инфрацрвено",
+      "инфрацрвено, радио, видливо, микро",
+      "микро, видливо, радио, инфрацрвено"
+    ],
+    "explanation": "Потоа UV, рендген и гама.",
+    "en": {
+      "question": "Order by energy from the lowest:",
+      "answer": "radio, micro, infrared, visible",
+      "wrong": [
+        "visible, radio, micro, infrared",
+        "infrared, radio, visible, micro",
+        "micro, visible, radio, infrared"
+      ],
+      "explanation": "Then UV, X-ray and gamma."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Од што потекнуваат боите на сапунско меурче?",
+    "answer": "Интерференција во тенок слој",
+    "wrong": [
+      "Боја во сапунот",
+      "Прекршување во воздухот",
+      "Електрицитет"
+    ],
+    "explanation": "Зависат од дебелината на слојот.",
+    "en": {
+      "question": "What causes the colours of a soap bubble?",
+      "answer": "Interference in a thin film",
+      "wrong": [
+        "Dye in the soap",
+        "Refraction in the air",
+        "Electricity"
+      ],
+      "explanation": "They depend on the film's thickness."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Кој експеримент ја докажал брановата природа на светлината?",
+    "answer": "Јанговиот со два процепа",
+    "wrong": [
+      "Радерфордовиот со злато",
+      "Миликеновиот со масло",
+      "Кевендишовиот со вага"
+    ],
+    "explanation": "Изведен околу 1801 година.",
+    "en": {
+      "question": "Which experiment showed light's wave nature?",
+      "answer": "Young's double slit",
+      "wrong": [
+        "Rutherford's gold foil",
+        "Millikan's oil drop",
+        "Cavendish's balance"
+      ],
+      "explanation": "Performed around 1801."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Што е дифракција?",
+    "answer": "Свиткување на бранот околу пречка или процеп",
+    "wrong": [
+      "Одбивање од огледало",
+      "Впивање на светлина",
+      "Загревање на леќа"
+    ],
+    "explanation": "Најизразена кога процепот е близок до λ.",
+    "en": {
+      "question": "What is diffraction?",
+      "answer": "Bending of a wave around an obstacle or slit",
+      "wrong": [
+        "Reflection from a mirror",
+        "Absorption of light",
+        "Heating of a lens"
+      ],
+      "explanation": "Strongest when the slit is close to λ."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Зошто површината на CD се прелева во бои?",
+    "answer": "Ситните патеки делуваат како дифракциска решетка",
+    "wrong": [
+      "Пластиката е обоена",
+      "Ласерот остава боја",
+      "Содржи злато"
+    ],
+    "explanation": "Боите се одбиваат под различни агли.",
+    "en": {
+      "question": "Why does a CD's surface show colours?",
+      "answer": "Its fine tracks act as a diffraction grating",
+      "wrong": [
+        "The plastic is dyed",
+        "The laser leaves paint",
+        "It contains gold"
+      ],
+      "explanation": "Colours reflect at different angles."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Два брана се среќаваат „врв со врв“. Каква е интерференцијата?",
+    "answer": "Конструктивна",
+    "wrong": [
+      "Деструктивна",
+      "Нема интерференција",
+      "Топлинска"
+    ],
+    "explanation": "Амплитудите се собираат.",
+    "en": {
+      "question": "Two waves meet crest to crest. What is the interference?",
+      "answer": "Constructive",
+      "wrong": [
+        "Destructive",
+        "None",
+        "Thermal"
+      ],
+      "explanation": "The amplitudes add."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Што прават поларизираните очила за сонце?",
+    "answer": "Го намалуваат отсјајот од вода и пат",
+    "wrong": [
+      "Ја зголемуваат сликата",
+      "Ги менуваат боите во сива",
+      "Произведуваат светлина"
+    ],
+    "explanation": "Одбиената светлина е делумно поларизирана.",
+    "en": {
+      "question": "What do polarised sunglasses do?",
+      "answer": "Reduce glare from water and roads",
+      "wrong": [
+        "Enlarge the picture",
+        "Turn colours grey",
+        "Produce light"
+      ],
+      "explanation": "Reflected light is partly polarised."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Два поларизатора се вкрстени под 90°. Колку светлина минува?",
+    "answer": "Речиси ништо",
+    "wrong": [
+      "Сета",
+      "Половина",
+      "Двојно"
+    ],
+    "explanation": "Вториот го запира тоа што го пропуштил првиот.",
+    "en": {
+      "question": "Two polarisers are crossed at 90°. How much light passes?",
+      "answer": "Almost none",
+      "wrong": [
+        "All",
+        "Half",
+        "Twice as much"
+      ],
+      "explanation": "The second blocks what the first let through."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Кој уред користи поларизација за да создаде слика?",
+    "answer": "LCD-екран",
+    "wrong": [
+      "Обична сијалица",
+      "Рамно огледало",
+      "Лупа"
+    ],
+    "explanation": "Течните кристали ја вртат поларизацијата.",
+    "en": {
+      "question": "Which device uses polarisation to make an image?",
+      "answer": "An LCD screen",
+      "wrong": [
+        "An ordinary bulb",
+        "A flat mirror",
+        "A magnifier"
+      ],
+      "explanation": "Liquid crystals rotate the polarisation."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Поларизацијата покажува дека светлината е:",
+    "answer": "трансверзален бран",
+    "wrong": [
+      "лонгитудинален бран",
+      "звук",
+      "честичка со полнеж"
+    ],
+    "explanation": "Лонгитудинални бранови не се поларизираат.",
+    "en": {
+      "question": "Polarisation shows that light is:",
+      "answer": "a transverse wave",
+      "wrong": [
+        "a longitudinal wave",
+        "a sound",
+        "a charged particle"
+      ],
+      "explanation": "Longitudinal waves cannot be polarised."
+    }
+  },
+  {
+    "category": "Ласери",
+    "question": "По што се разликува ласерската светлина од обичната?",
+    "answer": "Кохерентна е и од една боја",
+    "wrong": [
+      "Побрза е",
+      "Секогаш е црвена",
+      "Не се одбива"
+    ],
+    "explanation": "Брановите се во фаза.",
+    "en": {
+      "question": "How does laser light differ from ordinary light?",
+      "answer": "It is coherent and of one colour",
+      "wrong": [
+        "It is faster",
+        "It is always red",
+        "It does not reflect"
+      ],
+      "explanation": "The waves are in phase."
+    }
+  },
+  {
+    "category": "Ласери",
+    "question": "Каде во продавница се користи ласер?",
+    "answer": "За читање баркод",
+    "wrong": [
+      "За ладење млеко",
+      "За мерење тежина",
+      "За печатење пари"
+    ],
+    "explanation": "Одбиената светлина го дава кодот.",
+    "en": {
+      "question": "Where is a laser used in a shop?",
+      "answer": "For reading barcodes",
+      "wrong": [
+        "For cooling milk",
+        "For weighing",
+        "For printing money"
+      ],
+      "explanation": "The reflected light gives the code."
+    }
+  },
+  {
+    "category": "Ласери",
+    "question": "Како ласерски мерач го одредува растојанието?",
+    "answer": "Од времето до враќање на светлината",
+    "wrong": [
+      "Од бојата на ѕидот",
+      "Од тежината",
+      "Од звукот"
+    ],
+    "explanation": "Кратките растојанија се мерат и преку фазата.",
+    "en": {
+      "question": "How does a laser meter find distance?",
+      "answer": "From the time light takes to return",
+      "wrong": [
+        "From the wall's colour",
+        "From weight",
+        "From sound"
+      ],
+      "explanation": "Short distances may also use phase."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Микроскоп: објектив 40× и окулар 10×. Колкаво е вкупното зголемување?",
+    "answer": "400×",
+    "wrong": [
+      "50×",
+      "30×",
+      "4×"
+    ],
+    "explanation": "Се множат.",
+    "en": {
+      "question": "A microscope has a 40× objective and a 10× eyepiece. What is the total magnification?",
+      "answer": "400×",
+      "wrong": [
+        "50×",
+        "30×",
+        "4×"
+      ],
+      "explanation": "They multiply."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Телескоп: објектив 1 000 mm, окулар 25 mm. Колкаво е зголемувањето?",
+    "answer": "40×",
+    "wrong": [
+      "25×",
+      "1 025×",
+      "4×"
+    ],
+    "explanation": "1000 : 25.",
+    "en": {
+      "question": "A telescope has a 1,000 mm objective and a 25 mm eyepiece. What is the magnification?",
+      "answer": "40×",
+      "wrong": [
+        "25×",
+        "1,025×",
+        "4×"
+      ],
+      "explanation": "1000 ÷ 25."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Зошто големите телескопи користат огледала, а не леќи?",
+    "answer": "Огледалата се полесни и немаат хроматска аберација",
+    "wrong": [
+      "Леќите воопшто не можат да соберат светлина од ѕвезда",
+      "Огледалата се бесплатни и лесно се наоѓаат",
+      "Леќите се забранети со меѓународен закон"
+    ],
+    "explanation": "Првиот таков телескоп го направил Њутн.",
+    "en": {
+      "question": "Why do large telescopes use mirrors, not lenses?",
+      "answer": "Mirrors are lighter and free of chromatic aberration",
+      "wrong": [
+        "Lenses cannot gather any light from a star at all",
+        "Mirrors are free and easy to find",
+        "Lenses are banned by an international law"
+      ],
+      "explanation": "Newton built the first practical one."
+    }
+  },
+  {
+    "category": "Оптички уреди",
+    "question": "Помал отвор на блендата (f/16) дава:",
+    "answer": "поголема длабинска острина",
+    "wrong": [
+      "помала длабинска острина",
+      "посветла слика",
+      "побрз затворач"
+    ],
+    "explanation": "Но бара подолга експозиција.",
+    "en": {
+      "question": "A smaller aperture (f/16) gives:",
+      "answer": "greater depth of field",
+      "wrong": [
+        "less depth of field",
+        "a brighter picture",
+        "a faster shutter"
+      ],
+      "explanation": "But needs a longer exposure."
+    }
+  },
+  {
+    "category": "Осветленост",
+    "question": "Растојанието од сијалицата се удвојува. Осветленоста на листот:",
+    "answer": "се намалува 4 пати",
+    "wrong": [
+      "се намалува 2 пати",
+      "не се менува",
+      "расте 2 пати"
+    ],
+    "explanation": "Закон на обратен квадрат.",
+    "en": {
+      "question": "The distance from a lamp doubles. The page's illuminance:",
+      "answer": "falls 4 times",
+      "wrong": [
+        "falls 2 times",
+        "stays the same",
+        "doubles"
+      ],
+      "explanation": "The inverse square law."
+    }
+  },
+  {
+    "category": "Осветленост",
+    "question": "Во која единица се мери осветленост на работна маса?",
+    "answer": "Лукс",
+    "wrong": [
+      "Лумен",
+      "Ват",
+      "Кандела"
+    ],
+    "explanation": "Лумен е за вкупен светлински флукс.",
+    "en": {
+      "question": "In which unit is the illuminance of a desk measured?",
+      "answer": "Lux",
+      "wrong": [
+        "Lumen",
+        "Watt",
+        "Candela"
+      ],
+      "explanation": "Lumen is for total luminous flux."
+    }
+  },
+  {
+    "category": "Осветленост",
+    "question": "LED од 10 W дава 1 000 lm. Колкава е ефикасноста?",
+    "answer": "100 lm/W",
+    "wrong": [
+      "10 lm/W",
+      "1 000 lm/W",
+      "0,01 lm/W"
+    ],
+    "explanation": "Обична сијалица дава околу 12–15 lm/W.",
+    "en": {
+      "question": "A 10 W LED gives 1,000 lm. What is its efficacy?",
+      "answer": "100 lm/W",
+      "wrong": [
+        "10 lm/W",
+        "1,000 lm/W",
+        "0.01 lm/W"
+      ],
+      "explanation": "An incandescent bulb gives about 12–15 lm/W."
+    }
+  },
+  {
+    "category": "Осветленост",
+    "question": "Светлина со температура на боја 2 700 K изгледа:",
+    "answer": "топло жолтеникава",
+    "wrong": [
+      "ладно синкава",
+      "зелена",
+      "виолетова"
+    ],
+    "explanation": "6 500 K е ладна, дневна светлина.",
+    "en": {
+      "question": "Light with a colour temperature of 2,700 K looks:",
+      "answer": "warm yellowish",
+      "wrong": [
+        "cool bluish",
+        "green",
+        "violet"
+      ],
+      "explanation": "6,500 K is cool daylight."
+    }
+  },
+  {
+    "category": "Око и вид",
+    "question": "Кои клетки во окото се задолжени за вид во самрак?",
+    "answer": "Стапчиња",
+    "wrong": [
+      "Чепчиња",
+      "Трепки",
+      "Еритроцити"
+    ],
+    "explanation": "Чепчињата служат за боја.",
+    "en": {
+      "question": "Which eye cells handle vision in dim light?",
+      "answer": "Rods",
+      "wrong": [
+        "Cones",
+        "Lashes",
+        "Red blood cells"
+      ],
+      "explanation": "Cones serve colour."
+    }
+  }
+]

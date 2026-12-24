@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Податоци и броеви",
+    "question": "Како се запишува −5 во двоен комплемент со 8 бита?",
+    "answer": "11111011",
+    "wrong": [
+      "10000101",
+      "11111010",
+      "00000101"
+    ],
+    "explanation": "5 е 00000101; со превртување се добива 11111010, а со додавање 1 се добива 11111011.",
+    "en": {
+      "question": "How is −5 written in 8-bit two's complement?",
+      "answer": "11111011",
+      "wrong": [
+        "10000101",
+        "11111010",
+        "00000101"
+      ],
+      "explanation": "5 is 00000101; flipping the bits gives 11111010 and adding 1 gives 11111011."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Кој опсег го покрива 8-битен цел број со знак во двоен комплемент?",
+    "answer": "од −128 до 127",
+    "wrong": [
+      "од −127 до 128",
+      "од −255 до 255",
+      "од 0 до 255"
+    ],
+    "explanation": "Нулата зафаќа едно место кај позитивните, па негативната страна има еден број повеќе.",
+    "en": {
+      "question": "What range does a signed 8-bit integer cover in two's complement?",
+      "answer": "−128 to 127",
+      "wrong": [
+        "−127 to 128",
+        "−255 to 255",
+        "0 to 255"
+      ],
+      "explanation": "Zero takes one place among the non-negatives, so the negative side has one more number."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Што ќе се добие ако на 8-битна променлива без знак со вредност 250 ѝ се додаде 10?",
+    "answer": "4",
+    "wrong": [
+      "260",
+      "255",
+      "0"
+    ],
+    "explanation": "Резултатот се зема по модул 256: 260 − 256 = 4. Ова се вика преполнување (overflow).",
+    "en": {
+      "question": "What is the result of adding 10 to an unsigned 8-bit variable holding 250?",
+      "answer": "4",
+      "wrong": [
+        "260",
+        "255",
+        "0"
+      ],
+      "explanation": "The result is taken modulo 256: 260 − 256 = 4. This is called overflow."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Зошто во повеќето јазици 0.1 + 0.2 не е точно 0.3?",
+    "answer": "Тие броеви немаат конечен бинарен запис",
+    "wrong": [
+      "Процесорот погрешно собира",
+      "Собирањето се извршува оддесно налево",
+      "Екранот ги заокружува броевите"
+    ],
+    "explanation": "Во бинарен запис 0.1 е бесконечна периодична дропка, па се чува приближна вредност.",
+    "en": {
+      "question": "Why is 0.1 + 0.2 not exactly 0.3 in most languages?",
+      "answer": "Those numbers have no finite binary representation",
+      "wrong": [
+        "The processor adds incorrectly",
+        "Addition is performed from right to left",
+        "The screen rounds the numbers"
+      ],
+      "explanation": "In binary 0.1 is an infinite repeating fraction, so an approximate value is stored."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку бајти зафаќа кирилската буква „ш“ во UTF-8?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "UTF-8 користи 1 бајт за основните латинични знаци, а 2 бајта за кирилицата.",
+    "en": {
+      "question": "How many bytes does a Cyrillic letter take in UTF-8?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "UTF-8 uses 1 byte for basic Latin characters and 2 bytes for Cyrillic."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку е 0x3C во декаден запис?",
+    "answer": "60",
+    "wrong": [
+      "48",
+      "63",
+      "312"
+    ],
+    "explanation": "3·16 + 12 = 60.",
+    "en": {
+      "question": "What is 0x3C in decimal?",
+      "answer": "60",
+      "wrong": [
+        "48",
+        "63",
+        "312"
+      ],
+      "explanation": "3·16 + 12 = 60."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Кој е резултатот од битовата операција 1100 AND 1010?",
+    "answer": "1000",
+    "wrong": [
+      "1110",
+      "0110",
+      "1010"
+    ],
+    "explanation": "AND остава 1 само таму каде што двата броја имаат 1.",
+    "en": {
+      "question": "What is the result of the bitwise operation 1100 AND 1010?",
+      "answer": "1000",
+      "wrong": [
+        "1110",
+        "0110",
+        "1010"
+      ],
+      "explanation": "AND leaves a 1 only where both numbers have a 1."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Која битова операција се користи за да се провери дали одреден бит е 1?",
+    "answer": "AND со маска",
+    "wrong": [
+      "OR со нула",
+      "XOR со самиот број",
+      "NOT"
+    ],
+    "explanation": "На пример `x & 4` е различно од нула само ако третиот бит на x е 1.",
+    "en": {
+      "question": "Which bitwise operation is used to check whether a certain bit is 1?",
+      "answer": "AND with a mask",
+      "wrong": [
+        "OR with zero",
+        "XOR with the number itself",
+        "NOT"
+      ],
+      "explanation": "For example `x & 4` is non-zero only if the third bit of x is 1."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Звук се снима со 44 100 мостри во секунда, 16 бита и два канала. Колкав е протокот без компресија?",
+    "answer": "Околу 1,4 Mbps",
+    "wrong": [
+      "Околу 128 kbps",
+      "Околу 14 Mbps",
+      "Околу 700 bps"
+    ],
+    "explanation": "44 100 · 16 · 2 = 1 411 200 бита во секунда; тоа е квалитетот на аудио CD.",
+    "en": {
+      "question": "Sound is recorded with 44,100 samples per second, 16 bits and two channels. What is the uncompressed bit rate?",
+      "answer": "About 1.4 Mbps",
+      "wrong": [
+        "About 128 kbps",
+        "About 14 Mbps",
+        "About 700 bps"
+      ],
+      "explanation": "44,100 · 16 · 2 = 1,411,200 bits per second; this is audio CD quality."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку е ентропијата на едно фрлање фер монета, во битови?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "0,5",
+      "2"
+    ],
+    "explanation": "Два подеднакво веројатни исхода носат точно еден бит информација.",
+    "en": {
+      "question": "What is the entropy of one toss of a fair coin, in bits?",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "0.5",
+        "2"
+      ],
+      "explanation": "Two equally likely outcomes carry exactly one bit of information."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Што е карактеристично за фон Нојмановата архитектура?",
+    "answer": "Наредбите и податоците се во иста меморија",
+    "wrong": [
+      "Нема меморија",
+      "Секоја програма има свој процесор",
+      "Податоците се само на хартија"
+    ],
+    "explanation": "Поради заедничката магистрала настанува „тесното грло на фон Нојман“.",
+    "en": {
+      "question": "What is characteristic of the von Neumann architecture?",
+      "answer": "Instructions and data share the same memory",
+      "wrong": [
+        "It has no memory",
+        "Every program has its own processor",
+        "Data exists only on paper"
+      ],
+      "explanation": "The shared bus causes the \"von Neumann bottleneck\"."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Кој е редоследот на основниот циклус на процесорот?",
+    "answer": "Земи, декодирај, изврши",
+    "wrong": [
+      "Изврши, земи, декодирај",
+      "Декодирај, запиши, земи",
+      "Запиши, изврши, избриши"
+    ],
+    "explanation": "Наредбата прво се чита од меморија, потоа се толкува и на крај се извршува.",
+    "en": {
+      "question": "What is the order of the basic processor cycle?",
+      "answer": "Fetch, decode, execute",
+      "wrong": [
+        "Execute, fetch, decode",
+        "Decode, write, fetch",
+        "Write, execute, erase"
+      ],
+      "explanation": "The instruction is first read from memory, then interpreted, and finally executed."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Што содржи програмскиот бројач (program counter)?",
+    "answer": "Адресата на следната наредба",
+    "wrong": [
+      "Бројот на отворени програми",
+      "Резултатот од последното собирање",
+      "Температурата на процесорот"
+    ],
+    "explanation": "При скок во програмата токму овој регистар добива нова вредност.",
+    "en": {
+      "question": "What does the program counter hold?",
+      "answer": "The address of the next instruction",
+      "wrong": [
+        "The number of open programs",
+        "The result of the last addition",
+        "The temperature of the processor"
+      ],
+      "explanation": "When the program jumps, it is this register that gets a new value."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Што овозможува цевководот (pipeline) во процесорот?",
+    "answer": "Повеќе наредби да бидат во различни фази истовремено",
+    "wrong": [
+      "Меморијата да се лади со вода",
+      "Програмите да работат без RAM",
+      "Наредбите да се извршуваат по азбучен ред"
+    ],
+    "explanation": "Како кај подвижна лента: додека една наредба се извршува, следната веќе се декодира.",
+    "en": {
+      "question": "What does a pipeline allow in a processor?",
+      "answer": "Several instructions to be in different stages at once",
+      "wrong": [
+        "Memory to be cooled by water",
+        "Programs to run without RAM",
+        "Instructions to run in alphabetical order"
+      ],
+      "explanation": "Like an assembly line: while one instruction executes, the next is already being decoded."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Зошто погрешното предвидување на гранење (branch misprediction) го забавува процесорот?",
+    "answer": "Мора да се отфрлат веќе започнати наредби",
+    "wrong": [
+      "Се брише целиот диск",
+      "Се исклучува едно јадро",
+      "Се менува оперативниот систем"
+    ],
+    "explanation": "Процесорот однапред извршува по претпоставената гранка; ако згреши, цевководот се полни одново.",
+    "en": {
+      "question": "Why does a branch misprediction slow a processor down?",
+      "answer": "Instructions already started must be discarded",
+      "wrong": [
+        "The whole disk is erased",
+        "One core is switched off",
+        "The operating system changes"
+      ],
+      "explanation": "The processor runs ahead along the guessed branch; if it is wrong, the pipeline must be refilled."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "90% од програмата може совршено да се паралелизира. Колкаво е најголемото можно забрзување според Амдаловиот закон?",
+    "answer": "10 пати",
+    "wrong": [
+      "90 пати",
+      "9 пати",
+      "Неограничено"
+    ],
+    "explanation": "Останатите 10% се извршуваат секвенцијално, па границата е 1 : 0,1 = 10.",
+    "en": {
+      "question": "90% of a program can be perfectly parallelised. What is the maximum possible speedup by Amdahl's law?",
+      "answer": "10 times",
+      "wrong": [
+        "90 times",
+        "9 times",
+        "Unlimited"
+      ],
+      "explanation": "The remaining 10% runs sequentially, so the limit is 1 ÷ 0.1 = 10."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Кеш има погодок во 95% од случаите и време 2 ns, а промашувањето додава 100 ns. Колкаво е просечното време?",
+    "answer": "7 ns",
+    "wrong": [
+      "2 ns",
+      "51 ns",
+      "102 ns"
+    ],
+    "explanation": "2 + 0,05 · 100 = 7 ns.",
+    "en": {
+      "question": "A cache hits 95% of the time with a 2 ns access, and a miss adds 100 ns. What is the average access time?",
+      "answer": "7 ns",
+      "wrong": [
+        "2 ns",
+        "51 ns",
+        "102 ns"
+      ],
+      "explanation": "2 + 0.05 · 100 = 7 ns."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Зошто изминувањето матрица ред по ред често е побрзо отколку колона по колона (на пример во C)?",
+    "answer": "Соседните елементи во редот се во иста кеш-линија",
+    "wrong": [
+      "Редовите секогаш се пократки од колоните",
+      "Колоните се чуваат на дискот",
+      "Процесорот ги чита колоните од назад"
+    ],
+    "explanation": "Во C матрицата се чува ред по ред, па секоја вчитана кеш-линија се искористува целосно.",
+    "en": {
+      "question": "Why is traversing a matrix row by row often faster than column by column (for example in C)?",
+      "answer": "Neighbouring elements of a row share a cache line",
+      "wrong": [
+        "Rows are always shorter than columns",
+        "Columns are stored on disk",
+        "The processor reads columns backwards"
+      ],
+      "explanation": "C stores matrices row by row, so every loaded cache line is used completely."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Со што се разликува RISC од CISC архитектурата?",
+    "answer": "RISC има поедноставни наредби со приближно иста должина",
+    "wrong": [
+      "RISC нема регистри",
+      "CISC работи само со цели броеви",
+      "CISC не користи меморија"
+    ],
+    "explanation": "ARM е пример за RISC, а x86 за CISC, иако x86 внатрешно ги дели наредбите на помали чекори.",
+    "en": {
+      "question": "How does RISC differ from CISC architecture?",
+      "answer": "RISC has simpler instructions of roughly equal length",
+      "wrong": [
+        "RISC has no registers",
+        "CISC works only with integers",
+        "CISC does not use memory"
+      ],
+      "explanation": "ARM is an example of RISC and x86 of CISC, although x86 splits instructions into smaller steps internally."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Колку меморија најмногу може да адресира процесор со 32-битни адреси (по бајти)?",
+    "answer": "4 GiB",
+    "wrong": [
+      "32 GiB",
+      "2 GiB",
+      "16 GiB"
+    ],
+    "explanation": "2 на 32-ри степен е 4 294 967 296 бајти, односно 4 GiB.",
+    "en": {
+      "question": "What is the most memory a processor with 32-bit byte addresses can address?",
+      "answer": "4 GiB",
+      "wrong": [
+        "32 GiB",
+        "2 GiB",
+        "16 GiB"
+      ],
+      "explanation": "2 to the 32nd power is 4,294,967,296 bytes, that is 4 GiB."
+    }
+  },
+  {
+    "category": "Архитектура на компјутери",
+    "question": "Што прави DMA контролерот?",
+    "answer": "Пренесува податоци до меморијата без постојана работа на процесорот",
+    "wrong": [
+      "Ги распоредува процесите по јадра",
+      "Ја шифрира меморијата",
+      "Ги преведува виртуелните адреси"
+    ],
+    "explanation": "Процесорот само го започнува преносот и добива прекин кога е завршен.",
+    "en": {
+      "question": "What does a DMA controller do?",
+      "answer": "It transfers data to memory without constant processor work",
+      "wrong": [
+        "It schedules processes on cores",
+        "It encrypts memory",
+        "It translates virtual addresses"
+      ],
+      "explanation": "The processor only starts the transfer and receives an interrupt when it is done."
+    }
+  },
+  {
+    "category": "Дигитална логика",
+    "question": "Која порта е доволна сама за да се изгради секое логичко коло?",
+    "answer": "NAND",
+    "wrong": [
+      "AND",
+      "OR",
+      "XOR"
+    ],
+    "explanation": "Со NAND може да се направат NOT, AND и OR, па затоа е универзална; таква е и NOR.",
+    "en": {
+      "question": "Which gate alone is sufficient to build any logic circuit?",
+      "answer": "NAND",
+      "wrong": [
+        "AND",
+        "OR",
+        "XOR"
+      ],
+      "explanation": "NOT, AND and OR can all be made from NAND, so it is universal; NOR is too."
+    }
+  },
+  {
+    "category": "Дигитална логика",
+    "question": "Што пресметува полусобирачот (half adder)?",
+    "answer": "Збир и пренос на два бита",
+    "wrong": [
+      "Производ на два бајта",
+      "Разлика на три бита",
+      "Просек на два броја"
+    ],
+    "explanation": "Збирот е XOR, а преносот е AND на влезовите.",
+    "en": {
+      "question": "What does a half adder compute?",
+      "answer": "The sum and carry of two bits",
+      "wrong": [
+        "The product of two bytes",
+        "The difference of three bits",
+        "The average of two numbers"
+      ],
+      "explanation": "The sum is the XOR and the carry is the AND of the inputs."
+    }
+  },
+  {
+    "category": "Дигитална логика",
+    "question": "На што се сведува изразот A ИЛИ (A И B)?",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "A И B",
+      "1"
+    ],
+    "explanation": "Ова е законот за апсорпција: ако A е точно, целиот израз е точен, а ако не е, и вториот дел е неточен.",
+    "en": {
+      "question": "What does A OR (A AND B) simplify to?",
+      "answer": "A",
+      "wrong": [
+        "B",
+        "A AND B",
+        "1"
+      ],
+      "explanation": "This is the absorption law: if A is true the whole expression is true, and if not, the second part is false too."
+    }
+  },
+  {
+    "category": "Дигитална логика",
+    "question": "Колку редови има таблицата на вистинитост за функција со 5 влеза?",
+    "answer": "32",
+    "wrong": [
+      "25",
+      "10",
+      "64"
+    ],
+    "explanation": "Секој влез ги удвојува редовите: 2 на петти степен е 32.",
+    "en": {
+      "question": "How many rows does the truth table of a function with 5 inputs have?",
+      "answer": "32",
+      "wrong": [
+        "25",
+        "10",
+        "64"
+      ],
+      "explanation": "Each input doubles the rows: 2 to the fifth power is 32."
+    }
+  },
+  {
+    "category": "Дигитална логика",
+    "question": "Кое коло може да запомни еден бит?",
+    "answer": "Флип-флоп",
+    "wrong": [
+      "Мултиплексер",
+      "Декодер",
+      "Полусобирач"
+    ],
+    "explanation": "Флип-флопот е секвенцијално коло: излезот зависи и од претходната состојба.",
+    "en": {
+      "question": "Which circuit can remember one bit?",
+      "answer": "A flip-flop",
+      "wrong": [
+        "A multiplexer",
+        "A decoder",
+        "A half adder"
+      ],
+      "explanation": "A flip-flop is a sequential circuit: its output also depends on the previous state."
+    }
+  },
+  {
+    "category": "Дигитална логика",
+    "question": "Мултиплексер избира еден од 8 влеза. Колку контролни линии му требаат?",
+    "answer": "3",
+    "wrong": [
+      "8",
+      "4",
+      "2"
+    ],
+    "explanation": "Со 3 бита се означуваат 8 различни влезови.",
+    "en": {
+      "question": "A multiplexer selects one of 8 inputs. How many select lines does it need?",
+      "answer": "3",
+      "wrong": [
+        "8",
+        "4",
+        "2"
+      ],
+      "explanation": "Three bits can label 8 different inputs."
+    }
+  },
+  {
+    "category": "Дигитална логика",
+    "question": "Кога изразот A XOR B XOR C е еднаков на 1?",
+    "answer": "Кога непарен број влезови се 1",
+    "wrong": [
+      "Само кога сите три се 1",
+      "Кога барем еден влез е 1",
+      "Кога точно два влеза се 1"
+    ],
+    "explanation": "Затоа XOR се користи за пресметување бит за парност.",
+    "en": {
+      "question": "When is A XOR B XOR C equal to 1?",
+      "answer": "When an odd number of inputs are 1",
+      "wrong": [
+        "Only when all three are 1",
+        "When at least one input is 1",
+        "When exactly two inputs are 1"
+      ],
+      "explanation": "That is why XOR is used to compute a parity bit."
+    }
+  },
+  {
+    "category": "Теорија на пресметување",
+    "question": "Што покажал Алан Тјуринг за проблемот на запирање?",
+    "answer": "Не постои алгоритам што секогаш точно го решава",
+    "wrong": [
+      "Се решава за линеарно време",
+      "Важи само за стари компјутери",
+      "Се решава со доволно меморија"
+    ],
+    "explanation": "Ако таков алгоритам постоел, би можело да се состави програма што му противречи сама на себе.",
+    "en": {
+      "question": "What did Alan Turing show about the halting problem?",
+      "answer": "No algorithm can always solve it correctly",
+      "wrong": [
+        "It can be solved in linear time",
+        "It applies only to old computers",
+        "It can be solved with enough memory"
+      ],
+      "explanation": "If such an algorithm existed, one could build a program that contradicts itself."
+    }
+  },
+  {
+    "category": "Теорија на пресметување",
+    "question": "Што значи дека решението на проблем од класата NP може „лесно да се провери“?",
+    "answer": "Проверката трае полиномно време",
+    "wrong": [
+      "Проверката секогаш трае една секунда",
+      "Решението може да се погоди одеднаш",
+      "Проблемот нема решение"
+    ],
+    "explanation": "За судоку, на пример, проверката на пополнета табла е брза, иако пополнувањето може да биде тешко.",
+    "en": {
+      "question": "What does it mean that a solution to an NP problem is \"easy to verify\"?",
+      "answer": "Verification takes polynomial time",
+      "wrong": [
+        "Verification always takes one second",
+        "The solution can be guessed at once",
+        "The problem has no solution"
+      ],
+      "explanation": "For sudoku, for example, checking a filled grid is fast even though filling it in can be hard."
+    }
+  },
+  {
+    "category": "Теорија на пресметување",
+    "question": "Кој од овие проблеми е NP-комплетен (во верзија со одговор да/не)?",
+    "answer": "Проблемот на трговскиот патник",
+    "wrong": [
+      "Подредување на список",
+      "Наоѓање најголем број",
+      "Бинарно пребарување"
+    ],
+    "explanation": "За него не е познат полиномен алгоритам, а ако се најде, ќе следи P = NP.",
+    "en": {
+      "question": "Which of these problems is NP-complete (in its yes/no version)?",
+      "answer": "The travelling salesman problem",
+      "wrong": [
+        "Sorting a list",
+        "Finding the largest number",
+        "Binary search"
+      ],
+      "explanation": "No polynomial algorithm for it is known, and finding one would imply P = NP."
+    }
+  },
+  {
+    "category": "Теорија на пресметување",
+    "question": "Што може да препознае конечен автомат?",
+    "answer": "Регуларни јазици",
+    "wrong": [
+      "Сите можни јазици",
+      "Точно спарени загради со произволна длабочина",
+      "Само англиски зборови"
+    ],
+    "explanation": "За спарени загради е потребна неограничена меморија, на пример стек.",
+    "en": {
+      "question": "What can a finite automaton recognise?",
+      "answer": "Regular languages",
+      "wrong": [
+        "All possible languages",
+        "Correctly matched brackets of any depth",
+        "Only English words"
+      ],
+      "explanation": "Matching brackets needs unbounded memory, for example a stack."
+    }
+  },
+  {
+    "category": "Теорија на пресметување",
+    "question": "Што тврди тезата на Черч и Тјуринг?",
+    "answer": "Сè што може да се пресмета со постапка може да го пресмета Тјурингова машина",
+    "wrong": [
+      "Секој проблем има брзо решение",
+      "Компјутерите ќе ги заменат математичарите",
+      "Секоја програма завршува"
+    ],
+    "explanation": "Затоа Тјуринговата машина служи како модел за тоа што воопшто е пресметливо.",
+    "en": {
+      "question": "What does the Church–Turing thesis claim?",
+      "answer": "Anything computable by a procedure can be computed by a Turing machine",
+      "wrong": [
+        "Every problem has a fast solution",
+        "Computers will replace mathematicians",
+        "Every program terminates"
+      ],
+      "explanation": "That is why the Turing machine serves as a model of what is computable at all."
+    }
+  },
+  {
+    "category": "Алгоритамско размислување",
+    "question": "Алгоритам за 1000 елементи прави 1 000 000 чекори, а за 2000 елементи 4 000 000. Каква е најверојатно неговата сложеност?",
+    "answer": "Квадратна",
+    "wrong": [
+      "Линеарна",
+      "Логаритамска",
+      "Кубна"
+    ],
+    "explanation": "Двојно поголем влез дава четири пати повеќе чекори, што е белег на квадратен раст.",
+    "en": {
+      "question": "An algorithm takes 1,000,000 steps for 1000 elements and 4,000,000 for 2000. What is its most likely complexity?",
+      "answer": "Quadratic",
+      "wrong": [
+        "Linear",
+        "Logarithmic",
+        "Cubic"
+      ],
+      "explanation": "Doubling the input gives four times as many steps, the mark of quadratic growth."
+    }
+  },
+  {
+    "category": "Алгоритамско размислување",
+    "question": "Колку пати ќе се изврши внатрешната наредба: `i` од 1 до 10, а за секое `i` внатрешниот `j` од `i` до 10?",
+    "answer": "55",
+    "wrong": [
+      "100",
+      "45",
+      "50"
+    ],
+    "explanation": "10 + 9 + 8 + … + 1 = 55.",
+    "en": {
+      "question": "How many times does the inner statement run if `i` goes from 1 to 10 and, for each `i`, `j` goes from `i` to 10?",
+      "answer": "55",
+      "wrong": [
+        "100",
+        "45",
+        "50"
+      ],
+      "explanation": "10 + 9 + 8 + … + 1 = 55."
+    }
+  },
+  {
+    "category": "Алгоритамско размислување",
+    "question": "Како може да се заменат вредностите на две целобројни променливи a и b без трета променлива?",
+    "answer": "a = a XOR b; b = a XOR b; a = a XOR b",
+    "wrong": [
+      "a = b; b = a",
+      "a = a AND b; b = a OR b",
+      "a = a + a; b = b + b"
+    ],
+    "explanation": "По вториот чекор b ја има старата вредност на a, а по третиот a ја има старата вредност на b.",
+    "en": {
+      "question": "How can two integer variables a and b be swapped without a third variable?",
+      "answer": "a = a XOR b; b = a XOR b; a = a XOR b",
+      "wrong": [
+        "a = b; b = a",
+        "a = a AND b; b = a OR b",
+        "a = a + a; b = b + b"
+      ],
+      "explanation": "After the second step b holds the old a, and after the third a holds the old b."
+    }
+  },
+  {
+    "category": "Алгоритамско размислување",
+    "question": "Во низа од броеви секој се јавува двапати, освен еден. Како најефикасно се наоѓа тој?",
+    "answer": "Со XOR на сите броеви",
+    "wrong": [
+      "Со споредба на секој пар",
+      "Со собирање на сите броеви",
+      "Со бинарно пребарување без подредување"
+    ],
+    "explanation": "Еднаквите броеви со XOR се поништуваат, па останува само осамениот, со еден премин и без дополнителна меморија.",
+    "en": {
+      "question": "In an array every number appears twice except one. What is the most efficient way to find it?",
+      "answer": "XOR all the numbers",
+      "wrong": [
+        "Compare every pair",
+        "Add all the numbers",
+        "Binary search without sorting"
+      ],
+      "explanation": "Equal numbers cancel out under XOR, so only the single one remains, in one pass and with no extra memory."
+    }
+  },
+  {
+    "category": "Алгоритамско размислување",
+    "question": "Што враќа функцијата f(n) = n + f(n − 1), со f(0) = 0, за n = 6?",
+    "answer": "21",
+    "wrong": [
+      "15",
+      "36",
+      "6"
+    ],
+    "explanation": "Функцијата ги собира броевите од 1 до 6: 21.",
+    "en": {
+      "question": "What does the function f(n) = n + f(n − 1), with f(0) = 0, return for n = 6?",
+      "answer": "21",
+      "wrong": [
+        "15",
+        "36",
+        "6"
+      ],
+      "explanation": "The function adds the numbers from 1 to 6: 21."
+    }
+  },
+  {
+    "category": "Алгоритамско размислување",
+    "question": "Што е инваријанта на циклус?",
+    "answer": "Тврдење што важи пред и по секое повторување",
+    "wrong": [
+      "Променлива што секогаш е нула",
+      "Циклус што се извршува еднаш",
+      "Грешка при компајлирање"
+    ],
+    "explanation": "Со неа се докажува дека алгоритмот е точен, слично на математичка индукција.",
+    "en": {
+      "question": "What is a loop invariant?",
+      "answer": "A statement that holds before and after every iteration",
+      "wrong": [
+        "A variable that is always zero",
+        "A loop that runs once",
+        "A compile error"
+      ],
+      "explanation": "It is used to prove an algorithm correct, much like mathematical induction."
+    }
+  },
+  {
+    "category": "Алгоритамско размислување",
+    "question": "Два процеса чекаат еден на друг да ослободи ресурс и ниеден не продолжува. Како се вика тоа?",
+    "answer": "Мртва блокада (deadlock)",
+    "wrong": [
+      "Преполнување на стек",
+      "Фрагментација",
+      "Кеш-промашување"
+    ],
+    "explanation": "Се избегнува, на пример, ако сите ги заземаат ресурсите по ист редослед.",
+    "en": {
+      "question": "Two processes wait for each other to release a resource and neither proceeds. What is this called?",
+      "answer": "A deadlock",
+      "wrong": [
+        "A stack overflow",
+        "Fragmentation",
+        "A cache miss"
+      ],
+      "explanation": "It is avoided, for example, if everyone acquires resources in the same order."
+    }
+  },
+  {
+    "category": "Софтверско инженерство",
+    "question": "Функцијата прима цели броеви од 1 до 100. Кои тест-вредности се најкорисни според анализата на граници?",
+    "answer": "0, 1, 100 и 101",
+    "wrong": [
+      "50, 51, 52 и 53",
+      "Само 50",
+      "10, 20, 30 и 40"
+    ],
+    "explanation": "Грешките најчесто се кријат токму на границите, на пример `<` наместо `<=`.",
+    "en": {
+      "question": "A function accepts integers from 1 to 100. Which test values are most useful according to boundary analysis?",
+      "answer": "0, 1, 100 and 101",
+      "wrong": [
+        "50, 51, 52 and 53",
+        "Only 50",
+        "10, 20, 30 and 40"
+      ],
+      "explanation": "Bugs most often hide at the boundaries, for example `<` instead of `<=`."
+    }
+  },
+  {
+    "category": "Софтверско инженерство",
+    "question": "Што е регресивен тест?",
+    "answer": "Проверка дека новата промена не расипала нешто што работело",
+    "wrong": [
+      "Тест на најстариот компјутер",
+      "Мерење на брзината на дискот",
+      "Враќање на парите за програмата"
+    ],
+    "explanation": "Затоа автоматските тестови се пуштаат по секоја промена.",
+    "en": {
+      "question": "What is a regression test?",
+      "answer": "A check that a new change has not broken something that worked",
+      "wrong": [
+        "A test on the oldest computer",
+        "A measurement of disk speed",
+        "A refund for the program"
+      ],
+      "explanation": "That is why automated tests are run after every change."
+    }
+  },
+  {
+    "category": "Софтверско инженерство",
+    "question": "Што опишува „техничкиот долг“?",
+    "answer": "Идната цена на брзи, но недоволно добри решенија во кодот",
+    "wrong": [
+      "Цената на хардверот за проектот",
+      "Разликата меѓу планираниот и вистинскиот рок",
+      "Бројот на незатворени пријави за грешки"
+    ],
+    "explanation": "Како и кај вистински долг, колку подолго се одлага средувањето, толку е поскапо.",
+    "en": {
+      "question": "What does \"technical debt\" describe?",
+      "answer": "The future cost of quick but poor solutions in the code",
+      "wrong": [
+        "The cost of the project's hardware",
+        "The gap between the planned and actual deadline",
+        "The number of open bug reports"
+      ],
+      "explanation": "As with real debt, the longer the clean-up is postponed, the more expensive it gets."
+    }
+  },
+  {
+    "category": "Софтверско инженерство",
+    "question": "Програмата работи точно на твојот компјутер, а паѓа на серверот. Која е најразумната прва проверка?",
+    "answer": "Разлики во верзиите и поставките на околината",
+    "wrong": [
+      "Бројот на редови код",
+      "Дали серверот има монитор",
+      "Името на главната функција"
+    ],
+    "explanation": "Различна верзија, недостиг на датотека или друга поставка се најчести причини.",
+    "en": {
+      "question": "A program works on your computer but crashes on the server. What is the most sensible first check?",
+      "answer": "Differences in versions and environment settings",
+      "wrong": [
+        "The number of lines of code",
+        "Whether the server has a monitor",
+        "The name of the main function"
+      ],
+      "explanation": "A different version, a missing file or another setting are the most common causes."
+    }
+  },
+  {
+    "category": "Софтверско инженерство",
+    "question": "Што значи дека операцијата е идемпотентна?",
+    "answer": "Повторувањето го дава истиот резултат како и едно извршување",
+    "wrong": [
+      "Се извршува без компјутер",
+      "Секогаш враќа грешка",
+      "Може да ја изврши само администратор"
+    ],
+    "explanation": "„Постави ја цената на 100“ е идемпотентно, а „зголеми ја цената за 10“ не е.",
+    "en": {
+      "question": "What does it mean that an operation is idempotent?",
+      "answer": "Repeating it gives the same result as doing it once",
+      "wrong": [
+        "It runs without a computer",
+        "It always returns an error",
+        "Only an administrator can run it"
+      ],
+      "explanation": "\"Set the price to 100\" is idempotent, while \"increase the price by 10\" is not."
+    }
+  },
+  {
+    "category": "Софтверско инженерство",
+    "question": "Според теоремата CAP, што мора да избере дистрибуиран систем кога мрежата ќе се подели?",
+    "answer": "Конзистентност или достапност",
+    "wrong": [
+      "Брзина или безбедност",
+      "Капацитет или цена",
+      "Шифрирање или компресија"
+    ],
+    "explanation": "При прекин меѓу јазлите системот или одбива барања или дозволува јазлите привремено да се разликуваат.",
+    "en": {
+      "question": "According to the CAP theorem, what must a distributed system choose between when the network is partitioned?",
+      "answer": "Consistency or availability",
+      "wrong": [
+        "Speed or security",
+        "Capacity or price",
+        "Encryption or compression"
+      ],
+      "explanation": "When nodes are cut off, the system either refuses requests or lets the nodes differ temporarily."
+    }
+  },
+  {
+    "category": "Софтверско инженерство",
+    "question": "Што мери „покриеноста на кодот“ (code coverage)?",
+    "answer": "Колкав дел од кодот се извршува при тестирањето",
+    "wrong": [
+      "Колку коментари има во кодот",
+      "Колку грешки се пронајдени досега",
+      "Колку луѓе го прегледале кодот"
+    ],
+    "explanation": "Висока покриеност не гарантира точност: редот може да се изврши, а резултатот да не се провери.",
+    "en": {
+      "question": "What does code coverage measure?",
+      "answer": "How much of the code runs during testing",
+      "wrong": [
+        "How many comments the code has",
+        "How many bugs have been found so far",
+        "How many people have reviewed the code"
+      ],
+      "explanation": "High coverage does not guarantee correctness: a line may run without its result being checked."
+    }
+  },
+  {
+    "category": "Компресија и заштита",
+    "question": "Која идеја ја користи Хафмановото кодирање?",
+    "answer": "Почестите знаци добиваат пократки кодови",
+    "wrong": [
+      "Сите знаци добиваат код со иста должина",
+      "Ретките знаци се бришат",
+      "Секој втор знак се прескокнува"
+    ],
+    "explanation": "Поради тоа просечната должина на пораката е најмала можна за код што секој знак го кодира одделно.",
+    "en": {
+      "question": "What idea does Huffman coding use?",
+      "answer": "More frequent characters get shorter codes",
+      "wrong": [
+        "All characters get codes of equal length",
+        "Rare characters are deleted",
+        "Every second character is skipped"
+      ],
+      "explanation": "This makes the average message length the smallest possible for a code that encodes each character separately."
+    }
+  },
+  {
+    "category": "Компресија и заштита",
+    "question": "Со еден бит за парност се испраќаат 8 бита. Која грешка нема да се открие?",
+    "answer": "Промена на два бита",
+    "wrong": [
+      "Промена на еден бит",
+      "Промена на три бита",
+      "Промена на самиот бит за парност"
+    ],
+    "explanation": "Две промени ја враќаат истата парност, па проверката поминува.",
+    "en": {
+      "question": "8 bits are sent together with one parity bit. Which error will go undetected?",
+      "answer": "Two flipped bits",
+      "wrong": [
+        "One flipped bit",
+        "Three flipped bits",
+        "A flipped parity bit"
+      ],
+      "explanation": "Two flips restore the same parity, so the check passes."
+    }
+  },
+  {
+    "category": "Компресија и заштита",
+    "question": "Што е RAID 1?",
+    "answer": "Истите податоци се запишуваат на два диска",
+    "wrong": [
+      "Податоците се делат на два диска без копија",
+      "Податоците се чуваат само во RAM",
+      "Еден диск се дели на две партиции"
+    ],
+    "explanation": "Ако едниот диск откаже, другиот ги има сите податоци; сепак, тоа не е замена за резервна копија.",
+    "en": {
+      "question": "What is RAID 1?",
+      "answer": "The same data is written to two disks",
+      "wrong": [
+        "Data is split across two disks with no copy",
+        "Data is kept only in RAM",
+        "One disk is divided into two partitions"
+      ],
+      "explanation": "If one disk fails the other has all the data; still, it does not replace a backup."
+    }
+  }
+]

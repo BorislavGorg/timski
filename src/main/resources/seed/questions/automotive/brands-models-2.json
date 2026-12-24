@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Групации",
+    "question": "Која марка НЕ припаѓа на групацијата Volkswagen?",
+    "answer": "Volvo",
+    "wrong": [
+      "Audi",
+      "Škoda",
+      "Porsche"
+    ],
+    "explanation": "Volvo е на кинеската Geely.",
+    "en": {
+      "question": "Which brand does NOT belong to the Volkswagen Group?",
+      "answer": "Volvo",
+      "wrong": [
+        "Audi",
+        "Škoda",
+        "Porsche"
+      ],
+      "explanation": "Volvo Cars belongs to China's Geely."
+    }
+  },
+  {
+    "category": "Групации",
+    "question": "Како се вика групацијата што ги обединува Peugeot, Citroën, Fiat, Opel и Jeep?",
+    "answer": "Stellantis",
+    "wrong": [
+      "Volkswagen",
+      "Daimler",
+      "Nexans"
+    ],
+    "explanation": "Настана во 2021 година.",
+    "en": {
+      "question": "Which group includes Peugeot, Citroën, Fiat, Opel and Jeep?",
+      "answer": "Stellantis",
+      "wrong": [
+        "Volkswagen",
+        "Daimler",
+        "Nexans"
+      ],
+      "explanation": "Formed in 2021."
+    }
+  },
+  {
+    "category": "Групации",
+    "question": "Lexus е луксузна марка на:",
+    "answer": "Toyota",
+    "wrong": [
+      "Honda",
+      "Nissan",
+      "Mazda"
+    ],
+    "explanation": "Почнала во 1989 година.",
+    "en": {
+      "question": "Lexus is the luxury brand of:",
+      "answer": "Toyota",
+      "wrong": [
+        "Honda",
+        "Nissan",
+        "Mazda"
+      ],
+      "explanation": "It began in 1989."
+    }
+  },
+  {
+    "category": "Групации",
+    "question": "Infiniti е луксузна марка на:",
+    "answer": "Nissan",
+    "wrong": [
+      "Toyota",
+      "Honda",
+      "Suzuki"
+    ],
+    "explanation": "Acura е на Honda.",
+    "en": {
+      "question": "Infiniti is the luxury brand of:",
+      "answer": "Nissan",
+      "wrong": [
+        "Toyota",
+        "Honda",
+        "Suzuki"
+      ],
+      "explanation": "Acura belongs to Honda."
+    }
+  },
+  {
+    "category": "Групации",
+    "question": "Која групација ги поседува Jaguar и Land Rover?",
+    "answer": "Tata од Индија",
+    "wrong": [
+      "Geely од Кина",
+      "Ford од САД",
+      "BMW од Германија"
+    ],
+    "explanation": "Од 2008 година.",
+    "en": {
+      "question": "Which group owns Jaguar and Land Rover?",
+      "answer": "India's Tata",
+      "wrong": [
+        "China's Geely",
+        "Ford of the USA",
+        "Germany's BMW"
+      ],
+      "explanation": "Since 2008."
+    }
+  },
+  {
+    "category": "Групации",
+    "question": "Кој германски производител ја поседува марката Mini?",
+    "answer": "BMW",
+    "wrong": [
+      "Volkswagen",
+      "Mercedes-Benz",
+      "Opel"
+    ],
+    "explanation": "Од 1994 година, со Rover.",
+    "en": {
+      "question": "Which German maker owns the Mini brand?",
+      "answer": "BMW",
+      "wrong": [
+        "Volkswagen",
+        "Mercedes-Benz",
+        "Opel"
+      ],
+      "explanation": "Since 1994, when it bought Rover."
+    }
+  },
+  {
+    "category": "Групации",
+    "question": "Lamborghini денес е дел од:",
+    "answer": "групацијата Volkswagen, преку Audi",
+    "wrong": [
+      "Ferrari",
+      "Stellantis",
+      "Toyota"
+    ],
+    "explanation": "Од 1998 година.",
+    "en": {
+      "question": "Lamborghini is now part of:",
+      "answer": "the Volkswagen Group, through Audi",
+      "wrong": [
+        "Ferrari",
+        "Stellantis",
+        "Toyota"
+      ],
+      "explanation": "Since 1998."
+    }
+  },
+  {
+    "category": "Групации",
+    "question": "Rolls-Royce автомобилите денес ги прави:",
+    "answer": "BMW",
+    "wrong": [
+      "Mercedes-Benz",
+      "Volkswagen",
+      "Ford"
+    ],
+    "explanation": "Авионските мотори се друга компанија.",
+    "en": {
+      "question": "Rolls-Royce cars are now made by:",
+      "answer": "BMW",
+      "wrong": [
+        "Mercedes-Benz",
+        "Volkswagen",
+        "Ford"
+      ],
+      "explanation": "The aero-engine company is separate."
+    }
+  },
+  {
+    "category": "Групации",
+    "question": "Bentley е во состав на:",
+    "answer": "Volkswagen",
+    "wrong": [
+      "BMW",
+      "Tata",
+      "Stellantis"
+    ],
+    "explanation": "Фабриката е во Кру, Англија.",
+    "en": {
+      "question": "Bentley belongs to:",
+      "answer": "Volkswagen",
+      "wrong": [
+        "BMW",
+        "Tata",
+        "Stellantis"
+      ],
+      "explanation": "Its factory is in Crewe, England."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "Кој ја основал Ford и ја усовршил подвижната лента?",
+    "answer": "Хенри Форд",
+    "wrong": [
+      "Карл Бенц",
+      "Луј Шевроле",
+      "Фердинанд Порше"
+    ],
+    "explanation": "Лентата почнала во 1913 година.",
+    "en": {
+      "question": "Who founded Ford and perfected the moving assembly line?",
+      "answer": "Henry Ford",
+      "wrong": [
+        "Karl Benz",
+        "Louis Chevrolet",
+        "Ferdinand Porsche"
+      ],
+      "explanation": "The line started in 1913."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "Кој го патентирал првиот автомобил со бензински мотор во 1886 година?",
+    "answer": "Карл Бенц",
+    "wrong": [
+      "Хенри Форд",
+      "Рудолф Дизел",
+      "Енцо Ферари"
+    ],
+    "explanation": "Возило со три тркала.",
+    "en": {
+      "question": "Who patented the first petrol car in 1886?",
+      "answer": "Karl Benz",
+      "wrong": [
+        "Henry Ford",
+        "Rudolf Diesel",
+        "Enzo Ferrari"
+      ],
+      "explanation": "It had three wheels."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "Енцо Ферари пред својата марка водел тркачки тим на:",
+    "answer": "Alfa Romeo",
+    "wrong": [
+      "Fiat",
+      "Maserati",
+      "Lancia"
+    ],
+    "explanation": "Scuderia Ferrari, од 1929 година.",
+    "en": {
+      "question": "Before his own brand, Enzo Ferrari ran the racing team of:",
+      "answer": "Alfa Romeo",
+      "wrong": [
+        "Fiat",
+        "Maserati",
+        "Lancia"
+      ],
+      "explanation": "Scuderia Ferrari, from 1929."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "Феручо Ламборгини пред автомобилите произведувал:",
+    "answer": "трактори",
+    "wrong": [
+      "авиони",
+      "часовници",
+      "велосипеди"
+    ],
+    "explanation": "Според приказната, се скарал со Енцо Ферари.",
+    "en": {
+      "question": "Before cars, Ferruccio Lamborghini made:",
+      "answer": "tractors",
+      "wrong": [
+        "aircraft",
+        "watches",
+        "bicycles"
+      ],
+      "explanation": "The story says he quarrelled with Enzo Ferrari."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "Која жена во 1888 година го направила првото долго патување со автомобил?",
+    "answer": "Берта Бенц",
+    "wrong": [
+      "Мерцедес Јелинек",
+      "Луиз Рено",
+      "Маргарет Форд"
+    ],
+    "explanation": "Од Манхајм до Форцхајм, околу 100 km.",
+    "en": {
+      "question": "Which woman made the first long car journey in 1888?",
+      "answer": "Bertha Benz",
+      "wrong": [
+        "Mercédès Jellinek",
+        "Louise Renault",
+        "Clara Ford"
+      ],
+      "explanation": "From Mannheim to Pforzheim, about 100 km."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "По кого е именувана марката Mercedes?",
+    "answer": "По ќерката на трговецот Емил Јелинек",
+    "wrong": [
+      "По шпански град",
+      "По сопругата на Бенц",
+      "По божица"
+    ],
+    "explanation": "Мерседес Јелинек.",
+    "en": {
+      "question": "Who was the Mercedes brand named after?",
+      "answer": "The daughter of dealer Emil Jellinek",
+      "wrong": [
+        "A Spanish town",
+        "Benz's wife",
+        "A goddess"
+      ],
+      "explanation": "Mercédès Jellinek."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "Фердинанд Порше ја конструирал за Volkswagen:",
+    "answer": "„бубачката“",
+    "wrong": [
+      "Golf",
+      "Passat",
+      "комбето T1"
+    ],
+    "explanation": "Нарачана во 1930-тите.",
+    "en": {
+      "question": "For Volkswagen, Ferdinand Porsche designed the:",
+      "answer": "Beetle",
+      "wrong": [
+        "Golf",
+        "Passat",
+        "T1 van"
+      ],
+      "explanation": "It was commissioned in the 1930s."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "Soichiro е името на основачот на:",
+    "answer": "Honda",
+    "wrong": [
+      "Toyota",
+      "Mazda",
+      "Suzuki"
+    ],
+    "explanation": "Компанијата почнала со мотори за велосипеди.",
+    "en": {
+      "question": "Soichiro was the first name of the founder of:",
+      "answer": "Honda",
+      "wrong": [
+        "Toyota",
+        "Mazda",
+        "Suzuki"
+      ],
+      "explanation": "It began with motors for bicycles."
+    }
+  },
+  {
+    "category": "Основачи",
+    "question": "Компанијата Toyota настанала од фабрика за:",
+    "answer": "ткајачки разбои",
+    "wrong": [
+      "часовници",
+      "музички инструменти",
+      "пушки"
+    ],
+    "explanation": "Сакичи Тојода бил пронаоѓач.",
+    "en": {
+      "question": "Toyota grew out of a company making:",
+      "answer": "weaving looms",
+      "wrong": [
+        "watches",
+        "musical instruments",
+        "rifles"
+      ],
+      "explanation": "Sakichi Toyoda was an inventor."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Што значи Volkswagen на германски?",
+    "answer": "Народно возило",
+    "wrong": [
+      "Брзо возило",
+      "Ново возило",
+      "Волчја кола"
+    ],
+    "explanation": "Volk е народ.",
+    "en": {
+      "question": "What does Volkswagen mean in German?",
+      "answer": "People's car",
+      "wrong": [
+        "Fast car",
+        "New car",
+        "Wolf's car"
+      ],
+      "explanation": "Volk means people."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Што значи името Audi?",
+    "answer": "„Слушај“ на латински",
+    "wrong": [
+      "„Злато“ на арапски",
+      "„Четири“ на грчки",
+      "„Брз“ на германски"
+    ],
+    "explanation": "Превод од презимето Хорх.",
+    "en": {
+      "question": "What does the name Audi mean?",
+      "answer": "\"Listen\" in Latin",
+      "wrong": [
+        "\"Gold\" in Arabic",
+        "\"Four\" in Greek",
+        "\"Fast\" in German"
+      ],
+      "explanation": "A translation of the surname Horch."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Што означува кратенката BMW?",
+    "answer": "Баварски моторни фабрики",
+    "wrong": [
+      "Берлински моторни вагони",
+      "Британски мотоцикли",
+      "Балкански машини"
+    ],
+    "explanation": "Bayerische Motoren Werke.",
+    "en": {
+      "question": "What does BMW stand for?",
+      "answer": "Bavarian Motor Works",
+      "wrong": [
+        "Berlin Motor Wagons",
+        "British Motorcycle Works",
+        "Balkan Machine Works"
+      ],
+      "explanation": "Bayerische Motoren Werke."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Што значи Volvo на латински?",
+    "answer": "Јас се тркалам",
+    "wrong": [
+      "Јас сум брз",
+      "Јас летам",
+      "Јас сум силен"
+    ],
+    "explanation": "Почнала како фабрика за лежаи.",
+    "en": {
+      "question": "What does Volvo mean in Latin?",
+      "answer": "I roll",
+      "wrong": [
+        "I am fast",
+        "I fly",
+        "I am strong"
+      ],
+      "explanation": "The name came from a bearing maker."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Името Subaru на јапонски е за:",
+    "answer": "Плејадите",
+    "wrong": [
+      "сонцето",
+      "планината Фуџи",
+      "змејот"
+    ],
+    "explanation": "Затоа има шест ѕвезди на знакот.",
+    "en": {
+      "question": "The name Subaru in Japanese refers to:",
+      "answer": "the Pleiades",
+      "wrong": [
+        "the sun",
+        "Mount Fuji",
+        "a dragon"
+      ],
+      "explanation": "That is why the badge has six stars."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Што значи Mitsubishi?",
+    "answer": "Три ромба",
+    "wrong": [
+      "Три реки",
+      "Црвено сонце",
+      "Два коња"
+    ],
+    "explanation": "Токму тоа е и знакот.",
+    "en": {
+      "question": "What does Mitsubishi mean?",
+      "answer": "Three diamonds",
+      "wrong": [
+        "Three rivers",
+        "Red sun",
+        "Two horses"
+      ],
+      "explanation": "That is exactly its badge."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Fiat е кратенка од:",
+    "answer": "Италијанска фабрика за автомобили Торино",
+    "wrong": [
+      "Француски индустриски автомобили",
+      "Брз италијански автотранспорт",
+      "Федерација на италијански трки"
+    ],
+    "explanation": "Fabbrica Italiana Automobili Torino.",
+    "en": {
+      "question": "Fiat stands for:",
+      "answer": "Italian Automobile Factory of Turin",
+      "wrong": [
+        "French Industrial Autos",
+        "Fast Italian Auto Transport",
+        "Federation of Italian Racing"
+      ],
+      "explanation": "Fabbrica Italiana Automobili Torino."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Моделот Lamborghini Diablo го носи името на:",
+    "answer": "борбен бик",
+    "wrong": [
+      "планина",
+      "ветер",
+      "град"
+    ],
+    "explanation": "Многу модели се викаат по бикови.",
+    "en": {
+      "question": "The Lamborghini Diablo was named after a:",
+      "answer": "fighting bull",
+      "wrong": [
+        "mountain",
+        "wind",
+        "city"
+      ],
+      "explanation": "Many of its models carry bulls' names."
+    }
+  },
+  {
+    "category": "Име и значење",
+    "question": "Volkswagen Passat, Scirocco и Bora се викаат по:",
+    "answer": "ветрови",
+    "wrong": [
+      "градови",
+      "реки",
+      "животни"
+    ],
+    "explanation": "Passat на германски е пасат.",
+    "en": {
+      "question": "Volkswagen's Passat, Scirocco and Bora are named after:",
+      "answer": "winds",
+      "wrong": [
+        "cities",
+        "rivers",
+        "animals"
+      ],
+      "explanation": "Passat is German for trade wind."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Кој модел бил прв масовно достапен, произведуван од 1908 до 1927 година?",
+    "answer": "Ford Model T",
+    "wrong": [
+      "Fiat 500",
+      "VW Beetle",
+      "Citroën 2CV"
+    ],
+    "explanation": "Продадени се 15 милиони.",
+    "en": {
+      "question": "Which was the first mass-affordable car, made from 1908 to 1927?",
+      "answer": "Ford Model T",
+      "wrong": [
+        "Fiat 500",
+        "VW Beetle",
+        "Citroën 2CV"
+      ],
+      "explanation": "15 million were sold."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Кој автомобил во филмот „Враќање во иднината“ е временска машина?",
+    "answer": "DeLorean",
+    "wrong": [
+      "Mustang",
+      "Beetle",
+      "Camaro"
+    ],
+    "explanation": "Врати што се отвораат нагоре.",
+    "en": {
+      "question": "Which car is the time machine in \"Back to the Future\"?",
+      "answer": "DeLorean",
+      "wrong": [
+        "Mustang",
+        "Beetle",
+        "Camaro"
+      ],
+      "explanation": "Its doors open upwards."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Херби во филмот на Дизни е:",
+    "answer": "VW „бубачка“",
+    "wrong": [
+      "Mini",
+      "Fiat 500",
+      "Citroën 2CV"
+    ],
+    "explanation": "Со бројот 53.",
+    "en": {
+      "question": "Herbie in the Disney films is a:",
+      "answer": "VW Beetle",
+      "wrong": [
+        "Mini",
+        "Fiat 500",
+        "Citroën 2CV"
+      ],
+      "explanation": "With the number 53."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Кој модел е конкурент на Ford Mustang од Chevrolet?",
+    "answer": "Camaro",
+    "wrong": [
+      "Corvette",
+      "Impala",
+      "Malibu"
+    ],
+    "explanation": "Излегол во 1966 година.",
+    "en": {
+      "question": "Which Chevrolet is the rival of the Ford Mustang?",
+      "answer": "Camaro",
+      "wrong": [
+        "Corvette",
+        "Impala",
+        "Malibu"
+      ],
+      "explanation": "It appeared in 1966."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Mercedes 300 SL од 1954 година е познат по вратите:",
+    "answer": "во облик на крила од галеб",
+    "wrong": [
+      "лизгачки",
+      "од стакло",
+      "без кваки"
+    ],
+    "explanation": "„Gullwing“.",
+    "en": {
+      "question": "The 1954 Mercedes 300 SL is famous for its:",
+      "answer": "gullwing doors",
+      "wrong": [
+        "sliding doors",
+        "glass doors",
+        "missing doors"
+      ],
+      "explanation": "\"Gullwing\" was its nickname."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Кој француски модел од 1955 година воодушеви со хидропневматско потпирање?",
+    "answer": "Citroën DS",
+    "wrong": [
+      "Peugeot 205",
+      "Renault 5",
+      "Simca 1000"
+    ],
+    "explanation": "„Божица“ на француски (déesse).",
+    "en": {
+      "question": "Which French car of 1955 amazed with hydropneumatic suspension?",
+      "answer": "Citroën DS",
+      "wrong": [
+        "Peugeot 205",
+        "Renault 5",
+        "Simca 1000"
+      ],
+      "explanation": "It sounds like \"goddess\" in French."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Италијанскиот Fiat 500 од 1957 година е наречен:",
+    "answer": "„Чинквечето“",
+    "wrong": [
+      "„Тополино“",
+      "„Панда“",
+      "„Уно“"
+    ],
+    "explanation": "„Тополино“ бил постариот од 1936.",
+    "en": {
+      "question": "The Italian Fiat 500 of 1957 is known as:",
+      "answer": "\"Cinquecento\"",
+      "wrong": [
+        "\"Topolino\"",
+        "\"Panda\"",
+        "\"Uno\""
+      ],
+      "explanation": "\"Topolino\" was the 1936 model."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Оригиналниот Mini од 1959 година го конструирал:",
+    "answer": "Алек Исигонис",
+    "wrong": [
+      "Колин Чепмен",
+      "Енцо Ферари",
+      "Бруно Сако"
+    ],
+    "explanation": "Мотор поставен напречно.",
+    "en": {
+      "question": "The original Mini of 1959 was designed by:",
+      "answer": "Alec Issigonis",
+      "wrong": [
+        "Colin Chapman",
+        "Enzo Ferrari",
+        "Bruno Sacco"
+      ],
+      "explanation": "With a transverse engine."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Кој модел на Porsche е теренец од 2002 година?",
+    "answer": "Cayenne",
+    "wrong": [
+      "Boxster",
+      "Panamera",
+      "Cayman"
+    ],
+    "explanation": "Финансиски многу ѝ помогна на марката.",
+    "en": {
+      "question": "Which Porsche is an SUV launched in 2002?",
+      "answer": "Cayenne",
+      "wrong": [
+        "Boxster",
+        "Panamera",
+        "Cayman"
+      ],
+      "explanation": "It greatly helped the brand's finances."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Моделот Prius на Toyota е познат како:",
+    "answer": "прв масовен хибрид",
+    "wrong": [
+      "прв дизел",
+      "најбрз автомобил",
+      "камион"
+    ],
+    "explanation": "Од 1997 година.",
+    "en": {
+      "question": "Toyota's Prius is known as:",
+      "answer": "the first mass-produced hybrid",
+      "wrong": [
+        "the first diesel",
+        "the fastest car",
+        "a lorry"
+      ],
+      "explanation": "Since 1997."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Willys MB од Втората светска војна е предок на:",
+    "answer": "Jeep",
+    "wrong": [
+      "Lancia",
+      "Toyota Hilux",
+      "Lada Niva"
+    ],
+    "explanation": "Лесно воено возило 4 × 4.",
+    "en": {
+      "question": "The Willys MB of the Second World War is the ancestor of the:",
+      "answer": "Jeep",
+      "wrong": [
+        "Lancia",
+        "Toyota Hilux",
+        "Lada Niva"
+      ],
+      "explanation": "A light 4 × 4 army vehicle."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Bugatti Veyron стана познат во 2005 година со:",
+    "answer": "над 1 000 коњски сили",
+    "wrong": [
+      "најмал мотор",
+      "дрвена каросерија",
+      "погон на сончева енергија"
+    ],
+    "explanation": "Мотор W16 со четири турбини.",
+    "en": {
+      "question": "The Bugatti Veyron became famous in 2005 for having:",
+      "answer": "over 1,000 horsepower",
+      "wrong": [
+        "the smallest engine",
+        "a wooden body",
+        "solar power"
+      ],
+      "explanation": "A W16 engine with four turbos."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Знакот на Alfa Romeo има:",
+    "answer": "крст и змија",
+    "wrong": [
+      "коњ и бик",
+      "лав и круна",
+      "орел и ѕвезда"
+    ],
+    "explanation": "Симболи на Милано и фамилијата Висконти.",
+    "en": {
+      "question": "The Alfa Romeo badge shows:",
+      "answer": "a cross and a serpent",
+      "wrong": [
+        "a horse and a bull",
+        "a lion and a crown",
+        "an eagle and a star"
+      ],
+      "explanation": "Symbols of Milan and the Visconti family."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Знакот на Maserati е:",
+    "answer": "трозабец",
+    "wrong": [
+      "срп",
+      "копје",
+      "сидро"
+    ],
+    "explanation": "Од фонтаната на Нептун во Болоња.",
+    "en": {
+      "question": "The Maserati badge is:",
+      "answer": "a trident",
+      "wrong": [
+        "a sickle",
+        "a spear",
+        "an anchor"
+      ],
+      "explanation": "From Neptune's fountain in Bologna."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Коњот на Ferrari потекнува од знакот на:",
+    "answer": "авијатичарот Франческо Барака",
+    "wrong": [
+      "градот Рим",
+      "кралската фамилија",
+      "циркус"
+    ],
+    "explanation": "Пилот од Првата светска војна.",
+    "en": {
+      "question": "Ferrari's horse comes from the emblem of:",
+      "answer": "the airman Francesco Baracca",
+      "wrong": [
+        "the city of Rome",
+        "the royal family",
+        "a circus"
+      ],
+      "explanation": "A First World War pilot."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Што е на знакот на Porsche во средината?",
+    "answer": "Коњ од грбот на Штутгарт",
+    "wrong": [
+      "Лав",
+      "Орел",
+      "Планина"
+    ],
+    "explanation": "Градот настанал од коњарник.",
+    "en": {
+      "question": "What is in the centre of the Porsche crest?",
+      "answer": "The horse of Stuttgart",
+      "wrong": [
+        "A lion",
+        "An eagle",
+        "A mountain"
+      ],
+      "explanation": "The city grew from a stud farm."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Четирите прстени на Audi се:",
+    "answer": "Audi, DKW, Horch и Wanderer",
+    "wrong": [
+      "Audi, BMW, Opel и VW",
+      "четири тркала",
+      "четири континенти"
+    ],
+    "explanation": "Auto Union од 1932 година.",
+    "en": {
+      "question": "Audi's four rings stand for:",
+      "answer": "Audi, DKW, Horch and Wanderer",
+      "wrong": [
+        "Audi, BMW, Opel and VW",
+        "four wheels",
+        "four continents"
+      ],
+      "explanation": "Auto Union of 1932."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Lamborghini Miura од 1966 година се смета за прв современ:",
+    "answer": "суперавтомобил со мотор во средина",
+    "wrong": [
+      "кабриолет за семејство",
+      "електричен автомобил",
+      "теренец"
+    ],
+    "explanation": "Мотор V12 зад возачот.",
+    "en": {
+      "question": "The 1966 Lamborghini Miura is seen as the first modern:",
+      "answer": "mid-engined supercar",
+      "wrong": [
+        "family convertible",
+        "electric car",
+        "off-roader"
+      ],
+      "explanation": "A V12 behind the driver."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Кој модел на Volkswagen го наследил „бубачката“ како најпродаван?",
+    "answer": "Golf",
+    "wrong": [
+      "Polo",
+      "Passat",
+      "Tiguan"
+    ],
+    "explanation": "Дизајн на Џорџето Џуџаро.",
+    "en": {
+      "question": "Which Volkswagen replaced the Beetle as the bestseller?",
+      "answer": "Golf",
+      "wrong": [
+        "Polo",
+        "Passat",
+        "Tiguan"
+      ],
+      "explanation": "Giorgetto Giugiaro designed it."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Југо и Застава 101 биле произведени по технологија на:",
+    "answer": "Fiat",
+    "wrong": [
+      "Renault",
+      "Opel",
+      "Ford"
+    ],
+    "explanation": "Соработка од 1950-тите.",
+    "en": {
+      "question": "The Yugo and Zastava 101 were built with technology from:",
+      "answer": "Fiat",
+      "wrong": [
+        "Renault",
+        "Opel",
+        "Ford"
+      ],
+      "explanation": "A partnership since the 1950s."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Моделот Renault 4 („четворка“) се склопувал во југословенската фабрика:",
+    "answer": "IMV во Ново Место",
+    "wrong": [
+      "„Застава“ во Крагуевац",
+      "ТАМ во Марибор",
+      "ФАП во Прибој"
+    ],
+    "explanation": "Денес таму се прават и нови модели на Renault.",
+    "en": {
+      "question": "The Renault 4 was assembled in the Yugoslav factory:",
+      "answer": "IMV in Novo Mesto",
+      "wrong": [
+        "Zastava in Kragujevac",
+        "TAM in Maribor",
+        "FAP in Priboj"
+      ],
+      "explanation": "Renaults are still made there."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Фабриката TAS во Вогошќа крај Сараево склопувала:",
+    "answer": "Volkswagen",
+    "wrong": [
+      "Fiat",
+      "Citroën",
+      "Toyota"
+    ],
+    "explanation": "Голф 2 таму се викал „двојка“.",
+    "en": {
+      "question": "The TAS factory at Vogošća near Sarajevo assembled:",
+      "answer": "Volkswagen",
+      "wrong": [
+        "Fiat",
+        "Citroën",
+        "Toyota"
+      ],
+      "explanation": "It built the Golf 2."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Citroën 2CV бил создаден за:",
+    "answer": "француски селани",
+    "wrong": [
+      "тркачи",
+      "кралеви",
+      "војската на САД"
+    ],
+    "explanation": "Да пренесе јајца преку нива без да се скршат.",
+    "en": {
+      "question": "The Citroën 2CV was created for:",
+      "answer": "French farmers",
+      "wrong": [
+        "racing drivers",
+        "kings",
+        "the US army"
+      ],
+      "explanation": "It had to carry eggs across a field unbroken."
+    }
+  }
+]

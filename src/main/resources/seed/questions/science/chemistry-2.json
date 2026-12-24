@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Елементи",
+    "question": "Која е хемиската ознака на калиумот?",
+    "answer": "K",
+    "wrong": [
+      "Ca",
+      "P",
+      "Kr"
+    ],
+    "explanation": "Ознаката доаѓа од латинското име kalium.",
+    "en": {
+      "question": "What is the chemical symbol for potassium?",
+      "answer": "K",
+      "wrong": [
+        "Ca",
+        "P",
+        "Kr"
+      ],
+      "explanation": "The symbol comes from the Latin name kalium."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Која е хемиската ознака на оловото?",
+    "answer": "Pb",
+    "wrong": [
+      "Ol",
+      "Po",
+      "Pt"
+    ],
+    "explanation": "Ознаката доаѓа од латинскиот збор plumbum; Po е полониум, а Pt платина.",
+    "en": {
+      "question": "What is the chemical symbol for lead?",
+      "answer": "Pb",
+      "wrong": [
+        "Ol",
+        "Po",
+        "Pt"
+      ],
+      "explanation": "The symbol comes from the Latin word plumbum; Po is polonium and Pt is platinum."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Која е хемиската ознака на среброто?",
+    "answer": "Ag",
+    "wrong": [
+      "Si",
+      "Sr",
+      "Au"
+    ],
+    "explanation": "Ознаката доаѓа од латинскиот збор argentum.",
+    "en": {
+      "question": "What is the chemical symbol for silver?",
+      "answer": "Ag",
+      "wrong": [
+        "Si",
+        "Sr",
+        "Au"
+      ],
+      "explanation": "The symbol comes from the Latin word argentum."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент има хемиска ознака W?",
+    "answer": "Волфрам",
+    "wrong": [
+      "Ванадиум",
+      "Ксенон",
+      "Итриум"
+    ],
+    "explanation": "Ознаката доаѓа од германското име Wolfram; волфрамот има највисока точка на топење од сите метали.",
+    "en": {
+      "question": "Which element has the chemical symbol W?",
+      "answer": "Tungsten",
+      "wrong": [
+        "Vanadium",
+        "Xenon",
+        "Yttrium"
+      ],
+      "explanation": "The symbol comes from the German name Wolfram; tungsten has the highest melting point of all metals."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент има хемиска ознака Hg?",
+    "answer": "Жива",
+    "wrong": [
+      "Хелиум",
+      "Хафниум",
+      "Холмиум"
+    ],
+    "explanation": "Ознаката доаѓа од латинизираното грчко име hydrargyrum, „водено сребро“.",
+    "en": {
+      "question": "Which element has the chemical symbol Hg?",
+      "answer": "Mercury",
+      "wrong": [
+        "Helium",
+        "Hafnium",
+        "Holmium"
+      ],
+      "explanation": "The symbol comes from the Latinised Greek name hydrargyrum, \"water silver\"."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој метал има најмала густина?",
+    "answer": "Литиум",
+    "wrong": [
+      "Алуминиум",
+      "Магнезиум",
+      "Натриум"
+    ],
+    "explanation": "Литиумот е толку лесен што плива на вода, но бурно реагира со неа.",
+    "en": {
+      "question": "Which metal has the lowest density?",
+      "answer": "Lithium",
+      "wrong": [
+        "Aluminium",
+        "Magnesium",
+        "Sodium"
+      ],
+      "explanation": "Lithium is so light that it floats on water, but it reacts vigorously with it."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент го има најмногу во Земјината кора?",
+    "answer": "Кислород",
+    "wrong": [
+      "Силициум",
+      "Алуминиум",
+      "Железо"
+    ],
+    "explanation": "Кислородот сочинува речиси половина од масата на кората, најмногу во силикатите и оксидите.",
+    "en": {
+      "question": "Which element is the most abundant in the Earth's crust?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Silicon",
+        "Aluminium",
+        "Iron"
+      ],
+      "explanation": "Oxygen makes up almost half of the mass of the crust, mostly in silicates and oxides."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент го има најмногу во вселената?",
+    "answer": "Водород",
+    "wrong": [
+      "Хелиум",
+      "Кислород",
+      "Јаглерод"
+    ],
+    "explanation": "Водородот сочинува околу три четвртини од обичната материја во вселената.",
+    "en": {
+      "question": "Which element is the most abundant in the universe?",
+      "answer": "Hydrogen",
+      "wrong": [
+        "Helium",
+        "Oxygen",
+        "Carbon"
+      ],
+      "explanation": "Hydrogen makes up about three quarters of the ordinary matter in the universe."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој жолто-зелен отровен гас се користи за дезинфекција на водата во базените?",
+    "answer": "Хлор",
+    "wrong": [
+      "Флуор",
+      "Бром",
+      "Јод"
+    ],
+    "explanation": "Хлорот бил употребен и како хемиско оружје во Првата светска војна.",
+    "en": {
+      "question": "Which yellow-green poisonous gas is used to disinfect the water in swimming pools?",
+      "answer": "Chlorine",
+      "wrong": [
+        "Fluorine",
+        "Bromine",
+        "Iodine"
+      ],
+      "explanation": "Chlorine was also used as a chemical weapon in the First World War."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој неметал е единствениот течен на собна температура?",
+    "answer": "Бром",
+    "wrong": [
+      "Јод",
+      "Хлор",
+      "Сулфур"
+    ],
+    "explanation": "Бромот е црвено-кафеава течност со силен непријатен мирис.",
+    "en": {
+      "question": "What is the only non-metal that is liquid at room temperature?",
+      "answer": "Bromine",
+      "wrong": [
+        "Iodine",
+        "Chlorine",
+        "Sulphur"
+      ],
+      "explanation": "Bromine is a red-brown liquid with a strong, unpleasant smell."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент е основниот полупроводник во компјутерските чипови и соларните ќелии?",
+    "answer": "Силициум",
+    "wrong": [
+      "Бакар",
+      "Алуминиум",
+      "Калај"
+    ],
+    "explanation": "По него е наречена Силиконската Долина во Калифорнија.",
+    "en": {
+      "question": "Which element is the basic semiconductor in computer chips and solar cells?",
+      "answer": "Silicon",
+      "wrong": [
+        "Copper",
+        "Aluminium",
+        "Tin"
+      ],
+      "explanation": "Silicon Valley in California is named after it."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој радиоактивен елемент е најчестото гориво во нуклеарните централи?",
+    "answer": "Ураниум",
+    "wrong": [
+      "Радиум",
+      "Полониум",
+      "Цезиум"
+    ],
+    "explanation": "Најчесто се користи ураниум збогатен со изотопот ураниум-235.",
+    "en": {
+      "question": "Which radioactive element is the most common fuel in nuclear power plants?",
+      "answer": "Uranium",
+      "wrong": [
+        "Radium",
+        "Polonium",
+        "Caesium"
+      ],
+      "explanation": "Uranium enriched with the isotope uranium-235 is used most often."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кои два елементи ги откриле Марија и Пјер Кири во 1898 година?",
+    "answer": "Полониум и радиум",
+    "wrong": [
+      "Ураниум и ториум",
+      "Радон и радиум",
+      "Плутониум и полониум"
+    ],
+    "explanation": "Полониумот е наречен по Полска, татковината на Марија Кири.",
+    "en": {
+      "question": "Which two elements did Marie and Pierre Curie discover in 1898?",
+      "answer": "Polonium and radium",
+      "wrong": [
+        "Uranium and thorium",
+        "Radon and radium",
+        "Plutonium and polonium"
+      ],
+      "explanation": "Polonium is named after Poland, Marie Curie's homeland."
+    }
+  },
+  {
+    "category": "Атом и врски",
+    "question": "Колку електрони може да има најмногу во првата електронска обвивка?",
+    "answer": "2",
+    "wrong": [
+      "8",
+      "18",
+      "1"
+    ],
+    "explanation": "Втората обвивка може да има најмногу 8 електрони.",
+    "en": {
+      "question": "What is the maximum number of electrons in the first electron shell?",
+      "answer": "2",
+      "wrong": [
+        "8",
+        "18",
+        "1"
+      ],
+      "explanation": "The second shell can hold at most 8 electrons."
+    }
+  },
+  {
+    "category": "Атом и врски",
+    "question": "Како се вика хемиската врска во која атомите заеднички делат пар електрони?",
+    "answer": "Ковалентна",
+    "wrong": [
+      "Јонска",
+      "Метална",
+      "Водородна"
+    ],
+    "explanation": "Ковалентни врски има, на пример, во молекулите на водата и метанот.",
+    "en": {
+      "question": "What is the chemical bond in which atoms share a pair of electrons called?",
+      "answer": "Covalent",
+      "wrong": [
+        "Ionic",
+        "Metallic",
+        "Hydrogen"
+      ],
+      "explanation": "Covalent bonds are found, for example, in the molecules of water and methane."
+    }
+  },
+  {
+    "category": "Атом и врски",
+    "question": "Каква врска има меѓу натриумот и хлорот во кујнската сол?",
+    "answer": "Јонска",
+    "wrong": [
+      "Ковалентна",
+      "Метална",
+      "Водородна"
+    ],
+    "explanation": "Натриумот му предава електрон на хлорот, па настануваат јони Na⁺ и Cl⁻.",
+    "en": {
+      "question": "What kind of bond is there between sodium and chlorine in table salt?",
+      "answer": "Ionic",
+      "wrong": [
+        "Covalent",
+        "Metallic",
+        "Hydrogen"
+      ],
+      "explanation": "Sodium gives an electron to chlorine, forming the ions Na⁺ and Cl⁻."
+    }
+  },
+  {
+    "category": "Атом и врски",
+    "question": "Како се викаат атомите на ист елемент со различен број неутрони?",
+    "answer": "Изотопи",
+    "wrong": [
+      "Изомери",
+      "Јони",
+      "Алотропи"
+    ],
+    "explanation": "Деутериумот, на пример, е изотоп на водородот со еден неутрон.",
+    "en": {
+      "question": "What are atoms of the same element with different numbers of neutrons called?",
+      "answer": "Isotopes",
+      "wrong": [
+        "Isomers",
+        "Ions",
+        "Allotropes"
+      ],
+      "explanation": "Deuterium, for example, is an isotope of hydrogen with one neutron."
+    }
+  },
+  {
+    "category": "Атом и врски",
+    "question": "Како се вика атом или група атоми што примил или изгубил електрони?",
+    "answer": "Јон",
+    "wrong": [
+      "Изотоп",
+      "Молекула",
+      "Катализатор"
+    ],
+    "explanation": "Позитивните јони се викаат катјони, а негативните анјони.",
+    "en": {
+      "question": "What is an atom or group of atoms that has gained or lost electrons called?",
+      "answer": "Ion",
+      "wrong": [
+        "Isotope",
+        "Molecule",
+        "Catalyst"
+      ],
+      "explanation": "Positive ions are called cations, and negative ions anions."
+    }
+  },
+  {
+    "category": "Атом и врски",
+    "question": "Колку изнесува Авогадровиот број, бројот на честички во еден мол?",
+    "answer": "Околу 6,022 · 10²³",
+    "wrong": [
+      "Околу 3 · 10⁸",
+      "Околу 1,6 · 10⁻¹⁹",
+      "Околу 9,81 · 10³"
+    ],
+    "explanation": "Бројот е наречен по италијанскиот научник Амедео Авогадро.",
+    "en": {
+      "question": "What is Avogadro's number, the number of particles in one mole?",
+      "answer": "About 6.022 · 10²³",
+      "wrong": [
+        "About 3 · 10⁸",
+        "About 1.6 · 10⁻¹⁹",
+        "About 9.81 · 10³"
+      ],
+      "explanation": "The number is named after the Italian scientist Amedeo Avogadro."
+    }
+  },
+  {
+    "category": "Атом и врски",
+    "question": "Колкава е моларната маса на водата, приближно?",
+    "answer": "18 g/mol",
+    "wrong": [
+      "16 g/mol",
+      "10 g/mol",
+      "32 g/mol"
+    ],
+    "explanation": "Два атома водород (2 · 1) и еден атом кислород (16) даваат 18 g/mol.",
+    "en": {
+      "question": "What is the approximate molar mass of water?",
+      "answer": "18 g/mol",
+      "wrong": [
+        "16 g/mol",
+        "10 g/mol",
+        "32 g/mol"
+      ],
+      "explanation": "Two hydrogen atoms (2 · 1) and one oxygen atom (16) give 18 g/mol."
+    }
+  },
+  {
+    "category": "Атом и врски",
+    "question": "Како се викаат различните облици на ист елемент, како дијамантот и графитот?",
+    "answer": "Алотропски модификации",
+    "wrong": [
+      "Изотопи",
+      "Изомери",
+      "Легури"
+    ],
+    "explanation": "И озонот (O₃) е алотропска модификација на кислородот.",
+    "en": {
+      "question": "What are different forms of the same element, such as diamond and graphite, called?",
+      "answer": "Allotropes",
+      "wrong": [
+        "Isotopes",
+        "Isomers",
+        "Alloys"
+      ],
+      "explanation": "Ozone (O₃) is also an allotrope of oxygen."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која е хемиската формула на сулфурната киселина?",
+    "answer": "H₂SO₄",
+    "wrong": [
+      "HCl",
+      "HNO₃",
+      "H₂CO₃"
+    ],
+    "explanation": "Сулфурната киселина е една од најважните хемикалии во индустријата.",
+    "en": {
+      "question": "What is the chemical formula of sulphuric acid?",
+      "answer": "H₂SO₄",
+      "wrong": [
+        "HCl",
+        "HNO₃",
+        "H₂CO₃"
+      ],
+      "explanation": "Sulphuric acid is one of the most important chemicals in industry."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која е хемиската формула на амонијакот?",
+    "answer": "NH₃",
+    "wrong": [
+      "NH₄",
+      "N₂O",
+      "HNO₃"
+    ],
+    "explanation": "Амонијакот се користи за производство на вештачки ѓубрива.",
+    "en": {
+      "question": "What is the chemical formula of ammonia?",
+      "answer": "NH₃",
+      "wrong": [
+        "NH₄",
+        "N₂O",
+        "HNO₃"
+      ],
+      "explanation": "Ammonia is used to produce artificial fertilisers."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Кој гас настанува при нецелосно согорување и е многу отровен затоа што се врзува за хемоглобинот?",
+    "answer": "Јаглерод моноксид",
+    "wrong": [
+      "Јаглерод диоксид",
+      "Азот",
+      "Метан"
+    ],
+    "explanation": "Јаглерод моноксидот (CO) нема боја ни мирис, затоа е особено опасен во затворени простории.",
+    "en": {
+      "question": "Which gas forms during incomplete combustion and is very poisonous because it binds to haemoglobin?",
+      "answer": "Carbon monoxide",
+      "wrong": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Methane"
+      ],
+      "explanation": "Carbon monoxide (CO) has no colour or smell, so it is especially dangerous in enclosed spaces."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која е хемиската формула на озонот?",
+    "answer": "O₃",
+    "wrong": [
+      "O₂",
+      "CO₃",
+      "H₂O₂"
+    ],
+    "explanation": "Озонскиот слој во стратосферата не штити од ултравиолетовото зрачење.",
+    "en": {
+      "question": "What is the chemical formula of ozone?",
+      "answer": "O₃",
+      "wrong": [
+        "O₂",
+        "CO₃",
+        "H₂O₂"
+      ],
+      "explanation": "The ozone layer in the stratosphere protects us from ultraviolet radiation."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која супстанција со формула H₂O₂ се користи за дезинфекција и избелување?",
+    "answer": "Водород пероксид",
+    "wrong": [
+      "Солна киселина",
+      "Натриум хипохлорит",
+      "Етанол"
+    ],
+    "explanation": "Водород пероксидот се распаѓа на вода и кислород.",
+    "en": {
+      "question": "Which substance with the formula H₂O₂ is used for disinfecting and bleaching?",
+      "answer": "Hydrogen peroxide",
+      "wrong": [
+        "Hydrochloric acid",
+        "Sodium hypochlorite",
+        "Ethanol"
+      ],
+      "explanation": "Hydrogen peroxide breaks down into water and oxygen."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Кое е хемиското име на негасената вар?",
+    "answer": "Калциум оксид",
+    "wrong": [
+      "Калциум карбонат",
+      "Калциум хидроксид",
+      "Калциум сулфат"
+    ],
+    "explanation": "Кога ќе се додаде вода, се добива гасена вар, односно калциум хидроксид.",
+    "en": {
+      "question": "What is the chemical name of quicklime?",
+      "answer": "Calcium oxide",
+      "wrong": [
+        "Calcium carbonate",
+        "Calcium hydroxide",
+        "Calcium sulphate"
+      ],
+      "explanation": "When water is added it becomes slaked lime, that is, calcium hydroxide."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Од која супстанција е составен гипсот?",
+    "answer": "Калциум сулфат",
+    "wrong": [
+      "Калциум карбонат",
+      "Натриум хлорид",
+      "Магнезиум оксид"
+    ],
+    "explanation": "Гипсот е хидратизиран калциум сулфат.",
+    "en": {
+      "question": "Which substance is gypsum made of?",
+      "answer": "Calcium sulphate",
+      "wrong": [
+        "Calcium carbonate",
+        "Sodium chloride",
+        "Magnesium oxide"
+      ],
+      "explanation": "Gypsum is hydrated calcium sulphate."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Кој гас мириса на расипани јајца?",
+    "answer": "Водород сулфид",
+    "wrong": [
+      "Амонијак",
+      "Хлор",
+      "Метан"
+    ],
+    "explanation": "Формулата на водород сулфидот е H₂S; во поголеми концентрации е отровен.",
+    "en": {
+      "question": "Which gas smells of rotten eggs?",
+      "answer": "Hydrogen sulphide",
+      "wrong": [
+        "Ammonia",
+        "Chlorine",
+        "Methane"
+      ],
+      "explanation": "The formula of hydrogen sulphide is H₂S; it is poisonous in higher concentrations."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кој алкохол се наоѓа во алкохолните пијалаци?",
+    "answer": "Етанол",
+    "wrong": [
+      "Метанол",
+      "Глицерол",
+      "Пропанол"
+    ],
+    "explanation": "Метанолот е отровен и може да предизвика слепило.",
+    "en": {
+      "question": "Which alcohol is found in alcoholic drinks?",
+      "answer": "Ethanol",
+      "wrong": [
+        "Methanol",
+        "Glycerol",
+        "Propanol"
+      ],
+      "explanation": "Methanol is poisonous and can cause blindness."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кој е најпростиот јаглеводород?",
+    "answer": "Метан",
+    "wrong": [
+      "Етан",
+      "Пропан",
+      "Бутан"
+    ],
+    "explanation": "Метанот (CH₄) има еден атом јаглерод и четири атоми водород.",
+    "en": {
+      "question": "What is the simplest hydrocarbon?",
+      "answer": "Methane",
+      "wrong": [
+        "Ethane",
+        "Propane",
+        "Butane"
+      ],
+      "explanation": "Methane (CH₄) has one carbon atom and four hydrogen atoms."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Со кој процес од суровата нафта се одделуваат бензинот, дизелот и другите фракции?",
+    "answer": "Фракциона дестилација",
+    "wrong": [
+      "Ферментација",
+      "Електролиза",
+      "Кристализација"
+    ],
+    "explanation": "Фракциите се одделуваат според различните точки на вриење.",
+    "en": {
+      "question": "By which process are petrol, diesel and other fractions separated from crude oil?",
+      "answer": "Fractional distillation",
+      "wrong": [
+        "Fermentation",
+        "Electrolysis",
+        "Crystallisation"
+      ],
+      "explanation": "The fractions are separated according to their different boiling points."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Од кој мономер се добива полиетиленот, најчестата пластика?",
+    "answer": "Етилен (етен)",
+    "wrong": [
+      "Стирен",
+      "Винил хлорид",
+      "Пропилен"
+    ],
+    "explanation": "Полиетиленот се користи за ќеси, фолии и шишиња.",
+    "en": {
+      "question": "From which monomer is polyethylene, the most common plastic, made?",
+      "answer": "Ethylene (ethene)",
+      "wrong": [
+        "Styrene",
+        "Vinyl chloride",
+        "Propylene"
+      ],
+      "explanation": "Polyethylene is used for bags, films and bottles."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кој шеќер се добива од шеќерната репка и шеќерната трска?",
+    "answer": "Сахароза",
+    "wrong": [
+      "Глукоза",
+      "Фруктоза",
+      "Лактоза"
+    ],
+    "explanation": "Сахарозата е составена од една молекула глукоза и една молекула фруктоза.",
+    "en": {
+      "question": "Which sugar is obtained from sugar beet and sugar cane?",
+      "answer": "Sucrose",
+      "wrong": [
+        "Glucose",
+        "Fructose",
+        "Lactose"
+      ],
+      "explanation": "Sucrose is made of one glucose molecule and one fructose molecule."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кој шеќер се наоѓа во млекото?",
+    "answer": "Лактоза",
+    "wrong": [
+      "Сахароза",
+      "Малтоза",
+      "Фруктоза"
+    ],
+    "explanation": "Луѓето што не поднесуваат лактоза немаат доволно од ензимот лактаза.",
+    "en": {
+      "question": "Which sugar is found in milk?",
+      "answer": "Lactose",
+      "wrong": [
+        "Sucrose",
+        "Maltose",
+        "Fructose"
+      ],
+      "explanation": "People who are lactose intolerant do not have enough of the enzyme lactase."
+    }
+  },
+  {
+    "category": "Органска хемија",
+    "question": "Кои макромолекули се составени од аминокиселини?",
+    "answer": "Протеини",
+    "wrong": [
+      "Јаглехидрати",
+      "Масти",
+      "Нуклеински киселини"
+    ],
+    "explanation": "Во протеините на човекот се вградуваат 20 стандардни аминокиселини.",
+    "en": {
+      "question": "Which macromolecules are made of amino acids?",
+      "answer": "Proteins",
+      "wrong": [
+        "Carbohydrates",
+        "Fats",
+        "Nucleic acids"
+      ],
+      "explanation": "Human proteins are built from 20 standard amino acids."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Што е катализатор?",
+    "answer": "Супстанција што ја забрзува реакцијата, а самата не се троши",
+    "wrong": [
+      "Супстанција што ја запира реакцијата",
+      "Производ на реакцијата",
+      "Супстанција што најбрзо се троши во реакцијата"
+    ],
+    "explanation": "Ензимите се биолошки катализатори.",
+    "en": {
+      "question": "What is a catalyst?",
+      "answer": "A substance that speeds up a reaction without being used up",
+      "wrong": [
+        "A substance that stops a reaction",
+        "A product of a reaction",
+        "The substance used up fastest in a reaction"
+      ],
+      "explanation": "Enzymes are biological catalysts."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Како се вика хемиската реакција при која се ослободува топлина?",
+    "answer": "Егзотермна",
+    "wrong": [
+      "Ендотермна",
+      "Изотермна",
+      "Адијабатска"
+    ],
+    "explanation": "Горењето е типична егзотермна реакција.",
+    "en": {
+      "question": "What is a chemical reaction that releases heat called?",
+      "answer": "Exothermic",
+      "wrong": [
+        "Endothermic",
+        "Isothermal",
+        "Adiabatic"
+      ],
+      "explanation": "Burning is a typical exothermic reaction."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Што се добива со електролиза на водата?",
+    "answer": "Водород и кислород",
+    "wrong": [
+      "Сол и вода",
+      "Јаглерод диоксид и вода",
+      "Азот и водород"
+    ],
+    "explanation": "Водородот и кислородот се издвојуваат во волуменски однос 2 : 1.",
+    "en": {
+      "question": "What is obtained by the electrolysis of water?",
+      "answer": "Hydrogen and oxygen",
+      "wrong": [
+        "Salt and water",
+        "Carbon dioxide and water",
+        "Nitrogen and hydrogen"
+      ],
+      "explanation": "Hydrogen and oxygen are produced in a volume ratio of 2 : 1."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Кој француски хемичар го формулирал законот за запазување на масата при хемиските реакции?",
+    "answer": "Антоан Лавоазје",
+    "wrong": [
+      "Луј Пастер",
+      "Жозеф Луј Геј-Лисак",
+      "Пјер Кири"
+    ],
+    "explanation": "Лавоазје се смета за татко на модерната хемија.",
+    "en": {
+      "question": "Which French chemist formulated the law of conservation of mass in chemical reactions?",
+      "answer": "Antoine Lavoisier",
+      "wrong": [
+        "Louis Pasteur",
+        "Joseph Louis Gay-Lussac",
+        "Pierre Curie"
+      ],
+      "explanation": "Lavoisier is considered the father of modern chemistry."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Во каква средина индикаторот фенолфталеин станува розов?",
+    "answer": "Во базна",
+    "wrong": [
+      "Во кисела",
+      "Во неутрална",
+      "Во секоја средина"
+    ],
+    "explanation": "Во кисела и неутрална средина фенолфталеинот е безбоен.",
+    "en": {
+      "question": "In what kind of solution does the indicator phenolphthalein turn pink?",
+      "answer": "Alkaline",
+      "wrong": [
+        "Acidic",
+        "Neutral",
+        "Any solution"
+      ],
+      "explanation": "In acidic and neutral solutions phenolphthalein is colourless."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Кој метал бурно реагира со вода и затоа се чува под петролеум?",
+    "answer": "Натриум",
+    "wrong": [
+      "Железо",
+      "Бакар",
+      "Алуминиум"
+    ],
+    "explanation": "При реакцијата настануваат натриум хидроксид и водород, кој може да се запали.",
+    "en": {
+      "question": "Which metal reacts vigorously with water and is therefore stored under paraffin oil?",
+      "answer": "Sodium",
+      "wrong": [
+        "Iron",
+        "Copper",
+        "Aluminium"
+      ],
+      "explanation": "The reaction produces sodium hydroxide and hydrogen, which can catch fire."
+    }
+  },
+  {
+    "category": "Хемичари",
+    "question": "Кој англиски научник ја поставил атомската теорија на почетокот на XIX век?",
+    "answer": "Џон Далтон",
+    "wrong": [
+      "Роберт Бојл",
+      "Хамфри Деви",
+      "Џозеф Пристли"
+    ],
+    "explanation": "Далтон тврдел дека секој елемент е составен од атоми со иста маса.",
+    "en": {
+      "question": "Which English scientist put forward the atomic theory at the beginning of the 19th century?",
+      "answer": "John Dalton",
+      "wrong": [
+        "Robert Boyle",
+        "Humphry Davy",
+        "Joseph Priestley"
+      ],
+      "explanation": "Dalton claimed that every element is made of atoms of the same mass."
+    }
+  },
+  {
+    "category": "Хемичари",
+    "question": "Кој шведски хемичар го измислил динамитот, а со своето богатство ги основал Нобеловите награди?",
+    "answer": "Алфред Нобел",
+    "wrong": [
+      "Јенс Јакоб Берцелиус",
+      "Свенте Арениус",
+      "Карл Вилхелм Шеле"
+    ],
+    "explanation": "Нобел го патентирал динамитот во 1867 година.",
+    "en": {
+      "question": "Which Swedish chemist invented dynamite and used his wealth to establish the Nobel Prizes?",
+      "answer": "Alfred Nobel",
+      "wrong": [
+        "Jöns Jacob Berzelius",
+        "Svante Arrhenius",
+        "Carl Wilhelm Scheele"
+      ],
+      "explanation": "Nobel patented dynamite in 1867."
+    }
+  },
+  {
+    "category": "Хемичари",
+    "question": "Кој шведски хемичар ги вовел денешните хемиски ознаки со букви, како O, H и Fe?",
+    "answer": "Јенс Јакоб Берцелиус",
+    "wrong": [
+      "Дмитриј Менделеев",
+      "Џон Далтон",
+      "Антоан Лавоазје"
+    ],
+    "explanation": "Берцелиус ги предложил ознаките според латинските имиња на елементите, околу 1813 година.",
+    "en": {
+      "question": "Which Swedish chemist introduced today's chemical symbols made of letters, such as O, H and Fe?",
+      "answer": "Jöns Jacob Berzelius",
+      "wrong": [
+        "Dmitri Mendeleev",
+        "John Dalton",
+        "Antoine Lavoisier"
+      ],
+      "explanation": "Berzelius proposed the symbols, based on the Latin names of the elements, around 1813."
+    }
+  },
+  {
+    "category": "Секојдневна хемија",
+    "question": "Која е активната состојка на варикината?",
+    "answer": "Натриум хипохлорит",
+    "wrong": [
+      "Натриум хлорид",
+      "Натриум хидроксид",
+      "Калциум карбонат"
+    ],
+    "explanation": "Варикината не смее да се меша со киселини, затоа што се ослободува отровен хлор.",
+    "en": {
+      "question": "What is the active ingredient of household bleach?",
+      "answer": "Sodium hypochlorite",
+      "wrong": [
+        "Sodium chloride",
+        "Sodium hydroxide",
+        "Calcium carbonate"
+      ],
+      "explanation": "Bleach must not be mixed with acids, because poisonous chlorine is released."
+    }
+  },
+  {
+    "category": "Секојдневна хемија",
+    "question": "Која легура е составена главно од железо и мал процент јаглерод?",
+    "answer": "Челик",
+    "wrong": [
+      "Бронза",
+      "Месинг",
+      "Дуралуминиум"
+    ],
+    "explanation": "Нерѓосувачкиот челик содржи и хром.",
+    "en": {
+      "question": "Which alloy is made mainly of iron and a small percentage of carbon?",
+      "answer": "Steel",
+      "wrong": [
+        "Bronze",
+        "Brass",
+        "Duralumin"
+      ],
+      "explanation": "Stainless steel also contains chromium."
+    }
+  },
+  {
+    "category": "Секојдневна хемија",
+    "question": "Кој гас најмногу се споменува како причина за ефектот на стаклена градина и климатските промени?",
+    "answer": "Јаглерод диоксид",
+    "wrong": [
+      "Кислород",
+      "Азот",
+      "Аргон"
+    ],
+    "explanation": "Количината на CO₂ во атмосферата расте главно поради согорувањето на фосилни горива.",
+    "en": {
+      "question": "Which gas is mentioned most often as a cause of the greenhouse effect and climate change?",
+      "answer": "Carbon dioxide",
+      "wrong": [
+        "Oxygen",
+        "Nitrogen",
+        "Argon"
+      ],
+      "explanation": "The amount of CO₂ in the atmosphere is rising mainly because of the burning of fossil fuels."
+    }
+  },
+  {
+    "category": "Секојдневна хемија",
+    "question": "Кој елемент, во облик на свои соединенија, се додава во пастите за заби за заштита од кариес?",
+    "answer": "Флуор",
+    "wrong": [
+      "Хлор",
+      "Јод",
+      "Бром"
+    ],
+    "explanation": "Флуоридите ја зајакнуваат забната глеѓ.",
+    "en": {
+      "question": "Which element, in the form of its compounds, is added to toothpaste to protect against tooth decay?",
+      "answer": "Fluorine",
+      "wrong": [
+        "Chlorine",
+        "Iodine",
+        "Bromine"
+      ],
+      "explanation": "Fluorides strengthen tooth enamel."
+    }
+  },
+  {
+    "category": "Секојдневна хемија",
+    "question": "На која температура водата има најголема густина?",
+    "answer": "На околу 4 °C",
+    "wrong": [
+      "На 0 °C",
+      "На 100 °C",
+      "На −4 °C"
+    ],
+    "explanation": "Затоа во зима езерата мрзнат одозгора, а на дното водата останува околу 4 °C.",
+    "en": {
+      "question": "At what temperature is water densest?",
+      "answer": "At about 4 °C",
+      "wrong": [
+        "At 0 °C",
+        "At 100 °C",
+        "At −4 °C"
+      ],
+      "explanation": "That is why lakes freeze from the top in winter, while the water at the bottom stays at about 4 °C."
+    }
+  }
+]

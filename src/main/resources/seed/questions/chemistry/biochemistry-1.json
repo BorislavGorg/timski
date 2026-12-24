@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Хранливи материи",
+    "question": "Кои се трите главни хранливи материи што даваат енергија?",
+    "answer": "Јаглехидрати, масти и протеини",
+    "wrong": [
+      "Вода, сол и витамини",
+      "Железо, цинк и јод",
+      "Кофеин, шеќер и сода"
+    ],
+    "explanation": "Витамините не даваат енергија.",
+    "en": {
+      "question": "Which three main nutrients give energy?",
+      "answer": "Carbohydrates, fats and proteins",
+      "wrong": [
+        "Water, salt and vitamins",
+        "Iron, zinc and iodine",
+        "Caffeine, sugar and soda"
+      ],
+      "explanation": "Vitamins give no energy."
+    }
+  },
+  {
+    "category": "Хранливи материи",
+    "question": "Која храна е најбогата со јаглехидрати?",
+    "answer": "Леб",
+    "wrong": [
+      "Јајца",
+      "Маслиново масло",
+      "Риба"
+    ],
+    "explanation": "Лебот има многу скроб.",
+    "en": {
+      "question": "Which food is richest in carbohydrates?",
+      "answer": "Bread",
+      "wrong": [
+        "Eggs",
+        "Olive oil",
+        "Fish"
+      ],
+      "explanation": "Bread has much starch."
+    }
+  },
+  {
+    "category": "Хранливи материи",
+    "question": "Која храна е богата со протеини?",
+    "answer": "Пилешко месо",
+    "wrong": [
+      "Јаболко",
+      "Краставица",
+      "Мед"
+    ],
+    "explanation": "Исто и јајцата, грав и риба.",
+    "en": {
+      "question": "Which food is rich in protein?",
+      "answer": "Chicken",
+      "wrong": [
+        "Apple",
+        "Cucumber",
+        "Honey"
+      ],
+      "explanation": "So are eggs, beans and fish."
+    }
+  },
+  {
+    "category": "Хранливи материи",
+    "question": "Кое од овие е речиси чиста маст?",
+    "answer": "Маслиново масло",
+    "wrong": [
+      "Млеко",
+      "Леќа",
+      "Ориз"
+    ],
+    "explanation": "Околу 9 kcal по грам.",
+    "en": {
+      "question": "Which of these is almost pure fat?",
+      "answer": "Olive oil",
+      "wrong": [
+        "Milk",
+        "Lentils",
+        "Rice"
+      ],
+      "explanation": "About 9 kcal per gram."
+    }
+  },
+  {
+    "category": "Хранливи материи",
+    "question": "Колку калории приближно дава 1 g маст?",
+    "answer": "9 kcal",
+    "wrong": [
+      "4 kcal",
+      "1 kcal",
+      "20 kcal"
+    ],
+    "explanation": "Протеините и јаглехидратите даваат по околу 4.",
+    "en": {
+      "question": "About how many calories does 1 g of fat give?",
+      "answer": "9 kcal",
+      "wrong": [
+        "4 kcal",
+        "1 kcal",
+        "20 kcal"
+      ],
+      "explanation": "Proteins and carbohydrates give about 4."
+    }
+  },
+  {
+    "category": "Хранливи материи",
+    "question": "За што служат растителните влакна во храната?",
+    "answer": "Го подобруваат варењето",
+    "wrong": [
+      "Даваат најмногу енергија",
+      "Го заменуваат витаминот C",
+      "Градат мускули"
+    ],
+    "explanation": "Не ги вариме, но се корисни.",
+    "en": {
+      "question": "What does dietary fibre do?",
+      "answer": "Improves digestion",
+      "wrong": [
+        "Gives the most energy",
+        "Replaces vitamin C",
+        "Builds muscle"
+      ],
+      "explanation": "We do not digest it, but it is useful."
+    }
+  },
+  {
+    "category": "Хранливи материи",
+    "question": "Колкав дел од човечкото тело приближно е вода?",
+    "answer": "60%",
+    "wrong": [
+      "10%",
+      "30%",
+      "95%"
+    ],
+    "explanation": "Кај бебињата е и повеќе.",
+    "en": {
+      "question": "About what share of the human body is water?",
+      "answer": "60%",
+      "wrong": [
+        "10%",
+        "30%",
+        "95%"
+      ],
+      "explanation": "It is even more in babies."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Кој шеќер го има најмногу во овошјето и медот?",
+    "answer": "Фруктоза",
+    "wrong": [
+      "Лактоза",
+      "Целулоза",
+      "Гликоген"
+    ],
+    "explanation": "Заедно со гликоза.",
+    "en": {
+      "question": "Which sugar is typical of fruit and honey?",
+      "answer": "Fructose",
+      "wrong": [
+        "Lactose",
+        "Cellulose",
+        "Glycogen"
+      ],
+      "explanation": "Together with glucose."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Каде растението чува енергија во вид на скроб?",
+    "answer": "Во корен и семе, како компир и жито",
+    "wrong": [
+      "Само во цветот",
+      "Во кората",
+      "Во мирисот"
+    ],
+    "explanation": "Скробот е резервна храна.",
+    "en": {
+      "question": "Where do plants store energy as starch?",
+      "answer": "In roots, tubers and seeds",
+      "wrong": [
+        "Only in the flower",
+        "In the bark",
+        "In the scent"
+      ],
+      "explanation": "Starch is a food reserve."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Од што е ѕидот на растителните клетки?",
+    "answer": "Целулоза",
+    "wrong": [
+      "Скроб",
+      "Маст",
+      "Коска"
+    ],
+    "explanation": "Луѓето не можат да ја варат.",
+    "en": {
+      "question": "What are plant cell walls made of?",
+      "answer": "Cellulose",
+      "wrong": [
+        "Starch",
+        "Fat",
+        "Bone"
+      ],
+      "explanation": "Humans cannot digest it."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Како животните ја чуваат гликозата во црниот дроб?",
+    "answer": "Како гликоген",
+    "wrong": [
+      "Како скроб",
+      "Како целулоза",
+      "Како сол"
+    ],
+    "explanation": "И во мускулите.",
+    "en": {
+      "question": "How do animals store glucose in the liver?",
+      "answer": "As glycogen",
+      "wrong": [
+        "As starch",
+        "As cellulose",
+        "As salt"
+      ],
+      "explanation": "Also in muscles."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "Зошто лебот станува сладок ако долго го џвакаш?",
+    "answer": "Плунката го разградува скробот во шеќер",
+    "wrong": [
+      "Лебот содржи мед",
+      "Забите создаваат шеќер",
+      "Јазикот се навикнува"
+    ],
+    "explanation": "Ензимот амилаза.",
+    "en": {
+      "question": "Why does bread taste sweet after long chewing?",
+      "answer": "Saliva breaks starch into sugar",
+      "wrong": [
+        "Bread contains honey",
+        "Teeth make sugar",
+        "The tongue gets used to it"
+      ],
+      "explanation": "The enzyme amylase."
+    }
+  },
+  {
+    "category": "Јаглехидрати",
+    "question": "На нетолеранција кон кој шеќер се мисли кога некој не поднесува млеко?",
+    "answer": "Лактоза",
+    "wrong": [
+      "Гликоза",
+      "Фруктоза",
+      "Сахароза"
+    ],
+    "explanation": "Недостига ензимот лактаза.",
+    "en": {
+      "question": "Which sugar causes trouble for people who cannot tolerate milk?",
+      "answer": "Lactose",
+      "wrong": [
+        "Glucose",
+        "Fructose",
+        "Sucrose"
+      ],
+      "explanation": "They lack the enzyme lactase."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Кои се градбените единици на протеините?",
+    "answer": "Аминокиселини",
+    "wrong": [
+      "Масни киселини",
+      "Шеќери",
+      "Витамини"
+    ],
+    "explanation": "Има 20 стандардни.",
+    "en": {
+      "question": "What are the building blocks of proteins?",
+      "answer": "Amino acids",
+      "wrong": [
+        "Fatty acids",
+        "Sugars",
+        "Vitamins"
+      ],
+      "explanation": "There are 20 standard ones."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Од кој протеин се косата и ноктите?",
+    "answer": "Кератин",
+    "wrong": [
+      "Хемоглобин",
+      "Инсулин",
+      "Колаген"
+    ],
+    "explanation": "И роговите и пердувите.",
+    "en": {
+      "question": "Which protein makes hair and nails?",
+      "answer": "Keratin",
+      "wrong": [
+        "Haemoglobin",
+        "Insulin",
+        "Collagen"
+      ],
+      "explanation": "Also horns and feathers."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Кој протеин во црвените крвни клетки носи кислород?",
+    "answer": "Хемоглобин",
+    "wrong": [
+      "Кератин",
+      "Пепсин",
+      "Казеин"
+    ],
+    "explanation": "Содржи железо.",
+    "en": {
+      "question": "Which protein in red blood cells carries oxygen?",
+      "answer": "Haemoglobin",
+      "wrong": [
+        "Keratin",
+        "Pepsin",
+        "Casein"
+      ],
+      "explanation": "It contains iron."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Кој протеин ја прави кожата цврста и еластична?",
+    "answer": "Колаген",
+    "wrong": [
+      "Амилаза",
+      "Хемоглобин",
+      "Глутен"
+    ],
+    "explanation": "Најзастапен протеин во телото.",
+    "en": {
+      "question": "Which protein keeps skin firm?",
+      "answer": "Collagen",
+      "wrong": [
+        "Amylase",
+        "Haemoglobin",
+        "Gluten"
+      ],
+      "explanation": "The body's most abundant protein."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Што се случува со белката кога се пржи јајце?",
+    "answer": "Протеините се згрутчуваат",
+    "wrong": [
+      "Водата станува маст",
+      "Шеќерот гори",
+      "Се топи"
+    ],
+    "explanation": "Се вика денатурација.",
+    "en": {
+      "question": "What happens to egg white when fried?",
+      "answer": "Its proteins coagulate",
+      "wrong": [
+        "Water becomes fat",
+        "Sugar burns",
+        "It melts"
+      ],
+      "explanation": "This is called denaturation."
+    }
+  },
+  {
+    "category": "Протеини",
+    "question": "Кој протеин од пченицата го прави тестото еластично?",
+    "answer": "Глутен",
+    "wrong": [
+      "Казеин",
+      "Кератин",
+      "Инсулин"
+    ],
+    "explanation": "Луѓето со целијачна болест го избегнуваат.",
+    "en": {
+      "question": "Which wheat protein makes dough elastic?",
+      "answer": "Gluten",
+      "wrong": [
+        "Casein",
+        "Keratin",
+        "Insulin"
+      ],
+      "explanation": "People with coeliac disease avoid it."
+    }
+  },
+  {
+    "category": "Витамини",
+    "question": "Кој витамин го создава кожата на сончева светлина?",
+    "answer": "D",
+    "wrong": [
+      "C",
+      "A",
+      "K"
+    ],
+    "explanation": "Важен е за коските.",
+    "en": {
+      "question": "Which vitamin does skin make in sunlight?",
+      "answer": "D",
+      "wrong": [
+        "C",
+        "A",
+        "K"
+      ],
+      "explanation": "It matters for bones."
+    }
+  },
+  {
+    "category": "Витамини",
+    "question": "Недостиг на кој витамин предизвикува скорбут?",
+    "answer": "C",
+    "wrong": [
+      "D",
+      "B12",
+      "E"
+    ],
+    "explanation": "Некогаш честа болест кај морнарите.",
+    "en": {
+      "question": "Lack of which vitamin causes scurvy?",
+      "answer": "C",
+      "wrong": [
+        "D",
+        "B12",
+        "E"
+      ],
+      "explanation": "Once common among sailors."
+    }
+  },
+  {
+    "category": "Витамини",
+    "question": "Кој витамин е важен за видот и го има преку морковите?",
+    "answer": "A",
+    "wrong": [
+      "C",
+      "K",
+      "B12"
+    ],
+    "explanation": "Телото го прави од бета-каротен.",
+    "en": {
+      "question": "Which vitamin, obtained via carrots, matters for vision?",
+      "answer": "A",
+      "wrong": [
+        "C",
+        "K",
+        "B12"
+      ],
+      "explanation": "The body makes it from beta-carotene."
+    }
+  },
+  {
+    "category": "Витамини",
+    "question": "Кој витамин е важен за згрутчување на крвта?",
+    "answer": "K",
+    "wrong": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Го има во зелениот зеленчук.",
+    "en": {
+      "question": "Which vitamin matters for blood clotting?",
+      "answer": "K",
+      "wrong": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "It is in green vegetables."
+    }
+  },
+  {
+    "category": "Витамини",
+    "question": "Кои од овие витамини се растворливи во маст?",
+    "answer": "A, D, E и K",
+    "wrong": [
+      "C и B",
+      "Само C",
+      "Сите B"
+    ],
+    "explanation": "Затоа се чуваат во телото подолго.",
+    "en": {
+      "question": "Which vitamins are fat-soluble?",
+      "answer": "A, D, E and K",
+      "wrong": [
+        "C and B",
+        "Only C",
+        "All B vitamins"
+      ],
+      "explanation": "So the body stores them longer."
+    }
+  },
+  {
+    "category": "Витамини",
+    "question": "Кој витамин главно го нема во растителна храна, па веганите го земаат како додаток?",
+    "answer": "B12",
+    "wrong": [
+      "C",
+      "A",
+      "E"
+    ],
+    "explanation": "Го создаваат бактерии.",
+    "en": {
+      "question": "Which vitamin is mostly missing from plant food, so vegans supplement it?",
+      "answer": "B12",
+      "wrong": [
+        "C",
+        "A",
+        "E"
+      ],
+      "explanation": "Bacteria produce it."
+    }
+  },
+  {
+    "category": "Витамини",
+    "question": "Каде има најмногу витамин C меѓу овие?",
+    "answer": "Црвена пиперка",
+    "wrong": [
+      "Леб",
+      "Сирење",
+      "Ориз"
+    ],
+    "explanation": "Повеќе од портокалот.",
+    "en": {
+      "question": "Which of these has the most vitamin C?",
+      "answer": "Red pepper",
+      "wrong": [
+        "Bread",
+        "Cheese",
+        "Rice"
+      ],
+      "explanation": "More than an orange."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Што е ензим?",
+    "answer": "Протеин што забрзува реакции во телото",
+    "wrong": [
+      "Вид витамин",
+      "Клеточен ѕид",
+      "Хормон за раст"
+    ],
+    "explanation": "Биолошки катализатор.",
+    "en": {
+      "question": "What is an enzyme?",
+      "answer": "A protein that speeds up body reactions",
+      "wrong": [
+        "A kind of vitamin",
+        "A cell wall",
+        "A growth hormone"
+      ],
+      "explanation": "A biological catalyst."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Каде започнува варењето на скробот?",
+    "answer": "Во устата",
+    "wrong": [
+      "Во желудникот",
+      "Во црниот дроб",
+      "Во дебелото црево"
+    ],
+    "explanation": "Со амилаза од плунката.",
+    "en": {
+      "question": "Where does starch digestion begin?",
+      "answer": "In the mouth",
+      "wrong": [
+        "In the stomach",
+        "In the liver",
+        "In the large intestine"
+      ],
+      "explanation": "With salivary amylase."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Што варат ензимите пепсин и трипсин?",
+    "answer": "Протеини",
+    "wrong": [
+      "Масти",
+      "Скроб",
+      "Целулоза"
+    ],
+    "explanation": "Пепсинот работи во желудникот.",
+    "en": {
+      "question": "What do pepsin and trypsin digest?",
+      "answer": "Proteins",
+      "wrong": [
+        "Fats",
+        "Starch",
+        "Cellulose"
+      ],
+      "explanation": "Pepsin works in the stomach."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Што вари ензимот липаза?",
+    "answer": "Масти",
+    "wrong": [
+      "Протеини",
+      "Шеќери",
+      "ДНК"
+    ],
+    "explanation": "„Липос“ значи маст.",
+    "en": {
+      "question": "What does the enzyme lipase digest?",
+      "answer": "Fats",
+      "wrong": [
+        "Proteins",
+        "Sugars",
+        "DNA"
+      ],
+      "explanation": "\"Lipos\" means fat."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Зошто детергентите содржат ензими?",
+    "answer": "Разградуваат дамки од храна",
+    "wrong": [
+      "Даваат мирис",
+      "Ја бојат облеката",
+      "Ја загреваат водата"
+    ],
+    "explanation": "Работат и на пониска температура.",
+    "en": {
+      "question": "Why do detergents contain enzymes?",
+      "answer": "They break down food stains",
+      "wrong": [
+        "They add scent",
+        "They dye clothes",
+        "They heat the water"
+      ],
+      "explanation": "They work even at low temperatures."
+    }
+  },
+  {
+    "category": "Ензими",
+    "question": "Што се случува со повеќето ензими при вриење?",
+    "answer": "Престануваат да работат",
+    "wrong": [
+      "Стануваат посилни",
+      "Стануваат шеќер",
+      "Се удвојуваат"
+    ],
+    "explanation": "Ја губат формата.",
+    "en": {
+      "question": "What happens to most enzymes when boiled?",
+      "answer": "They stop working",
+      "wrong": [
+        "They get stronger",
+        "They become sugar",
+        "They double"
+      ],
+      "explanation": "They lose their shape."
+    }
+  },
+  {
+    "category": "ДНК и гени",
+    "question": "Каде во клетката е најголемиот дел од ДНК кај човекот?",
+    "answer": "Во јадрото",
+    "wrong": [
+      "Во мембраната",
+      "Во плунката",
+      "Во рибозомот"
+    ],
+    "explanation": "Мал дел е во митохондриите.",
+    "en": {
+      "question": "Where is most DNA in human cells?",
+      "answer": "In the nucleus",
+      "wrong": [
+        "In the membrane",
+        "In saliva",
+        "In the ribosome"
+      ],
+      "explanation": "A small part is in mitochondria."
+    }
+  },
+  {
+    "category": "ДНК и гени",
+    "question": "Што носи ДНК?",
+    "answer": "Наследни упатства",
+    "wrong": [
+      "Кислород",
+      "Топлина",
+      "Храна"
+    ],
+    "explanation": "Како „рецепт“ за организмот.",
+    "en": {
+      "question": "What does DNA carry?",
+      "answer": "Hereditary instructions",
+      "wrong": [
+        "Oxygen",
+        "Heat",
+        "Food"
+      ],
+      "explanation": "Like a \"recipe\" for the organism."
+    }
+  },
+  {
+    "category": "Хормони",
+    "question": "Кој хормон се лачи кога сме исплашени?",
+    "answer": "Адреналин",
+    "wrong": [
+      "Инсулин",
+      "Мелатонин",
+      "Хормон за раст"
+    ],
+    "explanation": "Срцето чука побрзо.",
+    "en": {
+      "question": "Which hormone is released when we are scared?",
+      "answer": "Adrenaline",
+      "wrong": [
+        "Insulin",
+        "Melatonin",
+        "Growth hormone"
+      ],
+      "explanation": "The heart beats faster."
+    }
+  },
+  {
+    "category": "Хормони",
+    "question": "Кој хормон помага да заспиеме?",
+    "answer": "Мелатонин",
+    "wrong": [
+      "Адреналин",
+      "Инсулин",
+      "Естроген"
+    ],
+    "explanation": "Се лачи во темнина.",
+    "en": {
+      "question": "Which hormone helps us fall asleep?",
+      "answer": "Melatonin",
+      "wrong": [
+        "Adrenaline",
+        "Insulin",
+        "Oestrogen"
+      ],
+      "explanation": "It is released in the dark."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Која молекула е „енергетска валута“ на клетката?",
+    "answer": "ATP",
+    "wrong": [
+      "NaCl",
+      "CO₂",
+      "DDT"
+    ],
+    "explanation": "Аденозин трифосфат.",
+    "en": {
+      "question": "Which molecule is the cell's \"energy currency\"?",
+      "answer": "ATP",
+      "wrong": [
+        "NaCl",
+        "CO₂",
+        "DDT"
+      ],
+      "explanation": "Adenosine triphosphate."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Каде растението прави шеќер од светлина?",
+    "answer": "Во листовите",
+    "wrong": [
+      "Во коренот",
+      "Во семето",
+      "Во плодот само"
+    ],
+    "explanation": "Со хлорофил.",
+    "en": {
+      "question": "Where do plants make sugar from light?",
+      "answer": "In the leaves",
+      "wrong": [
+        "In the roots",
+        "In the seeds",
+        "Only in the fruit"
+      ],
+      "explanation": "Using chlorophyll."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Што добиваат мускулите од храната и кислородот?",
+    "answer": "Енергија",
+    "wrong": [
+      "Светлина",
+      "Сол",
+      "Звук"
+    ],
+    "explanation": "При клеточно дишење.",
+    "en": {
+      "question": "What do muscles get from food and oxygen?",
+      "answer": "Energy",
+      "wrong": [
+        "Light",
+        "Salt",
+        "Sound"
+      ],
+      "explanation": "In cellular respiration."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Зошто мускулите горат при напорно трчање?",
+    "answer": "Се создава млечна киселина и други продукти",
+    "wrong": [
+      "Се запалува маста",
+      "Коските се загреваат",
+      "Крвта престанува да тече"
+    ],
+    "explanation": "Кислородот не стигнува доволно брзо.",
+    "en": {
+      "question": "Why do muscles burn during hard running?",
+      "answer": "Lactic acid and other products build up",
+      "wrong": [
+        "Fat catches fire",
+        "Bones heat up",
+        "Blood stops flowing"
+      ],
+      "explanation": "Oxygen does not arrive fast enough."
+    }
+  },
+  {
+    "category": "Минерали",
+    "question": "Недостиг на кој минерал доведува до анемија?",
+    "answer": "Железо",
+    "wrong": [
+      "Натриум",
+      "Јод",
+      "Флуор"
+    ],
+    "explanation": "Без него нема доволно хемоглобин.",
+    "en": {
+      "question": "Lack of which mineral leads to anaemia?",
+      "answer": "Iron",
+      "wrong": [
+        "Sodium",
+        "Iodine",
+        "Fluorine"
+      ],
+      "explanation": "Without it there is too little haemoglobin."
+    }
+  },
+  {
+    "category": "Минерали",
+    "question": "Која храна е добар извор на калциум?",
+    "answer": "Сирење",
+    "wrong": [
+      "Маслиново масло",
+      "Шеќер",
+      "Чај"
+    ],
+    "explanation": "Исто и сардини и бадеми.",
+    "en": {
+      "question": "Which food is a good source of calcium?",
+      "answer": "Cheese",
+      "wrong": [
+        "Olive oil",
+        "Sugar",
+        "Tea"
+      ],
+      "explanation": "So are sardines and almonds."
+    }
+  },
+  {
+    "category": "Минерали",
+    "question": "Што губиме со потта освен вода?",
+    "answer": "Соли (електролити)",
+    "wrong": [
+      "Калциум од забите",
+      "Коскена срж",
+      "Витамин D само"
+    ],
+    "explanation": "Затоа спортистите пијат електролити.",
+    "en": {
+      "question": "What do we lose in sweat besides water?",
+      "answer": "Salts (electrolytes)",
+      "wrong": [
+        "Tooth calcium",
+        "Bone marrow",
+        "Only vitamin D"
+      ],
+      "explanation": "So athletes drink electrolytes."
+    }
+  },
+  {
+    "category": "Минерали",
+    "question": "Од кој минерал најмногу се составени коските и забите?",
+    "answer": "Калциум фосфат",
+    "wrong": [
+      "Натриум хлорид",
+      "Железен оксид",
+      "Силициум"
+    ],
+    "explanation": "Затоа се цврсти.",
+    "en": {
+      "question": "Which mineral mostly makes up bones and teeth?",
+      "answer": "Calcium phosphate",
+      "wrong": [
+        "Sodium chloride",
+        "Iron oxide",
+        "Silicon"
+      ],
+      "explanation": "That is why they are hard."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "За што телото ги чува мастите?",
+    "answer": "Како резерва на енергија и заштита од студ",
+    "wrong": [
+      "Само за изглед",
+      "За подобар вид",
+      "За да пливаме"
+    ],
+    "explanation": "Исто така ги заштитуваат органите.",
+    "en": {
+      "question": "Why does the body store fat?",
+      "answer": "As an energy reserve and insulation",
+      "wrong": [
+        "Only for looks",
+        "For better eyesight",
+        "To swim"
+      ],
+      "explanation": "It also protects organs."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "Која храна е богата со омега-3 масни киселини?",
+    "answer": "Лосос",
+    "wrong": [
+      "Леб",
+      "Шеќер",
+      "Краставица"
+    ],
+    "explanation": "Исто и скушата, сардината и оревите.",
+    "en": {
+      "question": "Which food is rich in omega-3 fatty acids?",
+      "answer": "Salmon",
+      "wrong": [
+        "Bread",
+        "Sugar",
+        "Cucumber"
+      ],
+      "explanation": "So are mackerel, sardines and walnuts."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "Што е холестерол?",
+    "answer": "Мастовидна супстанца потребна на телото, но штетна во вишок",
+    "wrong": [
+      "Вид шеќер",
+      "Витамин од овошје",
+      "Бактерија"
+    ],
+    "explanation": "Вишокот се таложи во артериите.",
+    "en": {
+      "question": "What is cholesterol?",
+      "answer": "A fat-like substance the body needs, harmful in excess",
+      "wrong": [
+        "A kind of sugar",
+        "A fruit vitamin",
+        "A bacterium"
+      ],
+      "explanation": "Excess builds up in arteries."
+    }
+  },
+  {
+    "category": "Масти",
+    "question": "Од каде телото добива најмногу холестерол?",
+    "answer": "Сам го создава црниот дроб",
+    "wrong": [
+      "Од водата",
+      "Од воздухот",
+      "Само од јајца"
+    ],
+    "explanation": "Храната додава помал дел.",
+    "en": {
+      "question": "Where does most of the body's cholesterol come from?",
+      "answer": "The liver makes it",
+      "wrong": [
+        "Water",
+        "Air",
+        "Only from eggs"
+      ],
+      "explanation": "Food adds a smaller part."
+    }
+  },
+  {
+    "category": "Ферментација",
+    "question": "Што создаваат бактериите во млекото за да стане јогурт?",
+    "answer": "Млечна киселина",
+    "wrong": [
+      "Алкохол",
+      "Кислород",
+      "Скроб"
+    ],
+    "explanation": "Таа го згуснува млекото.",
+    "en": {
+      "question": "What do bacteria make in milk to turn it into yoghurt?",
+      "answer": "Lactic acid",
+      "wrong": [
+        "Alcohol",
+        "Oxygen",
+        "Starch"
+      ],
+      "explanation": "It thickens the milk."
+    }
+  },
+  {
+    "category": "Ферментација",
+    "question": "Кој организам се користи за леб и пиво?",
+    "answer": "Квасец",
+    "wrong": [
+      "Вирус",
+      "Алга",
+      "Амеба"
+    ],
+    "explanation": "Едноклеточна габа.",
+    "en": {
+      "question": "Which organism is used for bread and beer?",
+      "answer": "Yeast",
+      "wrong": [
+        "A virus",
+        "An alga",
+        "An amoeba"
+      ],
+      "explanation": "A single-celled fungus."
+    }
+  }
+]

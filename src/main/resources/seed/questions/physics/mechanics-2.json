@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Движење и брзина",
+    "question": "Тело тргнува од мирување со 3 m/s². Колкава брзина има по 4 s?",
+    "answer": "12 m/s",
+    "wrong": [
+      "7 m/s",
+      "24 m/s",
+      "0,75 m/s"
+    ],
+    "explanation": "v = a · t.",
+    "en": {
+      "question": "A body starts from rest at 3 m/s². What is its speed after 4 s?",
+      "answer": "12 m/s",
+      "wrong": [
+        "7 m/s",
+        "24 m/s",
+        "0.75 m/s"
+      ],
+      "explanation": "v = a · t."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Колкав пат поминува истото тело (3 m/s²) за првите 4 s?",
+    "answer": "24 m",
+    "wrong": [
+      "12 m",
+      "48 m",
+      "6 m"
+    ],
+    "explanation": "s = a · t² / 2.",
+    "en": {
+      "question": "How far does the same body (3 m/s²) travel in the first 4 s?",
+      "answer": "24 m",
+      "wrong": [
+        "12 m",
+        "48 m",
+        "6 m"
+      ],
+      "explanation": "s = a · t² / 2."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Автомобил со 20 m/s кочи со 5 m/s². Колкав е патот на кочење?",
+    "answer": "40 m",
+    "wrong": [
+      "4 m",
+      "100 m",
+      "80 m"
+    ],
+    "explanation": "s = v² / (2a).",
+    "en": {
+      "question": "A car at 20 m/s brakes at 5 m/s². What is the braking distance?",
+      "answer": "40 m",
+      "wrong": [
+        "4 m",
+        "100 m",
+        "80 m"
+      ],
+      "explanation": "s = v² / (2a)."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Брзината се удвојува. Колку пати расте патот на кочење?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "8",
+      "1,4"
+    ],
+    "explanation": "Зависи од квадратот на брзината.",
+    "en": {
+      "question": "Speed doubles. By what factor does the braking distance grow?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "8",
+        "1.4"
+      ],
+      "explanation": "It depends on the square of the speed."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Првата половина од времето тело се движи со 40, втората со 60 km/h. Колкава е средната брзина?",
+    "answer": "50 km/h",
+    "wrong": [
+      "48 km/h",
+      "100 km/h",
+      "55 km/h"
+    ],
+    "explanation": "Еднакви времиња, обичен просек.",
+    "en": {
+      "question": "A body moves at 40 km/h for half the time and 60 km/h for the other half. What is the average speed?",
+      "answer": "50 km/h",
+      "wrong": [
+        "48 km/h",
+        "100 km/h",
+        "55 km/h"
+      ],
+      "explanation": "Equal times give a simple mean."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Што е наклонот на графикот пат–време?",
+    "answer": "Брзина",
+    "wrong": [
+      "Забрзување",
+      "Пат",
+      "Сила"
+    ],
+    "explanation": "Промена на патот во единица време.",
+    "en": {
+      "question": "What is the slope of a distance–time graph?",
+      "answer": "Speed",
+      "wrong": [
+        "Acceleration",
+        "Distance",
+        "Force"
+      ],
+      "explanation": "The change of distance per unit time."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Што претставува плоштината под графикот брзина–време?",
+    "answer": "Поминатиот пат",
+    "wrong": [
+      "Забрзувањето",
+      "Силата",
+      "Моќноста"
+    ],
+    "explanation": "v · t.",
+    "en": {
+      "question": "What does the area under a velocity–time graph represent?",
+      "answer": "The distance covered",
+      "wrong": [
+        "The acceleration",
+        "The force",
+        "The power"
+      ],
+      "explanation": "v · t."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Камен паѓа од 45 m (g = 10 m/s²). Колку време паѓа?",
+    "answer": "3 s",
+    "wrong": [
+      "4,5 s",
+      "9 s",
+      "2,1 s"
+    ],
+    "explanation": "t = √(2h / g).",
+    "en": {
+      "question": "A stone falls from 45 m (g = 10 m/s²). How long does it fall?",
+      "answer": "3 s",
+      "wrong": [
+        "4.5 s",
+        "9 s",
+        "2.1 s"
+      ],
+      "explanation": "t = √(2h / g)."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Топка се фрла нагоре со 20 m/s (g = 10 m/s²). До која висина стигнува?",
+    "answer": "20 m",
+    "wrong": [
+      "40 m",
+      "10 m",
+      "200 m"
+    ],
+    "explanation": "h = v² / (2g).",
+    "en": {
+      "question": "A ball is thrown up at 20 m/s (g = 10 m/s²). How high does it go?",
+      "answer": "20 m",
+      "wrong": [
+        "40 m",
+        "10 m",
+        "200 m"
+      ],
+      "explanation": "h = v² / (2g)."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Топче се фрла хоризонтално, а друго се пушта од иста висина. Кое паѓа порано?",
+    "answer": "Истовремено",
+    "wrong": [
+      "Фрленото",
+      "Пуштеното",
+      "Зависи од масата"
+    ],
+    "explanation": "Вертикалното движење е исто.",
+    "en": {
+      "question": "One ball is thrown horizontally and another dropped from the same height. Which lands first?",
+      "answer": "Both together",
+      "wrong": [
+        "The thrown one",
+        "The dropped one",
+        "It depends on mass"
+      ],
+      "explanation": "The vertical motion is the same."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Под кој агол исфрлено тело оди најдалеку (без отпор, на рамно)?",
+    "answer": "45°",
+    "wrong": [
+      "30°",
+      "60°",
+      "90°"
+    ],
+    "explanation": "sin 2α е најголем за 45°.",
+    "en": {
+      "question": "At what launch angle does a projectile go farthest (no drag, level ground)?",
+      "answer": "45°",
+      "wrong": [
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "explanation": "sin 2α is greatest at 45°."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Тело од 5 kg се турка со 30 N, а триењето е 10 N. Колкаво е забрзувањето?",
+    "answer": "4 m/s²",
+    "wrong": [
+      "6 m/s²",
+      "8 m/s²",
+      "2 m/s²"
+    ],
+    "explanation": "(30 − 10) : 5.",
+    "en": {
+      "question": "A 5 kg body is pushed with 30 N against 10 N of friction. What is the acceleration?",
+      "answer": "4 m/s²",
+      "wrong": [
+        "6 m/s²",
+        "8 m/s²",
+        "2 m/s²"
+      ],
+      "explanation": "(30 − 10) ÷ 5."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Лифт се забрзува нагоре. Што покажува вагата под човек во него?",
+    "answer": "Повеќе од неговата тежина",
+    "wrong": [
+      "Помалку",
+      "Исто",
+      "Нула"
+    ],
+    "explanation": "N = m(g + a).",
+    "en": {
+      "question": "A lift accelerates upwards. What does a scale under a person in it show?",
+      "answer": "More than their weight",
+      "wrong": [
+        "Less",
+        "The same",
+        "Zero"
+      ],
+      "explanation": "N = m(g + a)."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Лифтот оди нагоре со постојана брзина. Што покажува вагата?",
+    "answer": "Вистинската тежина",
+    "wrong": [
+      "Повеќе",
+      "Помалку",
+      "Нула"
+    ],
+    "explanation": "Забрзувањето е нула.",
+    "en": {
+      "question": "A lift moves up at constant speed. What does the scale show?",
+      "answer": "The true weight",
+      "wrong": [
+        "More",
+        "Less",
+        "Zero"
+      ],
+      "explanation": "The acceleration is zero."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Зошто астронаутите лебдат во Меѓународната вселенска станица?",
+    "answer": "Паѓаат заедно со станицата",
+    "wrong": [
+      "Таму нема гравитација",
+      "Воздухот ги држи",
+      "Немаат маса"
+    ],
+    "explanation": "На таа висина гравитацијата е околу 90% од површинската.",
+    "en": {
+      "question": "Why do astronauts float in the International Space Station?",
+      "answer": "They fall together with the station",
+      "wrong": [
+        "There is no gravity there",
+        "The air holds them",
+        "They have no mass"
+      ],
+      "explanation": "Gravity there is about 90% of that on the surface."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Коефициент на триење 0,4, тело 10 kg на рамно (g = 10 m/s²). Колкава е силата на триење при лизгање?",
+    "answer": "40 N",
+    "wrong": [
+      "4 N",
+      "100 N",
+      "25 N"
+    ],
+    "explanation": "F = μ · m · g.",
+    "en": {
+      "question": "Friction coefficient 0.4, a 10 kg body on the flat (g = 10 m/s²). What is the sliding friction?",
+      "answer": "40 N",
+      "wrong": [
+        "4 N",
+        "100 N",
+        "25 N"
+      ],
+      "explanation": "F = μ · m · g."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Кое триење обично е најголемо за ист пар површини?",
+    "answer": "Статичкото",
+    "wrong": [
+      "Триењето при лизгање",
+      "Триењето при тркалање",
+      "Сите се исти"
+    ],
+    "explanation": "Затоа е најтешко да се помести мебел од место.",
+    "en": {
+      "question": "Which friction is usually greatest for the same surfaces?",
+      "answer": "Static",
+      "wrong": [
+        "Sliding",
+        "Rolling",
+        "All are equal"
+      ],
+      "explanation": "That is why furniture is hardest to get moving."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Две сили од 3 N и 4 N се под прав агол. Колкава е резултантата?",
+    "answer": "5 N",
+    "wrong": [
+      "7 N",
+      "1 N",
+      "12 N"
+    ],
+    "explanation": "Питагорова теорема.",
+    "en": {
+      "question": "Forces of 3 N and 4 N act at right angles. What is the resultant?",
+      "answer": "5 N",
+      "wrong": [
+        "7 N",
+        "1 N",
+        "12 N"
+      ],
+      "explanation": "The Pythagorean theorem."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Два блока од 2 и 3 kg се туркаат заедно со 20 N без триење. Колку N дејствува меѓу нив ако се турка тој од 2 kg?",
+    "answer": "12",
+    "wrong": [
+      "8",
+      "20",
+      "10"
+    ],
+    "explanation": "a = 4 m/s²; 3 · 4.",
+    "en": {
+      "question": "Blocks of 2 and 3 kg are pushed together with 20 N without friction, pushing on the 2 kg one. What force acts between them?",
+      "answer": "12 N",
+      "wrong": [
+        "8 N",
+        "20 N",
+        "10 N"
+      ],
+      "explanation": "a = 4 m/s²; 3 · 4."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Колкава е кинетичката енергија на тело од 2 kg со брзина 5 m/s?",
+    "answer": "25 J",
+    "wrong": [
+      "10 J",
+      "50 J",
+      "20 J"
+    ],
+    "explanation": "m · v² / 2.",
+    "en": {
+      "question": "What is the kinetic energy of a 2 kg body at 5 m/s?",
+      "answer": "25 J",
+      "wrong": [
+        "10 J",
+        "50 J",
+        "20 J"
+      ],
+      "explanation": "m · v² / 2."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Тело од 3 kg е на 4 m висина (g = 10 m/s²). Колкава е потенцијалната енергија?",
+    "answer": "120 J",
+    "wrong": [
+      "12 J",
+      "70 J",
+      "40 J"
+    ],
+    "explanation": "m · g · h.",
+    "en": {
+      "question": "A 3 kg body is 4 m high (g = 10 m/s²). What is its potential energy?",
+      "answer": "120 J",
+      "wrong": [
+        "12 J",
+        "70 J",
+        "40 J"
+      ],
+      "explanation": "m · g · h."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Мотор врши 6 000 J за 1 минута. Колкава е моќноста?",
+    "answer": "100 W",
+    "wrong": [
+      "6 000 W",
+      "360 W",
+      "60 W"
+    ],
+    "explanation": "6000 : 60.",
+    "en": {
+      "question": "A motor does 6,000 J in 1 minute. What is its power?",
+      "answer": "100 W",
+      "wrong": [
+        "6,000 W",
+        "360 W",
+        "60 W"
+      ],
+      "explanation": "6000 ÷ 60."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Дигалка крева 200 kg на 6 m за 10 s (g = 10 m/s²). Колкава корисна моќност има?",
+    "answer": "1,2 kW",
+    "wrong": [
+      "12 kW",
+      "120 W",
+      "2 kW"
+    ],
+    "explanation": "12 000 J : 10 s.",
+    "en": {
+      "question": "A crane lifts 200 kg by 6 m in 10 s (g = 10 m/s²). What useful power does it have?",
+      "answer": "1.2 kW",
+      "wrong": [
+        "12 kW",
+        "120 W",
+        "2 kW"
+      ],
+      "explanation": "12,000 J ÷ 10 s."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Машина прима 500 J, а дава 350 J корисна работа. Колкав е степенот на корисност?",
+    "answer": "70%",
+    "wrong": [
+      "150%",
+      "30%",
+      "143%"
+    ],
+    "explanation": "350 / 500.",
+    "en": {
+      "question": "A machine takes 500 J and gives 350 J of useful work. What is its efficiency?",
+      "answer": "70%",
+      "wrong": [
+        "150%",
+        "30%",
+        "143%"
+      ],
+      "explanation": "350 / 500."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Со која брзина тело без триење стигнува долу од рид 5 m (g = 10 m/s²)?",
+    "answer": "10 m/s",
+    "wrong": [
+      "5 m/s",
+      "50 m/s",
+      "7 m/s"
+    ],
+    "explanation": "v = √(2gh).",
+    "en": {
+      "question": "At what speed does a body reach the bottom of a frictionless 5 m hill (g = 10 m/s²)?",
+      "answer": "10 m/s",
+      "wrong": [
+        "5 m/s",
+        "50 m/s",
+        "7 m/s"
+      ],
+      "explanation": "v = √(2gh)."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Пружина со k = 200 N/m е истегната 0,1 m. Колкава енергија чува?",
+    "answer": "1 J",
+    "wrong": [
+      "20 J",
+      "2 J",
+      "10 J"
+    ],
+    "explanation": "k · x² / 2.",
+    "en": {
+      "question": "A spring with k = 200 N/m is stretched 0.1 m. How much energy does it store?",
+      "answer": "1 J",
+      "wrong": [
+        "20 J",
+        "2 J",
+        "10 J"
+      ],
+      "explanation": "k · x² / 2."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Колку џули има 1 kWh?",
+    "answer": "3,6 милиони",
+    "wrong": [
+      "1 000",
+      "3 600",
+      "36 000"
+    ],
+    "explanation": "1000 W · 3600 s.",
+    "en": {
+      "question": "How many joules are in 1 kWh?",
+      "answer": "3.6 million",
+      "wrong": [
+        "1,000",
+        "3,600",
+        "36,000"
+      ],
+      "explanation": "1000 W · 3600 s."
+    }
+  },
+  {
+    "category": "Импулс",
+    "question": "Колкав е импулсот на тело од 3 kg со брзина 4 m/s?",
+    "answer": "12 kg·m/s",
+    "wrong": [
+      "24 kg·m/s",
+      "7 kg·m/s",
+      "0,75 kg·m/s"
+    ],
+    "explanation": "p = m · v.",
+    "en": {
+      "question": "What is the momentum of a 3 kg body at 4 m/s?",
+      "answer": "12 kg·m/s",
+      "wrong": [
+        "24 kg·m/s",
+        "7 kg·m/s",
+        "0.75 kg·m/s"
+      ],
+      "explanation": "p = m · v."
+    }
+  },
+  {
+    "category": "Импулс",
+    "question": "Вагон од 10 t со 2 m/s удира во ист таков што мирува и се спојуваат. Колкава е брзината потоа?",
+    "answer": "1 m/s",
+    "wrong": [
+      "2 m/s",
+      "4 m/s",
+      "0,5 m/s"
+    ],
+    "explanation": "Импулсот се зачувува, а масата е двојна.",
+    "en": {
+      "question": "A 10 t wagon at 2 m/s hits an identical one at rest and they couple. What is the speed afterwards?",
+      "answer": "1 m/s",
+      "wrong": [
+        "2 m/s",
+        "4 m/s",
+        "0.5 m/s"
+      ],
+      "explanation": "Momentum is conserved and the mass doubles."
+    }
+  },
+  {
+    "category": "Импулс",
+    "question": "Зошто воздушното перниче ги намалува повредите?",
+    "answer": "Го продолжува времето на запирање",
+    "wrong": [
+      "Го скратува времето на запирање",
+      "Го зголемува импулсот",
+      "Ја намалува масата"
+    ],
+    "explanation": "Помала средна сила за иста промена на импулс.",
+    "en": {
+      "question": "Why do airbags reduce injuries?",
+      "answer": "They lengthen the stopping time",
+      "wrong": [
+        "They shorten the stopping time",
+        "They increase momentum",
+        "They reduce mass"
+      ],
+      "explanation": "A smaller average force for the same change of momentum."
+    }
+  },
+  {
+    "category": "Импулс",
+    "question": "Сила од 50 N дејствува 0,2 s врз топка. Колкава е промената на импулсот?",
+    "answer": "10 N·s",
+    "wrong": [
+      "250 N·s",
+      "50 N·s",
+      "0,2 N·s"
+    ],
+    "explanation": "F · t.",
+    "en": {
+      "question": "A 50 N force acts on a ball for 0.2 s. What is the change of momentum?",
+      "answer": "10 N·s",
+      "wrong": [
+        "250 N·s",
+        "50 N·s",
+        "0.2 N·s"
+      ],
+      "explanation": "F · t."
+    }
+  },
+  {
+    "category": "Импулс",
+    "question": "Што се зачувува при секој судир во затворен систем?",
+    "answer": "Импулсот",
+    "wrong": [
+      "Кинетичката енергија",
+      "Брзината на секое тело",
+      "Формата на телата"
+    ],
+    "explanation": "Кинетичката енергија се зачувува само при еластичен судир.",
+    "en": {
+      "question": "What is conserved in every collision in a closed system?",
+      "answer": "Momentum",
+      "wrong": [
+        "Kinetic energy",
+        "Each body's speed",
+        "The bodies' shape"
+      ],
+      "explanation": "Kinetic energy is conserved only in elastic collisions."
+    }
+  },
+  {
+    "category": "Импулс",
+    "question": "Кога стоиш на санки и фрлаш тешка торба напред, санките:",
+    "answer": "се придвижуваат назад",
+    "wrong": [
+      "се придвижуваат напред",
+      "остануваат на место",
+      "се креваат"
+    ],
+    "explanation": "Вкупниот импулс останува нула.",
+    "en": {
+      "question": "Standing on a sledge you throw a heavy bag forward. The sledge:",
+      "answer": "moves backwards",
+      "wrong": [
+        "moves forwards",
+        "stays still",
+        "lifts up"
+      ],
+      "explanation": "Total momentum stays zero."
+    }
+  },
+  {
+    "category": "Кружно движење",
+    "question": "Кон каде е насочено забрзувањето при рамномерно кружно движење?",
+    "answer": "Кон центарот",
+    "wrong": [
+      "Од центарот",
+      "По тангентата",
+      "Нагоре"
+    ],
+    "explanation": "Центрипетално забрзување.",
+    "en": {
+      "question": "Where does the acceleration point in uniform circular motion?",
+      "answer": "Towards the centre",
+      "wrong": [
+        "Away from the centre",
+        "Along the tangent",
+        "Upwards"
+      ],
+      "explanation": "Centripetal acceleration."
+    }
+  },
+  {
+    "category": "Кружно движење",
+    "question": "Тело се врти со 6 m/s по круг со радиус 3 m. Колкаво е центрипеталното забрзување?",
+    "answer": "12 m/s²",
+    "wrong": [
+      "2 m/s²",
+      "18 m/s²",
+      "108 m/s²"
+    ],
+    "explanation": "v² / r.",
+    "en": {
+      "question": "A body moves at 6 m/s in a circle of radius 3 m. What is the centripetal acceleration?",
+      "answer": "12 m/s²",
+      "wrong": [
+        "2 m/s²",
+        "18 m/s²",
+        "108 m/s²"
+      ],
+      "explanation": "v² / r."
+    }
+  },
+  {
+    "category": "Кружно движење",
+    "question": "Конецот на кој се врти топче пукнува. Како продолжува топчето во тој миг?",
+    "answer": "По тангентата",
+    "wrong": [
+      "Кон центарот",
+      "Право од центарот",
+      "Продолжува во круг"
+    ],
+    "explanation": "Поради инерција.",
+    "en": {
+      "question": "The string of a whirling ball snaps. How does the ball move at that instant?",
+      "answer": "Along the tangent",
+      "wrong": [
+        "Towards the centre",
+        "Straight away from the centre",
+        "It keeps circling"
+      ],
+      "explanation": "Because of inertia."
+    }
+  },
+  {
+    "category": "Кружно движење",
+    "question": "Тркало прави 120 вртежи во минута. Колкава е фреквенцијата?",
+    "answer": "2 Hz",
+    "wrong": [
+      "120 Hz",
+      "0,5 Hz",
+      "60 Hz"
+    ],
+    "explanation": "120 : 60.",
+    "en": {
+      "question": "A wheel makes 120 turns a minute. What is its frequency?",
+      "answer": "2 Hz",
+      "wrong": [
+        "120 Hz",
+        "0.5 Hz",
+        "60 Hz"
+      ],
+      "explanation": "120 ÷ 60."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Сила 200 N дејствува на 0,5 m². Колкав е притисокот?",
+    "answer": "400 Pa",
+    "wrong": [
+      "100 Pa",
+      "200 Pa",
+      "40 Pa"
+    ],
+    "explanation": "F / S.",
+    "en": {
+      "question": "A force of 200 N acts on 0.5 m². What is the pressure?",
+      "answer": "400 Pa",
+      "wrong": [
+        "100 Pa",
+        "200 Pa",
+        "40 Pa"
+      ],
+      "explanation": "F / A."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Колкав притисок создава вода на 10 m длабочина (g = 10 m/s²)?",
+    "answer": "100 kPa",
+    "wrong": [
+      "10 kPa",
+      "1 kPa",
+      "1 MPa"
+    ],
+    "explanation": "ρ · g · h = 1000 · 10 · 10.",
+    "en": {
+      "question": "What pressure does water create at 10 m depth (g = 10 m/s²)?",
+      "answer": "100 kPa",
+      "wrong": [
+        "10 kPa",
+        "1 kPa",
+        "1 MPa"
+      ],
+      "explanation": "ρ · g · h = 1000 · 10 · 10."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Хидраулична дигалка: клипови од 10 и 200 cm². Сила од 50 N на малиот. Колку N на големиот?",
+    "answer": "1 000",
+    "wrong": [
+      "2,5",
+      "250",
+      "500"
+    ],
+    "explanation": "Паскалов закон: ист притисок.",
+    "en": {
+      "question": "A hydraulic lift has pistons of 10 and 200 cm². A 50 N force acts on the small one. What is the force on the large one?",
+      "answer": "1,000 N",
+      "wrong": [
+        "2.5 N",
+        "250 N",
+        "500 N"
+      ],
+      "explanation": "Pascal's law: equal pressure."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Тело истиснува 2 литра вода (g = 10 m/s²). Колкав е потисокот?",
+    "answer": "20 N",
+    "wrong": [
+      "2 N",
+      "200 N",
+      "10 N"
+    ],
+    "explanation": "Тежината на 2 kg вода.",
+    "en": {
+      "question": "A body displaces 2 litres of water (g = 10 m/s²). What is the buoyant force?",
+      "answer": "20 N",
+      "wrong": [
+        "2 N",
+        "200 N",
+        "10 N"
+      ],
+      "explanation": "The weight of 2 kg of water."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Ледот плива така што околу 90% е под вода. Зошто?",
+    "answer": "Неговата густина е околу 90% од онаа на водата",
+    "wrong": [
+      "Ледот е топол",
+      "Водата е солена",
+      "Воздухот го притиска"
+    ],
+    "explanation": "Односот на густините го определува потопениот дел.",
+    "en": {
+      "question": "About 90% of floating ice is under water. Why?",
+      "answer": "Its density is about 90% of water's",
+      "wrong": [
+        "Ice is warm",
+        "The water is salty",
+        "Air presses it down"
+      ],
+      "explanation": "The ratio of densities sets the submerged part."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Зошто манометарот за гуми покажува 2,2 bar и кога вкупниот притисок е 3,2 bar?",
+    "answer": "Мери разлика од атмосферскиот",
+    "wrong": [
+      "Расипан е",
+      "Гумата е ладна",
+      "Мери само тежина"
+    ],
+    "explanation": "Тоа е надпритисок.",
+    "en": {
+      "question": "Why does a tyre gauge read 2.2 bar when the total pressure is 3.2 bar?",
+      "answer": "It measures above atmospheric pressure",
+      "wrong": [
+        "It is broken",
+        "The tyre is cold",
+        "It measures only weight"
+      ],
+      "explanation": "This is gauge pressure."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "Лост: товар 600 N на 0,5 m од потпората. Со која сила на 2 m од неа се држи?",
+    "answer": "150 N",
+    "wrong": [
+      "300 N",
+      "1 200 N",
+      "2 400 N"
+    ],
+    "explanation": "600 · 0,5 : 2.",
+    "en": {
+      "question": "A lever has a 600 N load 0.5 m from the pivot. What force 2 m away balances it?",
+      "answer": "150 N",
+      "wrong": [
+        "300 N",
+        "1,200 N",
+        "2,400 N"
+      ],
+      "explanation": "600 · 0.5 ÷ 2."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "Рампа долга 5 m крева товар од 400 N на 1 m. Колкава сила е потребна без триење?",
+    "answer": "80 N",
+    "wrong": [
+      "400 N",
+      "2 000 N",
+      "200 N"
+    ],
+    "explanation": "400 · 1 : 5.",
+    "en": {
+      "question": "A 5 m ramp raises a 400 N load by 1 m. What force is needed without friction?",
+      "answer": "80 N",
+      "wrong": [
+        "400 N",
+        "2,000 N",
+        "200 N"
+      ],
+      "explanation": "400 · 1 ÷ 5."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "Систем со една подвижна макара (без триење) ја намалува потребната сила:",
+    "answer": "2 пати",
+    "wrong": [
+      "4 пати",
+      "не ја намалува",
+      "10 пати"
+    ],
+    "explanation": "Но јажето се влече двојно подолго.",
+    "en": {
+      "question": "A single movable pulley (no friction) reduces the needed force:",
+      "answer": "2 times",
+      "wrong": [
+        "4 times",
+        "not at all",
+        "10 times"
+      ],
+      "explanation": "But the rope is pulled twice as far."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "Момент на сила: клуч долг 0,3 m, сила 40 N под прав агол. Колкав е моментот?",
+    "answer": "12 N·m",
+    "wrong": [
+      "133 N·m",
+      "40,3 N·m",
+      "1,2 N·m"
+    ],
+    "explanation": "M = F · d.",
+    "en": {
+      "question": "Torque: a 0.3 m spanner and 40 N at a right angle. What is the torque?",
+      "answer": "12 N·m",
+      "wrong": [
+        "133 N·m",
+        "40.3 N·m",
+        "1.2 N·m"
+      ],
+      "explanation": "τ = F · d."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Тег на пружина ја издолжува за 4 cm при 20 N. Колку N за 10 cm?",
+    "answer": "50",
+    "wrong": [
+      "80",
+      "30",
+      "200"
+    ],
+    "explanation": "Хуков закон: 5 N на cm.",
+    "en": {
+      "question": "A spring stretches 4 cm under 20 N. What force stretches it 10 cm?",
+      "answer": "50 N",
+      "wrong": [
+        "80 N",
+        "30 N",
+        "200 N"
+      ],
+      "explanation": "Hooke's law: 5 N per cm."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Нишало со долг конец во однос на кратко се ниша:",
+    "answer": "побавно",
+    "wrong": [
+      "побрзо",
+      "исто",
+      "воопшто не се ниша"
+    ],
+    "explanation": "Периодот расте со коренот од должината.",
+    "en": {
+      "question": "Compared with a short pendulum, a long one swings:",
+      "answer": "more slowly",
+      "wrong": [
+        "faster",
+        "the same",
+        "not at all"
+      ],
+      "explanation": "The period grows with the root of the length."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Дете на лулашка се турка секогаш во вистинскиот миг и се ниша сè повисоко. Која појава е тоа?",
+    "answer": "Резонанца",
+    "wrong": [
+      "Инерција",
+      "Дифракција",
+      "Потисок"
+    ],
+    "explanation": "Фреквенцијата на туркање се совпаѓа со сопствената.",
+    "en": {
+      "question": "A child on a swing is pushed at just the right moments and goes higher. What is this?",
+      "answer": "Resonance",
+      "wrong": [
+        "Inertia",
+        "Diffraction",
+        "Buoyancy"
+      ],
+      "explanation": "The pushing frequency matches the natural one."
+    }
+  }
+]

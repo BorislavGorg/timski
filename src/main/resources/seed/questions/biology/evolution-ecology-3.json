@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Природна селекција",
+    "question": "Хамилтоновото правило за алтруизам е `rB > C`. Што е r?",
+    "answer": "Степен на сродство",
+    "wrong": [
+      "Стапка на раст",
+      "Ризик",
+      "Радиус на движење"
+    ],
+    "explanation": "Кај браќа и сестри r = 0,5.",
+    "en": {
+      "question": "Hamilton's rule for altruism is `rB > C`. What is r?",
+      "answer": "Relatedness",
+      "wrong": [
+        "Growth rate",
+        "Risk",
+        "Range of movement"
+      ],
+      "explanation": "For full siblings r = 0.5."
+    }
+  },
+  {
+    "category": "Природна селекција",
+    "question": "Според rB > C, вреди ли да жртвуваш C = 1 за двајца браќа со B = 1 секој?",
+    "answer": "Само е на граница: 0,5 + 0,5 = 1",
+    "wrong": [
+      "Да, секогаш",
+      "Не, r е 0",
+      "Да, бидејќи r е 1"
+    ],
+    "explanation": "За повеќе од двајца браќа би се исплатело.",
+    "en": {
+      "question": "By rB > C, is a cost C = 1 worth it for two brothers gaining B = 1 each?",
+      "answer": "It is just at the limit: 0.5 + 0.5 = 1",
+      "wrong": [
+        "Yes, always",
+        "No, r is 0",
+        "Yes, because r is 1"
+      ],
+      "explanation": "With more than two brothers it pays."
+    }
+  },
+  {
+    "category": "Природна селекција",
+    "question": "Работничките пчели се неплодни, а особината опстојува поради:",
+    "answer": "роднинска селекција",
+    "wrong": [
+      "групна одлука",
+      "случајност",
+      "вештачка селекција"
+    ],
+    "explanation": "Помагаат на матицата да создаде сестри.",
+    "en": {
+      "question": "Worker bees are sterile, yet the trait persists due to:",
+      "answer": "kin selection",
+      "wrong": [
+        "a group decision",
+        "chance",
+        "artificial selection"
+      ],
+      "explanation": "They help the queen produce sisters."
+    }
+  },
+  {
+    "category": "Природна селекција",
+    "question": "Хипотезата „Црвена кралица“ тврди дека:",
+    "answer": "видовите мора постојано да еволуираат за да останат исти во трката",
+    "wrong": [
+      "црвените животни се посилни",
+      "матицата владее",
+      "еволуцијата запира"
+    ],
+    "explanation": "Домаќини и паразити се менуваат заедно.",
+    "en": {
+      "question": "The Red Queen hypothesis says that:",
+      "answer": "species must keep evolving just to hold their place",
+      "wrong": [
+        "red animals are stronger",
+        "the queen bee rules",
+        "evolution stops"
+      ],
+      "explanation": "Hosts and parasites change together."
+    }
+  },
+  {
+    "category": "Природна селекција",
+    "question": "Кој алел тешко целосно се отстранува со селекција?",
+    "answer": "Штетен рецесивен",
+    "wrong": [
+      "Штетен доминантен",
+      "Летален доминантен",
+      "Штетен врзан за Y"
+    ],
+    "explanation": "Се крие кај хетерозиготите.",
+    "en": {
+      "question": "Which allele is hard to remove completely by selection?",
+      "answer": "A harmful recessive",
+      "wrong": [
+        "A harmful dominant",
+        "A lethal dominant",
+        "A harmful Y-linked"
+      ],
+      "explanation": "It hides in heterozygotes."
+    }
+  },
+  {
+    "category": "Природна селекција",
+    "question": "Зависноста од фреквенцијата објаснува зошто ретка форма понекогаш:",
+    "answer": "има предност бидејќи е ретка",
+    "wrong": [
+      "веднаш изумира",
+      "станува друг вид",
+      "не се наследува"
+    ],
+    "explanation": "На пример, предаторите ја бараат честата форма.",
+    "en": {
+      "question": "Frequency dependence explains why a rare form sometimes:",
+      "answer": "has an advantage because it is rare",
+      "wrong": [
+        "dies out at once",
+        "becomes another species",
+        "is not inherited"
+      ],
+      "explanation": "For example predators search for the common form."
+    }
+  },
+  {
+    "category": "Природна селекција",
+    "question": "Генетскиот дрифт најсилно влијае на:",
+    "answer": "мали популации",
+    "wrong": [
+      "многу големи популации",
+      "само бактерии",
+      "само растенија"
+    ],
+    "explanation": "Случајноста игра поголема улога.",
+    "en": {
+      "question": "Genetic drift acts most strongly on:",
+      "answer": "small populations",
+      "wrong": [
+        "very large populations",
+        "only bacteria",
+        "only plants"
+      ],
+      "explanation": "Chance plays a bigger role."
+    }
+  },
+  {
+    "category": "Природна селекција",
+    "question": "Гепардите имаат многу мала генетска разновидност. Веројатна причина е:",
+    "answer": "ефект на тесно грло во минатото",
+    "wrong": [
+      "брзото трчање",
+      "топлата клима",
+      "исхраната со месо"
+    ],
+    "explanation": "Популацијата некогаш била многу мала.",
+    "en": {
+      "question": "Cheetahs have very low genetic diversity. A likely cause is:",
+      "answer": "a past population bottleneck",
+      "wrong": [
+        "fast running",
+        "a warm climate",
+        "a meat diet"
+      ],
+      "explanation": "The population was once very small."
+    }
+  },
+  {
+    "category": "Природна селекција",
+    "question": "Неутралната теорија на Мото Кимура тврди дека повеќето молекуларни промени:",
+    "answer": "се неутрални и се менуваат со дрифт",
+    "wrong": [
+      "се секогаш корисни",
+      "се намерни",
+      "се невозможни"
+    ],
+    "explanation": "Основа за молекуларниот часовник.",
+    "en": {
+      "question": "Motoo Kimura's neutral theory says most molecular changes:",
+      "answer": "are neutral and spread by drift",
+      "wrong": [
+        "are always useful",
+        "are deliberate",
+        "are impossible"
+      ],
+      "explanation": "It underlies the molecular clock."
+    }
+  },
+  {
+    "category": "Настанок на видовите",
+    "question": "Полиплоидијата може да создаде нов вид во една генерација. Каде е најчеста?",
+    "answer": "Кај растенијата",
+    "wrong": [
+      "Кај цицачите",
+      "Кај птиците",
+      "Кај рибите ајкули"
+    ],
+    "explanation": "Пченицата е хексаплоидна.",
+    "en": {
+      "question": "Polyploidy can create a species in one generation. Where is it most common?",
+      "answer": "In plants",
+      "wrong": [
+        "In mammals",
+        "In birds",
+        "In sharks"
+      ],
+      "explanation": "Bread wheat is hexaploid."
+    }
+  },
+  {
+    "category": "Настанок на видовите",
+    "question": "Вид со 2n = 14 и вид со 2n = 16 даваат хибрид што ги удвојува хромозомите. Колку има тогаш?",
+    "answer": "30",
+    "wrong": [
+      "15",
+      "28",
+      "60"
+    ],
+    "explanation": "(7 + 8) · 2.",
+    "en": {
+      "question": "Species with 2n = 14 and 2n = 16 give a hybrid that doubles its chromosomes. How many does it have?",
+      "answer": "30",
+      "wrong": [
+        "15",
+        "28",
+        "60"
+      ],
+      "explanation": "(7 + 8) · 2."
+    }
+  },
+  {
+    "category": "Настанок на видовите",
+    "question": "Два вида жаби се парат во различни месеци. Каква бариера е тоа?",
+    "answer": "Презиготна, временска",
+    "wrong": [
+      "Постзиготна",
+      "Географска",
+      "Механичка"
+    ],
+    "explanation": "Оплодување воопшто не се случува.",
+    "en": {
+      "question": "Two frog species mate in different months. What barrier is this?",
+      "answer": "Prezygotic, temporal",
+      "wrong": [
+        "Postzygotic",
+        "Geographic",
+        "Mechanical"
+      ],
+      "explanation": "Fertilisation never happens."
+    }
+  },
+  {
+    "category": "Настанок на видовите",
+    "question": "Неплодноста на маската е:",
+    "answer": "постзиготна бариера",
+    "wrong": [
+      "презиготна бариера",
+      "однесување",
+      "географска изолација"
+    ],
+    "explanation": "Хибридот е жив, но неплоден.",
+    "en": {
+      "question": "The sterility of the mule is:",
+      "answer": "a postzygotic barrier",
+      "wrong": [
+        "a prezygotic barrier",
+        "behavioural",
+        "geographic isolation"
+      ],
+      "explanation": "The hybrid lives but is sterile."
+    }
+  },
+  {
+    "category": "Настанок на видовите",
+    "question": "„Прстенест вид“ покажува дека:",
+    "answer": "крајните популации не се парат, а соседните се парат",
+    "wrong": [
+      "видовите живеат на острови",
+      "еволуцијата е кружна",
+      "сите популации се исти"
+    ],
+    "explanation": "На пример, некои саламандри во Калифорнија.",
+    "en": {
+      "question": "A ring species shows that:",
+      "answer": "end populations do not interbreed while neighbours do",
+      "wrong": [
+        "species live on islands",
+        "evolution is circular",
+        "all populations are the same"
+      ],
+      "explanation": "For example some Californian salamanders."
+    }
+  },
+  {
+    "category": "Настанок на видовите",
+    "question": "Теоријата на испрекината рамнотежа (Гулд и Елдриџ) вели дека:",
+    "answer": "долги мирни периоди се менуваат со брзи промени",
+    "wrong": [
+      "промените се секогаш рамномерни",
+      "видовите не се менуваат",
+      "фосилите се лажни"
+    ],
+    "explanation": "Спротивно на строгиот градуализам.",
+    "en": {
+      "question": "Punctuated equilibrium (Gould and Eldredge) says that:",
+      "answer": "long stasis alternates with rapid change",
+      "wrong": [
+        "change is always uniform",
+        "species never change",
+        "fossils are fake"
+      ],
+      "explanation": "It contrasts with strict gradualism."
+    }
+  },
+  {
+    "category": "Настанок на видовите",
+    "question": "Група што го содржи предокот и сите негови потомци е:",
+    "answer": "монофилетска",
+    "wrong": [
+      "парафилетска",
+      "полифилетска",
+      "синтетска"
+    ],
+    "explanation": "„Влекачи“ без птиците е парафилетска.",
+    "en": {
+      "question": "A group with an ancestor and all its descendants is:",
+      "answer": "monophyletic",
+      "wrong": [
+        "paraphyletic",
+        "polyphyletic",
+        "synthetic"
+      ],
+      "explanation": "\"Reptiles\" without birds is paraphyletic."
+    }
+  },
+  {
+    "category": "Настанок на видовите",
+    "question": "На кладограм видовите се групираат според:",
+    "answer": "заеднички изведени особини",
+    "wrong": [
+      "вкупна големина",
+      "бројот на единки",
+      "датумот на откривање"
+    ],
+    "explanation": "Синапоморфии.",
+    "en": {
+      "question": "On a cladogram species are grouped by:",
+      "answer": "shared derived traits",
+      "wrong": [
+        "overall size",
+        "number of individuals",
+        "date of discovery"
+      ],
+      "explanation": "Synapomorphies."
+    }
+  },
+  {
+    "category": "Историја на животот",
+    "question": "Кој настан пред околу 2,4 милијарди години ја променил атмосферата?",
+    "answer": "Големата оксидација",
+    "wrong": [
+      "Камбриската експлозија",
+      "Поделбата на Пангеа",
+      "Последното ледено доба"
+    ],
+    "explanation": "Кислород од цијанобактерии.",
+    "en": {
+      "question": "Which event about 2.4 billion years ago changed the atmosphere?",
+      "answer": "The Great Oxidation",
+      "wrong": [
+        "The Cambrian explosion",
+        "The breakup of Pangaea",
+        "The last ice age"
+      ],
+      "explanation": "Oxygen from cyanobacteria."
+    }
+  },
+  {
+    "category": "Историја на животот",
+    "question": "Најголемото масовно изумирање, пред околу 252 милиони години, било на крајот на:",
+    "answer": "перм",
+    "wrong": [
+      "креда",
+      "девон",
+      "јура"
+    ],
+    "explanation": "Изумреле околу 90% од морските видови.",
+    "en": {
+      "question": "The largest mass extinction, about 252 million years ago, ended the:",
+      "answer": "Permian",
+      "wrong": [
+        "Cretaceous",
+        "Devonian",
+        "Jurassic"
+      ],
+      "explanation": "About 90% of marine species died."
+    }
+  },
+  {
+    "category": "Историја на животот",
+    "question": "Кој хемиски елемент во слојот од пред 66 милиони години укажува на астероид?",
+    "answer": "Иридиум",
+    "wrong": [
+      "Железо",
+      "Калциум",
+      "Натриум"
+    ],
+    "explanation": "Редок на Земјата, чест во метеорити.",
+    "en": {
+      "question": "Which element in the 66-million-year-old layer points to an asteroid?",
+      "answer": "Iridium",
+      "wrong": [
+        "Iron",
+        "Calcium",
+        "Sodium"
+      ],
+      "explanation": "Rare on Earth, common in meteorites."
+    }
+  },
+  {
+    "category": "Историја на животот",
+    "question": "Опитот на Милер и Јури (1953) добил:",
+    "answer": "аминокиселини од едноставни гасови",
+    "wrong": [
+      "жива клетка",
+      "ДНК од камен",
+      "кислород од вода"
+    ],
+    "explanation": "Со електрични искри во „прастара атмосфера“.",
+    "en": {
+      "question": "The Miller–Urey experiment (1953) produced:",
+      "answer": "amino acids from simple gases",
+      "wrong": [
+        "a living cell",
+        "DNA from rock",
+        "oxygen from water"
+      ],
+      "explanation": "With sparks in a \"primitive atmosphere\"."
+    }
+  },
+  {
+    "category": "Историја на животот",
+    "question": "Колку е стар примерок во кој останала 1/8 од почетниот ¹⁴C? (Полураспад 5 730 години)",
+    "answer": "Околу 17 200 години",
+    "wrong": [
+      "Околу 5 730 години",
+      "Околу 45 800 години",
+      "Околу 11 460 години"
+    ],
+    "explanation": "3 полураспади.",
+    "en": {
+      "question": "How old is a sample with 1/8 of its original ¹⁴C left? (Half-life 5,730 years)",
+      "answer": "About 17,200 years",
+      "wrong": [
+        "About 5,730 years",
+        "About 45,800 years",
+        "About 11,460 years"
+      ],
+      "explanation": "3 half-lives."
+    }
+  },
+  {
+    "category": "Историја на животот",
+    "question": "Зошто ¹⁴C не се користи за диносауруси?",
+    "answer": "Речиси целиот се распаднал",
+    "wrong": [
+      "Диносаурусите немале јаглерод",
+      "Премногу е скап",
+      "Се користи само за метали"
+    ],
+    "explanation": "Добар е до околу 50 000 години.",
+    "en": {
+      "question": "Why is ¹⁴C not used for dinosaurs?",
+      "answer": "Almost all of it has decayed",
+      "wrong": [
+        "Dinosaurs had no carbon",
+        "It is too expensive",
+        "It is used only for metals"
+      ],
+      "explanation": "It works up to about 50,000 years."
+    }
+  },
+  {
+    "category": "Историја на животот",
+    "question": "Денисовците ги знаеме главно од:",
+    "answer": "ДНК од мали коски во пештера во Сибир",
+    "wrong": [
+      "цели градови",
+      "пишани документи",
+      "ракотворби од злато"
+    ],
+    "explanation": "Дел од нивната ДНК има кај луѓето во Океанија.",
+    "en": {
+      "question": "We know the Denisovans mainly from:",
+      "answer": "DNA of small bones in a Siberian cave",
+      "wrong": [
+        "whole cities",
+        "written documents",
+        "gold artefacts"
+      ],
+      "explanation": "People in Oceania carry some of their DNA."
+    }
+  },
+  {
+    "category": "Историја на животот",
+    "question": "Сванте Пебо доби Нобелова награда во 2022 година за:",
+    "answer": "геноми на изумрени човечки роднини",
+    "wrong": [
+      "вакцина",
+      "клонирање мамут",
+      "антибиотик"
+    ],
+    "explanation": "Го прочитал геномот на неандерталецот.",
+    "en": {
+      "question": "Svante Pääbo won the 2022 Nobel Prize for:",
+      "answer": "genomes of extinct human relatives",
+      "wrong": [
+        "a vaccine",
+        "cloning a mammoth",
+        "an antibiotic"
+      ],
+      "explanation": "He sequenced the Neanderthal genome."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Во логистичката равенка `dN/dt = rN(1 − N/K)`, кога растот е најбрз?",
+    "answer": "При N = K/2",
+    "wrong": [
+      "При N = K",
+      "При N = 0",
+      "При N = 2K"
+    ],
+    "explanation": "Производот N(1 − N/K) е најголем.",
+    "en": {
+      "question": "In the logistic equation `dN/dt = rN(1 − N/K)`, when is growth fastest?",
+      "answer": "At N = K/2",
+      "wrong": [
+        "At N = K",
+        "At N = 0",
+        "At N = 2K"
+      ],
+      "explanation": "N(1 − N/K) is then largest."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "r = 0,2; N = 100; K = 500. Колкав е моменталниот прираст?",
+    "answer": "16",
+    "wrong": [
+      "20",
+      "100",
+      "4"
+    ],
+    "explanation": "0,2 · 100 · 0,8.",
+    "en": {
+      "question": "r = 0.2; N = 100; K = 500. What is the current growth?",
+      "answer": "16",
+      "wrong": [
+        "20",
+        "100",
+        "4"
+      ],
+      "explanation": "0.2 · 100 · 0.8."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Ако N е поголемо од K, популацијата:",
+    "answer": "се намалува",
+    "wrong": [
+      "расте побрзо",
+      "останува иста",
+      "се удвојува"
+    ],
+    "explanation": "Заградата станува негативна.",
+    "en": {
+      "question": "If N is greater than K, the population:",
+      "answer": "decreases",
+      "wrong": [
+        "grows faster",
+        "stays the same",
+        "doubles"
+      ],
+      "explanation": "The bracket becomes negative."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Популација со r = 0,07 годишно се удвојува за приближно:",
+    "answer": "10 години",
+    "wrong": [
+      "7 години",
+      "70 години",
+      "1 година"
+    ],
+    "explanation": "Правило на 70: 70 : 7.",
+    "en": {
+      "question": "A population with r = 0.07 a year doubles in about:",
+      "answer": "10 years",
+      "wrong": [
+        "7 years",
+        "70 years",
+        "1 year"
+      ],
+      "explanation": "Rule of 70: 70 ÷ 7."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Кривата на преживување од тип III (на пример, острига) значи:",
+    "answer": "голема смртност на младите",
+    "wrong": [
+      "повеќето живеат до старост",
+      "постојана смртност",
+      "нема смртност"
+    ],
+    "explanation": "Човекот има тип I.",
+    "en": {
+      "question": "A type III survivorship curve (such as oysters) means:",
+      "answer": "high mortality of the young",
+      "wrong": [
+        "most live to old age",
+        "constant mortality",
+        "no mortality"
+      ],
+      "explanation": "Humans have type I."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "За максимален одржлив риболов популацијата треба да се држи околу:",
+    "answer": "половина од K",
+    "wrong": [
+      "K",
+      "нула",
+      "двојно од K"
+    ],
+    "explanation": "Тогаш најбрзо се обновува.",
+    "en": {
+      "question": "For maximum sustainable yield fish stocks are kept near:",
+      "answer": "half of K",
+      "wrong": [
+        "K",
+        "zero",
+        "twice K"
+      ],
+      "explanation": "They recover fastest there."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Метапопулација е:",
+    "answer": "повеќе локални популации поврзани со миграција",
+    "wrong": [
+      "една многу голема единка",
+      "популација без размножување",
+      "популација во зоолошка"
+    ],
+    "explanation": "Локалните може да исчезнат и повторно да се населат.",
+    "en": {
+      "question": "A metapopulation is:",
+      "answer": "several local populations linked by migration",
+      "wrong": [
+        "one very large individual",
+        "a population without breeding",
+        "a zoo population"
+      ],
+      "explanation": "Local ones may vanish and be recolonised."
+    }
+  },
+  {
+    "category": "Екологија на заедници",
+    "question": "Според теоријата на островска биогеографија, најмногу видови има на:",
+    "answer": "голем остров близу до копно",
+    "wrong": [
+      "мал остров далеку",
+      "мал остров близу",
+      "голем остров далеку"
+    ],
+    "explanation": "Рамнотежа меѓу доселување и изумирање.",
+    "en": {
+      "question": "By island biogeography theory, most species live on:",
+      "answer": "a large island near the mainland",
+      "wrong": [
+        "a small far island",
+        "a small near island",
+        "a large far island"
+      ],
+      "explanation": "A balance of immigration and extinction."
+    }
+  },
+  {
+    "category": "Екологија на заедници",
+    "question": "Опитот на Пејн со отстранета морска ѕвезда покажал:",
+    "answer": "еден клучен вид одржува разновидност",
+    "wrong": [
+      "ѕвездите се штетни",
+      "сите видови се исти",
+      "без ѕвезда има повеќе видови"
+    ],
+    "explanation": "Без неа дагните потиснале други видови.",
+    "en": {
+      "question": "Paine's starfish-removal experiment showed that:",
+      "answer": "one keystone species maintains diversity",
+      "wrong": [
+        "starfish are harmful",
+        "all species are equal",
+        "there are more species without it"
+      ],
+      "explanation": "Mussels crowded out the others."
+    }
+  },
+  {
+    "category": "Екологија на заедници",
+    "question": "Враќањето на волците во Јелоустон влијаело и врз растенијата. Тоа е:",
+    "answer": "трофичка каскада",
+    "wrong": [
+      "сукцесија",
+      "симбиоза",
+      "дрифт"
+    ],
+    "explanation": "Помалку и повнимателни елени.",
+    "en": {
+      "question": "The return of wolves to Yellowstone also affected plants. This is:",
+      "answer": "a trophic cascade",
+      "wrong": [
+        "succession",
+        "symbiosis",
+        "drift"
+      ],
+      "explanation": "Fewer and warier elk."
+    }
+  },
+  {
+    "category": "Екологија на заедници",
+    "question": "Поместување на особини (character displacement) се јавува кога:",
+    "answer": "конкуренти на исто место се разликуваат повеќе",
+    "wrong": [
+      "видовите стануваат исти",
+      "еден вид спие",
+      "плен го јаде предаторот"
+    ],
+    "explanation": "Ја намалува конкуренцијата.",
+    "en": {
+      "question": "Character displacement occurs when:",
+      "answer": "competitors living together differ more",
+      "wrong": [
+        "species become identical",
+        "one species sleeps",
+        "prey eats the predator"
+      ],
+      "explanation": "It reduces competition."
+    }
+  },
+  {
+    "category": "Екологија на заедници",
+    "question": "Две еднакво обоени отровни пеперутки имаат корист една од друга. Тоа е:",
+    "answer": "Милерова мимикрија",
+    "wrong": [
+      "Бејтсова мимикрија",
+      "коменсализам",
+      "паразитизам"
+    ],
+    "explanation": "Кај Бејтсовата едната е безопасна.",
+    "en": {
+      "question": "Two similarly coloured poisonous butterflies benefit each other. This is:",
+      "answer": "Müllerian mimicry",
+      "wrong": [
+        "Batesian mimicry",
+        "commensalism",
+        "parasitism"
+      ],
+      "explanation": "In the Batesian type one is harmless."
+    }
+  },
+  {
+    "category": "Екологија на заедници",
+    "question": "Заедница А: 50 и 50 единки од два вида. Б: 95 и 5. Која е поразновидна?",
+    "answer": "А, поради рамномерноста",
+    "wrong": [
+      "Б",
+      "Исти се",
+      "Не може да се споредат"
+    ],
+    "explanation": "Шеноновиот индекс е поголем.",
+    "en": {
+      "question": "Community A has 50 and 50 of two species; B has 95 and 5. Which is more diverse?",
+      "answer": "A, due to evenness",
+      "wrong": [
+        "B",
+        "They are equal",
+        "They cannot be compared"
+      ],
+      "explanation": "Its Shannon index is higher."
+    }
+  },
+  {
+    "category": "Текови во екосистемот",
+    "question": "Бруто примарната продукција е 2 000, а дишењето 1 200 kJ. Колкава е нето?",
+    "answer": "800 kJ",
+    "wrong": [
+      "3 200 kJ",
+      "1 200 kJ",
+      "600 kJ"
+    ],
+    "explanation": "Бруто минус дишење.",
+    "en": {
+      "question": "Gross primary production is 2,000 and respiration 1,200 kJ. What is net production?",
+      "answer": "800 kJ",
+      "wrong": [
+        "3,200 kJ",
+        "1,200 kJ",
+        "600 kJ"
+      ],
+      "explanation": "Gross minus respiration."
+    }
+  },
+  {
+    "category": "Текови во екосистемот",
+    "question": "Зошто пирамидата на биомаса во море може да биде превртена?",
+    "answer": "Фитопланктонот многу брзо се обновува",
+    "wrong": [
+      "Рибите не јадат",
+      "Нема светлина",
+      "Водата ја намалува масата"
+    ],
+    "explanation": "Мала маса, но голема продукција.",
+    "en": {
+      "question": "Why can the biomass pyramid at sea be inverted?",
+      "answer": "Phytoplankton turns over very fast",
+      "wrong": [
+        "Fish do not eat",
+        "There is no light",
+        "Water reduces mass"
+      ],
+      "explanation": "Little mass, yet high production."
+    }
+  },
+  {
+    "category": "Текови во екосистемот",
+    "question": "DDT во вода е 0,003 ppb, а во орел 25 ppm. Појавата се вика:",
+    "answer": "биомагнификација",
+    "wrong": [
+      "еутрофикација",
+      "сукцесија",
+      "денитрификација"
+    ],
+    "explanation": "Се натрупува во мастите низ синџирот.",
+    "en": {
+      "question": "DDT is 0.003 ppb in water but 25 ppm in an osprey. This is:",
+      "answer": "biomagnification",
+      "wrong": [
+        "eutrophication",
+        "succession",
+        "denitrification"
+      ],
+      "explanation": "It builds up in fat along the chain."
+    }
+  },
+  {
+    "category": "Текови во екосистемот",
+    "question": "Кој хранлив елемент најчесто го ограничува растот на алги во слатка вода?",
+    "answer": "Фосфор",
+    "wrong": [
+      "Јаглерод",
+      "Водород",
+      "Железо"
+    ],
+    "explanation": "Затоа фосфатите во детергенти се ограничени.",
+    "en": {
+      "question": "Which nutrient most often limits algae in fresh water?",
+      "answer": "Phosphorus",
+      "wrong": [
+        "Carbon",
+        "Hydrogen",
+        "Iron"
+      ],
+      "explanation": "So detergent phosphates are restricted."
+    }
+  },
+  {
+    "category": "Текови во екосистемот",
+    "question": "Заедниците околу хидротермални извори во длабокото море се потпираат на:",
+    "answer": "хемосинтеза",
+    "wrong": [
+      "фотосинтеза",
+      "дождови",
+      "копнени растенија"
+    ],
+    "explanation": "Бактерии што оксидираат водород сулфид.",
+    "en": {
+      "question": "Communities at deep-sea hydrothermal vents rely on:",
+      "answer": "chemosynthesis",
+      "wrong": [
+        "photosynthesis",
+        "rainfall",
+        "land plants"
+      ],
+      "explanation": "Bacteria oxidise hydrogen sulfide."
+    }
+  },
+  {
+    "category": "Текови во екосистемот",
+    "question": "Кој елемент најчесто го ограничува фитопланктонот во Јужниот Океан?",
+    "answer": "Железо",
+    "wrong": [
+      "Азот",
+      "Калциум",
+      "Хлор"
+    ],
+    "explanation": "Покажано со опити со додавање железо.",
+    "en": {
+      "question": "Which element most often limits phytoplankton in the Southern Ocean?",
+      "answer": "Iron",
+      "wrong": [
+        "Nitrogen",
+        "Calcium",
+        "Chlorine"
+      ],
+      "explanation": "Shown by iron-addition experiments."
+    }
+  },
+  {
+    "category": "Опити и докази",
+    "question": "Ричард Ленски од 1988 година ја следи еволуцијата на:",
+    "answer": "E. coli во 12 линии",
+    "wrong": [
+      "глувци во кафез",
+      "винска мушичка на Хаваи",
+      "квасец во пиво"
+    ],
+    "explanation": "Една линија почнала да користи цитрат.",
+    "en": {
+      "question": "Since 1988 Richard Lenski has followed the evolution of:",
+      "answer": "E. coli in 12 lines",
+      "wrong": [
+        "caged mice",
+        "fruit flies in Hawaii",
+        "yeast in beer"
+      ],
+      "explanation": "One line began to use citrate."
+    }
+  },
+  {
+    "category": "Опити и докази",
+    "question": "Питер и Розмари Грант мереле промени во клуновите кај:",
+    "answer": "зебите на Галапагос",
+    "wrong": [
+      "гулабите во Лондон",
+      "пингвините",
+      "папагалите"
+    ],
+    "explanation": "По сушата во 1977 преживеале поголемите клунови.",
+    "en": {
+      "question": "Peter and Rosemary Grant measured beak changes in:",
+      "answer": "Galápagos finches",
+      "wrong": [
+        "London pigeons",
+        "penguins",
+        "parrots"
+      ],
+      "explanation": "After the 1977 drought larger beaks survived."
+    }
+  },
+  {
+    "category": "Опити и докази",
+    "question": "Рибите гупи без предатори стануваат пошарени. Што покажал опитот на Ендлер?",
+    "answer": "Рамнотежа меѓу половата и природната селекција",
+    "wrong": [
+      "Дека бојата не се наследува",
+      "Дека предаторите ги бојат рибите",
+      "Дека водата ја менува ДНК"
+    ],
+    "explanation": "Со предатори преживеале помалку видливите.",
+    "en": {
+      "question": "Guppies without predators become more colourful. What did Endler's experiment show?",
+      "answer": "A balance of sexual and natural selection",
+      "wrong": [
+        "That colour is not inherited",
+        "That predators paint the fish",
+        "That water changes DNA"
+      ],
+      "explanation": "With predators the duller fish survived."
+    }
+  },
+  {
+    "category": "Опити и докази",
+    "question": "Човечкиот ген за лактаза останал активен кај возрасни таму каде што:",
+    "answer": "луѓето долго одгледувале молзен добиток",
+    "wrong": [
+      "немало сонце",
+      "се јадела риба",
+      "имало маларија"
+    ],
+    "explanation": "Пример за заедничка еволуција на гени и култура.",
+    "en": {
+      "question": "The human lactase gene stayed active in adults where:",
+      "answer": "people long kept dairy animals",
+      "wrong": [
+        "there was no sun",
+        "fish was eaten",
+        "malaria was common"
+      ],
+      "explanation": "An example of gene–culture coevolution."
+    }
+  },
+  {
+    "category": "Опити и докази",
+    "question": "Тибетанците подобро поднесуваат височина благодарение на варијанта на генот:",
+    "answer": "EPAS1",
+    "wrong": [
+      "BRCA1",
+      "CFTR",
+      "FOXP2"
+    ],
+    "explanation": "Веројатно наследена од денисовците.",
+    "en": {
+      "question": "Tibetans cope better with altitude thanks to a variant of:",
+      "answer": "EPAS1",
+      "wrong": [
+        "BRCA1",
+        "CFTR",
+        "FOXP2"
+      ],
+      "explanation": "Probably inherited from Denisovans."
+    }
+  },
+  {
+    "category": "Опити и докази",
+    "question": "Hox-гените одредуваат:",
+    "answer": "распоред на делови на телото долж оската",
+    "wrong": [
+      "боја на очи",
+      "крвна група",
+      "брзина на варење"
+    ],
+    "explanation": "Слични се кај мушички и кај луѓе.",
+    "en": {
+      "question": "Hox genes determine:",
+      "answer": "the layout of body parts along the axis",
+      "wrong": [
+        "eye colour",
+        "blood group",
+        "digestion speed"
+      ],
+      "explanation": "They are similar in flies and humans."
+    }
+  }
+]

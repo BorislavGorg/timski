@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Анализа на сложеност",
+    "question": "Решението на T(n) = 2T(n/2) + n е:",
+    "answer": "O(n log n)",
+    "wrong": [
+      "O(n)",
+      "O(n²)",
+      "O(log n)"
+    ],
+    "explanation": "Има log n нивоа, а на секое се врши работа n. Така е кај сортирањето со спојување.",
+    "en": {
+      "question": "The solution of T(n) = 2T(n/2) + n is:",
+      "answer": "O(n log n)",
+      "wrong": [
+        "O(n)",
+        "O(n²)",
+        "O(log n)"
+      ],
+      "explanation": "There are log n levels with n work each. This is the case for merge sort."
+    }
+  },
+  {
+    "category": "Анализа на сложеност",
+    "question": "Решението на T(n) = T(n/2) + 1 е:",
+    "answer": "O(log n)",
+    "wrong": [
+      "O(n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "explanation": "Проблемот се преполовува со константна работа, како кај бинарното пребарување.",
+    "en": {
+      "question": "The solution of T(n) = T(n/2) + 1 is:",
+      "answer": "O(log n)",
+      "wrong": [
+        "O(n)",
+        "O(1)",
+        "O(n log n)"
+      ],
+      "explanation": "The problem halves with constant work, as in binary search."
+    }
+  },
+  {
+    "category": "Анализа на сложеност",
+    "question": "Решението на T(n) = 2T(n/2) + 1 е:",
+    "answer": "O(n)",
+    "wrong": [
+      "O(n log n)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "explanation": "Вкупниот број на јазли во дрвото на повици е околу 2n.",
+    "en": {
+      "question": "The solution of T(n) = 2T(n/2) + 1 is:",
+      "answer": "O(n)",
+      "wrong": [
+        "O(n log n)",
+        "O(log n)",
+        "O(n²)"
+      ],
+      "explanation": "The total number of nodes in the call tree is about 2n."
+    }
+  },
+  {
+    "category": "Анализа на сложеност",
+    "question": "Караџубиниот алгоритам важи T(n) = 3T(n/2) + O(n). Кој степен го има сложеноста?",
+    "answer": "log₂ 3, околу 1,585",
+    "wrong": [
+      "2",
+      "1,5",
+      "log₃ 2, околу 0,63"
+    ],
+    "explanation": "Затоа множи големи броеви побрзо од школскиот начин O(n²).",
+    "en": {
+      "question": "Karatsuba's algorithm satisfies T(n) = 3T(n/2) + O(n). What is the exponent of its complexity?",
+      "answer": "log₂ 3, about 1.585",
+      "wrong": [
+        "2",
+        "1.5",
+        "log₃ 2, about 0.63"
+      ],
+      "explanation": "It therefore multiplies large numbers faster than the O(n²) school method."
+    }
+  },
+  {
+    "category": "Анализа на сложеност",
+    "question": "Која е најдобрата можна сложеност за сортирање само со споредби во најлош случај?",
+    "answer": "O(n log n)",
+    "wrong": [
+      "O(n)",
+      "O(n²)",
+      "O(log n)"
+    ],
+    "explanation": "Дрвото на одлуки мора да има најмалку n! листови, а неговата висина е околу n log n.",
+    "en": {
+      "question": "What is the best possible worst-case complexity for sorting by comparisons only?",
+      "answer": "O(n log n)",
+      "wrong": [
+        "O(n)",
+        "O(n²)",
+        "O(log n)"
+      ],
+      "explanation": "The decision tree needs at least n! leaves, so its height is about n log n."
+    }
+  },
+  {
+    "category": "Анализа на сложеност",
+    "question": "Наивната рекурзија за Фибоначи е експоненцијална. Колкава станува сложеноста со паметење на резултатите?",
+    "answer": "O(n)",
+    "wrong": [
+      "O(n²)",
+      "O(log n)",
+      "O(2ⁿ)"
+    ],
+    "explanation": "Секоја вредност од 1 до n се пресметува само еднаш.",
+    "en": {
+      "question": "Naive recursion for Fibonacci is exponential. What does the complexity become with memoisation?",
+      "answer": "O(n)",
+      "wrong": [
+        "O(n²)",
+        "O(log n)",
+        "O(2ⁿ)"
+      ],
+      "explanation": "Each value from 1 to n is computed only once."
+    }
+  },
+  {
+    "category": "Анализа на сложеност",
+    "question": "Колкава е сложеноста?\n```\nfor (int i = 1; i <= n; i++)\n  for (int j = i; j <= n; j += i)\n    x++;\n```",
+    "answer": "O(n log n)",
+    "wrong": [
+      "O(n²)",
+      "O(n√n)",
+      "O(n)"
+    ],
+    "explanation": "Збирот n/1 + n/2 + ... + n/n е околу n ln n (хармониски ред).",
+    "en": {
+      "question": "What is the complexity?\n```\nfor (int i = 1; i <= n; i++)\n  for (int j = i; j <= n; j += i)\n    x++;\n```",
+      "answer": "O(n log n)",
+      "wrong": [
+        "O(n²)",
+        "O(n√n)",
+        "O(n)"
+      ],
+      "explanation": "The sum n/1 + n/2 + ... + n/n is about n ln n (harmonic series)."
+    }
+  },
+  {
+    "category": "Анализа на сложеност",
+    "question": "За кој пристап важи најлош случај O(n) при барање на k-тиот најмал елемент?",
+    "answer": "Медијана од медијани",
+    "wrong": [
+      "Quickselect со случаен пивот",
+      "Целосно сортирање",
+      "Куп со n вметнувања"
+    ],
+    "explanation": "Quickselect е просечно O(n), но во најлош случај O(n²).",
+    "en": {
+      "question": "Which approach finds the k-th smallest element in O(n) worst case?",
+      "answer": "Median of medians",
+      "wrong": [
+        "Quickselect with a random pivot",
+        "Full sorting",
+        "A heap with n insertions"
+      ],
+      "explanation": "Quickselect averages O(n) but its worst case is O(n²)."
+    }
+  },
+  {
+    "category": "Анализа на сложеност",
+    "question": "Алгоритам со сложеност n² трае 2 секунди за n = 10 000. Колку приближно трае за n = 50 000?",
+    "answer": "50 секунди",
+    "wrong": [
+      "10 секунди",
+      "20 секунди",
+      "250 секунди"
+    ],
+    "explanation": "Влезот е 5 пати поголем, па времето расте 25 пати.",
+    "en": {
+      "question": "An n² algorithm takes 2 seconds for n = 10,000. About how long does it take for n = 50,000?",
+      "answer": "50 seconds",
+      "wrong": [
+        "10 seconds",
+        "20 seconds",
+        "250 seconds"
+      ],
+      "explanation": "The input is 5 times larger, so the time grows 25 times."
+    }
+  },
+  {
+    "category": "Напредни дрва",
+    "question": "За колку најмногу може да се разликуваат висините на двете поддрва во AVL дрво?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "2",
+      "log n"
+    ],
+    "explanation": "Ако разликата стане 2, дрвото се поправа со ротација.",
+    "en": {
+      "question": "By how much may the heights of two subtrees differ in an AVL tree?",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "2",
+        "log n"
+      ],
+      "explanation": "If the difference becomes 2, the tree is fixed by a rotation."
+    }
+  },
+  {
+    "category": "Напредни дрва",
+    "question": "Во AVL дрво се внесуваат 10, 20, 30. Кој е коренот на крајот?",
+    "answer": "20",
+    "wrong": [
+      "10",
+      "30",
+      "15"
+    ],
+    "explanation": "По внесувањето на 30 следува лева ротација околу 10.",
+    "en": {
+      "question": "10, 20 and 30 are inserted into an AVL tree. What is the root at the end?",
+      "answer": "20",
+      "wrong": [
+        "10",
+        "30",
+        "15"
+      ],
+      "explanation": "Inserting 30 triggers a left rotation around 10."
+    }
+  },
+  {
+    "category": "Напредни дрва",
+    "question": "Зошто црвено-црните дрва често се избираат наместо AVL за карти во библиотеките?",
+    "answer": "Имаат помалку ротации при менување",
+    "wrong": [
+      "Секогаш се пониски",
+      "Не бараат споредба на клучеви",
+      "Користат хеширање"
+    ],
+    "explanation": "AVL е построго избалансирано и малку побрзо за читање, но почесто се ротира.",
+    "en": {
+      "question": "Why are red-black trees often chosen over AVL for library maps?",
+      "answer": "They need fewer rotations on updates",
+      "wrong": [
+        "They are always shorter",
+        "They need no key comparison",
+        "They use hashing"
+      ],
+      "explanation": "AVL is more strictly balanced and slightly faster to read, but rotates more often."
+    }
+  },
+  {
+    "category": "Напредни дрва",
+    "question": "За што служи сегментно дрво?",
+    "answer": "За брзи барања на опсег со промени на елементите",
+    "wrong": [
+      "За поделба на текст на зборови",
+      "За компресија на слики",
+      "За чување на графови"
+    ],
+    "explanation": "И збирот на опсег и промената на елемент се O(log n).",
+    "en": {
+      "question": "What is a segment tree for?",
+      "answer": "Fast range queries while elements change",
+      "wrong": [
+        "Splitting text into words",
+        "Compressing images",
+        "Storing graphs"
+      ],
+      "explanation": "Both a range sum and an element update take O(log n)."
+    }
+  },
+  {
+    "category": "Напредни дрва",
+    "question": "Треба многупати збир на подниза, а низата не се менува. Што е најдобро?",
+    "answer": "Префиксни суми",
+    "wrong": [
+      "Сегментно дрво",
+      "Сортирање",
+      "Куп"
+    ],
+    "explanation": "Збирот од l до r е P[r] − P[l − 1], па секое барање е O(1).",
+    "en": {
+      "question": "Subarray sums are needed many times and the array never changes. What is best?",
+      "answer": "Prefix sums",
+      "wrong": [
+        "A segment tree",
+        "Sorting",
+        "A heap"
+      ],
+      "explanation": "The sum from l to r is P[r] − P[l − 1], so each query is O(1)."
+    }
+  },
+  {
+    "category": "Напредни дрва",
+    "question": "Preorder обиколката е A B D C, а inorder е D B A C. Која е postorder обиколката?",
+    "answer": "D B C A",
+    "wrong": [
+      "D B A C",
+      "B D C A",
+      "C D B A"
+    ],
+    "explanation": "Коренот е A, лево поддрво е {D, B} со корен B, а десно е C.",
+    "en": {
+      "question": "The preorder traversal is A B D C and the inorder is D B A C. What is the postorder?",
+      "answer": "D B C A",
+      "wrong": [
+        "D B A C",
+        "B D C A",
+        "C D B A"
+      ],
+      "explanation": "The root is A, the left subtree {D, B} has root B, and the right one is C."
+    }
+  },
+  {
+    "category": "Напредни дрва",
+    "question": "Колку различни бинарни дрва за пребарување има со клучеви 1, 2 и 3?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "3",
+      "8"
+    ],
+    "explanation": "Тоа е Каталановиот број C₃ = 5.",
+    "en": {
+      "question": "How many different binary search trees are there with keys 1, 2 and 3?",
+      "answer": "5",
+      "wrong": [
+        "6",
+        "3",
+        "8"
+      ],
+      "explanation": "It is the Catalan number C₃ = 5."
+    }
+  },
+  {
+    "category": "Напредни дрва",
+    "question": "Колкава е сложеноста на градење куп од неподредена низа „оддолу нагоре“?",
+    "answer": "O(n)",
+    "wrong": [
+      "O(n log n)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "explanation": "Повеќето јазли се близу до дното и се поместуваат само малку.",
+    "en": {
+      "question": "What is the complexity of building a heap \"bottom-up\" from an unsorted array?",
+      "answer": "O(n)",
+      "wrong": [
+        "O(n log n)",
+        "O(log n)",
+        "O(n²)"
+      ],
+      "explanation": "Most nodes are near the bottom and move only a little."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Кој алгоритам се користи за најкраток пат ако има негативни тежини?",
+    "answer": "Белман-Форд",
+    "wrong": [
+      "Дијкстра",
+      "Прим",
+      "BFS"
+    ],
+    "explanation": "Открива и негативен циклус, но е побавен: O(V · E).",
+    "en": {
+      "question": "Which algorithm is used for shortest paths with negative weights?",
+      "answer": "Bellman–Ford",
+      "wrong": [
+        "Dijkstra",
+        "Prim",
+        "BFS"
+      ],
+      "explanation": "It also detects a negative cycle but is slower: O(V · E)."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Зошто Дијкстра може да згреши со негативни тежини?",
+    "answer": "Еднаш обработен јазол повторно не се подобрува",
+    "wrong": [
+      "Не може да собира негативни броеви",
+      "Графот станува празен",
+      "Редот со приоритет не прима броеви"
+    ],
+    "explanation": "Подоцна може да се најде пократок пат преку негативна врска, но јазолот е веќе затворен.",
+    "en": {
+      "question": "Why can Dijkstra fail with negative weights?",
+      "answer": "A processed node is never improved again",
+      "wrong": [
+        "It cannot add negative numbers",
+        "The graph becomes empty",
+        "A priority queue does not accept numbers"
+      ],
+      "explanation": "A shorter path via a negative edge may appear later, but the node is already closed."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Што наоѓа алгоритмот на Флојд-Воршал?",
+    "answer": "Најкратки патишта меѓу сите парови јазли",
+    "wrong": [
+      "Најкраток пат само од еден јазол",
+      "Минимално распнувачко дрво",
+      "Најголем проток"
+    ],
+    "explanation": "Има три вгнездени циклуси, па сложеноста е O(V³).",
+    "en": {
+      "question": "What does the Floyd–Warshall algorithm find?",
+      "answer": "Shortest paths between all pairs of nodes",
+      "wrong": [
+        "The shortest path from one node only",
+        "A minimum spanning tree",
+        "Maximum flow"
+      ],
+      "explanation": "It has three nested loops, so its complexity is O(V³)."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Кој алгоритам ги подредува врските по тежина и ги додава ако не создаваат циклус?",
+    "answer": "Крускал",
+    "wrong": [
+      "Прим",
+      "Дијкстра",
+      "Флојд-Воршал"
+    ],
+    "explanation": "Циклусите се проверуваат со структурата „унија-најди“ (union-find).",
+    "en": {
+      "question": "Which algorithm sorts edges by weight and adds them if they create no cycle?",
+      "answer": "Kruskal",
+      "wrong": [
+        "Prim",
+        "Dijkstra",
+        "Floyd–Warshall"
+      ],
+      "explanation": "Cycles are checked with the union–find structure."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Врските се AB = 1, BC = 2, AC = 3, CD = 4. Колкава е тежината на минималното распнувачко дрво?",
+    "answer": "7",
+    "wrong": [
+      "10",
+      "6",
+      "8"
+    ],
+    "explanation": "Се земаат AB, BC и CD; AC би создало циклус.",
+    "en": {
+      "question": "The edges are AB = 1, BC = 2, AC = 3, CD = 4. What is the weight of the minimum spanning tree?",
+      "answer": "7",
+      "wrong": [
+        "10",
+        "6",
+        "8"
+      ],
+      "explanation": "AB, BC and CD are taken; AC would create a cycle."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Како DFS открива циклус во насочен граф?",
+    "answer": "Наидува на јазол што е сè уште на тековниот пат",
+    "wrong": [
+      "Наидува на јазол без излезни врски",
+      "Посетува повеќе од половина јазли",
+      "Стекот се испразнува"
+    ],
+    "explanation": "Јазол што е веќе завршен не значи циклус.",
+    "en": {
+      "question": "How does DFS detect a cycle in a directed graph?",
+      "answer": "It meets a node still on the current path",
+      "wrong": [
+        "It meets a node with no outgoing edges",
+        "It visits more than half of the nodes",
+        "The stack becomes empty"
+      ],
+      "explanation": "A node that is already finished does not mean a cycle."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Графот е бипартитен ако и само ако:",
+    "answer": "нема циклус со непарна должина",
+    "wrong": [
+      "има парен број јазли",
+      "нема никаков циклус",
+      "секој јазол има две врски"
+    ],
+    "explanation": "Може да се обои со две бои така што соседите се различни.",
+    "en": {
+      "question": "A graph is bipartite if and only if:",
+      "answer": "it has no odd-length cycle",
+      "wrong": [
+        "it has an even number of nodes",
+        "it has no cycle at all",
+        "every node has two edges"
+      ],
+      "explanation": "It can be coloured with two colours so that neighbours differ."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Кога поврзан граф има Ојлеров циклус (минува секоја врска точно еднаш)?",
+    "answer": "Кога секој јазол има парен степен",
+    "wrong": [
+      "Кога има точно два јазли со непарен степен",
+      "Кога има парен број јазли",
+      "Кога е дрво"
+    ],
+    "explanation": "Со точно два јазли со непарен степен има пат, но не и циклус.",
+    "en": {
+      "question": "When does a connected graph have an Eulerian cycle (using every edge exactly once)?",
+      "answer": "When every node has even degree",
+      "wrong": [
+        "When exactly two nodes have odd degree",
+        "When it has an even number of nodes",
+        "When it is a tree"
+      ],
+      "explanation": "With exactly two odd nodes there is a path but not a cycle."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Што додава A* на Дијкстра?",
+    "answer": "Проценка на растојанието до целта",
+    "wrong": [
+      "Негативни тежини",
+      "Случаен избор на јазол",
+      "Паралелно извршување"
+    ],
+    "explanation": "Ако проценката никогаш не го надминува вистинското растојание, патот е најкраток.",
+    "en": {
+      "question": "What does A* add to Dijkstra?",
+      "answer": "An estimate of the distance to the goal",
+      "wrong": [
+        "Negative weights",
+        "Random node selection",
+        "Parallel execution"
+      ],
+      "explanation": "If the estimate never exceeds the true distance, the path found is shortest."
+    }
+  },
+  {
+    "category": "Графовски алгоритми",
+    "question": "Што вели теоремата за најголем проток и најмал пресек?",
+    "answer": "Најголемиот проток е еднаков на капацитетот на најмалиот пресек",
+    "wrong": [
+      "Протокот е секогаш помал од бројот на јазли",
+      "Секој пресек има ист капацитет",
+      "Протокот е двојно поголем од пресекот"
+    ],
+    "explanation": "Тесното грло на мрежата го одредува целиот проток.",
+    "en": {
+      "question": "What does the max-flow min-cut theorem say?",
+      "answer": "The maximum flow equals the capacity of the minimum cut",
+      "wrong": [
+        "The flow is always less than the number of nodes",
+        "Every cut has the same capacity",
+        "The flow is twice the cut"
+      ],
+      "explanation": "The network's bottleneck determines the total flow."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Ранец со капацитет 5; предмети (тежина, вредност): (2, 3), (3, 4), (4, 5). Која е најголемата вредност, ако секој предмет се зема најмногу еднаш?",
+    "answer": "7",
+    "wrong": [
+      "5",
+      "8",
+      "12"
+    ],
+    "explanation": "Првите два тежат точно 5 и вредат 3 + 4 = 7.",
+    "en": {
+      "question": "A knapsack holds 5; items (weight, value): (2, 3), (3, 4), (4, 5). What is the best value if each item is taken at most once?",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "8",
+        "12"
+      ],
+      "explanation": "The first two weigh exactly 5 and are worth 3 + 4 = 7."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Која е должината на најдолгата заедничка подниза (не мора последователна) на ABCBD и BDCB?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "Тоа е BCB: во двата збора се јавува по истиот редослед.",
+    "en": {
+      "question": "What is the length of the longest common subsequence (not necessarily contiguous) of ABCBD and BDCB?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "It is BCB: it appears in the same order in both words."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Колкаво е растојанието на Левенштајн меѓу „куќа“ и „кука“?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "4"
+    ],
+    "explanation": "Доволна е една замена: ќ во к.",
+    "en": {
+      "question": "What is the Levenshtein distance between \"cat\" and \"cut\"?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "0",
+        "3"
+      ],
+      "explanation": "One substitution is enough: a to u."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Која е најголемата сума на последователна подниза во −2, 3, −1, 4, −5, 2?",
+    "answer": "6",
+    "wrong": [
+      "9",
+      "7",
+      "4"
+    ],
+    "explanation": "3 − 1 + 4 = 6. Кадановиот алгоритам ја наоѓа во O(n).",
+    "en": {
+      "question": "What is the maximum sum of a contiguous subarray in −2, 3, −1, 4, −5, 2?",
+      "answer": "6",
+      "wrong": [
+        "9",
+        "7",
+        "4"
+      ],
+      "explanation": "3 − 1 + 4 = 6. Kadane's algorithm finds it in O(n)."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Зошто ранецот со O(n · W) се нарекува псевдополиномен?",
+    "answer": "W е вредност, а не должина на записот на влезот",
+    "wrong": [
+      "Алгоритмот дава приближен резултат",
+      "Работи само за парни W",
+      "n е секогаш помало од W"
+    ],
+    "explanation": "Со секој дополнителен бит W може да се удвои, па времето е експоненцијално во бројот на битови.",
+    "en": {
+      "question": "Why is the O(n · W) knapsack called pseudo-polynomial?",
+      "answer": "W is a value, not the length of the input's encoding",
+      "wrong": [
+        "The algorithm gives an approximate result",
+        "It works only for even W",
+        "n is always less than W"
+      ],
+      "explanation": "Each extra bit can double W, so the time is exponential in the number of bits."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Која е должината на најдолгата растечка подниза (не мора последователна) во 3, 1, 4, 1, 5, 9, 2, 6?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ],
+    "explanation": "На пример 3, 4, 5, 9 или 1, 4, 5, 6.",
+    "en": {
+      "question": "What is the length of the longest increasing subsequence in 3, 1, 4, 1, 5, 9, 2, 6?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "explanation": "For example 3, 4, 5, 9 or 1, 4, 5, 6."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "По мрежа 3 × 3 полиња се оди од горниот лев до долниот десен агол, само десно или надолу. Колку патишта има?",
+    "answer": "6",
+    "wrong": [
+      "9",
+      "8",
+      "4"
+    ],
+    "explanation": "Потребни се 2 чекора десно и 2 надолу: 4! / (2! · 2!) = 6.",
+    "en": {
+      "question": "On a 3 × 3 grid of cells you go from top left to bottom right, only right or down. How many paths are there?",
+      "answer": "6",
+      "wrong": [
+        "9",
+        "8",
+        "4"
+      ],
+      "explanation": "You need 2 steps right and 2 down: 4! / (2! · 2!) = 6."
+    }
+  },
+  {
+    "category": "Алчни алгоритми и кодирање",
+    "question": "Состаноците се 9–11, 10–12, 11–13 и 12–14. Колку најмногу може во една сала без преклопување?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "На пример 9–11 и 11–13. Се избира оној што завршува најрано.",
+    "en": {
+      "question": "The meetings are 9–11, 10–12, 11–13 and 12–14. How many fit in one room without overlap?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "4"
+      ],
+      "explanation": "For example 9–11 and 11–13. You pick the one that ends earliest."
+    }
+  },
+  {
+    "category": "Алчни алгоритми и кодирање",
+    "question": "Знаците имаат зачестеност A: 5, B: 2, C: 1, D: 1. Колку битови има Хафмановиот код за A?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ],
+    "explanation": "Најчестиот знак добива најкраток код: A 1, B 2, а C и D по 3 бита.",
+    "en": {
+      "question": "Symbols have frequencies A: 5, B: 2, C: 1, D: 1. How many bits does the Huffman code for A have?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "3",
+        "5"
+      ],
+      "explanation": "The most frequent symbol gets the shortest code: A 1, B 2, and C and D 3 bits."
+    }
+  },
+  {
+    "category": "Алчни алгоритми и кодирање",
+    "question": "Зошто Хафмановиот код може да се дешифрира без разделници?",
+    "answer": "Ниеден код не е почеток на друг",
+    "wrong": [
+      "Сите кодови се еднакво долги",
+      "Секој код завршува со 0",
+      "Кодовите се подредени по азбука"
+    ],
+    "explanation": "Ова се вика префиксен код.",
+    "en": {
+      "question": "Why can a Huffman code be decoded without separators?",
+      "answer": "No code is the beginning of another",
+      "wrong": [
+        "All codes have equal length",
+        "Every code ends in 0",
+        "The codes are in alphabetical order"
+      ],
+      "explanation": "This is called a prefix code."
+    }
+  },
+  {
+    "category": "Пребарување во текст и хеширање",
+    "question": "Што користи алгоритмот KMP за да не се враќа назад во текстот?",
+    "answer": "Табела со најдолги почетоци што се и завршетоци на шаблонот",
+    "wrong": [
+      "Случајни броеви",
+      "Бинарно дрво на зборови",
+      "Подредена копија на текстот"
+    ],
+    "explanation": "Сложеноста е O(n + m) наместо O(n · m).",
+    "en": {
+      "question": "What does the KMP algorithm use to avoid moving back in the text?",
+      "answer": "A table of the longest prefixes that are also suffixes of the pattern",
+      "wrong": [
+        "Random numbers",
+        "A binary tree of words",
+        "A sorted copy of the text"
+      ],
+      "explanation": "The complexity is O(n + m) instead of O(n · m)."
+    }
+  },
+  {
+    "category": "Пребарување во текст и хеширање",
+    "question": "Блумов филтер вели дека зборот „не постои“ во множеството. Колку е тоа сигурно?",
+    "answer": "Сосема сигурно",
+    "wrong": [
+      "Околу 50%",
+      "Точно само за кратки зборови",
+      "Никогаш не е сигурно"
+    ],
+    "explanation": "Грешка е можна само во обратна насока: може да каже „можеби постои“ за збор што го нема.",
+    "en": {
+      "question": "A Bloom filter says a word is \"not in the set\". How certain is that?",
+      "answer": "Completely certain",
+      "wrong": [
+        "About 50%",
+        "True only for short words",
+        "Never certain"
+      ],
+      "explanation": "Errors occur only the other way: it may say \"possibly present\" for a word that is absent."
+    }
+  },
+  {
+    "category": "Пребарување во текст и хеширање",
+    "question": "Хеш-табела со отворено адресирање и линеарно барање има 7 места, h(k) = k mod 7. По 3, 10 и 17, каде е 17?",
+    "answer": "На место 5",
+    "wrong": [
+      "На место 3",
+      "На место 4",
+      "На место 0"
+    ],
+    "explanation": "Сите три имаат хеш 3: 3 оди на 3, 10 на 4, а 17 на 5.",
+    "en": {
+      "question": "A hash table with open addressing and linear probing has 7 slots, h(k) = k mod 7. After 3, 10 and 17, where is 17?",
+      "answer": "In slot 5",
+      "wrong": [
+        "In slot 3",
+        "In slot 4",
+        "In slot 0"
+      ],
+      "explanation": "All three hash to 3: 3 goes to 3, 10 to 4 and 17 to 5."
+    }
+  },
+  {
+    "category": "Теорија на пресметливост",
+    "question": "Што значи дека проблем е во класата NP?",
+    "answer": "Понудено решение може да се провери во полиномно време",
+    "wrong": [
+      "Не може да се реши со компјутер",
+      "Решението секогаш е број",
+      "Секогаш е потежок од сортирање"
+    ],
+    "explanation": "Секој проблем од P е и во NP; дали P = NP сè уште не се знае.",
+    "en": {
+      "question": "What does it mean that a problem is in the class NP?",
+      "answer": "A proposed solution can be checked in polynomial time",
+      "wrong": [
+        "It cannot be solved by a computer",
+        "The solution is always a number",
+        "It is always harder than sorting"
+      ],
+      "explanation": "Every problem in P is also in NP; whether P = NP is still unknown."
+    }
+  },
+  {
+    "category": "Теорија на пресметливост",
+    "question": "Кој од овие проблеми е NP-комплетен?",
+    "answer": "Задоволливост на логички формули (SAT)",
+    "wrong": [
+      "Најкраток пат во граф",
+      "Сортирање на низа",
+      "Проверка дали бројот е прост"
+    ],
+    "explanation": "SAT е првиот докажан таков проблем (Кук, 1971).",
+    "en": {
+      "question": "Which of these problems is NP-complete?",
+      "answer": "Boolean satisfiability (SAT)",
+      "wrong": [
+        "Shortest path in a graph",
+        "Sorting an array",
+        "Checking whether a number is prime"
+      ],
+      "explanation": "SAT was the first proven one (Cook, 1971)."
+    }
+  },
+  {
+    "category": "Теорија на пресметливост",
+    "question": "Што докажал Тјуринг за проблемот на застанување?",
+    "answer": "Нема алгоритам што секогаш одлучува дали програма ќе заврши",
+    "wrong": [
+      "Секоја програма еднаш ќе заврши",
+      "Решлив е само на побрз компјутер",
+      "Решлив е за O(n²)"
+    ],
+    "explanation": "Доказот е со контрадикција: програма што го прави спротивното од предвиденото.",
+    "en": {
+      "question": "What did Turing prove about the halting problem?",
+      "answer": "No algorithm can always decide whether a program finishes",
+      "wrong": [
+        "Every program finishes eventually",
+        "It is solvable only on a faster computer",
+        "It is solvable in O(n²)"
+      ],
+      "explanation": "The proof is by contradiction: a program that does the opposite of the prediction."
+    }
+  },
+  {
+    "category": "Теорија на пресметливост",
+    "question": "За проблем е докажано дека е NP-тежок, а има 10 000 градови. Што е разумно да се направи?",
+    "answer": "Да се користи приближен или хеуристички алгоритам",
+    "wrong": [
+      "Да се испробаат сите редоследи",
+      "Да се чека побрз процесор",
+      "Да се избрише половина од податоците"
+    ],
+    "explanation": "За патувачкиот трговец хеуристиките често даваат решение на неколку проценти од најдоброто.",
+    "en": {
+      "question": "A problem is proven NP-hard and has 10,000 cities. What is reasonable to do?",
+      "answer": "Use an approximate or heuristic algorithm",
+      "wrong": [
+        "Try all orders",
+        "Wait for a faster processor",
+        "Delete half of the data"
+      ],
+      "explanation": "For the travelling salesman, heuristics are often within a few percent of optimal."
+    }
+  },
+  {
+    "category": "Дизајн на решенија",
+    "question": "Треба кеш што го исфрла најодамна користениот елемент, со O(1) операции. Кои структури се комбинираат?",
+    "answer": "Хеш-мапа и двојно поврзана листа",
+    "wrong": [
+      "Стек и куп",
+      "Подредена низа и бинарно пребарување",
+      "Граф и ред"
+    ],
+    "explanation": "Мапата го наоѓа јазолот, а листата го чува редоследот на користење (LRU).",
+    "en": {
+      "question": "You need a cache that evicts the least recently used item with O(1) operations. Which structures are combined?",
+      "answer": "A hash map and a doubly linked list",
+      "wrong": [
+        "A stack and a heap",
+        "A sorted array and binary search",
+        "A graph and a queue"
+      ],
+      "explanation": "The map finds the node and the list keeps the order of use (LRU)."
+    }
+  },
+  {
+    "category": "Дизајн на решенија",
+    "question": "Од поток на милијарда броеви треба да се најдат 100-те најголеми. Што е најдобро?",
+    "answer": "Минимален куп со големина 100",
+    "wrong": [
+      "Подредување на сите броеви",
+      "Споредба на секој пар",
+      "Максимален куп со сите броеви"
+    ],
+    "explanation": "Нов број влегува само ако е поголем од најмалиот во купот; меморијата е константна.",
+    "en": {
+      "question": "From a stream of a billion numbers you need the 100 largest. What is best?",
+      "answer": "A min-heap of size 100",
+      "wrong": [
+        "Sorting all the numbers",
+        "Comparing every pair",
+        "A max-heap of all the numbers"
+      ],
+      "explanation": "A new number enters only if it beats the smallest in the heap; memory stays constant."
+    }
+  },
+  {
+    "category": "Дизајн на решенија",
+    "question": "Низата е 1, 2, 4, 5, 6 и недостига еден број од 1 до 6. Како се наоѓа без подредување?",
+    "answer": "Од збирот 21 се одзема збирот на низата",
+    "wrong": [
+      "Се дели збирот со 6",
+      "Се множат сите броеви",
+      "Се зема средниот елемент"
+    ],
+    "explanation": "21 − 18 = 3. Збирот од 1 до n е n(n + 1)/2.",
+    "en": {
+      "question": "The array is 1, 2, 4, 5, 6 and one number from 1 to 6 is missing. How do you find it without sorting?",
+      "answer": "Subtract the array's sum from 21",
+      "wrong": [
+        "Divide the sum by 6",
+        "Multiply all the numbers",
+        "Take the middle element"
+      ],
+      "explanation": "21 − 18 = 3. The sum from 1 to n is n(n + 1)/2."
+    }
+  },
+  {
+    "category": "Дизајн на решенија",
+    "question": "Во подредена низа се бара пар со даден збир со O(1) меморија. Кој пристап е O(n)?",
+    "answer": "Два покажувачи од двата краја",
+    "wrong": [
+      "Бинарно пребарување за секој елемент",
+      "Споредба на секој пар",
+      "Хеш-мапа со сите елементи"
+    ],
+    "explanation": "Ако збирот е премал, левиот се поместува надесно; ако е преголем, десниот налево.",
+    "en": {
+      "question": "In a sorted array you look for a pair with a given sum using O(1) memory. Which approach is O(n)?",
+      "answer": "Two pointers from both ends",
+      "wrong": [
+        "Binary search for each element",
+        "Comparing every pair",
+        "A hash map of all elements"
+      ],
+      "explanation": "If the sum is too small the left pointer moves right; if too large, the right one moves left."
+    }
+  },
+  {
+    "category": "Дизајн на решенија",
+    "question": "Датотека од 100 GB треба да се подреди на компјутер со 8 GB меморија. Како?",
+    "answer": "Надворешно сортирање: се подредуваат делови, па се спојуваат",
+    "wrong": [
+      "Брзо сортирање директно во меморијата",
+      "Сортирање со меурчиња на дискот",
+      "Не е можно без повеќе меморија"
+    ],
+    "explanation": "Спојувањето чита само по мал дел од секоја подредена датотека.",
+    "en": {
+      "question": "A 100 GB file must be sorted on a computer with 8 GB of memory. How?",
+      "answer": "External sorting: sort chunks, then merge them",
+      "wrong": [
+        "Quicksort directly in memory",
+        "Bubble sort on the disk",
+        "It is impossible without more memory"
+      ],
+      "explanation": "Merging reads only a small part of each sorted file at a time."
+    }
+  },
+  {
+    "category": "Дизајн на решенија",
+    "question": "За што служи структурата „унија-најди“ (union-find)?",
+    "answer": "Брза проверка дали два елемента се во иста група",
+    "wrong": [
+      "Подредување на елементите",
+      "Наоѓање на најголемиот елемент",
+      "Компресија на текст"
+    ],
+    "explanation": "Со скратување на патеките операциите се практично константни.",
+    "en": {
+      "question": "What is the union–find structure for?",
+      "answer": "Quickly checking whether two elements are in the same group",
+      "wrong": [
+        "Sorting elements",
+        "Finding the largest element",
+        "Compressing text"
+      ],
+      "explanation": "With path compression, operations are practically constant."
+    }
+  }
+]

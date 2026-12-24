@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Продуктивност",
+    "question": "Нето-примарна продукција е:",
+    "answer": "бруто-продукција минус дишење на растенијата",
+    "wrong": [
+      "бруто плус дишење",
+      "маса на животни",
+      "количество дожд"
+    ],
+    "explanation": "NPP = GPP − R.",
+    "en": {
+      "question": "Net primary production is:",
+      "answer": "gross production minus plant respiration",
+      "wrong": [
+        "gross plus respiration",
+        "animal mass",
+        "the amount of rain"
+      ],
+      "explanation": "NPP = GPP − R."
+    }
+  },
+  {
+    "category": "Продуктивност",
+    "question": "Ливада има GPP 20 000 kJ/m² годишно, а растенијата дишат 12 000. Колку е NPP?",
+    "answer": "8 000 kJ/m²",
+    "wrong": [
+      "32 000 kJ/m²",
+      "12 000 kJ/m²",
+      "1,67 kJ/m²"
+    ],
+    "explanation": "20 000 − 12 000.",
+    "en": {
+      "question": "A meadow has GPP of 20,000 kJ/m² a year and plants respire 12,000. What is NPP?",
+      "answer": "8,000 kJ/m²",
+      "wrong": [
+        "32,000 kJ/m²",
+        "12,000 kJ/m²",
+        "1.67 kJ/m²"
+      ],
+      "explanation": "20,000 − 12,000."
+    }
+  },
+  {
+    "category": "Продуктивност",
+    "question": "Кој екосистем има најголема NPP по m²?",
+    "answer": "Тропска дождовна шума",
+    "wrong": [
+      "Отворен океан",
+      "Пустина",
+      "Тундра"
+    ],
+    "explanation": "Слично и мочуриштата.",
+    "en": {
+      "question": "Which ecosystem has the highest NPP per m²?",
+      "answer": "Tropical rainforest",
+      "wrong": [
+        "Open ocean",
+        "Desert",
+        "Tundra"
+      ],
+      "explanation": "Swamps are similar."
+    }
+  },
+  {
+    "category": "Продуктивност",
+    "question": "Отворениот океан придонесува многу во вкупната продукција затоа што:",
+    "answer": "зафаќа огромна површина",
+    "wrong": [
+      "има најплодна вода по секој m²",
+      "добива повеќе светлина од копното",
+      "има густи шуми од алги насекаде"
+    ],
+    "explanation": "Мала продукција по m², но голема вкупно.",
+    "en": {
+      "question": "The open ocean contributes much to total production because it:",
+      "answer": "covers a huge area",
+      "wrong": [
+        "has the most fertile water per m²",
+        "gets more light than land",
+        "has dense kelp forests everywhere"
+      ],
+      "explanation": "Low per m², but large in total."
+    }
+  },
+  {
+    "category": "Продуктивност",
+    "question": "Пирамидата на биомаса може да биде превртена во море бидејќи:",
+    "answer": "фитопланктонот брзо се обновува",
+    "wrong": [
+      "китовите не јадат",
+      "водата е солена",
+      "рибите се лесни"
+    ],
+    "explanation": "Мала маса, а голема продукција.",
+    "en": {
+      "question": "A marine biomass pyramid can be inverted because:",
+      "answer": "phytoplankton turn over quickly",
+      "wrong": [
+        "whales do not eat",
+        "water is salty",
+        "fish are light"
+      ],
+      "explanation": "Small mass but high production."
+    }
+  },
+  {
+    "category": "Продуктивност",
+    "question": "Која пирамида никогаш не може да биде превртена?",
+    "answer": "Пирамидата на енергија",
+    "wrong": [
+      "Пирамидата на броеви",
+      "Пирамидата на биомаса",
+      "Ниедна не постои"
+    ],
+    "explanation": "Втор закон на термодинамиката.",
+    "en": {
+      "question": "Which pyramid can never be inverted?",
+      "answer": "The pyramid of energy",
+      "wrong": [
+        "The pyramid of numbers",
+        "The pyramid of biomass",
+        "All can be"
+      ],
+      "explanation": "The second law of thermodynamics."
+    }
+  },
+  {
+    "category": "Продуктивност",
+    "question": "Грабливец јаде 500 kJ: 100 kJ исфрла, 340 kJ троши на дишење. Колку оди во раст?",
+    "answer": "60 kJ",
+    "wrong": [
+      "160 kJ",
+      "400 kJ",
+      "440 kJ"
+    ],
+    "explanation": "500 − 100 − 340.",
+    "en": {
+      "question": "A predator eats 500 kJ: 100 kJ is egested and 340 kJ respired. How much goes to growth?",
+      "answer": "60 kJ",
+      "wrong": [
+        "160 kJ",
+        "400 kJ",
+        "440 kJ"
+      ],
+      "explanation": "500 − 100 − 340."
+    }
+  },
+  {
+    "category": "Продуктивност",
+    "question": "Зошто ектотермите (на пример, риби) подобро ја претвораат храната во маса од цицачите?",
+    "answer": "Не трошат енергија за греење на телото",
+    "wrong": [
+      "Јадат неколку пати повеќе храна дневно",
+      "Имаат многу повеќе мускулно ткиво",
+      "Воопшто не трошат енергија за дишење"
+    ],
+    "explanation": "Затоа рибарниците се ефикасни.",
+    "en": {
+      "question": "Why do ectotherms such as fish turn food into body mass better than mammals?",
+      "answer": "They spend no energy heating the body",
+      "wrong": [
+        "They eat several times more food a day",
+        "They have far more muscle tissue",
+        "They use no energy at all to respire"
+      ],
+      "explanation": "So fish farms are efficient."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Логистичкиот раст е најбрз кога популацијата е:",
+    "answer": "половина од капацитетот K",
+    "wrong": [
+      "еднаква на K",
+      "речиси нула",
+      "двојно од K"
+    ],
+    "explanation": "dN/dt = rN(1 − N/K).",
+    "en": {
+      "question": "Logistic growth is fastest when the population is:",
+      "answer": "half of the carrying capacity K",
+      "wrong": [
+        "equal to K",
+        "almost zero",
+        "twice K"
+      ],
+      "explanation": "dN/dt = rN(1 − N/K)."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Популација со N = 200, K = 400, r = 0,1 расте за:",
+    "answer": "10 единки во единица време",
+    "wrong": [
+      "20",
+      "40",
+      "5"
+    ],
+    "explanation": "0,1 · 200 · 0,5.",
+    "en": {
+      "question": "A population with N = 200, K = 400 and r = 0.1 grows by:",
+      "answer": "10 per unit of time",
+      "wrong": [
+        "20",
+        "40",
+        "5"
+      ],
+      "explanation": "0.1 · 200 · 0.5."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Моделот на Лотка–Волтера опишува:",
+    "answer": "осцилации кај грабливец и плен",
+    "wrong": [
+      "движење на планети",
+      "проток на река",
+      "раст на кристали"
+    ],
+    "explanation": "Познат пример: рис и зајак.",
+    "en": {
+      "question": "The Lotka–Volterra model describes:",
+      "answer": "predator and prey oscillations",
+      "wrong": [
+        "planetary motion",
+        "river flow",
+        "crystal growth"
+      ],
+      "explanation": "A known example is lynx and hare."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Кај циклусите рис–зајак, максимумот на рисот доаѓа:",
+    "answer": "малку по максимумот на зајакот",
+    "wrong": [
+      "пред него",
+      "истовремено секогаш",
+      "никогаш"
+    ],
+    "explanation": "Податоци од компанијата Хадсонов Залив.",
+    "en": {
+      "question": "In lynx–hare cycles, the lynx peak comes:",
+      "answer": "shortly after the hare peak",
+      "wrong": [
+        "before it",
+        "always at the same time",
+        "never"
+      ],
+      "explanation": "Data from the Hudson's Bay Company."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Крива на преживување тип III имаат видови што:",
+    "answer": "губат многу млади, а малкумина преживуваат",
+    "wrong": [
+      "живеат долго и раѓаат по едно младо",
+      "имаат иста смртност на секоја возраст",
+      "се грижат за младите со години"
+    ],
+    "explanation": "На пример, школки и дабови.",
+    "en": {
+      "question": "A type III survivorship curve fits species that:",
+      "answer": "lose many young while few survive",
+      "wrong": [
+        "live long and bear a single young",
+        "have equal mortality at every age",
+        "care for their young for years"
+      ],
+      "explanation": "For example oysters and oaks."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Фактор што зависи од густината на популацијата е:",
+    "answer": "заразна болест",
+    "wrong": [
+      "вулканска ерупција",
+      "мраз",
+      "поплава"
+    ],
+    "explanation": "Се шири полесно кога единките се блиску.",
+    "en": {
+      "question": "A density-dependent factor is:",
+      "answer": "infectious disease",
+      "wrong": [
+        "a volcanic eruption",
+        "frost",
+        "a flood"
+      ],
+      "explanation": "It spreads more easily in crowds."
+    }
+  },
+  {
+    "category": "Популации",
+    "question": "Одржлив улов е најголем кога популацијата се држи:",
+    "answer": "околу половина од капацитетот",
+    "wrong": [
+      "на максимум",
+      "под 5%",
+      "без надзор"
+    ],
+    "explanation": "Принцип на MSY.",
+    "en": {
+      "question": "Maximum sustainable yield is reached by keeping a population:",
+      "answer": "near half its carrying capacity",
+      "wrong": [
+        "at its maximum",
+        "below 5%",
+        "unmonitored"
+      ],
+      "explanation": "The MSY principle."
+    }
+  },
+  {
+    "category": "Односи во заедницата",
+    "question": "Гаузеовиот закон вели дека два вида со иста ниша:",
+    "answer": "не можат трајно да опстојат заедно",
+    "wrong": [
+      "секогаш соработуваат",
+      "стануваат еден вид",
+      "живеат подолго"
+    ],
+    "explanation": "Конкурентско исклучување.",
+    "en": {
+      "question": "Gause's principle says two species with the same niche:",
+      "answer": "cannot coexist indefinitely",
+      "wrong": [
+        "always cooperate",
+        "become one species",
+        "live longer"
+      ],
+      "explanation": "Competitive exclusion."
+    }
+  },
+  {
+    "category": "Односи во заедницата",
+    "question": "Со кои организми работел Гаузе во 1930-тите?",
+    "answer": "Парамециуми",
+    "wrong": [
+      "Зајаци",
+      "Морски ѕвезди",
+      "Гуштери"
+    ],
+    "explanation": "Едниот вид го истиснал другиот.",
+    "en": {
+      "question": "Which organisms did Gause use in the 1930s?",
+      "answer": "Paramecium",
+      "wrong": [
+        "Rabbits",
+        "Starfish",
+        "Lizards"
+      ],
+      "explanation": "One species drove out the other."
+    }
+  },
+  {
+    "category": "Односи во заедницата",
+    "question": "Роберт Пејн го смислил поимот „клучен вид“ проучувајќи:",
+    "answer": "морски ѕвезди на карпест брег",
+    "wrong": [
+      "слонови",
+      "волци",
+      "пчели"
+    ],
+    "explanation": "Без нив школките го покриле брегот.",
+    "en": {
+      "question": "Robert Paine coined \"keystone species\" after studying:",
+      "answer": "starfish on a rocky shore",
+      "wrong": [
+        "elephants",
+        "wolves",
+        "bees"
+      ],
+      "explanation": "Without them mussels took over."
+    }
+  },
+  {
+    "category": "Односи во заедницата",
+    "question": "Делење на ресурси се гледа кога:",
+    "answer": "пет вида птици ловат на различни делови од исто дрво",
+    "wrong": [
+      "сите видови јадат исто на исто место",
+      "едниот вид целосно го истиснува другиот",
+      "грабливецот го чува својот плен"
+    ],
+    "explanation": "Истражување на Макартур со грмушарки.",
+    "en": {
+      "question": "Resource partitioning is seen when:",
+      "answer": "five warbler species hunt in different parts of a tree",
+      "wrong": [
+        "all species eat the same in one place",
+        "one species fully drives out the other",
+        "a predator guards its own prey"
+      ],
+      "explanation": "MacArthur's study of warblers."
+    }
+  },
+  {
+    "category": "Односи во заедницата",
+    "question": "Остварена ниша е обично:",
+    "answer": "помала од основната поради конкуренција",
+    "wrong": [
+      "поголема од основната поради соработка",
+      "секогаш иста со основната",
+      "видлива само во лабораторија"
+    ],
+    "explanation": "Опит на Конел со морски раковини.",
+    "en": {
+      "question": "A realised niche is usually:",
+      "answer": "smaller than the fundamental niche due to competition",
+      "wrong": [
+        "larger than the fundamental niche due to help",
+        "always equal to the fundamental niche",
+        "visible only in a laboratory"
+      ],
+      "explanation": "Connell's barnacle experiment."
+    }
+  },
+  {
+    "category": "Односи во заедницата",
+    "question": "Инженер на екосистем е вид што:",
+    "answer": "физички ја менува средината",
+    "wrong": [
+      "живее во град",
+      "користи алатки",
+      "јаде сè"
+    ],
+    "explanation": "Дабарот е класичен пример.",
+    "en": {
+      "question": "An ecosystem engineer is a species that:",
+      "answer": "physically changes the environment",
+      "wrong": [
+        "lives in cities",
+        "uses tools",
+        "eats everything"
+      ],
+      "explanation": "The beaver is the classic example."
+    }
+  },
+  {
+    "category": "Односи во заедницата",
+    "question": "Трофичка каскада „од горе надолу“ значи:",
+    "answer": "грабливците посредно влијаат на растенијата",
+    "wrong": [
+      "растенијата ги хранат сите",
+      "дождот паѓа на листови",
+      "водопадот ја движи водата"
+    ],
+    "explanation": "Волк–елен–врба.",
+    "en": {
+      "question": "A top-down trophic cascade means:",
+      "answer": "predators indirectly affect plants",
+      "wrong": [
+        "plants feed everyone",
+        "rain falls on leaves",
+        "waterfalls move water"
+      ],
+      "explanation": "Wolf–elk–willow."
+    }
+  },
+  {
+    "category": "Разновидност",
+    "question": "Шеноновиот индекс ги зема предвид:",
+    "answer": "бројот на видови и нивната рамномерност",
+    "wrong": [
+      "само најголемиот вид",
+      "површината на шумата",
+      "температурата"
+    ],
+    "explanation": "H = −Σ p ln p.",
+    "en": {
+      "question": "The Shannon index combines:",
+      "answer": "species richness and evenness",
+      "wrong": [
+        "only the largest species",
+        "forest area",
+        "temperature"
+      ],
+      "explanation": "H = −Σ p ln p."
+    }
+  },
+  {
+    "category": "Разновидност",
+    "question": "Алфа-разновидност се однесува на:",
+    "answer": "видови во едно живеалиште",
+    "wrong": [
+      "разлика меѓу две живеалишта",
+      "вкупен број на планетата",
+      "гени кај една единка"
+    ],
+    "explanation": "Бета ги споредува живеалиштата.",
+    "en": {
+      "question": "Alpha diversity refers to:",
+      "answer": "species within one habitat",
+      "wrong": [
+        "the difference between two habitats",
+        "the total on the planet",
+        "genes in one individual"
+      ],
+      "explanation": "Beta compares habitats."
+    }
+  },
+  {
+    "category": "Разновидност",
+    "question": "Две заедници имаат по 10 видови, а 5 се заеднички. Колкав е Жакаровиот индекс?",
+    "answer": "1/3",
+    "wrong": [
+      "1/2",
+      "1/4",
+      "2/3"
+    ],
+    "explanation": "5 : (10 + 10 − 5).",
+    "en": {
+      "question": "Two communities have 10 species each and share 5. What is the Jaccard index?",
+      "answer": "1/3",
+      "wrong": [
+        "1/2",
+        "1/4",
+        "2/3"
+      ],
+      "explanation": "5 ÷ (10 + 10 − 5)."
+    }
+  },
+  {
+    "category": "Разновидност",
+    "question": "Поле со 4 вида: 40, 40, 10, 10 единки. Колку е Симпсоновиот збир Σp²?",
+    "answer": "0,34",
+    "wrong": [
+      "0,25",
+      "0,50",
+      "1,00"
+    ],
+    "explanation": "0,16 + 0,16 + 0,01 + 0,01.",
+    "en": {
+      "question": "A field has 4 species with 40, 40, 10 and 10 individuals. What is Simpson's Σp²?",
+      "answer": "0.34",
+      "wrong": [
+        "0.25",
+        "0.50",
+        "1.00"
+      ],
+      "explanation": "0.16 + 0.16 + 0.01 + 0.01."
+    }
+  },
+  {
+    "category": "Разновидност",
+    "question": "Хипотезата на умерени нарушувања предвидува најмногу видови кога нарушувањата се:",
+    "answer": "средно чести",
+    "wrong": [
+      "многу чести",
+      "непостоечки",
+      "само вештачки"
+    ],
+    "explanation": "Конел, 1978 година.",
+    "en": {
+      "question": "The intermediate disturbance hypothesis predicts most species when disturbance is:",
+      "answer": "moderately frequent",
+      "wrong": [
+        "very frequent",
+        "absent",
+        "only artificial"
+      ],
+      "explanation": "Connell, 1978."
+    }
+  },
+  {
+    "category": "Разновидност",
+    "question": "Биодиверзитетска жешка точка мора да има:",
+    "answer": "многу ендемични растенија и голема загуба на живеалишта",
+    "wrong": [
+      "активен вулкан и топли извори",
+      "температура над 40 °C во лето",
+      "најмалку пет големи реки"
+    ],
+    "explanation": "Најмалку 1 500 ендемични растенија.",
+    "en": {
+      "question": "A biodiversity hotspot must have:",
+      "answer": "many endemic plants and major habitat loss",
+      "wrong": [
+        "an active volcano and hot springs",
+        "summer heat above 40 °C",
+        "at least five large rivers"
+      ],
+      "explanation": "At least 1,500 endemic plants."
+    }
+  },
+  {
+    "category": "Разновидност",
+    "question": "Бројот на видови со површината расте приближно како:",
+    "answer": "S = c·A^z",
+    "wrong": [
+      "S = c + A",
+      "S = c/A",
+      "S = A²"
+    ],
+    "explanation": "z обично е околу 0,25.",
+    "en": {
+      "question": "Species number grows with area roughly as:",
+      "answer": "S = c·A^z",
+      "wrong": [
+        "S = c + A",
+        "S = c/A",
+        "S = A²"
+      ],
+      "explanation": "z is usually about 0.25."
+    }
+  },
+  {
+    "category": "Разновидност",
+    "question": "Со z = 0,25, ако површината се намали 16 пати, остануваат приближно:",
+    "answer": "половина од видовите",
+    "wrong": [
+      "1/16 од видовите",
+      "1/4 од видовите",
+      "сите видови"
+    ],
+    "explanation": "16^0,25 = 2.",
+    "en": {
+      "question": "With z = 0.25, if area shrinks 16 times, about how many species remain?",
+      "answer": "Half of them",
+      "wrong": [
+        "1/16 of them",
+        "1/4 of them",
+        "All of them"
+      ],
+      "explanation": "16^0.25 = 2."
+    }
+  },
+  {
+    "category": "Кружење на материите",
+    "question": "Во кој екосистем најбрзо се разложува опаднато лисје?",
+    "answer": "Тропска дождовна шума",
+    "wrong": [
+      "Тајга",
+      "Тундра",
+      "Високопланинско пасиште"
+    ],
+    "explanation": "Топло и влажно, многу разложувачи.",
+    "en": {
+      "question": "In which ecosystem does leaf litter decompose fastest?",
+      "answer": "Tropical rainforest",
+      "wrong": [
+        "Taiga",
+        "Tundra",
+        "High alpine pasture"
+      ],
+      "explanation": "It is warm and wet with many decomposers."
+    }
+  },
+  {
+    "category": "Кружење на материите",
+    "question": "Висок однос C : N во лисјата значи дека разложувањето е:",
+    "answer": "бавно",
+    "wrong": [
+      "брзо",
+      "невозможно",
+      "независно"
+    ],
+    "explanation": "На бактериите им недостига азот.",
+    "en": {
+      "question": "A high C : N ratio in litter means decomposition is:",
+      "answer": "slow",
+      "wrong": [
+        "fast",
+        "impossible",
+        "unaffected"
+      ],
+      "explanation": "Bacteria run short of nitrogen."
+    }
+  },
+  {
+    "category": "Кружење на материите",
+    "question": "Експериментот во Хабард Брук покажал дека по целосна сеча:",
+    "answer": "нитратите нагло истекуваат во потокот",
+    "wrong": [
+      "потокот пресушува засекогаш",
+      "почвата станува подебела и поплодна",
+      "дрвјата се враќаат за еден месец"
+    ],
+    "explanation": "Загубите пораснале десетици пати.",
+    "en": {
+      "question": "The Hubbard Brook experiment showed that after clear-cutting:",
+      "answer": "nitrate washes out into the stream",
+      "wrong": [
+        "the stream dries up for ever",
+        "the soil gets thicker and richer",
+        "the trees return within a month"
+      ],
+      "explanation": "Losses rose tens of times."
+    }
+  },
+  {
+    "category": "Кружење на материите",
+    "question": "Што најчесто го ограничува растот на алгите во слатки води?",
+    "answer": "Фосфорот",
+    "wrong": [
+      "Кислородот",
+      "Натриумот",
+      "Хелиумот"
+    ],
+    "explanation": "Во морето почесто е азотот.",
+    "en": {
+      "question": "What most often limits algal growth in fresh water?",
+      "answer": "Phosphorus",
+      "wrong": [
+        "Oxygen",
+        "Sodium",
+        "Helium"
+      ],
+      "explanation": "In the sea it is more often nitrogen."
+    }
+  },
+  {
+    "category": "Кружење на материите",
+    "question": "Во делови од Јужниот Океан растот на планктон го ограничува недостигот на:",
+    "answer": "железо",
+    "wrong": [
+      "сол",
+      "вода",
+      "јаглерод"
+    ],
+    "explanation": "Зони со многу нитрати, а малку хлорофил.",
+    "en": {
+      "question": "In parts of the Southern Ocean plankton growth is limited by a lack of:",
+      "answer": "iron",
+      "wrong": [
+        "salt",
+        "water",
+        "carbon"
+      ],
+      "explanation": "High-nitrate, low-chlorophyll zones."
+    }
+  },
+  {
+    "category": "Кружење на материите",
+    "question": "Прашина од Сахара ја ѓубри Амазонија најмногу со:",
+    "answer": "фосфор",
+    "wrong": [
+      "злато",
+      "азот во гас",
+      "јод"
+    ],
+    "explanation": "Ја пренесуваат ветрови преку Атлантикот.",
+    "en": {
+      "question": "Saharan dust fertilises the Amazon mainly with:",
+      "answer": "phosphorus",
+      "wrong": [
+        "gold",
+        "nitrogen gas",
+        "iodine"
+      ],
+      "explanation": "Winds carry it across the Atlantic."
+    }
+  },
+  {
+    "category": "Живот во вода",
+    "question": "Термоклина е:",
+    "answer": "слој каде температурата нагло се менува со длабочина",
+    "wrong": [
+      "дно на езеро",
+      "топла струја",
+      "вид риба"
+    ],
+    "explanation": "Го спречува мешањето на водата.",
+    "en": {
+      "question": "A thermocline is:",
+      "answer": "a layer where temperature changes sharply with depth",
+      "wrong": [
+        "a lake bed",
+        "a warm current",
+        "a type of fish"
+      ],
+      "explanation": "It prevents mixing."
+    }
+  },
+  {
+    "category": "Живот во вода",
+    "question": "Зошто рибите преживуваат под мраз во езеро?",
+    "answer": "Водата од 4 °C е најгуста и останува на дното",
+    "wrong": [
+      "Мразот испушта топлина во текот на зимата",
+      "Дното го загрева магма под езерото",
+      "Рибите се закопуваат во песок на брегот"
+    ],
+    "explanation": "Аномалија на водата.",
+    "en": {
+      "question": "Why do fish survive under lake ice?",
+      "answer": "Water at 4 °C is densest and stays at the bottom",
+      "wrong": [
+        "Ice releases heat all winter long",
+        "Magma under the lake warms the bottom",
+        "Fish bury themselves in shore sand"
+      ],
+      "explanation": "The anomaly of water."
+    }
+  },
+  {
+    "category": "Живот во вода",
+    "question": "Олиготрофно езеро е:",
+    "answer": "бистро и сиромашно со хранливи материи",
+    "wrong": [
+      "полно со алги",
+      "солено",
+      "вештачко"
+    ],
+    "explanation": "Охридското Езеро е пример.",
+    "en": {
+      "question": "An oligotrophic lake is:",
+      "answer": "clear and poor in nutrients",
+      "wrong": [
+        "full of algae",
+        "salty",
+        "artificial"
+      ],
+      "explanation": "Lake Ohrid is an example."
+    }
+  },
+  {
+    "category": "Живот во вода",
+    "question": "„Мртва зона“ кај делтата на Мисисипи настанува поради:",
+    "answer": "ѓубрива, цветање алги и недостиг на кислород",
+    "wrong": [
+      "солени бури што доаѓаат од отворено море",
+      "премногу туристички бродови на едно место",
+      "подводен вулкан близу до брегот"
+    ],
+    "explanation": "Секое лето во Мексиканскиот Залив.",
+    "en": {
+      "question": "The \"dead zone\" off the Mississippi delta is caused by:",
+      "answer": "fertiliser, algal blooms and lack of oxygen",
+      "wrong": [
+        "salt storms coming from the open sea",
+        "too many cruise ships in one place",
+        "an undersea volcano near the coast"
+      ],
+      "explanation": "It returns every summer in the Gulf."
+    }
+  },
+  {
+    "category": "Живот во вода",
+    "question": "Коралите и зооксантелите се во однос на:",
+    "answer": "мутуализам",
+    "wrong": [
+      "паразитизам",
+      "предаторство",
+      "коменсализам"
+    ],
+    "explanation": "Алгите даваат до 90% од енергијата.",
+    "en": {
+      "question": "Corals and zooxanthellae are in a relationship of:",
+      "answer": "mutualism",
+      "wrong": [
+        "parasitism",
+        "predation",
+        "commensalism"
+      ],
+      "explanation": "The algae give up to 90% of the energy."
+    }
+  },
+  {
+    "category": "Живот во вода",
+    "question": "„Морски снег“ е:",
+    "answer": "органски честички што тонат од површината",
+    "wrong": [
+      "замрзнат планктон на мраз",
+      "пена од бранови",
+      "град во океан"
+    ],
+    "explanation": "Храна за длабокоморските животни.",
+    "en": {
+      "question": "\"Marine snow\" is:",
+      "answer": "organic particles sinking from the surface",
+      "wrong": [
+        "frozen spray on ice",
+        "foam from waves",
+        "hail at sea"
+      ],
+      "explanation": "It feeds deep-sea animals."
+    }
+  },
+  {
+    "category": "Методи",
+    "question": "Со што екологот ја проценува густината на растенија на ливада?",
+    "answer": "Со квадратна рамка (квадрат)",
+    "wrong": [
+      "Со барометар",
+      "Со радар",
+      "Со спидометар"
+    ],
+    "explanation": "Се поставува случајно повеќе пати.",
+    "en": {
+      "question": "What does an ecologist use to estimate plant density in a meadow?",
+      "answer": "A quadrat frame",
+      "wrong": [
+        "A barometer",
+        "Radar",
+        "A speedometer"
+      ],
+      "explanation": "It is placed at random several times."
+    }
+  },
+  {
+    "category": "Методи",
+    "question": "Во 10 квадрати од по 1 m² има вкупно 80 глуварчиња. Колку приближно има на 500 m²?",
+    "answer": "4 000",
+    "wrong": [
+      "800",
+      "40 000",
+      "400"
+    ],
+    "explanation": "8 на m² · 500.",
+    "en": {
+      "question": "Ten 1 m² quadrats hold 80 dandelions in total. About how many are there in 500 m²?",
+      "answer": "4,000",
+      "wrong": [
+        "800",
+        "40,000",
+        "400"
+      ],
+      "explanation": "8 per m² · 500."
+    }
+  },
+  {
+    "category": "Методи",
+    "question": "Трансект се користи за:",
+    "answer": "промена на видовите долж линија",
+    "wrong": [
+      "мерење тежина на риба",
+      "броење ѕвезди",
+      "читање ДНК"
+    ],
+    "explanation": "На пример, од брег кон шума.",
+    "en": {
+      "question": "A transect is used to study:",
+      "answer": "how species change along a line",
+      "wrong": [
+        "the weight of a fish",
+        "the number of stars",
+        "DNA sequences"
+      ],
+      "explanation": "For example from shore to forest."
+    }
+  },
+  {
+    "category": "Методи",
+    "question": "Со стабилни изотопи на азот (¹⁵N) се одредува:",
+    "answer": "трофичкото ниво на животното",
+    "wrong": [
+      "неговата боја",
+      "брзината на трчање",
+      "длабочина на море"
+    ],
+    "explanation": "¹⁵N расте кај секое повисоко ниво.",
+    "en": {
+      "question": "Stable nitrogen isotopes (¹⁵N) reveal:",
+      "answer": "an animal's trophic level",
+      "wrong": [
+        "its colour",
+        "its running speed",
+        "sea depth"
+      ],
+      "explanation": "¹⁵N rises at each higher level."
+    }
+  },
+  {
+    "category": "Методи",
+    "question": "Фото-замките се корисни бидејќи:",
+    "answer": "бележат плашливи животни без вознемирување",
+    "wrong": [
+      "ги фаќаат животните во кафез",
+      "ги хранат птиците",
+      "мерат температура на почва"
+    ],
+    "explanation": "Така се следи балканскиот рис.",
+    "en": {
+      "question": "Camera traps are useful because they:",
+      "answer": "record shy animals without disturbing them",
+      "wrong": [
+        "catch animals in cages",
+        "feed birds",
+        "measure soil heat"
+      ],
+      "explanation": "The Balkan lynx is monitored this way."
+    }
+  },
+  {
+    "category": "Методи",
+    "question": "Метод „еДНК“ (eDNA) бара:",
+    "answer": "траги од ДНК во вода или почва",
+    "wrong": [
+      "стари книги",
+      "коски од диносаурус",
+      "радиосигнали"
+    ],
+    "explanation": "Открива видови и без да ги видиме.",
+    "en": {
+      "question": "The eDNA method looks for:",
+      "answer": "traces of DNA in water or soil",
+      "wrong": [
+        "old books",
+        "dinosaur bones",
+        "radio signals"
+      ],
+      "explanation": "It detects species without seeing them."
+    }
+  },
+  {
+    "category": "Сукцесија и средина",
+    "question": "Климакс-заедница е:",
+    "answer": "релативно стабилна завршна фаза на сукцесија",
+    "wrong": [
+      "прва фаза на гола карпа",
+      "заедница само од животни",
+      "вештачка градина"
+    ],
+    "explanation": "Денес се смета за поедноставен модел.",
+    "en": {
+      "question": "A climax community is:",
+      "answer": "a relatively stable final stage of succession",
+      "wrong": [
+        "the first stage on bare rock",
+        "a community of animals only",
+        "an artificial garden"
+      ],
+      "explanation": "Now seen as a simplified model."
+    }
+  },
+  {
+    "category": "Сукцесија и средина",
+    "question": "Кој растителен вид е типичен пионер по повлекување на глечер?",
+    "answer": "Лишај",
+    "wrong": [
+      "Бука",
+      "Орхидеја",
+      "Палма"
+    ],
+    "explanation": "Азотфиксаторите доаѓаат веднаш потоа.",
+    "en": {
+      "question": "Which is a typical pioneer after a glacier retreats?",
+      "answer": "Lichen",
+      "wrong": [
+        "Beech",
+        "Orchid",
+        "Palm"
+      ],
+      "explanation": "Nitrogen fixers follow soon after."
+    }
+  }
+]

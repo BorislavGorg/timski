@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знајко</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<main class="page">
+  <div class="container" id="app"></div>
+</main>
+
+<script src="js/icons.js"></script>
+<script src="js/i18n/mk.js"></script>
+<script src="js/i18n/en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/api.js"></script>
+<script>
+  initPage({ footer: true });
+  setPageTitle(t('profile.title'));
+
+  /** Аватар: избор, па зачувување во профилот. */
+  function avatarCard() {
+    const saveBtn = h('button', { type: 'button', class: 'btn btn-primary', disabled: true, onclick: save });
+    const idle = () => saveBtn.replaceChildren(icon('check', { size: 18 }), textNode(t('profile.saveAvatar')));
+    const picker = avatarPicker({ value: Auth.user.avatar, onChange: () => { saveBtn.disabled = !picker.changed(); } });
+
+    async function save() {
+      saveBtn.disabled = true;
+      saveBtn.replaceChildren(h('span', { class: 'spinner' }), textNode(t('profile.saving')));
+      try {
+        const user = await api('/api/auth/me/avatar', { method: 'PUT', body: picker.body() });
+        Auth.saveUser(user);
+        picker.reset(user.avatar);
+        toast(t('profile.avatarSaved'), 'success');
+      } catch (e) {
+        toast(errorText(e), 'error');
+        saveBtn.disabled = false;
+      }
+      idle();
+    }
+    idle();
+    return h('section', { class: 'card' },
+      h('h2', { class: 'card-title' }, t('avatar.title')),
+      h('p', { class: 'text-muted' }, t('profile.avatarText')),
+      picker.el,
+      h('div', { class: 'save-row' }, saveBtn));
+  }
+
+  /** Листа со еден избран ред (јазик или тема); се зачувува веднаш. */
+  function setting(label, options, current, choose, subscribe) {
+    const rows = options.map(o => h('button', { type: 'button', class: 'option-row', role: 'radio', 'data-value': o.value, lang: o.lang,
+      onclick: async () => {
+        try {
+          await choose(o.value);
+          toast(t('profile.saved'), 'success');
+        } catch (e) {
+          toast(errorText(e), 'error');
+        }
+      } }, o.visual, h('span', {}, o.label), icon('check', { size: 18, stroke: 3, cls: 'tick' })));
+    const render = () => rows.forEach(r => r.setAttribute('aria-checked', String(r.dataset.value === current())));
+    subscribe(render);
+    render();
+    return h('div', { class: 'setting' },
+      h('div', { class: 'field-label' }, label),
+      h('div', { class: 'option-list', role: 'radiogroup', 'aria-label': label }, rows));
+  }
+
+  function appearanceCard() {
+    return h('section', { class: 'card' },
+      h('h2', { class: 'card-title' }, t('profile.appearance')),
+      h('p', { class: 'text-muted' }, t('profile.appearanceText')),
+      setting(t('lang.label'),
+        Object.entries(LANGUAGES).map(([value, info]) => ({ value, lang: value, label: info.name, visual: h('img', { class: 'flag', src: info.flag, alt: '' }) })),
+        () => I18n.lang, value => Preferences.setLanguage(value), I18n.onChange),
+      setting(t('theme.label'),
+        [['light', 'sun'], ['dark', 'moon'], ['system', 'monitor']].map(([value, ic]) => ({ value, label: t('theme.' + value), visual: icon(ic, { size: 20 }) })),
+        () => Theme.choice(), value => Preferences.setTheme(value), Theme.onChange));
+  }
+
+  if (Auth.require()) {
+    document.getElementById('app').append(
+      h('div', { class: 'profile-head' }, myAvatar('avatar-xl'),
+        h('div', {},
+          h('span', { class: 'eyebrow' }, t('profile.title')),
+          h('h1', {}, Auth.user.username),
+          h('p', { class: 'text-muted' }, t('profile.lead')))),
+      h('div', { class: 'profile-grid' }, avatarCard(), appearanceCard()));
+  }
+</script>
+</body>
+</html>

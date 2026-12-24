@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Низи и листи",
+    "question": "Што е низа (array)?",
+    "answer": "Елементи од ист тип поредени еден до друг во меморијата",
+    "wrong": [
+      "Збир од случајни вредности без редослед",
+      "Структура во која секој елемент има име",
+      "Датотека со броеви"
+    ],
+    "explanation": "До секој елемент се доаѓа директно преку неговиот индекс.",
+    "en": {
+      "question": "What is an array?",
+      "answer": "Elements of the same type placed next to each other in memory",
+      "wrong": [
+        "A set of random values without order",
+        "A structure where each element has a name",
+        "A file of numbers"
+      ],
+      "explanation": "Each element can be reached directly through its index."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Колку чекори се потребни за читање на петтиот елемент од низа?",
+    "answer": "Еден",
+    "wrong": [
+      "Пет",
+      "Колку што има елементи",
+      "Половина од должината"
+    ],
+    "explanation": "Адресата се пресметува од почетокот и индексот.",
+    "en": {
+      "question": "How many steps are needed to read the fifth element of an array?",
+      "answer": "One",
+      "wrong": [
+        "Five",
+        "As many as there are elements",
+        "Half of the length"
+      ],
+      "explanation": "The address is computed from the start and the index."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Што содржи секој јазол во поврзана листа?",
+    "answer": "Податок и врска кон следниот јазол",
+    "wrong": [
+      "Само податок",
+      "Само редниот број",
+      "Копија од целата листа"
+    ],
+    "explanation": "Последниот јазол покажува на „ништо“ (null).",
+    "en": {
+      "question": "What does each node of a linked list contain?",
+      "answer": "Data and a link to the next node",
+      "wrong": [
+        "Only data",
+        "Only its position number",
+        "A copy of the whole list"
+      ],
+      "explanation": "The last node points to \"nothing\" (null)."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Кога поврзаната листа е подобра од низа?",
+    "answer": "При често додавање на почетокот",
+    "wrong": [
+      "При често читање по индекс",
+      "При бинарно пребарување",
+      "При чување на еден број"
+    ],
+    "explanation": "Додавањето на почетокот менува само една врска, без поместување на другите.",
+    "en": {
+      "question": "When is a linked list better than an array?",
+      "answer": "With frequent insertion at the front",
+      "wrong": [
+        "With frequent reading by index",
+        "For binary search",
+        "For storing a single number"
+      ],
+      "explanation": "Inserting at the front changes just one link, with no shifting."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Како се стигнува до десеттиот елемент на поврзана листа?",
+    "answer": "Со минување низ претходните девет",
+    "wrong": [
+      "Директно преку индексот",
+      "Од крајот наназад",
+      "Со подредување на листата"
+    ],
+    "explanation": "Нема пресметување на адреса, па се следат врските.",
+    "en": {
+      "question": "How do you reach the tenth element of a linked list?",
+      "answer": "By passing through the previous nine",
+      "wrong": [
+        "Directly by index",
+        "Backwards from the end",
+        "By sorting the list"
+      ],
+      "explanation": "There is no address calculation, so the links are followed."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Низа со 6 елементи се превртува со замена на парови. Колку замени се потребни?",
+    "answer": "3",
+    "wrong": [
+      "6",
+      "5",
+      "2"
+    ],
+    "explanation": "Се менуваат првиот и последниот, вториот и петтиот, третиот и четвртиот.",
+    "en": {
+      "question": "A 6-element array is reversed by swapping pairs. How many swaps are needed?",
+      "answer": "3",
+      "wrong": [
+        "6",
+        "5",
+        "2"
+      ],
+      "explanation": "Swap first and last, second and fifth, third and fourth."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Што треба да се направи за елемент да се вметне на почетокот на низа?",
+    "answer": "Сите други да се поместат за едно место",
+    "wrong": [
+      "Да се избрише последниот",
+      "Да се подреди низата",
+      "Ништо, веднаш се додава"
+    ],
+    "explanation": "Затоа вметнувањето на почетокот е бавно кај долги низи.",
+    "en": {
+      "question": "What must be done to insert an element at the start of an array?",
+      "answer": "Shift all the others by one place",
+      "wrong": [
+        "Delete the last one",
+        "Sort the array",
+        "Nothing, it is added at once"
+      ],
+      "explanation": "That is why insertion at the start is slow for long arrays."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Што е дводимензионална низа?",
+    "answer": "Табела со редови и колони",
+    "wrong": [
+      "Низа со точно два елемента",
+      "Две низи со исто име",
+      "Низа што се чита двапати"
+    ],
+    "explanation": "Се користи за матрици, шаховска табла или слика.",
+    "en": {
+      "question": "What is a two-dimensional array?",
+      "answer": "A table with rows and columns",
+      "wrong": [
+        "An array with exactly two elements",
+        "Two arrays with the same name",
+        "An array that is read twice"
+      ],
+      "explanation": "It is used for matrices, a chessboard or an image."
+    }
+  },
+  {
+    "category": "Стек и ред",
+    "question": "Кој принцип го следи стекот?",
+    "answer": "Последен влегол, прв излегол",
+    "wrong": [
+      "Прв влегол, прв излегол",
+      "Најголемиот излегува прв",
+      "Случаен редослед"
+    ],
+    "explanation": "Како куп чинии: се зема онаа што е најгоре.",
+    "en": {
+      "question": "Which principle does a stack follow?",
+      "answer": "Last in, first out",
+      "wrong": [
+        "First in, first out",
+        "Largest out first",
+        "Random order"
+      ],
+      "explanation": "Like a pile of plates: you take the one on top."
+    }
+  },
+  {
+    "category": "Стек и ред",
+    "question": "Кој пример од секојдневието е ред (queue)?",
+    "answer": "Чекање пред каса",
+    "wrong": [
+      "Куп чинии",
+      "Список по азбучен ред",
+      "Семејно стебло"
+    ],
+    "explanation": "Кој прв дошол, прв е услужен.",
+    "en": {
+      "question": "Which everyday example is a queue?",
+      "answer": "Waiting at a checkout",
+      "wrong": [
+        "A pile of plates",
+        "An alphabetical list",
+        "A family tree"
+      ],
+      "explanation": "Whoever comes first is served first."
+    }
+  },
+  {
+    "category": "Стек и ред",
+    "question": "На празен стек се ставаат 1, 2 и 3, па се вади еден елемент. Кој е тој?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "6"
+    ],
+    "explanation": "Последниот ставен елемент е на врвот.",
+    "en": {
+      "question": "1, 2 and 3 are pushed onto an empty stack and one element is popped. Which is it?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "6"
+      ],
+      "explanation": "The last element pushed is on top."
+    }
+  },
+  {
+    "category": "Стек и ред",
+    "question": "Во празен ред се додаваат A, B и C, па се вадат два. Кој останува?",
+    "answer": "C",
+    "wrong": [
+      "A",
+      "B",
+      "Ниеден"
+    ],
+    "explanation": "Прво излегуваат A и B, по редоследот на доаѓање.",
+    "en": {
+      "question": "A, B and C are added to an empty queue and two are removed. Which remains?",
+      "answer": "C",
+      "wrong": [
+        "A",
+        "B",
+        "None"
+      ],
+      "explanation": "A and B leave first, in the order they arrived."
+    }
+  },
+  {
+    "category": "Стек и ред",
+    "question": "Како се викаат операциите за додавање и вадење кај стек?",
+    "answer": "push и pop",
+    "wrong": [
+      "enqueue и dequeue",
+      "insert и sort",
+      "open и close"
+    ],
+    "explanation": "Кај редот операциите се enqueue и dequeue.",
+    "en": {
+      "question": "What are the stack operations for adding and removing called?",
+      "answer": "push and pop",
+      "wrong": [
+        "enqueue and dequeue",
+        "insert and sort",
+        "open and close"
+      ],
+      "explanation": "For a queue they are enqueue and dequeue."
+    }
+  },
+  {
+    "category": "Стек и ред",
+    "question": "Која структура ја користи копчето „Назад“ во прелистувачот?",
+    "answer": "Стек",
+    "wrong": [
+      "Ред",
+      "Дрво",
+      "Граф"
+    ],
+    "explanation": "Последната посетена страница прва се враќа.",
+    "en": {
+      "question": "Which structure does the browser's \"Back\" button use?",
+      "answer": "A stack",
+      "wrong": [
+        "A queue",
+        "A tree",
+        "A graph"
+      ],
+      "explanation": "The last visited page is returned to first."
+    }
+  },
+  {
+    "category": "Стек и ред",
+    "question": "Со која структура се проверува дали заградите `( [ ] )` се правилно затворени?",
+    "answer": "Стек",
+    "wrong": [
+      "Ред",
+      "Подредена низа",
+      "Хеш-табела"
+    ],
+    "explanation": "Секоја затворена заграда мора да одговара на последната отворена.",
+    "en": {
+      "question": "Which structure checks whether brackets `( [ ] )` are closed correctly?",
+      "answer": "A stack",
+      "wrong": [
+        "A queue",
+        "A sorted array",
+        "A hash table"
+      ],
+      "explanation": "Each closing bracket must match the last one opened."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Како работи линеарното пребарување?",
+    "answer": "Ги проверува елементите еден по еден",
+    "wrong": [
+      "Го преполовува списокот",
+      "Прво го подредува списокот",
+      "Проверува само парни позиции"
+    ],
+    "explanation": "Работи и на неподреден список.",
+    "en": {
+      "question": "How does linear search work?",
+      "answer": "It checks the elements one by one",
+      "wrong": [
+        "It halves the list",
+        "It sorts the list first",
+        "It checks only even positions"
+      ],
+      "explanation": "It works on an unsorted list too."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Кој елемент прво го проверува бинарното пребарување?",
+    "answer": "Средниот",
+    "wrong": [
+      "Првиот",
+      "Последниот",
+      "Најголемиот"
+    ],
+    "explanation": "Според споредбата се отфрла едната половина.",
+    "en": {
+      "question": "Which element does binary search check first?",
+      "answer": "The middle one",
+      "wrong": [
+        "The first one",
+        "The last one",
+        "The largest one"
+      ],
+      "explanation": "The comparison lets it discard one half."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Најмногу колку споредби прави линеарно пребарување во список од 50 елементи?",
+    "answer": "50",
+    "wrong": [
+      "25",
+      "6",
+      "1"
+    ],
+    "explanation": "Најлошо е кога бараниот елемент е последен или го нема.",
+    "en": {
+      "question": "At most how many comparisons does linear search make in a list of 50 elements?",
+      "answer": "50",
+      "wrong": [
+        "25",
+        "6",
+        "1"
+      ],
+      "explanation": "The worst case is when the element is last or missing."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Во подредената низа 2, 5, 8, 12, 20 се бара 12. Кој е првиот споредуван елемент кај бинарно пребарување?",
+    "answer": "8",
+    "wrong": [
+      "2",
+      "12",
+      "5"
+    ],
+    "explanation": "8 е во средината; бидејќи 12 е поголемо, се продолжува десно.",
+    "en": {
+      "question": "You search for 12 in the sorted array 2, 5, 8, 12, 20. Which element does binary search compare first?",
+      "answer": "8",
+      "wrong": [
+        "2",
+        "12",
+        "5"
+      ],
+      "explanation": "8 is in the middle; since 12 is larger, the search continues to the right."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Погодуваш број од 1 до 100, а одговорот е „поголем“ или „помал“. Кој е најдобриот прв обид?",
+    "answer": "50",
+    "wrong": [
+      "1",
+      "100",
+      "10"
+    ],
+    "explanation": "Така секој обид ја преполовува преостанатата област, па доволни се најмногу 7 обиди.",
+    "en": {
+      "question": "You guess a number from 1 to 100 and hear \"higher\" or \"lower\". What is the best first guess?",
+      "answer": "50",
+      "wrong": [
+        "1",
+        "100",
+        "10"
+      ],
+      "explanation": "Each guess then halves the remaining range, so at most 7 guesses are needed."
+    }
+  },
+  {
+    "category": "Пребарување",
+    "question": "Кој алгоритам се користи кога списокот не е подреден и се бара само еднаш?",
+    "answer": "Линеарно пребарување",
+    "wrong": [
+      "Бинарно пребарување",
+      "Dijkstra",
+      "Мерење на висина"
+    ],
+    "explanation": "Подредувањето само за едно барање би било поскапо.",
+    "en": {
+      "question": "Which algorithm is used when a list is unsorted and searched only once?",
+      "answer": "Linear search",
+      "wrong": [
+        "Binary search",
+        "Dijkstra",
+        "Height measurement"
+      ],
+      "explanation": "Sorting for just one search would cost more."
+    }
+  },
+  {
+    "category": "Сортирање",
+    "question": "Што прави алгоритам за сортирање?",
+    "answer": "Ги подредува елементите по одреден редослед",
+    "wrong": [
+      "Ги брои елементите",
+      "Ги брише дупликатите",
+      "Ги собира елементите"
+    ],
+    "explanation": "На пример броеви од најмал до најголем или имиња по азбука.",
+    "en": {
+      "question": "What does a sorting algorithm do?",
+      "answer": "It arranges elements in a certain order",
+      "wrong": [
+        "It counts the elements",
+        "It removes duplicates",
+        "It adds the elements"
+      ],
+      "explanation": "For example numbers from smallest to largest or names alphabetically."
+    }
+  },
+  {
+    "category": "Сортирање",
+    "question": "Кој алгоритам постојано заменува два соседни елемента ако се во погрешен редослед?",
+    "answer": "Сортирање со меурчиња",
+    "wrong": [
+      "Сортирање со спојување",
+      "Бинарно пребарување",
+      "Хеширање"
+    ],
+    "explanation": "Најголемиот елемент „исплива“ на крајот по секој премин.",
+    "en": {
+      "question": "Which algorithm keeps swapping two neighbouring elements if they are in the wrong order?",
+      "answer": "Bubble sort",
+      "wrong": [
+        "Merge sort",
+        "Binary search",
+        "Hashing"
+      ],
+      "explanation": "The largest element \"bubbles up\" to the end on each pass."
+    }
+  },
+  {
+    "category": "Сортирање",
+    "question": "Како изгледа низата 4, 1, 3 по еден премин на сортирање со меурчиња?",
+    "answer": "1, 3, 4",
+    "wrong": [
+      "1, 4, 3",
+      "4, 3, 1",
+      "3, 1, 4"
+    ],
+    "explanation": "4 се заменува со 1, а потоа со 3.",
+    "en": {
+      "question": "What does the array 4, 1, 3 look like after one bubble sort pass?",
+      "answer": "1, 3, 4",
+      "wrong": [
+        "1, 4, 3",
+        "4, 3, 1",
+        "3, 1, 4"
+      ],
+      "explanation": "4 is swapped with 1 and then with 3."
+    }
+  },
+  {
+    "category": "Сортирање",
+    "question": "Кој алгоритам во секој чекор го наоѓа најмалиот преостанат елемент и го става на почетокот?",
+    "answer": "Сортирање со избор",
+    "wrong": [
+      "Сортирање со вметнување",
+      "Брзо сортирање",
+      "Сортирање со броење"
+    ],
+    "explanation": "На англиски се вика selection sort.",
+    "en": {
+      "question": "Which algorithm finds the smallest remaining element at each step and puts it at the front?",
+      "answer": "Selection sort",
+      "wrong": [
+        "Insertion sort",
+        "Quicksort",
+        "Counting sort"
+      ],
+      "explanation": "It \"selects\" the next smallest element each time."
+    }
+  },
+  {
+    "category": "Сортирање",
+    "question": "Кој алгоритам е сличен на подредување карти во рака?",
+    "answer": "Сортирање со вметнување",
+    "wrong": [
+      "Сортирање со избор",
+      "Сортирање со куп",
+      "Линеарно пребарување"
+    ],
+    "explanation": "Секоја нова карта се вметнува на своето место меѓу подредените.",
+    "en": {
+      "question": "Which algorithm resembles arranging playing cards in your hand?",
+      "answer": "Insertion sort",
+      "wrong": [
+        "Selection sort",
+        "Heapsort",
+        "Linear search"
+      ],
+      "explanation": "Each new card is inserted into its place among the sorted ones."
+    }
+  },
+  {
+    "category": "Сортирање",
+    "question": "Зошто е корисно податоците да се подредени?",
+    "answer": "Пребарувањето станува многу побрзо",
+    "wrong": [
+      "Зафаќаат помалку простор",
+      "Не можат да се менуваат",
+      "Секогаш се точни"
+    ],
+    "explanation": "Во подреден список може да се користи бинарно пребарување.",
+    "en": {
+      "question": "Why is it useful for data to be sorted?",
+      "answer": "Searching becomes much faster",
+      "wrong": [
+        "It takes less space",
+        "It cannot be changed",
+        "It is always correct"
+      ],
+      "explanation": "Binary search can be used on a sorted list."
+    }
+  },
+  {
+    "category": "Сортирање",
+    "question": "Дали бројот на споредби расте двојно ако списокот е двојно подолг кај сортирање со меурчиња?",
+    "answer": "Не, расте околу четирипати",
+    "wrong": [
+      "Да, точно двојно",
+      "Не, останува ист",
+      "Не, се намалува"
+    ],
+    "explanation": "Бројот на споредби расте со квадратот на должината.",
+    "en": {
+      "question": "Does the number of comparisons in bubble sort double if the list is twice as long?",
+      "answer": "No, it grows about fourfold",
+      "wrong": [
+        "Yes, exactly double",
+        "No, it stays the same",
+        "No, it decreases"
+      ],
+      "explanation": "The number of comparisons grows with the square of the length."
+    }
+  },
+  {
+    "category": "Дрва и графови",
+    "question": "Како се вика највисокиот јазол во дрво?",
+    "answer": "Корен",
+    "wrong": [
+      "Лист",
+      "Гранка",
+      "Стебло"
+    ],
+    "explanation": "Од коренот започнува секој пат надолу.",
+    "en": {
+      "question": "What is the topmost node of a tree called?",
+      "answer": "The root",
+      "wrong": [
+        "A leaf",
+        "A branch",
+        "The trunk"
+      ],
+      "explanation": "Every downward path starts from the root."
+    }
+  },
+  {
+    "category": "Дрва и графови",
+    "question": "Како се вика јазол без деца?",
+    "answer": "Лист",
+    "wrong": [
+      "Корен",
+      "Родител",
+      "Раб"
+    ],
+    "explanation": "Листовите се на крајот од гранките.",
+    "en": {
+      "question": "What is a node without children called?",
+      "answer": "A leaf",
+      "wrong": [
+        "The root",
+        "A parent",
+        "An edge"
+      ],
+      "explanation": "Leaves are at the ends of the branches."
+    }
+  },
+  {
+    "category": "Дрва и графови",
+    "question": "Најмногу колку деца има јазол во бинарно дрво?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "8"
+    ],
+    "explanation": "Обично се викаат лево и десно дете.",
+    "en": {
+      "question": "What is the maximum number of children of a node in a binary tree?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "8"
+      ],
+      "explanation": "They are usually called the left and right child."
+    }
+  },
+  {
+    "category": "Дрва и графови",
+    "question": "Од што се состои граф?",
+    "answer": "Од јазли и врски меѓу нив",
+    "wrong": [
+      "Од редови и колони",
+      "Само од броеви",
+      "Од слики и текст"
+    ],
+    "explanation": "Градови поврзани со патишта се пример за граф.",
+    "en": {
+      "question": "What does a graph consist of?",
+      "answer": "Nodes and links between them",
+      "wrong": [
+        "Rows and columns",
+        "Only numbers",
+        "Images and text"
+      ],
+      "explanation": "Cities connected by roads are an example of a graph."
+    }
+  },
+  {
+    "category": "Дрва и графови",
+    "question": "Што најдобро се претставува со граф?",
+    "answer": "Пријателства во социјална мрежа",
+    "wrong": [
+      "Список за купување",
+      "Температура во денот",
+      "Текст на песна"
+    ],
+    "explanation": "Луѓето се јазли, а пријателствата се врски.",
+    "en": {
+      "question": "What is best represented by a graph?",
+      "answer": "Friendships in a social network",
+      "wrong": [
+        "A shopping list",
+        "Temperature during a day",
+        "The words of a song"
+      ],
+      "explanation": "People are nodes and friendships are links."
+    }
+  },
+  {
+    "category": "Дрва и графови",
+    "question": "Папките и датотеките на компјутерот формираат:",
+    "answer": "дрво",
+    "wrong": [
+      "ред",
+      "стек",
+      "кружна листа"
+    ],
+    "explanation": "Секоја папка има една надредена папка, а може да содржи повеќе други.",
+    "en": {
+      "question": "Folders and files on a computer form:",
+      "answer": "a tree",
+      "wrong": [
+        "a queue",
+        "a stack",
+        "a circular list"
+      ],
+      "explanation": "Each folder has one parent folder and can contain many others."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Што прави хеш-функција?",
+    "answer": "Од клучот пресметува број што кажува каде е податокот",
+    "wrong": [
+      "Ги подредува податоците",
+      "Ги брише старите податоци",
+      "Ги црта податоците"
+    ],
+    "explanation": "Така вредноста се наоѓа без проверка на сите елементи.",
+    "en": {
+      "question": "What does a hash function do?",
+      "answer": "It computes a number from the key that tells where the data is",
+      "wrong": [
+        "It sorts the data",
+        "It deletes old data",
+        "It draws the data"
+      ],
+      "explanation": "The value is then found without checking all elements."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Кој пример најмногу личи на речник (мапа)?",
+    "answer": "Телефонски именик: име и број",
+    "wrong": [
+      "Ред пред каса",
+      "Купче книги",
+      "Коцки со броеви"
+    ],
+    "explanation": "Секој клуч (име) води до вредност (број).",
+    "en": {
+      "question": "Which example is most like a map (dictionary)?",
+      "answer": "A phone book: name and number",
+      "wrong": [
+        "A checkout queue",
+        "A pile of books",
+        "Numbered cubes"
+      ],
+      "explanation": "Each key (name) leads to a value (number)."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Што опишува временската сложеност на алгоритам?",
+    "answer": "Како расте бројот на чекори со големината на влезот",
+    "wrong": [
+      "Колку секунди трае на секој компјутер",
+      "Колку е тешко да се разбере кодот",
+      "Колку редови има програмата"
+    ],
+    "explanation": "Се запишува со големо O, на пример O(n).",
+    "en": {
+      "question": "What does an algorithm's time complexity describe?",
+      "answer": "How the number of steps grows with the input size",
+      "wrong": [
+        "How many seconds it takes on any computer",
+        "How hard the code is to understand",
+        "How many lines the program has"
+      ],
+      "explanation": "It is written in big O notation, for example O(n)."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Што значи O(1)?",
+    "answer": "Бројот на чекори не зависи од големината на влезот",
+    "wrong": [
+      "Алгоритмот трае точно една секунда",
+      "Има само еден елемент",
+      "Алгоритмот се извршува еднаш"
+    ],
+    "explanation": "Пример е читање елемент од низа по индекс.",
+    "en": {
+      "question": "What does O(1) mean?",
+      "answer": "The number of steps does not depend on the input size",
+      "wrong": [
+        "The algorithm takes exactly one second",
+        "There is only one element",
+        "The algorithm runs once"
+      ],
+      "explanation": "An example is reading an array element by index."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Кој алгоритам е најбавен за голем n?",
+    "answer": "O(n²)",
+    "wrong": [
+      "O(n)",
+      "O(log n)",
+      "O(1)"
+    ],
+    "explanation": "За n = 1000, n² е милион чекори, а log n само околу 10.",
+    "en": {
+      "question": "Which algorithm is slowest for large n?",
+      "answer": "O(n²)",
+      "wrong": [
+        "O(n)",
+        "O(log n)",
+        "O(1)"
+      ],
+      "explanation": "For n = 1000, n² is a million steps, while log n is only about 10."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Колку чекори прави циклус што еднаш ја минува листата од n елементи?",
+    "answer": "O(n)",
+    "wrong": [
+      "O(n²)",
+      "O(1)",
+      "O(log n)"
+    ],
+    "explanation": "Двојно подолга листа значи двојно повеќе чекори.",
+    "en": {
+      "question": "How many steps does a loop take that passes once through a list of n elements?",
+      "answer": "O(n)",
+      "wrong": [
+        "O(n²)",
+        "O(1)",
+        "O(log n)"
+      ],
+      "explanation": "A list twice as long means twice as many steps."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Што е алгоритам „подели па владеј“?",
+    "answer": "Проблемот се дели на помали, се решаваат и се спојуваат",
+    "wrong": [
+      "Проблемот го решаваат двајца програмери",
+      "Се проба секоја можност",
+      "Се зема првото понудено решение"
+    ],
+    "explanation": "Така работат сортирањето со спојување и бинарното пребарување.",
+    "en": {
+      "question": "What is a \"divide and conquer\" algorithm?",
+      "answer": "A problem is split into smaller ones, which are solved and combined",
+      "wrong": [
+        "Two programmers solve the problem",
+        "Every possibility is tried",
+        "The first solution offered is taken"
+      ],
+      "explanation": "Merge sort and binary search work this way."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Што прави алчен (greedy) алгоритам?",
+    "answer": "Во секој чекор го избира она што моментално изгледа најдобро",
+    "wrong": [
+      "Ги испробува сите комбинации",
+      "Ја користи целата меморија",
+      "Секогаш го наоѓа најдоброто решение"
+    ],
+    "explanation": "Понекогаш тоа води до најдобро решение, но не секогаш.",
+    "en": {
+      "question": "What does a greedy algorithm do?",
+      "answer": "At each step it picks what looks best at the moment",
+      "wrong": [
+        "It tries all combinations",
+        "It uses all the memory",
+        "It always finds the best solution"
+      ],
+      "explanation": "Sometimes this leads to the best solution, but not always."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Треба да се вратат 87 денари со што помалку монети од 50, 10, 5, 2 и 1. Колку монети?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "8"
+    ],
+    "explanation": "50 + 10 + 10 + 10 + 5 + 2 = 87.",
+    "en": {
+      "question": "You must give 87 denars in change with as few coins as possible from 50, 10, 5, 2 and 1. How many coins?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "8"
+      ],
+      "explanation": "50 + 10 + 10 + 10 + 5 + 2 = 87."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Колку јазли има совршено бинарно дрво со 3 нивоа?",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "8",
+      "3"
+    ],
+    "explanation": "1 + 2 + 4 = 7.",
+    "en": {
+      "question": "How many nodes does a perfect binary tree with 3 levels have?",
+      "answer": "7",
+      "wrong": [
+        "6",
+        "8",
+        "3"
+      ],
+      "explanation": "1 + 2 + 4 = 7."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Што е кружна листа?",
+    "answer": "Листа чиј последен јазол покажува на првиот",
+    "wrong": [
+      "Листа нацртана во круг",
+      "Листа со парен број елементи",
+      "Листа што се брише сама"
+    ],
+    "explanation": "Погодна е за редослед што постојано се повторува, на пример потези во игра.",
+    "en": {
+      "question": "What is a circular list?",
+      "answer": "A list whose last node points to the first",
+      "wrong": [
+        "A list drawn as a circle",
+        "A list with an even number of elements",
+        "A list that deletes itself"
+      ],
+      "explanation": "It suits an order that keeps repeating, such as turns in a game."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Во стек се прави: push 5, push 8, pop, push 3. Кој е на врвот?",
+    "answer": "3",
+    "wrong": [
+      "5",
+      "8",
+      "Стекот е празен"
+    ],
+    "explanation": "8 е извадено, а потоа врз 5 е ставено 3.",
+    "en": {
+      "question": "On a stack you do: push 5, push 8, pop, push 3. What is on top?",
+      "answer": "3",
+      "wrong": [
+        "5",
+        "8",
+        "The stack is empty"
+      ],
+      "explanation": "8 was removed, and then 3 was placed on 5."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Како се проверува дали низата е подредена растечки?",
+    "answer": "Секој елемент се споредува со следниот",
+    "wrong": [
+      "Се споредуваат само првиот и последниот",
+      "Се собираат сите елементи",
+      "Се бара најголемиот елемент"
+    ],
+    "explanation": "Доволен е еден премин: ниеден елемент не смее да е поголем од следниот.",
+    "en": {
+      "question": "How do you check that an array is in ascending order?",
+      "answer": "Compare each element with the next one",
+      "wrong": [
+        "Compare only the first and the last",
+        "Add all the elements",
+        "Find the largest element"
+      ],
+      "explanation": "One pass is enough: no element may be larger than the next."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Колку споредби се доволни за да се најде најголемиот од 10 броеви?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "5",
+      "45"
+    ],
+    "explanation": "Првиот број се зема за почетен, а секој од другите 9 се споредува со него.",
+    "en": {
+      "question": "How many comparisons are enough to find the largest of 10 numbers?",
+      "answer": "9",
+      "wrong": [
+        "10",
+        "5",
+        "45"
+      ],
+      "explanation": "The first number is taken as the initial value and each of the other 9 is compared with it."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Што е пат во граф?",
+    "answer": "Низа јазли поврзани со врски",
+    "wrong": [
+      "Најголемиот јазол",
+      "Јазол без врски",
+      "Бројот на сите врски"
+    ],
+    "explanation": "Најкраткиот пат има најмалку врски или најмала вкупна тежина.",
+    "en": {
+      "question": "What is a path in a graph?",
+      "answer": "A sequence of nodes connected by links",
+      "wrong": [
+        "The largest node",
+        "A node with no links",
+        "The number of all links"
+      ],
+      "explanation": "The shortest path has the fewest links or the smallest total weight."
+    }
+  },
+  {
+    "category": "Хеширање и сложеност",
+    "question": "Која структура сама го дава елементот со најголема важност прв?",
+    "answer": "Ред со приоритет",
+    "wrong": [
+      "Обичен ред",
+      "Стек",
+      "Поврзана листа"
+    ],
+    "explanation": "Како во ургентен центар: прв оди најитниот случај, а не оној што прв дошол.",
+    "en": {
+      "question": "Which structure gives the most important element first?",
+      "answer": "A priority queue",
+      "wrong": [
+        "An ordinary queue",
+        "A stack",
+        "A linked list"
+      ],
+      "explanation": "As in an emergency room: the most urgent case goes first, not the first to arrive."
+    }
+  }
+]

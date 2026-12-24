@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Почетоци",
+    "question": "Кој бил првиот вештачки сателит во вселената?",
+    "answer": "„Спутник 1“",
+    "wrong": [
+      "„Аполо 11“",
+      "„Хабл“",
+      "„Експлорер 5“"
+    ],
+    "explanation": "Советскиот Сојуз го лансирал на 4 октомври 1957.",
+    "en": {
+      "question": "What was the first artificial satellite in space?",
+      "answer": "Sputnik 1",
+      "wrong": [
+        "Apollo 11",
+        "Hubble",
+        "Explorer 5"
+      ],
+      "explanation": "The Soviet Union launched it on 4 October 1957."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Како се викало кучето што прво влегло во орбита?",
+    "answer": "Лајка",
+    "wrong": [
+      "Рекс",
+      "Бобик",
+      "Леси"
+    ],
+    "explanation": "Летало со „Спутник 2“ во 1957 година.",
+    "en": {
+      "question": "What was the name of the first dog in orbit?",
+      "answer": "Laika",
+      "wrong": [
+        "Rex",
+        "Bobby",
+        "Lassie"
+      ],
+      "explanation": "She flew on Sputnik 2 in 1957."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Во која година прв човек полетал во вселената?",
+    "answer": "1961",
+    "wrong": [
+      "1945",
+      "1969",
+      "1980"
+    ],
+    "explanation": "Јуриј Гагарин, на 12 април.",
+    "en": {
+      "question": "In which year did the first human fly into space?",
+      "answer": "1961",
+      "wrong": [
+        "1945",
+        "1969",
+        "1980"
+      ],
+      "explanation": "Yuri Gagarin, on 12 April."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Која била првата жена во вселената?",
+    "answer": "Валентина Терешкова",
+    "wrong": [
+      "Сали Рајд",
+      "Марија Кири",
+      "Амелија Ерхарт"
+    ],
+    "explanation": "Летала во 1963 година.",
+    "en": {
+      "question": "Who was the first woman in space?",
+      "answer": "Valentina Tereshkova",
+      "wrong": [
+        "Sally Ride",
+        "Marie Curie",
+        "Amelia Earhart"
+      ],
+      "explanation": "She flew in 1963."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Кој бил вториот човек што стапнал на Месечината?",
+    "answer": "Баз Олдрин",
+    "wrong": [
+      "Мајкл Колинс",
+      "Јуриј Гагарин",
+      "Џон Глен"
+    ],
+    "explanation": "Дваесетина минути по Армстронг.",
+    "en": {
+      "question": "Who was the second person on the Moon?",
+      "answer": "Buzz Aldrin",
+      "wrong": [
+        "Michael Collins",
+        "Yuri Gagarin",
+        "John Glenn"
+      ],
+      "explanation": "About twenty minutes after Armstrong."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Кои две земји се натпреварувале во „вселенската трка“?",
+    "answer": "САД и Советскиот Сојуз",
+    "wrong": [
+      "Франција и Кина",
+      "Италија и Јапонија",
+      "Канада и Бразил"
+    ],
+    "explanation": "Во 1950-тите и 1960-тите.",
+    "en": {
+      "question": "Which two countries competed in the \"space race\"?",
+      "answer": "The USA and the Soviet Union",
+      "wrong": [
+        "France and China",
+        "Italy and Japan",
+        "Canada and Brazil"
+      ],
+      "explanation": "In the 1950s and 1960s."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Кој американски претседател ветил слетување на Месечината до крајот на 1960-тите?",
+    "answer": "Џон Кенеди",
+    "wrong": [
+      "Абрахам Линколн",
+      "Барак Обама",
+      "Роналд Реган"
+    ],
+    "explanation": "Говорот бил во 1961 година.",
+    "en": {
+      "question": "Which US president promised a Moon landing by the end of the 1960s?",
+      "answer": "John F. Kennedy",
+      "wrong": [
+        "Abraham Lincoln",
+        "Barack Obama",
+        "Ronald Reagan"
+      ],
+      "explanation": "The speech was in 1961."
+    }
+  },
+  {
+    "category": "Астронаути",
+    "question": "Како ги викаат руските вселенски патници?",
+    "answer": "Космонаути",
+    "wrong": [
+      "Аквонаути",
+      "Аргонаути",
+      "Аеронаути"
+    ],
+    "explanation": "„Космос“ значи вселена.",
+    "en": {
+      "question": "What are Russian space travellers called?",
+      "answer": "Cosmonauts",
+      "wrong": [
+        "Aquanauts",
+        "Argonauts",
+        "Aeronauts"
+      ],
+      "explanation": "\"Cosmos\" means universe."
+    }
+  },
+  {
+    "category": "Астронаути",
+    "question": "Зошто астронаутите лебдат на вселенската станица?",
+    "answer": "Постојано слободно паѓаат околу Земјата",
+    "wrong": [
+      "Таму воопшто нема гравитација",
+      "Станицата е полна со вода",
+      "Имаат посебни чевли"
+    ],
+    "explanation": "Гравитацијата е околу 90% од онаа на Земјата.",
+    "en": {
+      "question": "Why do astronauts float on the space station?",
+      "answer": "They are in constant free fall around Earth",
+      "wrong": [
+        "There is no gravity at all",
+        "The station is full of water",
+        "They wear special shoes"
+      ],
+      "explanation": "Gravity there is about 90% of Earth's."
+    }
+  },
+  {
+    "category": "Астронаути",
+    "question": "Како спијат астронаутите на станицата?",
+    "answer": "Во вреќи врзани за ѕид",
+    "wrong": [
+      "На обични кревети",
+      "На подот",
+      "Не спијат"
+    ],
+    "explanation": "Инаку би лебделе наоколу.",
+    "en": {
+      "question": "How do astronauts sleep on the station?",
+      "answer": "In bags tied to a wall",
+      "wrong": [
+        "In ordinary beds",
+        "On the floor",
+        "They do not sleep"
+      ],
+      "explanation": "Otherwise they would drift around."
+    }
+  },
+  {
+    "category": "Астронаути",
+    "question": "Што јадат астронаутите најчесто?",
+    "answer": "Сува и пакувана храна со додадена вода",
+    "wrong": [
+      "Само таблети",
+      "Свежа супа од чинија",
+      "Ништо"
+    ],
+    "explanation": "Трошките би лебделе и пречеле.",
+    "en": {
+      "question": "What do astronauts mostly eat?",
+      "answer": "Dried and packed food with added water",
+      "wrong": [
+        "Only pills",
+        "Fresh soup from a bowl",
+        "Nothing"
+      ],
+      "explanation": "Crumbs would float and cause trouble."
+    }
+  },
+  {
+    "category": "Астронаути",
+    "question": "Зошто астронаутите вежбаат околу два часа дневно?",
+    "answer": "За да не ослабат мускулите и коските",
+    "wrong": [
+      "За да не им е досадно",
+      "За да ја движат станицата",
+      "За да се загреат"
+    ],
+    "explanation": "Без тежина телото слабее.",
+    "en": {
+      "question": "Why do astronauts exercise about two hours a day?",
+      "answer": "To keep muscles and bones strong",
+      "wrong": [
+        "To avoid boredom",
+        "To move the station",
+        "To warm up"
+      ],
+      "explanation": "The body weakens without weight."
+    }
+  },
+  {
+    "category": "Астронаути",
+    "question": "За што служи скафандерот?",
+    "answer": "Дава кислород, притисок и заштита",
+    "wrong": [
+      "Само за изглед",
+      "За пливање во Земјини мориња",
+      "За летање без ракета"
+    ],
+    "explanation": "Како мало вселенско летало.",
+    "en": {
+      "question": "What does a spacesuit do?",
+      "answer": "Gives oxygen, pressure and protection",
+      "wrong": [
+        "It is only for looks",
+        "It is for sea swimming",
+        "It flies without a rocket"
+      ],
+      "explanation": "It is like a tiny spacecraft."
+    }
+  },
+  {
+    "category": "Астронаути",
+    "question": "Како се вика излегување на астронаут надвор од леталото?",
+    "answer": "Вселенска прошетка",
+    "wrong": [
+      "Лунарен скок",
+      "Слетување",
+      "Лансирање"
+    ],
+    "explanation": "Прв излегол Алексеј Леонов во 1965 година.",
+    "en": {
+      "question": "What is an astronaut's trip outside the craft called?",
+      "answer": "A spacewalk",
+      "wrong": [
+        "A moon jump",
+        "A landing",
+        "A launch"
+      ],
+      "explanation": "Alexei Leonov was first, in 1965."
+    }
+  },
+  {
+    "category": "Астронаути",
+    "question": "Каде астронаутите вежбаат за вселенска прошетка?",
+    "answer": "Во голем базен",
+    "wrong": [
+      "Во шума",
+      "На стадион",
+      "На брод"
+    ],
+    "explanation": "Под вода се чувствуваат речиси без тежина.",
+    "en": {
+      "question": "Where do astronauts practise spacewalks?",
+      "answer": "In a big pool",
+      "wrong": [
+        "In a forest",
+        "In a stadium",
+        "On a ship"
+      ],
+      "explanation": "Under water they feel almost weightless."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Како ракетата се движи нагоре?",
+    "answer": "Исфрла гас надолу",
+    "wrong": [
+      "Ја влече магнет",
+      "Ја крева ветер",
+      "Мавта со крилја"
+    ],
+    "explanation": "Акција и реакција.",
+    "en": {
+      "question": "How does a rocket move up?",
+      "answer": "It throws gas downwards",
+      "wrong": [
+        "A magnet pulls it",
+        "Wind lifts it",
+        "It flaps its wings"
+      ],
+      "explanation": "Action and reaction."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Зошто на ракетата ѝ треба и кислород (оксидатор)?",
+    "answer": "Во вселената нема воздух за горење",
+    "wrong": [
+      "За да се лади моторот",
+      "За да биде полесна",
+      "За да мириса"
+    ],
+    "explanation": "Горивото не гори без кислород.",
+    "en": {
+      "question": "Why does a rocket carry oxygen (an oxidiser)?",
+      "answer": "There is no air for burning in space",
+      "wrong": [
+        "To cool the engine",
+        "To be lighter",
+        "For the smell"
+      ],
+      "explanation": "Fuel does not burn without oxygen."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Кој редослед е точен за одбројување пред лансирање?",
+    "answer": "3, 2, 1, полетување",
+    "wrong": [
+      "1, 2, 3, полетување",
+      "Полетување, 3, 2, 1",
+      "2, 1, 3, полетување"
+    ],
+    "explanation": "Се вика и „Т минус“.",
+    "en": {
+      "question": "Which countdown order is right before a launch?",
+      "answer": "3, 2, 1, lift-off",
+      "wrong": [
+        "1, 2, 3, lift-off",
+        "Lift-off, 3, 2, 1",
+        "2, 1, 3, lift-off"
+      ],
+      "explanation": "It is also called \"T minus\"."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Како се викала ракетата што ги носела луѓето кон Месечината?",
+    "answer": "„Сатурн V“",
+    "wrong": [
+      "„Фалкон 9“",
+      "„Аријана 5“",
+      "„Титаник“"
+    ],
+    "explanation": "Висока 110 метри.",
+    "en": {
+      "question": "Which rocket carried people to the Moon?",
+      "answer": "Saturn V",
+      "wrong": [
+        "Falcon 9",
+        "Ariane 5",
+        "Titanic"
+      ],
+      "explanation": "It was 110 metres tall."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Чија компанија е SpaceX, основана во 2002 година?",
+    "answer": "На Илон Маск",
+    "wrong": [
+      "На Џеф Безос",
+      "На Бил Гејтс",
+      "На Марк Закерберг"
+    ],
+    "explanation": "Безос ја основал Blue Origin.",
+    "en": {
+      "question": "Who founded SpaceX in 2002?",
+      "answer": "Elon Musk",
+      "wrong": [
+        "Jeff Bezos",
+        "Bill Gates",
+        "Mark Zuckerberg"
+      ],
+      "explanation": "Bezos founded Blue Origin."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Што е посебно кај ракетата „Фалкон 9“?",
+    "answer": "Првиот степен може да слета и повторно да се користи",
+    "wrong": [
+      "Работи на Сонце",
+      "Нема гориво",
+      "Направена е од дрво"
+    ],
+    "explanation": "Така лансирањата се поевтини.",
+    "en": {
+      "question": "What is special about the Falcon 9 rocket?",
+      "answer": "Its first stage can land and be reused",
+      "wrong": [
+        "It runs on sunlight",
+        "It has no fuel",
+        "It is made of wood"
+      ],
+      "explanation": "This makes launches cheaper."
+    }
+  },
+  {
+    "category": "Ракети",
+    "question": "Кое летало личело на авион и летало во вселената од 1981 до 2011 година?",
+    "answer": "Спејс-шатл",
+    "wrong": [
+      "„Сојуз“",
+      "„Конкорд“",
+      "„Аполо“"
+    ],
+    "explanation": "На пример, „Дискавери“ и „Атлантис“.",
+    "en": {
+      "question": "Which plane-like craft flew to space from 1981 to 2011?",
+      "answer": "The Space Shuttle",
+      "wrong": [
+        "Soyuz",
+        "Concorde",
+        "Apollo"
+      ],
+      "explanation": "For example Discovery and Atlantis."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Што е вештачки сателит?",
+    "answer": "Направа што кружи околу Земјата",
+    "wrong": [
+      "Ѕвезда",
+      "Авион",
+      "Облак"
+    ],
+    "explanation": "Служи за врски, време и мапи.",
+    "en": {
+      "question": "What is an artificial satellite?",
+      "answer": "A device orbiting Earth",
+      "wrong": [
+        "A star",
+        "A plane",
+        "A cloud"
+      ],
+      "explanation": "It serves communication, weather and maps."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Што користи телефонот за да ја најде твојата локација?",
+    "answer": "GPS-сателити",
+    "wrong": [
+      "Месечината",
+      "Телескоп",
+      "Радар на авион"
+    ],
+    "explanation": "Сигналот доаѓа од околу 20 000 km.",
+    "en": {
+      "question": "What does your phone use to find your location?",
+      "answer": "GPS satellites",
+      "wrong": [
+        "The Moon",
+        "A telescope",
+        "An aircraft radar"
+      ],
+      "explanation": "The signal comes from about 20,000 km."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Како сателитите помагаат во временската прогноза?",
+    "answer": "Снимаат облаци и бури од високо",
+    "wrong": [
+      "Ги туркаат облаците",
+      "Создаваат дожд",
+      "Го мерат времето со часовник"
+    ],
+    "explanation": "Можат да следат урагани.",
+    "en": {
+      "question": "How do satellites help weather forecasts?",
+      "answer": "They photograph clouds and storms from above",
+      "wrong": [
+        "They push clouds",
+        "They create rain",
+        "They measure time with a clock"
+      ],
+      "explanation": "They can track hurricanes."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Од каде сателитите најчесто добиваат енергија?",
+    "answer": "Од Сончеви панели",
+    "wrong": [
+      "Од бензин",
+      "Од ветер",
+      "Од кабел од Земјата"
+    ],
+    "explanation": "Имаат и батерии за во сенка.",
+    "en": {
+      "question": "Where do satellites usually get energy?",
+      "answer": "Solar panels",
+      "wrong": [
+        "Petrol",
+        "Wind",
+        "A cable from Earth"
+      ],
+      "explanation": "Batteries cover time in shadow."
+    }
+  },
+  {
+    "category": "Сателити",
+    "question": "Што е вселенски отпад?",
+    "answer": "Стари делови од сателити и ракети во орбита",
+    "wrong": [
+      "Прашина на Марс",
+      "Облаци од вода",
+      "Метеорити"
+    ],
+    "explanation": "Опасен е за вселенските летала.",
+    "en": {
+      "question": "What is space debris?",
+      "answer": "Old satellite and rocket parts in orbit",
+      "wrong": [
+        "Dust on Mars",
+        "Clouds of water",
+        "Meteorites"
+      ],
+      "explanation": "It is dangerous for spacecraft."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "Што значи кратенката ISS?",
+    "answer": "Меѓународна вселенска станица",
+    "wrong": [
+      "Интернет-сервис за ѕвезди",
+      "Институт за Сонце",
+      "Истражување на Сатурн"
+    ],
+    "explanation": "Заеднички проект на 15 земји.",
+    "en": {
+      "question": "What does ISS stand for?",
+      "answer": "International Space Station",
+      "wrong": [
+        "Internet Star Service",
+        "Institute of the Sun and Stars",
+        "Inner Saturn Survey"
+      ],
+      "explanation": "A joint project of 15 countries."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "За колку време Меѓународната вселенска станица ја обиколува Земјата?",
+    "answer": "Околу 90 минути",
+    "wrong": [
+      "24 часа",
+      "1 месец",
+      "1 година"
+    ],
+    "explanation": "Астронаутите гледаат 16 изгрејсонца дневно.",
+    "en": {
+      "question": "How long does the International Space Station take to circle Earth?",
+      "answer": "About 90 minutes",
+      "wrong": [
+        "24 hours",
+        "1 month",
+        "1 year"
+      ],
+      "explanation": "Astronauts see 16 sunrises a day."
+    }
+  },
+  {
+    "category": "Станици",
+    "question": "На која приближна висина лета Меѓународната вселенска станица?",
+    "answer": "400 km",
+    "wrong": [
+      "10 km",
+      "36 000 km",
+      "384 000 km"
+    ],
+    "explanation": "Авионите летаат на околу 10 km.",
+    "en": {
+      "question": "At about what height does the International Space Station fly?",
+      "answer": "400 km",
+      "wrong": [
+        "10 km",
+        "36,000 km",
+        "384,000 km"
+      ],
+      "explanation": "Planes fly at about 10 km."
+    }
+  },
+  {
+    "category": "Агенции",
+    "question": "Како се вика американската вселенска агенција?",
+    "answer": "НАСА",
+    "wrong": [
+      "ЕСА",
+      "ФИФА",
+      "УНЕСКО"
+    ],
+    "explanation": "Основана во 1958 година.",
+    "en": {
+      "question": "What is the American space agency called?",
+      "answer": "NASA",
+      "wrong": [
+        "ESA",
+        "FIFA",
+        "UNESCO"
+      ],
+      "explanation": "Founded in 1958."
+    }
+  },
+  {
+    "category": "Агенции",
+    "question": "Што е ESA?",
+    "answer": "Европска вселенска агенција",
+    "wrong": [
+      "Египетска станица",
+      "Енергија од Сонцето",
+      "Екипа астронаути"
+    ],
+    "explanation": "Седиштето е во Париз.",
+    "en": {
+      "question": "What is ESA?",
+      "answer": "The European Space Agency",
+      "wrong": [
+        "The Egyptian Station",
+        "Energy from the Sun",
+        "An astronaut crew"
+      ],
+      "explanation": "Its headquarters are in Paris."
+    }
+  },
+  {
+    "category": "Агенции",
+    "question": "Од кое место во Флорида се лансирани мисиите „Аполо“?",
+    "answer": "Од вселенскиот центар „Кенеди“",
+    "wrong": [
+      "Од Мајами Бич",
+      "Од Дизниленд",
+      "Од Њујорк"
+    ],
+    "explanation": "На Кејп Канаверал и околу него.",
+    "en": {
+      "question": "From where in Florida were Apollo missions launched?",
+      "answer": "Kennedy Space Center",
+      "wrong": [
+        "Miami Beach",
+        "Disney World",
+        "New York"
+      ],
+      "explanation": "Near Cape Canaveral."
+    }
+  },
+  {
+    "category": "Агенции",
+    "question": "Од кој космодром во Казахстан полетал Гагарин?",
+    "answer": "Бајконур",
+    "wrong": [
+      "Хјустон",
+      "Куру",
+      "Кејп Канаверал"
+    ],
+    "explanation": "Најстариот космодром во светот.",
+    "en": {
+      "question": "From which spaceport in Kazakhstan did Gagarin take off?",
+      "answer": "Baikonur",
+      "wrong": [
+        "Houston",
+        "Kourou",
+        "Cape Canaveral"
+      ],
+      "explanation": "The world's oldest spaceport."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што се случува со свеќа на вселенската станица кога гори?",
+    "answer": "Пламенот е топчест и синкав",
+    "wrong": [
+      "Пламенот е долг и жолт",
+      "Гасне веднаш секогаш",
+      "Станува зелен"
+    ],
+    "explanation": "Топлиот воздух не се крева нагоре.",
+    "en": {
+      "question": "What does a candle flame look like on the space station?",
+      "answer": "Round and bluish",
+      "wrong": [
+        "Long and yellow",
+        "Flat and black",
+        "Green"
+      ],
+      "explanation": "Hot air does not rise there."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Зошто астронаутите се малку повисоки во вселената?",
+    "answer": "'Рбетот се растегнува без притисок",
+    "wrong": [
+      "Јадат повеќе",
+      "Таму е потопло",
+      "Скафандерот ги растегнува"
+    ],
+    "explanation": "До околу 3%, а потоа се враќаат.",
+    "en": {
+      "question": "Why are astronauts slightly taller in space?",
+      "answer": "The spine stretches without pressure",
+      "wrong": [
+        "They eat more",
+        "It is warmer there",
+        "The suit stretches them"
+      ],
+      "explanation": "By up to about 3%, then they shrink back."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што се случува со солзите во вселената?",
+    "answer": "Се собираат во топче на окото",
+    "wrong": [
+      "Паѓаат надолу",
+      "Летаат во ќош",
+      "Се претвораат во мраз"
+    ],
+    "explanation": "Нема што да ги повлече надолу.",
+    "en": {
+      "question": "What happens to tears in space?",
+      "answer": "They form a ball on the eye",
+      "wrong": [
+        "They run down",
+        "They fly into a corner",
+        "They turn to ice"
+      ],
+      "explanation": "Nothing pulls them down."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој автомобил SpaceX го прати во вселената во 2018 година?",
+    "answer": "Тесла Роадстер",
+    "wrong": [
+      "Форд Мустанг",
+      "Фијат 500",
+      "Југо"
+    ],
+    "explanation": "На воланот седи кукла „Стармен“.",
+    "en": {
+      "question": "Which car did SpaceX send into space in 2018?",
+      "answer": "A Tesla Roadster",
+      "wrong": [
+        "A Ford Mustang",
+        "A Fiat 500",
+        "A Yugo"
+      ],
+      "explanation": "A dummy called \"Starman\" sits at the wheel."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кое од овие може да се види од орбита со голо око?",
+    "answer": "Светлата на градовите ноќе",
+    "wrong": [
+      "Поединечен човек",
+      "Натпис на табла",
+      "Мравка"
+    ],
+    "explanation": "Кинескиот ѕид тешко се гледа.",
+    "en": {
+      "question": "Which of these can be seen from orbit with the naked eye?",
+      "answer": "City lights at night",
+      "wrong": [
+        "A single person",
+        "A road sign",
+        "An ant"
+      ],
+      "explanation": "The Great Wall of China is hard to see."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Колку пати приближно астронаутите на станицата за еден ден гледаат изгрејсонце?",
+    "answer": "16",
+    "wrong": [
+      "1",
+      "2",
+      "100"
+    ],
+    "explanation": "Обиколуваат за околу 90 минути.",
+    "en": {
+      "question": "About how many sunrises do station astronauts see a day?",
+      "answer": "16",
+      "wrong": [
+        "1",
+        "2",
+        "100"
+      ],
+      "explanation": "One orbit takes about 90 minutes."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Како се вика местото каде според договор почнува вселената?",
+    "answer": "Карманова линија",
+    "wrong": [
+      "Екватор",
+      "Гринич",
+      "Озонска обвивка"
+    ],
+    "explanation": "На висина од 100 km.",
+    "en": {
+      "question": "What is the agreed line where space begins called?",
+      "answer": "The Kármán line",
+      "wrong": [
+        "The equator",
+        "Greenwich",
+        "The ozone layer"
+      ],
+      "explanation": "At 100 km altitude."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кои животни први се вратија живи од орбита, во 1960 година?",
+    "answer": "Кучињата Белка и Стрелка",
+    "wrong": [
+      "Мачката Фелисет",
+      "Мајмунот Хам",
+      "Лајка"
+    ],
+    "explanation": "Советски лет.",
+    "en": {
+      "question": "Which animals first returned alive from orbit, in 1960?",
+      "answer": "The dogs Belka and Strelka",
+      "wrong": [
+        "The cat Félicette",
+        "The chimp Ham",
+        "Laika"
+      ],
+      "explanation": "A Soviet flight."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Колку траел летот на Гагарин?",
+    "answer": "Околу 108 минути",
+    "wrong": [
+      "10 дена",
+      "5 минути",
+      "24 часа"
+    ],
+    "explanation": "Една обиколка околу Земјата.",
+    "en": {
+      "question": "How long did Gagarin's flight last?",
+      "answer": "About 108 minutes",
+      "wrong": [
+        "10 days",
+        "5 minutes",
+        "24 hours"
+      ],
+      "explanation": "One orbit of Earth."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Со кој модул Армстронг и Олдрин слетале на Месечината?",
+    "answer": "„Игл“ (Орел)",
+    "wrong": [
+      "„Колумбија“",
+      "„Восток“",
+      "„Дискавери“"
+    ],
+    "explanation": "„Орелот слета“.",
+    "en": {
+      "question": "In which module did Armstrong and Aldrin land on the Moon?",
+      "answer": "Eagle",
+      "wrong": [
+        "Columbia",
+        "Vostok",
+        "Discovery"
+      ],
+      "explanation": "\"The Eagle has landed.\""
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Која мисија не слетала на Месечината поради експлозија, но екипажот се спасил?",
+    "answer": "„Аполо 13“",
+    "wrong": [
+      "„Аполо 11“",
+      "„Аполо 17“",
+      "„Сојуз 1“"
+    ],
+    "explanation": "Има и познат филм за неа.",
+    "en": {
+      "question": "Which mission missed its Moon landing after an explosion, but the crew survived?",
+      "answer": "Apollo 13",
+      "wrong": [
+        "Apollo 11",
+        "Apollo 17",
+        "Soyuz 1"
+      ],
+      "explanation": "A famous film tells the story."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Со кое летало Гагарин влезе во орбита?",
+    "answer": "„Восток 1“",
+    "wrong": [
+      "„Аполо 8“",
+      "„Шенџоу 5“",
+      "„Меркјури 3“"
+    ],
+    "explanation": "„Восток“ на руски значи исток.",
+    "en": {
+      "question": "Which craft carried Gagarin into orbit?",
+      "answer": "Vostok 1",
+      "wrong": [
+        "Apollo 8",
+        "Shenzhou 5",
+        "Mercury 3"
+      ],
+      "explanation": "\"Vostok\" is Russian for east."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Која земја во 2003 година стана трета што со своја ракета испрати човек во вселената?",
+    "answer": "Кина",
+    "wrong": [
+      "Индија",
+      "Јапонија",
+      "Бразил"
+    ],
+    "explanation": "Јанг Ливеи летал со „Шенџоу 5“.",
+    "en": {
+      "question": "Which country in 2003 became the third to launch a person on its own rocket?",
+      "answer": "China",
+      "wrong": [
+        "India",
+        "Japan",
+        "Brazil"
+      ],
+      "explanation": "Yang Liwei flew on Shenzhou 5."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Што носи товарен вселенски брод на станицата?",
+    "answer": "Храна, опрема и научни опити",
+    "wrong": [
+      "Песок и камења",
+      "Возила за продажба",
+      "Вода од Месечината"
+    ],
+    "explanation": "Често лета без екипаж.",
+    "en": {
+      "question": "What does a cargo spacecraft bring to the station?",
+      "answer": "Food, equipment and experiments",
+      "wrong": [
+        "Sand and stones",
+        "Cars for sale",
+        "Water from the Moon"
+      ],
+      "explanation": "It often flies without a crew."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Како комуницираат астронаутите надвор од станицата?",
+    "answer": "Преку радио во шлемот",
+    "wrong": [
+      "Со викање",
+      "Со писма",
+      "Со звук низ вселената"
+    ],
+    "explanation": "Звукот не патува во празен простор.",
+    "en": {
+      "question": "How do astronauts talk outside the station?",
+      "answer": "By radio in the helmet",
+      "wrong": [
+        "By shouting",
+        "By letter",
+        "By sound through space"
+      ],
+      "explanation": "Sound does not travel in empty space."
+    }
+  },
+  {
+    "category": "Почетоци",
+    "question": "Каде се наоѓа контролниот центар на НАСА за летови со луѓе?",
+    "answer": "Во Хјустон",
+    "wrong": [
+      "Во Париз",
+      "Во Токио",
+      "Во Лос Анџелес"
+    ],
+    "explanation": "Затоа астронаутите велат „Хјустон“.",
+    "en": {
+      "question": "Where is NASA's mission control for human flights?",
+      "answer": "In Houston",
+      "wrong": [
+        "In Paris",
+        "In Tokyo",
+        "In Los Angeles"
+      ],
+      "explanation": "That is why astronauts say \"Houston\"."
+    }
+  }
+]

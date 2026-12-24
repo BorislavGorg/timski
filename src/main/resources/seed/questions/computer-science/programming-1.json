@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Променливи и типови",
+    "question": "Што е променлива во програмирањето?",
+    "answer": "Именувано место во кое се чува вредност",
+    "wrong": [
+      "Команда што ја завршува програмата",
+      "Грешка што се појавува повремено",
+      "Датотека со изворен код"
+    ],
+    "explanation": "Вредноста може да се чита и менува преку името, на пример `x = 5`, па `x = 6`.",
+    "en": {
+      "question": "What is a variable in programming?",
+      "answer": "A named place that stores a value",
+      "wrong": [
+        "A command that ends the program",
+        "An error that appears occasionally",
+        "A file with source code"
+      ],
+      "explanation": "The value can be read and changed through its name, for example `x = 5` and then `x = 6`."
+    }
+  },
+  {
+    "category": "Променливи и типови",
+    "question": "Кој тип е најсоодветен за името на корисникот?",
+    "answer": "Текст (string)",
+    "wrong": [
+      "Цел број (int)",
+      "Децимален број (double)",
+      "Логичка вредност (boolean)"
+    ],
+    "explanation": "Имињата се низи од знаци, па се чуваат како текст.",
+    "en": {
+      "question": "Which type is most suitable for a user's name?",
+      "answer": "Text (string)",
+      "wrong": [
+        "Whole number (int)",
+        "Decimal number (double)",
+        "Logical value (boolean)"
+      ],
+      "explanation": "Names are sequences of characters, so they are stored as text."
+    }
+  },
+  {
+    "category": "Променливи и типови",
+    "question": "Кои вредности може да ги има променлива од логички (boolean) тип?",
+    "answer": "Точно и неточно",
+    "wrong": [
+      "Од 1 до 10",
+      "Кој било текст",
+      "Само нула"
+    ],
+    "explanation": "Логичките вредности се користат во услови: дали нешто важи или не важи.",
+    "en": {
+      "question": "Which values can a boolean variable have?",
+      "answer": "True and false",
+      "wrong": [
+        "From 1 to 10",
+        "Any text",
+        "Only zero"
+      ],
+      "explanation": "Boolean values are used in conditions: whether something holds or not."
+    }
+  },
+  {
+    "category": "Променливи и типови",
+    "question": "Која е вредноста на `x` по овие редови?\n```\nx = 5\nx = x + 3\n```",
+    "answer": "8",
+    "wrong": [
+      "5",
+      "3",
+      "53"
+    ],
+    "explanation": "Прво се пресметува десната страна (5 + 3), па резултатот се запишува во `x`.",
+    "en": {
+      "question": "What is the value of `x` after these lines?\n```\nx = 5\nx = x + 3\n```",
+      "answer": "8",
+      "wrong": [
+        "5",
+        "3",
+        "53"
+      ],
+      "explanation": "The right side (5 + 3) is computed first, then the result is stored in `x`."
+    }
+  },
+  {
+    "category": "Променливи и типови",
+    "question": "Што прави знакот `=` во повеќето програмски јазици?",
+    "answer": "Доделува вредност на променлива",
+    "wrong": [
+      "Проверува дали две вредности се еднакви",
+      "Собира два броја",
+      "Означува коментар"
+    ],
+    "explanation": "За споредба најчесто се користи `==`.",
+    "en": {
+      "question": "What does the `=` sign do in most programming languages?",
+      "answer": "It assigns a value to a variable",
+      "wrong": [
+        "It checks whether two values are equal",
+        "It adds two numbers",
+        "It marks a comment"
+      ],
+      "explanation": "Comparison is usually written `==`."
+    }
+  },
+  {
+    "category": "Променливи и типови",
+    "question": "Кој резултат се добива кога ќе се спојат текстовите \"5\" и \"3\"?",
+    "answer": "\"53\"",
+    "wrong": [
+      "\"8\"",
+      "\"15\"",
+      "\"2\""
+    ],
+    "explanation": "Наводниците значат дека тоа е текст, па знаците само се редат еден по друг.",
+    "en": {
+      "question": "What is the result of joining the texts \"5\" and \"3\"?",
+      "answer": "\"53\"",
+      "wrong": [
+        "\"8\"",
+        "\"15\"",
+        "\"2\""
+      ],
+      "explanation": "The quotation marks mean this is text, so the characters are simply placed one after another."
+    }
+  },
+  {
+    "category": "Променливи и типови",
+    "question": "Што е константа?",
+    "answer": "Вредност што не се менува додека работи програмата",
+    "wrong": [
+      "Променлива што секогаш е 0",
+      "Број што се внесува од тастатура",
+      "Име на функција"
+    ],
+    "explanation": "На пример бројот π или бројот на денови во неделата.",
+    "en": {
+      "question": "What is a constant?",
+      "answer": "A value that does not change while the program runs",
+      "wrong": [
+        "A variable that is always 0",
+        "A number entered from the keyboard",
+        "The name of a function"
+      ],
+      "explanation": "For example the number π or the number of days in a week."
+    }
+  },
+  {
+    "category": "Променливи и типови",
+    "question": "Кое од овие имиња е најјасно за променлива што чува возраст?",
+    "answer": "vozrast",
+    "wrong": [
+      "x1",
+      "podatok",
+      "a"
+    ],
+    "explanation": "Доброто име кажува што содржи променливата, па кодот се чита полесно.",
+    "en": {
+      "question": "Which of these names is clearest for a variable that stores an age?",
+      "answer": "age",
+      "wrong": [
+        "x1",
+        "data",
+        "a"
+      ],
+      "explanation": "A good name says what the variable contains, which makes the code easier to read."
+    }
+  },
+  {
+    "category": "Променливи и типови",
+    "question": "Колку вредности чуваат по извршувањето:\n```\na = 2\nb = a\na = 7\n```",
+    "answer": "a е 7, b е 2",
+    "wrong": [
+      "a е 7, b е 7",
+      "a е 2, b е 2",
+      "a е 2, b е 7"
+    ],
+    "explanation": "Во `b` е ископирана тогашната вредност на `a`; подоцнежната промена на `a` не влијае на `b`.",
+    "en": {
+      "question": "What do the variables hold after this runs?\n```\na = 2\nb = a\na = 7\n```",
+      "answer": "a is 7, b is 2",
+      "wrong": [
+        "a is 7, b is 7",
+        "a is 2, b is 2",
+        "a is 2, b is 7"
+      ],
+      "explanation": "`b` received a copy of the value `a` had then; changing `a` later does not affect `b`."
+    }
+  },
+  {
+    "category": "Оператори",
+    "question": "Што враќа операторот `%` (остаток при делење) за `17 % 5`?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "3.4",
+      "85"
+    ],
+    "explanation": "17 = 3 · 5 + 2, па остатокот е 2.",
+    "en": {
+      "question": "What does the `%` (remainder) operator return for `17 % 5`?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "3.4",
+        "85"
+      ],
+      "explanation": "17 = 3 · 5 + 2, so the remainder is 2."
+    }
+  },
+  {
+    "category": "Оператори",
+    "question": "Како се проверува дали бројот `n` е парен?",
+    "answer": "`n % 2 == 0`",
+    "wrong": [
+      "`n / 2 == 0`",
+      "`n * 2 == 0`",
+      "`n - 2 == 0`"
+    ],
+    "explanation": "Парните броеви се делат со 2 без остаток.",
+    "en": {
+      "question": "How do you check whether the number `n` is even?",
+      "answer": "`n % 2 == 0`",
+      "wrong": [
+        "`n / 2 == 0`",
+        "`n * 2 == 0`",
+        "`n - 2 == 0`"
+      ],
+      "explanation": "Even numbers divide by 2 without a remainder."
+    }
+  },
+  {
+    "category": "Оператори",
+    "question": "Колку е `2 + 3 * 4` во повеќето програмски јазици?",
+    "answer": "14",
+    "wrong": [
+      "20",
+      "24",
+      "9"
+    ],
+    "explanation": "Множењето има предност пред собирањето, исто како во математиката.",
+    "en": {
+      "question": "What is `2 + 3 * 4` in most programming languages?",
+      "answer": "14",
+      "wrong": [
+        "20",
+        "24",
+        "9"
+      ],
+      "explanation": "Multiplication comes before addition, just as in mathematics."
+    }
+  },
+  {
+    "category": "Оператори",
+    "question": "Што значи операторот `!=`?",
+    "answer": "Не е еднакво",
+    "wrong": [
+      "Еднакво",
+      "Факториел",
+      "Поголемо или еднакво"
+    ],
+    "explanation": "На пример `5 != 3` е точно.",
+    "en": {
+      "question": "What does the `!=` operator mean?",
+      "answer": "Not equal",
+      "wrong": [
+        "Equal",
+        "Factorial",
+        "Greater than or equal"
+      ],
+      "explanation": "For example `5 != 3` is true."
+    }
+  },
+  {
+    "category": "Оператори",
+    "question": "Кој израз е точен кога `x` е 7?",
+    "answer": "`x > 5 и x < 10`",
+    "wrong": [
+      "`x > 10`",
+      "`x < 5 или x > 9`",
+      "`x == 5`"
+    ],
+    "explanation": "7 е поголемо од 5 и помало од 10, па двата дела важат.",
+    "en": {
+      "question": "Which expression is true when `x` is 7?",
+      "answer": "`x > 5 and x < 10`",
+      "wrong": [
+        "`x > 10`",
+        "`x < 5 or x > 9`",
+        "`x == 5`"
+      ],
+      "explanation": "7 is greater than 5 and less than 10, so both parts hold."
+    }
+  },
+  {
+    "category": "Оператори",
+    "question": "Што прави `i = i + 1`?",
+    "answer": "Ја зголемува вредноста на i за 1",
+    "wrong": [
+      "Проверува дали i е еднакво на i + 1",
+      "Ја брише променливата i",
+      "Предизвикува грешка бидејќи равенката не е точна"
+    ],
+    "explanation": "Ова не е равенка, туку наредба: старата вредност плус 1 се запишува назад во i.",
+    "en": {
+      "question": "What does `i = i + 1` do?",
+      "answer": "It increases the value of i by 1",
+      "wrong": [
+        "It checks whether i equals i + 1",
+        "It deletes the variable i",
+        "It causes an error because the equation is false"
+      ],
+      "explanation": "This is not an equation but an instruction: the old value plus 1 is written back to i."
+    }
+  },
+  {
+    "category": "Оператори",
+    "question": "Колку е резултатот од целобројното делење 7 со 2?",
+    "answer": "3",
+    "wrong": [
+      "3.5",
+      "4",
+      "1"
+    ],
+    "explanation": "Кај целобројното делење децималниот дел се отфрла.",
+    "en": {
+      "question": "What is the result of integer division of 7 by 2?",
+      "answer": "3",
+      "wrong": [
+        "3.5",
+        "4",
+        "1"
+      ],
+      "explanation": "Integer division discards the fractional part."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "За што служи наредбата `if`?",
+    "answer": "За извршување код само ако важи услов",
+    "wrong": [
+      "За повторување код точно десет пати",
+      "За запишување коментар",
+      "За создавање нова датотека"
+    ],
+    "explanation": "Ако условот не важи, блокот се прескокнува или се извршува делот `else`.",
+    "en": {
+      "question": "What is the `if` statement for?",
+      "answer": "Running code only if a condition holds",
+      "wrong": [
+        "Repeating code exactly ten times",
+        "Writing a comment",
+        "Creating a new file"
+      ],
+      "explanation": "If the condition does not hold, the block is skipped or the `else` part runs."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Што ќе се испечати ако поени = 45?\n```\nако поени >= 50:\n    печати \"Положи\"\nинаку:\n    печати \"Пробај пак\"\n```",
+    "answer": "Пробај пак",
+    "wrong": [
+      "Положи",
+      "Положи Пробај пак",
+      "Ништо"
+    ],
+    "explanation": "45 не е поголемо или еднакво на 50, па се извршува делот „инаку“.",
+    "en": {
+      "question": "What is printed if points = 45?\n```\nif points >= 50:\n    print \"Passed\"\nelse:\n    print \"Try again\"\n```",
+      "answer": "Try again",
+      "wrong": [
+        "Passed",
+        "Passed Try again",
+        "Nothing"
+      ],
+      "explanation": "45 is not greater than or equal to 50, so the \"else\" part runs."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Кога се извршува блокот `else`?",
+    "answer": "Кога условот во `if` не е исполнет",
+    "wrong": [
+      "Секогаш по блокот `if`",
+      "Само кога има грешка",
+      "Кога условот е исполнет двапати"
+    ],
+    "explanation": "Од двата блока `if` и `else` секогаш се извршува точно еден.",
+    "en": {
+      "question": "When does the `else` block run?",
+      "answer": "When the `if` condition is not met",
+      "wrong": [
+        "Always after the `if` block",
+        "Only when there is an error",
+        "When the condition is met twice"
+      ],
+      "explanation": "Exactly one of the `if` and `else` blocks always runs."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Билетот е бесплатен за помлади од 6 и постари од 65 години. Кој услов е точен?",
+    "answer": "возраст < 6 или возраст > 65",
+    "wrong": [
+      "возраст < 6 и возраст > 65",
+      "возраст > 6 или возраст < 65",
+      "возраст > 6 и возраст < 65"
+    ],
+    "explanation": "Никој не може да биде истовремено помлад од 6 и постар од 65, па мора „или“.",
+    "en": {
+      "question": "A ticket is free for people under 6 and over 65. Which condition is correct?",
+      "answer": "age < 6 or age > 65",
+      "wrong": [
+        "age < 6 and age > 65",
+        "age > 6 or age < 65",
+        "age > 6 and age < 65"
+      ],
+      "explanation": "Nobody can be both under 6 and over 65, so \"or\" is needed."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Што ќе се испечати за x = 15?\n```\nако x > 10: печати \"A\"\nако x > 5: печати \"B\"\n```",
+    "answer": "A и B",
+    "wrong": [
+      "Само A",
+      "Само B",
+      "Ништо"
+    ],
+    "explanation": "Двете наредби „ако“ се независни, а 15 ги исполнува двата услови.",
+    "en": {
+      "question": "What is printed for x = 15?\n```\nif x > 10: print \"A\"\nif x > 5: print \"B\"\n```",
+      "answer": "A and B",
+      "wrong": [
+        "Only A",
+        "Only B",
+        "Nothing"
+      ],
+      "explanation": "The two \"if\" statements are independent, and 15 meets both conditions."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Кој услов проверува дали бројот е од 1 до 5, вклучувајќи ги и нив?",
+    "answer": "`x >= 1 и x <= 5`",
+    "wrong": [
+      "`x > 1 и x < 5`",
+      "`x >= 1 или x <= 5`",
+      "`x == 1 и x == 5`"
+    ],
+    "explanation": "Знаците `>=` и `<=` ги вклучуваат границите, а двата услова мора да важат.",
+    "en": {
+      "question": "Which condition checks that a number is from 1 to 5, inclusive?",
+      "answer": "`x >= 1 and x <= 5`",
+      "wrong": [
+        "`x > 1 and x < 5`",
+        "`x >= 1 or x <= 5`",
+        "`x == 1 and x == 5`"
+      ],
+      "explanation": "The signs `>=` and `<=` include the limits, and both conditions must hold."
+    }
+  },
+  {
+    "category": "Циклуси",
+    "question": "За што служи циклус (loop)?",
+    "answer": "За повторување на дел од кодот",
+    "wrong": [
+      "За делење на програмата во датотеки",
+      "За споредба на два текста",
+      "За чување податоци на диск"
+    ],
+    "explanation": "Наместо истиот ред да се пишува сто пати, се пишува еднаш во циклус.",
+    "en": {
+      "question": "What is a loop for?",
+      "answer": "Repeating a part of the code",
+      "wrong": [
+        "Splitting a program into files",
+        "Comparing two texts",
+        "Saving data to disk"
+      ],
+      "explanation": "Instead of writing the same line a hundred times, you write it once in a loop."
+    }
+  },
+  {
+    "category": "Циклуси",
+    "question": "Колку пати ќе се испечати „Здраво“?\n```\nза i од 1 до 4:\n    печати \"Здраво\"\n```",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "1"
+    ],
+    "explanation": "Променливата i ги добива вредностите 1, 2, 3 и 4.",
+    "en": {
+      "question": "How many times is \"Hello\" printed?\n```\nfor i from 1 to 4:\n    print \"Hello\"\n```",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "1"
+      ],
+      "explanation": "The variable i takes the values 1, 2, 3 and 4."
+    }
+  },
+  {
+    "category": "Циклуси",
+    "question": "Која е вредноста на `zbir` на крајот?\n```\nzbir = 0\nza i od 1 do 4:\n    zbir = zbir + i\n```",
+    "answer": "10",
+    "wrong": [
+      "4",
+      "6",
+      "24"
+    ],
+    "explanation": "1 + 2 + 3 + 4 = 10.",
+    "en": {
+      "question": "What is the value of `sum` at the end?\n```\nsum = 0\nfor i from 1 to 4:\n    sum = sum + i\n```",
+      "answer": "10",
+      "wrong": [
+        "4",
+        "6",
+        "24"
+      ],
+      "explanation": "1 + 2 + 3 + 4 = 10."
+    }
+  },
+  {
+    "category": "Циклуси",
+    "question": "Кога завршува циклусот `while`?",
+    "answer": "Кога условот ќе стане неточен",
+    "wrong": [
+      "По точно десет повторувања",
+      "Кога ќе се притисне копче",
+      "Никогаш"
+    ],
+    "explanation": "Условот се проверува пред секое повторување.",
+    "en": {
+      "question": "When does a `while` loop end?",
+      "answer": "When its condition becomes false",
+      "wrong": [
+        "After exactly ten repetitions",
+        "When a key is pressed",
+        "Never"
+      ],
+      "explanation": "The condition is checked before every repetition."
+    }
+  },
+  {
+    "category": "Циклуси",
+    "question": "Што ќе се испечати?\n```\nn = 3\nдодека n > 0:\n    печати n\n    n = n - 1\n```",
+    "answer": "3 2 1",
+    "wrong": [
+      "3 2 1 0",
+      "1 2 3",
+      "3 3 3"
+    ],
+    "explanation": "Кога n ќе стане 0, условот n > 0 повеќе не важи.",
+    "en": {
+      "question": "What is printed?\n```\nn = 3\nwhile n > 0:\n    print n\n    n = n - 1\n```",
+      "answer": "3 2 1",
+      "wrong": [
+        "3 2 1 0",
+        "1 2 3",
+        "3 3 3"
+      ],
+      "explanation": "When n becomes 0 the condition n > 0 no longer holds."
+    }
+  },
+  {
+    "category": "Циклуси",
+    "question": "Што прави наредбата `break` во циклус?",
+    "answer": "Веднаш го прекинува циклусот",
+    "wrong": [
+      "Го прескокнува само тековното повторување",
+      "Го започнува циклусот одново",
+      "Ја запира целата програма за една секунда"
+    ],
+    "explanation": "За прескокнување на тековното повторување служи `continue`.",
+    "en": {
+      "question": "What does the `break` statement do in a loop?",
+      "answer": "It ends the loop immediately",
+      "wrong": [
+        "It skips only the current repetition",
+        "It restarts the loop",
+        "It pauses the whole program for one second"
+      ],
+      "explanation": "To skip the current repetition you use `continue`."
+    }
+  },
+  {
+    "category": "Циклуси",
+    "question": "Кој циклус е најприроден кога однапред се знае бројот на повторувања?",
+    "answer": "`for`",
+    "wrong": [
+      "`while`",
+      "`if`",
+      "`switch`"
+    ],
+    "explanation": "Кај `for` бројачот, границата и чекорот се на едно место.",
+    "en": {
+      "question": "Which loop is most natural when the number of repetitions is known in advance?",
+      "answer": "`for`",
+      "wrong": [
+        "`while`",
+        "`if`",
+        "`switch`"
+      ],
+      "explanation": "In a `for` loop the counter, limit and step are all in one place."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што е функција во програма?",
+    "answer": "Именуван дел код што може да се повика повеќепати",
+    "wrong": [
+      "Список од сите променливи",
+      "Грешка во пресметката",
+      "Програма за цртање графици"
+    ],
+    "explanation": "Функцијата прима влезни податоци, прави нешто и може да врати резултат.",
+    "en": {
+      "question": "What is a function in a program?",
+      "answer": "A named piece of code that can be called many times",
+      "wrong": [
+        "A list of all variables",
+        "An error in a calculation",
+        "A program for drawing graphs"
+      ],
+      "explanation": "A function takes inputs, does something and can return a result."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Како се викаат вредностите што ѝ се предаваат на функцијата?",
+    "answer": "Аргументи",
+    "wrong": [
+      "Коментари",
+      "Циклуси",
+      "Исклучоци"
+    ],
+    "explanation": "Во `saberi(2, 3)` аргументи се 2 и 3.",
+    "en": {
+      "question": "What are the values passed to a function called?",
+      "answer": "Arguments",
+      "wrong": [
+        "Comments",
+        "Loops",
+        "Exceptions"
+      ],
+      "explanation": "In `add(2, 3)` the arguments are 2 and 3."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што прави наредбата `return`?",
+    "answer": "Ја завршува функцијата и враќа резултат",
+    "wrong": [
+      "Ја повикува функцијата одново",
+      "Печати текст на екранот",
+      "Ја брише функцијата"
+    ],
+    "explanation": "Кодот по `return` во истиот блок не се извршува.",
+    "en": {
+      "question": "What does the `return` statement do?",
+      "answer": "It ends the function and gives back a result",
+      "wrong": [
+        "It calls the function again",
+        "It prints text on the screen",
+        "It deletes the function"
+      ],
+      "explanation": "Code after `return` in the same block does not run."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Што враќа `dvojno(dvojno(3))` ако функцијата `dvojno(x)` враќа `x * 2`?",
+    "answer": "12",
+    "wrong": [
+      "6",
+      "9",
+      "18"
+    ],
+    "explanation": "Внатрешниот повик дава 6, а надворешниот 6 · 2 = 12.",
+    "en": {
+      "question": "What does `twice(twice(3))` return if the function `twice(x)` returns `x * 2`?",
+      "answer": "12",
+      "wrong": [
+        "6",
+        "9",
+        "18"
+      ],
+      "explanation": "The inner call gives 6, and the outer one 6 · 2 = 12."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Зошто е добро повторениот код да се стави во функција?",
+    "answer": "Поправката се прави само на едно место",
+    "wrong": [
+      "Програмата тогаш нема грешки",
+      "Функциите секогаш работат побрзо",
+      "Кодот повеќе не треба да се тестира"
+    ],
+    "explanation": "Ако истиот код е копиран на пет места, и грешката мора да се поправи пет пати.",
+    "en": {
+      "question": "Why is it good to put repeated code in a function?",
+      "answer": "A fix is made in only one place",
+      "wrong": [
+        "The program then has no bugs",
+        "Functions always run faster",
+        "The code no longer needs testing"
+      ],
+      "explanation": "If the same code is copied to five places, a bug must also be fixed five times."
+    }
+  },
+  {
+    "category": "Функции",
+    "question": "Каде важи променлива создадена внатре во функција?",
+    "answer": "Само во таа функција",
+    "wrong": [
+      "Во сите програми на компјутерот",
+      "Во целата програма",
+      "Само во првиот ред"
+    ],
+    "explanation": "Ваквата променлива се вика локална и исчезнува кога функцијата ќе заврши.",
+    "en": {
+      "question": "Where is a variable created inside a function valid?",
+      "answer": "Only in that function",
+      "wrong": [
+        "In all programs on the computer",
+        "In the whole program",
+        "Only in the first line"
+      ],
+      "explanation": "Such a variable is called local and disappears when the function ends."
+    }
+  },
+  {
+    "category": "Листи и низи",
+    "question": "Со кој индекс почнуваат низите во јазиците како Java, C и Python?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "−1",
+      "10"
+    ],
+    "explanation": "Првиот елемент е со индекс 0, па последниот во низа од 5 елементи е со индекс 4.",
+    "en": {
+      "question": "Which index do arrays start with in languages such as Java, C and Python?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "−1",
+        "10"
+      ],
+      "explanation": "The first element has index 0, so the last one in an array of 5 has index 4."
+    }
+  },
+  {
+    "category": "Листи и низи",
+    "question": "Кој елемент е `boi[1]` во низата `boi = [\"црвена\", \"сина\", \"бела\"]`?",
+    "answer": "\"сина\"",
+    "wrong": [
+      "\"црвена\"",
+      "\"бела\"",
+      "Грешка"
+    ],
+    "explanation": "Броењето почнува од 0, па индексот 1 е вториот елемент.",
+    "en": {
+      "question": "Which element is `colours[1]` in the array `colours = [\"red\", \"blue\", \"white\"]`?",
+      "answer": "\"blue\"",
+      "wrong": [
+        "\"red\"",
+        "\"white\"",
+        "An error"
+      ],
+      "explanation": "Counting starts from 0, so index 1 is the second element."
+    }
+  },
+  {
+    "category": "Листи и низи",
+    "question": "Кој е последниот важечки индекс во низа со 8 елементи?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "9",
+      "1"
+    ],
+    "explanation": "Индексите се од 0 до 7.",
+    "en": {
+      "question": "What is the last valid index in an array with 8 elements?",
+      "answer": "7",
+      "wrong": [
+        "8",
+        "9",
+        "1"
+      ],
+      "explanation": "The indexes run from 0 to 7."
+    }
+  },
+  {
+    "category": "Листи и низи",
+    "question": "Што се случува најчесто кога ќе се побара елемент со индекс што не постои?",
+    "answer": "Програмата јавува грешка",
+    "wrong": [
+      "Се враќа првиот елемент",
+      "Низата сама се проширува",
+      "Компјутерот се рестартира"
+    ],
+    "explanation": "Во Java тоа е `ArrayIndexOutOfBoundsException`, а во Python `IndexError`.",
+    "en": {
+      "question": "What usually happens when you ask for an element at an index that does not exist?",
+      "answer": "The program reports an error",
+      "wrong": [
+        "The first element is returned",
+        "The array grows by itself",
+        "The computer restarts"
+      ],
+      "explanation": "In Java it is `ArrayIndexOutOfBoundsException`, in Python `IndexError`."
+    }
+  },
+  {
+    "category": "Листи и низи",
+    "question": "Кога е подобро да се користи листа наместо одделни променливи?",
+    "answer": "Кога има многу вредности од ист вид",
+    "wrong": [
+      "Кога има само една вредност",
+      "Кога вредноста е текст",
+      "Кога програмата е кратка"
+    ],
+    "explanation": "Оценките на 30 ученици се чуваат во една листа, а не во 30 променливи.",
+    "en": {
+      "question": "When is it better to use a list instead of separate variables?",
+      "answer": "When there are many values of the same kind",
+      "wrong": [
+        "When there is only one value",
+        "When the value is text",
+        "When the program is short"
+      ],
+      "explanation": "The grades of 30 students go in one list, not in 30 variables."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "За што служат коментарите во кодот?",
+    "answer": "За објаснување наменето за луѓето",
+    "wrong": [
+      "За забрзување на програмата",
+      "За скриени наредби кон процесорот",
+      "За поправање грешки"
+    ],
+    "explanation": "Преведувачот ги прескокнува коментарите.",
+    "en": {
+      "question": "What are comments in code for?",
+      "answer": "Explanations meant for people",
+      "wrong": [
+        "Speeding up the program",
+        "Hidden instructions to the processor",
+        "Fixing errors"
+      ],
+      "explanation": "The compiler or interpreter skips comments."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Заборавена заграда или погрешно напишан клучен збор е пример за:",
+    "answer": "синтаксичка грешка",
+    "wrong": [
+      "логичка грешка",
+      "грешка во податоците",
+      "хардверска грешка"
+    ],
+    "explanation": "Синтаксичката грешка ги крши правилата на јазикот, па програмата не може ни да започне.",
+    "en": {
+      "question": "A missing bracket or a misspelled keyword is an example of a:",
+      "answer": "syntax error",
+      "wrong": [
+        "logic error",
+        "data error",
+        "hardware error"
+      ],
+      "explanation": "A syntax error breaks the rules of the language, so the program cannot even start."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Програмата работи, но за просек на 4 и 6 враќа 7 наместо 5. Каква е грешката?",
+    "answer": "Логичка",
+    "wrong": [
+      "Синтаксичка",
+      "Мрежна",
+      "Хардверска"
+    ],
+    "explanation": "Кодот е правилно напишан, но не го пресметува она што треба, на пример 4 + 6 / 2.",
+    "en": {
+      "question": "A program runs, but for the average of 4 and 6 it returns 7 instead of 5. What kind of error is this?",
+      "answer": "A logic error",
+      "wrong": [
+        "A syntax error",
+        "A network error",
+        "A hardware error"
+      ],
+      "explanation": "The code is written correctly but does not compute what it should, for example 4 + 6 / 2."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Што е псевдокод?",
+    "answer": "Опис на алгоритам со зборови, близок до код",
+    "wrong": [
+      "Код што содржи вирус",
+      "Шифрирана програма",
+      "Код генериран од компајлер"
+    ],
+    "explanation": "Со него се планира решението пред да се напише во вистински јазик.",
+    "en": {
+      "question": "What is pseudocode?",
+      "answer": "A description of an algorithm in words, close to code",
+      "wrong": [
+        "Code that contains a virus",
+        "An encrypted program",
+        "Code generated by a compiler"
+      ],
+      "explanation": "It is used to plan a solution before writing it in a real language."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Што е дебагирање?",
+    "answer": "Барање и отстранување грешки во програмата",
+    "wrong": [
+      "Пишување документација",
+      "Преведување на друг јазик",
+      "Бришење на стари датотеки"
+    ],
+    "explanation": "Често се прави чекор по чекор, следејќи ги вредностите на променливите.",
+    "en": {
+      "question": "What is debugging?",
+      "answer": "Finding and removing errors in a program",
+      "wrong": [
+        "Writing documentation",
+        "Translating into another language",
+        "Deleting old files"
+      ],
+      "explanation": "It is often done step by step while watching the values of variables."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Што е развојна околина (IDE), како IntelliJ IDEA?",
+    "answer": "Програма со уредувач, извршување и дебагер на едно место",
+    "wrong": [
+      "Сервер за чување на кодот",
+      "Програмски јазик за почетници",
+      "Збирка готови функции"
+    ],
+    "explanation": "Таа го истакнува кодот со бои, предлага дополнувања и ги покажува грешките додека пишуваш.",
+    "en": {
+      "question": "What is an integrated development environment (IDE) such as IntelliJ IDEA?",
+      "answer": "A program with an editor, a runner and a debugger in one place",
+      "wrong": [
+        "A server that stores the code",
+        "A programming language for beginners",
+        "A collection of ready-made functions"
+      ],
+      "explanation": "It colours the code, suggests completions and shows errors as you type."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Што е библиотека во програмирањето?",
+    "answer": "Збирка готов код што може да се користи",
+    "wrong": [
+      "Папка со преземени програми",
+      "Список на сите грешки",
+      "Прирачник за јазикот"
+    ],
+    "explanation": "Наместо сам да пишуваш код за датуми или слики, ја користиш библиотеката.",
+    "en": {
+      "question": "What is a library in programming?",
+      "answer": "A collection of ready-made code you can use",
+      "wrong": [
+        "A folder with downloaded programs",
+        "A list of all errors",
+        "A manual for the language"
+      ],
+      "explanation": "Instead of writing your own code for dates or images, you use the library."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Што ќе се испечати?\n```\na = 10\nb = 4\nпечати a - b * 2\n```",
+    "answer": "2",
+    "wrong": [
+      "12",
+      "8",
+      "28"
+    ],
+    "explanation": "Прво се множи 4 · 2 = 8, па 10 − 8 = 2.",
+    "en": {
+      "question": "What is printed?\n```\na = 10\nb = 4\nprint a - b * 2\n```",
+      "answer": "2",
+      "wrong": [
+        "12",
+        "8",
+        "28"
+      ],
+      "explanation": "Multiplication comes first: 4 · 2 = 8, then 10 − 8 = 2."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Програмата бара од корисникот да внесе број, а тој внесува „осум“. Што треба да направи добра програма?",
+    "answer": "Да ја провери вредноста и да побара нов внес",
+    "wrong": [
+      "Да го претвори зборот во 0 без порака",
+      "Да се затвори",
+      "Да продолжи со претходната вредност"
+    ],
+    "explanation": "Влезните податоци секогаш се проверуваат пред да се користат.",
+    "en": {
+      "question": "A program asks for a number and the user types \"eight\". What should a good program do?",
+      "answer": "Check the value and ask again",
+      "wrong": [
+        "Turn the word into 0 without a message",
+        "Close",
+        "Continue with the previous value"
+      ],
+      "explanation": "Input should always be checked before it is used."
+    }
+  },
+  {
+    "category": "Грешки и код",
+    "question": "Колкава е вредноста на `length` за текстот „Скопје“?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "1"
+    ],
+    "explanation": "Должината е бројот на знаци: С, к, о, п, ј, е.",
+    "en": {
+      "question": "What is the `length` of the text \"Skopje\"?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "1"
+      ],
+      "explanation": "The length is the number of characters: S, k, o, p, j, e."
+    }
+  }
+]

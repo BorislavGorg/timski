@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Механика",
+    "question": "Што вели првиот Њутнов закон?",
+    "answer": "Телото мирува или се движи рамномерно праволиниски додека на него не делува сила",
+    "wrong": [
+      "Силата е еднаква на масата помножена со забрзувањето",
+      "Секоја акција има еднаква и спротивна реакција",
+      "Енергијата не се создава ниту се уништува"
+    ],
+    "explanation": "Првиот Њутнов закон се вика и закон за инерција.",
+    "en": {
+      "question": "What does Newton's first law state?",
+      "answer": "An object stays at rest or moves in a straight line at constant speed unless a force acts on it",
+      "wrong": [
+        "Force equals mass multiplied by acceleration",
+        "Every action has an equal and opposite reaction",
+        "Energy is neither created nor destroyed"
+      ],
+      "explanation": "Newton's first law is also called the law of inertia."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Која формула го изразува вториот Њутнов закон?",
+    "answer": "F = m · a",
+    "wrong": [
+      "E = m · c²",
+      "P = U · I",
+      "p = F / S"
+    ],
+    "explanation": "Силата е еднаква на производот од масата и забрзувањето.",
+    "en": {
+      "question": "Which formula expresses Newton's second law?",
+      "answer": "F = m · a",
+      "wrong": [
+        "E = m · c²",
+        "P = U · I",
+        "p = F / S"
+      ],
+      "explanation": "Force equals the product of mass and acceleration."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Колку изнесува забрзувањето при слободно паѓање на Земјата, приближно?",
+    "answer": "9,81 m/s²",
+    "wrong": [
+      "1,62 m/s²",
+      "3,7 m/s²",
+      "24,8 m/s²"
+    ],
+    "explanation": "1,62 m/s² е на Месечината, а 24,8 m/s² на Јупитер.",
+    "en": {
+      "question": "What is the approximate acceleration of free fall on Earth?",
+      "answer": "9.81 m/s²",
+      "wrong": [
+        "1.62 m/s²",
+        "3.7 m/s²",
+        "24.8 m/s²"
+      ],
+      "explanation": "1.62 m/s² is on the Moon and 24.8 m/s² on Jupiter."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Кој научник покажал дека тела со различна маса паѓаат подеднакво брзо ако нема отпор на воздухот?",
+    "answer": "Галилео Галилеј",
+    "wrong": [
+      "Аристотел",
+      "Исак Њутн",
+      "Кристијан Хајгенс"
+    ],
+    "explanation": "Според преданието, Галилеј фрлал предмети од кривата кула во Пиза.",
+    "en": {
+      "question": "Which scientist showed that objects of different mass fall equally fast if there is no air resistance?",
+      "answer": "Galileo Galilei",
+      "wrong": [
+        "Aristotle",
+        "Isaac Newton",
+        "Christiaan Huygens"
+      ],
+      "explanation": "According to legend, Galileo dropped objects from the Leaning Tower of Pisa."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Како се вика производот од масата и брзината на телото?",
+    "answer": "Импулс",
+    "wrong": [
+      "Работа",
+      "Моќност",
+      "Притисок"
+    ],
+    "explanation": "Импулсот (p = m · v) се запазува при судири.",
+    "en": {
+      "question": "What is the product of an object's mass and velocity called?",
+      "answer": "Momentum",
+      "wrong": [
+        "Work",
+        "Power",
+        "Pressure"
+      ],
+      "explanation": "Momentum (p = m · v) is conserved in collisions."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Што е притисок во физиката?",
+    "answer": "Сила што делува нормално на единица површина",
+    "wrong": [
+      "Маса во единица волумен",
+      "Работа во единица време",
+      "Пат во единица време"
+    ],
+    "explanation": "p = F / S, а единицата е паскал (Pa).",
+    "en": {
+      "question": "What is pressure in physics?",
+      "answer": "Force acting perpendicular to a unit of area",
+      "wrong": [
+        "Mass per unit of volume",
+        "Work per unit of time",
+        "Distance per unit of time"
+      ],
+      "explanation": "p = F / S, and the unit is the pascal (Pa)."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Зошто по длабок снег полесно се оди со скии отколку со чевли?",
+    "answer": "Скиите ја распоредуваат тежината на поголема површина",
+    "wrong": [
+      "Скиите ја намалуваат масата на скијачот",
+      "Скиите го зголемуваат триењето",
+      "Снегот под скиите се топи"
+    ],
+    "explanation": "Поголема површина значи помал притисок врз снегот, па не се пропаѓа.",
+    "en": {
+      "question": "Why is it easier to walk on deep snow with skis than with shoes?",
+      "answer": "Skis spread the weight over a larger area",
+      "wrong": [
+        "Skis reduce the skier's mass",
+        "Skis increase friction",
+        "The snow under the skis melts"
+      ],
+      "explanation": "A larger area means less pressure on the snow, so you do not sink in."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Што се случува со периодот на нишалото ако го продолжиме конецот?",
+    "answer": "Се зголемува",
+    "wrong": [
+      "Се намалува",
+      "Останува ист",
+      "Нишалото престанува да осцилира"
+    ],
+    "explanation": "Периодот зависи од должината на нишалото, а не од масата на тегот.",
+    "en": {
+      "question": "What happens to the period of a pendulum if we make the string longer?",
+      "answer": "It increases",
+      "wrong": [
+        "It decreases",
+        "It stays the same",
+        "The pendulum stops swinging"
+      ],
+      "explanation": "The period depends on the length of the pendulum, not on the mass of the weight."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Кој закон вели дека притисокот во затворена течност се пренесува подеднакво во сите правци?",
+    "answer": "Паскаловиот закон",
+    "wrong": [
+      "Архимедовиот закон",
+      "Хуковиот закон",
+      "Омовиот закон"
+    ],
+    "explanation": "На овој принцип работат хидрауличните преси и сопирачките кај автомобилите.",
+    "en": {
+      "question": "Which law states that pressure in an enclosed liquid is transmitted equally in all directions?",
+      "answer": "Pascal's law",
+      "wrong": [
+        "Archimedes' principle",
+        "Hooke's law",
+        "Ohm's law"
+      ],
+      "explanation": "Hydraulic presses and car brakes work on this principle."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Кој закон ја опишува врската меѓу силата и истегнувањето на пружината?",
+    "answer": "Хуковиот закон",
+    "wrong": [
+      "Паскаловиот закон",
+      "Бојловиот закон",
+      "Кулоновиот закон"
+    ],
+    "explanation": "Истегнувањето е пропорционално на силата, сè додека пружината е еластична.",
+    "en": {
+      "question": "Which law describes the relationship between force and the stretching of a spring?",
+      "answer": "Hooke's law",
+      "wrong": [
+        "Pascal's law",
+        "Boyle's law",
+        "Coulomb's law"
+      ],
+      "explanation": "The stretch is proportional to the force as long as the spring stays elastic."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Во која единица е изразена потрошената електрична енергија на сметката за струја?",
+    "answer": "Киловат-час",
+    "wrong": [
+      "Киловат",
+      "Волт-ампер",
+      "Џул во секунда"
+    ],
+    "explanation": "1 kWh е енергијата што уред од 1.000 W ја троши за еден час; џул во секунда е ват, мерка за моќност.",
+    "en": {
+      "question": "In which unit is the electricity we use shown on the electricity bill?",
+      "answer": "Kilowatt-hour",
+      "wrong": [
+        "Kilowatt",
+        "Volt-ampere",
+        "Joule per second"
+      ],
+      "explanation": "1 kWh is the energy a 1,000 W appliance uses in one hour; a joule per second is a watt, a measure of power."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Каква претворба на енергија се случува во соларниот панел?",
+    "answer": "Светлинска во електрична",
+    "wrong": [
+      "Хемиска во електрична",
+      "Топлинска во механичка",
+      "Електрична во светлинска"
+    ],
+    "explanation": "Соларните ќелии работат на фотоелектричниот ефект.",
+    "en": {
+      "question": "What energy conversion takes place in a solar panel?",
+      "answer": "Light into electrical",
+      "wrong": [
+        "Chemical into electrical",
+        "Thermal into mechanical",
+        "Electrical into light"
+      ],
+      "explanation": "Solar cells work on the basis of the photoelectric effect."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кој закон вели дека енергијата не се создава и не исчезнува, туку само преминува од еден вид во друг?",
+    "answer": "Законот за запазување на енергијата",
+    "wrong": [
+      "Законот за инерција",
+      "Законот за гравитација",
+      "Законот за акција и реакција"
+    ],
+    "explanation": "Ова е еден од најважните закони во физиката.",
+    "en": {
+      "question": "Which law states that energy is neither created nor lost but only changes from one form to another?",
+      "answer": "The law of conservation of energy",
+      "wrong": [
+        "The law of inertia",
+        "The law of gravitation",
+        "The law of action and reaction"
+      ],
+      "explanation": "This is one of the most important laws in physics."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кој вид централа ја користи енергијата што се ослободува при делење на атомски јадра?",
+    "answer": "Нуклеарна",
+    "wrong": [
+      "Термоцентрала на јаглен",
+      "Хидроцентрала",
+      "Геотермална"
+    ],
+    "explanation": "Во нуклеарните реактори се дели ураниум, а ослободената топлина се користи за производство на пареа.",
+    "en": {
+      "question": "Which type of power plant uses the energy released when atomic nuclei are split?",
+      "answer": "Nuclear",
+      "wrong": [
+        "Coal-fired",
+        "Hydroelectric",
+        "Geothermal"
+      ],
+      "explanation": "Uranium is split in nuclear reactors, and the heat released is used to produce steam."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кој шкотски инженер ја подобрил парната машина во XVIII век и така ја поттикнал индустриската револуција?",
+    "answer": "Џејмс Ват",
+    "wrong": [
+      "Џорџ Стивенсон",
+      "Томас Њукомен",
+      "Мајкл Фарадеј"
+    ],
+    "explanation": "Њукомен ја направил првата практична парна машина, а Ват ја направил многу поефикасна.",
+    "en": {
+      "question": "Which Scottish engineer improved the steam engine in the 18th century and so drove the Industrial Revolution?",
+      "answer": "James Watt",
+      "wrong": [
+        "George Stephenson",
+        "Thomas Newcomen",
+        "Michael Faraday"
+      ],
+      "explanation": "Newcomen built the first practical steam engine, and Watt made it much more efficient."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Што вели Омовиот закон?",
+    "answer": "Струјата е еднаква на напонот поделен со отпорот",
+    "wrong": [
+      "Отпорот е еднаков на напонот помножен со струјата",
+      "Моќноста е еднаква на струјата поделена со напонот",
+      "Напонот е еднаков на струјата поделена со отпорот"
+    ],
+    "explanation": "I = U / R, а единицата за електричен отпор е ом (Ω).",
+    "en": {
+      "question": "What does Ohm's law state?",
+      "answer": "Current equals voltage divided by resistance",
+      "wrong": [
+        "Resistance equals voltage multiplied by current",
+        "Power equals current divided by voltage",
+        "Voltage equals current divided by resistance"
+      ],
+      "explanation": "I = U / R, and the unit of electrical resistance is the ohm (Ω)."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Колкава струја тече низ отпорник од 10 Ω ако напонот е 20 V?",
+    "answer": "2 A",
+    "wrong": [
+      "200 A",
+      "0,5 A",
+      "30 A"
+    ],
+    "explanation": "Според Омовиот закон I = U / R = 20 V / 10 Ω = 2 A.",
+    "en": {
+      "question": "How much current flows through a 10 Ω resistor if the voltage is 20 V?",
+      "answer": "2 A",
+      "wrong": [
+        "200 A",
+        "0.5 A",
+        "30 A"
+      ],
+      "explanation": "According to Ohm's law, I = U / R = 20 V / 10 Ω = 2 A."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Што се случува со вкупниот отпор кога два отпорници се врзани сериски?",
+    "answer": "Отпорите се собираат",
+    "wrong": [
+      "Вкупниот отпор се намалува",
+      "Останува ист како кај едниот отпорник",
+      "Се дели на два"
+    ],
+    "explanation": "Кај сериска врска R = R₁ + R₂, а кај паралелна вкупниот отпор е помал од секој поединечен.",
+    "en": {
+      "question": "What happens to the total resistance when two resistors are connected in series?",
+      "answer": "The resistances add up",
+      "wrong": [
+        "The total resistance decreases",
+        "It stays the same as for one resistor",
+        "It is divided by two"
+      ],
+      "explanation": "In series R = R₁ + R₂, while in parallel the total resistance is smaller than each individual one."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој уред го зголемува или го намалува наизменичниот напон?",
+    "answer": "Трансформатор",
+    "wrong": [
+      "Генератор",
+      "Диода",
+      "Акумулатор"
+    ],
+    "explanation": "Трансформаторите работат само со наизменична струја.",
+    "en": {
+      "question": "Which device increases or decreases alternating voltage?",
+      "answer": "Transformer",
+      "wrong": [
+        "Generator",
+        "Diode",
+        "Rechargeable battery"
+      ],
+      "explanation": "Transformers work only with alternating current."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој пронаоѓач, роден во Смилјан во денешна Хрватска, е заслужен за системот на наизменична струја?",
+    "answer": "Никола Тесла",
+    "wrong": [
+      "Михајло Пупин",
+      "Томас Едисон",
+      "Џорџ Вестингхаус"
+    ],
+    "explanation": "По него е наречена единицата за магнетна индукција, тесла (T).",
+    "en": {
+      "question": "Which inventor, born in Smiljan in today's Croatia, is credited with the alternating current system?",
+      "answer": "Nikola Tesla",
+      "wrong": [
+        "Mihajlo Pupin",
+        "Thomas Edison",
+        "George Westinghouse"
+      ],
+      "explanation": "The unit of magnetic induction, the tesla (T), is named after him."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој англиски научник ја открил електромагнетната индукција во 1831 година?",
+    "answer": "Мајкл Фарадеј",
+    "wrong": [
+      "Џејмс Клерк Максвел",
+      "Андре-Мари Ампер",
+      "Ханс Кристијан Ерстед"
+    ],
+    "explanation": "Индукцијата е основа на генераторите и трансформаторите.",
+    "en": {
+      "question": "Which English scientist discovered electromagnetic induction in 1831?",
+      "answer": "Michael Faraday",
+      "wrong": [
+        "James Clerk Maxwell",
+        "André-Marie Ampère",
+        "Hans Christian Ørsted"
+      ],
+      "explanation": "Induction is the basis of generators and transformers."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој дански научник во 1820 година забележал дека електричната струја ја поместува магнетната игла?",
+    "answer": "Ханс Кристијан Ерстед",
+    "wrong": [
+      "Мајкл Фарадеј",
+      "Алесандро Волта",
+      "Георг Ом"
+    ],
+    "explanation": "Ерстед прв ја покажал врската меѓу електрицитетот и магнетизмот.",
+    "en": {
+      "question": "Which Danish scientist noticed in 1820 that an electric current moves a magnetic needle?",
+      "answer": "Hans Christian Ørsted",
+      "wrong": [
+        "Michael Faraday",
+        "Alessandro Volta",
+        "Georg Ohm"
+      ],
+      "explanation": "Ørsted was the first to show the link between electricity and magnetism."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој италијански физичар ја направил првата електрична батерија, наречена „волтин столб“?",
+    "answer": "Алесандро Волта",
+    "wrong": [
+      "Луиџи Галвани",
+      "Енрико Ферми",
+      "Гуљелмо Маркони"
+    ],
+    "explanation": "Волта ја претставил батеријата во 1800 година.",
+    "en": {
+      "question": "Which Italian physicist made the first electric battery, called the \"voltaic pile\"?",
+      "answer": "Alessandro Volta",
+      "wrong": [
+        "Luigi Galvani",
+        "Enrico Fermi",
+        "Guglielmo Marconi"
+      ],
+      "explanation": "Volta presented the battery in 1800."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Која честичка во атомот има негативен електричен полнеж?",
+    "answer": "Електронот",
+    "wrong": [
+      "Протонот",
+      "Неутронот",
+      "Јадрото"
+    ],
+    "explanation": "Протоните имаат позитивен полнеж, а неутроните немаат полнеж.",
+    "en": {
+      "question": "Which particle in the atom has a negative electric charge?",
+      "answer": "The electron",
+      "wrong": [
+        "The proton",
+        "The neutron",
+        "The nucleus"
+      ],
+      "explanation": "Protons have a positive charge, while neutrons have no charge."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој американски научник и државник го измислил громобранот?",
+    "answer": "Бенџамин Френклин",
+    "wrong": [
+      "Никола Тесла",
+      "Томас Едисон",
+      "Мајкл Фарадеј"
+    ],
+    "explanation": "Френклин со познатиот опит со змеј покажал дека молњата е електрична појава.",
+    "en": {
+      "question": "Which American scientist and statesman invented the lightning rod?",
+      "answer": "Benjamin Franklin",
+      "wrong": [
+        "Nikola Tesla",
+        "Thomas Edison",
+        "Michael Faraday"
+      ],
+      "explanation": "With his famous kite experiment, Franklin showed that lightning is an electrical phenomenon."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Како се вика појавата кога светлината го менува правецот при премин од една во друга средина?",
+    "answer": "Прекршување (рефракција)",
+    "wrong": [
+      "Одбивање (рефлексија)",
+      "Дифракција",
+      "Поларизација"
+    ],
+    "explanation": "Затоа лажицата во чаша вода изгледа како да е скршена.",
+    "en": {
+      "question": "What is it called when light changes direction as it passes from one medium into another?",
+      "answer": "Refraction",
+      "wrong": [
+        "Reflection",
+        "Diffraction",
+        "Polarisation"
+      ],
+      "explanation": "That is why a spoon in a glass of water looks as if it were broken."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Колку е приближно брзината на звукот во воздух на собна температура?",
+    "answer": "340 m/s",
+    "wrong": [
+      "34 m/s",
+      "3.400 m/s",
+      "300.000 km/s"
+    ],
+    "explanation": "Во вода звукот е околу четири пати побрз, а во челик уште побрз.",
+    "en": {
+      "question": "What is the approximate speed of sound in air at room temperature?",
+      "answer": "340 m/s",
+      "wrong": [
+        "34 m/s",
+        "3,400 m/s",
+        "300,000 km/s"
+      ],
+      "explanation": "In water sound is about four times faster, and in steel even faster."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Ако громот се слушне 3 секунди по молњата, колку е далеку бурата, приближно?",
+    "answer": "Околу 1 km",
+    "wrong": [
+      "Околу 100 m",
+      "Околу 3 km",
+      "Околу 10 km"
+    ],
+    "explanation": "Звукот изминува околу 340 m во секунда, па за 3 s поминува околу 1 km.",
+    "en": {
+      "question": "If thunder is heard 3 seconds after the lightning, roughly how far away is the storm?",
+      "answer": "About 1 km",
+      "wrong": [
+        "About 100 m",
+        "About 3 km",
+        "About 10 km"
+      ],
+      "explanation": "Sound travels about 340 m per second, so in 3 s it covers about 1 km."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Каков вид бранови се звучните бранови во воздухот?",
+    "answer": "Надолжни (лонгитудинални)",
+    "wrong": [
+      "Напречни (трансверзални)",
+      "Електромагнетни",
+      "Гравитациони"
+    ],
+    "explanation": "Честичките на воздухот осцилираат во насоката во која се шири бранот.",
+    "en": {
+      "question": "What kind of waves are sound waves in air?",
+      "answer": "Longitudinal",
+      "wrong": [
+        "Transverse",
+        "Electromagnetic",
+        "Gravitational"
+      ],
+      "explanation": "The air particles oscillate in the direction in which the wave travels."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Која карактеристика на звукот одредува дали тонот е висок или низок?",
+    "answer": "Фреквенцијата",
+    "wrong": [
+      "Амплитудата",
+      "Брзината",
+      "Должината на изворот"
+    ],
+    "explanation": "Поголема фреквенција значи повисок тон, а поголема амплитуда погласен звук.",
+    "en": {
+      "question": "Which property of sound determines whether a tone is high or low?",
+      "answer": "Frequency",
+      "wrong": [
+        "Amplitude",
+        "Speed",
+        "The length of the source"
+      ],
+      "explanation": "A higher frequency means a higher tone, and a larger amplitude means a louder sound."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Во која единица се мери фреквенцијата?",
+    "answer": "Херц",
+    "wrong": [
+      "Децибел",
+      "Њутн",
+      "Ват"
+    ],
+    "explanation": "Еден херц (Hz) е една осцилација во секунда.",
+    "en": {
+      "question": "In which unit is frequency measured?",
+      "answer": "Hertz",
+      "wrong": [
+        "Decibel",
+        "Newton",
+        "Watt"
+      ],
+      "explanation": "One hertz (Hz) is one oscillation per second."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Во која единица се изразува гласноста (нивото на звукот)?",
+    "answer": "Децибел",
+    "wrong": [
+      "Херц",
+      "Лумен",
+      "Паскал"
+    ],
+    "explanation": "Звук од околу 120 dB е веќе на прагот на болка.",
+    "en": {
+      "question": "In which unit is loudness (sound level) expressed?",
+      "answer": "Decibel",
+      "wrong": [
+        "Hertz",
+        "Lumen",
+        "Pascal"
+      ],
+      "explanation": "A sound of about 120 dB is already at the threshold of pain."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Која боја на видливата светлина има најголема бранова должина?",
+    "answer": "Црвена",
+    "wrong": [
+      "Виолетова",
+      "Сина",
+      "Зелена"
+    ],
+    "explanation": "Црвената светлина има бранова должина околу 700 nm, а виолетовата околу 400 nm.",
+    "en": {
+      "question": "Which colour of visible light has the longest wavelength?",
+      "answer": "Red",
+      "wrong": [
+        "Violet",
+        "Blue",
+        "Green"
+      ],
+      "explanation": "Red light has a wavelength of about 700 nm and violet about 400 nm."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Зошто дневното небо е сино?",
+    "answer": "Атмосферата ја расејува сината светлина повеќе од црвената",
+    "wrong": [
+      "Океаните се одразуваат на небото",
+      "Сонцето испушта само сина светлина",
+      "Кислородот во воздухот е со сина боја"
+    ],
+    "explanation": "Ова се вика Рејлиево расејување: светлината со пократка бранова должина се расејува повеќе.",
+    "en": {
+      "question": "Why is the daytime sky blue?",
+      "answer": "The atmosphere scatters blue light more than red",
+      "wrong": [
+        "The oceans are reflected in the sky",
+        "The Sun gives off only blue light",
+        "The oxygen in the air is blue"
+      ],
+      "explanation": "This is called Rayleigh scattering: light with a shorter wavelength is scattered more."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Каков недостаток на видот се коригира со расипни (конкавни) леќи?",
+    "answer": "Кратковидост",
+    "wrong": [
+      "Далековидост",
+      "Далтонизам",
+      "Пресбиопија"
+    ],
+    "explanation": "Кратковидите луѓе добро гледаат блиску, а нејасно далеку.",
+    "en": {
+      "question": "Which vision defect is corrected with diverging (concave) lenses?",
+      "answer": "Short-sightedness",
+      "wrong": [
+        "Long-sightedness",
+        "Colour blindness",
+        "Presbyopia"
+      ],
+      "explanation": "Short-sighted people see well up close but unclearly in the distance."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "Колку келвини се 0 °C?",
+    "answer": "273,15 K",
+    "wrong": [
+      "100 K",
+      "0 K",
+      "373,15 K"
+    ],
+    "explanation": "Келвиновата скала започнува од апсолутната нула, а еден келвин е еднаков на еден степен Целзиусов.",
+    "en": {
+      "question": "How many kelvins is 0 °C?",
+      "answer": "273.15 K",
+      "wrong": [
+        "100 K",
+        "0 K",
+        "373.15 K"
+      ],
+      "explanation": "The Kelvin scale starts at absolute zero, and one kelvin is the same size as one degree Celsius."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "Зошто стаклените шишиња полни со вода можат да пукнат во замрзнувач?",
+    "answer": "Водата се шири кога мрзне",
+    "wrong": [
+      "Мразот се собира и го влече стаклото",
+      "Стаклото станува меко на студ",
+      "Водата испарува и создава притисок"
+    ],
+    "explanation": "Мразот има поголем волумен од истата маса вода, затоа и плива по водата.",
+    "en": {
+      "question": "Why can glass bottles full of water crack in a freezer?",
+      "answer": "Water expands when it freezes",
+      "wrong": [
+        "Ice shrinks and pulls the glass",
+        "Glass becomes soft in the cold",
+        "Water evaporates and creates pressure"
+      ],
+      "explanation": "Ice has a larger volume than the same mass of water, which is also why it floats."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "На кој начин топлината од Сонцето стигнува до Земјата?",
+    "answer": "Со зрачење",
+    "wrong": [
+      "Со спроведување",
+      "Со струење",
+      "Со испарување"
+    ],
+    "explanation": "Меѓу Сонцето и Земјата нема материја, па топлината не може да се пренесе со спроведување или струење.",
+    "en": {
+      "question": "How does heat from the Sun reach the Earth?",
+      "answer": "By radiation",
+      "wrong": [
+        "By conduction",
+        "By convection",
+        "By evaporation"
+      ],
+      "explanation": "There is no matter between the Sun and the Earth, so heat cannot be carried by conduction or convection."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "Како се вика преминот од цврста директно во гасовита состојба, како кај сувиот мраз?",
+    "answer": "Сублимација",
+    "wrong": [
+      "Испарување",
+      "Кондензација",
+      "Депозиција"
+    ],
+    "explanation": "Сувиот мраз е цврст јаглерод диоксид; депозицијата е обратниот процес, од гас директно во цврста состојба.",
+    "en": {
+      "question": "What is the change directly from solid to gas called, as with dry ice?",
+      "answer": "Sublimation",
+      "wrong": [
+        "Evaporation",
+        "Condensation",
+        "Deposition"
+      ],
+      "explanation": "Dry ice is solid carbon dioxide; deposition is the reverse process, from gas directly to solid."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "На која температура Целзиусовата и Фаренхајтовата скала покажуваат иста вредност?",
+    "answer": "−40 степени",
+    "wrong": [
+      "0 степени",
+      "−32 степени",
+      "100 степени"
+    ],
+    "explanation": "−40 °C е точно −40 °F.",
+    "en": {
+      "question": "At which temperature do the Celsius and Fahrenheit scales show the same value?",
+      "answer": "−40 degrees",
+      "wrong": [
+        "0 degrees",
+        "−32 degrees",
+        "100 degrees"
+      ],
+      "explanation": "−40 °C is exactly −40 °F."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која е најблиската ѕвезда до Земјата?",
+    "answer": "Сонцето",
+    "wrong": [
+      "Проксима Кентаур",
+      "Сириус",
+      "Поларната ѕвезда"
+    ],
+    "explanation": "По Сонцето, најблиска е Проксима Кентаур, на околу 4,2 светлосни години.",
+    "en": {
+      "question": "Which star is closest to the Earth?",
+      "answer": "The Sun",
+      "wrong": [
+        "Proxima Centauri",
+        "Sirius",
+        "The North Star"
+      ],
+      "explanation": "After the Sun, the closest is Proxima Centauri, about 4.2 light-years away."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Што е светлосна година?",
+    "answer": "Растојанието што светлината го минува за една година",
+    "wrong": [
+      "Времето потребно светлината да стигне од Сонцето до Земјата",
+      "Годината на Марс",
+      "Мерка за сјајноста на ѕвездите"
+    ],
+    "explanation": "Една светлосна година е околу 9,46 билиони километри.",
+    "en": {
+      "question": "What is a light-year?",
+      "answer": "The distance light travels in one year",
+      "wrong": [
+        "The time light needs to get from the Sun to the Earth",
+        "A year on Mars",
+        "A measure of the brightness of stars"
+      ],
+      "explanation": "One light-year is about 9.46 trillion kilometres."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "За колку време светлината од Сонцето стигнува до Земјата?",
+    "answer": "Околу 8 минути",
+    "wrong": [
+      "Околу 8 секунди",
+      "Околу 1 час",
+      "Околу 1 ден"
+    ],
+    "explanation": "Растојанието меѓу Сонцето и Земјата е околу 150 милиони километри.",
+    "en": {
+      "question": "How long does it take light from the Sun to reach the Earth?",
+      "answer": "About 8 minutes",
+      "wrong": [
+        "About 8 seconds",
+        "About 1 hour",
+        "About 1 day"
+      ],
+      "explanation": "The distance between the Sun and the Earth is about 150 million kilometres."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која е најтоплата планета во Сончевиот систем?",
+    "answer": "Венера",
+    "wrong": [
+      "Меркур",
+      "Марс",
+      "Јупитер"
+    ],
+    "explanation": "Густата атмосфера од јаглерод диоксид ја задржува топлината, па површината има околу 460 °C.",
+    "en": {
+      "question": "What is the hottest planet in the Solar System?",
+      "answer": "Venus",
+      "wrong": [
+        "Mercury",
+        "Mars",
+        "Jupiter"
+      ],
+      "explanation": "The dense atmosphere of carbon dioxide traps heat, so the surface is about 460 °C."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Како се вика нашата галаксија?",
+    "answer": "Млечен Пат",
+    "wrong": [
+      "Андромеда",
+      "Големиот Магеланов Облак",
+      "Триангулум"
+    ],
+    "explanation": "Млечниот Пат има стотици милијарди ѕвезди, а Сонцето е една од нив.",
+    "en": {
+      "question": "What is our galaxy called?",
+      "answer": "The Milky Way",
+      "wrong": [
+        "Andromeda",
+        "The Large Magellanic Cloud",
+        "Triangulum"
+      ],
+      "explanation": "The Milky Way has hundreds of billions of stars, and the Sun is one of them."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кој астроном предложил хелиоцентричен модел, во кој Земјата се врти околу Сонцето?",
+    "answer": "Никола Коперник",
+    "wrong": [
+      "Клавдиј Птоломеј",
+      "Тихо Брахе",
+      "Јохан Кеплер"
+    ],
+    "explanation": "Неговото дело „За вртењето на небесните сфери“ е објавено во 1543 година.",
+    "en": {
+      "question": "Which astronomer proposed the heliocentric model, in which the Earth goes around the Sun?",
+      "answer": "Nicolaus Copernicus",
+      "wrong": [
+        "Claudius Ptolemy",
+        "Tycho Brahe",
+        "Johannes Kepler"
+      ],
+      "explanation": "His work \"On the Revolutions of the Heavenly Spheres\" was published in 1543."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Што е црна дупка?",
+    "answer": "Област во вселената од која ни светлината не може да избега",
+    "wrong": [
+      "Ѕвезда што згаснала и не свети",
+      "Празен простор меѓу галаксиите",
+      "Темната страна на Месечината"
+    ],
+    "explanation": "Црните дупки настануваат по колапс на многу масивни ѕвезди.",
+    "en": {
+      "question": "What is a black hole?",
+      "answer": "A region of space from which not even light can escape",
+      "wrong": [
+        "A star that has gone out and no longer shines",
+        "Empty space between galaxies",
+        "The dark side of the Moon"
+      ],
+      "explanation": "Black holes form after the collapse of very massive stars."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Што ги предизвикува плимата и осеката на морињата?",
+    "answer": "Гравитацијата на Месечината и на Сонцето",
+    "wrong": [
+      "Ветровите над океаните",
+      "Обиколувањето на Земјата околу Сонцето",
+      "Подводните вулкани"
+    ],
+    "explanation": "Месечината ја привлекува водата, па океаните малку се „издуваат“ кон неа и на спротивната страна.",
+    "en": {
+      "question": "What causes the tides of the sea?",
+      "answer": "The gravity of the Moon and the Sun",
+      "wrong": [
+        "Winds over the oceans",
+        "The Earth going around the Sun",
+        "Underwater volcanoes"
+      ],
+      "explanation": "The Moon attracts the water, so the oceans \"bulge\" slightly towards it and on the opposite side."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кој вселенски телескоп, лансиран во 2021 година, ја набљудува вселената во инфрацрвена светлина?",
+    "answer": "Џејмс Веб",
+    "wrong": [
+      "Хабл",
+      "Кеплер",
+      "Спицер"
+    ],
+    "explanation": "Телескопот Џејмс Веб е лансиран на 25 декември 2021 година.",
+    "en": {
+      "question": "Which space telescope, launched in 2021, observes the universe in infrared light?",
+      "answer": "James Webb",
+      "wrong": [
+        "Hubble",
+        "Kepler",
+        "Spitzer"
+      ],
+      "explanation": "The James Webb telescope was launched on 25 December 2021."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која е најголемата месечина во Сончевиот систем?",
+    "answer": "Ганимед",
+    "wrong": [
+      "Титан",
+      "Месечината",
+      "Европа"
+    ],
+    "explanation": "Ганимед, месечина на Јупитер, е поголема дури и од планетата Меркур.",
+    "en": {
+      "question": "What is the largest moon in the Solar System?",
+      "answer": "Ganymede",
+      "wrong": [
+        "Titan",
+        "The Moon",
+        "Europa"
+      ],
+      "explanation": "Ganymede, a moon of Jupiter, is even larger than the planet Mercury."
+    }
+  }
+]

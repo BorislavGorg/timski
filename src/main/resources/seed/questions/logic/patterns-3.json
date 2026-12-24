@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1, 1, 2, 4, 7, 13, 24, …?",
+    "answer": "44",
+    "wrong": [
+      "37",
+      "48",
+      "41"
+    ],
+    "explanation": "Збир на претходните три (трибоначи).",
+    "en": {
+      "question": "Which number comes next: 1, 1, 2, 4, 7, 13, 24, …?",
+      "answer": "44",
+      "wrong": [
+        "37",
+        "48",
+        "41"
+      ],
+      "explanation": "The sum of the previous three (tribonacci)."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 2, 5, 11, 23, 47, …?",
+    "answer": "95",
+    "wrong": [
+      "94",
+      "71",
+      "96"
+    ],
+    "explanation": "Двојно плус 1.",
+    "en": {
+      "question": "Which number comes next: 2, 5, 11, 23, 47, …?",
+      "answer": "95",
+      "wrong": [
+        "94",
+        "71",
+        "96"
+      ],
+      "explanation": "Double plus 1."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1, 2, 5, 14, 42, …?",
+    "answer": "132",
+    "wrong": [
+      "126",
+      "128",
+      "84"
+    ],
+    "explanation": "Каталанови броеви: C(12, 6) / 7.",
+    "en": {
+      "question": "Which number comes next: 1, 2, 5, 14, 42, …?",
+      "answer": "132",
+      "wrong": [
+        "126",
+        "128",
+        "84"
+      ],
+      "explanation": "Catalan numbers: C(12, 6) / 7."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 6, 28, 496, …?",
+    "answer": "8 128",
+    "wrong": [
+      "1 024",
+      "2 048",
+      "8 192"
+    ],
+    "explanation": "Совршени броеви (збир на сопствените делители).",
+    "en": {
+      "question": "Which number comes next: 6, 28, 496, …?",
+      "answer": "8,128",
+      "wrong": [
+        "1,024",
+        "2,048",
+        "8,192"
+      ],
+      "explanation": "Perfect numbers (sum of their proper divisors)."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 3, 4, 7, 11, 18, 29, …?",
+    "answer": "47",
+    "wrong": [
+      "40",
+      "45",
+      "58"
+    ],
+    "explanation": "Збир на претходните два.",
+    "en": {
+      "question": "Which number comes next: 3, 4, 7, 11, 18, 29, …?",
+      "answer": "47",
+      "wrong": [
+        "40",
+        "45",
+        "58"
+      ],
+      "explanation": "The sum of the previous two."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 0, 6, 24, 60, 120, …?",
+    "answer": "210",
+    "wrong": [
+      "180",
+      "240",
+      "216"
+    ],
+    "explanation": "n³ − n: 6³ − 6.",
+    "en": {
+      "question": "Which number comes next: 0, 6, 24, 60, 120, …?",
+      "answer": "210",
+      "wrong": [
+        "180",
+        "240",
+        "216"
+      ],
+      "explanation": "n³ − n: 6³ − 6."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1, 5, 14, 30, 55, …?",
+    "answer": "91",
+    "wrong": [
+      "85",
+      "80",
+      "110"
+    ],
+    "explanation": "Се додаваат квадрати: + 36.",
+    "en": {
+      "question": "Which number comes next: 1, 5, 14, 30, 55, …?",
+      "answer": "91",
+      "wrong": [
+        "85",
+        "80",
+        "110"
+      ],
+      "explanation": "Squares are added: + 36."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 4, 6, 10, 14, 22, 26, …?",
+    "answer": "34",
+    "wrong": [
+      "30",
+      "38",
+      "32"
+    ],
+    "explanation": "Двојни прости броеви: 2 · 17.",
+    "en": {
+      "question": "Which number comes next: 4, 6, 10, 14, 22, 26, …?",
+      "answer": "34",
+      "wrong": [
+        "30",
+        "38",
+        "32"
+      ],
+      "explanation": "Doubled primes: 2 · 17."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 12, 1, 1, 1, 2, 1, 3, …?",
+    "answer": "1",
+    "wrong": [
+      "4",
+      "2",
+      "0"
+    ],
+    "explanation": "Часовник што отчукува еднаш на половина час: по 3 доаѓа едно.",
+    "en": {
+      "question": "A clock strikes the hours and once at each half: 12, 1, 1, 1, 2, 1, 3, …?",
+      "answer": "1",
+      "wrong": [
+        "4",
+        "2",
+        "0"
+      ],
+      "explanation": "After 3 strikes comes the single one at half past."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 8, 5, 4, 9, 1, 7, 6, …?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "0",
+      "10"
+    ],
+    "explanation": "Цифрите се наредени по англиската азбука: eight, five, four…",
+    "en": {
+      "question": "Which digit comes next: 8, 5, 4, 9, 1, 7, 6, …?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "0",
+        "10"
+      ],
+      "explanation": "Digits in alphabetical order: eight, five, four…"
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број недостига: 5, 11, 24, 51, __, 217?",
+    "answer": "106",
+    "wrong": [
+      "102",
+      "98",
+      "110"
+    ],
+    "explanation": "·2 + 1, ·2 + 2, ·2 + 3, ·2 + 4, ·2 + 5.",
+    "en": {
+      "question": "Which number is missing: 5, 11, 24, 51, __, 217?",
+      "answer": "106",
+      "wrong": [
+        "102",
+        "98",
+        "110"
+      ],
+      "explanation": "·2 + 1, ·2 + 2, ·2 + 3, ·2 + 4, ·2 + 5."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број не припаѓа: 1, 3, 6, 10, 15, 20, 28?",
+    "answer": "20",
+    "wrong": [
+      "6",
+      "15",
+      "28"
+    ],
+    "explanation": "Триаголен е 21, не 20.",
+    "en": {
+      "question": "Which number does not belong: 1, 3, 6, 10, 15, 20, 28?",
+      "answer": "20",
+      "wrong": [
+        "6",
+        "15",
+        "28"
+      ],
+      "explanation": "The triangular number is 21, not 20."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 7, 10, 8, 11, 9, 12, …?",
+    "answer": "10",
+    "wrong": [
+      "13",
+      "11",
+      "14"
+    ],
+    "explanation": "+3, −2 наизменично.",
+    "en": {
+      "question": "Which number comes next: 7, 10, 8, 11, 9, 12, …?",
+      "answer": "10",
+      "wrong": [
+        "13",
+        "11",
+        "14"
+      ],
+      "explanation": "+3 and −2 alternate."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Колатцова постапка: 6, 3, 10, 5, 16, 8, … Кој број следува?",
+    "answer": "4",
+    "wrong": [
+      "25",
+      "24",
+      "1"
+    ],
+    "explanation": "Парен се дели со 2, непарен станува 3n + 1.",
+    "en": {
+      "question": "The Collatz process: 6, 3, 10, 5, 16, 8, … What comes next?",
+      "answer": "4",
+      "wrong": [
+        "25",
+        "24",
+        "1"
+      ],
+      "explanation": "Even is halved, odd becomes 3n + 1."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Дали низата 1, 2, 4 има само едно можно продолжение?",
+    "answer": "Не, и 7 и 8 имаат смислено правило",
+    "wrong": [
+      "Да, секогаш 8",
+      "Да, секогаш 6",
+      "Да, секогаш 7"
+    ],
+    "explanation": "Удвојување дава 8, а +1, +2, +3 дава 7.",
+    "en": {
+      "question": "Does the sequence 1, 2, 4 have only one possible continuation?",
+      "answer": "No, both 7 and 8 follow a sensible rule",
+      "wrong": [
+        "Yes, always 8",
+        "Yes, always 6",
+        "Yes, always 7"
+      ],
+      "explanation": "Doubling gives 8, while +1, +2, +3 gives 7."
+    }
+  },
+  {
+    "category": "Матрици и мрежи",
+    "question": "Мрежа: 2 3 6 / 4 5 20 / 7 8 __. Кој број недостига?",
+    "answer": "56",
+    "wrong": [
+      "15",
+      "54",
+      "78"
+    ],
+    "explanation": "Третиот е производ на првите два.",
+    "en": {
+      "question": "A grid: 2 3 6 / 4 5 20 / 7 8 __. Which number is missing?",
+      "answer": "56",
+      "wrong": [
+        "15",
+        "54",
+        "78"
+      ],
+      "explanation": "The third is the product of the first two."
+    }
+  },
+  {
+    "category": "Матрици и мрежи",
+    "question": "Мрежа: 9 4 5 / 12 7 5 / 15 8 __. Кој број недостига?",
+    "answer": "7",
+    "wrong": [
+      "23",
+      "5",
+      "8"
+    ],
+    "explanation": "Првиот минус вториот.",
+    "en": {
+      "question": "A grid: 9 4 5 / 12 7 5 / 15 8 __. Which number is missing?",
+      "answer": "7",
+      "wrong": [
+        "23",
+        "5",
+        "8"
+      ],
+      "explanation": "The first minus the second."
+    }
+  },
+  {
+    "category": "Матрици и мрежи",
+    "question": "Мрежа: 3 4 5 / 6 8 10 / 5 12 __. Кој број недостига?",
+    "answer": "13",
+    "wrong": [
+      "17",
+      "14",
+      "15"
+    ],
+    "explanation": "Питагорови тројки.",
+    "en": {
+      "question": "A grid: 3 4 5 / 6 8 10 / 5 12 __. Which number is missing?",
+      "answer": "13",
+      "wrong": [
+        "17",
+        "14",
+        "15"
+      ],
+      "explanation": "Pythagorean triples."
+    }
+  },
+  {
+    "category": "Матрици и мрежи",
+    "question": "Во мрежа 3 × 3 секој ред и колона има круг, квадрат и триаголник по еднаш. Ред 1: ○□△, ред 2: □△○. Каков е ред 3?",
+    "answer": "△○□",
+    "wrong": [
+      "○△□",
+      "□○△",
+      "△□○"
+    ],
+    "explanation": "Латински квадрат: секоја колона се дополнува.",
+    "en": {
+      "question": "In a 3 × 3 grid each row and column has a circle, square and triangle once. Row 1: ○□△, row 2: □△○. What is row 3?",
+      "answer": "△○□",
+      "wrong": [
+        "○△□",
+        "□○△",
+        "△□○"
+      ],
+      "explanation": "A Latin square: complete each column."
+    }
+  },
+  {
+    "category": "Матрици и мрежи",
+    "question": "Третата слика ги содржи линиите што се во точно една од првите две. Која логичка операција е тоа?",
+    "answer": "XOR",
+    "wrong": [
+      "AND",
+      "OR",
+      "NOT"
+    ],
+    "explanation": "Заедничките линии исчезнуваат.",
+    "en": {
+      "question": "In a matrix puzzle the third figure keeps lines found in exactly one of the first two. Which logical operation is it?",
+      "answer": "XOR",
+      "wrong": [
+        "AND",
+        "OR",
+        "NOT"
+      ],
+      "explanation": "Shared lines disappear."
+    }
+  },
+  {
+    "category": "Матрици и мрежи",
+    "question": "Во секој ред бројот на точки е 1-2-3, 2-3-1, 3-1-?. Кој број недостига?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Секој број по еднаш во ред и колона.",
+    "en": {
+      "question": "Rows have dots 1-2-3, 2-3-1, 3-1-?. Which number is missing?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "4"
+      ],
+      "explanation": "Each number once per row and column."
+    }
+  },
+  {
+    "category": "Матрици и мрежи",
+    "question": "Паскалов триаголник: ред 1 5 10 10 5 1. Кој е средниот број во следниот ред?",
+    "answer": "20",
+    "wrong": [
+      "15",
+      "25",
+      "30"
+    ],
+    "explanation": "10 + 10.",
+    "en": {
+      "question": "Pascal's triangle has the row 1 5 10 10 5 1. What is the middle number of the next row?",
+      "answer": "20",
+      "wrong": [
+        "15",
+        "25",
+        "30"
+      ],
+      "explanation": "10 + 10."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Вижнерова шифра: клуч „BCD“ (поместувања 1, 2, 3). Како се шифрира CAT?",
+    "answer": "DCW",
+    "wrong": [
+      "DBU",
+      "ECW",
+      "FDW"
+    ],
+    "explanation": "C + 1, A + 2, T + 3.",
+    "en": {
+      "question": "A Vigenère cipher with key \"BCD\" (shifts 1, 2, 3). How is CAT encrypted?",
+      "answer": "DCW",
+      "wrong": [
+        "DBU",
+        "ECW",
+        "FDW"
+      ],
+      "explanation": "C + 1, A + 2, T + 3."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Зошто Вижнеровата шифра е посилна од Цезаровата?",
+    "answer": "Иста буква се шифрира различно",
+    "wrong": [
+      "Користи броеви",
+      "Нема клуч",
+      "Пораката е пократка"
+    ],
+    "explanation": "Затоа обичната честотна анализа не помага веднаш.",
+    "en": {
+      "question": "Why is Vigenère stronger than Caesar?",
+      "answer": "The same letter is encrypted differently",
+      "wrong": [
+        "It uses numbers",
+        "It has no key",
+        "The message gets shorter"
+      ],
+      "explanation": "Simple frequency analysis no longer works directly."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Колку можни клучеви има Цезаровата шифра со 26 букви (без нултото поместување)?",
+    "answer": "25",
+    "wrong": [
+      "26",
+      "676",
+      "26!"
+    ],
+    "explanation": "Затоа се крши со обично пробување.",
+    "en": {
+      "question": "How many useful keys does a Caesar cipher on 26 letters have (excluding shift 0)?",
+      "answer": "25",
+      "wrong": [
+        "26",
+        "676",
+        "26!"
+      ],
+      "explanation": "So it can be broken by simple trial."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Колку клучеви има шифра со произволна замена на 26 букви?",
+    "answer": "26!",
+    "wrong": [
+      "26²",
+      "2²⁶",
+      "26 · 25"
+    ],
+    "explanation": "Околу 4 · 10²⁶, но честотната анализа сепак ја крши.",
+    "en": {
+      "question": "How many keys does an arbitrary 26-letter substitution cipher have?",
+      "answer": "26!",
+      "wrong": [
+        "26²",
+        "2²⁶",
+        "26 · 25"
+      ],
+      "explanation": "About 4 · 10²⁶, yet frequency analysis still breaks it."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Зборот WATER се пишува цик-цак во два реда: W T R / A E. Кој е шифратот кога се чита ред по ред?",
+    "answer": "WTRAE",
+    "wrong": [
+      "WATER",
+      "RETAW",
+      "AEWTR"
+    ],
+    "explanation": "Прво горниот ред, па долниот.",
+    "en": {
+      "question": "A rail-fence cipher writes WATER in two rows: W T R / A E. What is the ciphertext read row by row?",
+      "answer": "WTRAE",
+      "wrong": [
+        "WATER",
+        "RETAW",
+        "AEWTR"
+      ],
+      "explanation": "The top row first, then the bottom."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Која шифра е докажано несовладлива ако клучот е случаен, долг како пораката и се користи еднаш?",
+    "answer": "Еднократен блок (one-time pad)",
+    "wrong": [
+      "Цезарова",
+      "Вижнерова со краток клуч",
+      "Атбаш"
+    ],
+    "explanation": "Докажал Клод Шенон.",
+    "en": {
+      "question": "Which cipher is provably unbreakable with a random key as long as the message, used once?",
+      "answer": "The one-time pad",
+      "wrong": [
+        "Caesar",
+        "Vigenère with a short key",
+        "Atbash"
+      ],
+      "explanation": "Proved by Claude Shannon."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "XOR-шифра: порака 1011, клуч 0110. Кој е шифратот?",
+    "answer": "1101",
+    "wrong": [
+      "0010",
+      "1111",
+      "1001"
+    ],
+    "explanation": "Различни битови даваат 1.",
+    "en": {
+      "question": "XOR cipher: message 1011, key 0110. What is the ciphertext?",
+      "answer": "1101",
+      "wrong": [
+        "0010",
+        "1111",
+        "1001"
+      ],
+      "explanation": "Differing bits give 1."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Кодот на Бекон користи два вида букви (A/B) во групи од 5. Колку знаци може да претстави?",
+    "answer": "32",
+    "wrong": [
+      "10",
+      "25",
+      "26"
+    ],
+    "explanation": "2⁵.",
+    "en": {
+      "question": "Bacon's cipher uses two letter forms (A/B) in groups of 5. How many symbols can it represent?",
+      "answer": "32",
+      "wrong": [
+        "10",
+        "25",
+        "26"
+      ],
+      "explanation": "2⁵."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Ентомолог се однесува кон инсекти како орнитолог кон:",
+    "answer": "птици",
+    "wrong": [
+      "риби",
+      "кости",
+      "растенија"
+    ],
+    "explanation": "Научник и предмет на проучување.",
+    "en": {
+      "question": "Entomologist is to insects as ornithologist is to:",
+      "answer": "birds",
+      "wrong": [
+        "fish",
+        "bones",
+        "plants"
+      ],
+      "explanation": "A scientist and the subject studied."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Квадрат се однесува кон коцка како круг кон:",
+    "answer": "топка",
+    "wrong": [
+      "цилиндар",
+      "конус",
+      "елипса"
+    ],
+    "explanation": "Рамнинска фигура и просторен аналог.",
+    "en": {
+      "question": "Square is to cube as circle is to:",
+      "answer": "sphere",
+      "wrong": [
+        "cylinder",
+        "cone",
+        "ellipse"
+      ],
+      "explanation": "A flat shape and its solid analogue."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "3 се однесува кон 27 како 5 кон:",
+    "answer": "125",
+    "wrong": [
+      "45",
+      "25",
+      "29"
+    ],
+    "explanation": "Куб на бројот.",
+    "en": {
+      "question": "3 is to 27 as 5 is to:",
+      "answer": "125",
+      "wrong": [
+        "45",
+        "25",
+        "29"
+      ],
+      "explanation": "The cube of the number."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Прогноза се однесува кон иднина како хроника кон:",
+    "answer": "минато",
+    "wrong": [
+      "вест",
+      "време",
+      "настан"
+    ],
+    "explanation": "Насока во времето.",
+    "en": {
+      "question": "Forecast is to future as chronicle is to:",
+      "answer": "past",
+      "wrong": [
+        "news",
+        "weather",
+        "event"
+      ],
+      "explanation": "A direction in time."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Кардиолог : срце = нефролог : ?",
+    "answer": "бубрези",
+    "wrong": [
+      "бели дробови",
+      "нерви",
+      "кожа"
+    ],
+    "explanation": "Специјалист и орган.",
+    "en": {
+      "question": "Cardiologist : heart = nephrologist : ?",
+      "answer": "kidneys",
+      "wrong": [
+        "lungs",
+        "nerves",
+        "skin"
+      ],
+      "explanation": "A specialist and an organ."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Синоним : антоним = сличност : ?",
+    "answer": "спротивност",
+    "wrong": [
+      "еднаквост",
+      "подобност",
+      "врска"
+    ],
+    "explanation": "Самите поими се спротивни.",
+    "en": {
+      "question": "Synonym : antonym = similarity : ?",
+      "answer": "opposition",
+      "wrong": [
+        "equality",
+        "likeness",
+        "connection"
+      ],
+      "explanation": "The two notions are opposites."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Во чудна аритметика 2 # 3 = 8, 3 # 7 = 24, 4 # 5 = 24, 5 # 8 = 45. Колку е 6 # 7?",
+    "answer": "48",
+    "wrong": [
+      "42",
+      "78",
+      "54"
+    ],
+    "explanation": "a · (b + 1): 6 · 8.",
+    "en": {
+      "question": "In an odd arithmetic 2 # 3 = 8, 3 # 7 = 24, 4 # 5 = 24, 5 # 8 = 45. What is 6 # 7?",
+      "answer": "48",
+      "wrong": [
+        "42",
+        "78",
+        "54"
+      ],
+      "explanation": "a · (b + 1): 6 · 8."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "1 = 5, 2 = 25, 3 = 325, 4 = 4325. Колку е 5?",
+    "answer": "1",
+    "wrong": [
+      "54325",
+      "5325",
+      "25"
+    ],
+    "explanation": "Првиот исказ вели 1 = 5, значи 5 = 1.",
+    "en": {
+      "question": "1 = 5, 2 = 25, 3 = 325, 4 = 4325. What is 5?",
+      "answer": "1",
+      "wrong": [
+        "54325",
+        "5325",
+        "25"
+      ],
+      "explanation": "The first line says 1 = 5, so 5 = 1."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "8809 = 6, 7111 = 0, 2172 = 0, 6666 = 4, 1111 = 0. Колку е 2581?",
+    "answer": "2",
+    "wrong": [
+      "0",
+      "1",
+      "5"
+    ],
+    "explanation": "Се бројат затворените кругови: 8 има два.",
+    "en": {
+      "question": "8809 = 6, 7111 = 0, 2172 = 0, 6666 = 4, 1111 = 0. What is 2581?",
+      "answer": "2",
+      "wrong": [
+        "0",
+        "1",
+        "5"
+      ],
+      "explanation": "Count the closed loops: 8 has two."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Правило: 16 ⊕ 9 = 7, 25 ⊕ 4 = 7, 36 ⊕ 1 = 7. Колку е 49 ⊕ 64?",
+    "answer": "15",
+    "wrong": [
+      "113",
+      "7",
+      "56"
+    ],
+    "explanation": "Збир на корените: 7 + 8.",
+    "en": {
+      "question": "A rule: 16 ⊕ 9 = 7, 25 ⊕ 4 = 7, 36 ⊕ 1 = 7. What is 49 ⊕ 64?",
+      "answer": "15",
+      "wrong": [
+        "113",
+        "7",
+        "56"
+      ],
+      "explanation": "The sum of the roots: 7 + 8."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Машина: 4 → 3, 6 → 4, 12 → 6, 7 → 2. Што враќа?",
+    "answer": "Број на делители",
+    "wrong": [
+      "Половина од бројот",
+      "Број на цифри",
+      "Остаток при делење со 5"
+    ],
+    "explanation": "12 има делители 1, 2, 3, 4, 6, 12.",
+    "en": {
+      "question": "A machine: 4 → 3, 6 → 4, 12 → 6, 7 → 2. What does it return?",
+      "answer": "The number of divisors",
+      "wrong": [
+        "Half the number",
+        "The number of digits",
+        "The remainder mod 5"
+      ],
+      "explanation": "12 has divisors 1, 2, 3, 4, 6, 12."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Тројката 2, 4, 8 го исполнува скриеното правило (Вејсон). Што најмногу помага да се открие?",
+    "answer": "Да се пробаат и тројки што би го побиле моето правило",
+    "wrong": [
+      "Да се пробаат само тројки со удвојување",
+      "Веднаш да се каже „удвојување“",
+      "Да се пробаат поголеми броеви со удвојување"
+    ],
+    "explanation": "Правилото може да е само „растечки броеви“.",
+    "en": {
+      "question": "The triple 2, 4, 8 fits a hidden rule (Wason). What helps most to discover it?",
+      "answer": "Trying triples that could refute my rule",
+      "wrong": [
+        "Trying only doubling triples",
+        "Saying \"doubling\" at once",
+        "Trying larger doubling triples"
+      ],
+      "explanation": "The rule may simply be \"increasing numbers\"."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Која буква следува: M, V, E, M, J, S, U, …?",
+    "answer": "N",
+    "wrong": [
+      "P",
+      "M",
+      "E"
+    ],
+    "explanation": "Почетни букви на планетите на англиски: Neptune.",
+    "en": {
+      "question": "Which letter comes next: M, V, E, M, J, S, U, …?",
+      "answer": "N",
+      "wrong": [
+        "P",
+        "M",
+        "E"
+      ],
+      "explanation": "Initials of the planets: Neptune."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Која буква следува: A, B, D, H, …?",
+    "answer": "P",
+    "wrong": [
+      "L",
+      "O",
+      "N"
+    ],
+    "explanation": "Местата се 1, 2, 4, 8, 16.",
+    "en": {
+      "question": "Which letter comes next: A, B, D, H, …?",
+      "answer": "P",
+      "wrong": [
+        "L",
+        "O",
+        "N"
+      ],
+      "explanation": "The positions are 1, 2, 4, 8, 16."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Која буква не припаѓа: A, H, I, M, O, R, T?",
+    "answer": "R",
+    "wrong": [
+      "A",
+      "H",
+      "O"
+    ],
+    "explanation": "Другите се симетрични лево-десно.",
+    "en": {
+      "question": "Which letter does not belong: A, H, I, M, O, R, T?",
+      "answer": "R",
+      "wrong": [
+        "A",
+        "H",
+        "O"
+      ],
+      "explanation": "The others are left-right symmetric."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "H, He, Li, Be, B, … Што следува?",
+    "answer": "C",
+    "wrong": [
+      "Ne",
+      "N",
+      "Bo"
+    ],
+    "explanation": "Хемиски елементи по атомски број: јаглерод.",
+    "en": {
+      "question": "H, He, Li, Be, B, … What comes next?",
+      "answer": "C",
+      "wrong": [
+        "Ne",
+        "N",
+        "Bo"
+      ],
+      "explanation": "Chemical elements by atomic number: carbon."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "До, ре, ми, фа, сол, … Што следува?",
+    "answer": "ла",
+    "wrong": [
+      "си",
+      "до",
+      "ре"
+    ],
+    "explanation": "Тонови на скалата.",
+    "en": {
+      "question": "Do, re, mi, fa, sol, … What comes next?",
+      "answer": "la",
+      "wrong": [
+        "ti",
+        "do",
+        "re"
+      ],
+      "explanation": "The notes of the scale."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1, 2, 3, 5, 7, 11, 15, 22, …?",
+    "answer": "30",
+    "wrong": [
+      "26",
+      "33",
+      "29"
+    ],
+    "explanation": "Број на партиции на n.",
+    "en": {
+      "question": "Which number comes next: 1, 2, 3, 5, 7, 11, 15, 22, …?",
+      "answer": "30",
+      "wrong": [
+        "26",
+        "33",
+        "29"
+      ],
+      "explanation": "The number of partitions of n."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1, 3, 4, 7, 6, 12, 8, …?",
+    "answer": "15",
+    "wrong": [
+      "9",
+      "14",
+      "13"
+    ],
+    "explanation": "Збир на делителите на n: за 8 е 1 + 2 + 4 + 8.",
+    "en": {
+      "question": "Which number comes next: 1, 3, 4, 7, 6, 12, 8, …?",
+      "answer": "15",
+      "wrong": [
+        "9",
+        "14",
+        "13"
+      ],
+      "explanation": "The sum of the divisors of n: for 8 it is 1 + 2 + 4 + 8."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 0, 1, 3, 6, 2, 7, 13, … (чекор n: назад ако е можно и ново, инаку напред)?",
+    "answer": "20",
+    "wrong": [
+      "6",
+      "19",
+      "14"
+    ],
+    "explanation": "Рекаманова низа: 13 − 7 = 6 веќе постои, па 13 + 7.",
+    "en": {
+      "question": "Which number comes next: 0, 1, 3, 6, 2, 7, 13, … (step n: back if possible and new, else forward)?",
+      "answer": "20",
+      "wrong": [
+        "6",
+        "19",
+        "14"
+      ],
+      "explanation": "Recamán's sequence: 13 − 7 = 6 already occurs, so 13 + 7."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Во RSA е избрано p = 3 и q = 11. Колку е φ(n)?",
+    "answer": "20",
+    "wrong": [
+      "33",
+      "30",
+      "14"
+    ],
+    "explanation": "φ(n) = (p − 1)(q − 1) = 2 · 10 = 20, а n = 33.",
+    "en": {
+      "question": "In RSA, p = 3 and q = 11. What is φ(n)?",
+      "answer": "20",
+      "wrong": [
+        "33",
+        "30",
+        "14"
+      ],
+      "explanation": "φ(n) = (p − 1)(q − 1) = 2 · 10 = 20, while n = 33."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Со n = 33 и јавен експонент e = 3, како се шифрира пораката m = 2?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "5",
+      "32"
+    ],
+    "explanation": "c = m³ mod 33 = 8.",
+    "en": {
+      "question": "With n = 33 and public exponent e = 3, what is the encryption of m = 2?",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "5",
+        "32"
+      ],
+      "explanation": "c = m³ mod 33 = 8."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "За φ(n) = 20 и e = 3, кој е приватниот експонент d?",
+    "answer": "7",
+    "wrong": [
+      "3",
+      "17",
+      "9"
+    ],
+    "explanation": "3 · 7 = 21, а 21 mod 20 = 1.",
+    "en": {
+      "question": "For φ(n) = 20 and e = 3, what is the private exponent d?",
+      "answer": "7",
+      "wrong": [
+        "3",
+        "17",
+        "9"
+      ],
+      "explanation": "3 · 7 = 21, and 21 mod 20 = 1."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Дифи-Хелман: p = 23, g = 5, Ана избрала 6. Која јавна вредност ја праќа?",
+    "answer": "8",
+    "wrong": [
+      "30",
+      "7",
+      "6"
+    ],
+    "explanation": "5⁶ = 15 625, а 15 625 mod 23 = 8.",
+    "en": {
+      "question": "Diffie–Hellman: p = 23, g = 5, Alice picked 6. What public value does she send?",
+      "answer": "8",
+      "wrong": [
+        "30",
+        "7",
+        "6"
+      ],
+      "explanation": "5⁶ = 15,625, and 15,625 mod 23 = 8."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Зошто режимот ECB не е добар за шифрирање слика?",
+    "answer": "Исти блокови даваат ист шифриран блок, па се гледа обликот",
+    "wrong": [
+      "Клучот мора да се прати заедно со сликата во отворен облик",
+      "Режимот работи само со блокови подолги од сликата",
+      "Шифрираната слика не може потоа да се дешифрира"
+    ],
+    "explanation": "Режим како GCM користи различна почетна вредност и проверува интегритет.",
+    "en": {
+      "question": "Why is ECB mode bad for encrypting an image?",
+      "answer": "Equal blocks give equal ciphertext, so the outline shows",
+      "wrong": [
+        "The key must be sent openly together with the image",
+        "The mode works only with blocks longer than the image",
+        "The encrypted image cannot be decrypted afterwards"
+      ],
+      "explanation": "A mode such as GCM uses a varying nonce and checks integrity."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Што се случува ако ист nonce се употреби двапати со ист клуч кај AES-GCM?",
+    "answer": "Може да се открие врска меѓу пораките и да се фалсификуваат",
+    "wrong": [
+      "Шифрирањето станува побавно, но останува сигурно",
+      "Клучот автоматски се менува со нов за секоја порака",
+      "Втората порака воопшто не може да се дешифрира"
+    ],
+    "explanation": "Повторен nonce ја руши и тајноста и проверката на интегритет.",
+    "en": {
+      "question": "What happens if the same nonce is used twice with the same key in AES-GCM?",
+      "answer": "Messages can be related and forged",
+      "wrong": [
+        "Encryption becomes slower but stays secure",
+        "The key is automatically replaced for each message",
+        "The second message cannot be decrypted at all"
+      ],
+      "explanation": "A repeated nonce breaks both secrecy and the integrity check."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Колку обиди во просек се потребни за судир кај хеш од 128 бита?",
+    "answer": "Околу 2⁶⁴",
+    "wrong": [
+      "Околу 2¹²⁸",
+      "Околу 2³²",
+      "Околу 128²"
+    ],
+    "explanation": "Ова е парадоксот на роденденот: доволен е квадратен корен од бројот на вредности.",
+    "en": {
+      "question": "About how many attempts are needed for a collision in a 128-bit hash?",
+      "answer": "About 2⁶⁴",
+      "wrong": [
+        "About 2¹²⁸",
+        "About 2³²",
+        "About 128²"
+      ],
+      "explanation": "This is the birthday paradox: the square root of the number of values is enough."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Што обезбедува „напредна тајност“ (forward secrecy)?",
+    "answer": "Украден долгорочен клуч не ги открива старите сесии",
+    "wrong": [
+      "Пораките остануваат тајни и ако примачот ги објави",
+      "Клучот никогаш не мора да се менува",
+      "Идните сесии користат сè подолги клучеви"
+    ],
+    "explanation": "За секоја сесија се создава привремен клуч што потоа се брише.",
+    "en": {
+      "question": "What does forward secrecy provide?",
+      "answer": "A stolen long-term key does not reveal past sessions",
+      "wrong": [
+        "Messages stay secret even if the recipient publishes them",
+        "The key never needs to be changed",
+        "Future sessions use longer and longer keys"
+      ],
+      "explanation": "Each session uses a temporary key that is later deleted."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Кој алгоритам е загрозен од доволно голем квантен компјутер со Шоровиот алгоритам?",
+    "answer": "RSA",
+    "wrong": [
+      "AES-256",
+      "SHA-256",
+      "ChaCha20"
+    ],
+    "explanation": "Шор ефикасно разложува на прости множители; за симетричните е доволен подолг клуч.",
+    "en": {
+      "question": "Which algorithm is threatened by a large enough quantum computer running Shor's algorithm?",
+      "answer": "RSA",
+      "wrong": [
+        "AES-256",
+        "SHA-256",
+        "ChaCha20"
+      ],
+      "explanation": "Shor factors efficiently; for symmetric ciphers a longer key is enough."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Што гарантира HMAC, а обичен хеш не?",
+    "answer": "Дека пораката ја создал некој што го знае клучот",
+    "wrong": [
+      "Дека пораката не може да ја прочита никој друг",
+      "Дека пораката е испратена во последниот час",
+      "Дека пораката не содржи злонамерен код"
+    ],
+    "explanation": "Обичен хеш може секој да го пресмета повторно по измена.",
+    "en": {
+      "question": "What does an HMAC guarantee that a plain hash does not?",
+      "answer": "That the message was made by someone who knows the key",
+      "wrong": [
+        "That nobody else can read the message",
+        "That the message was sent within the last hour",
+        "That the message contains no malicious code"
+      ],
+      "explanation": "Anyone can recompute a plain hash after a change."
+    }
+  },
+  {
+    "category": "Криптографија во длабочина",
+    "question": "Во добра криптографија што мора да остане тајно, според начелото на Керхоф?",
+    "answer": "Само клучот",
+    "wrong": [
+      "Алгоритмот и клучот",
+      "Само алгоритмот",
+      "Името на авторот"
+    ],
+    "explanation": "Јавните алгоритми се проверени од многу стручњаци.",
+    "en": {
+      "question": "In good cryptography, what must remain secret according to Kerckhoffs's principle?",
+      "answer": "Only the key",
+      "wrong": [
+        "The algorithm and the key",
+        "Only the algorithm",
+        "The author's name"
+      ],
+      "explanation": "Public algorithms have been examined by many experts."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Серверот презема слика од URL што ја дава корисникот. Кој напад е можен?",
+    "answer": "SSRF: серверот да побара внатрешна адреса",
+    "wrong": [
+      "CSRF: корисникот да се одјави",
+      "DDoS: сликата да е преголема за екран",
+      "Clickjacking: сликата да се кликне"
+    ],
+    "explanation": "Во облак така може да се дојде до метаподатоци со акредитиви; помага список на дозволени адреси.",
+    "en": {
+      "question": "A server fetches an image from a URL supplied by the user. Which attack is possible?",
+      "answer": "SSRF: making the server request an internal address",
+      "wrong": [
+        "CSRF: logging the user out",
+        "DDoS: an image too large for the screen",
+        "Clickjacking: clicking the image"
+      ],
+      "explanation": "In the cloud this can reach metadata with credentials; an allow-list helps."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Која е разликата меѓу складиран и рефлектиран XSS?",
+    "answer": "Складираниот останува во базата и ги погодува сите посетители",
+    "wrong": [
+      "Рефлектираниот е во базата, складираниот во врската",
+      "Складираниот работи само на мобилен",
+      "Нема разлика освен името"
+    ],
+    "explanation": "Рефлектираниот бара жртвата да отвори подготвена врска.",
+    "en": {
+      "question": "What is the difference between stored and reflected XSS?",
+      "answer": "Stored XSS stays in the database and hits all visitors",
+      "wrong": [
+        "Reflected is in the database, stored is in the link",
+        "Stored works only on mobile",
+        "There is none except the name"
+      ],
+      "explanation": "Reflected XSS requires the victim to open a crafted link."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Кодот е `File(\"/slike/\" + ime)`. Што може да внесе напаѓач како ime?",
+    "answer": "`../../etc/passwd`",
+    "wrong": [
+      "`slika.jpg`",
+      "`<script>`",
+      "`' OR 1=1`"
+    ],
+    "explanation": "Со `../` се излегува од папката (path traversal); патеката треба да се нормализира и провери.",
+    "en": {
+      "question": "The code is `File(\"/images/\" + name)`. What might an attacker enter as name?",
+      "answer": "`../../etc/passwd`",
+      "wrong": [
+        "`photo.jpg`",
+        "`<script>`",
+        "`' OR 1=1`"
+      ],
+      "explanation": "`../` leaves the folder (path traversal); the path must be normalised and checked."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Барањето е `\"SELECT * FROM u WHERE ime='\" + ime + \"'\"`. Што прави внесот `' OR '1'='1`?",
+    "answer": "Условот е точен за секој ред",
+    "wrong": [
+      "Барањето секогаш е празно",
+      "Базата се брише",
+      "Се појавува прозорец"
+    ],
+    "explanation": "Наводникот го затвора текстот, па остатокот станува дел од условот.",
+    "en": {
+      "question": "The query is `\"SELECT * FROM u WHERE name='\" + name + \"'\"`. What does the input `' OR '1'='1` do?",
+      "answer": "The condition is true for every row",
+      "wrong": [
+        "The query is always empty",
+        "The database is deleted",
+        "A window pops up"
+      ],
+      "explanation": "The quote closes the text, so the rest becomes part of the condition."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Како се открива податок со „слепа“ SQL-инјекција, без порака за грешка?",
+    "answer": "Според тоа дали и кога одговара страницата",
+    "wrong": [
+      "Со читање на HTML-коментарите",
+      "Со погодување на бојата",
+      "Не може никако"
+    ],
+    "explanation": "На пример, условот предизвикува доцнење од 5 секунди само ако претпоставката е точна.",
+    "en": {
+      "question": "How is data extracted by \"blind\" SQL injection, with no error message?",
+      "answer": "By whether and when the page responds",
+      "wrong": [
+        "By reading the HTML comments",
+        "By guessing the colour",
+        "It is impossible"
+      ],
+      "explanation": "For example, a condition causes a 5-second delay only if the guess is right."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Зошто десеријализација на недоверливи податоци во Java е опасна?",
+    "answer": "Може да изврши код при создавање на објектите",
+    "wrong": [
+      "Податоците секогаш се губат",
+      "Објектите стануваат јавни",
+      "Програмата работи само еднаш"
+    ],
+    "explanation": "Побезбедни се формати како JSON со однапред зададени типови.",
+    "en": {
+      "question": "Why is deserialising untrusted data in Java dangerous?",
+      "answer": "It can execute code while creating the objects",
+      "wrong": [
+        "The data is always lost",
+        "The objects become public",
+        "The program works only once"
+      ],
+      "explanation": "Formats such as JSON with predefined types are safer."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Апликација проверува дали купонот е искористен, а потоа го означува. Две барања стигаат истовремено. Што може да се случи?",
+    "answer": "Купонот да се искористи двапати",
+    "wrong": [
+      "Купонот да се избрише",
+      "Двете барања да се одбијат",
+      "Серверот да се заклучи"
+    ],
+    "explanation": "Ова е трка (race condition); потребна е атомична промена во базата.",
+    "en": {
+      "question": "An app checks whether a coupon is used and then marks it. Two requests arrive at once. What can happen?",
+      "answer": "The coupon is used twice",
+      "wrong": [
+        "The coupon is deleted",
+        "Both requests are rejected",
+        "The server locks up"
+      ],
+      "explanation": "This is a race condition; an atomic database update is needed."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Што спречува заглавието `X-Frame-Options: DENY`?",
+    "answer": "Clickjacking преку невидлива рамка",
+    "wrong": [
+      "SQL-инјекција",
+      "Погодување на лозинки",
+      "Кражба на база"
+    ],
+    "explanation": "Напаѓачот не може да ја стави страницата под измамничко копче.",
+    "en": {
+      "question": "What does the header `X-Frame-Options: DENY` prevent?",
+      "answer": "Clickjacking through an invisible frame",
+      "wrong": [
+        "SQL injection",
+        "Password guessing",
+        "Database theft"
+      ],
+      "explanation": "An attacker cannot place the page under a deceptive button."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Апликација прима JWT и му верува на полето `alg` од токенот. Што може да направи напаѓач?",
+    "answer": "Да постави `none` и да го смени идентитетот",
+    "wrong": [
+      "Да го продолжи доменот",
+      "Да ја забрза најавата",
+      "Да ја прочита базата директно"
+    ],
+    "explanation": "Алгоритмот мора да е одреден на серверот, а не од токенот.",
+    "en": {
+      "question": "An app accepts a JWT and trusts the token's `alg` field. What can an attacker do?",
+      "answer": "Set it to `none` and change the identity",
+      "wrong": [
+        "Extend the domain",
+        "Speed up login",
+        "Read the database directly"
+      ],
+      "explanation": "The algorithm must be fixed on the server, not taken from the token."
+    }
+  },
+  {
+    "category": "Веб-ранливости во длабочина",
+    "question": "Зошто споредбата на тајни вредности треба да трае константно време?",
+    "answer": "Разликата во време открива колку знаци се точни",
+    "wrong": [
+      "Инаку споредбата на долги вредности е неточна",
+      "Процесорот така троши помалку енергија",
+      "Инаку двата корисника мора да чекаат"
+    ],
+    "explanation": "Обичната споредба запира на првиот погрешен знак.",
+    "en": {
+      "question": "Why should secret values be compared in constant time?",
+      "answer": "Timing differences reveal how many characters are right",
+      "wrong": [
+        "Otherwise comparing long values is inaccurate",
+        "The processor then uses less energy",
+        "Otherwise both users have to wait"
+      ],
+      "explanation": "An ordinary comparison stops at the first wrong character."
+    }
+  },
+  {
+    "category": "Бинарна безбедност",
+    "question": "Која функција во C е опасна бидејќи не ја проверува големината?",
+    "answer": "`gets()`",
+    "wrong": [
+      "`fgets()`",
+      "`strlen()`",
+      "`malloc()`"
+    ],
+    "explanation": "Отстранета е од стандардот C11; `fgets` бара најголема должина.",
+    "en": {
+      "question": "Which C function is dangerous because it does not check the size?",
+      "answer": "`gets()`",
+      "wrong": [
+        "`fgets()`",
+        "`strlen()`",
+        "`malloc()`"
+      ],
+      "explanation": "It was removed in the C11 standard; `fgets` requires a maximum length."
+    }
+  },
+  {
+    "category": "Бинарна безбедност",
+    "question": "Што се презапишува при класично прелевање на стек за да се преземе контрола?",
+    "answer": "Адресата за враќање од функцијата",
+    "wrong": [
+      "Вредноста на првата глобална променлива",
+      "Табелата со отворени датотеки",
+      "Кодот на самата функција на дискот"
+    ],
+    "explanation": "Програмата потоа „се враќа“ на адреса што ја избрал напаѓачот.",
+    "en": {
+      "question": "What is overwritten in a classic stack overflow to take control?",
+      "answer": "The function's return address",
+      "wrong": [
+        "The value of the first global variable",
+        "The table of open files",
+        "The function's own code on the disk"
+      ],
+      "explanation": "The program then \"returns\" to an address chosen by the attacker."
+    }
+  },
+  {
+    "category": "Бинарна безбедност",
+    "question": "Што е „stack canary“?",
+    "answer": "Тајна вредност чија промена открива прелевање",
+    "wrong": [
+      "Процес што го следи полнењето на меморијата",
+      "Резервна копија на стекот за враќање",
+      "Ограничување на длабочината на рекурзија"
+    ],
+    "explanation": "Се проверува пред враќање од функцијата; името доаѓа од канаринците во рудниците.",
+    "en": {
+      "question": "What is a stack canary?",
+      "answer": "A secret value whose change reveals an overflow",
+      "wrong": [
+        "A process that monitors memory use",
+        "A backup copy of the stack for recovery",
+        "A limit on the depth of recursion"
+      ],
+      "explanation": "It is checked before the function returns; the name comes from canaries in coal mines."
+    }
+  },
+  {
+    "category": "Бинарна безбедност",
+    "question": "Што е „use after free“?",
+    "answer": "Користење меморија што веќе е ослободена",
+    "wrong": [
+      "Користење програма откако истекол пробниот период",
+      "Читање датотека што веќе е избришана од дискот",
+      "Заземање меморија без да се провери има ли место"
+    ],
+    "explanation": "На тоа место може веќе да има други податоци, подготвени од напаѓач.",
+    "en": {
+      "question": "What is a use-after-free bug?",
+      "answer": "Using memory that has already been freed",
+      "wrong": [
+        "Using a program after its trial has expired",
+        "Reading a file already deleted from the disk",
+        "Allocating memory without checking for space"
+      ],
+      "explanation": "Other data, prepared by an attacker, may already be in that place."
+    }
+  },
+  {
+    "category": "Бинарна безбедност",
+    "question": "Зошто јазици како Rust и Java спречуваат многу вакви грешки?",
+    "answer": "Проверуваат граници и не дозволуваат висечки покажувачи",
+    "wrong": [
+      "Немаат променливи",
+      "Работат само без интернет",
+      "Го шифрираат секој број"
+    ],
+    "explanation": "Rust тоа го проверува при компајлирање, а Java при извршување.",
+    "en": {
+      "question": "Why do languages such as Rust and Java prevent many such bugs?",
+      "answer": "They check bounds and do not allow dangling pointers",
+      "wrong": [
+        "They have no variables",
+        "They work only offline",
+        "They encrypt every number"
+      ],
+      "explanation": "Rust checks this at compile time, Java at run time."
+    }
+  },
+  {
+    "category": "Бинарна безбедност",
+    "question": "Што е фазинг (fuzzing)?",
+    "answer": "Пробање на програма со многу случајни или изменети влезови",
+    "wrong": [
+      "Менување на имињата во кодот за да биде нечитлив",
+      "Рачен преглед на кодот од двајца програмери",
+      "Мерење на брзината на програма под оптоварување"
+    ],
+    "explanation": "Вака се откриени илјадници грешки во прелистувачи и библиотеки.",
+    "en": {
+      "question": "What is fuzzing?",
+      "answer": "Testing a program with many random or altered inputs",
+      "wrong": [
+        "Renaming things in code to make it unreadable",
+        "Manual code review by two programmers",
+        "Measuring a program's speed under load"
+      ],
+      "explanation": "Thousands of bugs in browsers and libraries were found this way."
+    }
+  },
+  {
+    "category": "Мрежни напади и одбрана",
+    "question": "Напаѓач праќа податоци преку долги DNS-прашања до свој домен. Како се вика тоа?",
+    "answer": "DNS-тунелирање",
+    "wrong": [
+      "DNS-кеширање",
+      "Замена на SIM",
+      "Фишинг"
+    ],
+    "explanation": "Невообичаено долги и чести поддомени се знак за изнесување податоци.",
+    "en": {
+      "question": "An attacker sends data in long DNS queries to their own domain. What is this called?",
+      "answer": "DNS tunnelling",
+      "wrong": [
+        "DNS caching",
+        "SIM swapping",
+        "Phishing"
+      ],
+      "explanation": "Unusually long and frequent subdomains are a sign of data exfiltration."
+    }
+  },
+  {
+    "category": "Мрежни напади и одбрана",
+    "question": "Што е „evil twin“ кај Wi-Fi?",
+    "answer": "Лажна точка за пристап со исто име",
+    "wrong": [
+      "Вирус што се копира на два уреда",
+      "Две мрежи што си пречат на ист канал",
+      "Рутер со иста MAC-адреса од фабрика"
+    ],
+    "explanation": "Уредот може автоматски да се поврзе ако ја памети мрежата.",
+    "en": {
+      "question": "What is an \"evil twin\" in Wi-Fi?",
+      "answer": "A fake access point with the same name",
+      "wrong": [
+        "A virus that copies itself to two devices",
+        "Two networks interfering on one channel",
+        "A router with a duplicate factory MAC address"
+      ],
+      "explanation": "A device may connect automatically if it remembers the network."
+    }
+  },
+  {
+    "category": "Мрежни напади и одбрана",
+    "question": "Во дневникот има 5000 неуспешни најави, по една за секој корисник, со иста лозинка. Кој напад е тоа?",
+    "answer": "Прскање лозинки (password spraying)",
+    "wrong": [
+      "Груба сила врз една сметка",
+      "SQL-инјекција",
+      "Замена на сесија"
+    ],
+    "explanation": "Така се избегнува заклучување; се открива по вкупниот број неуспеси од една адреса.",
+    "en": {
+      "question": "A log shows 5000 failed logins, one per user, with the same password. Which attack is it?",
+      "answer": "Password spraying",
+      "wrong": [
+        "Brute force on one account",
+        "SQL injection",
+        "Session swapping"
+      ],
+      "explanation": "It avoids lockouts; it is detected by total failures from one address."
+    }
+  },
+  {
+    "category": "Мрежни напади и одбрана",
+    "question": "Што прави нападот „pass the hash“?",
+    "answer": "Се најавува со украден хеш без да ја знае лозинката",
+    "wrong": [
+      "Го дешифрира хешот за да ја добие лозинката",
+      "Го заменува хешот на администраторот со празен",
+      "Создава два документа со ист хеш"
+    ],
+    "explanation": "Чест е во Windows-мрежи; помагаат посебни администраторски сметки.",
+    "en": {
+      "question": "What does a \"pass the hash\" attack do?",
+      "answer": "It logs in with a stolen hash without knowing the password",
+      "wrong": [
+        "It decrypts the hash to obtain the password",
+        "It replaces the administrator's hash with an empty one",
+        "It creates two documents with the same hash"
+      ],
+      "explanation": "It is common in Windows networks; separate administrator accounts help."
+    }
+  },
+  {
+    "category": "Мрежни напади и одбрана",
+    "question": "Што е странично движење (lateral movement)?",
+    "answer": "Преминување од еден на друг систем по првиот пробив",
+    "wrong": [
+      "Пренасочување на сообраќајот низ повеќе земји",
+      "Префрлање на серверите во друг податочен центар",
+      "Напад преку соседната безжична мрежа"
+    ],
+    "explanation": "Сегментацијата и малите права го отежнуваат.",
+    "en": {
+      "question": "What is lateral movement?",
+      "answer": "Moving from one system to another after the first breach",
+      "wrong": [
+        "Routing traffic through several countries",
+        "Moving servers to another data centre",
+        "An attack through a neighbouring wireless network"
+      ],
+      "explanation": "Segmentation and limited rights make it harder."
+    }
+  },
+  {
+    "category": "Мрежни напади и одбрана",
+    "question": "За што служи honeypot?",
+    "answer": "За привлекување и проучување напаѓачи",
+    "wrong": [
+      "За чување на резервни копии од лозинки",
+      "За забрзување на пристапот до чести сајтови",
+      "За филтрирање на несакани пораки"
+    ],
+    "explanation": "Никој легитимен нема причина да пристапи, па секој обид е сомнителен.",
+    "en": {
+      "question": "What is a honeypot for?",
+      "answer": "Attracting and studying attackers",
+      "wrong": [
+        "Storing backup copies of passwords",
+        "Speeding up access to popular sites",
+        "Filtering unwanted messages"
+      ],
+      "explanation": "No legitimate user has a reason to access it, so every attempt is suspicious."
+    }
+  },
+  {
+    "category": "Мрежни напади и одбрана",
+    "question": "Што собира SIEM систем?",
+    "answer": "Дневници од многу извори за заедничка анализа",
+    "wrong": [
+      "Лозинки од сите корисници за проверка на јачината",
+      "Копии од сите документи на вработените",
+      "Примероци од вируси за антивирусни компании"
+    ],
+    "explanation": "На пример, поврзува најава од непозната земја со големо преземање податоци.",
+    "en": {
+      "question": "What does a SIEM system collect?",
+      "answer": "Logs from many sources for joint analysis",
+      "wrong": [
+        "All users' passwords to check their strength",
+        "Copies of all employees' documents",
+        "Virus samples for antivirus companies"
+      ],
+      "explanation": "For example, it links a login from an unknown country with a large download."
+    }
+  },
+  {
+    "category": "Анализа и ризик",
+    "question": "Штета од настан е 200 000 ден., а се очекува еднаш на 4 години. Колку е годишниот очекуван губиток?",
+    "answer": "50 000 ден.",
+    "wrong": [
+      "200 000 ден.",
+      "800 000 ден.",
+      "25 000 ден."
+    ],
+    "explanation": "200 000 · 0,25 = 50 000. Заштита поскапа од ова тешко се оправдува.",
+    "en": {
+      "question": "An incident costs 200,000 denars and is expected once in 4 years. What is the annual expected loss?",
+      "answer": "50,000 denars",
+      "wrong": [
+        "200,000 denars",
+        "800,000 denars",
+        "25,000 denars"
+      ],
+      "explanation": "200,000 · 0.25 = 50,000. Protection costing more is hard to justify."
+    }
+  },
+  {
+    "category": "Анализа и ризик",
+    "question": "Тест открива 99% од нападите и има 1% лажни аларми. Само 0,1% од настаните се напади. Колкав дел од алармите се вистински?",
+    "answer": "Околу 9%",
+    "wrong": [
+      "Околу 99%",
+      "Околу 50%",
+      "Околу 1%"
+    ],
+    "explanation": "Од 100 000 настани: 99 вистински и 999 лажни аларми, 99 / 1098.",
+    "en": {
+      "question": "A test detects 99% of attacks and has 1% false alarms. Only 0.1% of events are attacks. What share of alarms is real?",
+      "answer": "About 9%",
+      "wrong": [
+        "About 99%",
+        "About 50%",
+        "About 1%"
+      ],
+      "explanation": "Of 100,000 events: 99 true and 999 false alarms, 99 / 1098."
+    }
+  },
+  {
+    "category": "Анализа и ризик",
+    "question": "Лозинка од 8 знаци од 62 можни има околу 2,2 · 10¹⁴ комбинации. Колку трае проба на сите со 10¹⁰ во секунда?",
+    "answer": "Околу 6 часа",
+    "wrong": [
+      "Околу 6 години",
+      "Околу 22 секунди",
+      "Околу 6 месеци"
+    ],
+    "explanation": "2,2 · 10¹⁴ / 10¹⁰ = 22 000 s, односно околу 6 часа.",
+    "en": {
+      "question": "An 8-character password from 62 symbols has about 2.2 · 10¹⁴ combinations. How long to try all at 10¹⁰ per second?",
+      "answer": "About 6 hours",
+      "wrong": [
+        "About 6 years",
+        "About 22 seconds",
+        "About 6 months"
+      ],
+      "explanation": "2.2 · 10¹⁴ / 10¹⁰ = 22,000 s, about 6 hours."
+    }
+  },
+  {
+    "category": "Анализа и ризик",
+    "question": "Што е моделирање на закани?",
+    "answer": "Планирање што може да тргне наопаку уште при дизајн",
+    "wrong": [
+      "Симулација на вистински напад врз готов систем",
+      "Список на сите познати вируси и нивни автори",
+      "Пресметка на казни за протекување на податоци"
+    ],
+    "explanation": "Познат модел е STRIDE: лажен идентитет, измена, негирање, откривање, недостапност, поголеми права.",
+    "en": {
+      "question": "What is threat modelling?",
+      "answer": "Planning what could go wrong already at design time",
+      "wrong": [
+        "Simulating a real attack on a finished system",
+        "A list of all known viruses and their authors",
+        "Calculating the fines for data breaches"
+      ],
+      "explanation": "A known model is STRIDE: spoofing, tampering, repudiation, disclosure, denial of service, elevation of privilege."
+    }
+  },
+  {
+    "category": "Анализа и ризик",
+    "question": "Зошто при форензика прво се зачувува содржината на RAM?",
+    "answer": "Се губи штом компјутерот се исклучи",
+    "wrong": [
+      "Најлесно се чита",
+      "Содржи само слики",
+      "Законот го забранува дискот"
+    ],
+    "explanation": "Таму може да има клучеви, врски и злонамерен код што не е на дискот.",
+    "en": {
+      "question": "Why is RAM captured first in forensics?",
+      "answer": "It is lost as soon as the computer is turned off",
+      "wrong": [
+        "It is easiest to read",
+        "It contains only pictures",
+        "The law forbids disks"
+      ],
+      "explanation": "It may hold keys, connections and malicious code not present on the disk."
+    }
+  },
+  {
+    "category": "Анализа и ризик",
+    "question": "Со што се докажува дека копијата на доказен диск не е променета?",
+    "answer": "Со споредба на хешот на оригиналот и копијата",
+    "wrong": [
+      "Со споредба на вкупната големина на двата диска",
+      "Со запис за тоа кој и кога ја направил копијата",
+      "Со отворање на неколку случајни датотеки"
+    ],
+    "explanation": "И еден сменет бит дава сосема друг хеш.",
+    "en": {
+      "question": "How is it proven that a copy of an evidence disk is unchanged?",
+      "answer": "By comparing the hashes of original and copy",
+      "wrong": [
+        "By comparing the total size of both disks",
+        "By a record of who made the copy and when",
+        "By opening a few random files"
+      ],
+      "explanation": "Even one changed bit gives a completely different hash."
+    }
+  },
+  {
+    "category": "Анализа и ризик",
+    "question": "Кое решение најдобро штити од уценувачки софтвер што ги шифрира и копиите?",
+    "answer": "Копија што не може да се менува или е исклучена од мрежа",
+    "wrong": [
+      "Копија на истиот диск",
+      "Копија на споделена папка со полн пристап",
+      "Копија со друго име"
+    ],
+    "explanation": "Напаѓачите намерно прво ги бараат достапните резервни копии.",
+    "en": {
+      "question": "Which solution best protects against ransomware that also encrypts backups?",
+      "answer": "A copy that cannot be changed or is offline",
+      "wrong": [
+        "A copy on the same disk",
+        "A copy in a shared folder with full access",
+        "A copy under another name"
+      ],
+      "explanation": "Attackers deliberately look for reachable backups first."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Зошто е ризично да се користи библиотека со 200 индиректни зависности?",
+    "answer": "Пропуст во која било од нив станува пропуст на апликацијата",
+    "wrong": [
+      "Компајлерот дозволува најмногу 100 зависности",
+      "Лиценцата автоматски станува јавна",
+      "Програмата мора да се пишува на повеќе јазици"
+    ],
+    "explanation": "Затоа се користат алатки што автоматски ги проверуваат зависностите.",
+    "en": {
+      "question": "Why is it risky to use a library with 200 indirect dependencies?",
+      "answer": "A flaw in any of them becomes a flaw of the application",
+      "wrong": [
+        "The compiler allows at most 100 dependencies",
+        "The licence automatically becomes public",
+        "The program must be written in several languages"
+      ],
+      "explanation": "That is why tools that automatically check dependencies are used."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Што е „typosquatting“ кај пакети?",
+    "answer": "Злонамерен пакет со име слично на познат",
+    "wrong": [
+      "Пакет со многу печатни грешки во описот",
+      "Пакет што проверува правопис",
+      "Пакет што никој не го одржува"
+    ],
+    "explanation": "Програмер што ќе згреши една буква го инсталира пакетот на напаѓачот.",
+    "en": {
+      "question": "What is typosquatting in package registries?",
+      "answer": "A malicious package named like a popular one",
+      "wrong": [
+        "A package with many typos in its description",
+        "A package that checks spelling",
+        "A package that nobody maintains"
+      ],
+      "explanation": "A developer who mistypes one letter installs the attacker's package."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Јавно отворен складишен простор во облак содржел податоци на клиенти. Што е најчеста причина?",
+    "answer": "Погрешно поставени дозволи",
+    "wrong": [
+      "Физичка кражба на диск",
+      "Премногу долга лозинка",
+      "Застарен прелистувач кај клиентите"
+    ],
+    "explanation": "Погрешните поставки се меѓу најчестите причини за протекување во облак.",
+    "en": {
+      "question": "A publicly open cloud storage bucket contained client data. What is the most common cause?",
+      "answer": "Misconfigured permissions",
+      "wrong": [
+        "Physical theft of a disk",
+        "A password that was too long",
+        "Clients' outdated browsers"
+      ],
+      "explanation": "Misconfiguration is among the most common causes of cloud leaks."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Каде е најдобро да стои тајниот клуч за API во продукција?",
+    "answer": "Во систем за чување тајни, надвор од кодот",
+    "wrong": [
+      "Во коментар во изворниот код",
+      "Во JavaScript на страницата",
+      "Во името на датотеката"
+    ],
+    "explanation": "Така може да се смени и да се следи кој го користел.",
+    "en": {
+      "question": "Where is the best place for a secret API key in production?",
+      "answer": "In a secrets manager, outside the code",
+      "wrong": [
+        "In a comment in the source code",
+        "In the page's JavaScript",
+        "In the name of a file"
+      ],
+      "explanation": "It can then be rotated and its use tracked."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Која е улогата на давателот на облак, а која на клиентот кај виртуелни машини?",
+    "answer": "Давателот го штити хардверот, клиентот системот и податоците",
+    "wrong": [
+      "Давателот штити сè, клиентот нема обврски",
+      "Клиентот го штити хардверот, давателот податоците",
+      "Никој нема обврска без посебен договор"
+    ],
+    "explanation": "Ова се вика модел на споделена одговорност.",
+    "en": {
+      "question": "Who is responsible for what with cloud virtual machines?",
+      "answer": "The provider secures the hardware, the client the system and data",
+      "wrong": [
+        "The provider secures everything, the client nothing",
+        "The client secures the hardware, the provider the data",
+        "Nobody is responsible without a special contract"
+      ],
+      "explanation": "This is called the shared responsibility model."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Статичка анализа (SAST) се разликува од динамичка (DAST) по тоа што:",
+    "answer": "го чита кодот без да ја извршува програмата",
+    "wrong": [
+      "ја напаѓа програмата додека работи",
+      "проверува само слики и текстови",
+      "работи само по објавување на програмата"
+    ],
+    "explanation": "DAST, пак, ја испробува работната апликација однадвор.",
+    "en": {
+      "question": "Static analysis (SAST) differs from dynamic analysis (DAST) in that it:",
+      "answer": "reads the code without running the program",
+      "wrong": [
+        "attacks the program while it runs",
+        "checks only images and texts",
+        "works only after the program is released"
+      ],
+      "explanation": "DAST instead probes the running application from outside."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Каков пропуст е Log4Shell (2021)?",
+    "answer": "Запишан текст предизвикувал преземање и извршување код",
+    "wrong": [
+      "Дневниците биле премногу големи за дискот",
+      "Лозинките се чувале без сол",
+      "Сертификатите истекувале предвреме"
+    ],
+    "explanation": "Доволно било текстот `${jndi:ldap://...}` да се појави во дневникот.",
+    "en": {
+      "question": "What kind of flaw was Log4Shell (2021)?",
+      "answer": "Logged text caused code to be downloaded and executed",
+      "wrong": [
+        "Logs were too large for the disk",
+        "Passwords were stored without salt",
+        "Certificates expired early"
+      ],
+      "explanation": "It was enough for the text `${jndi:ldap://...}` to appear in a log."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Што бил пропустот Heartbleed (2014)?",
+    "answer": "OpenSSL враќал повеќе меморија отколку што требало",
+    "wrong": [
+      "Wi-Fi рутери ја откривале лозинката",
+      "Процесорот погрешно множел",
+      "Прелистувачот ги чувал сите колачиња јавно"
+    ],
+    "explanation": "Барањето лажно ја пријавувало должината, а серверот не ја проверувал.",
+    "en": {
+      "question": "What was the Heartbleed flaw (2014)?",
+      "answer": "OpenSSL returned more memory than it should",
+      "wrong": [
+        "Wi-Fi routers revealed their password",
+        "The processor multiplied incorrectly",
+        "The browser stored all cookies publicly"
+      ],
+      "explanation": "The request lied about its length, and the server did not check it."
+    }
+  },
+  {
+    "category": "Развој и облак",
+    "question": "Што докажува „доказ со нулто знаење“?",
+    "answer": "Дека знаеш тајна, без да ја откриеш",
+    "wrong": [
+      "Дека никогаш не си се најавил",
+      "Дека пораката е празна",
+      "Дека немаш пристап до системот"
+    ],
+    "explanation": "На пример, може да се докаже полнолетство без да се каже датумот на раѓање.",
+    "en": {
+      "question": "What does a zero-knowledge proof show?",
+      "answer": "That you know a secret without revealing it",
+      "wrong": [
+        "That you have never logged in",
+        "That the message is empty",
+        "That you have no access to the system"
+      ],
+      "explanation": "For example, you can prove you are an adult without stating your birth date."
+    }
+  }
+]

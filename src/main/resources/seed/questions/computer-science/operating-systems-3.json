@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Барања за страници: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Колку промашувања има FIFO со 3 рамки?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "8",
+      "12"
+    ],
+    "explanation": "Со 4 рамки промашувањата се дури 10; ова е познатата аномалија на Белади.",
+    "en": {
+      "question": "Page requests: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. How many faults does FIFO have with 3 frames?",
+      "answer": "9",
+      "wrong": [
+        "10",
+        "8",
+        "12"
+      ],
+      "explanation": "With 4 frames there are as many as 10 faults; this is the well-known Belady's anomaly."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Што вели аномалијата на Белади?",
+    "answer": "Повеќе рамки може да дадат повеќе промашувања кај FIFO",
+    "wrong": [
+      "Повеќе рамки секогаш даваат помалку промашувања",
+      "LRU е секогаш полош од FIFO",
+      "Поголеми страници секогаш се побавни"
+    ],
+    "explanation": "LRU и оптималниот алгоритам не ја покажуваат оваа појава.",
+    "en": {
+      "question": "What does Belady's anomaly say?",
+      "answer": "More frames may cause more faults with FIFO",
+      "wrong": [
+        "More frames always cause fewer faults",
+        "LRU is always worse than FIFO",
+        "Larger pages are always slower"
+      ],
+      "explanation": "LRU and the optimal algorithm do not show this behaviour."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Рамките содржат 7, 0 и 1, последно користени по редослед 7, 0, 1. Која страница ја исфрла LRU?",
+    "answer": "7",
+    "wrong": [
+      "0",
+      "1",
+      "Ниедна"
+    ],
+    "explanation": "Се исфрла страницата што најдолго не е користена.",
+    "en": {
+      "question": "The frames hold 7, 0 and 1, last used in the order 7, 0, 1. Which page does LRU evict?",
+      "answer": "7",
+      "wrong": [
+        "0",
+        "1",
+        "None"
+      ],
+      "explanation": "The page unused for the longest time is evicted."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Зошто оптималниот алгоритам за замена не се користи во пракса?",
+    "answer": "Бара познавање на идните барања",
+    "wrong": [
+      "Троши премногу струја",
+      "Работи само со две рамки",
+      "Дава повеќе промашувања од FIFO"
+    ],
+    "explanation": "Служи како мерка за споредба на другите алгоритми.",
+    "en": {
+      "question": "Why is the optimal replacement algorithm not used in practice?",
+      "answer": "It requires knowing future requests",
+      "wrong": [
+        "It uses too much power",
+        "It works with only two frames",
+        "It gives more faults than FIFO"
+      ],
+      "explanation": "It serves as a benchmark for other algorithms."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Виртуелна адреса има 32 бита, страниците се 4 KB. Колку бита се за поместување во страницата?",
+    "answer": "12",
+    "wrong": [
+      "20",
+      "10",
+      "4"
+    ],
+    "explanation": "4 KB = 2¹² бајти; другите 20 бита се број на страница.",
+    "en": {
+      "question": "A virtual address has 32 bits and pages are 4 KB. How many bits are the offset within the page?",
+      "answer": "12",
+      "wrong": [
+        "20",
+        "10",
+        "4"
+      ],
+      "explanation": "4 KB = 2¹² bytes; the other 20 bits are the page number."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Адресен простор од 32 бита и страници од 4 KB, по 4 бајти за запис. Колкава е табелата на страници со едно ниво?",
+    "answer": "4 MB",
+    "wrong": [
+      "1 MB",
+      "4 KB",
+      "16 MB"
+    ],
+    "explanation": "2²⁰ записи по 4 бајти. Затоа се користат табели на повеќе нивоа.",
+    "en": {
+      "question": "With a 32-bit address space, 4 KB pages and 4-byte entries, how big is a single-level page table?",
+      "answer": "4 MB",
+      "wrong": [
+        "1 MB",
+        "4 KB",
+        "16 MB"
+      ],
+      "explanation": "2²⁰ entries of 4 bytes. That is why multi-level tables are used."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Што чува TLB?",
+    "answer": "Неодамнешни преводи од виртуелни во физички адреси",
+    "wrong": [
+      "Неодамна отворени датотеки",
+      "Список на блокирани процеси",
+      "Копија на целата табела на страници"
+    ],
+    "explanation": "Без него секој пристап до меморија би барал уште читање на табелата.",
+    "en": {
+      "question": "What does the TLB store?",
+      "answer": "Recent translations from virtual to physical addresses",
+      "wrong": [
+        "Recently opened files",
+        "A list of blocked processes",
+        "A copy of the entire page table"
+      ],
+      "explanation": "Without it every memory access would need extra page table reads."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Меморијата трае 100 ns, TLB е погоден во 90% (занемарливо време), а при промашување има уште едно читање. Колку е просечниот пристап?",
+    "answer": "110 ns",
+    "wrong": [
+      "190 ns",
+      "100 ns",
+      "200 ns"
+    ],
+    "explanation": "0,9 · 100 + 0,1 · 200 = 110 ns.",
+    "en": {
+      "question": "Memory takes 100 ns, the TLB hits 90% of the time (negligible cost), and a miss adds one more read. What is the average access time?",
+      "answer": "110 ns",
+      "wrong": [
+        "190 ns",
+        "100 ns",
+        "200 ns"
+      ],
+      "explanation": "0.9 · 100 + 0.1 · 200 = 110 ns."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Page fault трае 8 ms, а обичен пристап 100 ns. Еден на 1000 пристапи е промашување. Колку е приближниот просек?",
+    "answer": "8 µs",
+    "wrong": [
+      "108 ns",
+      "800 ns",
+      "80 µs"
+    ],
+    "explanation": "0,001 · 8 000 000 ns = 8000 ns. И ретки промашувања силно ја забавуваат програмата.",
+    "en": {
+      "question": "A page fault takes 8 ms and a normal access 100 ns. One access in 1000 faults. What is the approximate average?",
+      "answer": "8 µs",
+      "wrong": [
+        "108 ns",
+        "800 ns",
+        "80 µs"
+      ],
+      "explanation": "0.001 · 8,000,000 ns = 8000 ns. Even rare faults slow a program greatly."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Што е внатрешна фрагментација?",
+    "answer": "Неискористен простор во доделен блок",
+    "wrong": [
+      "Слободни делови расфрлани меѓу блоковите",
+      "Скршена датотека на дискот",
+      "Мешање на податоци од два процеса"
+    ],
+    "explanation": "Процес од 9 KB со страници од 4 KB зафаќа 12 KB, па 3 KB се губат.",
+    "en": {
+      "question": "What is internal fragmentation?",
+      "answer": "Unused space inside an allocated block",
+      "wrong": [
+        "Free pieces scattered between blocks",
+        "A broken file on the disk",
+        "Mixing data of two processes"
+      ],
+      "explanation": "A 9 KB process with 4 KB pages takes 12 KB, so 3 KB are wasted."
+    }
+  },
+  {
+    "category": "Замена на страници и меморија",
+    "question": "Како „copy-on-write“ го забрзува fork()?",
+    "answer": "Страниците се копираат дури кога некој ќе ги промени",
+    "wrong": [
+      "Се копираат само датотеките",
+      "Детето добива празна меморија",
+      "Копирањето го прави графичката картичка"
+    ],
+    "explanation": "Често детето веднаш повикува exec, па копирањето би било залудно.",
+    "en": {
+      "question": "How does copy-on-write speed up fork()?",
+      "answer": "Pages are copied only when someone changes them",
+      "wrong": [
+        "Only the files are copied",
+        "The child gets empty memory",
+        "The graphics card does the copying"
+      ],
+      "explanation": "The child often calls exec at once, so copying would be wasted."
+    }
+  },
+  {
+    "category": "Мртви блокади",
+    "question": "Кој од овие НЕ е услов за мртва блокада?",
+    "answer": "Ист приоритет на процесите",
+    "wrong": [
+      "Меѓусебно исклучување",
+      "Држење и чекање",
+      "Кружно чекање"
+    ],
+    "explanation": "Четвртиот услов е дека ресурсот не може насилно да се одземе.",
+    "en": {
+      "question": "Which of these is NOT a condition for deadlock?",
+      "answer": "Equal process priority",
+      "wrong": [
+        "Mutual exclusion",
+        "Hold and wait",
+        "Circular wait"
+      ],
+      "explanation": "The fourth condition is that a resource cannot be taken by force."
+    }
+  },
+  {
+    "category": "Мртви блокади",
+    "question": "Програмерите се договориле секогаш да заклучуваат прво A, па B. Кој услов го отстранува тоа?",
+    "answer": "Кружно чекање",
+    "wrong": [
+      "Меѓусебно исклучување",
+      "Држење и чекање",
+      "Нема одземање"
+    ],
+    "explanation": "Со еднаков редослед не може да се создаде круг.",
+    "en": {
+      "question": "Programmers agree always to lock A first and then B. Which condition does this remove?",
+      "answer": "Circular wait",
+      "wrong": [
+        "Mutual exclusion",
+        "Hold and wait",
+        "No preemption"
+      ],
+      "explanation": "With a common order no cycle can form."
+    }
+  },
+  {
+    "category": "Мртви блокади",
+    "question": "Има 10 ресурси; P1 држи 5 (макс. 10), P2 држи 2 (макс. 4), P3 држи 2 (макс. 9). Дали состојбата е безбедна?",
+    "answer": "Небезбедна е: никој не може сигурно да заврши",
+    "wrong": [
+      "Безбедна е по редоследот P2, P1, P3",
+      "Безбедна е само ако P3 е прв",
+      "Безбедна е, бидејќи има уште еден слободен"
+    ],
+    "explanation": "Слободен е 1, а на P2 му требаат 2, па никој не може да заврши.",
+    "en": {
+      "question": "There are 10 resources; P1 holds 5 (max 10), P2 holds 2 (max 4), P3 holds 2 (max 9). Is the state safe?",
+      "answer": "Not safe: nobody can be guaranteed to finish",
+      "wrong": [
+        "Safe in the order P2, P1, P3",
+        "Safe, but only if P3 goes first",
+        "Safe, because one is still free"
+      ],
+      "explanation": "1 is free, but P2 needs 2 more, so nobody is guaranteed to finish."
+    }
+  },
+  {
+    "category": "Мртви блокади",
+    "question": "Што проверува банкаровиот алгоритам?",
+    "answer": "Дали по доделувањето останува безбедна состојба",
+    "wrong": [
+      "Дали корисникот има доволно пари",
+      "Дали процесот е најстар",
+      "Дали ресурсот е расипан"
+    ],
+    "explanation": "Барањето се одложува ако нема редослед во кој сите може да завршат.",
+    "en": {
+      "question": "What does the banker's algorithm check?",
+      "answer": "Whether a safe state remains after the allocation",
+      "wrong": [
+        "Whether the user has enough money",
+        "Whether the process is the oldest",
+        "Whether the resource is broken"
+      ],
+      "explanation": "A request is delayed if there is no order in which all can finish."
+    }
+  },
+  {
+    "category": "Мртви блокади",
+    "question": "Кој пристап го користат повеќето обични оперативни системи за мртви блокади меѓу програмите?",
+    "answer": "Главно ги игнорираат",
+    "wrong": [
+      "Го извршуваат банкаровиот алгоритам",
+      "Дозволуваат само еден процес",
+      "Секој час ги рестартираат програмите"
+    ],
+    "explanation": "Спречувањето би чинело премногу, а блокадите се ретки.",
+    "en": {
+      "question": "How do most ordinary operating systems treat deadlocks between programs?",
+      "answer": "They mostly ignore them",
+      "wrong": [
+        "They run the banker's algorithm",
+        "They allow only one process",
+        "They restart programs every hour"
+      ],
+      "explanation": "Prevention would cost too much, and deadlocks are rare."
+    }
+  },
+  {
+    "category": "Синхронизација во длабочина",
+    "question": "Зошто условот со `wait()` се проверува во while, а не во if?",
+    "answer": "По будењето условот можеби повторно не важи",
+    "wrong": [
+      "while е побрзо од if",
+      "if не работи со нишки",
+      "wait() враќа број"
+    ],
+    "explanation": "Друга нишка може прва да го земе ресурсот; можни се и лажни будења.",
+    "en": {
+      "question": "Why is the condition around `wait()` checked in a while rather than an if?",
+      "answer": "After waking, the condition may no longer hold",
+      "wrong": [
+        "while is faster than if",
+        "if does not work with threads",
+        "wait() returns a number"
+      ],
+      "explanation": "Another thread may take the resource first; spurious wake-ups are also possible."
+    }
+  },
+  {
+    "category": "Синхронизација во длабочина",
+    "question": "Што е превртување на приоритети (priority inversion)?",
+    "answer": "Важна нишка чека неважна што држи заклучување",
+    "wrong": [
+      "Најважната нишка секогаш е последна",
+      "Приоритетите се чуваат наопаку",
+      "Две нишки имаат ист приоритет"
+    ],
+    "explanation": "Ова го рестартирало леталото Pathfinder на Марс; решение е наследување на приоритет.",
+    "en": {
+      "question": "What is priority inversion?",
+      "answer": "A high-priority thread waits for a low-priority lock holder",
+      "wrong": [
+        "The most important thread always runs last",
+        "Priorities are stored backwards",
+        "Two threads have the same priority"
+      ],
+      "explanation": "It caused resets of the Mars Pathfinder; priority inheritance is the fix."
+    }
+  },
+  {
+    "category": "Синхронизација во длабочина",
+    "question": "Кога е оправдан spinlock?",
+    "answer": "Кога чекањето е многу кратко и има повеќе јадра",
+    "wrong": [
+      "Кога се чека одговор од мрежа",
+      "Кога има само едно јадро",
+      "Кога нишката треба да спие долго"
+    ],
+    "explanation": "Нишката постојано проверува, па при долго чекање само троши процесор.",
+    "en": {
+      "question": "When is a spinlock justified?",
+      "answer": "When the wait is very short and there are several cores",
+      "wrong": [
+        "When waiting for a network reply",
+        "When there is only one core",
+        "When a thread should sleep for long"
+      ],
+      "explanation": "The thread checks constantly, so on a long wait it only burns CPU."
+    }
+  },
+  {
+    "category": "Синхронизација во длабочина",
+    "question": "Што гарантира операцијата „compare-and-swap“?",
+    "answer": "Проверка и запишување како еден неделив чекор",
+    "wrong": [
+      "Замена на два процеса",
+      "Споредба на две датотеки",
+      "Подредување на низа"
+    ],
+    "explanation": "На неа се градат структури без заклучување.",
+    "en": {
+      "question": "What does a compare-and-swap operation guarantee?",
+      "answer": "Checking and writing as one indivisible step",
+      "wrong": [
+        "Swapping two processes",
+        "Comparing two files",
+        "Sorting an array"
+      ],
+      "explanation": "Lock-free structures are built on it."
+    }
+  },
+  {
+    "category": "Синхронизација во длабочина",
+    "question": "Во проблемот на филозофите што јадат, секој прво ја зема левата виљушка. Што може да се случи?",
+    "answer": "Сите чекаат десна виљушка засекогаш",
+    "wrong": [
+      "Еден филозоф добива две чинии",
+      "Виљушките се удвојуваат",
+      "Сите јадат истовремено"
+    ],
+    "explanation": "Доволно е еден филозоф да зема обратно и кругот е прекинат.",
+    "en": {
+      "question": "In the dining philosophers problem everyone takes the left fork first. What can happen?",
+      "answer": "All wait forever for the right fork",
+      "wrong": [
+        "One philosopher gets two plates",
+        "The forks double",
+        "All eat at the same time"
+      ],
+      "explanation": "It is enough for one philosopher to take them in reverse to break the cycle."
+    }
+  },
+  {
+    "category": "Синхронизација во длабочина",
+    "question": "Бафер има 5 места. Со која почетна вредност се поставува семафорот „празни места“?",
+    "answer": "5",
+    "wrong": [
+      "0",
+      "1",
+      "4"
+    ],
+    "explanation": "Производителот го намалува, потрошувачот го зголемува; семафорот „полни“ почнува од 0.",
+    "en": {
+      "question": "A buffer has 5 slots. What initial value does the \"empty slots\" semaphore get?",
+      "answer": "5",
+      "wrong": [
+        "0",
+        "1",
+        "4"
+      ],
+      "explanation": "The producer decreases it and the consumer increases it; the \"full\" semaphore starts at 0."
+    }
+  },
+  {
+    "category": "Синхронизација во длабочина",
+    "question": "Заклучување за читатели и запишувачи дозволува:",
+    "answer": "повеќе читатели или еден запишувач",
+    "wrong": [
+      "повеќе запишувачи и читатели заедно",
+      "само еден читател",
+      "само парни нишки"
+    ],
+    "explanation": "Корисно е кога се чита често, а се менува ретко.",
+    "en": {
+      "question": "A readers–writer lock allows:",
+      "answer": "many readers or one writer",
+      "wrong": [
+        "many writers and readers together",
+        "only one reader",
+        "only an even number of threads"
+      ],
+      "explanation": "It is useful when reads are frequent and changes are rare."
+    }
+  },
+  {
+    "category": "Распоредување во длабочина",
+    "question": "Процесите P1 (5 ms) и P2 (3 ms) пристигнуваат заедно. Round Robin е со квант 2 ms и почнува P1. Кога завршува P2?",
+    "answer": "Во 7 ms",
+    "wrong": [
+      "Во 5 ms",
+      "Во 8 ms",
+      "Во 4 ms"
+    ],
+    "explanation": "P1: 0–2, P2: 2–4, P1: 4–6, P2: 6–7, P1: 7–8.",
+    "en": {
+      "question": "P1 (5 ms) and P2 (3 ms) arrive together. Round Robin has a 2 ms quantum and starts with P1. When does P2 finish?",
+      "answer": "At 7 ms",
+      "wrong": [
+        "At 5 ms",
+        "At 8 ms",
+        "At 4 ms"
+      ],
+      "explanation": "P1: 0–2, P2: 2–4, P1: 4–6, P2: 6–7, P1: 7–8."
+    }
+  },
+  {
+    "category": "Распоредување во длабочина",
+    "question": "Што се случува кај Round Robin ако квантот е многу голем?",
+    "answer": "Се однесува како FCFS",
+    "wrong": [
+      "Процесорот е постојано слободен",
+      "Сите процеси завршуваат истовремено",
+      "Има премногу промени на контекст"
+    ],
+    "explanation": "Со премал квант, пак, времето се троши на префрлање.",
+    "en": {
+      "question": "What happens in Round Robin if the quantum is very large?",
+      "answer": "It behaves like FCFS",
+      "wrong": [
+        "The processor is always idle",
+        "All processes finish together",
+        "There are too many context switches"
+      ],
+      "explanation": "With too small a quantum, time is wasted on switching."
+    }
+  },
+  {
+    "category": "Распоредување во длабочина",
+    "question": "Промената на контекст трае 1 ms, а квантот е 9 ms. Колкав дел од времето е корисен?",
+    "answer": "90%",
+    "wrong": [
+      "99%",
+      "81%",
+      "10%"
+    ],
+    "explanation": "9 / (9 + 1) = 0,9.",
+    "en": {
+      "question": "A context switch takes 1 ms and the quantum is 9 ms. What share of time is useful?",
+      "answer": "90%",
+      "wrong": [
+        "99%",
+        "81%",
+        "10%"
+      ],
+      "explanation": "9 / (9 + 1) = 0.9."
+    }
+  },
+  {
+    "category": "Распоредување во длабочина",
+    "question": "Програма е 80% паралелна. Колкаво е најголемото забрзување со неограничен број јадра?",
+    "answer": "5 пати",
+    "wrong": [
+      "80 пати",
+      "1,25 пати",
+      "20 пати"
+    ],
+    "explanation": "Амдалов закон: 1 / (1 − 0,8) = 5.",
+    "en": {
+      "question": "A program is 80% parallel. What is the maximum speed-up with unlimited cores?",
+      "answer": "5 times",
+      "wrong": [
+        "80 times",
+        "1.25 times",
+        "20 times"
+      ],
+      "explanation": "Amdahl's law: 1 / (1 − 0.8) = 5."
+    }
+  },
+  {
+    "category": "Распоредување во длабочина",
+    "question": "Истата програма (80% паралелна) работи на 4 јадра. Колкаво е забрзувањето?",
+    "answer": "2,5 пати",
+    "wrong": [
+      "4 пати",
+      "3,2 пати",
+      "2 пати"
+    ],
+    "explanation": "1 / (0,2 + 0,8 / 4) = 1 / 0,4 = 2,5.",
+    "en": {
+      "question": "The same program (80% parallel) runs on 4 cores. What is the speed-up?",
+      "answer": "2.5 times",
+      "wrong": [
+        "4 times",
+        "3.2 times",
+        "2 times"
+      ],
+      "explanation": "1 / (0.2 + 0.8 / 4) = 1 / 0.4 = 2.5."
+    }
+  },
+  {
+    "category": "Распоредување во длабочина",
+    "question": "Што е основната идеја на Completely Fair Scheduler во Linux?",
+    "answer": "Да се избере процесот што добил најмалку процесорско време",
+    "wrong": [
+      "Да се избере најкратката датотека",
+      "Секој процес да работи точно 100 ms",
+      "Прв да е најстариот корисник"
+    ],
+    "explanation": "Процесите се држат во црвено-црно дрво според виртуелното време; од 2023 го наследува EEVDF.",
+    "en": {
+      "question": "What is the basic idea of Linux's Completely Fair Scheduler?",
+      "answer": "Choose the process that has had the least CPU time",
+      "wrong": [
+        "Choose the process with the shortest file",
+        "Let every process run exactly 100 ms",
+        "Serve the oldest user first"
+      ],
+      "explanation": "Processes are kept in a red-black tree by virtual runtime; EEVDF succeeded it from 2023."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "Главата на дискот е на 50, а барањата се 82, 170, 43, 140, 24. Кое прво го услужува SSTF?",
+    "answer": "43",
+    "wrong": [
+      "82",
+      "24",
+      "170"
+    ],
+    "explanation": "SSTF го избира најблиското: 50 − 43 = 7.",
+    "en": {
+      "question": "The disk head is at 50 and requests are 82, 170, 43, 140, 24. Which does SSTF serve first?",
+      "answer": "43",
+      "wrong": [
+        "82",
+        "24",
+        "170"
+      ],
+      "explanation": "SSTF picks the closest one: 50 − 43 = 7."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "Зошто распоредувањето по движење на главата нема смисла кај SSD?",
+    "answer": "SSD нема подвижна глава",
+    "wrong": [
+      "SSD чита само еднаш",
+      "SSD е премногу мал",
+      "SSD не поддржува редови"
+    ],
+    "explanation": "Кај SSD се поважни паралелноста и рамномерното трошење на ќелиите.",
+    "en": {
+      "question": "Why does scheduling by head movement make no sense for an SSD?",
+      "answer": "An SSD has no moving head",
+      "wrong": [
+        "An SSD can be read only once",
+        "An SSD is too small",
+        "An SSD does not support queues"
+      ],
+      "explanation": "Parallelism and even wear of cells matter more for an SSD."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "i-јазол има 12 директни покажувачи и блокови од 4 KB. До колкава големина датотеката не бара индиректни блокови?",
+    "answer": "48 KB",
+    "wrong": [
+      "12 KB",
+      "4 KB",
+      "480 KB"
+    ],
+    "explanation": "12 · 4 KB = 48 KB.",
+    "en": {
+      "question": "An inode has 12 direct pointers and 4 KB blocks. Up to what size does a file need no indirect blocks?",
+      "answer": "48 KB",
+      "wrong": [
+        "12 KB",
+        "4 KB",
+        "480 KB"
+      ],
+      "explanation": "12 · 4 KB = 48 KB."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "Датотека има две тврди врски (hard link). Се брише едната. Што се случува со содржината?",
+    "answer": "Останува, бидејќи има уште една врска",
+    "wrong": [
+      "Веднаш се брише",
+      "Се дели на половина",
+      "Станува само за читање"
+    ],
+    "explanation": "Податоците се ослободуваат кога бројот на врски ќе стане 0.",
+    "en": {
+      "question": "A file has two hard links and one is deleted. What happens to the content?",
+      "answer": "It stays, because another link remains",
+      "wrong": [
+        "It is deleted at once",
+        "It is split in half",
+        "It becomes read-only"
+      ],
+      "explanation": "The data is freed when the link count reaches 0."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "Избришана е голема лог-датотека, но просторот не се ослободил. Зошто?",
+    "answer": "Процес сè уште ја држи отворена",
+    "wrong": [
+      "Дискот е расипан",
+      "Просторот се ослободува утре",
+      "Датотеката била празна"
+    ],
+    "explanation": "Просторот се ослободува кога процесот ќе ја затвори или ќе се рестартира.",
+    "en": {
+      "question": "A large log file was deleted but the space was not freed. Why?",
+      "answer": "A process still has it open",
+      "wrong": [
+        "The disk is broken",
+        "Space is freed the next day",
+        "The file was empty"
+      ],
+      "explanation": "The space is released when the process closes it or restarts."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "На дискот има слободни гигабајти, а системот јавува „No space left on device“. Што може да е потрошено?",
+    "answer": "i-јазлите",
+    "wrong": [
+      "RAM меморијата",
+      "Бројот на корисници",
+      "Процесорското време"
+    ],
+    "explanation": "Милиони мали датотеки можат да ги потрошат сите i-јазли; се гледа со `df -i`.",
+    "en": {
+      "question": "The disk has free gigabytes, but the system says \"No space left on device\". What may be exhausted?",
+      "answer": "The inodes",
+      "wrong": [
+        "The RAM",
+        "The number of users",
+        "The CPU time"
+      ],
+      "explanation": "Millions of tiny files can use up all inodes; check with `df -i`."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "RAID 5 со 4 диска по 2 TB дава колку корисен простор?",
+    "answer": "6 TB",
+    "wrong": [
+      "8 TB",
+      "4 TB",
+      "2 TB"
+    ],
+    "explanation": "Капацитетот на еден диск се користи за парност, па може да откаже еден диск.",
+    "en": {
+      "question": "How much usable space does RAID 5 with four 2 TB disks give?",
+      "answer": "6 TB",
+      "wrong": [
+        "8 TB",
+        "4 TB",
+        "2 TB"
+      ],
+      "explanation": "One disk's worth is used for parity, so one disk may fail."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "Зошто RAID не е замена за резервна копија?",
+    "answer": "Избришана датотека се брише на сите дискови",
+    "wrong": [
+      "RAID работи само еден месец",
+      "RAID не чува податоци",
+      "RAID е побавен од лента"
+    ],
+    "explanation": "Огледалото заштитува од расипан диск, но не и од грешка, вирус или пожар.",
+    "en": {
+      "question": "Why does RAID not replace a backup?",
+      "answer": "A deleted file is deleted on all disks",
+      "wrong": [
+        "RAID works for only one month",
+        "RAID stores no data",
+        "RAID is slower than tape"
+      ],
+      "explanation": "Mirroring protects from a failed disk, but not from mistakes, viruses or fire."
+    }
+  },
+  {
+    "category": "Безбедност и јадро",
+    "question": "Што прави ASLR?",
+    "answer": "Случајно ги распоредува адресите на програмата",
+    "wrong": [
+      "Ги шифрира датотеките на дискот",
+      "Ги брише старите процеси",
+      "Проверува лозинки"
+    ],
+    "explanation": "Така напаѓачот не знае на која адреса е кодот што сака да го искористи.",
+    "en": {
+      "question": "What does ASLR do?",
+      "answer": "It randomises the program's memory addresses",
+      "wrong": [
+        "It encrypts files on the disk",
+        "It deletes old processes",
+        "It checks passwords"
+      ],
+      "explanation": "An attacker then does not know at which address the desired code is."
+    }
+  },
+  {
+    "category": "Безбедност и јадро",
+    "question": "Што спречува означувањето на стекот како „неизвршлив“?",
+    "answer": "Извршување код вметнат преку прелевање на бафер",
+    "wrong": [
+      "Прелевање на стекот од рекурзија",
+      "Читање туѓи датотеки",
+      "Премногу нишки"
+    ],
+    "explanation": "Напаѓачите тогаш преминуваат на повторна употреба на постоечки код (ROP).",
+    "en": {
+      "question": "What does marking the stack \"non-executable\" prevent?",
+      "answer": "Running code injected through a buffer overflow",
+      "wrong": [
+        "Stack overflow from recursion",
+        "Reading other people's files",
+        "Too many threads"
+      ],
+      "explanation": "Attackers then turn to reusing existing code (ROP)."
+    }
+  },
+  {
+    "category": "Безбедност и јадро",
+    "question": "Во што се разликува микројадрото од монолитното јадро?",
+    "answer": "Драјверите и датотечниот систем работат надвор од јадрото",
+    "wrong": [
+      "Има повеќе код во јадрото",
+      "Не поддржува процеси",
+      "Работи само на мали компјутери"
+    ],
+    "explanation": "Пад на драјвер тогаш не го урнува системот, но комуникацијата е побавна.",
+    "en": {
+      "question": "How does a microkernel differ from a monolithic kernel?",
+      "answer": "Drivers and the file system run outside the kernel",
+      "wrong": [
+        "It has more code in the kernel",
+        "It does not support processes",
+        "It works only on small computers"
+      ],
+      "explanation": "A driver crash then does not bring the system down, but communication is slower."
+    }
+  },
+  {
+    "category": "Безбедност и јадро",
+    "question": "Кој механизам на Linux му дава на контејнерот сопствен список на процеси и мрежа?",
+    "answer": "namespaces",
+    "wrong": [
+      "cgroups",
+      "swap",
+      "inode"
+    ],
+    "explanation": "cgroups, пак, ограничуваат колку процесор и меморија смее да користи.",
+    "en": {
+      "question": "Which Linux mechanism gives a container its own process list and network?",
+      "answer": "namespaces",
+      "wrong": [
+        "cgroups",
+        "swap",
+        "inode"
+      ],
+      "explanation": "cgroups instead limit how much CPU and memory it may use."
+    }
+  },
+  {
+    "category": "Безбедност и јадро",
+    "question": "Контејнер со лимит од 512 MB ненадејно се гаси, а во дневникот пишува „OOMKilled“. Што се случило?",
+    "answer": "Го надминал лимитот на меморија",
+    "wrong": [
+      "Изгубил мрежа",
+      "Го исклучил корисникот",
+      "Дискот е полн"
+    ],
+    "explanation": "Јадрото го прекинува процесот што троши повеќе од дозволеното.",
+    "en": {
+      "question": "A container with a 512 MB limit dies suddenly and the log says \"OOMKilled\". What happened?",
+      "answer": "It exceeded its memory limit",
+      "wrong": [
+        "It lost the network",
+        "The user turned it off",
+        "The disk is full"
+      ],
+      "explanation": "The kernel kills a process that uses more than allowed."
+    }
+  },
+  {
+    "category": "Безбедност и јадро",
+    "question": "Нападот Meltdown (2018) искористил:",
+    "answer": "шпекулативно извршување во процесорот",
+    "wrong": [
+      "слаби лозинки",
+      "пропуст во прелистувач",
+      "неисправен USB"
+    ],
+    "explanation": "Програма можела да чита меморија на јадрото преку трагите во кешот.",
+    "en": {
+      "question": "The Meltdown attack (2018) exploited:",
+      "answer": "speculative execution in the processor",
+      "wrong": [
+        "weak passwords",
+        "a browser flaw",
+        "a faulty USB port"
+      ],
+      "explanation": "A program could read kernel memory through traces left in the cache."
+    }
+  },
+  {
+    "category": "Безбедност и јадро",
+    "question": "Програмата `passwd` има поставен SUID бит. Со чии права работи кога ја стартува обичен корисник?",
+    "answer": "На сопственикот на датотеката",
+    "wrong": [
+      "На корисникот што ја стартувал",
+      "На групата на корисникот",
+      "На последниот најавен администратор"
+    ],
+    "explanation": "Сопственикот е root, па може да ја смени датотеката со лозинки; грешка во таква програма е сериозен пропуст.",
+    "en": {
+      "question": "The `passwd` program has the SUID bit set. With whose rights does it run when an ordinary user starts it?",
+      "answer": "The file owner's",
+      "wrong": [
+        "Those of the user who started it",
+        "Those of the user's group",
+        "Those of the last logged-in administrator"
+      ],
+      "explanation": "The owner is root, so it can change the password file; a bug in such a program is a serious flaw."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Колку пати се печати „x“?\n```\nfor (int i = 0; i < 3; i++)\n  fork();\nprintf(\"x\\n\");\n```",
+    "answer": "8",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "По секој fork бројот на процеси се удвојува: 2³ = 8.",
+    "en": {
+      "question": "How many times is \"x\" printed?\n```\nfor (int i = 0; i < 3; i++)\n  fork();\nprintf(\"x\\n\");\n```",
+      "answer": "8",
+      "wrong": [
+        "3",
+        "4",
+        "6"
+      ],
+      "explanation": "Each fork doubles the number of processes: 2³ = 8."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Што печати детето?\n```\nint x = 5;\nif (fork() == 0) { x += 10; printf(\"%d\", x); }\nelse { wait(NULL); printf(\"%d\", x); } \n```",
+    "answer": "15, а родителот 5",
+    "wrong": [
+      "15, а родителот исто 15",
+      "5, а родителот 15",
+      "10, а родителот 5"
+    ],
+    "explanation": "Детето има сопствена копија на x, па родителот не ја гледа промената.",
+    "en": {
+      "question": "What does the child print?\n```\nint x = 5;\nif (fork() == 0) { x += 10; printf(\"%d\", x); }\nelse { wait(NULL); printf(\"%d\", x); } \n```",
+      "answer": "15, and the parent 5",
+      "wrong": [
+        "15, and the parent also 15",
+        "5, and the parent 15",
+        "10, and the parent 5"
+      ],
+      "explanation": "The child has its own copy of x, so the parent does not see the change."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Што ќе прикаже терминалот по `ls nema.txt > izlez.txt`, ако датотеката не постои?",
+    "answer": "Порака за грешка на екранот",
+    "wrong": [
+      "Ништо, пораката е во izlez.txt",
+      "Содржината на izlez.txt",
+      "Список на сите датотеки"
+    ],
+    "explanation": "`>` го пренасочува само стандардниот излез; за грешките е потребно `2>`.",
+    "en": {
+      "question": "What will the terminal show after `ls missing.txt > out.txt` if the file does not exist?",
+      "answer": "An error message on the screen",
+      "wrong": [
+        "Nothing, the message is in out.txt",
+        "The contents of out.txt",
+        "A list of all files"
+      ],
+      "explanation": "`>` redirects only standard output; errors need `2>`."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Што прави `ps aux | grep java | wc -l`?",
+    "answer": "Брои редови со процеси што содржат „java“",
+    "wrong": [
+      "Ги гаси сите Java-процеси",
+      "Ја мери меморијата на Java",
+      "Ги подредува процесите по име"
+    ],
+    "explanation": "Резултатот може да го вклучи и самиот процес grep.",
+    "en": {
+      "question": "What does `ps aux | grep java | wc -l` do?",
+      "answer": "It counts process lines containing \"java\"",
+      "wrong": [
+        "It stops all Java processes",
+        "It measures Java's memory",
+        "It sorts processes by name"
+      ],
+      "explanation": "The result may include the grep process itself."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Две нишки секоја 1000 пати прават `brojac++` без заклучување. Што може да важи за крајната вредност?",
+    "answer": "Да е помала од 2000",
+    "wrong": [
+      "Да е поголема од 2000",
+      "Секогаш е точно 2000",
+      "Секогаш е точно 1000"
+    ],
+    "explanation": "Дел од зголемувањата се губат, бидејќи читањето, додавањето и запишувањето не се еден чекор.",
+    "en": {
+      "question": "Two threads each run `counter++` 1000 times without locking. What can be true of the final value?",
+      "answer": "It is less than 2000",
+      "wrong": [
+        "It is greater than 2000",
+        "It is always exactly 2000",
+        "It is always exactly 1000"
+      ],
+      "explanation": "Some increments are lost because reading, adding and writing are not one step."
+    }
+  },
+  {
+    "category": "Дискови и датотеки",
+    "question": "Диск со 7200 вртежи во минута. Колкаво е просечното чекање за вртење?",
+    "answer": "Околу 4,2 ms",
+    "wrong": [
+      "Околу 8,3 ms",
+      "Околу 0,1 ms",
+      "Околу 72 ms"
+    ],
+    "explanation": "Едно вртење трае 60 000 / 7200 = 8,3 ms, а во просек се чека половина.",
+    "en": {
+      "question": "A disk spins at 7200 revolutions per minute. What is the average rotational delay?",
+      "answer": "About 4.2 ms",
+      "wrong": [
+        "About 8.3 ms",
+        "About 0.1 ms",
+        "About 72 ms"
+      ],
+      "explanation": "One turn takes 60,000 / 7200 = 8.3 ms, and on average you wait half of it."
+    }
+  }
+]

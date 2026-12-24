@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Множества",
+    "question": "Колку елементи има множеството {2, 4, 6, 8}?",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "20",
+      "2"
+    ],
+    "explanation": "Се бројат елементите, а не нивната големина.",
+    "en": {
+      "question": "How many elements does {2, 4, 6, 8} have?",
+      "answer": "4",
+      "wrong": [
+        "8",
+        "20",
+        "2"
+      ],
+      "explanation": "Count the elements, not their size."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Дали {1, 2, 3} и {3, 1, 2} се исто множество?",
+    "answer": "Да, редоследот не е важен",
+    "wrong": [
+      "Не, редоследот е различен",
+      "Само ако се броеви",
+      "Не, збирот е различен"
+    ],
+    "explanation": "Множеството е определено само од елементите.",
+    "en": {
+      "question": "Are {1, 2, 3} and {3, 1, 2} the same set?",
+      "answer": "Yes, order does not matter",
+      "wrong": [
+        "No, the order differs",
+        "Only if they are numbers",
+        "No, the sum differs"
+      ],
+      "explanation": "A set is defined only by its elements."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Која е разликата {1, 2, 3, 4} \\ {2, 4}?",
+    "answer": "{1, 3}",
+    "wrong": [
+      "{2, 4}",
+      "{1, 2, 3, 4}",
+      "{6}"
+    ],
+    "explanation": "Остануваат елементите што не се во второто множество.",
+    "en": {
+      "question": "What is the difference {1, 2, 3, 4} \\ {2, 4}?",
+      "answer": "{1, 3}",
+      "wrong": [
+        "{2, 4}",
+        "{1, 2, 3, 4}",
+        "{6}"
+      ],
+      "explanation": "The elements not in the second set remain."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Кое множество е подмножество на {a, b, c}?",
+    "answer": "{a, c}",
+    "wrong": [
+      "{a, d}",
+      "{c, d}",
+      "{a, b, c, d}"
+    ],
+    "explanation": "Сите негови елементи се и во поголемото.",
+    "en": {
+      "question": "Which set is a subset of {a, b, c}?",
+      "answer": "{a, c}",
+      "wrong": [
+        "{a, d}",
+        "{c, d}",
+        "{a, b, c, d}"
+      ],
+      "explanation": "All its elements are also in the larger one."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Колку подмножества има {1, 2}?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "1"
+    ],
+    "explanation": "∅, {1}, {2} и {1, 2}.",
+    "en": {
+      "question": "How many subsets does {1, 2} have?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "1"
+      ],
+      "explanation": "∅, {1}, {2} and {1, 2}."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Кое множество е подмножество на секое множество?",
+    "answer": "Празното",
+    "wrong": [
+      "{0}",
+      "{1}",
+      "Множеството на сите броеви"
+    ],
+    "explanation": "Нема елемент што би недостигал.",
+    "en": {
+      "question": "Which set is a subset of every set?",
+      "answer": "The empty set",
+      "wrong": [
+        "{0}",
+        "{1}",
+        "The set of all numbers"
+      ],
+      "explanation": "It has no element that could be missing."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "A има 5 елементи, B има 3 и немаат заеднички. Колку има A ∪ B?",
+    "answer": "8",
+    "wrong": [
+      "15",
+      "2",
+      "5"
+    ],
+    "explanation": "5 + 3.",
+    "en": {
+      "question": "A has 5 elements, B has 3, with none in common. How many are in A ∪ B?",
+      "answer": "8",
+      "wrong": [
+        "15",
+        "2",
+        "5"
+      ],
+      "explanation": "5 + 3."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Кој запис ги означува парните броеви?",
+    "answer": "{2k : k е цел број}",
+    "wrong": [
+      "{k + 2 : k е цел број}",
+      "{k² : k е цел број}",
+      "{2k + 1 : k е цел број}"
+    ],
+    "explanation": "Секој парен број е двократник на цел број.",
+    "en": {
+      "question": "Which notation describes the even numbers?",
+      "answer": "{2k : k is an integer}",
+      "wrong": [
+        "{k + 2 : k is an integer}",
+        "{k² : k is an integer}",
+        "{2k + 1 : k is an integer}"
+      ],
+      "explanation": "Every even number is twice an integer."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Двајца пријатели имаат сликички: {лав, тигар} и {тигар, волк}. Што имаат обајцата?",
+    "answer": "Тигар",
+    "wrong": [
+      "Лав",
+      "Волк",
+      "Ништо"
+    ],
+    "explanation": "Тоа е пресекот на двете множества.",
+    "en": {
+      "question": "Two friends have stickers {lion, tiger} and {tiger, wolf}. What do both have?",
+      "answer": "Tiger",
+      "wrong": [
+        "Lion",
+        "Wolf",
+        "Nothing"
+      ],
+      "explanation": "It is the intersection of the two sets."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "Од A до B има 2 пата, од B до C 3 пата. Колку патишта има од A до C преку B?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "8",
+      "9"
+    ],
+    "explanation": "2 · 3; правило за производ.",
+    "en": {
+      "question": "There are 2 roads from A to B and 3 from B to C. How many routes lead from A to C via B?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "8",
+        "9"
+      ],
+      "explanation": "2 · 3; the product rule."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "Избираш една книга: 4 романи или 6 стрипови. Колку избори имаш?",
+    "answer": "10",
+    "wrong": [
+      "24",
+      "2",
+      "6"
+    ],
+    "explanation": "4 + 6; правило за збир.",
+    "en": {
+      "question": "You choose one book: 4 novels or 6 comics. How many choices do you have?",
+      "answer": "10",
+      "wrong": [
+        "24",
+        "2",
+        "6"
+      ],
+      "explanation": "4 + 6; the sum rule."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "На колку начини може да се наредат буквите A, B, C, D?",
+    "answer": "24",
+    "wrong": [
+      "16",
+      "4",
+      "12"
+    ],
+    "explanation": "4! = 24.",
+    "en": {
+      "question": "In how many ways can the letters A, B, C, D be arranged?",
+      "answer": "24",
+      "wrong": [
+        "16",
+        "4",
+        "12"
+      ],
+      "explanation": "4! = 24."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "Колку е 5!?",
+    "answer": "120",
+    "wrong": [
+      "25",
+      "60",
+      "15"
+    ],
+    "explanation": "5 · 4 · 3 · 2 · 1.",
+    "en": {
+      "question": "What is 5!?",
+      "answer": "120",
+      "wrong": [
+        "25",
+        "60",
+        "15"
+      ],
+      "explanation": "5 · 4 · 3 · 2 · 1."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "По договор, колку е 0!?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "Не е дефинирано",
+      "10"
+    ],
+    "explanation": "Има точно еден начин да се наредат нула предмети.",
+    "en": {
+      "question": "By convention, what is 0!?",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "It is undefined",
+        "10"
+      ],
+      "explanation": "There is exactly one way to arrange zero objects."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "Колку двоцифрени броеви се состојат само од цифрите 1, 2 и 3 (може да се повторуваат)?",
+    "answer": "9",
+    "wrong": [
+      "6",
+      "8",
+      "3"
+    ],
+    "explanation": "3 · 3.",
+    "en": {
+      "question": "How many two-digit numbers use only the digits 1, 2 and 3 (repeats allowed)?",
+      "answer": "9",
+      "wrong": [
+        "6",
+        "8",
+        "3"
+      ],
+      "explanation": "3 · 3."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "Колку цели броеви има од 10 до 20, со двата краја?",
+    "answer": "11",
+    "wrong": [
+      "10",
+      "9",
+      "12"
+    ],
+    "explanation": "20 − 10 + 1.",
+    "en": {
+      "question": "How many integers are there from 10 to 20 inclusive?",
+      "answer": "11",
+      "wrong": [
+        "10",
+        "9",
+        "12"
+      ],
+      "explanation": "20 − 10 + 1."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "Ограда од 20 m има столб на секои 5 m, и на двата краја. Колку столбови има?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "20"
+    ],
+    "explanation": "4 растојанија, па 5 столбови.",
+    "en": {
+      "question": "A 20 m fence has a post every 5 m, including both ends. How many posts are there?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "20"
+      ],
+      "explanation": "4 gaps, so 5 posts."
+    }
+  },
+  {
+    "category": "Броење",
+    "question": "Колку гласови од 13 лица сигурно се на ист ден во неделата, ако секој избира ден за состанок?",
+    "answer": "Најмалку 2",
+    "wrong": [
+      "Најмалку 7",
+      "Точно 1",
+      "Најмалку 13"
+    ],
+    "explanation": "13 лица на 7 денови: некој ден мора да се повтори.",
+    "en": {
+      "question": "13 people each choose a weekday for a meeting. How many must share some day?",
+      "answer": "At least 2",
+      "wrong": [
+        "At least 7",
+        "Exactly 1",
+        "At least 13"
+      ],
+      "explanation": "13 people over 7 days: some day must repeat."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Од што се состои граф во дискретната математика?",
+    "answer": "Темиња и рабови",
+    "wrong": [
+      "Оски и криви",
+      "Столбови и бои",
+      "Агли и страни"
+    ],
+    "explanation": "Рабовите поврзуваат парови темиња.",
+    "en": {
+      "question": "What does a graph in discrete mathematics consist of?",
+      "answer": "Vertices and edges",
+      "wrong": [
+        "Axes and curves",
+        "Bars and colours",
+        "Angles and sides"
+      ],
+      "explanation": "Edges join pairs of vertices."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Во социјална мрежа како граф, што се темињата?",
+    "answer": "Луѓето",
+    "wrong": [
+      "Пријателствата",
+      "Пораките",
+      "Фотографиите"
+    ],
+    "explanation": "Пријателствата се рабовите.",
+    "en": {
+      "question": "In a social network seen as a graph, what are the vertices?",
+      "answer": "The people",
+      "wrong": [
+        "The friendships",
+        "The messages",
+        "The photos"
+      ],
+      "explanation": "The friendships are the edges."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Теме е поврзано со 3 раба. Колкав е неговиот степен?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "6",
+      "9"
+    ],
+    "explanation": "Степенот е бројот на рабови во темето.",
+    "en": {
+      "question": "A vertex is joined to 3 edges. What is its degree?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "6",
+        "9"
+      ],
+      "explanation": "The degree is the number of edges at the vertex."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Граф има 5 рабови. Колкав е збирот на сите степени?",
+    "answer": "10",
+    "wrong": [
+      "5",
+      "25",
+      "15"
+    ],
+    "explanation": "Секој раб се брои кај двете темиња.",
+    "en": {
+      "question": "A graph has 5 edges. What is the sum of all degrees?",
+      "answer": "10",
+      "wrong": [
+        "5",
+        "25",
+        "15"
+      ],
+      "explanation": "Each edge is counted at both of its ends."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Колку рабови има комплетен граф со 4 темиња?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "12",
+      "8"
+    ],
+    "explanation": "4 · 3 : 2.",
+    "en": {
+      "question": "How many edges does a complete graph on 4 vertices have?",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "12",
+        "8"
+      ],
+      "explanation": "4 · 3 ÷ 2."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Како се вика поврзан граф без циклуси?",
+    "answer": "Дрво",
+    "wrong": [
+      "Прстен",
+      "Мрежа",
+      "Ѕвезда"
+    ],
+    "explanation": "Пример: семејно стебло или папки на диск.",
+    "en": {
+      "question": "What is a connected graph without cycles called?",
+      "answer": "A tree",
+      "wrong": [
+        "A ring",
+        "A mesh",
+        "A star"
+      ],
+      "explanation": "Examples: a family tree or folders on a disk."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Дрво има 10 темиња. Колку рабови има?",
+    "answer": "9",
+    "wrong": [
+      "10",
+      "11",
+      "20"
+    ],
+    "explanation": "Секогаш еден помалку од темињата.",
+    "en": {
+      "question": "A tree has 10 vertices. How many edges does it have?",
+      "answer": "9",
+      "wrong": [
+        "10",
+        "11",
+        "20"
+      ],
+      "explanation": "Always one less than the number of vertices."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Кој проблем на Ојлер се смета за почеток на теоријата на графови?",
+    "answer": "Мостовите на Кенигсберг",
+    "wrong": [
+      "Патувачкиот трговец",
+      "Осумте кралици",
+      "Ханојските кули"
+    ],
+    "explanation": "Прашањето било дали може да се поминат сите мостови точно еднаш.",
+    "en": {
+      "question": "Which problem of Euler's is considered the start of graph theory?",
+      "answer": "The bridges of Königsberg",
+      "wrong": [
+        "The travelling salesman",
+        "The eight queens",
+        "The towers of Hanoi"
+      ],
+      "explanation": "It asked whether all bridges can be crossed exactly once."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Карта со градови и патишта со должини е пример за:",
+    "answer": "тежински граф",
+    "wrong": [
+      "празно множество",
+      "таблица на вистинитост",
+      "прост број"
+    ],
+    "explanation": "Бројот на работ се вика тежина.",
+    "en": {
+      "question": "A map of cities and roads with lengths is an example of a:",
+      "answer": "weighted graph",
+      "wrong": [
+        "empty set",
+        "truth table",
+        "prime number"
+      ],
+      "explanation": "The number on an edge is called its weight."
+    }
+  },
+  {
+    "category": "Графови",
+    "question": "Улиците во градот се еднонасочни. Каков граф ги опишува?",
+    "answer": "Насочен",
+    "wrong": [
+      "Ненасочен",
+      "Празен",
+      "Комплетен"
+    ],
+    "explanation": "Рабовите имаат насока, како стрелки.",
+    "en": {
+      "question": "A town's streets are one-way. Which graph describes them?",
+      "answer": "Directed",
+      "wrong": [
+        "Undirected",
+        "Empty",
+        "Complete"
+      ],
+      "explanation": "Its edges have a direction, like arrows."
+    }
+  },
+  {
+    "category": "Низи и рекурзија",
+    "question": "Кој е следниот член: 1, 1, 2, 3, 5, 8, …?",
+    "answer": "13",
+    "wrong": [
+      "11",
+      "12",
+      "16"
+    ],
+    "explanation": "Секој член е збир на претходните два (Фибоначи).",
+    "en": {
+      "question": "What is the next term: 1, 1, 2, 3, 5, 8, …?",
+      "answer": "13",
+      "wrong": [
+        "11",
+        "12",
+        "16"
+      ],
+      "explanation": "Each term is the sum of the previous two (Fibonacci)."
+    }
+  },
+  {
+    "category": "Низи и рекурзија",
+    "question": "a₁ = 3, aₙ₊₁ = aₙ + 4. Колку е a₃?",
+    "answer": "11",
+    "wrong": [
+      "7",
+      "12",
+      "15"
+    ],
+    "explanation": "3, 7, 11.",
+    "en": {
+      "question": "a₁ = 3, aₙ₊₁ = aₙ + 4. What is a₃?",
+      "answer": "11",
+      "wrong": [
+        "7",
+        "12",
+        "15"
+      ],
+      "explanation": "3, 7, 11."
+    }
+  },
+  {
+    "category": "Низи и рекурзија",
+    "question": "a₁ = 2, aₙ₊₁ = 2aₙ. Колку е a₅?",
+    "answer": "32",
+    "wrong": [
+      "10",
+      "16",
+      "64"
+    ],
+    "explanation": "2, 4, 8, 16, 32.",
+    "en": {
+      "question": "a₁ = 2, aₙ₊₁ = 2aₙ. What is a₅?",
+      "answer": "32",
+      "wrong": [
+        "10",
+        "16",
+        "64"
+      ],
+      "explanation": "2, 4, 8, 16, 32."
+    }
+  },
+  {
+    "category": "Низи и рекурзија",
+    "question": "Ханојски кули со 3 диска: колку најмалку потези се потребни?",
+    "answer": "7",
+    "wrong": [
+      "3",
+      "8",
+      "6"
+    ],
+    "explanation": "2³ − 1.",
+    "en": {
+      "question": "Towers of Hanoi with 3 discs: what is the least number of moves?",
+      "answer": "7",
+      "wrong": [
+        "3",
+        "8",
+        "6"
+      ],
+      "explanation": "2³ − 1."
+    }
+  },
+  {
+    "category": "Низи и рекурзија",
+    "question": "Кои се првите четири триаголни броеви?",
+    "answer": "1, 3, 6, 10",
+    "wrong": [
+      "1, 4, 9, 16",
+      "3, 6, 9, 12",
+      "1, 2, 4, 8"
+    ],
+    "explanation": "1, 1 + 2, 1 + 2 + 3, 1 + 2 + 3 + 4.",
+    "en": {
+      "question": "What are the first four triangular numbers?",
+      "answer": "1, 3, 6, 10",
+      "wrong": [
+        "1, 4, 9, 16",
+        "3, 6, 9, 12",
+        "1, 2, 4, 8"
+      ],
+      "explanation": "1, 1 + 2, 1 + 2 + 3, 1 + 2 + 3 + 4."
+    }
+  },
+  {
+    "category": "Аритметика со часовник",
+    "question": "Сега е 10 часот. Колку ќе биде по 5 часа на часовник со 12 цифри?",
+    "answer": "3",
+    "wrong": [
+      "15",
+      "2",
+      "5"
+    ],
+    "explanation": "10 + 5 = 15, а 15 − 12 = 3.",
+    "en": {
+      "question": "It is 10 o'clock. What will a 12-hour clock show in 5 hours?",
+      "answer": "3",
+      "wrong": [
+        "15",
+        "2",
+        "5"
+      ],
+      "explanation": "10 + 5 = 15 and 15 − 12 = 3."
+    }
+  },
+  {
+    "category": "Аритметика со часовник",
+    "question": "Денес е среда. Кој ден ќе биде по 10 дена?",
+    "answer": "Сабота",
+    "wrong": [
+      "Петок",
+      "Недела",
+      "Среда"
+    ],
+    "explanation": "10 дава остаток 3 при делење со 7.",
+    "en": {
+      "question": "Today is Wednesday. What day will it be in 10 days?",
+      "answer": "Saturday",
+      "wrong": [
+        "Friday",
+        "Sunday",
+        "Wednesday"
+      ],
+      "explanation": "10 leaves remainder 3 when divided by 7."
+    }
+  },
+  {
+    "category": "Аритметика со часовник",
+    "question": "Колку е 17 mod 5?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "5",
+      "12"
+    ],
+    "explanation": "17 = 3 · 5 + 2.",
+    "en": {
+      "question": "What is 17 mod 5?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "5",
+        "12"
+      ],
+      "explanation": "17 = 3 · 5 + 2."
+    }
+  },
+  {
+    "category": "Аритметика со часовник",
+    "question": "Колку е 20 mod 4?",
+    "answer": "0",
+    "wrong": [
+      "5",
+      "4",
+      "1"
+    ],
+    "explanation": "20 е делив со 4.",
+    "en": {
+      "question": "What is 20 mod 4?",
+      "answer": "0",
+      "wrong": [
+        "5",
+        "4",
+        "1"
+      ],
+      "explanation": "20 is divisible by 4."
+    }
+  },
+  {
+    "category": "Аритметика со часовник",
+    "question": "Кој број дава остаток 1 при делење со 2?",
+    "answer": "27",
+    "wrong": [
+      "14",
+      "30",
+      "8"
+    ],
+    "explanation": "Непарните броеви даваат остаток 1.",
+    "en": {
+      "question": "Which number leaves remainder 1 when divided by 2?",
+      "answer": "27",
+      "wrong": [
+        "14",
+        "30",
+        "8"
+      ],
+      "explanation": "Odd numbers leave remainder 1."
+    }
+  },
+  {
+    "category": "Броен систем",
+    "question": "Колку е бинарниот број 110 во декаден запис?",
+    "answer": "6",
+    "wrong": [
+      "110",
+      "3",
+      "5"
+    ],
+    "explanation": "4 + 2 + 0.",
+    "en": {
+      "question": "What is binary 110 in decimal?",
+      "answer": "6",
+      "wrong": [
+        "110",
+        "3",
+        "5"
+      ],
+      "explanation": "4 + 2 + 0."
+    }
+  },
+  {
+    "category": "Броен систем",
+    "question": "Како се запишува бројот 5 бинарно?",
+    "answer": "101",
+    "wrong": [
+      "110",
+      "111",
+      "011"
+    ],
+    "explanation": "4 + 0 + 1.",
+    "en": {
+      "question": "How is 5 written in binary?",
+      "answer": "101",
+      "wrong": [
+        "110",
+        "111",
+        "011"
+      ],
+      "explanation": "4 + 0 + 1."
+    }
+  },
+  {
+    "category": "Броен систем",
+    "question": "Со што се занимава дискретната математика?",
+    "answer": "Со одвоени, пребројливи објекти",
+    "wrong": [
+      "Со непрекинати криви",
+      "Со мерење температура",
+      "Само со многу големи броеви"
+    ],
+    "explanation": "Множества, графови, низи и логика.",
+    "en": {
+      "question": "What does discrete mathematics deal with?",
+      "answer": "Separate, countable objects",
+      "wrong": [
+        "Continuous curves",
+        "Measuring temperature",
+        "Only very large numbers"
+      ],
+      "explanation": "Sets, graphs, sequences and logic."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "Кој пар припаѓа на релацијата „е помало од“?",
+    "answer": "(2, 7)",
+    "wrong": [
+      "(7, 2)",
+      "(5, 5)",
+      "(9, 1)"
+    ],
+    "explanation": "2 < 7.",
+    "en": {
+      "question": "Which pair belongs to the relation \"is less than\"?",
+      "answer": "(2, 7)",
+      "wrong": [
+        "(7, 2)",
+        "(5, 5)",
+        "(9, 1)"
+      ],
+      "explanation": "2 < 7."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "Која релација е симетрична?",
+    "answer": "„е соученик на“",
+    "wrong": [
+      "„е родител на“",
+      "„е повисок од“",
+      "„е пред“"
+    ],
+    "explanation": "Ако A е соученик на B, и B е соученик на A.",
+    "en": {
+      "question": "Which relation is symmetric?",
+      "answer": "\"is a classmate of\"",
+      "wrong": [
+        "\"is a parent of\"",
+        "\"is taller than\"",
+        "\"is before\""
+      ],
+      "explanation": "If A is B's classmate, B is A's classmate."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "Колку подредени парови (x, y) има ако x ∈ {1, 2} и y ∈ {a, b, c}?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "3",
+      "8"
+    ],
+    "explanation": "2 · 3; тоа е Декартов производ.",
+    "en": {
+      "question": "How many ordered pairs (x, y) are there if x ∈ {1, 2} and y ∈ {a, b, c}?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "3",
+        "8"
+      ],
+      "explanation": "2 · 3; it is a Cartesian product."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "Дали (1, 2) и (2, 1) се ист подреден пар?",
+    "answer": "Не, редоследот е важен",
+    "wrong": [
+      "Да, имаат исти броеви",
+      "Да, збирот е ист",
+      "Само во множества"
+    ],
+    "explanation": "Како точки во координатен систем, тие се различни.",
+    "en": {
+      "question": "Are (1, 2) and (2, 1) the same ordered pair?",
+      "answer": "No, order matters",
+      "wrong": [
+        "Yes, they have the same numbers",
+        "Yes, the sum is equal",
+        "Only in sets"
+      ],
+      "explanation": "As points in a coordinate system they differ."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "Кои броеви се природни делители на 6?",
+    "answer": "1, 2, 3, 6",
+    "wrong": [
+      "2, 3",
+      "1, 6",
+      "6, 12, 18"
+    ],
+    "explanation": "Секој од нив го дели 6 без остаток.",
+    "en": {
+      "question": "Which numbers are the natural divisors of 6?",
+      "answer": "1, 2, 3, 6",
+      "wrong": [
+        "2, 3",
+        "1, 6",
+        "6, 12, 18"
+      ],
+      "explanation": "Each divides 6 without remainder."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "На забава има 5 лица и секој се ракува со секого еднаш. Колку ракувања има?",
+    "answer": "10",
+    "wrong": [
+      "20",
+      "25",
+      "5"
+    ],
+    "explanation": "5 · 4 : 2.",
+    "en": {
+      "question": "Five people at a party each shake hands with everyone once. How many handshakes are there?",
+      "answer": "10",
+      "wrong": [
+        "20",
+        "25",
+        "5"
+      ],
+      "explanation": "5 · 4 ÷ 2."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "Турнир на испаѓање има 16 играчи. Колку натпревари се играат?",
+    "answer": "15",
+    "wrong": [
+      "16",
+      "8",
+      "32"
+    ],
+    "explanation": "Во секој натпревар испаѓа еден, а останува еден победник.",
+    "en": {
+      "question": "A knockout tournament has 16 players. How many matches are played?",
+      "answer": "15",
+      "wrong": [
+        "16",
+        "8",
+        "32"
+      ],
+      "explanation": "Each match eliminates one player, leaving one winner."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "Колку темиња има граф што прикажува кој со кого игра во група од 4 репрезентации?",
+    "answer": "4",
+    "wrong": [
+      "6",
+      "12",
+      "8"
+    ],
+    "explanation": "Темињата се репрезентациите, а натпреварите се рабови.",
+    "en": {
+      "question": "A graph shows who plays whom in a group of 4 national teams. How many vertices does it have?",
+      "answer": "4",
+      "wrong": [
+        "6",
+        "12",
+        "8"
+      ],
+      "explanation": "The teams are vertices and the matches are edges."
+    }
+  },
+  {
+    "category": "Релации",
+    "question": "Колку најмалку бои се потребни за темињата на триаголник, ако соседните мора да се различни?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "6"
+    ],
+    "explanation": "Секое теме е соседно со другите две.",
+    "en": {
+      "question": "How many colours are needed for a triangle's vertices if neighbours must differ?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "6"
+      ],
+      "explanation": "Each vertex is adjacent to the other two."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што проучува етиката?",
+    "answer": "Што е правилно, а што погрешно",
+    "wrong": [
+      "Како се поправаат машини",
+      "Како растат растенијата",
+      "Како се пресметува плоштина"
+    ],
+    "explanation": "Етиката на вештачката интелигенција прашува како таа треба да се користи.",
+    "en": {
+      "question": "What does ethics study?",
+      "answer": "What is right and what is wrong",
+      "wrong": [
+        "How machines are repaired",
+        "How plants grow",
+        "How area is calculated"
+      ],
+      "explanation": "AI ethics asks how artificial intelligence should be used."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е пристрасност кај вештачка интелигенција?",
+    "answer": "Неправеден резултат за одредена група",
+    "wrong": [
+      "Побавна работа при слаб интернет",
+      "Претерано светол екран",
+      "Грешка во напојувањето"
+    ],
+    "explanation": "Најчесто доаѓа од нерамномерни податоци.",
+    "en": {
+      "question": "What is bias in artificial intelligence?",
+      "answer": "An unfair result for a particular group",
+      "wrong": [
+        "Slower work on a weak connection",
+        "An overly bright screen",
+        "A power supply fault"
+      ],
+      "explanation": "It most often comes from unbalanced data."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што значи „транспарентност“ на систем?",
+    "answer": "Јасно е дека се користи и како одлучува",
+    "wrong": [
+      "Екранот е од проѕирно стакло",
+      "Секој може да ја промени одлуката",
+      "Програмата нема боја"
+    ],
+    "explanation": "Луѓето имаат право да знаат кога разговараат со машина.",
+    "en": {
+      "question": "What does a system's \"transparency\" mean?",
+      "answer": "It is clear that it is used and how it decides",
+      "wrong": [
+        "The screen is made of clear glass",
+        "Anyone can change the decision",
+        "The program has no colour"
+      ],
+      "explanation": "People have a right to know when they are talking to a machine."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој принцип вели дека системот треба да работи добро за сите групи луѓе?",
+    "answer": "Правичност",
+    "wrong": [
+      "Брзина",
+      "Компатибилност",
+      "Преносливост"
+    ],
+    "explanation": "На пример, препознавањето лице да работи за секоја боја на кожа.",
+    "en": {
+      "question": "Which principle says that a system should work well for all groups of people?",
+      "answer": "Fairness",
+      "wrong": [
+        "Speed",
+        "Compatibility",
+        "Portability"
+      ],
+      "explanation": "For example, face recognition should work for every skin colour."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што значи „човек во јамката“ (human in the loop)?",
+    "answer": "Човек ја проверува или одобрува одлуката",
+    "wrong": [
+      "Човек трча во круг околу серверот",
+      "Човек ја облекува камерата",
+      "Човек игра игра против машина"
+    ],
+    "explanation": "Важно е за одлуки со сериозни последици.",
+    "en": {
+      "question": "What does \"human in the loop\" mean?",
+      "answer": "A person checks or approves the decision",
+      "wrong": [
+        "A person runs in circles around the server",
+        "A person wears the camera",
+        "A person plays a game against a machine"
+      ],
+      "explanation": "It matters for decisions with serious consequences."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е приватност?",
+    "answer": "Право сам да одлучиш кој ги знае твоите податоци",
+    "wrong": [
+      "Обврска да ги криеш сите фотографии",
+      "Забрана за користење телефон",
+      "Правило за тивок разговор"
+    ],
+    "explanation": "Опфаќа и податоци за здравје, локација и пораки.",
+    "en": {
+      "question": "What is privacy?",
+      "answer": "The right to decide who knows your data",
+      "wrong": [
+        "A duty to hide all photographs",
+        "A ban on using a phone",
+        "A rule about speaking quietly"
+      ],
+      "explanation": "It includes data on health, location and messages."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Дали програма може да биде казнета за грешка како човек?",
+    "answer": "Не, одговорни се луѓето што ја направиле или користат",
+    "wrong": [
+      "Да, оди во затвор за програми",
+      "Да, мора да плати казна",
+      "Не, никој никогаш не е одговорен"
+    ],
+    "explanation": "Затоа однапред се определува кој одговара.",
+    "en": {
+      "question": "Can a program be punished for a mistake like a person?",
+      "answer": "No, the people who made or use it are responsible",
+      "wrong": [
+        "Yes, it goes to a prison for programs",
+        "Yes, it must pay a fine",
+        "No, nobody is ever responsible"
+      ],
+      "explanation": "That is why responsibility is assigned in advance."
+    }
+  },
+  {
+    "category": "Лични податоци",
+    "question": "Кој од овие е личен податок?",
+    "answer": "Твојата домашна адреса",
+    "wrong": [
+      "Главниот град на Франција",
+      "Бојата на небото",
+      "Бројот на планети"
+    ],
+    "explanation": "Лични се податоците што водат до одредена личност.",
+    "en": {
+      "question": "Which of these is personal data?",
+      "answer": "Your home address",
+      "wrong": [
+        "The capital of France",
+        "The colour of the sky",
+        "The number of planets"
+      ],
+      "explanation": "Personal data points to a particular person."
+    }
+  },
+  {
+    "category": "Лични податоци",
+    "question": "Кој податок е посебно чувствителен?",
+    "answer": "Здравствена состојба",
+    "wrong": [
+      "Омилена боја",
+      "Временска прогноза",
+      "Име на јавен парк"
+    ],
+    "explanation": "За такви податоци важат построги правила.",
+    "en": {
+      "question": "Which data is especially sensitive?",
+      "answer": "Health condition",
+      "wrong": [
+        "Favourite colour",
+        "The weather forecast",
+        "The name of a public park"
+      ],
+      "explanation": "Stricter rules apply to such data."
+    }
+  },
+  {
+    "category": "Лични податоци",
+    "question": "Апликација за ламба бара пристап до твоите контакти. Што е најразумно?",
+    "answer": "Да го одбијам пристапот",
+    "wrong": [
+      "Да ѝ ги дадам и лозинките",
+      "Да ја оценам со 5 ѕвезди",
+      "Да ѝ испратам фотографија"
+    ],
+    "explanation": "Ламбата не мора да знае кого познаваш.",
+    "en": {
+      "question": "A torch app asks for access to your contacts. What is most sensible?",
+      "answer": "Refuse the access",
+      "wrong": [
+        "Give it your passwords too",
+        "Rate it 5 stars",
+        "Send it a photo"
+      ],
+      "explanation": "A torch does not need to know whom you know."
+    }
+  },
+  {
+    "category": "Лични податоци",
+    "question": "Сакаш да објавиш слика од другар. Што треба прво?",
+    "answer": "Да го прашам дали се согласува",
+    "wrong": [
+      "Да му го додадам презимето",
+      "Да ја објавам па да видам",
+      "Да напишам каде живее"
+    ],
+    "explanation": "Секој има право да одлучи за својата слика.",
+    "en": {
+      "question": "You want to post a photo of a friend. What should you do first?",
+      "answer": "Ask whether they agree",
+      "wrong": [
+        "Add their surname",
+        "Post it and see",
+        "Write where they live"
+      ],
+      "explanation": "Everyone has the right to decide about their own image."
+    }
+  },
+  {
+    "category": "Лични податоци",
+    "question": "Што е согласност?",
+    "answer": "Јасна дозвола дадена слободно",
+    "wrong": [
+      "Молчење на прашање",
+      "Притисок да се кликне „да“",
+      "Автоматско штиклирано поле"
+    ],
+    "explanation": "Согласноста може и да се повлече.",
+    "en": {
+      "question": "What is consent?",
+      "answer": "Clear permission freely given",
+      "wrong": [
+        "Silence after a question",
+        "Pressure to click \"yes\"",
+        "A box ticked automatically"
+      ],
+      "explanation": "Consent can also be withdrawn."
+    }
+  },
+  {
+    "category": "Лични податоци",
+    "question": "Кој европски пропис ги штити личните податоци?",
+    "answer": "GDPR",
+    "wrong": [
+      "HTML",
+      "NATO",
+      "FIFA"
+    ],
+    "explanation": "Важи од мај 2018 година.",
+    "en": {
+      "question": "Which European regulation protects personal data?",
+      "answer": "GDPR",
+      "wrong": [
+        "HTML",
+        "NATO",
+        "FIFA"
+      ],
+      "explanation": "It has applied since May 2018."
+    }
+  },
+  {
+    "category": "Лични податоци",
+    "question": "Според правото на пристап, што можеш да побараш од фирма?",
+    "answer": "Да ти каже кои твои податоци ги има",
+    "wrong": [
+      "Да ти ги покаже податоците на соседот",
+      "Да ти даде бесплатен телефон",
+      "Да ти ја каже лозинката на директорот"
+    ],
+    "explanation": "Може да побараш и исправка или бришење.",
+    "en": {
+      "question": "Under the right of access, what can you ask a company?",
+      "answer": "To tell you which of your data it holds",
+      "wrong": [
+        "To show you your neighbour's data",
+        "To give you a free phone",
+        "To tell you the director's password"
+      ],
+      "explanation": "You can also ask for correction or deletion."
+    }
+  },
+  {
+    "category": "Правичност",
+    "question": "Систем за вработување учел од стари одлуки во кои биле избирани главно мажи. Што може да се случи?",
+    "answer": "Да ги става жените во понеповолна положба",
+    "wrong": [
+      "Да ги избира само најмладите",
+      "Да ги брише сите пријави",
+      "Да престане да работи ноќе"
+    ],
+    "explanation": "Системот ги повторува шемите од минатото.",
+    "en": {
+      "question": "A hiring system learned from old decisions that mostly chose men. What can happen?",
+      "answer": "It puts women at a disadvantage",
+      "wrong": [
+        "It picks only the youngest",
+        "It deletes all applications",
+        "It stops working at night"
+      ],
+      "explanation": "The system repeats patterns from the past."
+    }
+  },
+  {
+    "category": "Правичност",
+    "question": "Препознавање лице греши почесто кај луѓе со потемна кожа. Која е честа причина?",
+    "answer": "Премалку такви лица во податоците за обука",
+    "wrong": [
+      "Камерата не може да снима луѓе",
+      "Луѓето премногу се движат",
+      "Екранот е премногу голем"
+    ],
+    "explanation": "Решение е поразновидна збирка и тестирање по групи.",
+    "en": {
+      "question": "Face recognition errs more often for darker-skinned people. What is a common cause?",
+      "answer": "Too few such faces in the training data",
+      "wrong": [
+        "Cameras cannot record people",
+        "People move too much",
+        "The screen is too big"
+      ],
+      "explanation": "The remedy is a more diverse dataset and testing by group."
+    }
+  },
+  {
+    "category": "Правичност",
+    "question": "Како се проверува дали системот е фер?",
+    "answer": "Се споредуваат грешките за различни групи",
+    "wrong": [
+      "Се мери само брзината",
+      "Се брои бројот на редови код",
+      "Се прашува само авторот"
+    ],
+    "explanation": "Вкупната точност може да скрие лош резултат за мала група.",
+    "en": {
+      "question": "How do you check whether a system is fair?",
+      "answer": "Compare its errors for different groups",
+      "wrong": [
+        "Measure only its speed",
+        "Count the lines of code",
+        "Ask only its author"
+      ],
+      "explanation": "Overall accuracy can hide a poor result for a small group."
+    }
+  },
+  {
+    "category": "Правичност",
+    "question": "Говорен асистент не го разбира твојот дијалект. Чиј е проблемот?",
+    "answer": "На системот, бидејќи не е обучен на таков говор",
+    "wrong": [
+      "Твој, дијалектите се погрешни",
+      "На микрофонот на соседот",
+      "Ничиј, говорот не се користи"
+    ],
+    "explanation": "Технологијата треба да служи на сите говорници.",
+    "en": {
+      "question": "A voice assistant does not understand your dialect. Whose problem is it?",
+      "answer": "The system's, as it was not trained on such speech",
+      "wrong": [
+        "Yours, dialects are wrong",
+        "Your neighbour's microphone's",
+        "Nobody's, speech is not used"
+      ],
+      "explanation": "Technology should serve all speakers."
+    }
+  },
+  {
+    "category": "Правичност",
+    "question": "Зошто е добро тимот што создава систем да биде разновиден?",
+    "answer": "Различни луѓе забележуваат различни проблеми",
+    "wrong": [
+      "Канцеларијата тогаш е поубава",
+      "Програмата работи без струја",
+      "Кодот станува пократок"
+    ],
+    "explanation": "Така полесно се откриваат пропусти што погодуваат некоја група.",
+    "en": {
+      "question": "Why is it good for the team building a system to be diverse?",
+      "answer": "Different people notice different problems",
+      "wrong": [
+        "The office then looks nicer",
+        "The program runs without power",
+        "The code becomes shorter"
+      ],
+      "explanation": "It is then easier to spot flaws that affect some group."
+    }
+  },
+  {
+    "category": "Лажни содржини",
+    "question": "Што е дезинформација?",
+    "answer": "Лажна информација ширена намерно",
+    "wrong": [
+      "Случајна правописна грешка",
+      "Стара вест",
+      "Превод на странски јазик"
+    ],
+    "explanation": "Целта обично е да се измами или да се поттикне страв.",
+    "en": {
+      "question": "What is disinformation?",
+      "answer": "False information spread on purpose",
+      "wrong": [
+        "An accidental spelling mistake",
+        "Old news",
+        "A translation into a foreign language"
+      ],
+      "explanation": "The aim is usually to deceive or cause fear."
+    }
+  },
+  {
+    "category": "Лажни содржини",
+    "question": "Гледаш неверојатна слика без извор. Што правиш прво?",
+    "answer": "Барам од каде е сликата",
+    "wrong": [
+      "Ја споделувам веднаш",
+      "Ја печатам",
+      "Верувам бидејќи е во боја"
+    ],
+    "explanation": "Обратното пребарување на слики помага да се најде изворот.",
+    "en": {
+      "question": "You see an incredible picture with no source. What do you do first?",
+      "answer": "Look for where the picture comes from",
+      "wrong": [
+        "Share it at once",
+        "Print it",
+        "Believe it because it is in colour"
+      ],
+      "explanation": "A reverse image search helps to find the source."
+    }
+  },
+  {
+    "category": "Лажни содржини",
+    "question": "Зошто лажен глас на директор може да биде опасен за фирма?",
+    "answer": "Може да наложи плаќање на измамник",
+    "wrong": [
+      "Може да пее премногу гласно",
+      "Може да ги избрише телефоните",
+      "Може да го смени работното време на часовникот"
+    ],
+    "explanation": "Плаќањата треба да се потврдуваат по втор канал.",
+    "en": {
+      "question": "Why can a fake director's voice be dangerous for a company?",
+      "answer": "It can order a payment to a fraudster",
+      "wrong": [
+        "It can sing too loudly",
+        "It can delete the phones",
+        "It can change the clock's time"
+      ],
+      "explanation": "Payments should be confirmed through a second channel."
+    }
+  },
+  {
+    "category": "Лажни содржини",
+    "question": "Чатбот се претставува како вистински лекар. Зошто е тоа погрешно?",
+    "answer": "Луѓето мора да знаат дека е машина",
+    "wrong": [
+      "Лекарите не користат компјутери",
+      "Чатботот нема бел мантил",
+      "Лекарите пишуваат рачно"
+    ],
+    "explanation": "Криењето може да доведе до опасна доверба.",
+    "en": {
+      "question": "A chatbot presents itself as a real doctor. Why is that wrong?",
+      "answer": "People must know it is a machine",
+      "wrong": [
+        "Doctors do not use computers",
+        "The chatbot has no white coat",
+        "Doctors write by hand"
+      ],
+      "explanation": "Hiding it can lead to dangerous trust."
+    }
+  },
+  {
+    "category": "Примена во животот",
+    "question": "Како вештачката интелигенција може да им помогне на глуви лица?",
+    "answer": "Со титлови во живо",
+    "wrong": [
+      "Со погласен екран",
+      "Со поголема батерија",
+      "Со помали букви"
+    ],
+    "explanation": "Говорот веднаш се претвора во текст.",
+    "en": {
+      "question": "How can artificial intelligence help deaf people?",
+      "answer": "With live captions",
+      "wrong": [
+        "With a louder screen",
+        "With a bigger battery",
+        "With smaller letters"
+      ],
+      "explanation": "Speech is turned into text at once."
+    }
+  },
+  {
+    "category": "Примена во животот",
+    "question": "Како помага во земјоделството?",
+    "answer": "Открива болни растенија од снимки",
+    "wrong": [
+      "Го менува годишното време",
+      "Ги јаде штетниците",
+      "Го запира дождот"
+    ],
+    "explanation": "Така се прска само таму каде што треба.",
+    "en": {
+      "question": "How does it help in agriculture?",
+      "answer": "It detects diseased plants in images",
+      "wrong": [
+        "It changes the season",
+        "It eats the pests",
+        "It stops the rain"
+      ],
+      "explanation": "Spraying is then done only where needed."
+    }
+  },
+  {
+    "category": "Примена во животот",
+    "question": "Како помага во сообраќајот?",
+    "answer": "Ги прилагодува семафорите според гужвата",
+    "wrong": [
+      "Го зголемува бројот на возила",
+      "Ги брише пешачките премини",
+      "Ги казнува сите возачи"
+    ],
+    "explanation": "Се намалува чекањето и загадувањето.",
+    "en": {
+      "question": "How does it help traffic?",
+      "answer": "It adjusts traffic lights to congestion",
+      "wrong": [
+        "It increases the number of vehicles",
+        "It erases pedestrian crossings",
+        "It fines all drivers"
+      ],
+      "explanation": "Waiting and pollution are reduced."
+    }
+  },
+  {
+    "category": "Примена во животот",
+    "question": "Кој треба да ја донесе конечната дијагноза?",
+    "answer": "Лекар",
+    "wrong": [
+      "Апликација",
+      "Пребарувач",
+      "Рецепционер"
+    ],
+    "explanation": "Системот може да предложи, но лекарот ја гледа целата состојба.",
+    "en": {
+      "question": "Who should make the final diagnosis?",
+      "answer": "A doctor",
+      "wrong": [
+        "An app",
+        "A search engine",
+        "A receptionist"
+      ],
+      "explanation": "A system may suggest, but the doctor sees the whole picture."
+    }
+  },
+  {
+    "category": "Примена во животот",
+    "question": "Програма ги оценува составите на учениците. Што треба да е можно?",
+    "answer": "Ученикот да побара наставник да провери",
+    "wrong": [
+      "Ученикот да не ја види оцената",
+      "Програмата да ја смени темата",
+      "Наставникот да не смее да чита"
+    ],
+    "explanation": "Секоја важна автоматска одлука треба да може да се оспори.",
+    "en": {
+      "question": "A program grades pupils' essays. What should be possible?",
+      "answer": "A pupil can ask a teacher to check",
+      "wrong": [
+        "The pupil cannot see the grade",
+        "The program changes the topic",
+        "The teacher may not read them"
+      ],
+      "explanation": "Every important automatic decision should be open to challenge."
+    }
+  },
+  {
+    "category": "Работа и општество",
+    "question": "Како автоматизацијата влијае врз работните места?",
+    "answer": "Некои исчезнуваат, а се појавуваат нови",
+    "wrong": [
+      "Сите исчезнуваат за еден ден",
+      "Ништо не се менува",
+      "Сите луѓе стануваат роботи"
+    ],
+    "explanation": "Затоа е важно да се учат нови вештини.",
+    "en": {
+      "question": "How does automation affect jobs?",
+      "answer": "Some disappear and new ones appear",
+      "wrong": [
+        "All disappear in one day",
+        "Nothing changes",
+        "All people become robots"
+      ],
+      "explanation": "That is why learning new skills is important."
+    }
+  },
+  {
+    "category": "Работа и општество",
+    "question": "Која вештина останува многу важна покрај вештачката интелигенција?",
+    "answer": "Критичко размислување",
+    "wrong": [
+      "Брзо препишување",
+      "Паметење телефонски броеви",
+      "Рачно броење страници"
+    ],
+    "explanation": "Треба да проценуваме дали резултатот има смисла.",
+    "en": {
+      "question": "Which skill remains very important alongside artificial intelligence?",
+      "answer": "Critical thinking",
+      "wrong": [
+        "Fast copying",
+        "Memorising phone numbers",
+        "Counting pages by hand"
+      ],
+      "explanation": "We need to judge whether a result makes sense."
+    }
+  },
+  {
+    "category": "Работа и општество",
+    "question": "Што е „дигитален јаз“?",
+    "answer": "Разлика меѓу луѓе со и без пристап до технологија",
+    "wrong": [
+      "Пукнатина на екранот",
+      "Растојание меѓу два сервера",
+      "Празно место во текст"
+    ],
+    "explanation": "Без интернет и опрема луѓето заостануваат.",
+    "en": {
+      "question": "What is the \"digital divide\"?",
+      "answer": "A gap between people with and without access to technology",
+      "wrong": [
+        "A crack in a screen",
+        "The distance between two servers",
+        "A blank space in a text"
+      ],
+      "explanation": "Without internet and equipment people fall behind."
+    }
+  },
+  {
+    "category": "Работа и општество",
+    "question": "Зошто обуката на големи модели влијае врз животната средина?",
+    "answer": "Троши многу струја и вода за ладење",
+    "wrong": [
+      "Испушта пердуви",
+      "Ги топи дисковите во морето",
+      "Користи само дрва"
+    ],
+    "explanation": "Затоа се бараат поефикасни модели и чиста енергија.",
+    "en": {
+      "question": "Why does training large models affect the environment?",
+      "answer": "It uses a lot of electricity and cooling water",
+      "wrong": [
+        "It releases feathers",
+        "It melts disks in the sea",
+        "It uses only wood"
+      ],
+      "explanation": "More efficient models and clean energy are therefore sought."
+    }
+  },
+  {
+    "category": "Работа и општество",
+    "question": "Дете цел ден гледа видеа што апликацијата му ги предлага. Што е веројатната цел на препораките?",
+    "answer": "Да го задржат што подолго",
+    "wrong": [
+      "Да му помогнат да заспие",
+      "Да го научат да плива",
+      "Да го заштитат видот"
+    ],
+    "explanation": "Затоа е добро да се постави временско ограничување.",
+    "en": {
+      "question": "A child watches suggested videos all day. What is the likely aim of the recommendations?",
+      "answer": "To keep them watching as long as possible",
+      "wrong": [
+        "To help them fall asleep",
+        "To teach them to swim",
+        "To protect their eyesight"
+      ],
+      "explanation": "A time limit is therefore a good idea."
+    }
+  },
+  {
+    "category": "Безбедна употреба",
+    "question": "Чатбот ти дава совет за лек. Што треба да направиш пред да го земеш?",
+    "answer": "Да прашам лекар или фармацевт",
+    "wrong": [
+      "Да земам двојна доза",
+      "Да го споделам советот на мрежа",
+      "Да земам лек од другар"
+    ],
+    "explanation": "Моделот не ги знае твоите алергии и други лекови.",
+    "en": {
+      "question": "A chatbot advises you about a medicine. What should you do before taking it?",
+      "answer": "Ask a doctor or pharmacist",
+      "wrong": [
+        "Take a double dose",
+        "Share the advice online",
+        "Take a friend's medicine"
+      ],
+      "explanation": "The model does not know your allergies and other medicines."
+    }
+  },
+  {
+    "category": "Безбедна употреба",
+    "question": "Дете разговара со чатбот како со најдобар другар и крие од родителите. Што е добро?",
+    "answer": "Возрасните да разговараат со детето за тоа",
+    "wrong": [
+      "Да му се купи уште еден телефон",
+      "Да се преправаат дека не знаат",
+      "Чатботот да го донесе домашниот ред"
+    ],
+    "explanation": "Програмата не може да замени вистинска поддршка.",
+    "en": {
+      "question": "A child treats a chatbot as a best friend and hides it from the parents. What is good to do?",
+      "answer": "Adults talk with the child about it",
+      "wrong": [
+        "Buy them another phone",
+        "Pretend not to know",
+        "Let the chatbot set the house rules"
+      ],
+      "explanation": "A program cannot replace real support."
+    }
+  },
+  {
+    "category": "Безбедна употреба",
+    "question": "Паметен звучник слуша во дневната соба. Што може да направиш за приватност?",
+    "answer": "Да го исклучам микрофонот кога не ми треба",
+    "wrong": [
+      "Да зборувам погласно",
+      "Да го ставам до телевизорот",
+      "Да му дадам име"
+    ],
+    "explanation": "Многу уреди имаат копче за исклучување на микрофонот.",
+    "en": {
+      "question": "A smart speaker listens in the living room. What can you do for privacy?",
+      "answer": "Mute the microphone when not needed",
+      "wrong": [
+        "Speak louder",
+        "Put it next to the television",
+        "Give it a name"
+      ],
+      "explanation": "Many devices have a button to mute the microphone."
+    }
+  },
+  {
+    "category": "Безбедна употреба",
+    "question": "Кое правило е добро за користење чатбот на училиште?",
+    "answer": "Кажи кога и како си го користел",
+    "wrong": [
+      "Никогаш не признавај дека си го користел",
+      "Користи го само за време на тест",
+      "Предај го одговорот без читање"
+    ],
+    "explanation": "Чесноста и правилата на училиштето се најважни.",
+    "en": {
+      "question": "Which is a good rule for using a chatbot at school?",
+      "answer": "Say when and how you used it",
+      "wrong": [
+        "Never admit that you used it",
+        "Use it only during a test",
+        "Hand in the answer without reading"
+      ],
+      "explanation": "Honesty and the school's rules matter most."
+    }
+  },
+  {
+    "category": "Безбедна употреба",
+    "question": "Возило со помош за возење бара да ги држиш рацете на воланот. Зошто?",
+    "answer": "Возачот сè уште е одговорен",
+    "wrong": [
+      "Воланот би паднал",
+      "Возилото се загрева со раце",
+      "За да не ти здосади"
+    ],
+    "explanation": "Системот помага, но не ја презема целата одговорност.",
+    "en": {
+      "question": "A car with driving assistance asks you to keep your hands on the wheel. Why?",
+      "answer": "The driver is still responsible",
+      "wrong": [
+        "The wheel would fall off",
+        "Hands heat the car",
+        "So that you do not get bored"
+      ],
+      "explanation": "The system assists but does not take over full responsibility."
+    }
+  },
+  {
+    "category": "Авторство и творештво",
+    "question": "Уметници се жалат дека нивните слики се користени за обука без прашање. Кое право го спомнуваат?",
+    "answer": "Авторско право",
+    "wrong": [
+      "Право на глас",
+      "Право на годишен одмор",
+      "Возачко право"
+    ],
+    "explanation": "Судови во повеќе земји сè уште решаваат за ова.",
+    "en": {
+      "question": "Artists complain that their pictures were used for training without asking. Which right do they mention?",
+      "answer": "Copyright",
+      "wrong": [
+        "The right to vote",
+        "The right to holidays",
+        "Driving rights"
+      ],
+      "explanation": "Courts in several countries are still deciding on this."
+    }
+  },
+  {
+    "category": "Авторство и творештво",
+    "question": "Направил си слика со помош на алатка и ја праќаш на конкурс. Што е чесно?",
+    "answer": "Да наведам дека е создадена со алатка",
+    "wrong": [
+      "Да кажам дека сум ја цртал со рака",
+      "Да не одговорам на прашањето",
+      "Да ставам туѓ потпис"
+    ],
+    "explanation": "Некои конкурси имаат посебна категорија за такви слики.",
+    "en": {
+      "question": "You made a picture with a tool and send it to a contest. What is honest?",
+      "answer": "State that it was created with a tool",
+      "wrong": [
+        "Say you drew it by hand",
+        "Not answer the question",
+        "Add someone else's signature"
+      ],
+      "explanation": "Some contests have a special category for such pictures."
+    }
+  },
+  {
+    "category": "Авторство и творештво",
+    "question": "Мелодија создадена да звучи како познат пејач се продава како негова. Што е проблемот?",
+    "answer": "Публиката е измамена и е повредено правото на пејачот",
+    "wrong": [
+      "Песната е премногу долга за радио",
+      "Пејачот мора да плати за песната",
+      "Проблем нема ако песната е убава"
+    ],
+    "explanation": "Гласот и името на човек не смее да се користат без дозвола.",
+    "en": {
+      "question": "A tune made to sound like a famous singer is sold as theirs. What is the problem?",
+      "answer": "The audience is deceived and the singer's rights violated",
+      "wrong": [
+        "The song is too long for radio",
+        "The singer must pay for the song",
+        "None, if the song is nice"
+      ],
+      "explanation": "A person's voice and name may not be used without permission."
+    }
+  },
+  {
+    "category": "Одговорност",
+    "question": "Возило без возач предизвикало несреќа. Кој од овие НЕ може да одговара?",
+    "answer": "Самото возило",
+    "wrong": [
+      "Производителот",
+      "Сопственикот",
+      "Компанијата што го користи"
+    ],
+    "explanation": "Одговорност може да имаат само луѓе и организации.",
+    "en": {
+      "question": "A driverless car caused an accident. Which of these can NOT be held responsible?",
+      "answer": "The car itself",
+      "wrong": [
+        "The manufacturer",
+        "The owner",
+        "The company operating it"
+      ],
+      "explanation": "Only people and organisations can bear responsibility."
+    }
+  },
+  {
+    "category": "Одговорност",
+    "question": "Програма одбива кредит, а службеникот вели „компјутерот така кажа“. Што недостига?",
+    "answer": "Објаснување и можност за жалба",
+    "wrong": [
+      "Побрз компјутер",
+      "Повеќе хартија",
+      "Поголема канцеларија"
+    ],
+    "explanation": "Човекот има право да знае зошто е одбиен.",
+    "en": {
+      "question": "A program rejects a loan and the clerk says \"the computer said so\". What is missing?",
+      "answer": "An explanation and a way to appeal",
+      "wrong": [
+        "A faster computer",
+        "More paper",
+        "A bigger office"
+      ],
+      "explanation": "A person has a right to know why they were rejected."
+    }
+  },
+  {
+    "category": "Одговорност",
+    "question": "Забележуваш дека апликација навредува одредена група луѓе. Што е најкорисно?",
+    "answer": "Да го пријавам проблемот",
+    "wrong": [
+      "Да ја препорачам на други",
+      "Да чекам да помине",
+      "Да ја преименувам"
+    ],
+    "explanation": "Пријавите им помагаат на авторите да ја поправат.",
+    "en": {
+      "question": "You notice that an app insults a certain group of people. What is most useful?",
+      "answer": "Report the problem",
+      "wrong": [
+        "Recommend it to others",
+        "Wait for it to pass",
+        "Rename it"
+      ],
+      "explanation": "Reports help the authors to fix it."
+    }
+  },
+  {
+    "category": "Одговорност",
+    "question": "Кога е најдобро да се размислува за етиката на еден систем?",
+    "answer": "Од самиот почеток на проектот",
+    "wrong": [
+      "Само откако ќе се случи штета",
+      "Кога ќе се продаде милионитиот примерок",
+      "Никогаш, тоа не е техничко прашање"
+    ],
+    "explanation": "Подоцна промените се поскапи, а штетата можеби веќе направена.",
+    "en": {
+      "question": "When is it best to think about a system's ethics?",
+      "answer": "From the very start of the project",
+      "wrong": [
+        "Only after harm has happened",
+        "When the millionth copy is sold",
+        "Never, it is not a technical matter"
+      ],
+      "explanation": "Later changes cost more and harm may already be done."
+    }
+  },
+  {
+    "category": "Надзор и слобода",
+    "question": "Камери со препознавање лице на секој агол во градот. Која загриженост е најчеста?",
+    "answer": "Постојано следење на движењето на луѓето",
+    "wrong": [
+      "Премногу светлина на улиците",
+      "Повисока цена на хартијата",
+      "Послаб мобилен сигнал"
+    ],
+    "explanation": "Луѓето може да се плашат слободно да се собираат.",
+    "en": {
+      "question": "Face-recognition cameras stand on every corner of a city. What is the most common concern?",
+      "answer": "Constant tracking of people's movements",
+      "wrong": [
+        "Too much light in the streets",
+        "A higher price of paper",
+        "A weaker mobile signal"
+      ],
+      "explanation": "People may fear gathering freely."
+    }
+  },
+  {
+    "category": "Надзор и слобода",
+    "question": "Работодавач снима секое движење на вработените. Што прво треба да се праша?",
+    "answer": "Дали е навистина потребно и дали вработените знаат",
+    "wrong": [
+      "Дали камерите се во боја",
+      "Дали снимките се долги",
+      "Дали може да се продадат снимките"
+    ],
+    "explanation": "Мерката треба да биде сразмерна на целта.",
+    "en": {
+      "question": "An employer records every move of the staff. What should be asked first?",
+      "answer": "Whether it is really necessary and whether staff know",
+      "wrong": [
+        "Whether the cameras are in colour",
+        "Whether the recordings are long",
+        "Whether the recordings can be sold"
+      ],
+      "explanation": "A measure should be proportionate to its goal."
+    }
+  },
+  {
+    "category": "Надзор и слобода",
+    "question": "Како се вика оценување на граѓаните со поени според нивното однесување?",
+    "answer": "Социјално бодување",
+    "wrong": [
+      "Кредитна картичка",
+      "Гласачки список",
+      "Училишен дневник"
+    ],
+    "explanation": "Во Европската Унија ваквата практика е забранета со Актот за ВИ.",
+    "en": {
+      "question": "Rating citizens with points for their behaviour is called what?",
+      "answer": "Social scoring",
+      "wrong": [
+        "A credit card",
+        "An electoral roll",
+        "A school register"
+      ],
+      "explanation": "In the European Union the AI Act bans this practice."
+    }
+  },
+  {
+    "category": "Надзор и слобода",
+    "question": "Што е добра причина да се користи камера со бројење на луѓе во музеј?",
+    "answer": "Да нема преголема гужва во салите",
+    "wrong": [
+      "Да се дознае кој со кого се дружи",
+      "Да се продаваат лица на рекламери",
+      "Да се казнат бавните посетители"
+    ],
+    "explanation": "За тоа е доволен број, без препознавање на личности.",
+    "en": {
+      "question": "What is a good reason to use a people-counting camera in a museum?",
+      "answer": "To avoid overcrowding in the halls",
+      "wrong": [
+        "To find out who is friends with whom",
+        "To sell faces to advertisers",
+        "To punish slow visitors"
+      ],
+      "explanation": "A number is enough for that, without identifying anyone."
+    }
+  },
+  {
+    "category": "Надзор и слобода",
+    "question": "Што значи да се собираат „само потребните податоци“?",
+    "answer": "Да се земе само она што служи за целта",
+    "wrong": [
+      "Да се земе сè, можеби ќе затреба",
+      "Да се земат податоци само од деца",
+      "Да се земат податоци само навечер"
+    ],
+    "explanation": "Помалку зачувани податоци значи и помала штета при кражба.",
+    "en": {
+      "question": "What does it mean to collect \"only necessary data\"?",
+      "answer": "Take only what serves the purpose",
+      "wrong": [
+        "Take everything, it may be needed",
+        "Take data only from children",
+        "Take data only in the evening"
+      ],
+      "explanation": "Less stored data also means less harm if stolen."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Што е робот",
+    "question": "Што е робот?",
+    "answer": "Машина што може сама да извршува дејства според програма",
+    "wrong": [
+      "Секој уред што работи на батерии",
+      "Човек облечен во метална облека",
+      "Компјутер без екран"
+    ],
+    "explanation": "Роботот чувствува, одлучува и дејствува.",
+    "en": {
+      "question": "What is a robot?",
+      "answer": "A machine that can carry out actions on its own by program",
+      "wrong": [
+        "Any device that runs on batteries",
+        "A person dressed in metal clothes",
+        "A computer without a screen"
+      ],
+      "explanation": "A robot senses, decides and acts."
+    }
+  },
+  {
+    "category": "Што е робот",
+    "question": "Од кој јазик потекнува зборот „робот“?",
+    "answer": "Од чешкиот",
+    "wrong": [
+      "Од јапонскиот",
+      "Од латинскиот",
+      "Од арапскиот"
+    ],
+    "explanation": "Чешкиот збор „robota“ значи тешка, принудна работа.",
+    "en": {
+      "question": "From which language does the word \"robot\" come?",
+      "answer": "Czech",
+      "wrong": [
+        "Japanese",
+        "Latin",
+        "Arabic"
+      ],
+      "explanation": "The Czech word \"robota\" means hard, forced labour."
+    }
+  },
+  {
+    "category": "Што е робот",
+    "question": "Во чија драма од 1920 година првпат се појавил зборот „робот“?",
+    "answer": "Карел Чапек",
+    "wrong": [
+      "Вилијам Шекспир",
+      "Жил Верн",
+      "Исак Асимов"
+    ],
+    "explanation": "Драмата се вика „R.U.R.“",
+    "en": {
+      "question": "In whose 1920 play did the word \"robot\" first appear?",
+      "answer": "Karel Čapek's",
+      "wrong": [
+        "William Shakespeare's",
+        "Jules Verne's",
+        "Isaac Asimov's"
+      ],
+      "explanation": "The play is called \"R.U.R.\""
+    }
+  },
+  {
+    "category": "Што е робот",
+    "question": "Кој писател ги смислил трите закони на роботиката?",
+    "answer": "Исак Асимов",
+    "wrong": [
+      "Карел Чапек",
+      "Артур Кларк",
+      "Џорџ Орвел"
+    ],
+    "explanation": "Првиот закон вели дека роботот не смее да повреди човек.",
+    "en": {
+      "question": "Which writer devised the Three Laws of Robotics?",
+      "answer": "Isaac Asimov",
+      "wrong": [
+        "Karel Čapek",
+        "Arthur C. Clarke",
+        "George Orwell"
+      ],
+      "explanation": "The first law says that a robot may not harm a human."
+    }
+  },
+  {
+    "category": "Што е робот",
+    "question": "Кој од овие уреди е робот?",
+    "answer": "Правосмукалка што сама се движи низ собата",
+    "wrong": [
+      "Обична метла",
+      "Рачна пумпа",
+      "Ѕиден часовник"
+    ],
+    "explanation": "Има сензори, мотори и програма.",
+    "en": {
+      "question": "Which of these is a robot?",
+      "answer": "A vacuum cleaner that moves around the room by itself",
+      "wrong": [
+        "An ordinary broom",
+        "A hand pump",
+        "A wall clock"
+      ],
+      "explanation": "It has sensors, motors and a program."
+    }
+  },
+  {
+    "category": "Што е робот",
+    "question": "Дали секој робот личи на човек?",
+    "answer": "Не, обликот зависи од работата",
+    "wrong": [
+      "Да, мора да има лице",
+      "Да, мора да има две раце",
+      "Не, сите се топчести"
+    ],
+    "explanation": "Индустрискиот робот најчесто е само механичка рака.",
+    "en": {
+      "question": "Does every robot look like a human?",
+      "answer": "No, the shape depends on the job",
+      "wrong": [
+        "Yes, it must have a face",
+        "Yes, it must have two arms",
+        "No, they are all ball-shaped"
+      ],
+      "explanation": "An industrial robot is usually just a mechanical arm."
+    }
+  },
+  {
+    "category": "Што е робот",
+    "question": "Како се вика робот со облик на човек?",
+    "answer": "Хуманоид",
+    "wrong": [
+      "Дрон",
+      "Манипулатор",
+      "Ровер"
+    ],
+    "explanation": "Пример е Atlas на Boston Dynamics.",
+    "en": {
+      "question": "What is a human-shaped robot called?",
+      "answer": "A humanoid",
+      "wrong": [
+        "A drone",
+        "A manipulator",
+        "A rover"
+      ],
+      "explanation": "An example is Boston Dynamics' Atlas."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Што прави сензорот кај робот?",
+    "answer": "Собира податоци за околината",
+    "wrong": [
+      "Го движи тркалото",
+      "Ја полни батеријата",
+      "Ја бои машината"
+    ],
+    "explanation": "Сензорите се „сетила“ на роботот.",
+    "en": {
+      "question": "What does a robot's sensor do?",
+      "answer": "It collects data about the surroundings",
+      "wrong": [
+        "It turns the wheel",
+        "It charges the battery",
+        "It paints the machine"
+      ],
+      "explanation": "Sensors are the robot's \"senses\"."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Кој сензор мери растојание со звук?",
+    "answer": "Ултразвучен",
+    "wrong": [
+      "Термометар",
+      "Микрофон за говор",
+      "Камера"
+    ],
+    "explanation": "Го мери времето додека ехото се врати, како лилјак.",
+    "en": {
+      "question": "Which sensor measures distance with sound?",
+      "answer": "Ultrasonic",
+      "wrong": [
+        "A thermometer",
+        "A speech microphone",
+        "A camera"
+      ],
+      "explanation": "It measures how long the echo takes, like a bat."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Со што „гледа“ роботот?",
+    "answer": "Со камера",
+    "wrong": [
+      "Со звучник",
+      "Со мотор",
+      "Со батерија"
+    ],
+    "explanation": "Сликата потоа ја анализира програма.",
+    "en": {
+      "question": "What does a robot \"see\" with?",
+      "answer": "A camera",
+      "wrong": [
+        "A speaker",
+        "A motor",
+        "A battery"
+      ],
+      "explanation": "Software then analyses the image."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Кој сензор спречува роботската правосмукалка да падне по скали?",
+    "answer": "Сензор што мери растојание до подот",
+    "wrong": [
+      "Сензор за влага во воздухот",
+      "Микрофон",
+      "Сензор за боја на ѕидот"
+    ],
+    "explanation": "Кога подот „исчезнува“, роботот се враќа.",
+    "en": {
+      "question": "Which sensor stops a robot vacuum from falling down stairs?",
+      "answer": "A sensor measuring distance to the floor",
+      "wrong": [
+        "A humidity sensor",
+        "A microphone",
+        "A wall-colour sensor"
+      ],
+      "explanation": "When the floor \"disappears\", the robot turns back."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Со што роботот дознава во која насока е север?",
+    "answer": "Со дигитален компас",
+    "wrong": [
+      "Со термометар",
+      "Со сензор за притисок",
+      "Со звучник"
+    ],
+    "explanation": "Магнетометарот го мери магнетното поле на Земјата.",
+    "en": {
+      "question": "How does a robot find out which way is north?",
+      "answer": "With a digital compass",
+      "wrong": [
+        "With a thermometer",
+        "With a pressure sensor",
+        "With a loudspeaker"
+      ],
+      "explanation": "A magnetometer measures the Earth's magnetic field."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Што мери жироскопот?",
+    "answer": "Вртење",
+    "wrong": [
+      "Температура",
+      "Осветленост",
+      "Тежина"
+    ],
+    "explanation": "Помага дронот да остане исправен.",
+    "en": {
+      "question": "What does a gyroscope measure?",
+      "answer": "Rotation",
+      "wrong": [
+        "Temperature",
+        "Brightness",
+        "Weight"
+      ],
+      "explanation": "It helps a drone stay level."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Кој систем кажува каде е роботот на отворено?",
+    "answer": "GPS",
+    "wrong": [
+      "USB",
+      "LED",
+      "RAM"
+    ],
+    "explanation": "Во затворен простор сигналот е слаб.",
+    "en": {
+      "question": "Which system tells a robot where it is outdoors?",
+      "answer": "GPS",
+      "wrong": [
+        "USB",
+        "LED",
+        "RAM"
+      ],
+      "explanation": "Indoors the signal is weak."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Како роботот знае дека удрил во ѕид?",
+    "answer": "Преку сензор за допир",
+    "wrong": [
+      "Преку вкус",
+      "Преку GPS од сателит",
+      "Преку боја на батеријата"
+    ],
+    "explanation": "Најпрост таков сензор е обично копче.",
+    "en": {
+      "question": "How does a robot know it has hit a wall?",
+      "answer": "Through a touch sensor",
+      "wrong": [
+        "By taste",
+        "Through GPS from a satellite",
+        "By the battery's colour"
+      ],
+      "explanation": "The simplest such sensor is an ordinary button."
+    }
+  },
+  {
+    "category": "Движење",
+    "question": "Што прави актуаторот?",
+    "answer": "Ја претвора енергијата во движење",
+    "wrong": [
+      "Мери температура",
+      "Чува програма",
+      "Снима звук"
+    ],
+    "explanation": "Најчест актуатор е електричниот мотор.",
+    "en": {
+      "question": "What does an actuator do?",
+      "answer": "It turns energy into motion",
+      "wrong": [
+        "It measures temperature",
+        "It stores a program",
+        "It records sound"
+      ],
+      "explanation": "The most common actuator is an electric motor."
+    }
+  },
+  {
+    "category": "Движење",
+    "question": "Со што роботската рака фаќа предмети?",
+    "answer": "Со фаќач (грипер)",
+    "wrong": [
+      "Со антена",
+      "Со батерија",
+      "Со процесор"
+    ],
+    "explanation": "Може да има прсти, вакуум или магнет.",
+    "en": {
+      "question": "What does a robot arm grasp objects with?",
+      "answer": "A gripper",
+      "wrong": [
+        "An antenna",
+        "A battery",
+        "A processor"
+      ],
+      "explanation": "It may have fingers, suction or a magnet."
+    }
+  },
+  {
+    "category": "Движење",
+    "question": "Кој мотор може точно да се постави на зададен агол?",
+    "answer": "Серво-мотор",
+    "wrong": [
+      "Бензински мотор",
+      "Мотор од вентилатор",
+      "Парен мотор"
+    ],
+    "explanation": "Се користи во мали роботски раце.",
+    "en": {
+      "question": "Which motor can be set precisely to a given angle?",
+      "answer": "A servo motor",
+      "wrong": [
+        "A petrol engine",
+        "A fan motor",
+        "A steam engine"
+      ],
+      "explanation": "It is used in small robot arms."
+    }
+  },
+  {
+    "category": "Движење",
+    "question": "Робот со две тркала: левото се врти побрзо од десното. Каде свртува?",
+    "answer": "Надесно",
+    "wrong": [
+      "Налево",
+      "Оди право",
+      "Оди наназад"
+    ],
+    "explanation": "Побавната страна е внатре во свиокот.",
+    "en": {
+      "question": "A two-wheeled robot: the left wheel turns faster than the right. Which way does it turn?",
+      "answer": "Right",
+      "wrong": [
+        "Left",
+        "It goes straight",
+        "It goes backwards"
+      ],
+      "explanation": "The slower side is on the inside of the bend."
+    }
+  },
+  {
+    "category": "Движење",
+    "question": "Двете тркала се вртат со иста брзина во иста насока. Што прави роботот?",
+    "answer": "Оди право",
+    "wrong": [
+      "Се врти во место",
+      "Застанува",
+      "Скока"
+    ],
+    "explanation": "За вртење во место, тркалата се вртат во спротивни насоки.",
+    "en": {
+      "question": "Both wheels turn at the same speed in the same direction. What does the robot do?",
+      "answer": "Goes straight",
+      "wrong": [
+        "Spins in place",
+        "Stops",
+        "Jumps"
+      ],
+      "explanation": "To spin in place, the wheels turn in opposite directions."
+    }
+  },
+  {
+    "category": "Движење",
+    "question": "Робот се движи со 0,5 m/s. Колку помина за 20 секунди?",
+    "answer": "10 m",
+    "wrong": [
+      "40 m",
+      "20,5 m",
+      "2,5 m"
+    ],
+    "explanation": "0,5 · 20 = 10.",
+    "en": {
+      "question": "A robot moves at 0.5 m/s. How far does it go in 20 seconds?",
+      "answer": "10 m",
+      "wrong": [
+        "40 m",
+        "20.5 m",
+        "2.5 m"
+      ],
+      "explanation": "0.5 · 20 = 10."
+    }
+  },
+  {
+    "category": "Движење",
+    "question": "Зошто роботи за нерамен терен понекогаш имаат нозе наместо тркала?",
+    "answer": "Нозете може да прекорачат пречки",
+    "wrong": [
+      "Тркалата се забранети на трева",
+      "Нозете трошат помалку метал",
+      "Роботот така изгледа постар"
+    ],
+    "explanation": "Пример е роботското куче Spot.",
+    "en": {
+      "question": "Why do robots for rough terrain sometimes have legs instead of wheels?",
+      "answer": "Legs can step over obstacles",
+      "wrong": [
+        "Wheels are banned on grass",
+        "Legs use less metal",
+        "It makes the robot look older"
+      ],
+      "explanation": "An example is the robot dog Spot."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Каде најмногу се користат индустриски роботи?",
+    "answer": "Во фабрики за автомобили и електроника",
+    "wrong": [
+      "Во библиотеки за читање",
+      "Во училници за оценување",
+      "Во паркови за садење дрва"
+    ],
+    "explanation": "Заваруваат, бојат и склопуваат.",
+    "en": {
+      "question": "Where are industrial robots used most?",
+      "answer": "In car and electronics factories",
+      "wrong": [
+        "In libraries for reading",
+        "In classrooms for grading",
+        "In parks for planting trees"
+      ],
+      "explanation": "They weld, paint and assemble."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како се вика леталото без пилот?",
+    "answer": "Дрон",
+    "wrong": [
+      "Ровер",
+      "Подморница",
+      "Хуманоид"
+    ],
+    "explanation": "Се користи за снимање, достава и надзор.",
+    "en": {
+      "question": "What is an aircraft without a pilot on board called?",
+      "answer": "A drone",
+      "wrong": [
+        "A rover",
+        "A submarine",
+        "A humanoid"
+      ],
+      "explanation": "It is used for filming, delivery and surveillance."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Каде работи роверот Perseverance?",
+    "answer": "На Марс",
+    "wrong": [
+      "На Месечината",
+      "На Венера",
+      "На дното на океан"
+    ],
+    "explanation": "Слета во февруари 2021 година.",
+    "en": {
+      "question": "Where does the rover Perseverance work?",
+      "answer": "On Mars",
+      "wrong": [
+        "On the Moon",
+        "On Venus",
+        "On the ocean floor"
+      ],
+      "explanation": "It landed in February 2021."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "За што служи роботот „да Винчи“?",
+    "answer": "За хируршки операции",
+    "wrong": [
+      "За сликање портрети",
+      "За играње шах",
+      "За косење трева"
+    ],
+    "explanation": "Хирургот управува со прецизните роботски раце.",
+    "en": {
+      "question": "What is the \"da Vinci\" robot used for?",
+      "answer": "Surgical operations",
+      "wrong": [
+        "Painting portraits",
+        "Playing chess",
+        "Mowing grass"
+      ],
+      "explanation": "A surgeon controls the precise robotic arms."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Зошто се праќаат роботи во срушени згради?",
+    "answer": "За да бараат луѓе без ризик за спасувачите",
+    "wrong": [
+      "За да ги обојат ѕидовите",
+      "За да го измерат времето",
+      "За да снимаат филм"
+    ],
+    "explanation": "Опасната работа е честа причина за користење роботи.",
+    "en": {
+      "question": "Why are robots sent into collapsed buildings?",
+      "answer": "To search for people without risk to rescuers",
+      "wrong": [
+        "To paint the walls",
+        "To measure the time",
+        "To make a film"
+      ],
+      "explanation": "Dangerous work is a common reason to use robots."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што прават роботите во големи магацини?",
+    "answer": "Носат полици и пакети",
+    "wrong": [
+      "Ги пишуваат нарачките наместо купувачот",
+      "Ги пробуваат производите",
+      "Ги одредуваат цените"
+    ],
+    "explanation": "Така собирањето на нарачки е побрзо.",
+    "en": {
+      "question": "What do robots do in large warehouses?",
+      "answer": "They carry shelves and parcels",
+      "wrong": [
+        "They write orders instead of the customer",
+        "They taste the products",
+        "They set the prices"
+      ],
+      "explanation": "This makes picking orders faster."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "За кои три вида работа роботите се особено корисни?",
+    "answer": "Опасна, валкана и монотона",
+    "wrong": [
+      "Лесна, забавна и кратка",
+      "Уметничка, спортска и музичка",
+      "Ретка, скапа и тајна"
+    ],
+    "explanation": "На англиски: „dangerous, dirty, dull“.",
+    "en": {
+      "question": "For which three kinds of work are robots especially useful?",
+      "answer": "Dangerous, dirty and dull",
+      "wrong": [
+        "Easy, fun and short",
+        "Artistic, sporty and musical",
+        "Rare, expensive and secret"
+      ],
+      "explanation": "They are often called the three Ds."
+    }
+  },
+  {
+    "category": "Програмирање роботи",
+    "question": "Што му е потребно на роботот за да знае што да прави?",
+    "answer": "Програма",
+    "wrong": [
+      "Боја",
+      "Име",
+      "Возачка дозвола"
+    ],
+    "explanation": "Програмата ги поврзува сензорите со движењето.",
+    "en": {
+      "question": "What does a robot need to know what to do?",
+      "answer": "A program",
+      "wrong": [
+        "A colour",
+        "A name",
+        "A driving licence"
+      ],
+      "explanation": "The program links sensors with movement."
+    }
+  },
+  {
+    "category": "Програмирање роботи",
+    "question": "Правило: „ако растојанието е помало од 20 cm, сврти“. Сензорот покажува 15 cm. Што прави роботот?",
+    "answer": "Свртува",
+    "wrong": [
+      "Продолжува право",
+      "Се гаси",
+      "Забрзува"
+    ],
+    "explanation": "15 е помало од 20.",
+    "en": {
+      "question": "Rule: \"if the distance is less than 20 cm, turn\". The sensor reads 15 cm. What does the robot do?",
+      "answer": "It turns",
+      "wrong": [
+        "It goes straight on",
+        "It switches off",
+        "It speeds up"
+      ],
+      "explanation": "15 is less than 20."
+    }
+  },
+  {
+    "category": "Програмирање роботи",
+    "question": "Роботот треба 4 пати да направи „напред, сврти 90°“. Каква патека ќе опише?",
+    "answer": "Квадрат",
+    "wrong": [
+      "Триаголник",
+      "Круг",
+      "Права линија"
+    ],
+    "explanation": "Четири еднакви страни и четири прави агли.",
+    "en": {
+      "question": "A robot must repeat \"forward, turn 90°\" 4 times. What path does it trace?",
+      "answer": "A square",
+      "wrong": [
+        "A triangle",
+        "A circle",
+        "A straight line"
+      ],
+      "explanation": "Four equal sides and four right angles."
+    }
+  },
+  {
+    "category": "Програмирање роботи",
+    "question": "Која мала плочка често се користи за училишни роботи?",
+    "answer": "Arduino",
+    "wrong": [
+      "Photoshop",
+      "iPhone",
+      "Bluetooth"
+    ],
+    "explanation": "Нејзините пинови се поврзуваат со сензори и мотори.",
+    "en": {
+      "question": "Which small board is often used for school robots?",
+      "answer": "Arduino",
+      "wrong": [
+        "Photoshop",
+        "iPhone",
+        "Bluetooth"
+      ],
+      "explanation": "Its pins connect to sensors and motors."
+    }
+  },
+  {
+    "category": "Програмирање роботи",
+    "question": "Која играчка-комплет овозможува деца да градат и програмираат роботи?",
+    "answer": "LEGO Mindstorms",
+    "wrong": [
+      "Monopoly",
+      "Rubik's Cube",
+      "Uno"
+    ],
+    "explanation": "Се произведувал од 1998 до 2022 година.",
+    "en": {
+      "question": "Which toy kit lets children build and program robots?",
+      "answer": "LEGO Mindstorms",
+      "wrong": [
+        "Monopoly",
+        "Rubik's Cube",
+        "Uno"
+      ],
+      "explanation": "It was produced from 1998 to 2022."
+    }
+  },
+  {
+    "category": "Програмирање роботи",
+    "question": "Што прави робот што следи линија?",
+    "answer": "Со сензор ја разликува темната линија од светлиот под",
+    "wrong": [
+      "Црта нова линија со молив",
+      "Ја памети картата на целиот град",
+      "Следи човек со црвена капа"
+    ],
+    "explanation": "Кога ќе ја изгуби линијата, свртува да ја најде.",
+    "en": {
+      "question": "What does a line-following robot do?",
+      "answer": "It uses a sensor to tell the dark line from the light floor",
+      "wrong": [
+        "It draws a new line with a pencil",
+        "It memorises the map of the whole city",
+        "It follows a person in a red hat"
+      ],
+      "explanation": "When it loses the line, it turns to find it."
+    }
+  },
+  {
+    "category": "Роботи и луѓе",
+    "question": "Што е „кобот“?",
+    "answer": "Робот што безбедно работи покрај луѓе",
+    "wrong": [
+      "Расипан робот",
+      "Робот што работи сам во вселената",
+      "Робот без програма"
+    ],
+    "explanation": "Запира кога ќе допре човек.",
+    "en": {
+      "question": "What is a \"cobot\"?",
+      "answer": "A robot that works safely beside people",
+      "wrong": [
+        "A broken robot",
+        "A robot working alone in space",
+        "A robot without a program"
+      ],
+      "explanation": "It stops when it touches a person."
+    }
+  },
+  {
+    "category": "Роботи и луѓе",
+    "question": "Зошто големите индустриски роботи често се зад ограда?",
+    "answer": "Силни се и може да повредат човек",
+    "wrong": [
+      "Лесно се срамат",
+      "За да не избегаат од фабриката",
+      "За да не наврнат"
+    ],
+    "explanation": "Влез во оградата обично ги запира.",
+    "en": {
+      "question": "Why are large industrial robots often behind a fence?",
+      "answer": "They are strong and could injure a person",
+      "wrong": [
+        "They are easily embarrassed",
+        "So that they do not escape from the factory",
+        "So that they do not get rained on"
+      ],
+      "explanation": "Entering the fence usually stops them."
+    }
+  },
+  {
+    "category": "Роботи и луѓе",
+    "question": "За што служи црвеното копче на роботот?",
+    "answer": "За итно запирање",
+    "wrong": [
+      "За зголемување на брзината",
+      "За менување на јазикот",
+      "За пуштање музика"
+    ],
+    "explanation": "Мора лесно да се дофати.",
+    "en": {
+      "question": "What is the red button on a robot for?",
+      "answer": "Emergency stop",
+      "wrong": [
+        "Increasing speed",
+        "Changing the language",
+        "Playing music"
+      ],
+      "explanation": "It must be within easy reach."
+    }
+  },
+  {
+    "category": "Роботи и луѓе",
+    "question": "Каква работа роботот сè уште тешко ја врши подобро од човек?",
+    "answer": "Склопување на разновидна облека",
+    "wrong": [
+      "Повторување на ист заварен спој",
+      "Носење товар по иста патека",
+      "Бројење на шишиња на лента"
+    ],
+    "explanation": "Меките предмети секој пат имаат поинаков облик.",
+    "en": {
+      "question": "Which job is still hard for a robot to do better than a human?",
+      "answer": "Folding all kinds of clothes",
+      "wrong": [
+        "Repeating the same weld",
+        "Carrying loads along the same path",
+        "Counting bottles on a line"
+      ],
+      "explanation": "Soft objects have a different shape each time."
+    }
+  },
+  {
+    "category": "Роботи и луѓе",
+    "question": "Протеза што се движи според сигнали од мускулите е пример за:",
+    "answer": "роботика во медицината",
+    "wrong": [
+      "вселенска роботика",
+      "земјоделска роботика",
+      "роботика за игри"
+    ],
+    "explanation": "Сензори на кожата ги читаат електричните сигнали.",
+    "en": {
+      "question": "A prosthesis that moves according to muscle signals is an example of:",
+      "answer": "robotics in medicine",
+      "wrong": [
+        "space robotics",
+        "agricultural robotics",
+        "gaming robotics"
+      ],
+      "explanation": "Sensors on the skin read the electrical signals."
+    }
+  },
+  {
+    "category": "Познати роботи",
+    "question": "Како се вика роботското куче на Boston Dynamics?",
+    "answer": "Spot",
+    "wrong": [
+      "Rex",
+      "Lassie",
+      "Pluto"
+    ],
+    "explanation": "Има четири нозе и може да се качува по скали.",
+    "en": {
+      "question": "What is Boston Dynamics' robot dog called?",
+      "answer": "Spot",
+      "wrong": [
+        "Rex",
+        "Lassie",
+        "Pluto"
+      ],
+      "explanation": "It has four legs and can climb stairs."
+    }
+  },
+  {
+    "category": "Познати роботи",
+    "question": "Кој робот од „Војна на ѕвездите“ е низок и свирка наместо да зборува?",
+    "answer": "R2-D2",
+    "wrong": [
+      "C-3PO",
+      "Дарт Вејдер",
+      "Чубака"
+    ],
+    "explanation": "Неговиот златен другар C-3PO зборува многу јазици.",
+    "en": {
+      "question": "Which \"Star Wars\" robot is short and beeps instead of talking?",
+      "answer": "R2-D2",
+      "wrong": [
+        "C-3PO",
+        "Darth Vader",
+        "Chewbacca"
+      ],
+      "explanation": "Its golden friend C-3PO speaks many languages."
+    }
+  },
+  {
+    "category": "Познати роботи",
+    "question": "Кој филмски робот собира отпад на напуштената Земја?",
+    "answer": "WALL-E",
+    "wrong": [
+      "Терминатор",
+      "RoboCop",
+      "Оптимус Прајм"
+    ],
+    "explanation": "Анимираниот филм на Pixar е од 2008 година.",
+    "en": {
+      "question": "Which film robot collects rubbish on the abandoned Earth?",
+      "answer": "WALL-E",
+      "wrong": [
+        "The Terminator",
+        "RoboCop",
+        "Optimus Prime"
+      ],
+      "explanation": "The Pixar animation is from 2008."
+    }
+  },
+  {
+    "category": "Познати роботи",
+    "question": "Како се вика хуманоидниот робот што во 2017 доби државјанство на Саудиска Арабија?",
+    "answer": "Софија",
+    "wrong": [
+      "Асимо",
+      "Пепер",
+      "Нао"
+    ],
+    "explanation": "Го направи компанијата Hanson Robotics.",
+    "en": {
+      "question": "Which humanoid robot was granted citizenship of Saudi Arabia in 2017?",
+      "answer": "Sophia",
+      "wrong": [
+        "Asimo",
+        "Pepper",
+        "Nao"
+      ],
+      "explanation": "It was made by Hanson Robotics."
+    }
+  },
+  {
+    "category": "Познати роботи",
+    "question": "Која компанија го направила роботот ASIMO што оди на две нозе?",
+    "answer": "Honda",
+    "wrong": [
+      "Nokia",
+      "Boeing",
+      "IKEA"
+    ],
+    "explanation": "Прикажан е во 2000 година.",
+    "en": {
+      "question": "Which company made the two-legged robot ASIMO?",
+      "answer": "Honda",
+      "wrong": [
+        "Nokia",
+        "Boeing",
+        "IKEA"
+      ],
+      "explanation": "It was unveiled in 2000."
+    }
+  },
+  {
+    "category": "Енергија и делови",
+    "question": "Од каде најчесто зема енергија мобилен робот?",
+    "answer": "Од батерија",
+    "wrong": [
+      "Од вода",
+      "Од звук",
+      "Од магнет на ѕид"
+    ],
+    "explanation": "Кога батеријата е слаба, многу роботи сами се враќаат на полнач.",
+    "en": {
+      "question": "Where does a mobile robot usually get its energy?",
+      "answer": "A battery",
+      "wrong": [
+        "Water",
+        "Sound",
+        "A wall magnet"
+      ],
+      "explanation": "When the battery is low, many robots return to the charger by themselves."
+    }
+  },
+  {
+    "category": "Енергија и делови",
+    "question": "Батерија трае 2 часа, а роботот работи 90 минути. Колку време остануваат?",
+    "answer": "30 минути",
+    "wrong": [
+      "90 минути",
+      "1 час",
+      "10 минути"
+    ],
+    "explanation": "120 − 90 = 30.",
+    "en": {
+      "question": "A battery lasts 2 hours and the robot has worked for 90 minutes. How much time is left?",
+      "answer": "30 minutes",
+      "wrong": [
+        "90 minutes",
+        "1 hour",
+        "10 minutes"
+      ],
+      "explanation": "120 − 90 = 30."
+    }
+  },
+  {
+    "category": "Енергија и делови",
+    "question": "Кој дел е „мозок“ на роботот?",
+    "answer": "Контролерот (микрокомпјутер)",
+    "wrong": [
+      "Тркалото",
+      "Батеријата",
+      "Куќиштето"
+    ],
+    "explanation": "Ги чита сензорите и ги управува моторите.",
+    "en": {
+      "question": "Which part is the robot's \"brain\"?",
+      "answer": "The controller (microcomputer)",
+      "wrong": [
+        "The wheel",
+        "The battery",
+        "The casing"
+      ],
+      "explanation": "It reads the sensors and controls the motors."
+    }
+  },
+  {
+    "category": "Енергија и делови",
+    "question": "Која е улогата на запчаниците кај роботот?",
+    "answer": "Ја менуваат брзината и силата на вртење",
+    "wrong": [
+      "Ја чуваат програмата",
+      "Ги мерат растојанијата",
+      "Ја ладат батеријата"
+    ],
+    "explanation": "Со помала брзина се добива поголема сила.",
+    "en": {
+      "question": "What do gears do in a robot?",
+      "answer": "They change the speed and force of rotation",
+      "wrong": [
+        "They store the program",
+        "They measure distances",
+        "They cool the battery"
+      ],
+      "explanation": "Lower speed gives greater turning force."
+    }
+  },
+  {
+    "category": "Енергија и делови",
+    "question": "Што е зглоб кај роботска рака?",
+    "answer": "Место каде што се движат два дела еден спрема друг",
+    "wrong": [
+      "Завртка што не смее да се допре",
+      "Кабел за напојување на раката",
+      "Делот што ја држи раката на подот"
+    ],
+    "explanation": "Повеќе зглобови дозволуваат повеќе положби.",
+    "en": {
+      "question": "What is a joint in a robot arm?",
+      "answer": "A place where two parts move relative to each other",
+      "wrong": [
+        "A screw that must not be touched",
+        "A power cable for the arm",
+        "The part that holds the arm to the floor"
+      ],
+      "explanation": "More joints allow more positions."
+    }
+  }
+]

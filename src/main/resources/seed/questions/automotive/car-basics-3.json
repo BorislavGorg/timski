@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Дијагностика",
+    "question": "Бело густо чадење од издувот и губење ладилна течност најчесто укажува на:",
+    "answer": "дихтунг на глава",
+    "wrong": [
+      "слаб акумулатор",
+      "истрошени плочки",
+      "расипан мигавец"
+    ],
+    "explanation": "Ладилната течност влегува во цилиндарот.",
+    "en": {
+      "question": "Thick white exhaust smoke and coolant loss often point to:",
+      "answer": "a blown head gasket",
+      "wrong": [
+        "a weak battery",
+        "worn brake pads",
+        "a faulty indicator"
+      ],
+      "explanation": "Coolant enters the cylinder."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Мајонезеста крем-маса под капачето за масло може да значи:",
+    "answer": "вода измешана со масло",
+    "wrong": [
+      "ново масло",
+      "премногу бензин",
+      "нормална маст од фабрика"
+    ],
+    "explanation": "Кај кратки зимски возења може да е само кондензација.",
+    "en": {
+      "question": "A creamy paste under the oil cap may mean:",
+      "answer": "water mixed with oil",
+      "wrong": [
+        "fresh oil",
+        "too much petrol",
+        "normal factory grease"
+      ],
+      "explanation": "On short winter trips it may be just condensation."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Црн чад кај дизел обично значи:",
+    "answer": "премногу гориво за малку воздух",
+    "wrong": [
+      "премногу воздух",
+      "вода во издувот",
+      "преголем притисок во гумите"
+    ],
+    "explanation": "Затнат филтер, инјектор или турбо.",
+    "en": {
+      "question": "Black smoke from a diesel usually means:",
+      "answer": "too much fuel for too little air",
+      "wrong": [
+        "too much air",
+        "water in the exhaust",
+        "over-inflated tyres"
+      ],
+      "explanation": "A blocked filter, injector or turbo fault."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Напон од 14,2 V на акумулаторот при работа на моторот значи:",
+    "answer": "алтернаторот полни правилно",
+    "wrong": [
+      "акумулаторот е мртов",
+      "има краток спој",
+      "реглерот е расипан"
+    ],
+    "explanation": "Нормално е околу 13,8–14,7 V.",
+    "en": {
+      "question": "14.2 V across the battery with the engine running means:",
+      "answer": "the alternator is charging properly",
+      "wrong": [
+        "the battery is dead",
+        "there is a short circuit",
+        "the regulator has failed"
+      ],
+      "explanation": "About 13.8–14.7 V is normal."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Изгаснат мотор, акумулатор 11,8 V по одмор. Тој е:",
+    "answer": "речиси празен",
+    "wrong": [
+      "полн",
+      "преполнет",
+      "од 24 V"
+    ],
+    "explanation": "Полн акумулатор има околу 12,6–12,8 V.",
+    "en": {
+      "question": "With the engine off, a rested battery reads 11.8 V. It is:",
+      "answer": "almost flat",
+      "wrong": [
+        "full",
+        "overcharged",
+        "a 24 V type"
+      ],
+      "explanation": "A full one reads about 12.6–12.8 V."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Удари при вртење на воланот докрај при бавно возење најчесто се од:",
+    "answer": "хомокинетички зглоб",
+    "wrong": [
+      "радијатор",
+      "алтернатор",
+      "инјектор"
+    ],
+    "explanation": "Скината манжетна ја пушта маста.",
+    "en": {
+      "question": "Clicking when turning at full lock at low speed usually comes from:",
+      "answer": "a CV joint",
+      "wrong": [
+        "the radiator",
+        "the alternator",
+        "an injector"
+      ],
+      "explanation": "A torn boot lets the grease out."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Зуење што се зголемува со брзината и се менува во кривина најверојатно е од:",
+    "answer": "лежај на тркало",
+    "wrong": [
+      "бришач",
+      "филтер за воздух",
+      "термостат"
+    ],
+    "explanation": "Товарот на лежајот се менува.",
+    "en": {
+      "question": "A hum that rises with speed and changes in bends is probably:",
+      "answer": "a wheel bearing",
+      "wrong": [
+        "a wiper",
+        "the air filter",
+        "the thermostat"
+      ],
+      "explanation": "The load on the bearing changes."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Педалот за кочница станува „сунѓерест“. Најверојатно има:",
+    "answer": "воздух во хидрауличниот систем",
+    "wrong": [
+      "премногу течност за стакло",
+      "студени гуми",
+      "истрошена спојка"
+    ],
+    "explanation": "Системот мора да се обезвоздуши.",
+    "en": {
+      "question": "The brake pedal feels spongy. Most likely there is:",
+      "answer": "air in the hydraulic system",
+      "wrong": [
+        "too much washer fluid",
+        "cold tyres",
+        "a worn clutch"
+      ],
+      "explanation": "The system must be bled."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Вртежите растат, а возилото не забрзува. Веројатно:",
+    "answer": "спојката пролизгува",
+    "wrong": [
+      "гумите се препумпани",
+      "алтернаторот е слаб",
+      "горивото е премногу"
+    ],
+    "explanation": "Истрошена ламела.",
+    "en": {
+      "question": "Revs rise but the car does not speed up. Probably:",
+      "answer": "the clutch is slipping",
+      "wrong": [
+        "the tyres are over-inflated",
+        "the alternator is weak",
+        "there is too much fuel"
+      ],
+      "explanation": "A worn friction plate."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Моторот не достигнува работна температура на автопат. Најчесто:",
+    "answer": "термостатот е заглавен отворен",
+    "wrong": [
+      "радијаторот е затнат",
+      "нема масло",
+      "вентилаторот не работи"
+    ],
+    "explanation": "Течноста постојано поминува низ радијаторот.",
+    "en": {
+      "question": "An engine never warms up on the motorway. Usually:",
+      "answer": "the thermostat is stuck open",
+      "wrong": [
+        "the radiator is blocked",
+        "there is no oil",
+        "the fan has failed"
+      ],
+      "explanation": "Coolant always flows through the radiator."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Моторот прегрева само во гужва, а не на автопат. Проверете го:",
+    "answer": "вентилаторот на радијаторот",
+    "wrong": [
+      "акумулаторот",
+      "брзиномерот",
+      "филтерот за кабина"
+    ],
+    "explanation": "На автопат лади струењето на воздухот.",
+    "en": {
+      "question": "An engine overheats only in traffic, not on the motorway. Check the:",
+      "answer": "radiator fan",
+      "wrong": [
+        "battery",
+        "speedometer",
+        "cabin filter"
+      ],
+      "explanation": "At speed, airflow does the cooling."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Кодот P0300 на OBD-II означува:",
+    "answer": "случајни прескокнувања на палењето",
+    "wrong": [
+      "низок притисок во гуми",
+      "отворена врата",
+      "слаб сигнал на радио"
+    ],
+    "explanation": "P е од powertrain.",
+    "en": {
+      "question": "The OBD-II code P0300 means:",
+      "answer": "random misfires",
+      "wrong": [
+        "low tyre pressure",
+        "an open door",
+        "a weak radio signal"
+      ],
+      "explanation": "P stands for powertrain."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Од која година OBD-II е задолжителен за бензински автомобили во ЕУ (како EOBD)?",
+    "answer": "2001",
+    "wrong": [
+      "1980",
+      "1990",
+      "2015"
+    ],
+    "explanation": "За дизел од 2004 година.",
+    "en": {
+      "question": "From which year has OBD (EOBD) been mandatory for petrol cars in the EU?",
+      "answer": "2001",
+      "wrong": [
+        "1980",
+        "1990",
+        "2015"
+      ],
+      "explanation": "For diesels from 2004."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Гума 205/55 R16. Колкава е висината на страничниот ѕид?",
+    "answer": "112,75 mm",
+    "wrong": [
+      "55 mm",
+      "205 mm",
+      "160 mm"
+    ],
+    "explanation": "205 · 0,55.",
+    "en": {
+      "question": "For a 205/55 R16 tyre, how high is the sidewall?",
+      "answer": "112.75 mm",
+      "wrong": [
+        "55 mm",
+        "205 mm",
+        "160 mm"
+      ],
+      "explanation": "205 · 0.55."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Колку приближно е целиот пречник на тркало 205/55 R16 (инч = 25,4 mm)?",
+    "answer": "632 mm",
+    "wrong": [
+      "406 mm",
+      "519 mm",
+      "816 mm"
+    ],
+    "explanation": "406,4 + 2 · 112,75.",
+    "en": {
+      "question": "What is the approximate overall diameter of a 205/55 R16 wheel (inch = 25.4 mm)?",
+      "answer": "632 mm",
+      "wrong": [
+        "406 mm",
+        "519 mm",
+        "816 mm"
+      ],
+      "explanation": "406.4 + 2 · 112.75."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Ознаката DOT ...3522 на гума значи:",
+    "answer": "произведена во 35. недела од 2022",
+    "wrong": [
+      "носи 3 522 kg",
+      "трае 35 месеци",
+      "големина 35 на 22"
+    ],
+    "explanation": "Последните четири цифри.",
+    "en": {
+      "question": "DOT ...3522 on a tyre means it was:",
+      "answer": "made in week 35 of 2022",
+      "wrong": [
+        "rated for 3,522 kg",
+        "good for 35 months",
+        "sized 35 by 22"
+      ],
+      "explanation": "The last four digits."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Симболот за брзина V на гума дозволува до:",
+    "answer": "240 km/h",
+    "wrong": [
+      "160 km/h",
+      "190 km/h",
+      "300 km/h"
+    ],
+    "explanation": "H е до 210 km/h.",
+    "en": {
+      "question": "A tyre's speed rating V allows up to:",
+      "answer": "240 km/h",
+      "wrong": [
+        "160 km/h",
+        "190 km/h",
+        "300 km/h"
+      ],
+      "explanation": "H is up to 210 km/h."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Индекс на носивост 91 значи:",
+    "answer": "615 kg по гума",
+    "wrong": [
+      "91 kg",
+      "910 kg",
+      "91 km/h"
+    ],
+    "explanation": "Табеларна вредност, а не килограми директно.",
+    "en": {
+      "question": "A load index of 91 means:",
+      "answer": "615 kg per tyre",
+      "wrong": [
+        "91 kg",
+        "910 kg",
+        "91 km/h"
+      ],
+      "explanation": "It is a table value, not kilograms directly."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Замена на гуми со поголем надворешен пречник прави брзиномерот да покажува:",
+    "answer": "помалку од вистинската брзина",
+    "wrong": [
+      "повеќе од вистинската",
+      "точно исто",
+      "нула"
+    ],
+    "explanation": "Тркалото поминува подолг пат на вртеж.",
+    "en": {
+      "question": "Fitting tyres with a larger overall diameter makes the speedometer show:",
+      "answer": "less than the true speed",
+      "wrong": [
+        "more than the true speed",
+        "exactly the same",
+        "zero"
+      ],
+      "explanation": "Each turn covers more road."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Гума се загреа од 20 °C на 50 °C, а апсолутниот притисок бил 3,2 bar. Колку е сега приближно?",
+    "answer": "3,5 bar",
+    "wrong": [
+      "8 bar",
+      "3,2 bar",
+      "2,9 bar"
+    ],
+    "explanation": "3,2 · 323 : 293.",
+    "en": {
+      "question": "A tyre warms from 20 °C to 50 °C and had 3.2 bar absolute. About how much now?",
+      "answer": "3.5 bar",
+      "wrong": [
+        "8 bar",
+        "3.2 bar",
+        "2.9 bar"
+      ],
+      "explanation": "3.2 · 323 ÷ 293."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Нерамно трошење само на внатрешниот раб најчесто е од:",
+    "answer": "погрешен наклон или усмереност на тркалото",
+    "wrong": [
+      "препумпана гума",
+      "прелесно возило",
+      "погрешно масло"
+    ],
+    "explanation": "Се поправа со геометрија.",
+    "en": {
+      "question": "Wear only on the inner edge is usually from:",
+      "answer": "wrong camber or toe",
+      "wrong": [
+        "over-inflation",
+        "a car that is too light",
+        "the wrong oil"
+      ],
+      "explanation": "Wheel alignment fixes it."
+    }
+  },
+  {
+    "category": "Физика на возењето",
+    "question": "Возило од 90 km/h закочува со 7,5 m/s². Колкав е патот на кочење?",
+    "answer": "Околу 42 m",
+    "wrong": [
+      "Околу 25 m",
+      "Околу 84 m",
+      "Околу 12 m"
+    ],
+    "explanation": "25² : 15.",
+    "en": {
+      "question": "A car at 90 km/h brakes at 7.5 m/s². What is its braking distance?",
+      "answer": "About 42 m",
+      "wrong": [
+        "About 25 m",
+        "About 84 m",
+        "About 12 m"
+      ],
+      "explanation": "25² ÷ 15."
+    }
+  },
+  {
+    "category": "Физика на возењето",
+    "question": "На влажен пат триењето се преполовува. Патот на кочење тогаш е:",
+    "answer": "двојно подолг",
+    "wrong": [
+      "ист",
+      "четирипати подолг",
+      "преполовен"
+    ],
+    "explanation": "Обратно пропорционален на триењето.",
+    "en": {
+      "question": "On a wet road grip halves. Braking distance then becomes:",
+      "answer": "twice as long",
+      "wrong": [
+        "the same",
+        "four times as long",
+        "half as long"
+      ],
+      "explanation": "It is inversely proportional to grip."
+    }
+  },
+  {
+    "category": "Физика на возењето",
+    "question": "Подуправување (understeer) значи дека возилото:",
+    "answer": "оди пошироко отколку што е свртен воланот",
+    "wrong": [
+      "се врти премногу",
+      "не може да запре",
+      "оди само назад"
+    ],
+    "explanation": "Предните гуми го губат зафатот.",
+    "en": {
+      "question": "Understeer means the car:",
+      "answer": "runs wider than you steer",
+      "wrong": [
+        "turns too much",
+        "cannot stop",
+        "goes only backwards"
+      ],
+      "explanation": "The front tyres lose grip."
+    }
+  },
+  {
+    "category": "Физика на возењето",
+    "question": "Преуправување (oversteer) се коригира со:",
+    "answer": "вртење на воланот кон страната на лизгање",
+    "wrong": [
+      "нагло кочење до крај",
+      "вртење спротивно и гас докрај",
+      "гасење на моторот"
+    ],
+    "explanation": "Задните гуми го губат зафатот.",
+    "en": {
+      "question": "Oversteer is corrected by:",
+      "answer": "steering into the skid",
+      "wrong": [
+        "braking as hard as possible",
+        "steering away at full throttle",
+        "switching off the engine"
+      ],
+      "explanation": "The rear tyres lose grip."
+    }
+  },
+  {
+    "category": "Физика на возењето",
+    "question": "Каде се префрла тежината при силно кочење?",
+    "answer": "Кон предните тркала",
+    "wrong": [
+      "Кон задните тркала",
+      "Кон кровот",
+      "Никаде"
+    ],
+    "explanation": "Затоа предните кочници се поголеми.",
+    "en": {
+      "question": "Where does weight shift under hard braking?",
+      "answer": "To the front wheels",
+      "wrong": [
+        "To the rear wheels",
+        "To the roof",
+        "Nowhere"
+      ],
+      "explanation": "That is why front brakes are larger."
+    }
+  },
+  {
+    "category": "Физика на возењето",
+    "question": "Во кривина со радиус 50 m и најголемо странично забрзување 8 m/s², најголемата брзина е:",
+    "answer": "72 km/h",
+    "wrong": [
+      "40 km/h",
+      "100 km/h",
+      "20 km/h"
+    ],
+    "explanation": "v = √(8 · 50) = 20 m/s.",
+    "en": {
+      "question": "In a bend of radius 50 m with a maximum lateral acceleration of 8 m/s², the top speed is:",
+      "answer": "72 km/h",
+      "wrong": [
+        "40 km/h",
+        "100 km/h",
+        "20 km/h"
+      ],
+      "explanation": "v = √(8 · 50) = 20 m/s."
+    }
+  },
+  {
+    "category": "Физика на возењето",
+    "question": "Судир со 50 km/h одговара на пад од приближно:",
+    "answer": "10 m",
+    "wrong": [
+      "1 m",
+      "50 m",
+      "3 m"
+    ],
+    "explanation": "h = v² : 2g = 13,9² : 19,6.",
+    "en": {
+      "question": "A crash at 50 km/h is like falling from about:",
+      "answer": "10 m",
+      "wrong": [
+        "1 m",
+        "50 m",
+        "3 m"
+      ],
+      "explanation": "h = v² ÷ 2g = 13.9² ÷ 19.6."
+    }
+  },
+  {
+    "category": "Физика на возењето",
+    "question": "Моќта потребна за совладување на отпорот на воздухот расте со:",
+    "answer": "кубот на брзината",
+    "wrong": [
+      "брзината",
+      "квадратот на брзината",
+      "коренот на брзината"
+    ],
+    "explanation": "Сила v², по брзина v.",
+    "en": {
+      "question": "Power needed to overcome air drag grows with:",
+      "answer": "the cube of speed",
+      "wrong": [
+        "speed",
+        "the square of speed",
+        "the square root of speed"
+      ],
+      "explanation": "Force v² times speed v."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "Што точно спречува ABS?",
+    "answer": "Блокирање на тркалата при кочење",
+    "wrong": [
+      "Прегревање на моторот",
+      "Судир од зад",
+      "Празнење на акумулаторот"
+    ],
+    "explanation": "Така возилото останува управливо.",
+    "en": {
+      "question": "What exactly does ABS prevent?",
+      "answer": "Wheels locking under braking",
+      "wrong": [
+        "The engine overheating",
+        "Rear-end collisions",
+        "The battery draining"
+      ],
+      "explanation": "The car stays steerable."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "На подлабок снег или чакал ABS може да:",
+    "answer": "го продолжи патот на кочење",
+    "wrong": [
+      "го преполови патот",
+      "го изгасне моторот",
+      "ја зголеми моќноста"
+    ],
+    "explanation": "Блокирано тркало прави „клин“ пред себе.",
+    "en": {
+      "question": "On deep snow or gravel ABS may:",
+      "answer": "lengthen the braking distance",
+      "wrong": [
+        "halve the distance",
+        "stop the engine",
+        "raise power"
+      ],
+      "explanation": "A locked wheel builds up a wedge."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "Систем за стабилност (ESP) дејствува така што:",
+    "answer": "кочи поединечни тркала",
+    "wrong": [
+      "го врти воланот за 90°",
+      "ја менува бојата на светлата",
+      "ги испумпува гумите"
+    ],
+    "explanation": "Споредува насока на волан и вистинско вртење.",
+    "en": {
+      "question": "Electronic stability control works by:",
+      "answer": "braking individual wheels",
+      "wrong": [
+        "turning the wheel 90°",
+        "changing the light colour",
+        "deflating the tyres"
+      ],
+      "explanation": "It compares steering angle with actual rotation."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "Кој уред ја засилува силата од стапалото врз кочницата?",
+    "answer": "Вакуумскиот сервоуред",
+    "wrong": [
+      "Алтернаторот",
+      "Турбото",
+      "Карданот"
+    ],
+    "explanation": "Кога моторот е изгаснат, педалот стврднува.",
+    "en": {
+      "question": "Which device boosts the force of your foot on the brake?",
+      "answer": "The vacuum servo",
+      "wrong": [
+        "The alternator",
+        "The turbo",
+        "The propshaft"
+      ],
+      "explanation": "With the engine off the pedal goes hard."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "Кочничкиот систем има два одделни круга за да:",
+    "answer": "едниот работи ако другиот откаже",
+    "wrong": [
+      "кочи двојно побрзо",
+      "троши помалку течност",
+      "биде полесен"
+    ],
+    "explanation": "Често се поврзани дијагонално.",
+    "en": {
+      "question": "Brakes have two separate circuits so that:",
+      "answer": "one works if the other fails",
+      "wrong": [
+        "they brake twice as fast",
+        "less fluid is used",
+        "the car is lighter"
+      ],
+      "explanation": "They are often split diagonally."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "„Фејдинг“ на кочниците значи:",
+    "answer": "губење на ефикасност поради прегревање",
+    "wrong": [
+      "скрипење наутро",
+      "трошење на гумите",
+      "замрзнување"
+    ],
+    "explanation": "Типично на долги спустови.",
+    "en": {
+      "question": "Brake fade means:",
+      "answer": "loss of effect due to overheating",
+      "wrong": [
+        "squealing in the morning",
+        "tyre wear",
+        "freezing"
+      ],
+      "explanation": "It is typical on long descents."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "Предзатегнувачот на појасот:",
+    "answer": "го затегнува појасот во првите милисекунди од судирот",
+    "wrong": [
+      "го врзува сам возачот",
+      "го мери дишењето",
+      "ги заклучува вратите"
+    ],
+    "explanation": "Работи заедно со воздушното перниче.",
+    "en": {
+      "question": "A seat belt pretensioner:",
+      "answer": "tightens the belt in the first milliseconds of a crash",
+      "wrong": [
+        "fastens the driver automatically",
+        "measures breathing",
+        "locks the doors"
+      ],
+      "explanation": "It works with the airbag."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "За што служат зоните на деформација?",
+    "answer": "Да ја апсорбираат енергијата на судирот",
+    "wrong": [
+      "Да го зголемат багажникот",
+      "Да ја намалат бучавата",
+      "Да ја намалат цената"
+    ],
+    "explanation": "Го продолжуваат времето на запирање.",
+    "en": {
+      "question": "What are crumple zones for?",
+      "answer": "Absorbing crash energy",
+      "wrong": [
+        "Enlarging the boot",
+        "Cutting noise",
+        "Lowering the price"
+      ],
+      "explanation": "They lengthen the stopping time."
+    }
+  },
+  {
+    "category": "Системи",
+    "question": "Зошто детско седиште свртено наназад не смее пред активно перниче?",
+    "answer": "Перничето би го удрило седиштето со голема сила",
+    "wrong": [
+      "Детето не би гледало напред",
+      "Појасот е прекус",
+      "Би пречело на огледалото"
+    ],
+    "explanation": "Перничето мора да се исклучи.",
+    "en": {
+      "question": "Why must a rear-facing child seat not face an active airbag?",
+      "answer": "The airbag would hit the seat with great force",
+      "wrong": [
+        "The child could not see ahead",
+        "The belt is too short",
+        "It would block the mirror"
+      ],
+      "explanation": "The airbag must be switched off."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Кое масло е погусто на работна температура?",
+    "answer": "5W-40",
+    "wrong": [
+      "5W-30",
+      "0W-20",
+      "Сите се исти"
+    ],
+    "explanation": "Вториот број е за 100 °C.",
+    "en": {
+      "question": "Which oil is thicker at operating temperature?",
+      "answer": "5W-40",
+      "wrong": [
+        "5W-30",
+        "0W-20",
+        "All the same"
+      ],
+      "explanation": "The second number is for 100 °C."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "DOT 4 во споредба со DOT 3 течност за кочници има:",
+    "answer": "повисока точка на вриење",
+    "wrong": [
+      "пониска точка на вриење",
+      "само поинаква боја",
+      "силиконска основа"
+    ],
+    "explanation": "DOT 5 е силиконска и не се меша.",
+    "en": {
+      "question": "Compared with DOT 3, DOT 4 brake fluid has:",
+      "answer": "a higher boiling point",
+      "wrong": [
+        "a lower boiling point",
+        "only a different colour",
+        "a silicone base"
+      ],
+      "explanation": "DOT 5 is silicone and must not be mixed."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Зошто по замена на тркала навртките се затегнуваат со момент-клуч?",
+    "answer": "За точна сила и рамномерно налегнување",
+    "wrong": [
+      "За да се заштеди време",
+      "За да се полни гумата",
+      "За да не 'рѓосаат"
+    ],
+    "explanation": "Типично 100–120 Nm.",
+    "en": {
+      "question": "Why are wheel nuts tightened with a torque wrench?",
+      "answer": "For the right force and even seating",
+      "wrong": [
+        "To save time",
+        "To inflate the tyre",
+        "To stop rust"
+      ],
+      "explanation": "Typically 100–120 Nm."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Навртки на тркало се затегнуваат:",
+    "answer": "наизменично, вкрстено",
+    "wrong": [
+      "во круг од првата",
+      "само една",
+      "по случаен редослед"
+    ],
+    "explanation": "Така фелната легнува рамно.",
+    "en": {
+      "question": "Wheel nuts are tightened:",
+      "answer": "alternately, in a cross pattern",
+      "wrong": [
+        "in a circle",
+        "only one of them",
+        "in random order"
+      ],
+      "explanation": "So the rim seats evenly."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Филтер за честички (DPF) кај дизел се регенерира со:",
+    "answer": "согорување на саѓите на околу 600 °C",
+    "wrong": [
+      "миење со вода при возење",
+      "замена на масло",
+      "полнење на акумулаторот"
+    ],
+    "explanation": "Кратките градски возења го затнуваат.",
+    "en": {
+      "question": "A diesel particulate filter (DPF) regenerates by:",
+      "answer": "burning soot at about 600 °C",
+      "wrong": [
+        "rinsing with water while driving",
+        "changing the oil",
+        "charging the battery"
+      ],
+      "explanation": "Short city trips clog it."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "AdBlue кај дизел-возила служи за:",
+    "answer": "намалување на азотни оксиди",
+    "wrong": [
+      "зголемување на октанскиот број",
+      "ладење на кочници",
+      "миење стакло"
+    ],
+    "explanation": "Уреа во вода, SCR-катализатор.",
+    "en": {
+      "question": "AdBlue in diesel vehicles serves to:",
+      "answer": "reduce nitrogen oxides",
+      "wrong": [
+        "raise the octane number",
+        "cool the brakes",
+        "wash the windscreen"
+      ],
+      "explanation": "Urea in water with an SCR catalyst."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Половно возило има 40 000 km, но педалите и воланот се многу излитени. Што е сомнително?",
+    "answer": "Вратени километри",
+    "wrong": [
+      "Премногу масло",
+      "Нова батерија",
+      "Мал багажник"
+    ],
+    "explanation": "Проверете ја сервисната историја.",
+    "en": {
+      "question": "A used car shows 40,000 km but its pedals and wheel are badly worn. What is suspicious?",
+      "answer": "A rolled-back odometer",
+      "wrong": [
+        "Too much oil",
+        "A new battery",
+        "A small boot"
+      ],
+      "explanation": "Check the service history."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Каде најлесно се открива претходна лоша поправка од судир?",
+    "answer": "Во нерамни празнини меѓу лимовите и разлика во боја",
+    "wrong": [
+      "Во бојата на седиштата",
+      "Во мирисот на гориво",
+      "Во радиото"
+    ],
+    "explanation": "Помага и мерач на дебелина на боја.",
+    "en": {
+      "question": "What best reveals a poor earlier crash repair?",
+      "answer": "Uneven panel gaps and paint differences",
+      "wrong": [
+        "The seat colour",
+        "The smell of fuel",
+        "The radio"
+      ],
+      "explanation": "A paint thickness gauge also helps."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "На 3 000 вртежи/мин во брзина со вкупен преносен однос 4 : 1, тркалото прави:",
+    "answer": "750 вртежи/мин",
+    "wrong": [
+      "12 000 вртежи/мин",
+      "3 000 вртежи/мин",
+      "400 вртежи/мин"
+    ],
+    "explanation": "3 000 : 4.",
+    "en": {
+      "question": "At 3,000 rpm with an overall ratio of 4 : 1, the wheel turns at:",
+      "answer": "750 rpm",
+      "wrong": [
+        "12,000 rpm",
+        "3,000 rpm",
+        "400 rpm"
+      ],
+      "explanation": "3,000 ÷ 4."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Тркало со обем 2 m прави 750 вртежи/мин. Колкава е брзината?",
+    "answer": "90 km/h",
+    "wrong": [
+      "45 km/h",
+      "150 km/h",
+      "75 km/h"
+    ],
+    "explanation": "1 500 m/мин · 60.",
+    "en": {
+      "question": "A wheel of 2 m circumference turns at 750 rpm. What is the speed?",
+      "answer": "90 km/h",
+      "wrong": [
+        "45 km/h",
+        "150 km/h",
+        "75 km/h"
+      ],
+      "explanation": "1,500 m/min · 60."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Лименка масло чини 600 ден за литар, а моторот прима 4,5 l, плус филтер 700 ден. Колку е вкупно?",
+    "answer": "3 400 ден",
+    "wrong": [
+      "2 700 ден",
+      "3 100 ден",
+      "4 050 ден"
+    ],
+    "explanation": "4,5 · 600 + 700.",
+    "en": {
+      "question": "Oil costs 600 denars a litre, the engine takes 4.5 l and the filter costs 700. What is the total?",
+      "answer": "3,400 denars",
+      "wrong": [
+        "2,700 denars",
+        "3,100 denars",
+        "4,050 denars"
+      ],
+      "explanation": "4.5 · 600 + 700."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Возач со 120 km/h наместо 100 поминува 200 km. Колку минути заштедува?",
+    "answer": "20",
+    "wrong": [
+      "40",
+      "10",
+      "30"
+    ],
+    "explanation": "2 h − 1 h 40 min.",
+    "en": {
+      "question": "A driver covers 200 km at 120 km/h instead of 100. How many minutes are saved?",
+      "answer": "20",
+      "wrong": [
+        "40",
+        "10",
+        "30"
+      ],
+      "explanation": "2 h − 1 h 40 min."
+    }
+  }
+]

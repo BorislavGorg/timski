@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Планини",
+    "question": "Колку е висок Монт Еверест според мерењето од 2020 година?",
+    "answer": "8.849 m",
+    "wrong": [
+      "8.611 m",
+      "8.516 m",
+      "9.012 m"
+    ],
+    "explanation": "Непал и Кина заедно ја објавија новата висина од 8.848,86 m. 8.611 m е висината на К2.",
+    "en": {
+      "question": "How high is Mount Everest according to the 2020 measurement?",
+      "answer": "8,849 m",
+      "wrong": [
+        "8,611 m",
+        "8,516 m",
+        "9,012 m"
+      ],
+      "explanation": "Nepal and China announced the new height of 8,848.86 m together. 8,611 m is the height of K2."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е вториот највисок врв на светот?",
+    "answer": "К2",
+    "wrong": [
+      "Канченџунга",
+      "Лоце",
+      "Макалу"
+    ],
+    "explanation": "К2 (8.611 m) е на границата меѓу Пакистан и Кина и важи за потежок за искачување од Еверест.",
+    "en": {
+      "question": "What is the second-highest peak in the world?",
+      "answer": "K2",
+      "wrong": [
+        "Kangchenjunga",
+        "Lhotse",
+        "Makalu"
+      ],
+      "explanation": "K2 (8,611 m) is on the border between Pakistan and China and is considered harder to climb than Everest."
+    }
+  },
+  {
+    "category": "Океани",
+    "question": "Како се вика најдлабокото место во океаните?",
+    "answer": "Маријанска Бразда",
+    "wrong": [
+      "Порториканска Бразда",
+      "Јапонска Бразда",
+      "Бразда Тонга"
+    ],
+    "explanation": "Во Маријанската Бразда во Тихиот Океан е Чаленџер Дип, длабок околу 11.000 метри.",
+    "en": {
+      "question": "What is the deepest place in the oceans called?",
+      "answer": "The Mariana Trench",
+      "wrong": [
+        "The Puerto Rico Trench",
+        "The Japan Trench",
+        "The Tonga Trench"
+      ],
+      "explanation": "The Mariana Trench in the Pacific Ocean contains Challenger Deep, about 11,000 metres deep."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв во Турција?",
+    "answer": "Арарат",
+    "wrong": [
+      "Ерџијес",
+      "Демавенд",
+      "Казбек"
+    ],
+    "explanation": "Арарат (5.137 m) е изгаснат вулкан, а според преданието таму застанала Ноевата арка. Демавенд е во Иран.",
+    "en": {
+      "question": "What is the highest peak in Turkey?",
+      "answer": "Ararat",
+      "wrong": [
+        "Erciyes",
+        "Damavand",
+        "Kazbek"
+      ],
+      "explanation": "Ararat (5,137 m) is a dormant volcano, and according to tradition Noah's Ark came to rest there. Damavand is in Iran."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Кое е највисокото пловно езеро на светот?",
+    "answer": "Титикака",
+    "wrong": [
+      "Бајкал",
+      "Тангањика",
+      "Исик-Кул"
+    ],
+    "explanation": "Титикака е на околу 3.800 метри, на границата меѓу Перу и Боливија.",
+    "en": {
+      "question": "What is the highest navigable lake in the world?",
+      "answer": "Titicaca",
+      "wrong": [
+        "Baikal",
+        "Tanganyika",
+        "Issyk-Kul"
+      ],
+      "explanation": "Titicaca is at about 3,800 metres, on the border between Peru and Bolivia."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Низ колку држави тече реката Дунав?",
+    "answer": "10",
+    "wrong": [
+      "8",
+      "12",
+      "6"
+    ],
+    "explanation": "Германија, Австрија, Словачка, Унгарија, Хрватска, Србија, Романија, Бугарија, Молдавија и Украина.",
+    "en": {
+      "question": "Through how many countries does the River Danube flow?",
+      "answer": "10",
+      "wrong": [
+        "8",
+        "12",
+        "6"
+      ],
+      "explanation": "Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Во кое море се влева реката Волга?",
+    "answer": "Каспиското Море",
+    "wrong": [
+      "Црното Море",
+      "Азовското Море",
+      "Балтичкото Море"
+    ],
+    "explanation": "Волга се влева во Каспиското Море со голема делта кај Астрахан.",
+    "en": {
+      "question": "Into which sea does the River Volga flow?",
+      "answer": "The Caspian Sea",
+      "wrong": [
+        "The Black Sea",
+        "The Sea of Azov",
+        "The Baltic Sea"
+      ],
+      "explanation": "The Volga flows into the Caspian Sea through a large delta near Astrakhan."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Која река носи најмногу вода во светот?",
+    "answer": "Амазон",
+    "wrong": [
+      "Нил",
+      "Конго",
+      "Јангце"
+    ],
+    "explanation": "Амазон носи повеќе вода од следните неколку најголеми реки заедно.",
+    "en": {
+      "question": "Which river carries the most water in the world?",
+      "answer": "The Amazon",
+      "wrong": [
+        "The Nile",
+        "The Congo",
+        "The Yangtze"
+      ],
+      "explanation": "The Amazon carries more water than the next several largest rivers combined."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Која е најдолгата река во Азија?",
+    "answer": "Јангце",
+    "wrong": [
+      "Меконг",
+      "Ганг",
+      "Хуанг Хе"
+    ],
+    "explanation": "Јангце во Кина е долга околу 6.300 km; на неа е браната Три клисури.",
+    "en": {
+      "question": "What is the longest river in Asia?",
+      "answer": "The Yangtze",
+      "wrong": [
+        "The Mekong",
+        "The Ganges",
+        "The Yellow River"
+      ],
+      "explanation": "The Yangtze in China is about 6,300 km long; the Three Gorges Dam is on it."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв во Северна Америка?",
+    "answer": "Денали (Мекинли)",
+    "wrong": [
+      "Логан",
+      "Витни",
+      "Орисаба"
+    ],
+    "explanation": "Врвот во Алјаска е висок околу 6.190 метри; локално се вика Денали, а официјалното американско име му е Мекинли.",
+    "en": {
+      "question": "What is the highest peak in North America?",
+      "answer": "Denali (McKinley)",
+      "wrong": [
+        "Logan",
+        "Whitney",
+        "Orizaba"
+      ],
+      "explanation": "The peak in Alaska is about 6,190 metres high; locally it is called Denali, while its official US name is McKinley."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв во Јужна Америка?",
+    "answer": "Аконкагва",
+    "wrong": [
+      "Чимборасо",
+      "Охос дел Саладо",
+      "Уаскаран"
+    ],
+    "explanation": "Аконкагва во Аргентина (околу 6.960 m) е највисокиот врв надвор од Азија.",
+    "en": {
+      "question": "What is the highest peak in South America?",
+      "answer": "Aconcagua",
+      "wrong": [
+        "Chimborazo",
+        "Ojos del Salado",
+        "Huascarán"
+      ],
+      "explanation": "Aconcagua in Argentina (about 6,960 m) is the highest peak outside Asia."
+    }
+  },
+  {
+    "category": "Мориња",
+    "question": "Кој мореуз ги дели Азија и Северна Америка?",
+    "answer": "Беринговиот Мореуз",
+    "wrong": [
+      "Магелановиот Мореуз",
+      "Ормускиот Мореуз",
+      "Малачкиот Мореуз"
+    ],
+    "explanation": "Беринговиот Мореуз е меѓу Русија и Алјаска и е широк околу 82 km.",
+    "en": {
+      "question": "Which strait separates Asia and North America?",
+      "answer": "The Bering Strait",
+      "wrong": [
+        "The Strait of Magellan",
+        "The Strait of Hormuz",
+        "The Strait of Malacca"
+      ],
+      "explanation": "The Bering Strait is between Russia and Alaska and is about 82 km wide."
+    }
+  },
+  {
+    "category": "Мориња",
+    "question": "Кој мореуз на југот на Јужна Америка ги поврзува Атлантскиот и Тихиот Океан?",
+    "answer": "Магелановиот Мореуз",
+    "wrong": [
+      "Беринговиот Мореуз",
+      "Гибралтарскиот Мореуз",
+      "Босфор"
+    ],
+    "explanation": "Мореузот го носи името на Фернандо Магелан, кој пловел низ него во 1520 година.",
+    "en": {
+      "question": "Which strait in the south of South America connects the Atlantic and Pacific Oceans?",
+      "answer": "The Strait of Magellan",
+      "wrong": [
+        "The Bering Strait",
+        "The Strait of Gibraltar",
+        "The Bosphorus"
+      ],
+      "explanation": "The strait is named after Ferdinand Magellan, who sailed through it in 1520."
+    }
+  },
+  {
+    "category": "Пустини",
+    "question": "Која е најголемата пустина на светот, ако се сметаат и студените пустини?",
+    "answer": "Антарктичката",
+    "wrong": [
+      "Сахара",
+      "Арктичката",
+      "Гоби"
+    ],
+    "explanation": "Пустина е област со многу малку врнежи, па Антарктик е најголемата пустина. Сахара е најголемата топла пустина.",
+    "en": {
+      "question": "What is the largest desert in the world if cold deserts are counted too?",
+      "answer": "The Antarctic",
+      "wrong": [
+        "The Sahara",
+        "The Arctic",
+        "The Gobi"
+      ],
+      "explanation": "A desert is an area with very little precipitation, so Antarctica is the largest desert. The Sahara is the largest hot desert."
+    }
+  },
+  {
+    "category": "Вулкани",
+    "question": "Кој вулкан го уништи римскиот град Помпеја во 79 година?",
+    "answer": "Везув",
+    "wrong": [
+      "Етна",
+      "Стромболи",
+      "Санторини"
+    ],
+    "explanation": "Ерупцијата на Везув го закопа Помпеја под пепел, што го зачува градот до денешни дни.",
+    "en": {
+      "question": "Which volcano destroyed the Roman city of Pompeii in 79 AD?",
+      "answer": "Vesuvius",
+      "wrong": [
+        "Etna",
+        "Stromboli",
+        "Santorini"
+      ],
+      "explanation": "The eruption of Vesuvius buried Pompeii under ash, which has preserved the city to this day."
+    }
+  },
+  {
+    "category": "Вулкани",
+    "question": "Кој е највисокиот активен вулкан во Европа?",
+    "answer": "Етна",
+    "wrong": [
+      "Везув",
+      "Хекла",
+      "Стромболи"
+    ],
+    "explanation": "Етна на Сицилија е висока над 3.300 метри и често еруптира.",
+    "en": {
+      "question": "What is the highest active volcano in Europe?",
+      "answer": "Etna",
+      "wrong": [
+        "Vesuvius",
+        "Hekla",
+        "Stromboli"
+      ],
+      "explanation": "Etna in Sicily is more than 3,300 metres high and erupts often."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Кое е најголемото езеро во Африка?",
+    "answer": "Викторија",
+    "wrong": [
+      "Тангањика",
+      "Малави",
+      "Чад"
+    ],
+    "explanation": "Викторија е на границата на Уганда, Кенија и Танзанија и од неа истекува Белиот Нил.",
+    "en": {
+      "question": "What is the largest lake in Africa?",
+      "answer": "Victoria",
+      "wrong": [
+        "Tanganyika",
+        "Malawi",
+        "Chad"
+      ],
+      "explanation": "Victoria is on the border of Uganda, Kenya and Tanzania, and the White Nile flows out of it."
+    }
+  },
+  {
+    "category": "Острови",
+    "question": "Кој е најголемиот остров во Средоземното Море?",
+    "answer": "Сицилија",
+    "wrong": [
+      "Сардинија",
+      "Кипар",
+      "Крит"
+    ],
+    "explanation": "Сицилија е најголема, втора е Сардинија, а потоа Кипар и Корзика.",
+    "en": {
+      "question": "What is the largest island in the Mediterranean Sea?",
+      "answer": "Sicily",
+      "wrong": [
+        "Sardinia",
+        "Cyprus",
+        "Crete"
+      ],
+      "explanation": "Sicily is the largest, Sardinia is second, followed by Cyprus and Corsica."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв на Балканскиот Полуостров?",
+    "answer": "Мусала",
+    "wrong": [
+      "Олимп",
+      "Вихрен",
+      "Голем Кораб"
+    ],
+    "explanation": "Мусала (2.925 m) на Рила во Бугарија е за неколку метри повисок од Олимп (2.918 m).",
+    "en": {
+      "question": "What is the highest peak on the Balkan Peninsula?",
+      "answer": "Musala",
+      "wrong": [
+        "Olympus",
+        "Vihren",
+        "Golem Korab"
+      ],
+      "explanation": "Musala (2,925 m) in the Rila mountains in Bulgaria is a few metres higher than Olympus (2,918 m)."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв на австралиското копно?",
+    "answer": "Кошчушко",
+    "wrong": [
+      "Улуру",
+      "Оса",
+      "Таунсенд"
+    ],
+    "explanation": "Кошчушко (2.228 m) е именуван по полскиот херој Тадеуш Кошчушко.",
+    "en": {
+      "question": "What is the highest peak on the Australian mainland?",
+      "answer": "Kosciuszko",
+      "wrong": [
+        "Uluru",
+        "Ossa",
+        "Townsend"
+      ],
+      "explanation": "Kosciuszko (2,228 m) is named after the Polish hero Tadeusz Kościuszko."
+    }
+  },
+  {
+    "category": "Природа",
+    "question": "Во која држава се наоѓа Големиот корален гребен?",
+    "answer": "Австралија",
+    "wrong": [
+      "Индонезија",
+      "Филипини",
+      "Белизе"
+    ],
+    "explanation": "Гребенот е долг над 2.300 km покрај Квинсленд и е најголемата структура изградена од живи организми.",
+    "en": {
+      "question": "In which country is the Great Barrier Reef?",
+      "answer": "Australia",
+      "wrong": [
+        "Indonesia",
+        "Philippines",
+        "Belize"
+      ],
+      "explanation": "The reef stretches for more than 2,300 km along Queensland and is the largest structure built by living organisms."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Кое е најголемото езеро што целосно се наоѓа во Европа?",
+    "answer": "Ладога",
+    "wrong": [
+      "Онега",
+      "Венерн",
+      "Женевско Езеро"
+    ],
+    "explanation": "Ладога е во Русија, близу Санкт Петербург, и има површина од околу 17.700 km².",
+    "en": {
+      "question": "What is the largest lake that lies entirely in Europe?",
+      "answer": "Ladoga",
+      "wrong": [
+        "Onega",
+        "Vänern",
+        "Lake Geneva"
+      ],
+      "explanation": "Ladoga is in Russia, near Saint Petersburg, and has an area of about 17,700 km²."
+    }
+  },
+  {
+    "category": "Пустини",
+    "question": "Која крајбрежна пустина во Намибија е позната по највисоките црвени дини на светот?",
+    "answer": "Намиб",
+    "wrong": [
+      "Калахари",
+      "Сахара",
+      "Атакама"
+    ],
+    "explanation": "Намиб се смета за најстарата пустина на светот.",
+    "en": {
+      "question": "Which coastal desert in Namibia is known for the highest red dunes in the world?",
+      "answer": "The Namib",
+      "wrong": [
+        "The Kalahari",
+        "The Sahara",
+        "The Atacama"
+      ],
+      "explanation": "The Namib is considered the oldest desert in the world."
+    }
+  },
+  {
+    "category": "Мориња",
+    "question": "Кој мореуз ги дели Италија и Албанија и ги поврзува Јадранското и Јонското Море?",
+    "answer": "Отрантски мореуз",
+    "wrong": [
+      "Месински мореуз",
+      "Бонифациски мореуз",
+      "Дарданели"
+    ],
+    "explanation": "Отрантскиот мореуз е широк околу 72 km.",
+    "en": {
+      "question": "Which strait separates Italy and Albania and connects the Adriatic and Ionian Seas?",
+      "answer": "The Strait of Otranto",
+      "wrong": [
+        "The Strait of Messina",
+        "The Strait of Bonifacio",
+        "The Dardanelles"
+      ],
+      "explanation": "The Strait of Otranto is about 72 km wide."
+    }
+  },
+  {
+    "category": "Вулкани",
+    "question": "Кој исландски вулкан во 2010 година со облакот пепел го запре воздушниот сообраќај во Европа?",
+    "answer": "Ејафјатлајокидл",
+    "wrong": [
+      "Хекла",
+      "Катла",
+      "Етна"
+    ],
+    "explanation": "Илјадници летови беа откажани речиси една недела.",
+    "en": {
+      "question": "Which Icelandic volcano stopped air traffic in Europe in 2010 with its ash cloud?",
+      "answer": "Eyjafjallajökull",
+      "wrong": [
+        "Hekla",
+        "Katla",
+        "Etna"
+      ],
+      "explanation": "Thousands of flights were cancelled for almost a week."
+    }
+  },
+  {
+    "category": "Пустини",
+    "question": "Која е најголемата пустина во Австралија?",
+    "answer": "Големата Викториска пустина",
+    "wrong": [
+      "Гибсон",
+      "Симпсон",
+      "Танами"
+    ],
+    "explanation": "Пустината се протега низ Западна и Јужна Австралија.",
+    "en": {
+      "question": "What is the largest desert in Australia?",
+      "answer": "The Great Victoria Desert",
+      "wrong": [
+        "Gibson",
+        "Simpson",
+        "Tanami"
+      ],
+      "explanation": "The desert stretches across Western Australia and South Australia."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв на Пиринеите?",
+    "answer": "Ането",
+    "wrong": [
+      "Монте Пердидо",
+      "Посетс",
+      "Канигу"
+    ],
+    "explanation": "Ането (3.404 m) се наоѓа во Шпанија.",
+    "en": {
+      "question": "What is the highest peak in the Pyrenees?",
+      "answer": "Aneto",
+      "wrong": [
+        "Monte Perdido",
+        "Posets",
+        "Canigou"
+      ],
+      "explanation": "Aneto (3,404 m) is in Spain."
+    }
+  },
+  {
+    "category": "Острови",
+    "question": "Која држава има најмногу острови на светот?",
+    "answer": "Шведска",
+    "wrong": [
+      "Индонезија",
+      "Филипини",
+      "Канада"
+    ],
+    "explanation": "Според пресметките, Шведска има над 260.000 острови, најчесто мали и ненаселени.",
+    "en": {
+      "question": "Which country has the most islands in the world?",
+      "answer": "Sweden",
+      "wrong": [
+        "Indonesia",
+        "Philippines",
+        "Canada"
+      ],
+      "explanation": "According to estimates, Sweden has more than 260,000 islands, most of them small and uninhabited."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Која река тече низ Варшава и Краков?",
+    "answer": "Висла",
+    "wrong": [
+      "Одра",
+      "Буг",
+      "Елба"
+    ],
+    "explanation": "Висла е најдолгата полска река и се влева во Балтичкото Море.",
+    "en": {
+      "question": "Which river flows through Warsaw and Kraków?",
+      "answer": "The Vistula",
+      "wrong": [
+        "The Oder",
+        "The Bug",
+        "The Elbe"
+      ],
+      "explanation": "The Vistula is the longest Polish river and flows into the Baltic Sea."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Која е најдолгата река во Австралија?",
+    "answer": "Мареј",
+    "wrong": [
+      "Дарлинг",
+      "Мурамбиџи",
+      "Лаклан"
+    ],
+    "explanation": "Мареј е долга околу 2.500 km.",
+    "en": {
+      "question": "What is the longest river in Australia?",
+      "answer": "The Murray",
+      "wrong": [
+        "The Darling",
+        "The Murrumbidgee",
+        "The Lachlan"
+      ],
+      "explanation": "The Murray is about 2,500 km long."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Која е втората најдолга река во Африка?",
+    "answer": "Конго",
+    "wrong": [
+      "Нигер",
+      "Замбези",
+      "Оранжева"
+    ],
+    "explanation": "Конго е и најдлабоката река на светот, на места над 200 m.",
+    "en": {
+      "question": "What is the second-longest river in Africa?",
+      "answer": "The Congo",
+      "wrong": [
+        "The Niger",
+        "The Zambezi",
+        "The Orange River"
+      ],
+      "explanation": "The Congo is also the deepest river in the world, more than 200 m deep in places."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Кое е најголемото езеро на Балканскиот Полуостров?",
+    "answer": "Скадарско Езеро",
+    "wrong": [
+      "Охридско Езеро",
+      "Преспанско Езеро",
+      "Дојранско Езеро"
+    ],
+    "explanation": "Скадарското Езеро го делат Црна Гора и Албанија.",
+    "en": {
+      "question": "What is the largest lake on the Balkan Peninsula?",
+      "answer": "Lake Skadar",
+      "wrong": [
+        "Lake Ohrid",
+        "Lake Prespa",
+        "Lake Dojran"
+      ],
+      "explanation": "Lake Skadar is shared by Montenegro and Albania."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв на Антарктик?",
+    "answer": "Винсон",
+    "wrong": [
+      "Еребус",
+      "Кирпатрик",
+      "Џексон"
+    ],
+    "explanation": "Масивот Винсон е висок 4.892 m.",
+    "en": {
+      "question": "What is the highest peak in Antarctica?",
+      "answer": "Vinson",
+      "wrong": [
+        "Erebus",
+        "Kirkpatrick",
+        "Jackson"
+      ],
+      "explanation": "The Vinson Massif is 4,892 m high."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв во Океанија?",
+    "answer": "Пунчак Џаја",
+    "wrong": [
+      "Кошчушко",
+      "Аораки",
+      "Мауна Кеа"
+    ],
+    "explanation": "Пунчак Џаја (4.884 m) е на островот Нова Гвинеја, во Индонезија.",
+    "en": {
+      "question": "What is the highest peak in Oceania?",
+      "answer": "Puncak Jaya",
+      "wrong": [
+        "Kosciuszko",
+        "Aoraki",
+        "Mauna Kea"
+      ],
+      "explanation": "Puncak Jaya (4,884 m) is on the island of New Guinea, in Indonesia."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв во Австрија?",
+    "answer": "Гросглокнер",
+    "wrong": [
+      "Вилдшпице",
+      "Цугшпице",
+      "Дахштајн"
+    ],
+    "explanation": "Гросглокнер е висок 3.798 m.",
+    "en": {
+      "question": "What is the highest peak in Austria?",
+      "answer": "Grossglockner",
+      "wrong": [
+        "Wildspitze",
+        "Zugspitze",
+        "Dachstein"
+      ],
+      "explanation": "Grossglockner is 3,798 m high."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Колку врвови на Земјата се повисоки од 8.000 метри?",
+    "answer": "14",
+    "wrong": [
+      "10",
+      "8",
+      "20"
+    ],
+    "explanation": "Сите четиринаесет „осумилјадници“ се во Хималаите и Каракорум.",
+    "en": {
+      "question": "How many peaks on Earth are higher than 8,000 metres?",
+      "answer": "14",
+      "wrong": [
+        "10",
+        "8",
+        "20"
+      ],
+      "explanation": "All fourteen \"eight-thousanders\" are in the Himalayas and the Karakoram."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв на Карпатите?",
+    "answer": "Герлаховски штит",
+    "wrong": [
+      "Молдовеану",
+      "Ховерла",
+      "Крива"
+    ],
+    "explanation": "Герлаховски штит (2.655 m) се наоѓа во Високите Татри во Словачка.",
+    "en": {
+      "question": "What is the highest peak in the Carpathians?",
+      "answer": "Gerlachovský štít",
+      "wrong": [
+        "Moldoveanu",
+        "Hoverla",
+        "Kriváň"
+      ],
+      "explanation": "Gerlachovský štít (2,655 m) is in the High Tatras in Slovakia."
+    }
+  },
+  {
+    "category": "Вулкани",
+    "question": "Кој вулкан во Индонезија во 1883 година предизвика една од најсилните ерупции во историјата?",
+    "answer": "Кракатау",
+    "wrong": [
+      "Тамбора",
+      "Пинатубо",
+      "Мерапи"
+    ],
+    "explanation": "Експлозијата се слушнала на оддалеченост од илјадници километри.",
+    "en": {
+      "question": "Which volcano in Indonesia caused one of the most powerful eruptions in history in 1883?",
+      "answer": "Krakatoa",
+      "wrong": [
+        "Tambora",
+        "Pinatubo",
+        "Merapi"
+      ],
+      "explanation": "The explosion was heard thousands of kilometres away."
+    }
+  },
+  {
+    "category": "Вулкани",
+    "question": "Кој е највисокиот вулкан на Земјата?",
+    "answer": "Охос дел Саладо",
+    "wrong": [
+      "Килиманџаро",
+      "Котопахи",
+      "Етна"
+    ],
+    "explanation": "Охос дел Саладо (6.893 m) е на границата меѓу Чиле и Аргентина.",
+    "en": {
+      "question": "What is the highest volcano on Earth?",
+      "answer": "Ojos del Salado",
+      "wrong": [
+        "Kilimanjaro",
+        "Cotopaxi",
+        "Etna"
+      ],
+      "explanation": "Ojos del Salado (6,893 m) is on the border between Chile and Argentina."
+    }
+  },
+  {
+    "category": "Вулкани",
+    "question": "Во која држава е вулканот Попокатепетл?",
+    "answer": "Мексико",
+    "wrong": [
+      "Перу",
+      "Чиле",
+      "Гватемала"
+    ],
+    "explanation": "Попокатепетл е еден од најактивните вулкани во Мексико, блиску до главниот град.",
+    "en": {
+      "question": "In which country is the volcano Popocatépetl?",
+      "answer": "Mexico",
+      "wrong": [
+        "Peru",
+        "Chile",
+        "Guatemala"
+      ],
+      "explanation": "Popocatépetl is one of the most active volcanoes in Mexico, close to the capital."
+    }
+  },
+  {
+    "category": "Мориња",
+    "question": "Кое море нема ниту еден брег, а неговите граници ги одредуваат океанските струи?",
+    "answer": "Саргасовото Море",
+    "wrong": [
+      "Карипското Море",
+      "Арапското Море",
+      "Беринговото Море"
+    ],
+    "explanation": "Саргасовото Море е во Атлантикот и е познато по алгите саргасум.",
+    "en": {
+      "question": "Which sea has no coast at all, with its boundaries set by ocean currents?",
+      "answer": "The Sargasso Sea",
+      "wrong": [
+        "The Caribbean Sea",
+        "The Arabian Sea",
+        "The Bering Sea"
+      ],
+      "explanation": "The Sargasso Sea is in the Atlantic and is known for its sargassum seaweed."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Каде е измерена највисоката температура на воздухот на Земјата, 56,7 °C?",
+    "answer": "Долината на смртта во САД",
+    "wrong": [
+      "Пустината Лут во Иран",
+      "Ал Азизија во Либија",
+      "Сахара во Алжир"
+    ],
+    "explanation": "Рекордот е измерен во 1913 година и го признава Светската метеоролошка организација.",
+    "en": {
+      "question": "Where was the highest air temperature on Earth, 56.7 °C, measured?",
+      "answer": "Death Valley in the USA",
+      "wrong": [
+        "The Lut Desert in Iran",
+        "Al Aziziyah in Libya",
+        "The Sahara in Algeria"
+      ],
+      "explanation": "The record was measured in 1913 and is recognised by the World Meteorological Organization."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Каде е измерена најниската температура на Земјата, −89,2 °C?",
+    "answer": "Станицата Восток на Антарктик",
+    "wrong": [
+      "Ојмјакон во Сибир",
+      "Северниот Пол",
+      "Гренланд"
+    ],
+    "explanation": "Рекордот е измерен во 1983 година.",
+    "en": {
+      "question": "Where was the lowest temperature on Earth, −89.2 °C, measured?",
+      "answer": "Vostok Station in Antarctica",
+      "wrong": [
+        "Oymyakon in Siberia",
+        "The North Pole",
+        "Greenland"
+      ],
+      "explanation": "The record was measured in 1983."
+    }
+  },
+  {
+    "category": "Континенти и океани",
+    "question": "Кој континент има најголема просечна надморска височина?",
+    "answer": "Антарктик",
+    "wrong": [
+      "Азија",
+      "Јужна Америка",
+      "Африка"
+    ],
+    "explanation": "Ледената покривка на Антарктик е дебела во просек околу 2 km.",
+    "en": {
+      "question": "Which continent has the highest average elevation?",
+      "answer": "Antarctica",
+      "wrong": [
+        "Asia",
+        "South America",
+        "Africa"
+      ],
+      "explanation": "The ice sheet of Antarctica is on average about 2 km thick."
+    }
+  },
+  {
+    "category": "Мориња",
+    "question": "Кој мореуз ги дели Сицилија и јужна Италија?",
+    "answer": "Месински мореуз",
+    "wrong": [
+      "Отрантски мореуз",
+      "Бонифациски мореуз",
+      "Сицилијански канал"
+    ],
+    "explanation": "На најтесниот дел мореузот е широк само околу 3 km.",
+    "en": {
+      "question": "Which strait separates Sicily and southern Italy?",
+      "answer": "The Strait of Messina",
+      "wrong": [
+        "The Strait of Otranto",
+        "The Strait of Bonifacio",
+        "The Strait of Sicily"
+      ],
+      "explanation": "At its narrowest point the strait is only about 3 km wide."
+    }
+  },
+  {
+    "category": "Мориња",
+    "question": "Кое море е најплиткото море на светот?",
+    "answer": "Азовското Море",
+    "wrong": [
+      "Балтичкото Море",
+      "Северното Море",
+      "Јадранското Море"
+    ],
+    "explanation": "Азовското Море е длабоко најмногу околу 14 m.",
+    "en": {
+      "question": "What is the shallowest sea in the world?",
+      "answer": "The Sea of Azov",
+      "wrong": [
+        "The Baltic Sea",
+        "The North Sea",
+        "The Adriatic Sea"
+      ],
+      "explanation": "The Sea of Azov is at most about 14 m deep."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Која река го издлабила Големиот кањон во САД?",
+    "answer": "Колорадо",
+    "wrong": [
+      "Мисисипи",
+      "Рио Гранде",
+      "Колумбија"
+    ],
+    "explanation": "Колорадо го длаби кањонот милиони години; на места тој е длабок до 1.800 m.",
+    "en": {
+      "question": "Which river carved the Grand Canyon in the USA?",
+      "answer": "The Colorado",
+      "wrong": [
+        "The Mississippi",
+        "The Rio Grande",
+        "The Columbia"
+      ],
+      "explanation": "The Colorado has been cutting the canyon for millions of years; in places it is up to 1,800 m deep."
+    }
+  },
+  {
+    "category": "Реки и езера",
+    "question": "Кое е најдлабокото езеро во Европа?",
+    "answer": "Хорниндалсватнет",
+    "wrong": [
+      "Женевско Езеро",
+      "Охридско Езеро",
+      "Лох Нес"
+    ],
+    "explanation": "Норвешкото езеро е длабоко 514 m.",
+    "en": {
+      "question": "What is the deepest lake in Europe?",
+      "answer": "Hornindalsvatnet",
+      "wrong": [
+        "Lake Geneva",
+        "Lake Ohrid",
+        "Loch Ness"
+      ],
+      "explanation": "The Norwegian lake is 514 m deep."
+    }
+  },
+  {
+    "category": "Планини",
+    "question": "Кој е највисокиот врв на Апенините?",
+    "answer": "Корно Гранде",
+    "wrong": [
+      "Монте Чимоне",
+      "Етна",
+      "Монте Визо"
+    ],
+    "explanation": "Корно Гранде (2.912 m) е во масивот Гран Сасо.",
+    "en": {
+      "question": "What is the highest peak in the Apennines?",
+      "answer": "Corno Grande",
+      "wrong": [
+        "Monte Cimone",
+        "Etna",
+        "Monte Viso"
+      ],
+      "explanation": "Corno Grande (2,912 m) is in the Gran Sasso massif."
+    }
+  },
+  {
+    "category": "Природа",
+    "question": "Кој е најголемиот полуостров на светот?",
+    "answer": "Арапскиот Полуостров",
+    "wrong": [
+      "Индиски Потконтинент",
+      "Балкански Полуостров",
+      "Скандинавски Полуостров"
+    ],
+    "explanation": "Арапскиот Полуостров има површина од околу 3 милиони km².",
+    "en": {
+      "question": "What is the largest peninsula in the world?",
+      "answer": "The Arabian Peninsula",
+      "wrong": [
+        "The Indian subcontinent",
+        "The Balkan Peninsula",
+        "The Scandinavian Peninsula"
+      ],
+      "explanation": "The Arabian Peninsula has an area of about 3 million km²."
+    }
+  }
+]

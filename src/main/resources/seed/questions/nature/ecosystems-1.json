@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Шуми",
+    "question": "Што расте најмногу во шума?",
+    "answer": "Дрвја",
+    "wrong": [
+      "Корали",
+      "Кактуси",
+      "Алги"
+    ],
+    "explanation": "Под нив има грмушки, треви и мовови.",
+    "en": {
+      "question": "What grows most in a forest?",
+      "answer": "Trees",
+      "wrong": [
+        "Corals",
+        "Cacti",
+        "Algae"
+      ],
+      "explanation": "Below them are shrubs, grasses and mosses."
+    }
+  },
+  {
+    "category": "Шуми",
+    "question": "Кое животно живее во шумите на Македонија?",
+    "answer": "Срна",
+    "wrong": [
+      "Кенгур",
+      "Пингвин",
+      "Камила"
+    ],
+    "explanation": "Има и волци, лисици и мечки.",
+    "en": {
+      "question": "Which animal lives in Macedonian forests?",
+      "answer": "The roe deer",
+      "wrong": [
+        "The kangaroo",
+        "The penguin",
+        "The camel"
+      ],
+      "explanation": "There are also wolves, foxes and bears."
+    }
+  },
+  {
+    "category": "Шуми",
+    "question": "Како се вика шума со бор, ела и смрека?",
+    "answer": "Иглолисна",
+    "wrong": [
+      "Листопадна",
+      "Тропска",
+      "Мангрова"
+    ],
+    "explanation": "Листовите се иглички.",
+    "en": {
+      "question": "What is a forest of pine, fir and spruce called?",
+      "answer": "Coniferous",
+      "wrong": [
+        "Deciduous",
+        "Tropical",
+        "Mangrove"
+      ],
+      "explanation": "The leaves are needles."
+    }
+  },
+  {
+    "category": "Шуми",
+    "question": "Што има на тлото во шумата наесен?",
+    "answer": "Паднати листови",
+    "wrong": [
+      "Морска трева",
+      "Песок",
+      "Корали"
+    ],
+    "explanation": "Од нив настанува хранлива почва.",
+    "en": {
+      "question": "What covers a forest floor in autumn?",
+      "answer": "Fallen leaves",
+      "wrong": [
+        "Seaweed",
+        "Sand",
+        "Corals"
+      ],
+      "explanation": "They turn into rich soil."
+    }
+  },
+  {
+    "category": "Шуми",
+    "question": "Што го разложува паднатото дрво и го претвора во почва?",
+    "answer": "Габи и бактерии",
+    "wrong": [
+      "Орли",
+      "Елени",
+      "Пчели"
+    ],
+    "explanation": "Тие се разложувачи.",
+    "en": {
+      "question": "What turns fallen wood into soil?",
+      "answer": "Fungi and bacteria",
+      "wrong": [
+        "Eagles",
+        "Deer",
+        "Bees"
+      ],
+      "explanation": "They are decomposers."
+    }
+  },
+  {
+    "category": "Шуми",
+    "question": "Каде живеат верверицата и клукајдрвецот?",
+    "answer": "Во шума",
+    "wrong": [
+      "Во пустина",
+      "Во океан",
+      "На мраз"
+    ],
+    "explanation": "Дуплите во дрвјата им се дом.",
+    "en": {
+      "question": "Where do squirrels and woodpeckers live?",
+      "answer": "In a forest",
+      "wrong": [
+        "In a desert",
+        "In the ocean",
+        "On ice"
+      ],
+      "explanation": "Tree holes are their homes."
+    }
+  },
+  {
+    "category": "Шуми",
+    "question": "Кој дел од шумата е највисок?",
+    "answer": "Крошните на дрвјата",
+    "wrong": [
+      "Мововите",
+      "Корените",
+      "Печурките"
+    ],
+    "explanation": "Таму има најмногу светлина.",
+    "en": {
+      "question": "Which part of a forest is highest?",
+      "answer": "The tree crowns",
+      "wrong": [
+        "The mosses",
+        "The roots",
+        "The mushrooms"
+      ],
+      "explanation": "It gets the most light."
+    }
+  },
+  {
+    "category": "Мориња и океани",
+    "question": "Каде живеат китовите?",
+    "answer": "Во океаните",
+    "wrong": [
+      "Во реки со слатка вода",
+      "Во пустина",
+      "Во шума"
+    ],
+    "explanation": "Мора да излегуваат да дишат.",
+    "en": {
+      "question": "Where do whales live?",
+      "answer": "In the oceans",
+      "wrong": [
+        "In mountain streams",
+        "In deserts",
+        "In forests"
+      ],
+      "explanation": "They must surface to breathe."
+    }
+  },
+  {
+    "category": "Мориња и океани",
+    "question": "Што е корален гребен?",
+    "answer": "Подводен „град“ што го градат ситни животни",
+    "wrong": [
+      "Планина од песок",
+      "Потонат брод",
+      "Вид риба"
+    ],
+    "explanation": "Дом е за илјадници видови.",
+    "en": {
+      "question": "What is a coral reef?",
+      "answer": "An underwater \"city\" built by tiny animals",
+      "wrong": [
+        "A sand mountain",
+        "A sunken ship",
+        "A kind of fish"
+      ],
+      "explanation": "It is home to thousands of species."
+    }
+  },
+  {
+    "category": "Мориња и океани",
+    "question": "Зошто во длабокото море е темно?",
+    "answer": "Светлината не допира толку длабоко",
+    "wrong": [
+      "Рибите ја јадат светлината",
+      "Секогаш е ноќ на површината",
+      "Водата е црна"
+    ],
+    "explanation": "Под околу 1 000 m нема Сончева светлина.",
+    "en": {
+      "question": "Why is the deep sea dark?",
+      "answer": "Light does not reach that deep",
+      "wrong": [
+        "Fish eat the light",
+        "It is always night above",
+        "The water is black"
+      ],
+      "explanation": "Below about 1,000 m there is no sunlight."
+    }
+  },
+  {
+    "category": "Мориња и океани",
+    "question": "Со што се хранат многу ситни морски животни?",
+    "answer": "Со планктон",
+    "wrong": [
+      "Со трева",
+      "Со орев",
+      "Со снег"
+    ],
+    "explanation": "Планктонот лебди во водата.",
+    "en": {
+      "question": "What do many small sea animals eat?",
+      "answer": "Plankton",
+      "wrong": [
+        "Grass",
+        "Nuts",
+        "Snow"
+      ],
+      "explanation": "Plankton drifts in the water."
+    }
+  },
+  {
+    "category": "Мориња и океани",
+    "question": "Кое животно оставаме во море, а не го носиме дома од плажа?",
+    "answer": "Морската ѕвезда",
+    "wrong": [
+      "Песокот",
+      "Камчето",
+      "Школката без животно"
+    ],
+    "explanation": "Надвор од вода угинува.",
+    "en": {
+      "question": "Which living thing should we leave in the sea?",
+      "answer": "A starfish",
+      "wrong": [
+        "Beach sand",
+        "A pebble",
+        "An empty shell"
+      ],
+      "explanation": "It dies out of water."
+    }
+  },
+  {
+    "category": "Мориња и океани",
+    "question": "Што се плима и осека?",
+    "answer": "Кревање и спуштање на морето",
+    "wrong": [
+      "Два вида риби",
+      "Ветрови",
+      "Бродови"
+    ],
+    "explanation": "Ги предизвикува Месечината.",
+    "en": {
+      "question": "What are high and low tide?",
+      "answer": "The rising and falling of the sea",
+      "wrong": [
+        "Two kinds of fish",
+        "Winds",
+        "Ships"
+      ],
+      "explanation": "The Moon causes them."
+    }
+  },
+  {
+    "category": "Пустини",
+    "question": "Што има многу малку во пустина?",
+    "answer": "Вода",
+    "wrong": [
+      "Сонце",
+      "Песок",
+      "Камења"
+    ],
+    "explanation": "Врне многу ретко.",
+    "en": {
+      "question": "What is very scarce in a desert?",
+      "answer": "Water",
+      "wrong": [
+        "Sun",
+        "Sand",
+        "Stones"
+      ],
+      "explanation": "It rarely rains."
+    }
+  },
+  {
+    "category": "Пустини",
+    "question": "Кое растение складира вода во стеблото за да преживее суша?",
+    "answer": "Кактус",
+    "wrong": [
+      "Лале",
+      "Бреза",
+      "Мов"
+    ],
+    "explanation": "Боцките го бранат од животни.",
+    "en": {
+      "question": "Which plant stores water in its stem to survive drought?",
+      "answer": "The cactus",
+      "wrong": [
+        "The tulip",
+        "The birch",
+        "Moss"
+      ],
+      "explanation": "Its spines keep animals away."
+    }
+  },
+  {
+    "category": "Пустини",
+    "question": "Зошто многу пустински животни излегуваат ноќе?",
+    "answer": "Ноќе е поладно",
+    "wrong": [
+      "Дење спијат луѓето",
+      "Ноќе врне",
+      "Плашливи се од песок"
+    ],
+    "explanation": "Дење се кријат под земја.",
+    "en": {
+      "question": "Why do many desert animals come out at night?",
+      "answer": "It is cooler at night",
+      "wrong": [
+        "People sleep by day",
+        "It rains at night",
+        "They fear sand"
+      ],
+      "explanation": "By day they hide underground."
+    }
+  },
+  {
+    "category": "Пустини",
+    "question": "Место во пустина каде што има вода и растенија се вика:",
+    "answer": "оаза",
+    "wrong": [
+      "дина",
+      "кањон",
+      "делта"
+    ],
+    "explanation": "Таму застануваат патниците.",
+    "en": {
+      "question": "A place in a desert with water and plants is an:",
+      "answer": "oasis",
+      "wrong": [
+        "dune",
+        "canyon",
+        "delta"
+      ],
+      "explanation": "Travellers stop there."
+    }
+  },
+  {
+    "category": "Пустини",
+    "question": "Рид од песок направен од ветер се вика:",
+    "answer": "дина",
+    "wrong": [
+      "глечер",
+      "оаза",
+      "кратер"
+    ],
+    "explanation": "Полека се движи.",
+    "en": {
+      "question": "A hill of sand made by the wind is a:",
+      "answer": "dune",
+      "wrong": [
+        "glacier",
+        "oasis",
+        "crater"
+      ],
+      "explanation": "It moves slowly."
+    }
+  },
+  {
+    "category": "Реки, езера и мочуришта",
+    "question": "Каде живее крапот?",
+    "answer": "Во езера и реки",
+    "wrong": [
+      "Во море",
+      "На дрво",
+      "Во пустина"
+    ],
+    "explanation": "Слатководна риба.",
+    "en": {
+      "question": "Where does the carp live?",
+      "answer": "In lakes and rivers",
+      "wrong": [
+        "In the open sea",
+        "In trees",
+        "In deserts"
+      ],
+      "explanation": "It is a freshwater fish."
+    }
+  },
+  {
+    "category": "Реки, езера и мочуришта",
+    "question": "Која птица ја среќаваме на Преспанското Езеро?",
+    "answer": "Пеликан",
+    "wrong": [
+      "Пингвин",
+      "Ној",
+      "Папагал"
+    ],
+    "explanation": "Таму гнезди и кадроглавиот пеликан.",
+    "en": {
+      "question": "Which bird can we see at Lake Prespa?",
+      "answer": "The pelican",
+      "wrong": [
+        "The penguin",
+        "The ostrich",
+        "The parrot"
+      ],
+      "explanation": "The Dalmatian pelican nests there."
+    }
+  },
+  {
+    "category": "Реки, езера и мочуришта",
+    "question": "Што е мочуриште?",
+    "answer": "Место со плитка вода и многу растенија",
+    "wrong": [
+      "Суво поле",
+      "Врв на планина",
+      "Пештера"
+    ],
+    "explanation": "Дом е за жаби и чапји.",
+    "en": {
+      "question": "What is a wetland?",
+      "answer": "A place with shallow water and many plants",
+      "wrong": [
+        "A dry field",
+        "A mountain top",
+        "A cave"
+      ],
+      "explanation": "It is home to frogs and herons."
+    }
+  },
+  {
+    "category": "Реки, езера и мочуришта",
+    "question": "Каква е водата во повеќето езера?",
+    "answer": "Слатка",
+    "wrong": [
+      "Солена",
+      "Врела",
+      "Кисела"
+    ],
+    "explanation": "Дојранското, Преспанското и Охридското се слатководни.",
+    "en": {
+      "question": "What kind of water do most lakes have?",
+      "answer": "Fresh",
+      "wrong": [
+        "Salty",
+        "Boiling",
+        "Sour"
+      ],
+      "explanation": "Dojran, Prespa and Ohrid are freshwater lakes."
+    }
+  },
+  {
+    "category": "Реки, езера и мочуришта",
+    "question": "Кое растение плови на вода и на неговите листови седат жаби?",
+    "answer": "Локвањ (водна лилја)",
+    "wrong": [
+      "Сончоглед",
+      "Бор",
+      "Кактус"
+    ],
+    "explanation": "Корените му се на дното.",
+    "en": {
+      "question": "Which floating plant do frogs sit on?",
+      "answer": "The water lily",
+      "wrong": [
+        "The sunflower",
+        "The pine",
+        "The cactus"
+      ],
+      "explanation": "Its roots are on the bottom."
+    }
+  },
+  {
+    "category": "Реки, езера и мочуришта",
+    "question": "Што гради дабарот на река?",
+    "answer": "Брана",
+    "wrong": [
+      "Мост",
+      "Гнездо на дрво",
+      "Дупка во мраз"
+    ],
+    "explanation": "Така создава езерце.",
+    "en": {
+      "question": "What does a beaver build on a river?",
+      "answer": "A dam",
+      "wrong": [
+        "A bridge",
+        "A tree nest",
+        "A hole in the ice"
+      ],
+      "explanation": "This makes a pond."
+    }
+  },
+  {
+    "category": "Синџири на исхрана",
+    "question": "Кој редослед на исхрана е точен?",
+    "answer": "Трева → зајак → лисица",
+    "wrong": [
+      "Лисица → трева → зајак",
+      "Зајак → лисица → трева",
+      "Трева → лисица → зајак"
+    ],
+    "explanation": "Стрелката значи „го јаде“.",
+    "en": {
+      "question": "Which food chain is correct?",
+      "answer": "Grass → rabbit → fox",
+      "wrong": [
+        "Fox → grass → rabbit",
+        "Rabbit → fox → grass",
+        "Grass → fox → rabbit"
+      ],
+      "explanation": "The arrow means \"is eaten by\"."
+    }
+  },
+  {
+    "category": "Синџири на исхрана",
+    "question": "Што ќе се случи со лисиците ако исчезнат зајаците?",
+    "answer": "Ќе имаат помалку храна",
+    "wrong": [
+      "Ќе станат потешки",
+      "Ќе почнат да летаат",
+      "Ништо"
+    ],
+    "explanation": "Сите во природата се поврзани.",
+    "en": {
+      "question": "What happens to foxes if rabbits disappear?",
+      "answer": "They have less food",
+      "wrong": [
+        "They get heavier",
+        "They start to fly",
+        "Nothing"
+      ],
+      "explanation": "Everything in nature is linked."
+    }
+  },
+  {
+    "category": "Синџири на исхрана",
+    "question": "Од каде растенијата ја земаат енергијата?",
+    "answer": "Од Сонцето",
+    "wrong": [
+      "Од животните",
+      "Од Месечината",
+      "Од ветерот"
+    ],
+    "explanation": "Затоа се први во синџирот.",
+    "en": {
+      "question": "Where do plants get their energy?",
+      "answer": "From the Sun",
+      "wrong": [
+        "From animals",
+        "From the Moon",
+        "From the wind"
+      ],
+      "explanation": "So they start the chain."
+    }
+  },
+  {
+    "category": "Синџири на исхрана",
+    "question": "Животно што лови други животни е:",
+    "answer": "грабливец",
+    "wrong": [
+      "произведувач",
+      "разложувач",
+      "опрашувач"
+    ],
+    "explanation": "На пример, волк или сокол.",
+    "en": {
+      "question": "An animal that hunts others is a:",
+      "answer": "predator",
+      "wrong": [
+        "producer",
+        "decomposer",
+        "pollinator"
+      ],
+      "explanation": "For example a wolf or a falcon."
+    }
+  },
+  {
+    "category": "Синџири на исхрана",
+    "question": "Животно што го ловат се вика:",
+    "answer": "плен",
+    "wrong": [
+      "грабливец",
+      "домаќин",
+      "паразит"
+    ],
+    "explanation": "На пример, глувче за був.",
+    "en": {
+      "question": "An animal that is hunted is called:",
+      "answer": "prey",
+      "wrong": [
+        "a predator",
+        "a host",
+        "a parasite"
+      ],
+      "explanation": "For example a mouse for an owl."
+    }
+  },
+  {
+    "category": "Синџири на исхрана",
+    "question": "Кој го јаде полжавот?",
+    "answer": "Ежот",
+    "wrong": [
+      "Зајакот",
+      "Коњот",
+      "Овцата"
+    ],
+    "explanation": "Затоа ежот е корисен во градина.",
+    "en": {
+      "question": "Who eats snails?",
+      "answer": "The hedgehog",
+      "wrong": [
+        "The rabbit",
+        "The horse",
+        "The sheep"
+      ],
+      "explanation": "So hedgehogs help gardeners."
+    }
+  },
+  {
+    "category": "Поларни краишта и планини",
+    "question": "Каде живеат пингвините во дивина?",
+    "answer": "На јужната полутопка",
+    "wrong": [
+      "На Северниот Пол",
+      "Во Европа",
+      "Во Канада"
+    ],
+    "explanation": "Најмногу на Антарктикот и околу него.",
+    "en": {
+      "question": "Which half of the world is home to wild penguins?",
+      "answer": "The southern hemisphere",
+      "wrong": [
+        "The Arctic",
+        "Europe",
+        "North America"
+      ],
+      "explanation": "Mostly around Antarctica."
+    }
+  },
+  {
+    "category": "Поларни краишта и планини",
+    "question": "Зошто поларната мечка и пингвинот не се среќаваат?",
+    "answer": "Живеат на спротивни краеви на Земјата",
+    "wrong": [
+      "Се плашат",
+      "Спијат во различно време",
+      "Едната е риба"
+    ],
+    "explanation": "Мечката е на Арктикот.",
+    "en": {
+      "question": "Why do polar bears and penguins never meet?",
+      "answer": "They live at opposite ends of Earth",
+      "wrong": [
+        "They are afraid",
+        "They sleep at different times",
+        "One is a fish"
+      ],
+      "explanation": "Bears live in the Arctic."
+    }
+  },
+  {
+    "category": "Поларни краишта и планини",
+    "question": "Со што фоката се штити од студ?",
+    "answer": "Со дебел слој маснотија",
+    "wrong": [
+      "Со перја",
+      "Со оклоп",
+      "Со листови"
+    ],
+    "explanation": "Под кожата.",
+    "en": {
+      "question": "What protects a seal from the cold?",
+      "answer": "A thick layer of fat",
+      "wrong": [
+        "Feathers",
+        "A shell",
+        "Leaves"
+      ],
+      "explanation": "It lies under the skin."
+    }
+  },
+  {
+    "category": "Поларни краишта и планини",
+    "question": "Кое животно вешто се качува по високи карпи?",
+    "answer": "Дивокоза",
+    "wrong": [
+      "Крава",
+      "Желка",
+      "Патка"
+    ],
+    "explanation": "Ја има на Шар Планина и Јакупица.",
+    "en": {
+      "question": "Which animal climbs high rocks skilfully?",
+      "answer": "The chamois",
+      "wrong": [
+        "The cow",
+        "The tortoise",
+        "The duck"
+      ],
+      "explanation": "It lives on the Šar Mountains."
+    }
+  },
+  {
+    "category": "Поларни краишта и планини",
+    "question": "Што се случува со дрвјата кога се качуваме високо на планина?",
+    "answer": "Стануваат помали и исчезнуваат",
+    "wrong": [
+      "Растат повисоко",
+      "Стануваат сини",
+      "Почнуваат да цветаат"
+    ],
+    "explanation": "Горе е премногу студено и ветровито.",
+    "en": {
+      "question": "What happens to trees as we climb a high mountain?",
+      "answer": "They get smaller and disappear",
+      "wrong": [
+        "They grow taller",
+        "They turn blue",
+        "They begin to bloom"
+      ],
+      "explanation": "It is too cold and windy."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Што е екосистем?",
+    "answer": "Живи суштества и средината во која живеат",
+    "wrong": [
+      "Само животни",
+      "Само камења и вода",
+      "Компјутерска програма"
+    ],
+    "explanation": "На пример, езеро со риби, растенија и вода.",
+    "en": {
+      "question": "What is an ecosystem?",
+      "answer": "Living things and the place they live in",
+      "wrong": [
+        "Only animals",
+        "Only rocks and water",
+        "A computer game"
+      ],
+      "explanation": "For example a lake with its fish, plants and water."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Која од овие е нежива природа?",
+    "answer": "Вода",
+    "wrong": [
+      "Печурка",
+      "Мравка",
+      "Трева"
+    ],
+    "explanation": "Жива и нежива природа зависат една од друга.",
+    "en": {
+      "question": "Which of these is non-living?",
+      "answer": "Water",
+      "wrong": [
+        "A mushroom",
+        "An ant",
+        "Grass"
+      ],
+      "explanation": "Living and non-living nature depend on each other."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Што му треба на секое живо суштество?",
+    "answer": "Храна, вода и простор",
+    "wrong": [
+      "Само музика",
+      "Само снег",
+      "Куќа со кров"
+    ],
+    "explanation": "Без нив не може да опстане.",
+    "en": {
+      "question": "What does every living thing need?",
+      "answer": "Food, water and space",
+      "wrong": [
+        "Only music",
+        "Only snow",
+        "A house with a roof"
+      ],
+      "explanation": "It cannot survive without them."
+    }
+  },
+  {
+    "category": "Тревни предели",
+    "question": "Каде живеат лавови, зебри и жирафи заедно?",
+    "answer": "Во африканската савана",
+    "wrong": [
+      "Во Алпите",
+      "На Антарктикот",
+      "Во Амазонија"
+    ],
+    "explanation": "Топол тревен предел со ретки дрвја.",
+    "en": {
+      "question": "Where do lions, zebras and giraffes live together?",
+      "answer": "On the African savanna",
+      "wrong": [
+        "In the Alps",
+        "In Antarctica",
+        "In the Amazon"
+      ],
+      "explanation": "A warm grassland with few trees."
+    }
+  },
+  {
+    "category": "Тревни предели",
+    "question": "Што јадат зебрите и антилопите?",
+    "answer": "Трева",
+    "wrong": [
+      "Месо",
+      "Риби",
+      "Мравки"
+    ],
+    "explanation": "Затоа се движат по дождовите.",
+    "en": {
+      "question": "What do zebras and antelopes eat?",
+      "answer": "Grass",
+      "wrong": [
+        "Meat",
+        "Fish",
+        "Ants"
+      ],
+      "explanation": "So they follow the rains."
+    }
+  },
+  {
+    "category": "Тревни предели",
+    "question": "Кои птици лебдат над саваната и чекаат мрши?",
+    "answer": "Мршојадци",
+    "wrong": [
+      "Пингвини",
+      "Ластовици",
+      "Папагали"
+    ],
+    "explanation": "Тие се „чистачи“ на природата.",
+    "en": {
+      "question": "Which birds circle above the savanna looking for carcasses?",
+      "answer": "Vultures",
+      "wrong": [
+        "Penguins",
+        "Swallows",
+        "Parrots"
+      ],
+      "explanation": "They are nature's cleaners."
+    }
+  },
+  {
+    "category": "Тревни предели",
+    "question": "Како се вика исушената ливадска трева за добиток?",
+    "answer": "Сено",
+    "wrong": [
+      "Кора",
+      "Мов",
+      "Трска"
+    ],
+    "explanation": "Се чува за зима.",
+    "en": {
+      "question": "What is dried meadow grass for livestock called?",
+      "answer": "Hay",
+      "wrong": [
+        "Bark",
+        "Moss",
+        "Reed"
+      ],
+      "explanation": "It is stored for winter."
+    }
+  },
+  {
+    "category": "Град и природа",
+    "question": "Која птица често ја гледаме по градските плоштади?",
+    "answer": "Гулаб",
+    "wrong": [
+      "Орел",
+      "Штрк",
+      "Фламинго"
+    ],
+    "explanation": "Се навикнал на луѓе.",
+    "en": {
+      "question": "Which bird do we often see in city squares?",
+      "answer": "The pigeon",
+      "wrong": [
+        "The eagle",
+        "The stork",
+        "The flamingo"
+      ],
+      "explanation": "It is used to people."
+    }
+  },
+  {
+    "category": "Град и природа",
+    "question": "Зошто се важни парковите во градот?",
+    "answer": "Даваат ладовина и дом за птици",
+    "wrong": [
+      "Прават бучава",
+      "Го загадуваат воздухот",
+      "Служат само за паркирање"
+    ],
+    "explanation": "Мал екосистем среде град.",
+    "en": {
+      "question": "Why are city parks important?",
+      "answer": "They give shade and homes for birds",
+      "wrong": [
+        "They make noise",
+        "They pollute the air",
+        "They are only for parking"
+      ],
+      "explanation": "A small ecosystem inside a city."
+    }
+  },
+  {
+    "category": "Град и природа",
+    "question": "Како може да им помогнеме на птиците зиме?",
+    "answer": "Со семки во хранилка",
+    "wrong": [
+      "Со чоколадо",
+      "Со отворен прозорец",
+      "Со бојадисани јајца"
+    ],
+    "explanation": "Тогаш тешко наоѓаат храна.",
+    "en": {
+      "question": "How can we help birds in winter?",
+      "answer": "With seeds in a feeder",
+      "wrong": [
+        "With chocolate",
+        "With loud music",
+        "With painted eggs"
+      ],
+      "explanation": "Food is hard to find then."
+    }
+  },
+  {
+    "category": "Град и природа",
+    "question": "Кое ноќно животно јаде комарци во градот?",
+    "answer": "Лилјакот",
+    "wrong": [
+      "Гулабот",
+      "Врапчето",
+      "Полжавот"
+    ],
+    "explanation": "Лови илјадници инсекти за ноќ.",
+    "en": {
+      "question": "Which night animal eats mosquitoes in the city?",
+      "answer": "The bat",
+      "wrong": [
+        "The pigeon",
+        "The sparrow",
+        "The snail"
+      ],
+      "explanation": "It catches thousands of insects a night."
+    }
+  },
+  {
+    "category": "Град и природа",
+    "question": "Каде најлесно ќе забележиш многу видови пеперутки?",
+    "answer": "На ливада со цвеќиња",
+    "wrong": [
+      "На паркинг",
+      "Во подрум",
+      "На бетонски плоштад"
+    ],
+    "explanation": "Цветовите имаат нектар.",
+    "en": {
+      "question": "Where will you most easily see many butterflies?",
+      "answer": "In a flowery meadow",
+      "wrong": [
+        "In a car park",
+        "In a cellar",
+        "On a concrete square"
+      ],
+      "explanation": "Flowers have nectar."
+    }
+  },
+  {
+    "category": "Помагачи и соработка",
+    "question": "Како пчелата и цветот си помагаат?",
+    "answer": "Пчелата добива нектар, а цветот се опрашува",
+    "wrong": [
+      "Цветот ја јаде пчелата",
+      "Пчелата ги бои листовите",
+      "Воопшто не си помагаат"
+    ],
+    "explanation": "И двајцата имаат корист.",
+    "en": {
+      "question": "How do a bee and a flower help each other?",
+      "answer": "The bee gets nectar and the flower is pollinated",
+      "wrong": [
+        "The flower eats the bee",
+        "The bee paints the leaves",
+        "They do not help each other"
+      ],
+      "explanation": "Both benefit."
+    }
+  },
+  {
+    "category": "Помагачи и соработка",
+    "question": "Зошто некои птици седат на грбот на бивол?",
+    "answer": "Јадат паразити од кожата",
+    "wrong": [
+      "Спијат таму цел живот",
+      "Го возат",
+      "Кријат јајца"
+    ],
+    "explanation": "И биволот има корист.",
+    "en": {
+      "question": "Why do some birds sit on a buffalo's back?",
+      "answer": "They eat parasites from its skin",
+      "wrong": [
+        "They sleep there all their life",
+        "They drive it",
+        "They hide eggs"
+      ],
+      "explanation": "The buffalo benefits too."
+    }
+  },
+  {
+    "category": "Помагачи и соработка",
+    "question": "Што прават малите рипки-чистачи?",
+    "answer": "Јадат паразити од поголеми риби",
+    "wrong": [
+      "Чистат стакло",
+      "Перат песок",
+      "Ловат ајкули"
+    ],
+    "explanation": "Поголемите риби мирно чекаат ред.",
+    "en": {
+      "question": "What do small cleaner fish do?",
+      "answer": "Eat parasites off bigger fish",
+      "wrong": [
+        "Clean glass",
+        "Wash sand",
+        "Hunt sharks"
+      ],
+      "explanation": "The bigger fish wait their turn."
+    }
+  }
+]

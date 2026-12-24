@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Фудбал",
+    "question": "Која држава беше домаќин и првиот светски првак во фудбал во 1930 година?",
+    "answer": "Уругвај",
+    "wrong": [
+      "Бразил",
+      "Италија",
+      "Аргентина"
+    ],
+    "explanation": "Првото светско првенство се одржа во Уругвај, а домаќинот во финалето ја победи Аргентина со 4:2.",
+    "en": {
+      "question": "Which country was the host and the first world champion in football in 1930?",
+      "answer": "Uruguay",
+      "wrong": [
+        "Brazil",
+        "Italy",
+        "Argentina"
+      ],
+      "explanation": "The first World Cup was held in Uruguay, and the hosts beat Argentina 4:2 in the final."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер е единствениот што освоил три светски првенства како играч?",
+    "answer": "Пеле",
+    "wrong": [
+      "Диего Марадона",
+      "Зинедин Зидан",
+      "Франц Бекенбауер"
+    ],
+    "explanation": "Пеле беше светски првак со Бразил во 1958, 1962 и 1970 година.",
+    "en": {
+      "question": "Which footballer is the only one to have won three World Cups as a player?",
+      "answer": "Pelé",
+      "wrong": [
+        "Diego Maradona",
+        "Zinedine Zidane",
+        "Franz Beckenbauer"
+      ],
+      "explanation": "Pelé was a world champion with Brazil in 1958, 1962 and 1970."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација е единствената што настапила на сите светски првенства?",
+    "answer": "Бразил",
+    "wrong": [
+      "Германија",
+      "Италија",
+      "Аргентина"
+    ],
+    "explanation": "Бразил учествувал на секое светско првенство од 1930 година; Италија и Германија пропуштиле некои.",
+    "en": {
+      "question": "Which national team is the only one to have played at every World Cup?",
+      "answer": "Brazil",
+      "wrong": [
+        "Germany",
+        "Italy",
+        "Argentina"
+      ],
+      "explanation": "Brazil has taken part in every World Cup since 1930; Italy and Germany have missed some."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој клуб има освоено најмногу титули во Лигата на шампиони (Куп на шампионите)?",
+    "answer": "Реал Мадрид",
+    "wrong": [
+      "Милан",
+      "Баерн Минхен",
+      "Ливерпул"
+    ],
+    "explanation": "Реал Мадрид е убедливо најуспешен клуб во ова натпреварување, со повеќе од двојно титули од вториот, Милан.",
+    "en": {
+      "question": "Which club has won the most Champions League (European Cup) titles?",
+      "answer": "Real Madrid",
+      "wrong": [
+        "Milan",
+        "Bayern Munich",
+        "Liverpool"
+      ],
+      "explanation": "Real Madrid is by far the most successful club in this competition, with more than twice as many titles as Milan in second place."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација го освои Европското првенство 2016 во Франција?",
+    "answer": "Португалија",
+    "wrong": [
+      "Франција",
+      "Германија",
+      "Шпанија"
+    ],
+    "explanation": "Португалија го победи домаќинот Франција со 1:0 по продолженија, со гол на Едер.",
+    "en": {
+      "question": "Which national team won Euro 2016 in France?",
+      "answer": "Portugal",
+      "wrong": [
+        "France",
+        "Germany",
+        "Spain"
+      ],
+      "explanation": "Portugal beat the hosts France 1:0 after extra time, with a goal by Eder."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација го освои Европското првенство 2024 во Германија?",
+    "answer": "Шпанија",
+    "wrong": [
+      "Англија",
+      "Франција",
+      "Италија"
+    ],
+    "explanation": "Шпанија ја победи Англија со 2:1 во финалето во Берлин и стана рекордер со четири европски титули.",
+    "en": {
+      "question": "Which national team won Euro 2024 in Germany?",
+      "answer": "Spain",
+      "wrong": [
+        "England",
+        "France",
+        "Italy"
+      ],
+      "explanation": "Spain beat England 2:1 in the final in Berlin and set a record with four European titles."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во кој град се наоѓа стадионот „Сан Сиро“?",
+    "answer": "Милано",
+    "wrong": [
+      "Рим",
+      "Торино",
+      "Неапол"
+    ],
+    "explanation": "„Сан Сиро“ (Ѓузепе Меаца) е домашен стадион и на Милан и на Интер.",
+    "en": {
+      "question": "In which city is the San Siro stadium?",
+      "answer": "Milan",
+      "wrong": [
+        "Rome",
+        "Turin",
+        "Naples"
+      ],
+      "explanation": "The San Siro (Giuseppe Meazza) is the home stadium of both AC Milan and Inter."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика домашниот стадион на ФК Барселона?",
+    "answer": "Камп Ноу",
+    "wrong": [
+      "Сантијаго Бернабеу",
+      "Метрополитано",
+      "Месталја"
+    ],
+    "explanation": "Камп Ноу е најголемиот стадион во Европа. Бернабеу е на Реал Мадрид, Метрополитано на Атлетико, а Месталја на Валенсија.",
+    "en": {
+      "question": "What is FC Barcelona's home stadium called?",
+      "answer": "Camp Nou",
+      "wrong": [
+        "Santiago Bernabéu",
+        "Metropolitano",
+        "Mestalla"
+      ],
+      "explanation": "Camp Nou is the largest stadium in Europe. The Bernabéu belongs to Real Madrid, the Metropolitano to Atlético and Mestalla to Valencia."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика наградата што списанието France Football ја доделува на најдобриот фудбалер во годината?",
+    "answer": "Златна топка",
+    "wrong": [
+      "Златна копачка",
+      "Златна ракавица",
+      "Златно момче"
+    ],
+    "explanation": "Златната топка (Ballon d'Or) се доделува од 1956 година. Златната копачка е за најдобар стрелец.",
+    "en": {
+      "question": "What is the award that the magazine France Football gives to the best footballer of the year?",
+      "answer": "Ballon d'Or",
+      "wrong": [
+        "Golden Boot",
+        "Golden Glove",
+        "Golden Boy"
+      ],
+      "explanation": "The Ballon d'Or (Golden Ball) has been awarded since 1956. The Golden Boot is for the top scorer."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Што значи кратенката VAR во фудбалот?",
+    "answer": "Видео-асистент на судијата",
+    "wrong": [
+      "Автоматски систем за офсајд",
+      "Помошник-судија на гол-линијата",
+      "Видео-анализа за тренерите"
+    ],
+    "explanation": "VAR (Video Assistant Referee) му помага на главниот судија да провери голови, пенали, црвени картони и замена на идентитет.",
+    "en": {
+      "question": "What does the abbreviation VAR mean in football?",
+      "answer": "Video assistant referee",
+      "wrong": [
+        "Automatic offside system",
+        "Goal-line assistant referee",
+        "Video analysis for coaches"
+      ],
+      "explanation": "The VAR (Video Assistant Referee) helps the referee check goals, penalties, red cards and mistaken identity."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој тренер го водеше Манчестер Јунајтед 26 години, од 1986 до 2013?",
+    "answer": "Сер Алекс Фергусон",
+    "wrong": [
+      "Арсен Венгер",
+      "Жозе Мурињо",
+      "Пеп Гвардиола"
+    ],
+    "explanation": "Фергусон со Манчестер Јунајтед освои 13 титули во Премиер лигата и две Лиги на шампиони.",
+    "en": {
+      "question": "Which manager was in charge of Manchester United for 26 years, from 1986 to 2013?",
+      "answer": "Sir Alex Ferguson",
+      "wrong": [
+        "Arsène Wenger",
+        "José Mourinho",
+        "Pep Guardiola"
+      ],
+      "explanation": "With Manchester United, Ferguson won 13 Premier League titles and two Champions Leagues."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер постигна гол со „Божјата рака“ на Светското првенство 1986?",
+    "answer": "Диего Марадона",
+    "wrong": [
+      "Пеле",
+      "Мишел Платини",
+      "Гари Линекер"
+    ],
+    "explanation": "Марадона постигна гол со рака против Англија во четвртфиналето, а неколку минути подоцна го даде и „голот на векот“.",
+    "en": {
+      "question": "Which footballer scored with the \"Hand of God\" at the 1986 World Cup?",
+      "answer": "Diego Maradona",
+      "wrong": [
+        "Pelé",
+        "Michel Platini",
+        "Gary Lineker"
+      ],
+      "explanation": "Maradona scored with his hand against England in the quarter-final, and a few minutes later he added the \"Goal of the Century\"."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во која лига се натпреварува ФК Ливерпул?",
+    "answer": "Премиер лига",
+    "wrong": [
+      "Ла Лига",
+      "Серија А",
+      "Бундеслига"
+    ],
+    "explanation": "Ливерпул е англиски клуб; Премиер лигата е највисокиот ранг во Англија.",
+    "en": {
+      "question": "In which league does Liverpool FC compete?",
+      "answer": "Premier League",
+      "wrong": [
+        "La Liga",
+        "Serie A",
+        "Bundesliga"
+      ],
+      "explanation": "Liverpool is an English club; the Premier League is the top division in England."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Од која држава е фудбалскиот клуб Ајакс?",
+    "answer": "Холандија",
+    "wrong": [
+      "Белгија",
+      "Данска",
+      "Германија"
+    ],
+    "explanation": "Ајакс е од Амстердам и е познат по својата школа за млади играчи и „тоталниот фудбал“.",
+    "en": {
+      "question": "Which country is the football club Ajax from?",
+      "answer": "Netherlands",
+      "wrong": [
+        "Belgium",
+        "Denmark",
+        "Germany"
+      ],
+      "explanation": "Ajax is from Amsterdam and is known for its youth academy and \"total football\"."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој голман е рекордер по настапи за Италија и светски првак во 2006 година?",
+    "answer": "Џанлуиџи Буфон",
+    "wrong": [
+      "Дино Зоф",
+      "Џанлуиџи Донарума",
+      "Валтер Зенга"
+    ],
+    "explanation": "Буфон одигра 176 натпревари за Италија и беше клучен за титулата во Германија 2006.",
+    "en": {
+      "question": "Which goalkeeper holds the record for appearances for Italy and was a world champion in 2006?",
+      "answer": "Gianluigi Buffon",
+      "wrong": [
+        "Dino Zoff",
+        "Gianluigi Donnarumma",
+        "Walter Zenga"
+      ],
+      "explanation": "Buffon played 176 matches for Italy and was key to the title in Germany in 2006."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој италијански клуб е познат по прекарот „Старата дама“?",
+    "answer": "Јувентус",
+    "wrong": [
+      "Интер",
+      "Милан",
+      "Рома"
+    ],
+    "explanation": "„La Vecchia Signora“ е прекарот на Јувентус, најтрофејниот италијански клуб.",
+    "en": {
+      "question": "Which Italian club is known by the nickname \"the Old Lady\"?",
+      "answer": "Juventus",
+      "wrong": [
+        "Inter",
+        "Milan",
+        "Roma"
+      ],
+      "explanation": "\"La Vecchia Signora\" is the nickname of Juventus, Italy's most decorated club."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација е позната како „Ла Албиселесте“?",
+    "answer": "Аргентина",
+    "wrong": [
+      "Уругвај",
+      "Бразил",
+      "Чиле"
+    ],
+    "explanation": "Прекарот доаѓа од бело-небесносините (albiceleste) пруги на дресот.",
+    "en": {
+      "question": "Which national team is known as \"La Albiceleste\"?",
+      "answer": "Argentina",
+      "wrong": [
+        "Uruguay",
+        "Brazil",
+        "Chile"
+      ],
+      "explanation": "The nickname comes from the white and sky-blue (albiceleste) stripes on the shirt."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика наградата за најдобриот стрелец на Светското првенство?",
+    "answer": "Златна копачка",
+    "wrong": [
+      "Златна топка",
+      "Златна ракавица",
+      "Трофеј „Јашин“"
+    ],
+    "explanation": "Златната копачка ја добива најдобриот стрелец, а Златната ракавица најдобриот голман на првенството.",
+    "en": {
+      "question": "What is the award for the top scorer at the World Cup called?",
+      "answer": "Golden Boot",
+      "wrong": [
+        "Golden Ball",
+        "Golden Glove",
+        "Yashin Trophy"
+      ],
+      "explanation": "The Golden Boot goes to the top scorer, and the Golden Glove to the best goalkeeper of the tournament."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација стана светски првак во 2014 година во Бразил?",
+    "answer": "Германија",
+    "wrong": [
+      "Аргентина",
+      "Холандија",
+      "Бразил"
+    ],
+    "explanation": "Германија ја победи Аргентина со 1:0 по продолженија во финалето на Маракана.",
+    "en": {
+      "question": "Which national team became world champion in Brazil in 2014?",
+      "answer": "Germany",
+      "wrong": [
+        "Argentina",
+        "Netherlands",
+        "Brazil"
+      ],
+      "explanation": "Germany beat Argentina 1:0 after extra time in the final at the Maracanã."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер го постигна победничкиот гол во финалето на Светското првенство 2010?",
+    "answer": "Андрес Иниеста",
+    "wrong": [
+      "Чави Ернандес",
+      "Давид Виља",
+      "Фернандо Торес"
+    ],
+    "explanation": "Иниеста постигна гол во 116. минута против Холандија.",
+    "en": {
+      "question": "Which footballer scored the winning goal in the 2010 World Cup final?",
+      "answer": "Andrés Iniesta",
+      "wrong": [
+        "Xavi Hernández",
+        "David Villa",
+        "Fernando Torres"
+      ],
+      "explanation": "Iniesta scored in the 116th minute against the Netherlands."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој тренер ја освои тројната круна со Барселона во својата прва сезона, 2008/09?",
+    "answer": "Пеп Гвардиола",
+    "wrong": [
+      "Луис Енрике",
+      "Франк Рајкард",
+      "Јохан Кројф"
+    ],
+    "explanation": "Гвардиола ги освои првенството, купот и Лигата на шампиони уште во првата сезона како тренер.",
+    "en": {
+      "question": "Which coach won the treble with Barcelona in his first season, 2008/09?",
+      "answer": "Pep Guardiola",
+      "wrong": [
+        "Luis Enrique",
+        "Frank Rijkaard",
+        "Johan Cruyff"
+      ],
+      "explanation": "Guardiola won the league, the cup and the Champions League in his very first season as coach."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој португалски тренер се нарече себеси „Посебниот“ (The Special One)?",
+    "answer": "Жозе Мурињо",
+    "wrong": [
+      "Фернандо Сантос",
+      "Андре Виљаш-Боаш",
+      "Карлос Кеирош"
+    ],
+    "explanation": "Мурињо го кажа тоа при доаѓањето во Челзи во 2004 година, по титулата во Лигата на шампиони со Порто.",
+    "en": {
+      "question": "Which Portuguese manager called himself \"the Special One\"?",
+      "answer": "José Mourinho",
+      "wrong": [
+        "Fernando Santos",
+        "André Villas-Boas",
+        "Carlos Queiroz"
+      ],
+      "explanation": "Mourinho said it when he arrived at Chelsea in 2004, after winning the Champions League with Porto."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "На кој стадион игра Бајерн Минхен?",
+    "answer": "Алијанц Арена",
+    "wrong": [
+      "Вестфаленштадион",
+      "Олимписки стадион во Берлин",
+      "Фолксваген Арена"
+    ],
+    "explanation": "Алијанц Арена е отворена во 2005 година и светнува во различни бои.",
+    "en": {
+      "question": "At which stadium does Bayern Munich play?",
+      "answer": "Allianz Arena",
+      "wrong": [
+        "Westfalenstadion",
+        "Olympiastadion in Berlin",
+        "Volkswagen Arena"
+      ],
+      "explanation": "The Allianz Arena opened in 2005 and lights up in different colours."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кои два клуба го играат дербито „Ел Класико“?",
+    "answer": "Реал Мадрид и Барселона",
+    "wrong": [
+      "Атлетико и Реал Мадрид",
+      "Барселона и Еспањол",
+      "Севиља и Бетис"
+    ],
+    "explanation": "Ел Класико е најгледаното клупско дерби во светот.",
+    "en": {
+      "question": "Which two clubs play the derby known as \"El Clásico\"?",
+      "answer": "Real Madrid and Barcelona",
+      "wrong": [
+        "Atlético and Real Madrid",
+        "Barcelona and Espanyol",
+        "Sevilla and Betis"
+      ],
+      "explanation": "El Clásico is the most watched club derby in the world."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во кој клуб премина Ерлинг Халанд од Борусија Дортмунд во 2022 година?",
+    "answer": "Манчестер Сити",
+    "wrong": [
+      "Реал Мадрид",
+      "Бајерн Минхен",
+      "Ливерпул"
+    ],
+    "explanation": "Халанд уште во првата сезона постави рекорд од 36 гола во Премиер лигата.",
+    "en": {
+      "question": "Which club did Erling Haaland join from Borussia Dortmund in 2022?",
+      "answer": "Manchester City",
+      "wrong": [
+        "Real Madrid",
+        "Bayern Munich",
+        "Liverpool"
+      ],
+      "explanation": "In his very first season Haaland set a record of 36 goals in the Premier League."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кои три држави беа домаќини на Светското првенство 2026?",
+    "answer": "САД, Канада и Мексико",
+    "wrong": [
+      "САД, Мексико и Бразил",
+      "Канада, САД и Куба",
+      "Мексико, Колумбија и САД"
+    ],
+    "explanation": "Тоа е првото светско првенство со тројца домаќини.",
+    "en": {
+      "question": "Which three countries hosted the 2026 World Cup?",
+      "answer": "USA, Canada and Mexico",
+      "wrong": [
+        "USA, Mexico and Brazil",
+        "Canada, USA and Cuba",
+        "Mexico, Colombia and USA"
+      ],
+      "explanation": "It is the first World Cup with three hosts."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку репрезентации учествуваат на Светското првенство од 2026 година?",
+    "answer": "48",
+    "wrong": [
+      "32",
+      "40",
+      "64"
+    ],
+    "explanation": "Од 1998 до 2022 играа 32 репрезентации, а од 2026 бројот е зголемен на 48.",
+    "en": {
+      "question": "How many national teams take part in the World Cup from 2026 onwards?",
+      "answer": "48",
+      "wrong": [
+        "32",
+        "40",
+        "64"
+      ],
+      "explanation": "From 1998 to 2022 there were 32 teams, and from 2026 the number was increased to 48."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој хрватски фудбалер ја освои Златната топка во 2018 година?",
+    "answer": "Лука Модриќ",
+    "wrong": [
+      "Иван Ракитиќ",
+      "Марио Манџукиќ",
+      "Иван Перишиќ"
+    ],
+    "explanation": "Модриќ го прекина низот на Меси и Роналдо, по финалето на СП со Хрватска.",
+    "en": {
+      "question": "Which Croatian footballer won the Ballon d'Or in 2018?",
+      "answer": "Luka Modrić",
+      "wrong": [
+        "Ivan Rakitić",
+        "Mario Mandžukić",
+        "Ivan Perišić"
+      ],
+      "explanation": "Modrić ended the run of Messi and Ronaldo after reaching the World Cup final with Croatia."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер ја освои Златната топка во 2024 година?",
+    "answer": "Родри",
+    "wrong": [
+      "Винисиус Жуниор",
+      "Џуд Белингам",
+      "Ерлинг Халанд"
+    ],
+    "explanation": "Шпанскиот среден играч на Манчестер Сити ја освои наградата по титулата на Европското првенство.",
+    "en": {
+      "question": "Which footballer won the Ballon d'Or in 2024?",
+      "answer": "Rodri",
+      "wrong": [
+        "Vinícius Júnior",
+        "Jude Bellingham",
+        "Erling Haaland"
+      ],
+      "explanation": "The Spanish midfielder of Manchester City won the award after the European Championship title."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој клуб е познат по „жолтиот ѕид“ на трибините на стадионот Сигнал Идуна Парк?",
+    "answer": "Борусија Дортмунд",
+    "wrong": [
+      "Бајерн Минхен",
+      "Шалке 04",
+      "Бајер Леверкузен"
+    ],
+    "explanation": "Јужната трибина на Дортмунд, „Die Gelbe Wand“, прима околу 25.000 навивачи.",
+    "en": {
+      "question": "Which club is known for the \"Yellow Wall\" in the stands of Signal Iduna Park?",
+      "answer": "Borussia Dortmund",
+      "wrong": [
+        "Bayern Munich",
+        "Schalke 04",
+        "Bayer Leverkusen"
+      ],
+      "explanation": "Dortmund's south stand, \"Die Gelbe Wand\", holds around 25,000 fans."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација е позната по портокаловите дресови?",
+    "answer": "Холандија",
+    "wrong": [
+      "Белгија",
+      "Данска",
+      "Ирска"
+    ],
+    "explanation": "Портокаловата боја доаѓа од холандската кралска куќа Орање-Насау.",
+    "en": {
+      "question": "Which national team is known for its orange shirts?",
+      "answer": "Netherlands",
+      "wrong": [
+        "Belgium",
+        "Denmark",
+        "Ireland"
+      ],
+      "explanation": "The orange colour comes from the Dutch royal House of Orange-Nassau."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој лондонски клуб е познат како „Сините“ и игра на Стемфорд Бриџ?",
+    "answer": "Челзи",
+    "wrong": [
+      "Тотенхем",
+      "Вест Хем",
+      "Кристал Палас"
+    ],
+    "explanation": "Челзи игра на Стемфорд Бриџ од основањето во 1905 година.",
+    "en": {
+      "question": "Which London club is known as \"the Blues\" and plays at Stamford Bridge?",
+      "answer": "Chelsea",
+      "wrong": [
+        "Tottenham",
+        "West Ham",
+        "Crystal Palace"
+      ],
+      "explanation": "Chelsea has played at Stamford Bridge since the club was founded in 1905."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во кој град е холандскиот клуб Фејенорд?",
+    "answer": "Ротердам",
+    "wrong": [
+      "Амстердам",
+      "Ајндховен",
+      "Утрехт"
+    ],
+    "explanation": "Фејенорд е од Ротердам, Ајакс од Амстердам, а ПСВ од Ајндховен.",
+    "en": {
+      "question": "In which city is the Dutch club Feyenoord based?",
+      "answer": "Rotterdam",
+      "wrong": [
+        "Amsterdam",
+        "Eindhoven",
+        "Utrecht"
+      ],
+      "explanation": "Feyenoord is from Rotterdam, Ajax from Amsterdam and PSV from Eindhoven."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација го освои Европското првенство 2020 (одиграно во 2021)?",
+    "answer": "Италија",
+    "wrong": [
+      "Англија",
+      "Шпанија",
+      "Данска"
+    ],
+    "explanation": "Италија ја победи Англија на пенали во финалето на Вембли.",
+    "en": {
+      "question": "Which national team won Euro 2020 (played in 2021)?",
+      "answer": "Italy",
+      "wrong": [
+        "England",
+        "Spain",
+        "Denmark"
+      ],
+      "explanation": "Italy beat England on penalties in the final at Wembley."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој бразилски напаѓач е познат по прекарот „Феноменот“?",
+    "answer": "Роналдо Назарио",
+    "wrong": [
+      "Роналдињо",
+      "Ривалдо",
+      "Ромарио"
+    ],
+    "explanation": "Роналдо е двоен светски првак и двапати ја освои Златната топка.",
+    "en": {
+      "question": "Which Brazilian striker is known by the nickname \"the Phenomenon\"?",
+      "answer": "Ronaldo Nazário",
+      "wrong": [
+        "Ronaldinho",
+        "Rivaldo",
+        "Romário"
+      ],
+      "explanation": "Ronaldo is a two-time world champion and won the Ballon d'Or twice."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој бразилски фудбалер ја освои Златната топка во 2007 година, како играч на Милан?",
+    "answer": "Кака",
+    "wrong": [
+      "Роналдињо",
+      "Роналдо Назарио",
+      "Ривалдо"
+    ],
+    "explanation": "Кака беше последниот добитник пред ерата на Меси и Роналдо.",
+    "en": {
+      "question": "Which Brazilian footballer won the Ballon d'Or in 2007 as a Milan player?",
+      "answer": "Kaká",
+      "wrong": [
+        "Ronaldinho",
+        "Ronaldo Nazário",
+        "Rivaldo"
+      ],
+      "explanation": "Kaká was the last winner before the era of Messi and Ronaldo."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Што е посебно кај индиректниот слободен удар?",
+    "answer": "Гол важи само ако топката пред влегување допре друг играч",
+    "wrong": [
+      "Се изведува само од казнениот простор",
+      "Го изведува само голманот",
+      "Противниците не смеат да прават ѕид"
+    ],
+    "explanation": "Од индиректен слободен удар не може директно да се постигне гол; судијата тоа го покажува со подигната рака.",
+    "en": {
+      "question": "What is special about an indirect free kick?",
+      "answer": "A goal counts only if another player touches the ball before it goes in",
+      "wrong": [
+        "It is taken only from the penalty area",
+        "Only the goalkeeper takes it",
+        "Opponents may not form a wall"
+      ],
+      "explanation": "A goal cannot be scored directly from an indirect free kick; the referee signals this with a raised arm."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој клуб ја освои Лигата на шампиони 2005 во Истанбул, иако губеше 0:3 на полувремето?",
+    "answer": "Ливерпул",
+    "wrong": [
+      "Милан",
+      "Јувентус",
+      "Челзи"
+    ],
+    "explanation": "Ливерпул израмни на 3:3 за шест минути и победи на пенали против Милан.",
+    "en": {
+      "question": "Which club won the 2005 Champions League in Istanbul despite trailing 0:3 at half-time?",
+      "answer": "Liverpool",
+      "wrong": [
+        "Milan",
+        "Juventus",
+        "Chelsea"
+      ],
+      "explanation": "Liverpool levelled at 3:3 in six minutes and beat Milan on penalties."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација стана светски првак како домаќин во 1966 година?",
+    "answer": "Англија",
+    "wrong": [
+      "Западна Германија",
+      "Бразил",
+      "Италија"
+    ],
+    "explanation": "Англија ја победи Западна Германија со 4:2 по продолженија на Вембли.",
+    "en": {
+      "question": "Which national team became world champion as the host in 1966?",
+      "answer": "England",
+      "wrong": [
+        "West Germany",
+        "Brazil",
+        "Italy"
+      ],
+      "explanation": "England beat West Germany 4:2 after extra time at Wembley."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој аргентински голман беше херој на финалето на Светското првенство 2022 со одбранети пенали?",
+    "answer": "Емилијано Мартинез",
+    "wrong": [
+      "Франко Армани",
+      "Серхио Ромеро",
+      "Херонимо Рули"
+    ],
+    "explanation": "„Дибу“ Мартинез ја доби и Златната ракавица за најдобар голман на првенството.",
+    "en": {
+      "question": "Which Argentine goalkeeper was a hero of the 2022 World Cup final with his penalty saves?",
+      "answer": "Emiliano Martínez",
+      "wrong": [
+        "Franco Armani",
+        "Sergio Romero",
+        "Gerónimo Rulli"
+      ],
+      "explanation": "\"Dibu\" Martínez also won the Golden Glove for the best goalkeeper of the tournament."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер постигна хет-трик во финалето на Светското првенство 2022?",
+    "answer": "Килијан Мбапе",
+    "wrong": [
+      "Лионел Меси",
+      "Анхел Ди Марија",
+      "Оливие Жиру"
+    ],
+    "explanation": "Мбапе постигна три гола, но Франција загуби од Аргентина на пенали.",
+    "en": {
+      "question": "Which footballer scored a hat-trick in the 2022 World Cup final?",
+      "answer": "Kylian Mbappé",
+      "wrong": [
+        "Lionel Messi",
+        "Ángel Di María",
+        "Olivier Giroud"
+      ],
+      "explanation": "Mbappé scored three goals, but France lost to Argentina on penalties."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој клуб ја освои Лигата на шампиони во 2023 година и така ја комплетираше тројната круна?",
+    "answer": "Манчестер Сити",
+    "wrong": [
+      "Интер",
+      "Реал Мадрид",
+      "Бајерн Минхен"
+    ],
+    "explanation": "Сити го победи Интер со 1:0 во финалето во Истанбул.",
+    "en": {
+      "question": "Which club won the Champions League in 2023 and so completed the treble?",
+      "answer": "Manchester City",
+      "wrong": [
+        "Inter",
+        "Real Madrid",
+        "Bayern Munich"
+      ],
+      "explanation": "City beat Inter 1:0 in the final in Istanbul."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој англиски клуб е познат по прекарот „Сврачките“?",
+    "answer": "Њукасл Јунајтед",
+    "wrong": [
+      "Евертон",
+      "Астон Вила",
+      "Сандерленд"
+    ],
+    "explanation": "Њукасл го доби прекарот поради црно-белите дресови.",
+    "en": {
+      "question": "Which English club is known by the nickname \"the Magpies\"?",
+      "answer": "Newcastle United",
+      "wrong": [
+        "Everton",
+        "Aston Villa",
+        "Sunderland"
+      ],
+      "explanation": "Newcastle got the nickname from their black and white shirts."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер ја освои Златната топка во 2022 година?",
+    "answer": "Карим Бензема",
+    "wrong": [
+      "Лука Модриќ",
+      "Роберт Левандовски",
+      "Садио Мане"
+    ],
+    "explanation": "Бензема ја освои по сезоната во која Реал Мадрид ја освои Лигата на шампиони.",
+    "en": {
+      "question": "Which footballer won the Ballon d'Or in 2022?",
+      "answer": "Karim Benzema",
+      "wrong": [
+        "Luka Modrić",
+        "Robert Lewandowski",
+        "Sadio Mané"
+      ],
+      "explanation": "Benzema won it after the season in which Real Madrid won the Champions League."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку пати Италија е светски првак во фудбал?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "2"
+    ],
+    "explanation": "Италија е првак во 1934, 1938, 1982 и 2006 година.",
+    "en": {
+      "question": "How many times has Italy been football world champion?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "2"
+      ],
+      "explanation": "Italy were champions in 1934, 1938, 1982 and 2006."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација стана првата африканска полуфиналистка на светско првенство, во 2022 година?",
+    "answer": "Мароко",
+    "wrong": [
+      "Камерун",
+      "Сенегал",
+      "Гана"
+    ],
+    "explanation": "Мароко ги елиминираше Шпанија и Португалија и заврши на четвртото место.",
+    "en": {
+      "question": "Which national team became the first African World Cup semi-finalist, in 2022?",
+      "answer": "Morocco",
+      "wrong": [
+        "Cameroon",
+        "Senegal",
+        "Ghana"
+      ],
+      "explanation": "Morocco knocked out Spain and Portugal and finished in fourth place."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој холандски фудбалер е познат по финтата „пресврт“ што го носи неговото име?",
+    "answer": "Јохан Кројф",
+    "wrong": [
+      "Марко ван Бастен",
+      "Рууд Гулит",
+      "Денис Бергкамп"
+    ],
+    "explanation": "„Кројфовиот пресврт“ светот го виде на Светското првенство 1974.",
+    "en": {
+      "question": "Which Dutch footballer is known for the \"turn\" that bears his name?",
+      "answer": "Johan Cruyff",
+      "wrong": [
+        "Marco van Basten",
+        "Ruud Gullit",
+        "Dennis Bergkamp"
+      ],
+      "explanation": "The world saw the \"Cruyff turn\" at the 1974 World Cup."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој клуб ја освои Премиер лигата без ниту еден пораз во сезоната 2003/04?",
+    "answer": "Арсенал",
+    "wrong": [
+      "Челзи",
+      "Манчестер Јунајтед",
+      "Ливерпул"
+    ],
+    "explanation": "Тимот на Арсен Венгер стана познат како „Непобедливите“ (The Invincibles).",
+    "en": {
+      "question": "Which club won the Premier League without a single defeat in the 2003/04 season?",
+      "answer": "Arsenal",
+      "wrong": [
+        "Chelsea",
+        "Manchester United",
+        "Liverpool"
+      ],
+      "explanation": "Arsène Wenger's team became known as \"the Invincibles\"."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер е познат по прекарот „Зизу“?",
+    "answer": "Зинедин Зидан",
+    "wrong": [
+      "Тијери Анри",
+      "Мишел Платини",
+      "Дидие Дешан"
+    ],
+    "explanation": "Зидан со Франција стана светски првак во 1998, а подоцна како тренер освои три Лиги на шампиони.",
+    "en": {
+      "question": "Which footballer is known by the nickname \"Zizou\"?",
+      "answer": "Zinedine Zidane",
+      "wrong": [
+        "Thierry Henry",
+        "Michel Platini",
+        "Didier Deschamps"
+      ],
+      "explanation": "Zidane became a world champion with France in 1998 and later won three Champions Leagues as a coach."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој одлучува колку минути надоместок ќе се додадат на крајот од полувремето?",
+    "answer": "Главниот судија",
+    "wrong": [
+      "Четвртиот судија",
+      "Делегатот",
+      "VAR-судијата"
+    ],
+    "explanation": "Одлуката ја носи главниот судија, а четвртиот судија само го покажува бројот на таблата.",
+    "en": {
+      "question": "Who decides how many minutes of stoppage time are added at the end of a half?",
+      "answer": "The referee",
+      "wrong": [
+        "The fourth official",
+        "The match delegate",
+        "The VAR"
+      ],
+      "explanation": "The referee makes the decision, and the fourth official only shows the number on the board."
+    }
+  }
+]

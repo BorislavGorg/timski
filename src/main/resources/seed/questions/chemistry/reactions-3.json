@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Мол и пресметки",
+    "question": "Fe₂O₃ + 3CO → 2Fe + 3CO₂. Колку железо (M = 56) дава 160 g Fe₂O₃ (M = 160)?",
+    "answer": "112 g",
+    "wrong": [
+      "56 g",
+      "160 g",
+      "80 g"
+    ],
+    "explanation": "1 mol дава 2 mol Fe.",
+    "en": {
+      "question": "Fe₂O₃ + 3CO → 2Fe + 3CO₂. How much iron (M = 56) comes from 160 g of Fe₂O₃ (M = 160)?",
+      "answer": "112 g",
+      "wrong": [
+        "56 g",
+        "160 g",
+        "80 g"
+      ],
+      "explanation": "1 mol gives 2 mol Fe."
+    }
+  },
+  {
+    "category": "Мол и пресметки",
+    "question": "Колку литри CO₂ (0 °C, 101 kPa) се добиваат од 100 g CaCO₃ (M = 100)?",
+    "answer": "22,4 L",
+    "wrong": [
+      "44,8 L",
+      "11,2 L",
+      "100 L"
+    ],
+    "explanation": "1 mol гас.",
+    "en": {
+      "question": "How many litres of CO₂ (0 °C, 101 kPa) come from 100 g of CaCO₃ (M = 100)?",
+      "answer": "22.4 L",
+      "wrong": [
+        "44.8 L",
+        "11.2 L",
+        "100 L"
+      ],
+      "explanation": "1 mol of gas."
+    }
+  },
+  {
+    "category": "Мол и пресметки",
+    "question": "Реагираат 28 g N₂ (1 mol) и 9 g H₂ (4,5 mol) до NH₃. Што останува?",
+    "answer": "1,5 mol H₂",
+    "wrong": [
+      "0,5 mol N₂",
+      "Ништо",
+      "3 mol H₂"
+    ],
+    "explanation": "За 1 N₂ се трошат 3 H₂.",
+    "en": {
+      "question": "28 g N₂ (1 mol) and 9 g H₂ (4.5 mol) react to NH₃. What is left over?",
+      "answer": "1.5 mol H₂",
+      "wrong": [
+        "0.5 mol N₂",
+        "Nothing",
+        "3 mol H₂"
+      ],
+      "explanation": "1 N₂ uses 3 H₂."
+    }
+  },
+  {
+    "category": "Мол и пресметки",
+    "question": "Хидрат CuSO₄·xH₂O: 25 g при загревање губи 9 g вода (M: CuSO₄ = 160, H₂O = 18). Колку е x?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "7",
+      "2"
+    ],
+    "explanation": "0,1 mol и 0,5 mol.",
+    "en": {
+      "question": "The hydrate CuSO₄·xH₂O: 25 g loses 9 g of water (M: CuSO₄ = 160, H₂O = 18). What is x?",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "7",
+        "2"
+      ],
+      "explanation": "0.1 mol and 0.5 mol."
+    }
+  },
+  {
+    "category": "Мол и пресметки",
+    "question": "Колкава е молалноста на раствор со 1 mol NaCl во 500 g вода?",
+    "answer": "2 mol/kg",
+    "wrong": [
+      "0,5 mol/kg",
+      "1 mol/kg",
+      "500 mol/kg"
+    ],
+    "explanation": "По килограм растворувач.",
+    "en": {
+      "question": "What is the molality of 1 mol NaCl in 500 g of water?",
+      "answer": "2 mol/kg",
+      "wrong": [
+        "0.5 mol/kg",
+        "1 mol/kg",
+        "500 mol/kg"
+      ],
+      "explanation": "Per kilogram of solvent."
+    }
+  },
+  {
+    "category": "Мол и пресметки",
+    "question": "За колку степени се намалува точката на мрзнење на 0,5 mol/kg NaCl (Kf = 1,86, i = 2)?",
+    "answer": "1,86 °C",
+    "wrong": [
+      "0,93 °C",
+      "3,72 °C",
+      "0,5 °C"
+    ],
+    "explanation": "i · Kf · m.",
+    "en": {
+      "question": "By how much is the freezing point lowered for 0.5 mol/kg NaCl (Kf = 1.86, i = 2)?",
+      "answer": "1.86 °C",
+      "wrong": [
+        "0.93 °C",
+        "3.72 °C",
+        "0.5 °C"
+      ],
+      "explanation": "i · Kf · m."
+    }
+  },
+  {
+    "category": "Термохемија",
+    "question": "ΔH = −890 kJ/mol за метан. Колку топлина дава 0,1 mol?",
+    "answer": "89 kJ",
+    "wrong": [
+      "890 kJ",
+      "8,9 kJ",
+      "8 900 kJ"
+    ],
+    "explanation": "Знакот минус значи ослободена топлина.",
+    "en": {
+      "question": "ΔH = −890 kJ/mol for methane. How much heat does 0.1 mol give?",
+      "answer": "89 kJ",
+      "wrong": [
+        "890 kJ",
+        "8.9 kJ",
+        "8,900 kJ"
+      ],
+      "explanation": "The minus sign means heat released."
+    }
+  },
+  {
+    "category": "Термохемија",
+    "question": "C + O₂ → CO₂, −394 kJ; CO + ½O₂ → CO₂, −283 kJ. Колку е ΔH за C + ½O₂ → CO?",
+    "answer": "−111 kJ",
+    "wrong": [
+      "−677 kJ",
+      "+111 kJ",
+      "−283 kJ"
+    ],
+    "explanation": "−394 − (−283).",
+    "en": {
+      "question": "C + O₂ → CO₂, −394 kJ; CO + ½O₂ → CO₂, −283 kJ. What is ΔH for C + ½O₂ → CO?",
+      "answer": "−111 kJ",
+      "wrong": [
+        "−677 kJ",
+        "+111 kJ",
+        "−283 kJ"
+      ],
+      "explanation": "−394 − (−283)."
+    }
+  },
+  {
+    "category": "Термохемија",
+    "question": "Раскинати врски 1 500 kJ, создадени 1 800 kJ. Колку е ΔH?",
+    "answer": "−300 kJ",
+    "wrong": [
+      "+300 kJ",
+      "−3 300 kJ",
+      "+3 300 kJ"
+    ],
+    "explanation": "Раскинато минус создадено.",
+    "en": {
+      "question": "Bonds broken 1,500 kJ, formed 1,800 kJ. What is ΔH?",
+      "answer": "−300 kJ",
+      "wrong": [
+        "+300 kJ",
+        "−3,300 kJ",
+        "+3,300 kJ"
+      ],
+      "explanation": "Broken minus formed."
+    }
+  },
+  {
+    "category": "Термохемија",
+    "question": "Реакција има ΔH > 0 и ΔS > 0. Кога е спонтана?",
+    "answer": "На висока температура",
+    "wrong": [
+      "На ниска температура",
+      "Секогаш",
+      "Никогаш"
+    ],
+    "explanation": "ΔG = ΔH − TΔS.",
+    "en": {
+      "question": "A reaction has ΔH > 0 and ΔS > 0. When is it spontaneous?",
+      "answer": "At high temperature",
+      "wrong": [
+        "At low temperature",
+        "Always",
+        "Never"
+      ],
+      "explanation": "ΔG = ΔH − TΔS."
+    }
+  },
+  {
+    "category": "Термохемија",
+    "question": "Реакција има ΔH < 0 и ΔS > 0. Таа е:",
+    "answer": "спонтана на сите температури",
+    "wrong": [
+      "никогаш спонтана",
+      "спонтана само на ладно",
+      "спонтана само на топло"
+    ],
+    "explanation": "ΔG е секогаш негативно.",
+    "en": {
+      "question": "A reaction has ΔH < 0 and ΔS > 0. It is:",
+      "answer": "spontaneous at all temperatures",
+      "wrong": [
+        "never spontaneous",
+        "spontaneous only when cold",
+        "spontaneous only when hot"
+      ],
+      "explanation": "ΔG is always negative."
+    }
+  },
+  {
+    "category": "Термохемија",
+    "question": "ΔH = 60 kJ/mol, ΔS = 200 J/(mol·K). Над која температура реакцијата е спонтана?",
+    "answer": "300 K",
+    "wrong": [
+      "3,3 K",
+      "120 K",
+      "600 K"
+    ],
+    "explanation": "60 000 : 200.",
+    "en": {
+      "question": "ΔH = 60 kJ/mol, ΔS = 200 J/(mol·K). Above which temperature is it spontaneous?",
+      "answer": "300 K",
+      "wrong": [
+        "3.3 K",
+        "120 K",
+        "600 K"
+      ],
+      "explanation": "60,000 ÷ 200."
+    }
+  },
+  {
+    "category": "Термохемија",
+    "question": "Колку е стандардната енталпија на создавање на O₂?",
+    "answer": "0",
+    "wrong": [
+      "−286 kJ/mol",
+      "+498 kJ/mol",
+      "−394 kJ/mol"
+    ],
+    "explanation": "За елемент во стандардна состојба.",
+    "en": {
+      "question": "What is the standard enthalpy of formation of O₂?",
+      "answer": "0",
+      "wrong": [
+        "−286 kJ/mol",
+        "+498 kJ/mol",
+        "−394 kJ/mol"
+      ],
+      "explanation": "For an element in its standard state."
+    }
+  },
+  {
+    "category": "Хемиска кинетика",
+    "question": "v = k[A]²[B]. Концентрацијата на A се удвојува. Брзината:",
+    "answer": "расте 4 пати",
+    "wrong": [
+      "расте 2 пати",
+      "расте 8 пати",
+      "не се менува"
+    ],
+    "explanation": "2².",
+    "en": {
+      "question": "v = k[A]²[B]. The concentration of A doubles. The rate:",
+      "answer": "grows 4 times",
+      "wrong": [
+        "doubles",
+        "grows 8 times",
+        "stays the same"
+      ],
+      "explanation": "2²."
+    }
+  },
+  {
+    "category": "Хемиска кинетика",
+    "question": "Колкав е вкупниот ред на v = k[A]²[B]?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "6"
+    ],
+    "explanation": "2 + 1.",
+    "en": {
+      "question": "What is the overall order of v = k[A]²[B]?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "6"
+      ],
+      "explanation": "2 + 1."
+    }
+  },
+  {
+    "category": "Хемиска кинетика",
+    "question": "При удвојување на [A] брзината не се менува. Редот според A е:",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "−1"
+    ],
+    "explanation": "A не влегува во брзинската равенка.",
+    "en": {
+      "question": "Doubling [A] leaves the rate unchanged. The order in A is:",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "2",
+        "−1"
+      ],
+      "explanation": "A does not appear in the rate law."
+    }
+  },
+  {
+    "category": "Хемиска кинетика",
+    "question": "За реакција од прв ред полупериодот:",
+    "answer": "не зависи од почетната концентрација",
+    "wrong": [
+      "расте со концентрацијата",
+      "опаѓа со концентрацијата",
+      "е секогаш 1 s"
+    ],
+    "explanation": "t½ = ln 2 / k.",
+    "en": {
+      "question": "For a first-order reaction the half-life:",
+      "answer": "does not depend on initial concentration",
+      "wrong": [
+        "grows with concentration",
+        "falls with concentration",
+        "is always 1 s"
+      ],
+      "explanation": "t½ = ln 2 / k."
+    }
+  },
+  {
+    "category": "Хемиска кинетика",
+    "question": "Која равенка ја поврзува константата на брзина со температурата?",
+    "answer": "Аренијусовата",
+    "wrong": [
+      "Нернстовата",
+      "Хендерсон–Хаселбаховата",
+      "Бернулиевата"
+    ],
+    "explanation": "k = A · e^(−Ea/RT).",
+    "en": {
+      "question": "Which equation links the rate constant with temperature?",
+      "answer": "Arrhenius",
+      "wrong": [
+        "Nernst",
+        "Henderson–Hasselbalch",
+        "Bernoulli"
+      ],
+      "explanation": "k = A · e^(−Ea/RT)."
+    }
+  },
+  {
+    "category": "Хемиска кинетика",
+    "question": "Во механизам од повеќе чекори брзината ја одредува:",
+    "answer": "најбавниот чекор",
+    "wrong": [
+      "најбрзиот чекор",
+      "последниот чекор секогаш",
+      "првиот чекор секогаш"
+    ],
+    "explanation": "Како тесно грло.",
+    "en": {
+      "question": "In a multi-step mechanism the rate is set by:",
+      "answer": "the slowest step",
+      "wrong": [
+        "the fastest step",
+        "always the last step",
+        "always the first step"
+      ],
+      "explanation": "Like a bottleneck."
+    }
+  },
+  {
+    "category": "Хемиска кинетика",
+    "question": "График на ln[A] по време е права линија. Реакцијата е од:",
+    "answer": "прв ред",
+    "wrong": [
+      "нулти ред",
+      "втор ред",
+      "трет ред"
+    ],
+    "explanation": "За втор ред права е 1/[A].",
+    "en": {
+      "question": "A plot of ln[A] against time is a straight line. The reaction is:",
+      "answer": "first order",
+      "wrong": [
+        "zero order",
+        "second order",
+        "third order"
+      ],
+      "explanation": "For second order 1/[A] is linear."
+    }
+  },
+  {
+    "category": "Хемиска кинетика",
+    "question": "Супстанца што се создава во еден чекор и се троши во следниот е:",
+    "answer": "меѓупроизвод (интермедиер)",
+    "wrong": [
+      "катализатор",
+      "инхибитор",
+      "растворувач"
+    ],
+    "explanation": "Не е во вкупната равенка.",
+    "en": {
+      "question": "A species made in one step and used in the next is:",
+      "answer": "an intermediate",
+      "wrong": [
+        "a catalyst",
+        "an inhibitor",
+        "a solvent"
+      ],
+      "explanation": "It is not in the overall equation."
+    }
+  },
+  {
+    "category": "Рамнотежа",
+    "question": "Изразот за Kc на N₂ + 3H₂ ⇌ 2NH₃ е:",
+    "answer": "`[NH₃]² / ([N₂][H₂]³)`",
+    "wrong": [
+      "`[N₂][H₂]³ / [NH₃]²`",
+      "`[NH₃] / ([N₂][H₂])`",
+      "`2[NH₃] / (3[H₂])`"
+    ],
+    "explanation": "Производи во броител, со степени.",
+    "en": {
+      "question": "The expression for Kc of N₂ + 3H₂ ⇌ 2NH₃ is:",
+      "answer": "`[NH₃]² / ([N₂][H₂]³)`",
+      "wrong": [
+        "`[N₂][H₂]³ / [NH₃]²`",
+        "`[NH₃] / ([N₂][H₂])`",
+        "`2[NH₃] / (3[H₂])`"
+      ],
+      "explanation": "Products on top, raised to powers."
+    }
+  },
+  {
+    "category": "Рамнотежа",
+    "question": "A ⇌ B, K = 4. Почнуваме со 1 mol/L A. Колку B има во рамнотежа?",
+    "answer": "0,8 mol/L",
+    "wrong": [
+      "0,25 mol/L",
+      "0,5 mol/L",
+      "4 mol/L"
+    ],
+    "explanation": "x / (1 − x) = 4.",
+    "en": {
+      "question": "A ⇌ B, K = 4. Starting with 1 mol/L of A, how much B is there at equilibrium?",
+      "answer": "0.8 mol/L",
+      "wrong": [
+        "0.25 mol/L",
+        "0.5 mol/L",
+        "4 mol/L"
+      ],
+      "explanation": "x / (1 − x) = 4."
+    }
+  },
+  {
+    "category": "Рамнотежа",
+    "question": "Q > K значи дека реакцијата оди:",
+    "answer": "кон реактантите",
+    "wrong": [
+      "кон производите",
+      "никаде",
+      "побрзо напред"
+    ],
+    "explanation": "Има премногу производи.",
+    "en": {
+      "question": "Q > K means the reaction proceeds:",
+      "answer": "towards the reactants",
+      "wrong": [
+        "towards the products",
+        "nowhere",
+        "faster forwards"
+      ],
+      "explanation": "There are too many products."
+    }
+  },
+  {
+    "category": "Рамнотежа",
+    "question": "K за обратната реакција на реакција со K = 50 е:",
+    "answer": "0,02",
+    "wrong": [
+      "−50",
+      "50",
+      "2 500"
+    ],
+    "explanation": "1/K.",
+    "en": {
+      "question": "K for the reverse of a reaction with K = 50 is:",
+      "answer": "0.02",
+      "wrong": [
+        "−50",
+        "50",
+        "2,500"
+      ],
+      "explanation": "1/K."
+    }
+  },
+  {
+    "category": "Рамнотежа",
+    "question": "Што ја менува вредноста на K?",
+    "answer": "Само температурата",
+    "wrong": [
+      "Катализатор",
+      "Концентрацијата",
+      "Притисокот"
+    ],
+    "explanation": "Останатите само ја поместуваат положбата.",
+    "en": {
+      "question": "What changes the value of K?",
+      "answer": "Only temperature",
+      "wrong": [
+        "A catalyst",
+        "Concentration",
+        "Pressure"
+      ],
+      "explanation": "The others only shift the position."
+    }
+  },
+  {
+    "category": "Рамнотежа",
+    "question": "Ksp на AgCl е 1,8 · 10⁻¹⁰. Колкава приближно е растворливоста во вода?",
+    "answer": "1,3 · 10⁻⁵ mol/L",
+    "wrong": [
+      "1,8 · 10⁻¹⁰ mol/L",
+      "9 · 10⁻¹¹ mol/L",
+      "1,3 · 10⁻³ mol/L"
+    ],
+    "explanation": "√Ksp.",
+    "en": {
+      "question": "Ksp of AgCl is 1.8 · 10⁻¹⁰. What is its approximate solubility in water?",
+      "answer": "1.3 · 10⁻⁵ mol/L",
+      "wrong": [
+        "1.8 · 10⁻¹⁰ mol/L",
+        "9 · 10⁻¹¹ mol/L",
+        "1.3 · 10⁻³ mol/L"
+      ],
+      "explanation": "√Ksp."
+    }
+  },
+  {
+    "category": "Рамнотежа",
+    "question": "Растворливоста на AgCl во раствор на NaCl е:",
+    "answer": "помала (заеднички јон)",
+    "wrong": [
+      "поголема",
+      "иста",
+      "бесконечна"
+    ],
+    "explanation": "Cl⁻ ја поместува рамнотежата кон талогот.",
+    "en": {
+      "question": "The solubility of AgCl in NaCl solution is:",
+      "answer": "lower (common ion)",
+      "wrong": [
+        "higher",
+        "the same",
+        "infinite"
+      ],
+      "explanation": "Cl⁻ shifts equilibrium to the solid."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Колкав е pH на 0,01 mol/L NaOH на 25 °C?",
+    "answer": "12",
+    "wrong": [
+      "2",
+      "10",
+      "14"
+    ],
+    "explanation": "pOH = 2.",
+    "en": {
+      "question": "What is the pH of 0.01 mol/L NaOH at 25 °C?",
+      "answer": "12",
+      "wrong": [
+        "2",
+        "10",
+        "14"
+      ],
+      "explanation": "pOH = 2."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Слаба киселина 0,1 mol/L има Ka = 10⁻⁵. Колкав приближно е pH?",
+    "answer": "3",
+    "wrong": [
+      "5",
+      "1",
+      "6"
+    ],
+    "explanation": "`[H⁺] ≈ √(Ka·c) = 10⁻³`.",
+    "en": {
+      "question": "A 0.1 mol/L weak acid has Ka = 10⁻⁵. What is the approximate pH?",
+      "answer": "3",
+      "wrong": [
+        "5",
+        "1",
+        "6"
+      ],
+      "explanation": "`[H⁺] ≈ √(Ka·c) = 10⁻³`."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Пуфер има еднакви концентрации на киселина (pKa = 4,8) и нејзина сол. Колкав е pH?",
+    "answer": "4,8",
+    "wrong": [
+      "7",
+      "2,4",
+      "9,6"
+    ],
+    "explanation": "Хендерсон–Хаселбах: log 1 = 0.",
+    "en": {
+      "question": "A buffer has equal acid (pKa = 4.8) and salt concentrations. What is the pH?",
+      "answer": "4.8",
+      "wrong": [
+        "7",
+        "2.4",
+        "9.6"
+      ],
+      "explanation": "Henderson–Hasselbalch: log 1 = 0."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Каков е растворот на NH₄Cl во вода?",
+    "answer": "Кисел",
+    "wrong": [
+      "Базен",
+      "Неутрален",
+      "Силно базен"
+    ],
+    "explanation": "NH₄⁺ отпушта протон.",
+    "en": {
+      "question": "What is a solution of NH₄Cl in water?",
+      "answer": "Acidic",
+      "wrong": [
+        "Basic",
+        "Neutral",
+        "Strongly basic"
+      ],
+      "explanation": "NH₄⁺ releases a proton."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Конјугирана база на HCO₃⁻ е:",
+    "answer": "CO₃²⁻",
+    "wrong": [
+      "H₂CO₃",
+      "OH⁻",
+      "CO₂"
+    ],
+    "explanation": "Отпушта еден протон.",
+    "en": {
+      "question": "The conjugate base of HCO₃⁻ is:",
+      "answer": "CO₃²⁻",
+      "wrong": [
+        "H₂CO₃",
+        "OH⁻",
+        "CO₂"
+      ],
+      "explanation": "It loses one proton."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Според Луис, киселина е супстанца што:",
+    "answer": "прима електронски пар",
+    "wrong": [
+      "дава електронски пар",
+      "дава неутрон",
+      "секогаш содржи водород"
+    ],
+    "explanation": "На пример, BF₃.",
+    "en": {
+      "question": "By Lewis, an acid is a species that:",
+      "answer": "accepts an electron pair",
+      "wrong": [
+        "donates an electron pair",
+        "gives a neutron",
+        "always contains hydrogen"
+      ],
+      "explanation": "For example BF₃."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Кој пуферски систем е најважен во крвта?",
+    "answer": "H₂CO₃ / HCO₃⁻",
+    "wrong": [
+      "HCl / Cl⁻",
+      "NaOH / Na⁺",
+      "CH₄ / CO₂"
+    ],
+    "explanation": "pH на крвта е 7,35–7,45.",
+    "en": {
+      "question": "Which buffer is most important in blood?",
+      "answer": "H₂CO₃ / HCO₃⁻",
+      "wrong": [
+        "HCl / Cl⁻",
+        "NaOH / Na⁺",
+        "CH₄ / CO₂"
+      ],
+      "explanation": "Blood pH is 7.35–7.45."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Точката на еквиваленција при титрација на слаба киселина со силна база е на:",
+    "answer": "pH > 7",
+    "wrong": [
+      "pH = 7",
+      "pH < 7",
+      "pH = 0"
+    ],
+    "explanation": "Анјонот на слабата киселина е база.",
+    "en": {
+      "question": "The equivalence point of a weak acid titrated with a strong base is at:",
+      "answer": "pH > 7",
+      "wrong": [
+        "pH = 7",
+        "pH < 7",
+        "pH = 0"
+      ],
+      "explanation": "The weak acid's anion is a base."
+    }
+  },
+  {
+    "category": "Електрохемија",
+    "question": "E°(Cu²⁺/Cu) = +0,34 V, E°(Zn²⁺/Zn) = −0,76 V. Колкав е напонот на ќелијата?",
+    "answer": "1,10 V",
+    "wrong": [
+      "0,42 V",
+      "−1,10 V",
+      "0,76 V"
+    ],
+    "explanation": "Катода минус анода.",
+    "en": {
+      "question": "E°(Cu²⁺/Cu) = +0.34 V, E°(Zn²⁺/Zn) = −0.76 V. What is the cell voltage?",
+      "answer": "1.10 V",
+      "wrong": [
+        "0.42 V",
+        "−1.10 V",
+        "0.76 V"
+      ],
+      "explanation": "Cathode minus anode."
+    }
+  },
+  {
+    "category": "Електрохемија",
+    "question": "За што служи солниот мост во галвански елемент?",
+    "answer": "Го одржува балансот на полнежи",
+    "wrong": [
+      "Произведува сол",
+      "Го лади елементот",
+      "Ги забрзува електроните"
+    ],
+    "explanation": "Јоните се движат низ него.",
+    "en": {
+      "question": "What is the salt bridge in a galvanic cell for?",
+      "answer": "It keeps charge balanced",
+      "wrong": [
+        "It produces salt",
+        "It cools the cell",
+        "It speeds up electrons"
+      ],
+      "explanation": "Ions move through it."
+    }
+  },
+  {
+    "category": "Електрохемија",
+    "question": "Колку молови електрони се потребни за 1 mol Al од Al³⁺?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "6"
+    ],
+    "explanation": "Al³⁺ + 3e⁻ → Al.",
+    "en": {
+      "question": "How many moles of electrons give 1 mol of Al from Al³⁺?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "6"
+      ],
+      "explanation": "Al³⁺ + 3e⁻ → Al."
+    }
+  },
+  {
+    "category": "Електрохемија",
+    "question": "Струја 9,65 A тече 1 000 s низ Cu²⁺ (F = 96 500 C/mol, M = 64). Колку бакар се издвојува?",
+    "answer": "3,2 g",
+    "wrong": [
+      "6,4 g",
+      "1,6 g",
+      "64 g"
+    ],
+    "explanation": "0,1 mol e⁻ → 0,05 mol Cu.",
+    "en": {
+      "question": "A 9.65 A current flows 1,000 s through Cu²⁺ (F = 96,500 C/mol, M = 64). How much copper deposits?",
+      "answer": "3.2 g",
+      "wrong": [
+        "6.4 g",
+        "1.6 g",
+        "64 g"
+      ],
+      "explanation": "0.1 mol e⁻ → 0.05 mol Cu."
+    }
+  },
+  {
+    "category": "Електрохемија",
+    "question": "MnO₄⁻ → Mn²⁺ во кисела средина прима:",
+    "answer": "5 електрони",
+    "wrong": [
+      "3 електрони",
+      "7 електрони",
+      "2 електрони"
+    ],
+    "explanation": "Од +7 до +2.",
+    "en": {
+      "question": "MnO₄⁻ → Mn²⁺ in acid gains:",
+      "answer": "5 electrons",
+      "wrong": [
+        "3 electrons",
+        "7 electrons",
+        "2 electrons"
+      ],
+      "explanation": "From +7 to +2."
+    }
+  },
+  {
+    "category": "Електрохемија",
+    "question": "Во водородната горивна ќелија производ е:",
+    "answer": "вода",
+    "wrong": [
+      "јаглерод диоксид",
+      "метан",
+      "водород пероксид"
+    ],
+    "explanation": "И електрична струја.",
+    "en": {
+      "question": "The product of a hydrogen fuel cell is:",
+      "answer": "water",
+      "wrong": [
+        "carbon dioxide",
+        "methane",
+        "hydrogen peroxide"
+      ],
+      "explanation": "And electric current."
+    }
+  },
+  {
+    "category": "Електрохемија",
+    "question": "Ќелија има позитивен E°. Тогаш ΔG° е:",
+    "answer": "негативно",
+    "wrong": [
+      "позитивно",
+      "нула",
+      "бесконечно"
+    ],
+    "explanation": "ΔG° = −nFE°.",
+    "en": {
+      "question": "A cell has a positive E°. Then ΔG° is:",
+      "answer": "negative",
+      "wrong": [
+        "positive",
+        "zero",
+        "infinite"
+      ],
+      "explanation": "ΔG° = −nFE°."
+    }
+  },
+  {
+    "category": "Индустриска хемија",
+    "question": "Зошто Хаберовиот процес се води на околу 450 °C, а не на пониска температура?",
+    "answer": "На ниска температура реакцијата е премногу бавна",
+    "wrong": [
+      "Амонијакот би се замрзнал",
+      "Железото би 'рѓосало",
+      "Приносот би бил помал"
+    ],
+    "explanation": "Компромис меѓу брзина и принос.",
+    "en": {
+      "question": "Why is the Haber process run at about 450 °C and not lower?",
+      "answer": "At low temperature the reaction is too slow",
+      "wrong": [
+        "Ammonia would freeze",
+        "The iron would rust",
+        "The yield would be smaller"
+      ],
+      "explanation": "A compromise of rate and yield."
+    }
+  },
+  {
+    "category": "Индустриска хемија",
+    "question": "Кој катализатор се користи во Хаберовиот процес?",
+    "answer": "Железо",
+    "wrong": [
+      "Платина",
+      "Ванадиум(V) оксид",
+      "Манган диоксид"
+    ],
+    "explanation": "V₂O₅ е за сулфурна киселина.",
+    "en": {
+      "question": "Which catalyst is used in the Haber process?",
+      "answer": "Iron",
+      "wrong": [
+        "Platinum",
+        "Vanadium(V) oxide",
+        "Manganese dioxide"
+      ],
+      "explanation": "V₂O₅ is for sulfuric acid."
+    }
+  },
+  {
+    "category": "Индустриска хемија",
+    "question": "Оствалдовиот процес произведува:",
+    "answer": "азотна киселина",
+    "wrong": [
+      "сулфурна киселина",
+      "амонијак",
+      "сапун"
+    ],
+    "explanation": "Амонијакот се оксидира на платина.",
+    "en": {
+      "question": "The Ostwald process makes:",
+      "answer": "nitric acid",
+      "wrong": [
+        "sulfuric acid",
+        "ammonia",
+        "soap"
+      ],
+      "explanation": "Ammonia is oxidised on platinum."
+    }
+  },
+  {
+    "category": "Индустриска хемија",
+    "question": "Солвеевиот процес произведува:",
+    "answer": "натриум карбонат (сода)",
+    "wrong": [
+      "алуминиум",
+      "хлор",
+      "стакло"
+    ],
+    "explanation": "Од сол, амонијак и варовник.",
+    "en": {
+      "question": "The Solvay process makes:",
+      "answer": "sodium carbonate (soda ash)",
+      "wrong": [
+        "aluminium",
+        "chlorine",
+        "glass"
+      ],
+      "explanation": "From salt, ammonia and limestone."
+    }
+  },
+  {
+    "category": "Индустриска хемија",
+    "question": "Атомската економија од 100% значи:",
+    "answer": "сите атоми од реактантите се во производот",
+    "wrong": [
+      "нема трошоци",
+      "реакцијата трае еден миг",
+      "се користи еден атом"
+    ],
+    "explanation": "Принцип на зелена хемија.",
+    "en": {
+      "question": "An atom economy of 100% means:",
+      "answer": "all reactant atoms end up in the product",
+      "wrong": [
+        "there are no costs",
+        "the reaction is instant",
+        "one atom is used"
+      ],
+      "explanation": "A green chemistry principle."
+    }
+  },
+  {
+    "category": "Индустриска хемија",
+    "question": "Во контактниот процес SO₃ не се раствора директно во вода бидејќи:",
+    "answer": "настанува густа киселинска магла",
+    "wrong": [
+      "не реагира со вода",
+      "водата замрзнува",
+      "настанува хлор"
+    ],
+    "explanation": "Се впива во концентрирана H₂SO₄.",
+    "en": {
+      "question": "In the contact process SO₃ is not dissolved directly in water because:",
+      "answer": "a dense acid mist forms",
+      "wrong": [
+        "it does not react with water",
+        "the water freezes",
+        "chlorine forms"
+      ],
+      "explanation": "It is absorbed in concentrated H₂SO₄."
+    }
+  },
+  {
+    "category": "Индустриска хемија",
+    "question": "Парен реформинг на метан главно дава:",
+    "answer": "водород и јаглерод моноксид",
+    "wrong": [
+      "кислород и азот",
+      "етанол",
+      "сулфур"
+    ],
+    "explanation": "Главен извор на индустриски водород.",
+    "en": {
+      "question": "Steam reforming of methane mainly gives:",
+      "answer": "hydrogen and carbon monoxide",
+      "wrong": [
+        "oxygen and nitrogen",
+        "ethanol",
+        "sulfur"
+      ],
+      "explanation": "The main source of industrial hydrogen."
+    }
+  }
+]

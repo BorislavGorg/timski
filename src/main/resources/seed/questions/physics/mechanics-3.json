@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Динамика",
+    "question": "Блок на наклон од 30° без триење (g = 10 m/s²). Колкаво е забрзувањето?",
+    "answer": "5 m/s²",
+    "wrong": [
+      "8,7 m/s²",
+      "10 m/s²",
+      "3 m/s²"
+    ],
+    "explanation": "g · sin 30°.",
+    "en": {
+      "question": "A block on a frictionless 30° slope (g = 10 m/s²). What is its acceleration?",
+      "answer": "5 m/s²",
+      "wrong": [
+        "8.7 m/s²",
+        "10 m/s²",
+        "3 m/s²"
+      ],
+      "explanation": "g · sin 30°."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "При кој агол тело почнува да се лизга ако коефициентот на статичко триење е 1?",
+    "answer": "45°",
+    "wrong": [
+      "30°",
+      "60°",
+      "90°"
+    ],
+    "explanation": "tg α = μ.",
+    "en": {
+      "question": "At what angle does a body start sliding if static friction coefficient is 1?",
+      "answer": "45°",
+      "wrong": [
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "explanation": "tan α = μ."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Преку макара висат 3 kg и 2 kg (g = 10 m/s²). Колкаво е забрзувањето?",
+    "answer": "2 m/s²",
+    "wrong": [
+      "10 m/s²",
+      "5 m/s²",
+      "1 m/s²"
+    ],
+    "explanation": "(3 − 2)g / 5 — Атвудова машина.",
+    "en": {
+      "question": "Masses of 3 kg and 2 kg hang over a pulley (g = 10 m/s²). What is the acceleration?",
+      "answer": "2 m/s²",
+      "wrong": [
+        "10 m/s²",
+        "5 m/s²",
+        "1 m/s²"
+      ],
+      "explanation": "(3 − 2)g / 5, an Atwood machine."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Колкава е затегнатоста на конецот во истиот случај (3 kg и 2 kg, g = 10 m/s²)?",
+    "answer": "24 N",
+    "wrong": [
+      "25 N",
+      "50 N",
+      "20 N"
+    ],
+    "explanation": "2 · (10 + 2).",
+    "en": {
+      "question": "What is the string tension in the same case (3 kg and 2 kg, g = 10 m/s²)?",
+      "answer": "24 N",
+      "wrong": [
+        "25 N",
+        "50 N",
+        "20 N"
+      ],
+      "explanation": "2 · (10 + 2)."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Капка дожд достигнува гранична брзина кога:",
+    "answer": "отпорот е еднаков на тежината",
+    "wrong": [
+      "гравитацијата исчезнува",
+      "отпорот е нула",
+      "масата се удвојува"
+    ],
+    "explanation": "Забрзувањето станува нула.",
+    "en": {
+      "question": "A raindrop reaches terminal velocity when:",
+      "answer": "drag equals its weight",
+      "wrong": [
+        "gravity vanishes",
+        "drag is zero",
+        "its mass doubles"
+      ],
+      "explanation": "The acceleration becomes zero."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Зошто се појавува „центрифугална сила“ само за набљудувач во вртечкиот систем?",
+    "answer": "Системот е неинерцијален",
+    "wrong": [
+      "Триењето е големо",
+      "Масата се менува",
+      "Гравитацијата е послаба"
+    ],
+    "explanation": "Тоа е инерцијална (привидна) сила.",
+    "en": {
+      "question": "Why does a \"centrifugal force\" appear only in the rotating frame?",
+      "answer": "The frame is non-inertial",
+      "wrong": [
+        "Friction is large",
+        "The mass changes",
+        "Gravity is weaker"
+      ],
+      "explanation": "It is an inertial (fictitious) force."
+    }
+  },
+  {
+    "category": "Динамика",
+    "question": "Кориолисовата сила на северната полутопка ги свртува ветровите:",
+    "answer": "надесно",
+    "wrong": [
+      "налево",
+      "нагоре",
+      "не влијае"
+    ],
+    "explanation": "Затоа циклоните таму се вртат спротивно од стрелките на часовникот.",
+    "en": {
+      "question": "In the northern hemisphere the Coriolis force deflects winds:",
+      "answer": "to the right",
+      "wrong": [
+        "to the left",
+        "upwards",
+        "not at all"
+      ],
+      "explanation": "So cyclones there spin anticlockwise."
+    }
+  },
+  {
+    "category": "Ротација",
+    "question": "Колкав е моментот на инерција на полн цилиндар околу оската?",
+    "answer": "m·r²/2",
+    "wrong": [
+      "m·r²",
+      "2m·r²/5",
+      "m·r²/12"
+    ],
+    "explanation": "Прстен има m·r², полна топка 2m·r²/5.",
+    "en": {
+      "question": "What is the moment of inertia of a solid cylinder about its axis?",
+      "answer": "m·r²/2",
+      "wrong": [
+        "m·r²",
+        "2m·r²/5",
+        "m·r²/12"
+      ],
+      "explanation": "A ring has m·r², a solid sphere 2m·r²/5."
+    }
+  },
+  {
+    "category": "Ротација",
+    "question": "Полна топка и прстен се тркалаат по наклон без лизгање. Кој стигнува прв?",
+    "answer": "Топката",
+    "wrong": [
+      "Прстенот",
+      "Истовремено",
+      "Потешкото"
+    ],
+    "explanation": "Има помал удел на ротациона енергија.",
+    "en": {
+      "question": "A solid sphere and a ring roll down a slope without slipping. Which arrives first?",
+      "answer": "The sphere",
+      "wrong": [
+        "The ring",
+        "Together",
+        "The heavier one"
+      ],
+      "explanation": "A smaller share of energy goes into rotation."
+    }
+  },
+  {
+    "category": "Ротација",
+    "question": "Уметничка лизгачка ги собира рацете и се врти побрзо. Кој закон е тоа?",
+    "answer": "Зачувување на моментот на импулс",
+    "wrong": [
+      "Зачувување на импулсот",
+      "Хуков закон",
+      "Трет Њутнов закон"
+    ],
+    "explanation": "I · ω е постојано.",
+    "en": {
+      "question": "A figure skater pulls in the arms and spins faster. Which law is this?",
+      "answer": "Conservation of angular momentum",
+      "wrong": [
+        "Conservation of momentum",
+        "Hooke's law",
+        "Newton's third law"
+      ],
+      "explanation": "I · ω stays constant."
+    }
+  },
+  {
+    "category": "Ротација",
+    "question": "Момент на инерција се намалува на половина без надворешен момент. Аголната брзина:",
+    "answer": "се удвојува",
+    "wrong": [
+      "се преполовува",
+      "не се менува",
+      "расте 4 пати"
+    ],
+    "explanation": "L = I · ω.",
+    "en": {
+      "question": "The moment of inertia halves with no external torque. The angular velocity:",
+      "answer": "doubles",
+      "wrong": [
+        "halves",
+        "stays the same",
+        "grows fourfold"
+      ],
+      "explanation": "L = I · ω."
+    }
+  },
+  {
+    "category": "Ротација",
+    "question": "Момент на сила од 6 N·m дејствува на тело со I = 2 kg·m². Колкаво е аголното забрзување?",
+    "answer": "3 rad/s²",
+    "wrong": [
+      "12 rad/s²",
+      "4 rad/s²",
+      "8 rad/s²"
+    ],
+    "explanation": "α = M / I.",
+    "en": {
+      "question": "A torque of 6 N·m acts on a body with I = 2 kg·m². What is the angular acceleration?",
+      "answer": "3 rad/s²",
+      "wrong": [
+        "12 rad/s²",
+        "4 rad/s²",
+        "8 rad/s²"
+      ],
+      "explanation": "α = τ / I."
+    }
+  },
+  {
+    "category": "Ротација",
+    "question": "Тркало без лизгање се тркала со 10 m/s. Колкава е брзината на највисоката точка во однос на патот?",
+    "answer": "20 m/s",
+    "wrong": [
+      "10 m/s",
+      "0 m/s",
+      "14 m/s"
+    ],
+    "explanation": "Најниската мирува, највисоката има 2v.",
+    "en": {
+      "question": "A wheel rolls without slipping at 10 m/s. What is the speed of its top point relative to the road?",
+      "answer": "20 m/s",
+      "wrong": [
+        "10 m/s",
+        "0 m/s",
+        "14 m/s"
+      ],
+      "explanation": "The lowest point is at rest, the top moves at 2v."
+    }
+  },
+  {
+    "category": "Ротација",
+    "question": "Жироскоп со хоризонтална оска не паѓа, туку:",
+    "answer": "прецесира",
+    "wrong": [
+      "вибрира",
+      "запира",
+      "се загрева"
+    ],
+    "explanation": "Моментот на тежината ја врти оската.",
+    "en": {
+      "question": "A gyroscope with a horizontal axis does not fall but:",
+      "answer": "precesses",
+      "wrong": [
+        "vibrates",
+        "stops",
+        "heats up"
+      ],
+      "explanation": "The torque of its weight turns the axis."
+    }
+  },
+  {
+    "category": "Ротација",
+    "question": "Скала е потпрена на мазен ѕид. Што ја спречува да се лизне?",
+    "answer": "Триењето со подот",
+    "wrong": [
+      "Триењето со ѕидот",
+      "Нејзината маса",
+      "Воздухот"
+    ],
+    "explanation": "Мазниот ѕид дава само нормална сила.",
+    "en": {
+      "question": "A ladder leans on a smooth wall. What stops it sliding?",
+      "answer": "Friction with the floor",
+      "wrong": [
+        "Friction with the wall",
+        "Its mass",
+        "The air"
+      ],
+      "explanation": "A smooth wall gives only a normal force."
+    }
+  },
+  {
+    "category": "Гравитација",
+    "question": "Растојанието меѓу две тела се удвојува. Гравитациската сила:",
+    "answer": "се намалува 4 пати",
+    "wrong": [
+      "се намалува 2 пати",
+      "расте 2 пати",
+      "не се менува"
+    ],
+    "explanation": "F ~ 1/r².",
+    "en": {
+      "question": "The distance between two bodies doubles. The gravitational force:",
+      "answer": "falls 4 times",
+      "wrong": [
+        "falls 2 times",
+        "doubles",
+        "is unchanged"
+      ],
+      "explanation": "F ~ 1/r²."
+    }
+  },
+  {
+    "category": "Гравитација",
+    "question": "Планета има двојно поголема маса и двојно поголем радиус од Земјата. Колкаво е g на неа?",
+    "answer": "g/2",
+    "wrong": [
+      "g",
+      "2g",
+      "g/4"
+    ],
+    "explanation": "M/r² = 2/4.",
+    "en": {
+      "question": "A planet has twice Earth's mass and twice its radius. What is g on it?",
+      "answer": "g/2",
+      "wrong": [
+        "g",
+        "2g",
+        "g/4"
+      ],
+      "explanation": "M/r² = 2/4."
+    }
+  },
+  {
+    "category": "Гравитација",
+    "question": "Колкава е приближно втората космичка брзина (за напуштање на Земјата)?",
+    "answer": "11,2 km/s",
+    "wrong": [
+      "7,9 km/s",
+      "3,1 km/s",
+      "30 km/s"
+    ],
+    "explanation": "√2 пати поголема од првата.",
+    "en": {
+      "question": "What is the approximate escape velocity from Earth?",
+      "answer": "11.2 km/s",
+      "wrong": [
+        "7.9 km/s",
+        "3.1 km/s",
+        "30 km/s"
+      ],
+      "explanation": "√2 times the low-orbit speed."
+    }
+  },
+  {
+    "category": "Гравитација",
+    "question": "Според третиот Кеплеров закон, планета на 4 пати поголемо растојание има период:",
+    "answer": "8 пати поголем",
+    "wrong": [
+      "4 пати поголем",
+      "16 пати поголем",
+      "2 пати поголем"
+    ],
+    "explanation": "T² ~ a³: 4³ = 64.",
+    "en": {
+      "question": "By Kepler's third law a planet 4 times farther away has a period:",
+      "answer": "8 times longer",
+      "wrong": [
+        "4 times longer",
+        "16 times longer",
+        "2 times longer"
+      ],
+      "explanation": "T² ~ a³: 4³ = 64."
+    }
+  },
+  {
+    "category": "Гравитација",
+    "question": "На која приближна висина е геостационарната орбита?",
+    "answer": "36 000 km",
+    "wrong": [
+      "400 km",
+      "20 200 km",
+      "384 000 km"
+    ],
+    "explanation": "Периодот е еден сидерален ден.",
+    "en": {
+      "question": "At roughly what altitude is the geostationary orbit?",
+      "answer": "36,000 km",
+      "wrong": [
+        "400 km",
+        "20,200 km",
+        "384,000 km"
+      ],
+      "explanation": "Its period is one sidereal day."
+    }
+  },
+  {
+    "category": "Гравитација",
+    "question": "Сателит преминува во повисока кружна орбита. Неговата брзина:",
+    "answer": "се намалува",
+    "wrong": [
+      "се зголемува",
+      "не се менува",
+      "станува нула"
+    ],
+    "explanation": "v = √(GM/r).",
+    "en": {
+      "question": "A satellite moves to a higher circular orbit. Its speed:",
+      "answer": "decreases",
+      "wrong": [
+        "increases",
+        "is unchanged",
+        "becomes zero"
+      ],
+      "explanation": "v = √(GM/r)."
+    }
+  },
+  {
+    "category": "Гравитација",
+    "question": "Кој експериментално ја измерил густината на Земјата, а со тоа и константата G?",
+    "answer": "Кевендиш",
+    "wrong": [
+      "Кеплер",
+      "Фуко",
+      "Ојлер"
+    ],
+    "explanation": "Торзионата вага, 1798 година.",
+    "en": {
+      "question": "Who measured Earth's density experimentally, and so the constant G?",
+      "answer": "Cavendish",
+      "wrong": [
+        "Kepler",
+        "Foucault",
+        "Euler"
+      ],
+      "explanation": "The torsion balance, 1798."
+    }
+  },
+  {
+    "category": "Гравитација",
+    "question": "Колкава е гравитациската сила во центарот на хомогена планета?",
+    "answer": "Нула",
+    "wrong": [
+      "Најголема",
+      "Половина од површинската",
+      "Бесконечна"
+    ],
+    "explanation": "Привлекувањата од сите страни се поништуваат.",
+    "en": {
+      "question": "What is the gravitational force at the centre of a uniform planet?",
+      "answer": "Zero",
+      "wrong": [
+        "The greatest",
+        "Half the surface value",
+        "Infinite"
+      ],
+      "explanation": "Pulls from all sides cancel."
+    }
+  },
+  {
+    "category": "Судири",
+    "question": "Еластичен судир: топче удира во исто такво што мирува. Што се случува?",
+    "answer": "Ги разменуваат брзините",
+    "wrong": [
+      "Се движат заедно",
+      "Двете се одбиваат назад",
+      "Двете застануваат"
+    ],
+    "explanation": "Се гледа кај Њутновото нишало.",
+    "en": {
+      "question": "Elastic collision: a ball hits an identical one at rest. What happens?",
+      "answer": "They exchange velocities",
+      "wrong": [
+        "They move together",
+        "Both bounce back",
+        "Both stop"
+      ],
+      "explanation": "It is seen in Newton's cradle."
+    }
+  },
+  {
+    "category": "Судири",
+    "question": "Топка од 1 kg со 6 m/s се слепува со 2 kg што мирува. Колку кинетичка енергија се губи?",
+    "answer": "12 J",
+    "wrong": [
+      "6 J",
+      "18 J",
+      "0 J"
+    ],
+    "explanation": "18 J пред, 6 J потоа.",
+    "en": {
+      "question": "A 1 kg ball at 6 m/s sticks to a 2 kg one at rest. How much kinetic energy is lost?",
+      "answer": "12 J",
+      "wrong": [
+        "6 J",
+        "18 J",
+        "0 J"
+      ],
+      "explanation": "18 J before, 6 J after."
+    }
+  },
+  {
+    "category": "Судири",
+    "question": "Топка паѓа од 1 m и се одбива до 0,64 m. Колкав е коефициентот на враќање?",
+    "answer": "0,8",
+    "wrong": [
+      "0,64",
+      "0,36",
+      "0,41"
+    ],
+    "explanation": "√(0,64 / 1).",
+    "en": {
+      "question": "A ball falls from 1 m and rebounds to 0.64 m. What is the coefficient of restitution?",
+      "answer": "0.8",
+      "wrong": [
+        "0.64",
+        "0.36",
+        "0.41"
+      ],
+      "explanation": "√(0.64 / 1)."
+    }
+  },
+  {
+    "category": "Судири",
+    "question": "Граната експлодира во лет. Што прави центарот на маса на парчињата (без отпор)?",
+    "answer": "Ја продолжува истата парабола",
+    "wrong": [
+      "Паѓа вертикално",
+      "Застанува",
+      "Оди нагоре"
+    ],
+    "explanation": "Внатрешните сили не го менуваат движењето на центарот.",
+    "en": {
+      "question": "A shell explodes in flight. What does the fragments' centre of mass do (no drag)?",
+      "answer": "It continues the same parabola",
+      "wrong": [
+        "It falls vertically",
+        "It stops",
+        "It goes up"
+      ],
+      "explanation": "Internal forces do not change its motion."
+    }
+  },
+  {
+    "category": "Судири",
+    "question": "Куршум од 10 g се забива во блок од 990 g што се крева 5 cm (g = 10 m/s²). Колкава била брзината?",
+    "answer": "100 m/s",
+    "wrong": [
+      "10 m/s",
+      "1 000 m/s",
+      "50 m/s"
+    ],
+    "explanation": "По ударот √(2gh) = 1 m/s, па · 100.",
+    "en": {
+      "question": "A 10 g bullet embeds in a 990 g block that rises 5 cm (g = 10 m/s²). What was its speed?",
+      "answer": "100 m/s",
+      "wrong": [
+        "10 m/s",
+        "1,000 m/s",
+        "50 m/s"
+      ],
+      "explanation": "After impact √(2gh) = 1 m/s, times 100."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Должината на математичко нишало се зголемува 4 пати. Периодот:",
+    "answer": "се удвојува",
+    "wrong": [
+      "расте 4 пати",
+      "се преполовува",
+      "не се менува"
+    ],
+    "explanation": "T = 2π√(l/g).",
+    "en": {
+      "question": "The length of a simple pendulum grows 4 times. Its period:",
+      "answer": "doubles",
+      "wrong": [
+        "grows 4 times",
+        "halves",
+        "is unchanged"
+      ],
+      "explanation": "T = 2π√(l/g)."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Што се случува со периодот на нишалото ако масата се удвои?",
+    "answer": "Не се менува",
+    "wrong": [
+      "Се удвојува",
+      "Се преполовува",
+      "Расте √2 пати"
+    ],
+    "explanation": "Масата не влегува во формулата.",
+    "en": {
+      "question": "What happens to a pendulum's period if the mass doubles?",
+      "answer": "It does not change",
+      "wrong": [
+        "It doubles",
+        "It halves",
+        "It grows √2 times"
+      ],
+      "explanation": "Mass does not enter the formula."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Тег од 1 kg на пружина со k = 100 N/m. Колкава е аголната фреквенција?",
+    "answer": "10 rad/s",
+    "wrong": [
+      "100 rad/s",
+      "1 rad/s",
+      "0,1 rad/s"
+    ],
+    "explanation": "√(k/m).",
+    "en": {
+      "question": "A 1 kg mass on a spring with k = 100 N/m. What is the angular frequency?",
+      "answer": "10 rad/s",
+      "wrong": [
+        "100 rad/s",
+        "1 rad/s",
+        "0.1 rad/s"
+      ],
+      "explanation": "√(k/m)."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Каде тело што осцилира на пружина има најголема брзина?",
+    "answer": "Во рамнотежната положба",
+    "wrong": [
+      "На крајните точки",
+      "Секаде иста",
+      "На половина пат"
+    ],
+    "explanation": "Таму целата енергија е кинетичка.",
+    "en": {
+      "question": "Where does a body oscillating on a spring move fastest?",
+      "answer": "At the equilibrium position",
+      "wrong": [
+        "At the end points",
+        "Equally everywhere",
+        "Halfway"
+      ],
+      "explanation": "There all energy is kinetic."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Мостот Такома се срушил во 1940 година главно поради:",
+    "answer": "аероеластично треперење од ветер",
+    "wrong": [
+      "земјотрес",
+      "премногу возила",
+      "корозија"
+    ],
+    "explanation": "Често се наведува и како пример за резонанца.",
+    "en": {
+      "question": "The Tacoma Narrows Bridge collapsed in 1940 mainly due to:",
+      "answer": "wind-driven aeroelastic flutter",
+      "wrong": [
+        "an earthquake",
+        "too many vehicles",
+        "corrosion"
+      ],
+      "explanation": "It is often cited as an example of resonance."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Две исти пружини (k) се врзани редно. Колкава е вкупната константа?",
+    "answer": "k/2",
+    "wrong": [
+      "2k",
+      "k",
+      "k²"
+    ],
+    "explanation": "Секоја се истегнува, па системот е помек.",
+    "en": {
+      "question": "Two identical springs (k) are joined in series. What is the total constant?",
+      "answer": "k/2",
+      "wrong": [
+        "2k",
+        "k",
+        "k²"
+      ],
+      "explanation": "Each stretches, so the system is softer."
+    }
+  },
+  {
+    "category": "Механика на флуиди",
+    "question": "Цевка се стеснува од 4 на 1 cm². Водата влегува со 0,5 m/s. Со која брзина излегува?",
+    "answer": "2 m/s",
+    "wrong": [
+      "0,125 m/s",
+      "1 m/s",
+      "4 m/s"
+    ],
+    "explanation": "S₁ · v₁ = S₂ · v₂.",
+    "en": {
+      "question": "A pipe narrows from 4 to 1 cm². Water enters at 0.5 m/s. At what speed does it leave?",
+      "answer": "2 m/s",
+      "wrong": [
+        "0.125 m/s",
+        "1 m/s",
+        "4 m/s"
+      ],
+      "explanation": "A₁ · v₁ = A₂ · v₂."
+    }
+  },
+  {
+    "category": "Механика на флуиди",
+    "question": "Според Бернули, во хоризонтална цевка каде брзината е поголема, притисокот е:",
+    "answer": "помал",
+    "wrong": [
+      "поголем",
+      "ист",
+      "нула"
+    ],
+    "explanation": "p + ρv²/2 = const.",
+    "en": {
+      "question": "By Bernoulli, in a horizontal pipe where speed is greater, pressure is:",
+      "answer": "lower",
+      "wrong": [
+        "higher",
+        "the same",
+        "zero"
+      ],
+      "explanation": "p + ρv²/2 = const."
+    }
+  },
+  {
+    "category": "Механика на флуиди",
+    "question": "Вода истекува од дупка 5 m под површината (g = 10 m/s²). Со која брзина?",
+    "answer": "10 m/s",
+    "wrong": [
+      "5 m/s",
+      "50 m/s",
+      "7 m/s"
+    ],
+    "explanation": "Торичели: √(2gh).",
+    "en": {
+      "question": "Water flows from a hole 5 m below the surface (g = 10 m/s²). At what speed?",
+      "answer": "10 m/s",
+      "wrong": [
+        "5 m/s",
+        "50 m/s",
+        "7 m/s"
+      ],
+      "explanation": "Torricelli: √(2gh)."
+    }
+  },
+  {
+    "category": "Механика на флуиди",
+    "question": "Кој бездимензионален број го предвидува преминот од ламинарно во турбулентно струење?",
+    "answer": "Рејнолдсов",
+    "wrong": [
+      "Махов",
+      "Авогадров",
+      "Фрудов"
+    ],
+    "explanation": "Re = ρvd/η; за цевки околу 2300.",
+    "en": {
+      "question": "Which dimensionless number predicts the change from laminar to turbulent flow?",
+      "answer": "Reynolds",
+      "wrong": [
+        "Mach",
+        "Avogadro",
+        "Froude"
+      ],
+      "explanation": "Re = ρvd/η; about 2300 for pipes."
+    }
+  },
+  {
+    "category": "Механика на флуиди",
+    "question": "Чамец со камен е во базен. Каменот се фрла во водата и тоне. Нивото на водата:",
+    "answer": "се намалува",
+    "wrong": [
+      "расте",
+      "не се менува",
+      "прво расте двојно"
+    ],
+    "explanation": "Во чамецот истиснувал вода според тежината, а потоа само според волуменот.",
+    "en": {
+      "question": "A boat carrying a stone floats in a pool. The stone is thrown in and sinks. The water level:",
+      "answer": "falls",
+      "wrong": [
+        "rises",
+        "stays the same",
+        "first doubles"
+      ],
+      "explanation": "In the boat it displaced its weight of water, now only its volume."
+    }
+  },
+  {
+    "category": "Механика на флуиди",
+    "question": "Коцка лед плива во чаша вода до врв. Што се случува кога ќе се стопи?",
+    "answer": "Нивото не се менува",
+    "wrong": [
+      "Водата прелева",
+      "Нивото паѓа за 9%",
+      "Нивото паѓа за половина"
+    ],
+    "explanation": "Стопениот лед го зафаќа точно истиснатиот волумен.",
+    "en": {
+      "question": "An ice cube floats in a brim-full glass of water. What happens when it melts?",
+      "answer": "The level does not change",
+      "wrong": [
+        "It overflows",
+        "The level falls 9%",
+        "The level halves"
+      ],
+      "explanation": "The melted ice fills exactly the displaced volume."
+    }
+  },
+  {
+    "category": "Механика на флуиди",
+    "question": "Хелиумски балон во автомобил што забрзува се движи:",
+    "answer": "напред",
+    "wrong": [
+      "назад",
+      "надолу",
+      "останува исправен"
+    ],
+    "explanation": "Воздухот се збива назад, а балонот оди спротивно.",
+    "en": {
+      "question": "A helium balloon in an accelerating car moves:",
+      "answer": "forwards",
+      "wrong": [
+        "backwards",
+        "downwards",
+        "not at all"
+      ],
+      "explanation": "The air is pressed back and the balloon goes the other way."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Од симетрија во однос на времето, според теоремата на Нетер, следува зачувување на:",
+    "answer": "енергијата",
+    "wrong": [
+      "импулсот",
+      "масата",
+      "моментот на импулс"
+    ],
+    "explanation": "Просторна транслација → импулс, ротација → момент на импулс.",
+    "en": {
+      "question": "By Noether's theorem, symmetry in time gives conservation of:",
+      "answer": "energy",
+      "wrong": [
+        "momentum",
+        "mass",
+        "angular momentum"
+      ],
+      "explanation": "Translation in space → momentum, rotation → angular momentum."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Лагранжијанот во класичната механика е:",
+    "answer": "L = T − V",
+    "wrong": [
+      "L = T + V",
+      "L = p · v",
+      "L = F · s"
+    ],
+    "explanation": "Кинетичка минус потенцијална енергија.",
+    "en": {
+      "question": "In classical mechanics the Lagrangian is:",
+      "answer": "L = T − V",
+      "wrong": [
+        "L = T + V",
+        "L = p · v",
+        "L = F · s"
+      ],
+      "explanation": "Kinetic minus potential energy."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Која сила е конзервативна?",
+    "answer": "Гравитационата",
+    "wrong": [
+      "Триењето",
+      "Отпорот на воздухот",
+      "Влечната сила на мотор"
+    ],
+    "explanation": "Работата не зависи од патот.",
+    "en": {
+      "question": "Which force is conservative?",
+      "answer": "Gravity",
+      "wrong": [
+        "Friction",
+        "Air drag",
+        "An engine's thrust"
+      ],
+      "explanation": "Its work does not depend on the path."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Двојно нишало со големи отклони е пример за:",
+    "answer": "детерминистички хаос",
+    "wrong": [
+      "случаен процес",
+      "хармониско движење",
+      "рамномерно движење"
+    ],
+    "explanation": "Мали разлики на почеток брзо растат.",
+    "en": {
+      "question": "A double pendulum with large swings is an example of:",
+      "answer": "deterministic chaos",
+      "wrong": [
+        "a random process",
+        "harmonic motion",
+        "uniform motion"
+      ],
+      "explanation": "Small initial differences grow fast."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Ракета исфрла гас со 3 km/s, а однос на масите е e (≈ 2,72). Колкава е промената на брзината?",
+    "answer": "3 km/s",
+    "wrong": [
+      "8,2 km/s",
+      "1,1 km/s",
+      "6 km/s"
+    ],
+    "explanation": "Циолковски: Δv = u · ln(m₀/m).",
+    "en": {
+      "question": "A rocket expels gas at 3 km/s with mass ratio e (≈ 2.72). What is the change of speed?",
+      "answer": "3 km/s",
+      "wrong": [
+        "8.2 km/s",
+        "1.1 km/s",
+        "6 km/s"
+      ],
+      "explanation": "Tsiolkovsky: Δv = u · ln(m₀/m)."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Колку степени на слобода има крут предмет што слободно се движи во просторот?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "2",
+      "9"
+    ],
+    "explanation": "3 за положба и 3 за ориентација.",
+    "en": {
+      "question": "How many degrees of freedom does a rigid body moving freely in space have?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "2",
+        "9"
+      ],
+      "explanation": "3 for position and 3 for orientation."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Четвртина од верига виси преку раб на маса. При кој најмал коефициент на триење таа мирува?",
+    "answer": "1/3",
+    "wrong": [
+      "1/4",
+      "3/4",
+      "1/2"
+    ],
+    "explanation": "Тежина 1/4 = μ · 3/4.",
+    "en": {
+      "question": "A quarter of a chain hangs over a table's edge. What least friction coefficient keeps it at rest?",
+      "answer": "1/3",
+      "wrong": [
+        "1/4",
+        "3/4",
+        "1/2"
+      ],
+      "explanation": "Weight 1/4 = μ · 3/4."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Со која најмала брзина количка минува врв на кружна петља со радиус 10 m (g = 10 m/s²)?",
+    "answer": "10 m/s",
+    "wrong": [
+      "100 m/s",
+      "5 m/s",
+      "14 m/s"
+    ],
+    "explanation": "v² = g · r.",
+    "en": {
+      "question": "What least speed lets a cart pass the top of a loop of radius 10 m (g = 10 m/s²)?",
+      "answer": "10 m/s",
+      "wrong": [
+        "100 m/s",
+        "5 m/s",
+        "14 m/s"
+      ],
+      "explanation": "v² = g · r."
+    }
+  },
+  {
+    "category": "Аналитичка механика",
+    "question": "Патот во кривина се наведнува за:",
+    "answer": "нормалната сила да помогне во свртувањето",
+    "wrong": [
+      "да истекува вода само",
+      "возилото да забрза",
+      "да се намали масата"
+    ],
+    "explanation": "Хоризонталната компонента е насочена кон центарот.",
+    "en": {
+      "question": "A curve is banked so that:",
+      "answer": "the normal force helps with turning",
+      "wrong": [
+        "only water can drain",
+        "the vehicle speeds up",
+        "its mass is reduced"
+      ],
+      "explanation": "The horizontal component points to the centre."
+    }
+  }
+]

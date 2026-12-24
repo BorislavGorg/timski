@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Хардвер",
+    "question": "Кој дел од компјутерот ги извршува наредбите на програмите?",
+    "answer": "Процесорот (CPU)",
+    "wrong": [
+      "Мониторот",
+      "Напојувањето",
+      "Куќиштето"
+    ],
+    "explanation": "Процесорот ги чита, толкува и извршува машинските наредби една по една, милијарди пати во секунда.",
+    "en": {
+      "question": "Which part of a computer carries out the instructions of programs?",
+      "answer": "The processor (CPU)",
+      "wrong": [
+        "The monitor",
+        "The power supply",
+        "The case"
+      ],
+      "explanation": "The processor fetches, decodes and executes machine instructions, billions of times per second."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Што се случува со содржината на RAM меморијата кога ќе се исклучи компјутерот?",
+    "answer": "Се губи",
+    "wrong": [
+      "Се запишува на дискот сама од себе",
+      "Останува зачувана со месеци",
+      "Се префрла во BIOS"
+    ],
+    "explanation": "RAM е привремена (непостојана) меморија: без струја податоците исчезнуваат.",
+    "en": {
+      "question": "What happens to the contents of RAM when the computer is switched off?",
+      "answer": "They are lost",
+      "wrong": [
+        "They are saved to disk automatically",
+        "They are kept for months",
+        "They move to the BIOS"
+      ],
+      "explanation": "RAM is volatile memory: without power the data disappears."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Кој уред служи за трајно чување на податоците?",
+    "answer": "SSD диск",
+    "wrong": [
+      "RAM меморија",
+      "Графичка картичка",
+      "Вентилатор"
+    ],
+    "explanation": "SSD ги чува податоците во флеш-меморија и без напојување.",
+    "en": {
+      "question": "Which device is used to store data permanently?",
+      "answer": "An SSD drive",
+      "wrong": [
+        "RAM",
+        "A graphics card",
+        "A fan"
+      ],
+      "explanation": "An SSD keeps data in flash memory even without power."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Кој од овие уреди е влезен уред?",
+    "answer": "Тастатура",
+    "wrong": [
+      "Звучник",
+      "Монитор",
+      "Печатач"
+    ],
+    "explanation": "Влезните уреди внесуваат податоци во компјутерот, а излезните ги прикажуваат резултатите.",
+    "en": {
+      "question": "Which of these is an input device?",
+      "answer": "A keyboard",
+      "wrong": [
+        "A speaker",
+        "A monitor",
+        "A printer"
+      ],
+      "explanation": "Input devices enter data into the computer, while output devices present the results."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Како се вика главната плоча на која се поврзани сите делови на компјутерот?",
+    "answer": "Матична плоча",
+    "wrong": [
+      "Звучна картичка",
+      "Мрежен адаптер",
+      "Тврд диск"
+    ],
+    "explanation": "Матичната плоча ги поврзува процесорот, меморијата, дисковите и картичките.",
+    "en": {
+      "question": "What is the main board that connects all parts of a computer called?",
+      "answer": "The motherboard",
+      "wrong": [
+        "The sound card",
+        "The network adapter",
+        "The hard disk"
+      ],
+      "explanation": "The motherboard links the processor, memory, drives and expansion cards."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Која компонента е специјализирана за пресметување и прикажување слики?",
+    "answer": "Графичкиот процесор (GPU)",
+    "wrong": [
+      "Напојувањето",
+      "Модемот",
+      "Звучната картичка"
+    ],
+    "explanation": "GPU извршува многу едноставни пресметки истовремено, што е идеално за слики.",
+    "en": {
+      "question": "Which component specialises in computing and displaying images?",
+      "answer": "The graphics processor (GPU)",
+      "wrong": [
+        "The power supply",
+        "The modem",
+        "The sound card"
+      ],
+      "explanation": "A GPU performs many simple calculations at once, which is ideal for images."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Што значи кратенката USB?",
+    "answer": "Универзална сериска магистрала",
+    "wrong": [
+      "Обединет систем за бекап",
+      "Уред за брзо снимање",
+      "Универзална софтверска база"
+    ],
+    "explanation": "USB (Universal Serial Bus) е стандард за поврзување уреди и пренос на податоци и струја.",
+    "en": {
+      "question": "What does the abbreviation USB stand for?",
+      "answer": "Universal Serial Bus",
+      "wrong": [
+        "Unified System Backup",
+        "Ultra Speed Burner",
+        "Universal Software Base"
+      ],
+      "explanation": "USB is a standard for connecting devices and transferring data and power."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Зошто процесорот има ладилник и вентилатор?",
+    "answer": "За да не се прегрее",
+    "wrong": [
+      "За да добие повеќе напон",
+      "За да ја заштити матичната плоча од прав",
+      "За да го забрза дискот"
+    ],
+    "explanation": "Процесорот создава топлина додека работи, а прегревањето го забавува или оштетува.",
+    "en": {
+      "question": "Why does a processor have a heatsink and a fan?",
+      "answer": "To keep it from overheating",
+      "wrong": [
+        "To get more voltage",
+        "To protect the motherboard from dust",
+        "To speed up the disk"
+      ],
+      "explanation": "A processor produces heat while working, and overheating slows it down or damages it."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку бита има еден бајт?",
+    "answer": "8",
+    "wrong": [
+      "2",
+      "10",
+      "16"
+    ],
+    "explanation": "Со 8 бита може да се запишат 256 различни вредности, од 0 до 255.",
+    "en": {
+      "question": "How many bits are there in one byte?",
+      "answer": "8",
+      "wrong": [
+        "2",
+        "10",
+        "16"
+      ],
+      "explanation": "With 8 bits you can write 256 different values, from 0 to 255."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Кои цифри се користат во бинарниот броен систем?",
+    "answer": "0 и 1",
+    "wrong": [
+      "1 и 2",
+      "Од 0 до 7",
+      "Од 0 до 9"
+    ],
+    "explanation": "Бинарниот систем одговара на двете состојби во електронските кола: има или нема напон.",
+    "en": {
+      "question": "Which digits are used in the binary number system?",
+      "answer": "0 and 1",
+      "wrong": [
+        "1 and 2",
+        "0 to 7",
+        "0 to 9"
+      ],
+      "explanation": "The binary system matches the two states of electronic circuits: voltage or no voltage."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку изнесува бинарниот број 101 во декаден запис?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "6",
+      "101"
+    ],
+    "explanation": "1·4 + 0·2 + 1·1 = 5.",
+    "en": {
+      "question": "What is the binary number 101 in decimal?",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "6",
+        "101"
+      ],
+      "explanation": "1·4 + 0·2 + 1·1 = 5."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Како се запишува декадниот број 2 во бинарен систем?",
+    "answer": "10",
+    "wrong": [
+      "2",
+      "11",
+      "01"
+    ],
+    "explanation": "По 0 и 1 нема повеќе цифри, па бројот 2 се пишува како 10, исто како што по 9 доаѓа 10.",
+    "en": {
+      "question": "How is the decimal number 2 written in binary?",
+      "answer": "10",
+      "wrong": [
+        "2",
+        "11",
+        "01"
+      ],
+      "explanation": "After 0 and 1 there are no more digits, so 2 is written as 10, just as 10 comes after 9."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Која од овие единици е најголема?",
+    "answer": "Терабајт",
+    "wrong": [
+      "Гигабајт",
+      "Мегабајт",
+      "Килобајт"
+    ],
+    "explanation": "Редоследот е килобајт, мегабајт, гигабајт, терабајт; секоја е околу 1000 пати поголема од претходната.",
+    "en": {
+      "question": "Which of these units is the largest?",
+      "answer": "Terabyte",
+      "wrong": [
+        "Gigabyte",
+        "Megabyte",
+        "Kilobyte"
+      ],
+      "explanation": "The order is kilobyte, megabyte, gigabyte, terabyte; each is about 1000 times larger than the previous one."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Приближно колку мегабајти има во еден гигабајт?",
+    "answer": "1000",
+    "wrong": [
+      "10",
+      "100",
+      "1 000 000"
+    ],
+    "explanation": "Според меѓународниот систем 1 GB е 1000 MB, а во бинарен систем 1 GiB е 1024 MiB.",
+    "en": {
+      "question": "Approximately how many megabytes are there in one gigabyte?",
+      "answer": "1000",
+      "wrong": [
+        "10",
+        "100",
+        "1,000,000"
+      ],
+      "explanation": "In the international system 1 GB is 1000 MB; in binary units 1 GiB is 1024 MiB."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Што претставува еден пиксел?",
+    "answer": "Најмалата точка од дигитална слика",
+    "wrong": [
+      "Програма за цртање",
+      "Вид на монитор",
+      "Единица за брзина на интернет"
+    ],
+    "explanation": "Секој пиксел има своја боја, а милиони пиксели заедно ја прават сликата.",
+    "en": {
+      "question": "What is a pixel?",
+      "answer": "The smallest dot of a digital image",
+      "wrong": [
+        "A drawing program",
+        "A type of monitor",
+        "A unit of internet speed"
+      ],
+      "explanation": "Each pixel has its own colour, and millions of pixels together make up the picture."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Кој стандард доделува број на секој знак од речиси сите писма во светот?",
+    "answer": "Unicode",
+    "wrong": [
+      "JPEG",
+      "HTML",
+      "Wi-Fi"
+    ],
+    "explanation": "Благодарение на Unicode ист текст може да содржи кирилица, латиница, арапски знаци и емоџи.",
+    "en": {
+      "question": "Which standard assigns a number to every character of almost all the world's scripts?",
+      "answer": "Unicode",
+      "wrong": [
+        "JPEG",
+        "HTML",
+        "Wi-Fi"
+      ],
+      "explanation": "Thanks to Unicode the same text can contain Cyrillic, Latin and Arabic characters and emoji."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Што е софтвер?",
+    "answer": "Програмите и податоците на компјутерот",
+    "wrong": [
+      "Физичките делови на компјутерот",
+      "Уредите што се приклучуваат на USB",
+      "Меморијата и процесорот"
+    ],
+    "explanation": "Хардверот е она што може да се допре, а софтверот се програмите што работат на него.",
+    "en": {
+      "question": "What is software?",
+      "answer": "The programs and data on a computer",
+      "wrong": [
+        "The physical parts of a computer",
+        "The devices plugged into USB",
+        "The memory and the processor"
+      ],
+      "explanation": "Hardware is what you can touch, while software is the programs that run on it."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Која програма управува со хардверот и овозможува работа на другите програми?",
+    "answer": "Оперативниот систем",
+    "wrong": [
+      "Уредувачот на текст",
+      "Веб-прелистувачот",
+      "Калкулаторот"
+    ],
+    "explanation": "Windows, Linux, macOS, Android и iOS се оперативни системи.",
+    "en": {
+      "question": "Which program manages the hardware and lets other programs run?",
+      "answer": "The operating system",
+      "wrong": [
+        "The text editor",
+        "The web browser",
+        "The calculator"
+      ],
+      "explanation": "Windows, Linux, macOS, Android and iOS are operating systems."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Која од овие програми е веб-прелистувач?",
+    "answer": "Firefox",
+    "wrong": [
+      "Excel",
+      "Photoshop",
+      "Linux"
+    ],
+    "explanation": "Прелистувачот ги презема и прикажува веб-страниците; други примери се Chrome, Edge и Safari.",
+    "en": {
+      "question": "Which of these programs is a web browser?",
+      "answer": "Firefox",
+      "wrong": [
+        "Excel",
+        "Photoshop",
+        "Linux"
+      ],
+      "explanation": "A browser downloads and displays web pages; other examples are Chrome, Edge and Safari."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "За што најмногу се користи програма за табеларни пресметки, како Excel?",
+    "answer": "За пресметки и подредување податоци во табели",
+    "wrong": [
+      "За монтажа на видео",
+      "За заштита од вируси",
+      "За пишување музика"
+    ],
+    "explanation": "Во ќелиите се внесуваат броеви и формули што сами се пресметуваат.",
+    "en": {
+      "question": "What is a spreadsheet program such as Excel mainly used for?",
+      "answer": "Calculating and organising data in tables",
+      "wrong": [
+        "Editing video",
+        "Protecting against viruses",
+        "Writing music"
+      ],
+      "explanation": "Cells hold numbers and formulas that are recalculated automatically."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Што значи дека една програма е со отворен код?",
+    "answer": "Изворниот код е достапен за читање и менување",
+    "wrong": [
+      "Може да се користи само на интернет",
+      "Нема потреба од инсталација",
+      "Работи на секој оперативен систем"
+    ],
+    "explanation": "Лиценцата за отворен код дозволува кодот да се проучува, менува и дели.",
+    "en": {
+      "question": "What does it mean that a program is open source?",
+      "answer": "Its source code can be read and modified",
+      "wrong": [
+        "It can be used only online",
+        "It needs no installation",
+        "It runs on every operating system"
+      ],
+      "explanation": "An open-source licence allows the code to be studied, changed and shared."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Зошто е важно редовно да се инсталираат ажурирањата на програмите?",
+    "answer": "Поправаат грешки и безбедносни пропусти",
+    "wrong": [
+      "Ослободуваат простор на дискот",
+      "Ја продолжуваат гаранцијата на уредот",
+      "Го зголемуваат бројот на јадра"
+    ],
+    "explanation": "Многу напади користат познати пропусти за кои веќе постои исправка.",
+    "en": {
+      "question": "Why is it important to install program updates regularly?",
+      "answer": "They fix bugs and security holes",
+      "wrong": [
+        "They free up disk space",
+        "They extend the device warranty",
+        "They increase the number of cores"
+      ],
+      "explanation": "Many attacks exploit known flaws for which a fix already exists."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Што прави копчето „Undo“ (Ctrl+Z) во повеќето програми?",
+    "answer": "Ја поништува последната промена",
+    "wrong": [
+      "Ја зачувува датотеката",
+      "Печати документ",
+      "Ја затвора програмата"
+    ],
+    "explanation": "Со Ctrl+Z се враќаш чекор назад, а со Ctrl+Y најчесто се повторува поништеното.",
+    "en": {
+      "question": "What does the \"Undo\" command (Ctrl+Z) do in most programs?",
+      "answer": "It reverses the last change",
+      "wrong": [
+        "It saves the file",
+        "It prints the document",
+        "It closes the program"
+      ],
+      "explanation": "Ctrl+Z takes you one step back, and Ctrl+Y usually redoes what was undone."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Која кратенка на тастатурата најчесто служи за копирање?",
+    "answer": "Ctrl+C",
+    "wrong": [
+      "Ctrl+V",
+      "Ctrl+X",
+      "Ctrl+P"
+    ],
+    "explanation": "Ctrl+C копира, Ctrl+X сече, а Ctrl+V вметнува.",
+    "en": {
+      "question": "Which keyboard shortcut is normally used to copy?",
+      "answer": "Ctrl+C",
+      "wrong": [
+        "Ctrl+V",
+        "Ctrl+X",
+        "Ctrl+P"
+      ],
+      "explanation": "Ctrl+C copies, Ctrl+X cuts and Ctrl+V pastes."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "За што служи папката (фолдерот)?",
+    "answer": "За групирање на датотеки",
+    "wrong": [
+      "За шифрирање на датотеки",
+      "За забрзување на дискот",
+      "За споделување на интернет"
+    ],
+    "explanation": "Папките можат да содржат датотеки и други папки, па податоците се организирани како дрво.",
+    "en": {
+      "question": "What is a folder used for?",
+      "answer": "Grouping files",
+      "wrong": [
+        "Encrypting files",
+        "Speeding up the disk",
+        "Sharing on the internet"
+      ],
+      "explanation": "Folders can contain files and other folders, so data is organised like a tree."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Која наставка најчесто ја има слика?",
+    "answer": ".jpg",
+    "wrong": [
+      ".mp3",
+      ".txt",
+      ".exe"
+    ],
+    "explanation": "JPG е компримиран формат за фотографии; .mp3 е звук, .txt текст, а .exe програма.",
+    "en": {
+      "question": "Which file extension does a picture usually have?",
+      "answer": ".jpg",
+      "wrong": [
+        ".mp3",
+        ".txt",
+        ".exe"
+      ],
+      "explanation": "JPG is a compressed photo format; .mp3 is sound, .txt is text and .exe is a program."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Што е PDF?",
+    "answer": "Формат за документи што изгледаат исто на секој уред",
+    "wrong": [
+      "Вид на компјутерски вирус",
+      "Брзина на процесор",
+      "Марка на печатач"
+    ],
+    "explanation": "PDF (Portable Document Format) го задржува распоредот на страницата на секој уред.",
+    "en": {
+      "question": "What is a PDF?",
+      "answer": "A document format that looks the same on every device",
+      "wrong": [
+        "A type of computer virus",
+        "A processor speed",
+        "A brand of printer"
+      ],
+      "explanation": "PDF (Portable Document Format) preserves the page layout on every device."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Зошто датотеките се компримираат, на пример во .zip?",
+    "answer": "За да заземаат помалку простор",
+    "wrong": [
+      "За да се отвораат побрзо",
+      "За да не можат да се копираат",
+      "За да имаат подобар квалитет"
+    ],
+    "explanation": "Компресијата ги запишува повторувањата пократко, па преносот е побрз.",
+    "en": {
+      "question": "Why are files compressed, for example into a .zip?",
+      "answer": "So they take up less space",
+      "wrong": [
+        "So they open faster",
+        "So they cannot be copied",
+        "So they have better quality"
+      ],
+      "explanation": "Compression writes repetitions in a shorter form, so transfer is faster."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Што е резервна копија (бекап)?",
+    "answer": "Копија од податоците што се чува на друго место",
+    "wrong": [
+      "Најновата верзија на програмата",
+      "Скратеница до датотеката",
+      "Датотека во корпата за отпадоци"
+    ],
+    "explanation": "Ако дискот се расипе или датотеката се избрише, податоците се враќаат од копијата.",
+    "en": {
+      "question": "What is a backup?",
+      "answer": "A copy of data kept in another place",
+      "wrong": [
+        "The latest version of a program",
+        "A shortcut to a file",
+        "A file in the recycle bin"
+      ],
+      "explanation": "If the disk fails or a file is deleted, the data is restored from the copy."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Каде се чуваат датотеките кога користиш „облак“?",
+    "answer": "На сервери на друга компанија преку интернет",
+    "wrong": [
+      "Во кешот на прелистувачот",
+      "Во RAM меморијата на телефонот",
+      "На Wi-Fi рутерот дома"
+    ],
+    "explanation": "Облакот се компјутери во центри за податоци до кои се пристапува преку интернет.",
+    "en": {
+      "question": "Where are your files kept when you use \"the cloud\"?",
+      "answer": "On another company's servers over the internet",
+      "wrong": [
+        "In the browser cache",
+        "In the phone's RAM",
+        "On the Wi-Fi router at home"
+      ],
+      "explanation": "The cloud is computers in data centres that you reach over the internet."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Што е алгоритам?",
+    "answer": "Точно опишана низа чекори за решавање задача",
+    "wrong": [
+      "Уред што извршува пресметки",
+      "Грешка во програмскиот код",
+      "Збирка од податоци за корисниците"
+    ],
+    "explanation": "И рецептот за торта е алгоритам: јасни чекори по одреден редослед.",
+    "en": {
+      "question": "What is an algorithm?",
+      "answer": "A precisely described sequence of steps for solving a task",
+      "wrong": [
+        "A device that performs calculations",
+        "An error in program code",
+        "A collection of user data"
+      ],
+      "explanation": "A cake recipe is an algorithm too: clear steps in a certain order."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Кога резултатот на операцијата „И“ (AND) е точен?",
+    "answer": "Само кога двата услови се точни",
+    "wrong": [
+      "Кога барем еден услов е точен",
+      "Кога двата услови се неточни",
+      "Секогаш"
+    ],
+    "explanation": "На пример „врне И ладно е“ е точно само ако важи и едното и другото.",
+    "en": {
+      "question": "When is the result of the AND operation true?",
+      "answer": "Only when both conditions are true",
+      "wrong": [
+        "When at least one condition is true",
+        "When both conditions are false",
+        "Always"
+      ],
+      "explanation": "For example \"it is raining AND it is cold\" is true only if both hold."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Кој резултат го дава операцијата „НЕ“ (NOT) применета на „точно“?",
+    "answer": "Неточно",
+    "wrong": [
+      "Точно",
+      "1",
+      "Нема резултат"
+    ],
+    "explanation": "NOT ја превртува вредноста: точно станува неточно и обратно.",
+    "en": {
+      "question": "What result does the NOT operation give when applied to \"true\"?",
+      "answer": "False",
+      "wrong": [
+        "True",
+        "1",
+        "No result"
+      ],
+      "explanation": "NOT flips the value: true becomes false and vice versa."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Како се вика грешката во програма поради која таа не работи како што треба?",
+    "answer": "Баг",
+    "wrong": [
+      "Кеш",
+      "Пиксел",
+      "Линк"
+    ],
+    "explanation": "Процесот на пронаоѓање и поправање грешки се вика дебагирање.",
+    "en": {
+      "question": "What do we call an error in a program that makes it work incorrectly?",
+      "answer": "A bug",
+      "wrong": [
+        "A cache",
+        "A pixel",
+        "A link"
+      ],
+      "explanation": "The process of finding and fixing errors is called debugging."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Што е дијаграм на тек?",
+    "answer": "Цртеж што ги прикажува чекорите на алгоритмот",
+    "wrong": [
+      "Графикон за потрошувачка на струја",
+      "Шема на мрежните кабли",
+      "Список на сите променливи"
+    ],
+    "explanation": "Ромбовите најчесто означуваат услови, а правоаголниците постапки.",
+    "en": {
+      "question": "What is a flowchart?",
+      "answer": "A drawing that shows the steps of an algorithm",
+      "wrong": [
+        "A power consumption chart",
+        "A plan of the network cables",
+        "A list of all variables"
+      ],
+      "explanation": "Diamonds usually mark conditions and rectangles mark actions."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Како се вика јазикот со кој луѓето му пишуваат наредби на компјутерот?",
+    "answer": "Програмски јазик",
+    "wrong": [
+      "Знаковен јазик",
+      "Машински превод",
+      "Морзеова азбука"
+    ],
+    "explanation": "Примери се Python, Java и C; кодот потоа се преведува или толкува во машински наредби.",
+    "en": {
+      "question": "What is the language people use to write instructions for a computer called?",
+      "answer": "A programming language",
+      "wrong": [
+        "A sign language",
+        "Machine translation",
+        "Morse code"
+      ],
+      "explanation": "Examples are Python, Java and C; the code is then compiled or interpreted into machine instructions."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Кој англиски математичар во XIX век ја проектирал „аналитичката машина“, претходник на компјутерот?",
+    "answer": "Чарлс Бебиџ",
+    "wrong": [
+      "Исак Њутн",
+      "Томас Едисон",
+      "Александар Бел"
+    ],
+    "explanation": "Машината никогаш не била целосно изградена, но имала „мелница“ и „магацин“, слично на процесор и меморија.",
+    "en": {
+      "question": "Which 19th-century English mathematician designed the \"Analytical Engine\", a forerunner of the computer?",
+      "answer": "Charles Babbage",
+      "wrong": [
+        "Isaac Newton",
+        "Thomas Edison",
+        "Alexander Bell"
+      ],
+      "explanation": "The machine was never fully built, but it had a \"mill\" and a \"store\", similar to a processor and memory."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Која жена честопати се нарекува прва програмерка?",
+    "answer": "Ада Лавлејс",
+    "wrong": [
+      "Марија Кири",
+      "Флоренс Најтингејл",
+      "Џејн Остин"
+    ],
+    "explanation": "Во 1843 година објавила белешки со постапка според која аналитичката машина би пресметувала Бернулиеви броеви.",
+    "en": {
+      "question": "Which woman is often called the first programmer?",
+      "answer": "Ada Lovelace",
+      "wrong": [
+        "Marie Curie",
+        "Florence Nightingale",
+        "Jane Austen"
+      ],
+      "explanation": "In 1843 she published notes with a procedure for the Analytical Engine to compute Bernoulli numbers."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Како се викала големата компјутерска машина претставена во 1946 година во САД?",
+    "answer": "ENIAC",
+    "wrong": [
+      "iMac",
+      "Windows",
+      "Deep Blue"
+    ],
+    "explanation": "ENIAC имал околу 18 000 електронски цевки и заземал цела просторија.",
+    "en": {
+      "question": "What was the large computing machine unveiled in the USA in 1946 called?",
+      "answer": "ENIAC",
+      "wrong": [
+        "iMac",
+        "Windows",
+        "Deep Blue"
+      ],
+      "explanation": "ENIAC had about 18,000 vacuum tubes and filled an entire room."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Кој британски математичар помогнал во дешифрирањето на Енигма и ги поставил темелите на информатиката?",
+    "answer": "Алан Тјуринг",
+    "wrong": [
+      "Стивен Хокинг",
+      "Чарлс Дарвин",
+      "Ернест Радерфорд"
+    ],
+    "explanation": "По него се наречени Тјуринговата машина и Тјуринговата награда.",
+    "en": {
+      "question": "Which British mathematician helped break the Enigma cipher and laid the foundations of computer science?",
+      "answer": "Alan Turing",
+      "wrong": [
+        "Stephen Hawking",
+        "Charles Darwin",
+        "Ernest Rutherford"
+      ],
+      "explanation": "The Turing machine and the Turing Award are named after him."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Кои двајца пријатели ја основале компанијата Microsoft во 1975 година?",
+    "answer": "Бил Гејтс и Пол Ален",
+    "wrong": [
+      "Стив Џобс и Стив Возниак",
+      "Лери Пејџ и Сергеј Брин",
+      "Вилијам Хјулит и Дејвид Пакард"
+    ],
+    "explanation": "Нивниот прв производ бил преведувач за јазикот BASIC за компјутерот Altair.",
+    "en": {
+      "question": "Which two friends founded Microsoft in 1975?",
+      "answer": "Bill Gates and Paul Allen",
+      "wrong": [
+        "Steve Jobs and Steve Wozniak",
+        "Larry Page and Sergey Brin",
+        "William Hewlett and David Packard"
+      ],
+      "explanation": "Their first product was a BASIC interpreter for the Altair computer."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Кој го измислил World Wide Web во CERN во 1989 година?",
+    "answer": "Тим Бернерс-Ли",
+    "wrong": [
+      "Линус Торвалдс",
+      "Марк Закерберг",
+      "Стив Џобс"
+    ],
+    "explanation": "Тој ги осмислил и HTML, адресите URL и протоколот HTTP.",
+    "en": {
+      "question": "Who invented the World Wide Web at CERN in 1989?",
+      "answer": "Tim Berners-Lee",
+      "wrong": [
+        "Linus Torvalds",
+        "Mark Zuckerberg",
+        "Steve Jobs"
+      ],
+      "explanation": "He also devised HTML, URL addresses and the HTTP protocol."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Која направа за сметање со зрна на жици се користела илјадници години пред компјутерите?",
+    "answer": "Абакус",
+    "wrong": [
+      "Астролаб",
+      "Компас",
+      "Телеграф"
+    ],
+    "explanation": "Сметалката (абакус) и денес се користи за учење сметање, особено во Азија.",
+    "en": {
+      "question": "Which counting device with beads on wires was used thousands of years before computers?",
+      "answer": "The abacus",
+      "wrong": [
+        "The astrolabe",
+        "The compass",
+        "The telegraph"
+      ],
+      "explanation": "The abacus is still used today to teach arithmetic, especially in Asia."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што е интернет?",
+    "answer": "Светска мрежа од поврзани компјутерски мрежи",
+    "wrong": [
+      "Програма за прегледување страници",
+      "Еден голем компјутер што ги чува сите сајтови",
+      "Компанија што продава веб-адреси"
+    ],
+    "explanation": "Вебот е само една од услугите на интернетот, заедно со е-поштата и други.",
+    "en": {
+      "question": "What is the internet?",
+      "answer": "A worldwide network of connected computer networks",
+      "wrong": [
+        "A program for viewing pages",
+        "One large computer that stores all sites",
+        "A company that sells web addresses"
+      ],
+      "explanation": "The web is just one of the services on the internet, along with email and others."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Кој знак задолжително го има во секоја адреса за е-пошта?",
+    "answer": "@",
+    "wrong": [
+      "#",
+      "&",
+      "%"
+    ],
+    "explanation": "Пред @ е името на корисникот, а по него доменот на серверот.",
+    "en": {
+      "question": "Which character does every email address contain?",
+      "answer": "@",
+      "wrong": [
+        "#",
+        "&",
+        "%"
+      ],
+      "explanation": "The user name comes before @ and the server's domain after it."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Која од овие лозинки е најсигурна?",
+    "answer": "Долга фраза од неколку случајни зборови",
+    "wrong": [
+      "123456",
+      "Твоето име",
+      "password"
+    ],
+    "explanation": "Должината и непредвидливоста најмногу го отежнуваат погодувањето.",
+    "en": {
+      "question": "Which of these passwords is the most secure?",
+      "answer": "A long phrase of several random words",
+      "wrong": [
+        "123456",
+        "Your own name",
+        "password"
+      ],
+      "explanation": "Length and unpredictability make guessing hardest."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што мери брзината изразена во Mbps?",
+    "answer": "Колку податоци се пренесуваат во секунда",
+    "wrong": [
+      "Колку уреди се поврзани на мрежата",
+      "Колку далеку стигнува сигналот",
+      "Колку време траел преносот"
+    ],
+    "explanation": "Mbps значи мегабити во секунда; 8 Mbps се еден мегабајт во секунда.",
+    "en": {
+      "question": "What does a speed given in Mbps measure?",
+      "answer": "How much data is transferred per second",
+      "wrong": [
+        "How many devices are on the network",
+        "How far the signal reaches",
+        "How long the transfer took"
+      ],
+      "explanation": "Mbps means megabits per second; 8 Mbps is one megabyte per second."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што е линк (хиперврска) на веб-страница?",
+    "answer": "Текст или слика што води до друга страница",
+    "wrong": [
+      "Лозинка за најава",
+      "Грешка во прелистувачот",
+      "Име на сервер"
+    ],
+    "explanation": "Со клик на линкот прелистувачот ја отвора адресата запишана во него.",
+    "en": {
+      "question": "What is a link (hyperlink) on a web page?",
+      "answer": "Text or an image that leads to another page",
+      "wrong": [
+        "A login password",
+        "A browser error",
+        "The name of a server"
+      ],
+      "explanation": "Clicking a link makes the browser open the address stored in it."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што прави интернет-пребарувачот, како Google?",
+    "answer": "Наоѓа страници според внесени зборови",
+    "wrong": [
+      "Ги создава сите веб-страници",
+      "Го обезбедува Wi-Fi сигналот",
+      "Ги проверува страниците за точност"
+    ],
+    "explanation": "Пребарувачот однапред индексира милијарди страници, па одговорот стигнува за дел од секундата.",
+    "en": {
+      "question": "What does a search engine such as Google do?",
+      "answer": "It finds pages that match the words you enter",
+      "wrong": [
+        "It creates all web pages",
+        "It provides the Wi-Fi signal",
+        "It checks pages for accuracy"
+      ],
+      "explanation": "A search engine indexes billions of pages in advance, so the answer arrives in a fraction of a second."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што е антивирусна програма?",
+    "answer": "Програма што открива и отстранува штетен софтвер",
+    "wrong": [
+      "Програма што ги брише старите датотеки",
+      "Програма што го забрзува интернетот",
+      "Програма што прави резервни копии"
+    ],
+    "explanation": "Таа ги споредува датотеките со познати закани и следи сомнително однесување.",
+    "en": {
+      "question": "What is an antivirus program?",
+      "answer": "A program that detects and removes harmful software",
+      "wrong": [
+        "A program that deletes old files",
+        "A program that speeds up the internet",
+        "A program that makes backups"
+      ],
+      "explanation": "It compares files with known threats and watches for suspicious behaviour."
+    }
+  }
+]

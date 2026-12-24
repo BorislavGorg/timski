@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Структура и врски",
+    "question": "Каква е хибридизацијата на јаглеродите во етен?",
+    "answer": "sp²",
+    "wrong": [
+      "sp³",
+      "sp",
+      "dsp²"
+    ],
+    "explanation": "Аголот е околу 120°.",
+    "en": {
+      "question": "What is the hybridisation of the carbons in ethene?",
+      "answer": "sp²",
+      "wrong": [
+        "sp³",
+        "sp",
+        "dsp²"
+      ],
+      "explanation": "The angle is about 120°."
+    }
+  },
+  {
+    "category": "Структура и врски",
+    "question": "Каква е хибридизацијата на јаглеродите во етин?",
+    "answer": "sp",
+    "wrong": [
+      "sp²",
+      "sp³",
+      "sp³d"
+    ],
+    "explanation": "Молекулата е линеарна.",
+    "en": {
+      "question": "What is the hybridisation of the carbons in ethyne?",
+      "answer": "sp",
+      "wrong": [
+        "sp²",
+        "sp³",
+        "sp³d"
+      ],
+      "explanation": "The molecule is linear."
+    }
+  },
+  {
+    "category": "Структура и врски",
+    "question": "Колку σ и π врски има во етен C₂H₄?",
+    "answer": "5 σ и 1 π",
+    "wrong": [
+      "4 σ и 2 π",
+      "6 σ и 0 π",
+      "3 σ и 2 π"
+    ],
+    "explanation": "Четири C–H и една C–C сигма врска.",
+    "en": {
+      "question": "How many σ and π bonds are in ethene C₂H₄?",
+      "answer": "5 σ and 1 π",
+      "wrong": [
+        "4 σ and 2 π",
+        "6 σ and 0 π",
+        "3 σ and 2 π"
+      ],
+      "explanation": "Four C–H and one C–C sigma bond."
+    }
+  },
+  {
+    "category": "Структура и врски",
+    "question": "Која врска јаглерод–јаглерод е најкратка?",
+    "answer": "Тројната",
+    "wrong": [
+      "Двојната",
+      "Единечната",
+      "Во бензен"
+    ],
+    "explanation": "Околу 120 pm.",
+    "en": {
+      "question": "Which carbon–carbon bond is shortest?",
+      "answer": "Triple",
+      "wrong": [
+        "Double",
+        "Single",
+        "The one in benzene"
+      ],
+      "explanation": "About 120 pm."
+    }
+  },
+  {
+    "category": "Структура и врски",
+    "question": "Колку степени на незаситеност има C₆H₆?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "2",
+      "6"
+    ],
+    "explanation": "(2 · 6 + 2 − 6) : 2.",
+    "en": {
+      "question": "How many degrees of unsaturation does C₆H₆ have?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "2",
+        "6"
+      ],
+      "explanation": "(2 · 6 + 2 − 6) ÷ 2."
+    }
+  },
+  {
+    "category": "Структура и врски",
+    "question": "Кое правило ја опишува ароматичноста?",
+    "answer": "Хикеловото 4n + 2",
+    "wrong": [
+      "Марковниковото",
+      "Зајцевото",
+      "Хундовото"
+    ],
+    "explanation": "За бензен n = 1, т.е. 6 π-електрони.",
+    "en": {
+      "question": "Which rule describes aromaticity?",
+      "answer": "Hückel's 4n + 2",
+      "wrong": [
+        "Markovnikov's",
+        "Zaitsev's",
+        "Hund's"
+      ],
+      "explanation": "For benzene n = 1, i.e. 6 π electrons."
+    }
+  },
+  {
+    "category": "Структура и врски",
+    "question": "Зошто врските во бензенот се сите еднакво долги?",
+    "answer": "π-електроните се делокализирани",
+    "wrong": [
+      "Прстенот брзо се врти",
+      "Нема двојни врски воопшто",
+      "Водородите ги стегаат"
+    ],
+    "explanation": "Околу 139 pm.",
+    "en": {
+      "question": "Why are all bonds in benzene equally long?",
+      "answer": "Its π electrons are delocalised",
+      "wrong": [
+        "The ring spins fast",
+        "It has only triple bonds",
+        "Hydrogens squeeze them"
+      ],
+      "explanation": "About 139 pm."
+    }
+  },
+  {
+    "category": "Структура и врски",
+    "question": "Најстабилната конформација на циклохексан е:",
+    "answer": "столче",
+    "wrong": [
+      "чамец",
+      "рамна",
+      "извиткана чамец-форма"
+    ],
+    "explanation": "Нема затегнатост на аглите.",
+    "en": {
+      "question": "The most stable conformation of cyclohexane is:",
+      "answer": "the chair",
+      "wrong": [
+        "the boat",
+        "planar",
+        "the twist-boat"
+      ],
+      "explanation": "It has no angle strain."
+    }
+  },
+  {
+    "category": "Стереохемија",
+    "question": "Што е хирален јаглерод?",
+    "answer": "Јаглерод со четири различни групи",
+    "wrong": [
+      "Јаглерод со двојна врска",
+      "Јаглерод во прстен",
+      "Јаглерод со полнеж"
+    ],
+    "explanation": "Молекулата нема рамнина на симетрија.",
+    "en": {
+      "question": "What is a chiral carbon?",
+      "answer": "A carbon with four different groups",
+      "wrong": [
+        "A carbon with a double bond",
+        "A carbon in a ring",
+        "A charged carbon"
+      ],
+      "explanation": "The molecule lacks mirror symmetry."
+    }
+  },
+  {
+    "category": "Стереохемија",
+    "question": "Колку најмногу стереоизомери има молекула со 3 хирални центри?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "3",
+      "9"
+    ],
+    "explanation": "2³.",
+    "en": {
+      "question": "At most how many stereoisomers has a molecule with 3 chiral centres?",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "3",
+        "9"
+      ],
+      "explanation": "2³."
+    }
+  },
+  {
+    "category": "Стереохемија",
+    "question": "Енантиомерите се разликуваат по:",
+    "answer": "вртењето на поларизирана светлина",
+    "wrong": [
+      "точката на топење",
+      "моларната маса",
+      "густината"
+    ],
+    "explanation": "И по реакции со други хирални молекули.",
+    "en": {
+      "question": "Enantiomers differ in:",
+      "answer": "rotation of polarised light",
+      "wrong": [
+        "melting point",
+        "molar mass",
+        "density"
+      ],
+      "explanation": "And in reactions with other chiral molecules."
+    }
+  },
+  {
+    "category": "Стереохемија",
+    "question": "Рацемат е:",
+    "answer": "смеса 1:1 од енантиомери",
+    "wrong": [
+      "чист енантиомер",
+      "смеса од цис и транс",
+      "вид полимер"
+    ],
+    "explanation": "Оптички е неактивен.",
+    "en": {
+      "question": "A racemate is:",
+      "answer": "a 1:1 mixture of enantiomers",
+      "wrong": [
+        "a pure enantiomer",
+        "a mix of cis and trans",
+        "a kind of polymer"
+      ],
+      "explanation": "It is optically inactive."
+    }
+  },
+  {
+    "category": "Стереохемија",
+    "question": "Која трагедија од 1950-тите покажала колку е важна хиралноста на лековите?",
+    "answer": "Талидомид",
+    "wrong": [
+      "Аспирин",
+      "Пеницилин",
+      "Инсулин"
+    ],
+    "explanation": "Предизвикал тешки вродени аномалии.",
+    "en": {
+      "question": "Which 1950s tragedy showed why drug chirality matters?",
+      "answer": "Thalidomide",
+      "wrong": [
+        "Aspirin",
+        "Penicillin",
+        "Insulin"
+      ],
+      "explanation": "It caused severe birth defects."
+    }
+  },
+  {
+    "category": "Стереохемија",
+    "question": "Природните аминокиселини во протеините се:",
+    "answer": "L-облик",
+    "wrong": [
+      "D-облик",
+      "рацемат",
+      "без хиралност сите"
+    ],
+    "explanation": "Само глицинот не е хирален.",
+    "en": {
+      "question": "Natural amino acids in proteins are:",
+      "answer": "the L form",
+      "wrong": [
+        "the D form",
+        "racemic",
+        "all achiral"
+      ],
+      "explanation": "Only glycine is achiral."
+    }
+  },
+  {
+    "category": "Стереохемија",
+    "question": "Кој научник рачно ги одделил кристалите на винска киселина во 1848 година?",
+    "answer": "Луј Пастер",
+    "wrong": [
+      "Фридрих Велер",
+      "Август Кекуле",
+      "Емил Фишер"
+    ],
+    "explanation": "Почеток на стереохемијата.",
+    "en": {
+      "question": "Who separated tartaric acid crystals by hand in 1848?",
+      "answer": "Louis Pasteur",
+      "wrong": [
+        "Friedrich Wöhler",
+        "August Kekulé",
+        "Emil Fischer"
+      ],
+      "explanation": "The start of stereochemistry."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "Според Марковниковото правило, HBr + пропен главно дава:",
+    "answer": "2-бромопропан",
+    "wrong": [
+      "1-бромопропан",
+      "1,2-дибромопропан",
+      "пропан"
+    ],
+    "explanation": "Водородот оди на јаглеродот со повеќе водороди.",
+    "en": {
+      "question": "By Markovnikov's rule HBr + propene mainly gives:",
+      "answer": "2-bromopropane",
+      "wrong": [
+        "1-bromopropane",
+        "1,2-dibromopropane",
+        "propane"
+      ],
+      "explanation": "H adds to the carbon with more hydrogens."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "Со пероксид, HBr + пропен главно дава:",
+    "answer": "1-бромопропан",
+    "wrong": [
+      "2-бромопропан",
+      "пропанол",
+      "пропин"
+    ],
+    "explanation": "Радикален механизам, спротивно од Марковников.",
+    "en": {
+      "question": "With peroxide HBr + propene mainly gives:",
+      "answer": "1-bromopropane",
+      "wrong": [
+        "2-bromopropane",
+        "propanol",
+        "propyne"
+      ],
+      "explanation": "A radical, anti-Markovnikov route."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "SN2-реакцијата на хирален центар дава:",
+    "answer": "инверзија на конфигурацијата",
+    "wrong": [
+      "рацемат секогаш",
+      "задржување на конфигурацијата",
+      "двојна врска"
+    ],
+    "explanation": "Напад од спротивната страна.",
+    "en": {
+      "question": "An SN2 reaction at a chiral centre gives:",
+      "answer": "inversion of configuration",
+      "wrong": [
+        "always a racemate",
+        "retention of configuration",
+        "a double bond"
+      ],
+      "explanation": "Attack comes from the back."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "Кој супстрат најбрзо реагира по SN1?",
+    "answer": "Терциерен",
+    "wrong": [
+      "Метил",
+      "Примарен",
+      "Сите исто"
+    ],
+    "explanation": "Карбокатјонот е најстабилен.",
+    "en": {
+      "question": "Which substrate reacts fastest by SN1?",
+      "answer": "Tertiary",
+      "wrong": [
+        "Methyl",
+        "Primary",
+        "All equally"
+      ],
+      "explanation": "Its carbocation is most stable."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "Брзината на SN2 зависи од концентрацијата на:",
+    "answer": "супстратот и нуклеофилот",
+    "wrong": [
+      "само супстратот",
+      "само нуклеофилот",
+      "растворувачот само"
+    ],
+    "explanation": "Реакција од втор ред.",
+    "en": {
+      "question": "The rate of SN2 depends on the concentration of:",
+      "answer": "the substrate and the nucleophile",
+      "wrong": [
+        "only the substrate",
+        "only the nucleophile",
+        "only the solvent"
+      ],
+      "explanation": "A second-order reaction."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "Зајцевото правило предвидува дека при елиминација главно настанува:",
+    "answer": "посупституиран алкен",
+    "wrong": [
+      "помалку супституиран алкен",
+      "алкан",
+      "алкохол"
+    ],
+    "explanation": "Тој е постабилен.",
+    "en": {
+      "question": "Zaitsev's rule predicts elimination mainly gives:",
+      "answer": "the more substituted alkene",
+      "wrong": [
+        "the less substituted alkene",
+        "an alkane",
+        "an alcohol"
+      ],
+      "explanation": "It is more stable."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "Бензенот најчесто реагира со:",
+    "answer": "електрофилна супституција",
+    "wrong": [
+      "адиција",
+      "елиминација",
+      "SN2"
+    ],
+    "explanation": "Така ја задржува ароматичноста.",
+    "en": {
+      "question": "Benzene usually reacts by:",
+      "answer": "electrophilic substitution",
+      "wrong": [
+        "addition",
+        "elimination",
+        "SN2"
+      ],
+      "explanation": "This keeps its aromaticity."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "Кој катализатор се користи за Фридел–Крафтсово алкилирање?",
+    "answer": "AlCl₃",
+    "wrong": [
+      "NaOH",
+      "Pt",
+      "KMnO₄"
+    ],
+    "explanation": "Луисова киселина.",
+    "en": {
+      "question": "Which catalyst is used in Friedel–Crafts alkylation?",
+      "answer": "AlCl₃",
+      "wrong": [
+        "NaOH",
+        "Pt",
+        "KMnO₄"
+      ],
+      "explanation": "A Lewis acid."
+    }
+  },
+  {
+    "category": "Механизми",
+    "question": "Нитро-групата на бензенов прстен насочува нова група во:",
+    "answer": "мета-положба",
+    "wrong": [
+      "орто-положба",
+      "пара-положба",
+      "само на азотот"
+    ],
+    "explanation": "Таа влече електрони.",
+    "en": {
+      "question": "A nitro group on benzene directs a new group to:",
+      "answer": "the meta position",
+      "wrong": [
+        "the ortho position",
+        "the para position",
+        "the nitrogen only"
+      ],
+      "explanation": "It withdraws electrons."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Грињаров реагенс (RMgX) + формалдехид, по хидролиза дава:",
+    "answer": "примарен алкохол",
+    "wrong": [
+      "кетон",
+      "киселина",
+      "алкен"
+    ],
+    "explanation": "Со друг алдехид настанува секундарен.",
+    "en": {
+      "question": "A Grignard reagent (RMgX) + formaldehyde, after hydrolysis, gives:",
+      "answer": "a primary alcohol",
+      "wrong": [
+        "a ketone",
+        "an acid",
+        "an alkene"
+      ],
+      "explanation": "Another aldehyde gives a secondary one."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Што се добива со оксидација на секундарен алкохол?",
+    "answer": "Кетон",
+    "wrong": [
+      "Алдехид",
+      "Карбоксилна киселина",
+      "Етер"
+    ],
+    "explanation": "Пропан-2-ол → пропанон.",
+    "en": {
+      "question": "What does oxidation of a secondary alcohol give?",
+      "answer": "A ketone",
+      "wrong": [
+        "An aldehyde",
+        "A carboxylic acid",
+        "An ether"
+      ],
+      "explanation": "Propan-2-ol → propanone."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Терциерен алкохол со блага оксидација:",
+    "answer": "не реагира",
+    "wrong": [
+      "дава кетон",
+      "дава киселина",
+      "дава алдехид"
+    ],
+    "explanation": "Нема водород на јаглеродот со OH.",
+    "en": {
+      "question": "A tertiary alcohol under mild oxidation:",
+      "answer": "does not react",
+      "wrong": [
+        "gives a ketone",
+        "gives an acid",
+        "gives an aldehyde"
+      ],
+      "explanation": "The OH carbon has no hydrogen."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Дилс–Алдеровата реакција спојува:",
+    "answer": "диен и диенофил",
+    "wrong": [
+      "два алкохола",
+      "киселина и база",
+      "алкан и хлор"
+    ],
+    "explanation": "Настанува шесточлен прстен.",
+    "en": {
+      "question": "The Diels–Alder reaction joins:",
+      "answer": "a diene and a dienophile",
+      "wrong": [
+        "two alcohols",
+        "an acid and a base",
+        "an alkane and chlorine"
+      ],
+      "explanation": "A six-membered ring forms."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Кој реагенс селективно редуцира кетон до алкохол?",
+    "answer": "NaBH₄",
+    "wrong": [
+      "KMnO₄",
+      "Br₂",
+      "HCl"
+    ],
+    "explanation": "Поблаг од LiAlH₄.",
+    "en": {
+      "question": "Which reagent selectively reduces a ketone to an alcohol?",
+      "answer": "NaBH₄",
+      "wrong": [
+        "KMnO₄",
+        "Br₂",
+        "HCl"
+      ],
+      "explanation": "Milder than LiAlH₄."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Озонолиза на алкен ја раскинува:",
+    "answer": "двојната врска и дава карбонили",
+    "wrong": [
+      "единечната C–H врска",
+      "метил-групата",
+      "OH-групата"
+    ],
+    "explanation": "Се користи за одредување на структура.",
+    "en": {
+      "question": "Ozonolysis of an alkene breaks:",
+      "answer": "the double bond, giving carbonyls",
+      "wrong": [
+        "a single C–H bond",
+        "the methyl group",
+        "the OH group"
+      ],
+      "explanation": "It helps determine structure."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Јодоформ-тест (жолт талог) е позитивен за:",
+    "answer": "метил кетони",
+    "wrong": [
+      "сите алкани",
+      "бензен",
+      "етери"
+    ],
+    "explanation": "И за етанол.",
+    "en": {
+      "question": "The iodoform test (yellow precipitate) is positive for:",
+      "answer": "methyl ketones",
+      "wrong": [
+        "all alkanes",
+        "benzene",
+        "ethers"
+      ],
+      "explanation": "And for ethanol."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Вкрстено спојување со паладиум (Сузуки) донело Нобелова награда во:",
+    "answer": "2010",
+    "wrong": [
+      "1990",
+      "2020",
+      "1970"
+    ],
+    "explanation": "Хек, Негиши и Сузуки.",
+    "en": {
+      "question": "Palladium cross-coupling (Suzuki) won the Nobel Prize in:",
+      "answer": "2010",
+      "wrong": [
+        "1990",
+        "2020",
+        "1970"
+      ],
+      "explanation": "Heck, Negishi and Suzuki."
+    }
+  },
+  {
+    "category": "Киселост и својства",
+    "question": "Која киселина е најсилна?",
+    "answer": "Трифлуорооцетна",
+    "wrong": [
+      "Оцетна",
+      "Хлорооцетна",
+      "Пропанска"
+    ],
+    "explanation": "Флуорот силно влече електрони.",
+    "en": {
+      "question": "Which acid is the strongest?",
+      "answer": "Trifluoroacetic",
+      "wrong": [
+        "Acetic",
+        "Chloroacetic",
+        "Propanoic"
+      ],
+      "explanation": "Fluorine strongly withdraws electrons."
+    }
+  },
+  {
+    "category": "Киселост и својства",
+    "question": "Зошто фенолот е покисел од етанолот?",
+    "answer": "Анјонот е стабилизиран со резонанца",
+    "wrong": [
+      "Фенолот е потежок",
+      "Етанолот нема OH",
+      "Фенолот е јонско соединение"
+    ],
+    "explanation": "Полнежот се распределува по прстенот.",
+    "en": {
+      "question": "Why is phenol more acidic than ethanol?",
+      "answer": "Its anion is stabilised by resonance",
+      "wrong": [
+        "Phenol is heavier",
+        "Ethanol has no OH",
+        "Phenol is ionic"
+      ],
+      "explanation": "The charge spreads over the ring."
+    }
+  },
+  {
+    "category": "Киселост и својства",
+    "question": "Зошто етанолот врие на повисока температура од диметил етер?",
+    "answer": "Гради водородни врски",
+    "wrong": [
+      "Има поголема маса",
+      "Има јонски врски",
+      "Е ароматичен"
+    ],
+    "explanation": "78 °C наспроти −24 °C.",
+    "en": {
+      "question": "Why does ethanol boil higher than dimethyl ether?",
+      "answer": "It forms hydrogen bonds",
+      "wrong": [
+        "It has a greater mass",
+        "It has ionic bonds",
+        "It is aromatic"
+      ],
+      "explanation": "78 °C against −24 °C."
+    }
+  },
+  {
+    "category": "Киселост и својства",
+    "question": "Кој изомер на пентанот врие најниско?",
+    "answer": "2,2-диметилпропан",
+    "wrong": [
+      "n-пентан",
+      "2-метилбутан",
+      "Сите исто"
+    ],
+    "explanation": "Најкомпактен, најмала допирна површина.",
+    "en": {
+      "question": "Which pentane isomer boils lowest?",
+      "answer": "2,2-dimethylpropane",
+      "wrong": [
+        "n-pentane",
+        "2-methylbutane",
+        "All the same"
+      ],
+      "explanation": "The most compact, with least contact area."
+    }
+  },
+  {
+    "category": "Киселост и својства",
+    "question": "Аминокиселина на својата изоелектрична точка е:",
+    "answer": "цвитерјон со вкупен полнеж нула",
+    "wrong": [
+      "само катјон",
+      "само анјон",
+      "гас"
+    ],
+    "explanation": "Има –NH₃⁺ и –COO⁻.",
+    "en": {
+      "question": "An amino acid at its isoelectric point is:",
+      "answer": "a zwitterion with zero net charge",
+      "wrong": [
+        "only a cation",
+        "only an anion",
+        "a gas"
+      ],
+      "explanation": "It has –NH₃⁺ and –COO⁻."
+    }
+  },
+  {
+    "category": "Спектроскопија",
+    "question": "Силна IR-лента кај 1 700 cm⁻¹ укажува на:",
+    "answer": "C=O",
+    "wrong": [
+      "O–H",
+      "C–H",
+      "C≡N"
+    ],
+    "explanation": "O–H е широка околу 3 300.",
+    "en": {
+      "question": "A strong IR band near 1,700 cm⁻¹ indicates:",
+      "answer": "C=O",
+      "wrong": [
+        "O–H",
+        "C–H",
+        "C≡N"
+      ],
+      "explanation": "O–H is broad near 3,300."
+    }
+  },
+  {
+    "category": "Спектроскопија",
+    "question": "Колку сигнали дава ¹H NMR спектарот на етанол (без размена)?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "6",
+      "1"
+    ],
+    "explanation": "CH₃, CH₂ и OH.",
+    "en": {
+      "question": "How many signals does ethanol's ¹H NMR spectrum have?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "6",
+        "1"
+      ],
+      "explanation": "CH₃, CH₂ and OH."
+    }
+  },
+  {
+    "category": "Спектроскопија",
+    "question": "Сигналот на CH₃ до CH₂ во NMR се дели на:",
+    "answer": "триплет",
+    "wrong": [
+      "дублет",
+      "квартет",
+      "синглет"
+    ],
+    "explanation": "Правило n + 1.",
+    "en": {
+      "question": "The NMR signal of CH₃ next to CH₂ splits into:",
+      "answer": "a triplet",
+      "wrong": [
+        "a doublet",
+        "a quartet",
+        "a singlet"
+      ],
+      "explanation": "The n + 1 rule."
+    }
+  },
+  {
+    "category": "Спектроскопија",
+    "question": "Масен спектар со M и M+2 во однос 3:1 укажува на:",
+    "answer": "еден атом хлор",
+    "wrong": [
+      "еден атом бром",
+      "азот",
+      "јод"
+    ],
+    "explanation": "Изотопи ³⁵Cl и ³⁷Cl.",
+    "en": {
+      "question": "A mass spectrum with M and M+2 in ratio 3:1 indicates:",
+      "answer": "one chlorine atom",
+      "wrong": [
+        "one bromine atom",
+        "nitrogen",
+        "iodine"
+      ],
+      "explanation": "Isotopes ³⁵Cl and ³⁷Cl."
+    }
+  },
+  {
+    "category": "Спектроскопија",
+    "question": "Колку сигнали во ¹³C NMR има бензенот?",
+    "answer": "1",
+    "wrong": [
+      "6",
+      "3",
+      "2"
+    ],
+    "explanation": "Сите јаглероди се еквивалентни.",
+    "en": {
+      "question": "How many ¹³C NMR signals does benzene give?",
+      "answer": "1",
+      "wrong": [
+        "6",
+        "3",
+        "2"
+      ],
+      "explanation": "All carbons are equivalent."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Циглер–Натовите катализатори овозможуваат:",
+    "answer": "стереорегуларен полипропилен",
+    "wrong": [
+      "синтеза на бензен",
+      "крекување нафта",
+      "варење целулоза"
+    ],
+    "explanation": "Нобелова награда за 1963 година.",
+    "en": {
+      "question": "Ziegler–Natta catalysts enable:",
+      "answer": "stereoregular polypropylene",
+      "wrong": [
+        "benzene synthesis",
+        "oil cracking",
+        "cellulose digestion"
+      ],
+      "explanation": "The 1963 Nobel Prize."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Кај изотактичен полипропилен метил-групите се:",
+    "answer": "сите на иста страна",
+    "wrong": [
+      "наизменично распоредени",
+      "случајно распоредени",
+      "отстранети"
+    ],
+    "explanation": "Затоа е кристален и цврст.",
+    "en": {
+      "question": "In isotactic polypropylene the methyl groups are:",
+      "answer": "all on the same side",
+      "wrong": [
+        "alternating",
+        "random",
+        "removed"
+      ],
+      "explanation": "So it is crystalline and strong."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Што се случува на температурата на стаклен премин Tg?",
+    "answer": "Полимерот од тврд станува гумест",
+    "wrong": [
+      "Полимерот согорува",
+      "Полимерот станува гас",
+      "Се создава стакло SiO₂"
+    ],
+    "explanation": "Затоа пластиката на студ пука.",
+    "en": {
+      "question": "What happens at the glass transition temperature Tg?",
+      "answer": "A hard polymer becomes rubbery",
+      "wrong": [
+        "The polymer burns",
+        "It becomes a gas",
+        "SiO₂ glass forms"
+      ],
+      "explanation": "So plastic cracks in the cold."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Спроводливи полимери (полиацетилен) — Нобелова награда во 2000 година добиле:",
+    "answer": "Хигер, Мекдајармид и Ширакава",
+    "wrong": [
+      "Вотсон, Крик и Вилкинс",
+      "Керл, Крото и Смоли",
+      "Хек, Негиши и Сузуки"
+    ],
+    "explanation": "Наизменични двојни врски и допингување.",
+    "en": {
+      "question": "The 2000 Nobel Prize for conducting polymers went to:",
+      "answer": "Heeger, MacDiarmid and Shirakawa",
+      "wrong": [
+        "Watson, Crick and Wilkins",
+        "Curl, Kroto and Smalley",
+        "Heck, Negishi and Suzuki"
+      ],
+      "explanation": "Alternating double bonds and doping."
+    }
+  },
+  {
+    "category": "Полимери",
+    "question": "Степен на полимеризација 1 000 за етен (M = 28). Колкава е моларната маса?",
+    "answer": "28 000 g/mol",
+    "wrong": [
+      "1 028 g/mol",
+      "2 800 g/mol",
+      "14 000 g/mol"
+    ],
+    "explanation": "1000 · 28.",
+    "en": {
+      "question": "The degree of polymerisation is 1,000 for ethene (M = 28). What is the molar mass?",
+      "answer": "28,000 g/mol",
+      "wrong": [
+        "1,028 g/mol",
+        "2,800 g/mol",
+        "14,000 g/mol"
+      ],
+      "explanation": "1000 · 28."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Соединение има 40% C, 6,7% H и 53,3% O. Која е емпириската формула?",
+    "answer": "CH₂O",
+    "wrong": [
+      "C₂H₅O",
+      "CHO",
+      "CH₄O"
+    ],
+    "explanation": "3,33 : 6,7 : 3,33.",
+    "en": {
+      "question": "A compound is 40% C, 6.7% H and 53.3% O. What is its empirical formula?",
+      "answer": "CH₂O",
+      "wrong": [
+        "C₂H₅O",
+        "CHO",
+        "CH₄O"
+      ],
+      "explanation": "3.33 : 6.7 : 3.33."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Емпириска формула CH₂O и моларна маса 180. Која е молекулската формула?",
+    "answer": "C₆H₁₂O₆",
+    "wrong": [
+      "C₃H₆O₃",
+      "C₂H₄O₂",
+      "C₁₂H₂₄O₁₂"
+    ],
+    "explanation": "180 : 30 = 6.",
+    "en": {
+      "question": "The empirical formula is CH₂O and molar mass 180. What is the molecular formula?",
+      "answer": "C₆H₁₂O₆",
+      "wrong": [
+        "C₃H₆O₃",
+        "C₂H₄O₂",
+        "C₁₂H₂₄O₁₂"
+      ],
+      "explanation": "180 ÷ 30 = 6."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "При согорување на јаглеводород се добиваат 3 mol CO₂ и 3 mol H₂O од 1 mol. Кој е тоа?",
+    "answer": "C₃H₆",
+    "wrong": [
+      "C₃H₈",
+      "C₃H₄",
+      "C₆H₆"
+    ],
+    "explanation": "3 C и 6 H.",
+    "en": {
+      "question": "Burning 1 mol of a hydrocarbon gives 3 mol CO₂ and 3 mol H₂O. Which is it?",
+      "answer": "C₃H₆",
+      "wrong": [
+        "C₃H₈",
+        "C₃H₄",
+        "C₆H₆"
+      ],
+      "explanation": "3 C and 6 H."
+    }
+  }
+]

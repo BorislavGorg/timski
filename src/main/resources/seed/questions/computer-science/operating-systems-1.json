@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што е оперативен систем?",
+    "answer": "Програма што управува со компјутерот и со другите програми",
+    "wrong": [
+      "Програма за уредување слики",
+      "Дел од процесорот",
+      "Веб-страница за преземање"
+    ],
+    "explanation": "Без него програмите не би можеле да користат меморија, диск и екран.",
+    "en": {
+      "question": "What is an operating system?",
+      "answer": "Software that manages the computer and other programs",
+      "wrong": [
+        "A photo editing program",
+        "A part of the processor",
+        "A download website"
+      ],
+      "explanation": "Without it programs could not use memory, disks and the screen."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој од овие е оперативен систем?",
+    "answer": "Linux",
+    "wrong": [
+      "Microsoft Word",
+      "Chrome",
+      "Facebook"
+    ],
+    "explanation": "Други примери се Windows, macOS, Android и iOS.",
+    "en": {
+      "question": "Which of these is an operating system?",
+      "answer": "Linux",
+      "wrong": [
+        "Microsoft Word",
+        "Chrome",
+        "Facebook"
+      ],
+      "explanation": "Other examples are Windows, macOS, Android and iOS."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој оперативен систем го користат iPhone телефоните?",
+    "answer": "iOS",
+    "wrong": [
+      "Android",
+      "Windows",
+      "ChromeOS"
+    ],
+    "explanation": "iOS го развива Apple само за своите уреди.",
+    "en": {
+      "question": "Which operating system do iPhones use?",
+      "answer": "iOS",
+      "wrong": [
+        "Android",
+        "Windows",
+        "ChromeOS"
+      ],
+      "explanation": "iOS is developed by Apple only for its own devices."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "На кој систем е заснован Android?",
+    "answer": "Linux",
+    "wrong": [
+      "Windows",
+      "macOS",
+      "MS-DOS"
+    ],
+    "explanation": "Android го користи јадрото на Linux.",
+    "en": {
+      "question": "Which system is Android based on?",
+      "answer": "Linux",
+      "wrong": [
+        "Windows",
+        "macOS",
+        "MS-DOS"
+      ],
+      "explanation": "Android uses the Linux kernel."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој го започнал развојот на Linux во 1991 година?",
+    "answer": "Линус Торвалдс",
+    "wrong": [
+      "Бил Гејтс",
+      "Стив Џобс",
+      "Марк Закерберг"
+    ],
+    "explanation": "Тогаш бил студент во Хелсинки.",
+    "en": {
+      "question": "Who started developing Linux in 1991?",
+      "answer": "Linus Torvalds",
+      "wrong": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Mark Zuckerberg"
+      ],
+      "explanation": "He was a student in Helsinki at the time."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што се вчитува прво кога се вклучува компјутерот?",
+    "answer": "BIOS или UEFI",
+    "wrong": [
+      "Прелистувачот",
+      "Антивирусот",
+      "Последната отворена датотека"
+    ],
+    "explanation": "Го проверува хардверот и го стартува оперативниот систем.",
+    "en": {
+      "question": "What loads first when a computer is switched on?",
+      "answer": "BIOS or UEFI",
+      "wrong": [
+        "The browser",
+        "The antivirus",
+        "The last opened file"
+      ],
+      "explanation": "It checks the hardware and starts the operating system."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е јадро (kernel)?",
+    "answer": "Главниот дел на системот што управува со хардверот",
+    "wrong": [
+      "Најголемата датотека на дискот",
+      "Дел од тастатурата",
+      "Иконата на работната површина"
+    ],
+    "explanation": "Програмите бараат услуги од јадрото, на пример читање датотека.",
+    "en": {
+      "question": "What is the kernel?",
+      "answer": "The core part of the system that manages the hardware",
+      "wrong": [
+        "The largest file on the disk",
+        "A part of the keyboard",
+        "An icon on the desktop"
+      ],
+      "explanation": "Programs ask the kernel for services, such as reading a file."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што значи дека софтверот е со отворен код?",
+    "answer": "Секој може да го види и да го менува кодот",
+    "wrong": [
+      "Работи само со интернет",
+      "Нема лозинка",
+      "Мора да се плати"
+    ],
+    "explanation": "Linux и Firefox се познати примери.",
+    "en": {
+      "question": "What does it mean that software is open source?",
+      "answer": "Anyone can view and modify the code",
+      "wrong": [
+        "It works only online",
+        "It has no password",
+        "It must be paid for"
+      ],
+      "explanation": "Linux and Firefox are well-known examples."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која верзија на Windows излезе во 2021 година?",
+    "answer": "Windows 11",
+    "wrong": [
+      "Windows 7",
+      "Windows XP",
+      "Windows 95"
+    ],
+    "explanation": "Windows 10 излезе во 2015 година.",
+    "en": {
+      "question": "Which version of Windows was released in 2021?",
+      "answer": "Windows 11",
+      "wrong": [
+        "Windows 7",
+        "Windows XP",
+        "Windows 95"
+      ],
+      "explanation": "Windows 10 was released in 2015."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е графички интерфејс?",
+    "answer": "Прозорци, икони и мени со кои се работи со глувче или допир",
+    "wrong": [
+      "Програма за цртање",
+      "Картичка за игри",
+      "Екран со висока резолуција"
+    ],
+    "explanation": "Спротивно од него е командната линија, каде наредбите се пишуваат.",
+    "en": {
+      "question": "What is a graphical interface?",
+      "answer": "Windows, icons and menus used with a mouse or touch",
+      "wrong": [
+        "A drawing program",
+        "A gaming card",
+        "A high-resolution screen"
+      ],
+      "explanation": "Its counterpart is the command line, where commands are typed."
+    }
+  },
+  {
+    "category": "Процеси и повеќезадачност",
+    "question": "Што е процес?",
+    "answer": "Програма што моментално се извршува",
+    "wrong": [
+      "Датотека на дискот",
+      "Дел од процесорот",
+      "Историја на прелистувањето"
+    ],
+    "explanation": "Иста програма може да има повеќе процеси истовремено.",
+    "en": {
+      "question": "What is a process?",
+      "answer": "A program that is currently running",
+      "wrong": [
+        "A file on the disk",
+        "A part of the processor",
+        "Browsing history"
+      ],
+      "explanation": "The same program can have several processes at once."
+    }
+  },
+  {
+    "category": "Процеси и повеќезадачност",
+    "question": "Како компјутер со едно јадро прикажува музика и пишување „истовремено“?",
+    "answer": "Брзо се префрла меѓу програмите",
+    "wrong": [
+      "Ги спојува програмите во една",
+      "Користи два екрана",
+      "Едната програма чека другата да заврши"
+    ],
+    "explanation": "Секоја програма добива мали делови од времето на процесорот.",
+    "en": {
+      "question": "How does a single-core computer play music and let you type \"at the same time\"?",
+      "answer": "It switches quickly between programs",
+      "wrong": [
+        "It merges the programs into one",
+        "It uses two screens",
+        "One program waits for the other to finish"
+      ],
+      "explanation": "Each program gets small slices of processor time."
+    }
+  },
+  {
+    "category": "Процеси и повеќезадачност",
+    "question": "Програма на Windows не реагира. Каде може да се затвори?",
+    "answer": "Во Управувачот со задачи",
+    "wrong": [
+      "Во Калкулаторот",
+      "Во Бојанка",
+      "Во Корпата"
+    ],
+    "explanation": "Се отвора со Ctrl + Shift + Esc.",
+    "en": {
+      "question": "A program on Windows is not responding. Where can it be closed?",
+      "answer": "In Task Manager",
+      "wrong": [
+        "In Calculator",
+        "In Paint",
+        "In the Recycle Bin"
+      ],
+      "explanation": "It opens with Ctrl + Shift + Esc."
+    }
+  },
+  {
+    "category": "Процеси и повеќезадачност",
+    "question": "Што најчесто се случува кога ќе снема работна меморија (RAM)?",
+    "answer": "Компјутерот станува многу бавен",
+    "wrong": [
+      "Екранот станува посветол",
+      "Дискот се брише",
+      "Се исклучува интернетот"
+    ],
+    "explanation": "Системот дел од податоците привремено ги чува на побавниот диск.",
+    "en": {
+      "question": "What usually happens when RAM runs out?",
+      "answer": "The computer becomes very slow",
+      "wrong": [
+        "The screen gets brighter",
+        "The disk is erased",
+        "The internet turns off"
+      ],
+      "explanation": "The system temporarily keeps some data on the slower disk."
+    }
+  },
+  {
+    "category": "Процеси и повеќезадачност",
+    "question": "Што се случува со податоците во RAM кога ќе се исклучи компјутерот?",
+    "answer": "Се губат",
+    "wrong": [
+      "Остануваат зачувани",
+      "Се праќаат на интернет",
+      "Се печатат"
+    ],
+    "explanation": "Затоа документот треба да се зачува на диск.",
+    "en": {
+      "question": "What happens to data in RAM when the computer is turned off?",
+      "answer": "It is lost",
+      "wrong": [
+        "It stays saved",
+        "It is sent to the internet",
+        "It is printed"
+      ],
+      "explanation": "That is why a document must be saved to disk."
+    }
+  },
+  {
+    "category": "Процеси и повеќезадачност",
+    "question": "Што е услуга (service, daemon)?",
+    "answer": "Програма што работи во позадина без прозорец",
+    "wrong": [
+      "Поправка на компјутер",
+      "Менито „Старт“",
+      "Копче на тастатурата"
+    ],
+    "explanation": "На пример, услугата за печатење чека документи.",
+    "en": {
+      "question": "What is a service (daemon)?",
+      "answer": "A program that runs in the background without a window",
+      "wrong": [
+        "A computer repair",
+        "The Start menu",
+        "A key on the keyboard"
+      ],
+      "explanation": "A printing service, for example, waits for documents."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Што покажува наставката на датотеката, на пример .jpg?",
+    "answer": "Видот на датотеката",
+    "wrong": [
+      "Големината на датотеката",
+      "Датумот на создавање",
+      "Сопственикот"
+    ],
+    "explanation": "Според неа системот избира програма за отворање.",
+    "en": {
+      "question": "What does a file extension such as .jpg show?",
+      "answer": "The type of the file",
+      "wrong": [
+        "The size of the file",
+        "The creation date",
+        "The owner"
+      ],
+      "explanation": "The system uses it to choose a program to open the file."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Која наставка обично ја има извршна програма на Windows?",
+    "answer": ".exe",
+    "wrong": [
+      ".txt",
+      ".mp3",
+      ".png"
+    ],
+    "explanation": ".txt е текст, .mp3 звук, а .png слика.",
+    "en": {
+      "question": "Which extension does an executable program on Windows usually have?",
+      "answer": ".exe",
+      "wrong": [
+        ".txt",
+        ".mp3",
+        ".png"
+      ],
+      "explanation": ".txt is text, .mp3 sound and .png an image."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Што е патека (path) на датотека?",
+    "answer": "Опис на местото каде се наоѓа",
+    "wrong": [
+      "Брзината на читање",
+      "Копија на датотеката",
+      "Нејзината содржина"
+    ],
+    "explanation": "На пример `C:\\Users\\Ana\\slika.jpg`.",
+    "en": {
+      "question": "What is a file path?",
+      "answer": "A description of where it is located",
+      "wrong": [
+        "The reading speed",
+        "A copy of the file",
+        "Its contents"
+      ],
+      "explanation": "For example `C:\\Users\\Ana\\photo.jpg`."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Каде одат избришаните датотеки на Windows прво?",
+    "answer": "Во Корпата",
+    "wrong": [
+      "На USB",
+      "Во RAM",
+      "На интернет"
+    ],
+    "explanation": "Оттаму може да се вратат додека корпата не се испразни.",
+    "en": {
+      "question": "Where do deleted files on Windows go first?",
+      "answer": "To the Recycle Bin",
+      "wrong": [
+        "To a USB stick",
+        "To RAM",
+        "To the internet"
+      ],
+      "explanation": "They can be restored from there until the bin is emptied."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Што прави форматирањето на диск?",
+    "answer": "Го подготвува и практично го празни",
+    "wrong": [
+      "Го забрзува интернетот",
+      "Ги подредува фотографиите",
+      "Прави резервна копија"
+    ],
+    "explanation": "Пред форматирање важните податоци мора да се зачуваат на друго место.",
+    "en": {
+      "question": "What does formatting a disk do?",
+      "answer": "It prepares it and effectively empties it",
+      "wrong": [
+        "It speeds up the internet",
+        "It sorts the photos",
+        "It makes a backup"
+      ],
+      "explanation": "Important data must be saved elsewhere before formatting."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Што значи ZIP-датотека?",
+    "answer": "Компресирана датотека што може да содржи повеќе други",
+    "wrong": [
+      "Датотека со вирус",
+      "Датотека само за слики",
+      "Скриена датотека"
+    ],
+    "explanation": "Погодна е за праќање повеќе документи одеднаш.",
+    "en": {
+      "question": "What is a ZIP file?",
+      "answer": "A compressed file that can hold several others",
+      "wrong": [
+        "A file with a virus",
+        "A file only for pictures",
+        "A hidden file"
+      ],
+      "explanation": "It is handy for sending several documents at once."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Кратенката Ctrl + Z обично:",
+    "answer": "го поништува последното дејство",
+    "wrong": [
+      "ја затвора програмата",
+      "ја зачувува датотеката",
+      "ја печати страницата"
+    ],
+    "explanation": "Ctrl + S зачувува, а Ctrl + P печати.",
+    "en": {
+      "question": "The shortcut Ctrl + Z usually:",
+      "answer": "undoes the last action",
+      "wrong": [
+        "closes the program",
+        "saves the file",
+        "prints the page"
+      ],
+      "explanation": "Ctrl + S saves and Ctrl + P prints."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Која кратенка префрла меѓу отворени прозорци на Windows?",
+    "answer": "Alt + Tab",
+    "wrong": [
+      "Ctrl + C",
+      "Shift + A",
+      "Ctrl + P"
+    ],
+    "explanation": "На Mac се користи Command + Tab.",
+    "en": {
+      "question": "Which shortcut switches between open windows on Windows?",
+      "answer": "Alt + Tab",
+      "wrong": [
+        "Ctrl + C",
+        "Shift + A",
+        "Ctrl + P"
+      ],
+      "explanation": "On a Mac it is Command + Tab."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Какви имиња на датотеки не се дозволени на Windows?",
+    "answer": "Со знаците ? или *",
+    "wrong": [
+      "Со броеви",
+      "Со празно место",
+      "Со големи букви"
+    ],
+    "explanation": "Забранети се и двоточката и косите црти.",
+    "en": {
+      "question": "Which file names are not allowed on Windows?",
+      "answer": "With the characters ? or *",
+      "wrong": [
+        "With digits",
+        "With a space",
+        "With capital letters"
+      ],
+      "explanation": "Colons and slashes are also forbidden."
+    }
+  },
+  {
+    "category": "Датотеки и папки",
+    "question": "Што е скратена врска (shortcut) на работната површина?",
+    "answer": "Врска кон програма или датотека",
+    "wrong": [
+      "Самата програма",
+      "Копија на целиот диск",
+      "Документ со лозинки"
+    ],
+    "explanation": "Ако се избрише врската, програмата останува инсталирана.",
+    "en": {
+      "question": "What is a shortcut on the desktop?",
+      "answer": "A link to a program or file",
+      "wrong": [
+        "The program itself",
+        "A copy of the whole disk",
+        "A document with passwords"
+      ],
+      "explanation": "If the shortcut is deleted, the program stays installed."
+    }
+  },
+  {
+    "category": "Кориснички сметки и заштита",
+    "question": "Зошто се создаваат посебни кориснички сметки на ист компјутер?",
+    "answer": "Секој да има свои датотеки и поставки",
+    "wrong": [
+      "Компјутерот да има поголем екран",
+      "Да се забрза дискот",
+      "Да работи без струја"
+    ],
+    "explanation": "Сметките можат да имаат и различни дозволи.",
+    "en": {
+      "question": "Why are separate user accounts created on one computer?",
+      "answer": "So everyone has their own files and settings",
+      "wrong": [
+        "So the computer has a larger screen",
+        "To speed up the disk",
+        "To work without power"
+      ],
+      "explanation": "Accounts can also have different permissions."
+    }
+  },
+  {
+    "category": "Кориснички сметки и заштита",
+    "question": "Што може администраторска сметка, а обична не може?",
+    "answer": "Да инсталира програми за сите корисници",
+    "wrong": [
+      "Да пишува текст",
+      "Да слуша музика",
+      "Да ја менува својата слика"
+    ],
+    "explanation": "Затоа за секојдневна работа е побезбедна обична сметка.",
+    "en": {
+      "question": "What can an administrator account do that a standard one cannot?",
+      "answer": "Install programs for all users",
+      "wrong": [
+        "Write text",
+        "Listen to music",
+        "Change its own picture"
+      ],
+      "explanation": "That is why a standard account is safer for everyday work."
+    }
+  },
+  {
+    "category": "Кориснички сметки и заштита",
+    "question": "Зошто се важни надградбите на системот?",
+    "answer": "Ги поправаат безбедносните пропусти",
+    "wrong": [
+      "Ја менуваат тастатурата",
+      "Ги бришат фотографиите",
+      "Го зголемуваат екранот"
+    ],
+    "explanation": "Многу напади користат пропусти што веќе се поправени во новата верзија.",
+    "en": {
+      "question": "Why are system updates important?",
+      "answer": "They fix security flaws",
+      "wrong": [
+        "They change the keyboard",
+        "They delete photos",
+        "They enlarge the screen"
+      ],
+      "explanation": "Many attacks use flaws that are already fixed in the newer version."
+    }
+  },
+  {
+    "category": "Кориснички сметки и заштита",
+    "question": "Од каде е најбезбедно да се преземе програма?",
+    "answer": "Од официјалниот сајт или продавница",
+    "wrong": [
+      "Од непозната порака",
+      "Од прв оглас во пребарувачот",
+      "Од приколка кон спам"
+    ],
+    "explanation": "Изменети верзии од други места може да содржат вирус.",
+    "en": {
+      "question": "Where is it safest to download a program from?",
+      "answer": "The official site or store",
+      "wrong": [
+        "An unknown message",
+        "The first advert in a search engine",
+        "A spam attachment"
+      ],
+      "explanation": "Modified versions from elsewhere may contain a virus."
+    }
+  },
+  {
+    "category": "Кориснички сметки и заштита",
+    "question": "Што прави заклучувањето на екранот (Windows + L)?",
+    "answer": "Бара лозинка, а програмите остануваат отворени",
+    "wrong": [
+      "Го исклучува компјутерот",
+      "Ги затвора сите програми",
+      "Ги брише отворените документи"
+    ],
+    "explanation": "Корисно е кога се оддалечуваш од компјутерот на работа.",
+    "en": {
+      "question": "What does locking the screen (Windows + L) do?",
+      "answer": "It asks for a password while programs stay open",
+      "wrong": [
+        "It shuts down the computer",
+        "It closes all programs",
+        "It deletes open documents"
+      ],
+      "explanation": "It is useful when you step away from a computer at work."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Која наредба на Linux ги прикажува датотеките во папката?",
+    "answer": "`ls`",
+    "wrong": [
+      "`cd`",
+      "`rm`",
+      "`pwd`"
+    ],
+    "explanation": "На Windows во командната линија се користи `dir`.",
+    "en": {
+      "question": "Which Linux command lists the files in a folder?",
+      "answer": "`ls`",
+      "wrong": [
+        "`cd`",
+        "`rm`",
+        "`pwd`"
+      ],
+      "explanation": "In the Windows command prompt it is `dir`."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Што прави наредбата `cd`?",
+    "answer": "Преминува во друга папка",
+    "wrong": [
+      "Копира диск",
+      "Ја брише папката",
+      "Го чисти екранот"
+    ],
+    "explanation": "Кратенка е од „change directory“.",
+    "en": {
+      "question": "What does the `cd` command do?",
+      "answer": "It moves to another folder",
+      "wrong": [
+        "It copies a disk",
+        "It deletes the folder",
+        "It clears the screen"
+      ],
+      "explanation": "It is short for \"change directory\"."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Која наредба создава нова папка?",
+    "answer": "`mkdir`",
+    "wrong": [
+      "`touch`",
+      "`cat`",
+      "`echo`"
+    ],
+    "explanation": "Кратенка е од „make directory“.",
+    "en": {
+      "question": "Which command creates a new folder?",
+      "answer": "`mkdir`",
+      "wrong": [
+        "`touch`",
+        "`cat`",
+        "`echo`"
+      ],
+      "explanation": "It is short for \"make directory\"."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Со која наредба на Linux внимателно се ракува бидејќи брише без корпа?",
+    "answer": "`rm`",
+    "wrong": [
+      "`ls`",
+      "`man`",
+      "`date`"
+    ],
+    "explanation": "Избришаното со `rm` обично не може лесно да се врати.",
+    "en": {
+      "question": "Which Linux command needs care because it deletes without a recycle bin?",
+      "answer": "`rm`",
+      "wrong": [
+        "`ls`",
+        "`man`",
+        "`date`"
+      ],
+      "explanation": "What `rm` deletes usually cannot be easily restored."
+    }
+  },
+  {
+    "category": "Командна линија",
+    "question": "Што покажува `pwd`?",
+    "answer": "Тековната папка",
+    "wrong": [
+      "Лозинката на корисникот",
+      "Слободниот простор",
+      "Списокот на процеси"
+    ],
+    "explanation": "Кратенка е од „print working directory“.",
+    "en": {
+      "question": "What does `pwd` show?",
+      "answer": "The current folder",
+      "wrong": [
+        "The user's password",
+        "Free space",
+        "The list of processes"
+      ],
+      "explanation": "It is short for \"print working directory\"."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Компјутерот работи бавно по пет дена без исклучување. Што е наједноставно да се проба?",
+    "answer": "Рестартирање",
+    "wrong": [
+      "Купување нов екран",
+      "Бришење на системот",
+      "Менување на тастатурата"
+    ],
+    "explanation": "Рестартирањето ја ослободува меморијата и ги завршува заглавените процеси.",
+    "en": {
+      "question": "A computer is slow after five days without being turned off. What is the simplest thing to try?",
+      "answer": "Restarting",
+      "wrong": [
+        "Buying a new screen",
+        "Deleting the system",
+        "Changing the keyboard"
+      ],
+      "explanation": "A restart frees memory and ends stuck processes."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Која е разликата меѓу „спиење“ и исклучување?",
+    "answer": "При спиење отворените програми остануваат во меморијата",
+    "wrong": [
+      "При спиење компјутерот троши повеќе струја",
+      "Исклучувањето ги чува отворените прозорци",
+      "Нема разлика"
+    ],
+    "explanation": "Затоа од спиење се враќа за неколку секунди.",
+    "en": {
+      "question": "What is the difference between \"sleep\" and shutting down?",
+      "answer": "In sleep, open programs stay in memory",
+      "wrong": [
+        "In sleep the computer uses more power",
+        "Shutting down keeps windows open",
+        "There is no difference"
+      ],
+      "explanation": "That is why it wakes up within a few seconds."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Дискот е речиси полн. Што прво има смисла да се направи?",
+    "answer": "Да се избришат непотребни големи датотеки",
+    "wrong": [
+      "Да се намали светлината на екранот",
+      "Да се исклучи звукот",
+      "Да се смени позадината"
+    ],
+    "explanation": "Често најмногу место зафаќаат видеа и папката за преземања.",
+    "en": {
+      "question": "The disk is almost full. What makes sense to do first?",
+      "answer": "Delete large unneeded files",
+      "wrong": [
+        "Dim the screen",
+        "Turn off the sound",
+        "Change the wallpaper"
+      ],
+      "explanation": "Videos and the downloads folder often take the most space."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Колку гигабајти има еден терабајт, приближно?",
+    "answer": "1000",
+    "wrong": [
+      "100",
+      "10",
+      "10 000"
+    ],
+    "explanation": "Во бинарна мерка се 1024.",
+    "en": {
+      "question": "About how many gigabytes are in one terabyte?",
+      "answer": "1000",
+      "wrong": [
+        "100",
+        "10",
+        "10,000"
+      ],
+      "explanation": "In binary units it is 1024."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Кој диск нема подвижни делови и е побрз?",
+    "answer": "SSD",
+    "wrong": [
+      "HDD",
+      "DVD",
+      "Дискета"
+    ],
+    "explanation": "Системот на SSD се вклучува многу побрзо.",
+    "en": {
+      "question": "Which disk has no moving parts and is faster?",
+      "answer": "SSD",
+      "wrong": [
+        "HDD",
+        "DVD",
+        "Floppy disk"
+      ],
+      "explanation": "A system on an SSD starts much faster."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Кој систем се користи на најголем дел од веб-серверите и суперкомпјутерите?",
+    "answer": "Linux",
+    "wrong": [
+      "Windows 11",
+      "iOS",
+      "Android"
+    ],
+    "explanation": "Сите 500 најбрзи суперкомпјутери користат Linux од 2017 година.",
+    "en": {
+      "question": "Which system runs on most web servers and supercomputers?",
+      "answer": "Linux",
+      "wrong": [
+        "Windows 11",
+        "iOS",
+        "Android"
+      ],
+      "explanation": "All of the 500 fastest supercomputers have used Linux since 2017."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Со што се отвора менито „Старт“ на Windows преку тастатура?",
+    "answer": "Со копчето Windows",
+    "wrong": [
+      "Со копчето Esc",
+      "Со копчето Tab",
+      "Со копчето Delete"
+    ],
+    "explanation": "Потоа веднаш може да се почне со пишување за да се побара програма.",
+    "en": {
+      "question": "What opens the Start menu on Windows from the keyboard?",
+      "answer": "The Windows key",
+      "wrong": [
+        "The Esc key",
+        "The Tab key",
+        "The Delete key"
+      ],
+      "explanation": "You can then start typing at once to search for a program."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Што прави Ctrl + C, па Ctrl + V?",
+    "answer": "Го копира избраното и го вметнува",
+    "wrong": [
+      "Го брише избраното и го враќа",
+      "Го затвора и го отвора прозорецот",
+      "Го зачувува и го печати документот"
+    ],
+    "explanation": "Со Ctrl + X избраното се сече наместо да се копира.",
+    "en": {
+      "question": "What does Ctrl + C followed by Ctrl + V do?",
+      "answer": "It copies the selection and pastes it",
+      "wrong": [
+        "It deletes the selection and restores it",
+        "It closes and reopens the window",
+        "It saves and prints the document"
+      ],
+      "explanation": "Ctrl + X cuts the selection instead of copying it."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Програма бара „Мора да се рестартира за да заврши надградбата“. Зошто?",
+    "answer": "Датотеките што се користат не може да се заменат додека системот работи",
+    "wrong": [
+      "Екранот мора да се олади",
+      "Интернетот мора да се исклучи",
+      "Лозинката мора да се смени"
+    ],
+    "explanation": "При рестарт старите датотеки се заменуваат пред да бидат отворени.",
+    "en": {
+      "question": "A program says \"Restart to finish updating\". Why?",
+      "answer": "Files in use cannot be replaced while the system is running",
+      "wrong": [
+        "The screen must cool down",
+        "The internet must be turned off",
+        "The password must be changed"
+      ],
+      "explanation": "During the restart the old files are replaced before they are opened."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Кој систем го користат лаптопите Chromebook?",
+    "answer": "ChromeOS",
+    "wrong": [
+      "macOS",
+      "Windows Phone",
+      "Ubuntu Touch"
+    ],
+    "explanation": "Најголем дел од работата се одвива во прелистувачот.",
+    "en": {
+      "question": "Which system do Chromebook laptops use?",
+      "answer": "ChromeOS",
+      "wrong": [
+        "macOS",
+        "Windows Phone",
+        "Ubuntu Touch"
+      ],
+      "explanation": "Most of the work happens in the browser."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Што е дистрибуција на Linux?",
+    "answer": "Готов систем составен од јадрото и програми, на пример Ubuntu",
+    "wrong": [
+      "Продавница за компјутери",
+      "Кабел за поврзување",
+      "Верзија на Windows"
+    ],
+    "explanation": "Други познати дистрибуции се Fedora, Debian и Mint.",
+    "en": {
+      "question": "What is a Linux distribution?",
+      "answer": "A complete system made of the kernel and programs, such as Ubuntu",
+      "wrong": [
+        "A computer shop",
+        "A connecting cable",
+        "A version of Windows"
+      ],
+      "explanation": "Other well-known distributions are Fedora, Debian and Mint."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Каде во Windows се менуваат звукот, екранот и јазикот?",
+    "answer": "Во Поставки (Settings)",
+    "wrong": [
+      "Во Корпата",
+      "Во Бележник",
+      "Во Калкулатор"
+    ],
+    "explanation": "Се отвора со Windows + I.",
+    "en": {
+      "question": "Where in Windows do you change sound, display and language?",
+      "answer": "In Settings",
+      "wrong": [
+        "In the Recycle Bin",
+        "In Notepad",
+        "In Calculator"
+      ],
+      "explanation": "It opens with Windows + I."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Кој оперативен систем пред Windows работел само со пишување наредби?",
+    "answer": "MS-DOS",
+    "wrong": [
+      "Android",
+      "iOS",
+      "ChromeOS"
+    ],
+    "explanation": "Првите верзии на Windows всушност се стартувале од MS-DOS.",
+    "en": {
+      "question": "Which operating system before Windows worked only with typed commands?",
+      "answer": "MS-DOS",
+      "wrong": [
+        "Android",
+        "iOS",
+        "ChromeOS"
+      ],
+      "explanation": "The first versions of Windows were actually started from MS-DOS."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Телефонот дозволува апликацијата да користи камера само ако се согласиш. Што е тоа?",
+    "answer": "Дозвола за апликација",
+    "wrong": [
+      "Резервна копија",
+      "Драјвер",
+      "Ажурирање"
+    ],
+    "explanation": "Дозволата може подоцна да се одземе во поставките.",
+    "en": {
+      "question": "A phone lets an app use the camera only if you agree. What is this?",
+      "answer": "An app permission",
+      "wrong": [
+        "A backup",
+        "A driver",
+        "An update"
+      ],
+      "explanation": "The permission can be withdrawn later in the settings."
+    }
+  }
+]

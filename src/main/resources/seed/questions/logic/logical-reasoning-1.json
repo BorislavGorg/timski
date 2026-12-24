@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Подредување",
+    "question": "Петар е повисок од Јана, а Јана е повисока од Стефан. Кој е највисок?",
+    "answer": "Петар",
+    "wrong": [
+      "Јана",
+      "Стефан",
+      "Не може да се знае"
+    ],
+    "explanation": "Петар > Јана > Стефан.",
+    "en": {
+      "question": "Petar is taller than Jana, and Jana is taller than Stefan. Who is the tallest?",
+      "answer": "Petar",
+      "wrong": [
+        "Jana",
+        "Stefan",
+        "It cannot be known"
+      ],
+      "explanation": "Petar > Jana > Stefan."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Црвеното возило е пред синото, а зеленото е зад синото. Кое е последно?",
+    "answer": "Зеленото",
+    "wrong": [
+      "Црвеното",
+      "Синото",
+      "Не може да се знае"
+    ],
+    "explanation": "Редослед: црвено, сино, зелено.",
+    "en": {
+      "question": "The red car is ahead of the blue one and the green is behind the blue. Which is last?",
+      "answer": "The green",
+      "wrong": [
+        "The red",
+        "The blue",
+        "It cannot be known"
+      ],
+      "explanation": "Order: red, blue, green."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "На трка Мила го престигна вториот. На кое место е сега?",
+    "answer": "Второ",
+    "wrong": [
+      "Прво",
+      "Трето",
+      "Четврто"
+    ],
+    "explanation": "Го зазема местото на оној што го престигнала.",
+    "en": {
+      "question": "In a race Mila overtakes the runner in second place. What place is she in now?",
+      "answer": "Second",
+      "wrong": [
+        "First",
+        "Third",
+        "Fourth"
+      ],
+      "explanation": "She takes the place of the person she passed."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Во ред од 10 лица Ива е седма од напред. Колкава е по ред од назад?",
+    "answer": "Четврта",
+    "wrong": [
+      "Трета",
+      "Седма",
+      "Петта"
+    ],
+    "explanation": "10 − 7 + 1.",
+    "en": {
+      "question": "In a queue of 10 people Iva is seventh from the front. What is her position from the back?",
+      "answer": "Fourth",
+      "wrong": [
+        "Third",
+        "Seventh",
+        "Fifth"
+      ],
+      "explanation": "10 − 7 + 1."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Од две лица, Дино не е постариот. Другиот е Филип. Кој е помлад?",
+    "answer": "Дино",
+    "wrong": [
+      "Филип",
+      "Врсници се",
+      "Не може да се знае"
+    ],
+    "explanation": "Ако не е постариот од двајцата, тогаш е помладиот.",
+    "en": {
+      "question": "Of two people, Dino is not the older one. The other is Filip. Who is younger?",
+      "answer": "Dino",
+      "wrong": [
+        "Filip",
+        "They are the same age",
+        "It cannot be known"
+      ],
+      "explanation": "Of the two, not the older means the younger."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Книгата А е потешка од Б, а В е потешка од А. Која е најлесна?",
+    "answer": "Б",
+    "wrong": [
+      "А",
+      "В",
+      "Не може да се знае"
+    ],
+    "explanation": "В > А > Б.",
+    "en": {
+      "question": "Book A is heavier than B, and C is heavier than A. Which is the lightest?",
+      "answer": "B",
+      "wrong": [
+        "A",
+        "C",
+        "It cannot be known"
+      ],
+      "explanation": "C > A > B."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Лифтот оди од 3. кат нагоре за 4, па надолу за 2. На кој кат е?",
+    "answer": "5",
+    "wrong": [
+      "7",
+      "9",
+      "3"
+    ],
+    "explanation": "3 + 4 − 2.",
+    "en": {
+      "question": "A lift goes from floor 3 up by 4, then down by 2. Which floor is it on?",
+      "answer": "5",
+      "wrong": [
+        "7",
+        "9",
+        "3"
+      ],
+      "explanation": "3 + 4 − 2."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Гоце стигна пред Дамјан, а Дамјан по Тања. Што е сигурно?",
+    "answer": "Дамјан не е прв",
+    "wrong": [
+      "Гоце е прв",
+      "Тања е прва",
+      "Гоце стигна пред Тања"
+    ],
+    "explanation": "За Гоце и Тања меѓусебе не се знае.",
+    "en": {
+      "question": "Goce arrived before Damjan, and Damjan after Tanja. What is certain?",
+      "answer": "Damjan is not first",
+      "wrong": [
+        "Goce is first",
+        "Tanja is first",
+        "Goce arrived before Tanja"
+      ],
+      "explanation": "Nothing is said about Goce and Tanja relative to each other."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Сите кучиња лаат. Рекс е куче. Што следува?",
+    "answer": "Рекс лае",
+    "wrong": [
+      "Сите што лаат се кучиња",
+      "Рекс е голем",
+      "Рекс не лае"
+    ],
+    "explanation": "Правилото важи за секое куче.",
+    "en": {
+      "question": "All dogs bark. Rex is a dog. What follows?",
+      "answer": "Rex barks",
+      "wrong": [
+        "Everything that barks is a dog",
+        "Rex is big",
+        "Rex does not bark"
+      ],
+      "explanation": "The rule holds for every dog."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Ниту една риба не лета. Скушата е риба. Што следува?",
+    "answer": "Скушата не лета",
+    "wrong": [
+      "Скушата лета",
+      "Сите што не летаат се риби",
+      "Скушата е птица"
+    ],
+    "explanation": "Правилото ја вклучува и скушата.",
+    "en": {
+      "question": "No fish flies. A mackerel is a fish. What follows?",
+      "answer": "A mackerel does not fly",
+      "wrong": [
+        "A mackerel flies",
+        "Everything that does not fly is a fish",
+        "A mackerel is a bird"
+      ],
+      "explanation": "The rule includes the mackerel."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Сите автобуси се возила. Некои возила се сини. Дали мора некој автобус да е син?",
+    "answer": "Не мора",
+    "wrong": [
+      "Да, мора",
+      "Да, сите се сини",
+      "Ниту еден не е син"
+    ],
+    "explanation": "Сините возила може да се само автомобили.",
+    "en": {
+      "question": "All buses are vehicles. Some vehicles are blue. Must some bus be blue?",
+      "answer": "Not necessarily",
+      "wrong": [
+        "Yes, it must",
+        "Yes, all are blue",
+        "None is blue"
+      ],
+      "explanation": "The blue vehicles may all be cars."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Во сабота продавницата не работи. Денес работи. Што следува?",
+    "answer": "Денес не е сабота",
+    "wrong": [
+      "Денес е недела",
+      "Денес е сабота",
+      "Утре е сабота"
+    ],
+    "explanation": "Да беше сабота, ќе беше затворена.",
+    "en": {
+      "question": "The shop is closed on Saturdays. It is open today. What follows?",
+      "answer": "Today is not Saturday",
+      "wrong": [
+        "Today is Sunday",
+        "Today is Saturday",
+        "Tomorrow is Saturday"
+      ],
+      "explanation": "On a Saturday it would be closed."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Во секоја кутија има топче. Имаме 5 кутии. Што сигурно важи?",
+    "answer": "Има најмалку 5 топчиња",
+    "wrong": [
+      "Има точно 5 топчиња",
+      "Топчињата се исти",
+      "Има најмногу 5 топчиња"
+    ],
+    "explanation": "Во некоја може да има и повеќе од едно.",
+    "en": {
+      "question": "Every box contains a ball. We have 5 boxes. What must be true?",
+      "answer": "There are at least 5 balls",
+      "wrong": [
+        "There are exactly 5 balls",
+        "The balls are identical",
+        "There are at most 5 balls"
+      ],
+      "explanation": "Some box may hold more than one."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Само членовите имаат картичка. Лина има картичка. Што следува?",
+    "answer": "Лина е член",
+    "wrong": [
+      "Лина не е член",
+      "Сите членови се Лина",
+      "Лина ја нашла картичката"
+    ],
+    "explanation": "Без членство нема картичка.",
+    "en": {
+      "question": "Only members have a card. Lina has a card. What follows?",
+      "answer": "Lina is a member",
+      "wrong": [
+        "Lina is not a member",
+        "Every member is Lina",
+        "Lina found the card"
+      ],
+      "explanation": "Without membership there is no card."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Ако е вторник, Ана оди на пливање. Денес Ана не отиде на пливање. Што следува?",
+    "answer": "Денес не е вторник",
+    "wrong": [
+      "Денес е среда",
+      "Ана е болна",
+      "Денес е вторник"
+    ],
+    "explanation": "Во вторник сигурно би отишла.",
+    "en": {
+      "question": "If it is Tuesday, Ana goes swimming. Today Ana did not go. What follows?",
+      "answer": "Today is not Tuesday",
+      "wrong": [
+        "Today is Wednesday",
+        "Ana is ill",
+        "Today is Tuesday"
+      ],
+      "explanation": "On a Tuesday she would surely have gone."
+    }
+  },
+  {
+    "category": "Семејни врски",
+    "question": "Мајката на татко ми ми е:",
+    "answer": "баба",
+    "wrong": [
+      "тетка",
+      "мајка",
+      "сестра"
+    ],
+    "explanation": "Таа е родител на мојот родител.",
+    "en": {
+      "question": "My father's mother is my:",
+      "answer": "grandmother",
+      "wrong": [
+        "aunt",
+        "mother",
+        "sister"
+      ],
+      "explanation": "She is my parent's parent."
+    }
+  },
+  {
+    "category": "Семејни врски",
+    "question": "Синот на сестра ми ми е:",
+    "answer": "внук",
+    "wrong": [
+      "братучед",
+      "брат",
+      "вујко"
+    ],
+    "explanation": "Децата на сестрата се внуци (сестриници).",
+    "en": {
+      "question": "My sister's son is my:",
+      "answer": "nephew",
+      "wrong": [
+        "cousin",
+        "brother",
+        "uncle"
+      ],
+      "explanation": "A sibling's son is a nephew."
+    }
+  },
+  {
+    "category": "Семејни врски",
+    "question": "Ќерката на дедо ми, а не ми е тетка, ми е:",
+    "answer": "мајка",
+    "wrong": [
+      "сестра",
+      "баба",
+      "братучетка"
+    ],
+    "explanation": "Дедото има деца: родителот и неговите браќа и сестри.",
+    "en": {
+      "question": "My grandfather's daughter, who is not my aunt, is my:",
+      "answer": "mother",
+      "wrong": [
+        "sister",
+        "grandmother",
+        "cousin"
+      ],
+      "explanation": "A grandfather's children are my parent and their siblings."
+    }
+  },
+  {
+    "category": "Семејни врски",
+    "question": "Секој од тројцата браќа има една сестра. Колку деца има семејството најмалку?",
+    "answer": "4",
+    "wrong": [
+      "6",
+      "3",
+      "5"
+    ],
+    "explanation": "Сестрата им е заедничка.",
+    "en": {
+      "question": "Each of three brothers has one sister. What is the least number of children in the family?",
+      "answer": "4",
+      "wrong": [
+        "6",
+        "3",
+        "5"
+      ],
+      "explanation": "They share the same sister."
+    }
+  },
+  {
+    "category": "Семејни врски",
+    "question": "Два татка и два сина поделиле 3 јаболка и секој добил по едно. Како?",
+    "answer": "Биле дедо, татко и син",
+    "wrong": [
+      "Едното го пресекле",
+      "Еден не добил",
+      "Биле четворица"
+    ],
+    "explanation": "Средниот е и татко и син.",
+    "en": {
+      "question": "Two fathers and two sons shared 3 apples and each got one. How?",
+      "answer": "They were grandfather, father and son",
+      "wrong": [
+        "They cut one",
+        "One got none",
+        "There were four of them"
+      ],
+      "explanation": "The middle one is both a father and a son."
+    }
+  },
+  {
+    "category": "Вистина и лага",
+    "question": "Борис секогаш лаже. Вели: „Имам куче.“ Што следува?",
+    "answer": "Нема куче",
+    "wrong": [
+      "Има куче",
+      "Има мачка",
+      "Не може да се знае"
+    ],
+    "explanation": "Исказот му е неточен.",
+    "en": {
+      "question": "Boris always lies. He says: \"I have a dog.\" What follows?",
+      "answer": "He has no dog",
+      "wrong": [
+        "He has a dog",
+        "He has a cat",
+        "It cannot be known"
+      ],
+      "explanation": "His statement is false."
+    }
+  },
+  {
+    "category": "Вистина и лага",
+    "question": "Ема вели: „Утре е недела“ и зборува вистина. Кој ден е денес?",
+    "answer": "Сабота",
+    "wrong": [
+      "Недела",
+      "Петок",
+      "Понеделник"
+    ],
+    "explanation": "Денот пред недела.",
+    "en": {
+      "question": "Ema says \"Tomorrow is Sunday\" and tells the truth. What day is it?",
+      "answer": "Saturday",
+      "wrong": [
+        "Sunday",
+        "Friday",
+        "Monday"
+      ],
+      "explanation": "The day before Sunday."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Во филм може да влезат само постари од 12 години. Кој смее да влезе?",
+    "answer": "Дете од 13 години",
+    "wrong": [
+      "Дете од 12 години",
+      "Дете од 11 години",
+      "Секој со билет"
+    ],
+    "explanation": "„Постари од 12“ не ги вклучува оние со точно 12.",
+    "en": {
+      "question": "A film admits only those over 12. Who may enter?",
+      "answer": "A 13-year-old",
+      "wrong": [
+        "A 12-year-old",
+        "An 11-year-old",
+        "Anyone with a ticket"
+      ],
+      "explanation": "\"Over 12\" excludes those who are exactly 12."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "За подарок треба купување над 1 000 денари или картичка. Имаш картичка и купуваш за 300. Дали добиваш подарок?",
+    "answer": "Да, доволен е еден услов",
+    "wrong": [
+      "Не, износот е мал",
+      "Не, потребни се двата услова",
+      "Само во недела"
+    ],
+    "explanation": "„Или“ бара барем еден исполнет услов.",
+    "en": {
+      "question": "A gift needs a purchase over 1,000 denars or a card. You have a card and spend 300. Do you get the gift?",
+      "answer": "Yes, one condition is enough",
+      "wrong": [
+        "No, the amount is small",
+        "No, both are needed",
+        "Only on Sunday"
+      ],
+      "explanation": "\"Or\" requires at least one condition."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Правило: „Ако светлото е црвено, застани.“ Светлото е зелено. Што кажува правилото?",
+    "answer": "Ништо за зелено светло",
+    "wrong": [
+      "Мора да се вози",
+      "Мора да се застане",
+      "Светлото е расипано"
+    ],
+    "explanation": "Правилото зборува само за црвено.",
+    "en": {
+      "question": "Rule: \"If the light is red, stop.\" The light is green. What does the rule say?",
+      "answer": "Nothing about a green light",
+      "wrong": [
+        "You must drive",
+        "You must stop",
+        "The light is broken"
+      ],
+      "explanation": "The rule is only about red."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Јас сум во А или Б, но не во двете. Не сум во Б. Каде сум?",
+    "answer": "Во А",
+    "wrong": [
+      "Во Б",
+      "Во двете",
+      "Во ниту едно"
+    ],
+    "explanation": "Останува само една можност.",
+    "en": {
+      "question": "I am in A or B but not both. I am not in B. Where am I?",
+      "answer": "In A",
+      "wrong": [
+        "In B",
+        "In both",
+        "In neither"
+      ],
+      "explanation": "Only one possibility remains."
+    }
+  },
+  {
+    "category": "Групи",
+    "question": "Кој не припаѓа: јаболко, круша, морков, слива?",
+    "answer": "Морков",
+    "wrong": [
+      "Јаболко",
+      "Круша",
+      "Слива"
+    ],
+    "explanation": "Другите се овошје од дрво.",
+    "en": {
+      "question": "Which is the odd one out: apple, pear, carrot, plum?",
+      "answer": "Carrot",
+      "wrong": [
+        "Apple",
+        "Pear",
+        "Plum"
+      ],
+      "explanation": "The others are tree fruits."
+    }
+  },
+  {
+    "category": "Групи",
+    "question": "Кој не припаѓа: виолина, гитара, флејта, контрабас?",
+    "answer": "Флејта",
+    "wrong": [
+      "Виолина",
+      "Гитара",
+      "Контрабас"
+    ],
+    "explanation": "Другите имаат жици.",
+    "en": {
+      "question": "Which is the odd one out: violin, guitar, flute, double bass?",
+      "answer": "Flute",
+      "wrong": [
+        "Violin",
+        "Guitar",
+        "Double bass"
+      ],
+      "explanation": "The others have strings."
+    }
+  },
+  {
+    "category": "Групи",
+    "question": "Кој не припаѓа: 4, 9, 16, 20?",
+    "answer": "20",
+    "wrong": [
+      "4",
+      "9",
+      "16"
+    ],
+    "explanation": "Другите се квадрати на цели броеви.",
+    "en": {
+      "question": "Which is the odd one out: 4, 9, 16, 20?",
+      "answer": "20",
+      "wrong": [
+        "4",
+        "9",
+        "16"
+      ],
+      "explanation": "The others are perfect squares."
+    }
+  },
+  {
+    "category": "Групи",
+    "question": "Кој не припаѓа: Венера, Марс, Месечина, Јупитер?",
+    "answer": "Месечина",
+    "wrong": [
+      "Венера",
+      "Марс",
+      "Јупитер"
+    ],
+    "explanation": "Месечината е сателит, а другите се планети.",
+    "en": {
+      "question": "Which is the odd one out: Venus, Mars, the Moon, Jupiter?",
+      "answer": "The Moon",
+      "wrong": [
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "explanation": "The Moon is a satellite, the others are planets."
+    }
+  },
+  {
+    "category": "Групи",
+    "question": "Во клуб 8 деца играат шах, 5 играат дама, а 3 ги играат двете. Колку деца има?",
+    "answer": "10",
+    "wrong": [
+      "13",
+      "16",
+      "8"
+    ],
+    "explanation": "8 + 5 − 3.",
+    "en": {
+      "question": "In a club 8 children play chess, 5 play draughts and 3 play both. How many children are there?",
+      "answer": "10",
+      "wrong": [
+        "13",
+        "16",
+        "8"
+      ],
+      "explanation": "8 + 5 − 3."
+    }
+  },
+  {
+    "category": "Замки во зборови",
+    "question": "Овчар има 17 овци. Сите освен 9 избегале. Колку останале?",
+    "answer": "9",
+    "wrong": [
+      "8",
+      "17",
+      "0"
+    ],
+    "explanation": "„Сите освен 9“ значи дека 9 останале.",
+    "en": {
+      "question": "A shepherd has 17 sheep. All but 9 ran away. How many are left?",
+      "answer": "9",
+      "wrong": [
+        "8",
+        "17",
+        "0"
+      ],
+      "explanation": "\"All but 9\" means that 9 stayed."
+    }
+  },
+  {
+    "category": "Замки во зборови",
+    "question": "Колку месеци имаат 28 дена?",
+    "answer": "Сите 12",
+    "wrong": [
+      "1",
+      "6",
+      "4"
+    ],
+    "explanation": "Секој месец има најмалку 28 дена.",
+    "en": {
+      "question": "How many months have 28 days?",
+      "answer": "All 12",
+      "wrong": [
+        "1",
+        "6",
+        "4"
+      ],
+      "explanation": "Every month has at least 28 days."
+    }
+  },
+  {
+    "category": "Замки во зборови",
+    "question": "Што е потешко: килограм железо или килограм памук?",
+    "answer": "Исто се тешки",
+    "wrong": [
+      "Железото",
+      "Памукот",
+      "Зависи од бојата"
+    ],
+    "explanation": "И двете имаат маса од еден килограм.",
+    "en": {
+      "question": "Which is heavier: a kilogram of iron or a kilogram of cotton?",
+      "answer": "They weigh the same",
+      "wrong": [
+        "The iron",
+        "The cotton",
+        "It depends on the colour"
+      ],
+      "explanation": "Both have a mass of one kilogram."
+    }
+  },
+  {
+    "category": "Замки во зборови",
+    "question": "Влегуваш во темна соба со свеќа, ламба и печка, а имаш едно чкорче. Што прво палиш?",
+    "answer": "Чкорчето",
+    "wrong": [
+      "Свеќата",
+      "Ламбата",
+      "Печката"
+    ],
+    "explanation": "Без запалено чкорче не можеш да запалиш ништо друго.",
+    "en": {
+      "question": "You enter a dark room with a candle, a lamp and a stove, and one match. What do you light first?",
+      "answer": "The match",
+      "wrong": [
+        "The candle",
+        "The lamp",
+        "The stove"
+      ],
+      "explanation": "Without lighting the match you can light nothing else."
+    }
+  },
+  {
+    "category": "Замки во зборови",
+    "question": "Авион паѓа точно на границата меѓу две земји. Каде се закопуваат преживеаните?",
+    "answer": "Не се закопуваат",
+    "wrong": [
+      "Во првата земја",
+      "Во втората земја",
+      "На границата"
+    ],
+    "explanation": "Преживеаните се живи.",
+    "en": {
+      "question": "A plane crashes exactly on the border of two countries. Where are the survivors buried?",
+      "answer": "They are not buried",
+      "wrong": [
+        "In the first country",
+        "In the second country",
+        "On the border"
+      ],
+      "explanation": "Survivors are alive."
+    }
+  },
+  {
+    "category": "Замки во зборови",
+    "question": "Имаш 3 јаболка и земаш 2. Колку јаболка имаш в рака?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "5",
+      "3"
+    ],
+    "explanation": "Ги имаш оние што ги зеде.",
+    "en": {
+      "question": "There are 3 apples and you take 2. How many apples do you have?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "5",
+        "3"
+      ],
+      "explanation": "You have the ones you took."
+    }
+  },
+  {
+    "category": "Замки во зборови",
+    "question": "Петел снел јајце на врв од кров. На која страна ќе се стркала?",
+    "answer": "Петлите не несат јајца",
+    "wrong": [
+      "Лево",
+      "Десно",
+      "Нема да се стркала"
+    ],
+    "explanation": "Јајца несат кокошките.",
+    "en": {
+      "question": "A rooster lays an egg on the top of a roof. Which way does it roll?",
+      "answer": "Roosters do not lay eggs",
+      "wrong": [
+        "Left",
+        "Right",
+        "It does not roll"
+      ],
+      "explanation": "Hens lay eggs."
+    }
+  },
+  {
+    "category": "Вистина и лага",
+    "question": "Близнак А секогаш лаже, а близнак Б секогаш зборува вистина. Еден вели: „Јас секогаш лажам.“ Кој го рекол тоа?",
+    "answer": "Ниту еден не може да го каже тоа",
+    "wrong": [
+      "Близнак А",
+      "Близнак Б",
+      "Двајцата"
+    ],
+    "explanation": "А би кажал вистина, а Б би излажал.",
+    "en": {
+      "question": "Twin A always lies and twin B always tells the truth. One says: \"I always lie.\" Who said it?",
+      "answer": "Neither can say it",
+      "wrong": [
+        "Twin A",
+        "Twin B",
+        "Both"
+      ],
+      "explanation": "A would be telling the truth and B would be lying."
+    }
+  },
+  {
+    "category": "Вистина и лага",
+    "question": "Сашо секогаш лаже. Вели: „Немам ниту едно моливче.“ Што следува?",
+    "answer": "Има барем едно моливче",
+    "wrong": [
+      "Нема моливчиња",
+      "Има точно едно",
+      "Има многу моливчиња"
+    ],
+    "explanation": "Спротивното на „ниту едно“ е „барем едно“.",
+    "en": {
+      "question": "Sasho always lies. He says: \"I have no pencils at all.\" What follows?",
+      "answer": "He has at least one pencil",
+      "wrong": [
+        "He has no pencils",
+        "He has exactly one",
+        "He has many pencils"
+      ],
+      "explanation": "The opposite of \"none\" is \"at least one\"."
+    }
+  },
+  {
+    "category": "Вистина и лага",
+    "question": "Ана вели дека Бојан лаже. Бојан вели дека 2 + 2 = 5. Дали Ана е во право?",
+    "answer": "Да",
+    "wrong": [
+      "Не",
+      "Само делумно",
+      "Не може да се знае"
+    ],
+    "explanation": "Исказот на Бојан е неточен.",
+    "en": {
+      "question": "Ana says that Bojan is lying. Bojan says 2 + 2 = 5. Is Ana right?",
+      "answer": "Yes",
+      "wrong": [
+        "No",
+        "Only partly",
+        "It cannot be known"
+      ],
+      "explanation": "Bojan's statement is false."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Во сите соби на хотелот има телевизор. Марија е во соба 12 на тој хотел. Што следува?",
+    "answer": "Во собата има телевизор",
+    "wrong": [
+      "Марија гледа телевизија",
+      "Собата е најдобра",
+      "Хотелот има 12 соби"
+    ],
+    "explanation": "Правилото важи за секоја соба.",
+    "en": {
+      "question": "Every room in the hotel has a TV. Marija is in room 12 of that hotel. What follows?",
+      "answer": "There is a TV in the room",
+      "wrong": [
+        "Marija is watching TV",
+        "It is the best room",
+        "The hotel has 12 rooms"
+      ],
+      "explanation": "The rule holds for every room."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Никој од класот нема куче. Влатко има куче. Што следува?",
+    "answer": "Влатко не е од класот",
+    "wrong": [
+      "Влатко е од класот",
+      "Влатко има и мачка",
+      "Класот е мал"
+    ],
+    "explanation": "Кога би бил од класот, не би имал куче.",
+    "en": {
+      "question": "Nobody in the class has a dog. Vlatko has a dog. What follows?",
+      "answer": "Vlatko is not in the class",
+      "wrong": [
+        "Vlatko is in the class",
+        "Vlatko also has a cat",
+        "The class is small"
+      ],
+      "explanation": "If he were in the class he would have no dog."
+    }
+  },
+  {
+    "category": "Заклучоци",
+    "question": "Некои ученици се спортисти. Кој заклучок е сигурен?",
+    "answer": "Некои спортисти се ученици",
+    "wrong": [
+      "Сите ученици се спортисти",
+      "Сите спортисти се ученици",
+      "Некои ученици не се спортисти"
+    ],
+    "explanation": "Тие што се и едното и другото постојат во двете групи.",
+    "en": {
+      "question": "Some pupils are athletes. Which conclusion is certain?",
+      "answer": "Some athletes are pupils",
+      "wrong": [
+        "All pupils are athletes",
+        "All athletes are pupils",
+        "Some pupils are not athletes"
+      ],
+      "explanation": "Those who are both exist in both groups."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Пет лица седат во ред: Ана е на средина. Колку лица има лево од неа?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Средина од пет е третото место.",
+    "en": {
+      "question": "Five people sit in a row with Ana in the middle. How many are to her left?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "4"
+      ],
+      "explanation": "The middle of five is the third place."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Понеделник е пред два дена. Кој ден е денес?",
+    "answer": "Среда",
+    "wrong": [
+      "Вторник",
+      "Сабота",
+      "Четврток"
+    ],
+    "explanation": "Понеделник + 2.",
+    "en": {
+      "question": "Monday was two days ago. What day is it today?",
+      "answer": "Wednesday",
+      "wrong": [
+        "Tuesday",
+        "Saturday",
+        "Thursday"
+      ],
+      "explanation": "Monday + 2."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Ако вчера беше петок, кој ден е утре?",
+    "answer": "Недела",
+    "wrong": [
+      "Сабота",
+      "Понеделник",
+      "Четврток"
+    ],
+    "explanation": "Денес е сабота.",
+    "en": {
+      "question": "If yesterday was Friday, what day is tomorrow?",
+      "answer": "Sunday",
+      "wrong": [
+        "Saturday",
+        "Monday",
+        "Thursday"
+      ],
+      "explanation": "Today is Saturday."
+    }
+  },
+  {
+    "category": "Подредување",
+    "question": "Бојан живее над Весна, а Весна живее над Крсте. Кој живее најниско?",
+    "answer": "Крсте",
+    "wrong": [
+      "Весна",
+      "Бојан",
+      "Не може да се знае"
+    ],
+    "explanation": "Одозгора надолу: Бојан, Весна, Крсте.",
+    "en": {
+      "question": "Bojan lives above Vesna, and Vesna lives above Krste. Who lives lowest?",
+      "answer": "Krste",
+      "wrong": [
+        "Vesna",
+        "Bojan",
+        "It cannot be known"
+      ],
+      "explanation": "From the top: Bojan, Vesna, Krste."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Јана носи чадор само кога врне. Денес носи чадор. Што следува?",
+    "answer": "Врне",
+    "wrong": [
+      "Не врне",
+      "Јана го изгубила чадорот",
+      "Ќе заврне утре"
+    ],
+    "explanation": "„Само кога врне“ значи дека без дожд нема чадор.",
+    "en": {
+      "question": "Jana carries an umbrella only when it rains. Today she has it. What follows?",
+      "answer": "It is raining",
+      "wrong": [
+        "It is not raining",
+        "Jana lost the umbrella",
+        "It will rain tomorrow"
+      ],
+      "explanation": "\"Only when it rains\" means no umbrella without rain."
+    }
+  },
+  {
+    "category": "Услови",
+    "question": "Вратата се отвора со код и со отпечаток (потребни се двете). Кодот е точен, а вратата не се отвора. Што е најверојатно?",
+    "answer": "Отпечатокот не е прифатен",
+    "wrong": [
+      "Кодот е погрешен",
+      "Вратата е отворена",
+      "Доволен е кодот"
+    ],
+    "explanation": "Недостига вториот услов.",
+    "en": {
+      "question": "A door opens with a code and a fingerprint (both needed). The code is right but the door stays shut. What is most likely?",
+      "answer": "The fingerprint was not accepted",
+      "wrong": [
+        "The code is wrong",
+        "The door is open",
+        "The code is enough"
+      ],
+      "explanation": "The second condition is missing."
+    }
+  }
+]

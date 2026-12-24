@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знајко</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<main class="quiz-shell">
+  <div class="container narrow" id="app"></div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7.0.0/bundles/stomp.umd.min.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/i18n/mk.js"></script>
+<script src="js/i18n/en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/api.js"></script>
+<script src="js/live.js"></script>
+<script src="js/chat.js"></script>
+<script>
+  initPage({ active: 'play' });
+  setPageTitle(t('play.title'));
+  const app = document.getElementById('app');
+  const STORAGE_KEY = 'znajko.player';
+  const GUEST_AVATAR = 'znajko.guestAvatar';   // гостин: аватарот од последната игра
+  let me = null;          // { pin, playerId, token, nickname, avatar }
+  let client = null;
+  let stopCountdown = null;
+  let lastScore = 0;
+
+  function show(...nodes) {
+    if (stopCountdown) { stopCountdown(); stopCountdown = null; }
+    app.innerHTML = '';
+    app.append(...nodes);
+  }
+
+  /** Екран за чекање: иконa, наслов, текст и анимирани точки. */
+  function waiting(ic, title, text, tone = '') {
+    show(h('div', { class: 'card waiting mt-lg' },
+      h('div', { class: 'waiting-icon ' + tone }, icon(ic, { size: 36 })),
+      h('h2', {}, title),
+      text ? h('p', { class: 'text-muted' }, text) : null,
+      h('div', { class: 'dots', 'aria-hidden': 'true' }, h('span'), h('span'), h('span'))));
+  }
+
+  // ---------------------------------------------------------------- влез
+  function showJoinForm(prefillPin, error) {
+    const pinInput = h('input', { type: 'text', id: 'join-pin', class: 'pin-input', inputmode: 'numeric', maxlength: '6',
+      placeholder: '000000', value: prefillPin || '', autocomplete: 'off' });
+    const nickInput = h('input', { type: 'text', id: 'join-nick', maxlength: '20', placeholder: t('play.nickPlaceholder'),
+      value: Auth.user ? Auth.user.username : '', autocomplete: 'nickname' });
+    const errorEl = h('div', { class: 'alert alert-error hidden', role: 'alert' });
+    const setError = msg => {
+      errorEl.innerHTML = '';
+      if (msg) errorEl.append(icon('alert', { size: 18 }), h('span', {}, msg));
+      errorEl.classList.toggle('hidden', !msg);
+    };
+    setError(error);
+    const picker = avatarPicker({ value: Auth.user ? Auth.user.avatar : localStorage.getItem(GUEST_AVATAR) });
+    const submitBtn = h('button', { class: 'btn btn-primary btn-lg btn-block', type: 'submit' }, t('play.enter'), icon('arrowRight', { size: 18 }));
+    const form = h('form', { class: 'card', onsubmit: async e => {
+        e.preventDefault();
+        setError('');
+        submitBtn.disabled = true;
+        try {
+          await join(pinInput.value.trim(), nickInput.value.trim(), picker.body());
+        } catch (err) {
+          setError(errorText(err));
+          submitBtn.disabled = false;
+        }
+      } },
+      h('div', { class: 'center', style: 'margin-bottom:22px' },
+        h('div', { class: 'tile-icon', style: 'margin:0 auto 14px;width:60px;height:60px;border-radius:18px' }, icon('gamepad', { size: 30 })),
+        h('h1', { style: 'font-size:1.6rem;margin:0 0 6px' }, t('play.formTitle')),
+        h('p', { class: 'text-muted', style: 'margin:0' }, t('play.formText'))),
+      h('div', { class: 'field' }, h('label', { for: 'join-pin' }, t('home.pinLabel')), pinInput),
+      h('div', { class: 'field' }, h('label', { for: 'join-nick' }, t('play.nickname')),
+        h('div', { class: 'input-wrap' }, icon('user', { size: 18, cls: 'lead-ic' }), nickInput),
+        h('div', { class: 'hint' }, t('play.nickHint'))),
+      h('div', { class: 'field' }, h('div', { class: 'field-label' }, t('avatar.title')), picker.el),
+      errorEl,
+      submitBtn);
+    show(h('div', { class: 'container slim', style: 'padding:0' },
+      form,
+      h('p', { class: 'auth-switch' }, t('play.ownGame'), ' ', h('a', { href: 'host.html' }, t('host.create')))));
+    (prefillPin ? nickInput : pinInput).focus();
+  }
+
+  async function join(pin, nickname, avatar) {
+    if (!/^\d{6}$/.test(pin)) throw new AppError(t('home.pinInvalid'));
+    if (!nickname) throw new AppError(t('play.nickMissing'));
+    const info = await api('/api/games/' + pin);
+    if (info.status !== 'LOBBY') throw new AppError(t('play.notOpen'));
+
+    // прво слушаме настани, па влегуваме, за да не пропуштиме ништо
+    await new Promise(resolve => { client = connectGame(pin, onEvent, resolve); });
+    try {
+      const resp = await api('/api/games/' + pin + '/join', { method: 'POST', body: { nickname, ...avatar } });
+      me = { pin: resp.pin, playerId: resp.playerId, token: resp.token, nickname: resp.nickname, avatar: resp.avatar };
+      sessionStorage.setItem(STORAGE_KEY, JSON.stringify(me));
+      history.replaceState(null, '', 'play.html?pin=' + pin);
+      if (!Auth.isLoggedIn() && avatar.avatar) localStorage.setItem(GUEST_AVATAR, avatar.avatar);
+      showLobby([...info.players, { nickname: me.nickname, avatar: me.avatar }]);
+    } catch (e) {
+      client.deactivate();
+      throw e;
+    }
+  }
+
+  /** Лоби: својот аватар и сите што влегле досега. */
+  function showLobby(players) {
+    show(h('div', { class: 'card waiting mt-lg' },
+      h('div', { class: 'lobby-me' }, avatarEl(me.avatar, 'avatar-xl'), h('span', { class: 'lobby-check' }, icon('check', { size: 16, stroke: 3.5 }))),
+      h('h2', {}, t('play.inside', { name: me.nickname })),
+      h('p', { class: 'text-muted' }, t('play.waitHost')),
+      h('div', { class: 'dots', 'aria-hidden': 'true' }, h('span'), h('span'), h('span')),
+      players.length ? h('div', { class: 'lobby-list' },
+        h('div', { class: 'text-muted small' }, t('play.inLobby', { players: t('unit.players', { n: players.length }) })),
+        h('div', { class: 'players' }, players.map(p => h('span', { class: 'player-tag' + (p.nickname === me.nickname ? ' me' : '') },
+          avatarEl(p.avatar), p.nickname)))) : null));
+  }
+
+  // ---------------------------------------------------------------- настани
+  function onEvent(event) {
+    const p = event.payload;
+    switch (event.type) {
+      case 'PLAYERS': if (me && !currentQuestion) showLobby(p.players); break;
+      case 'QUESTION': showQuestion(p); break;
+      case 'QUESTION_RESULT': showResult(p); break;
+      case 'GAME_OVER': showGameOver(p); break;
+    }
+  }
+
+  let currentQuestion = null;
+  let resultShownFor = null;
+
+  function scoreChip() {
+    return h('span', { class: 'score-chip', title: t('play.yourPoints') }, icon('star', { size: 18 }), lastScore);
+  }
+
+  function showQuestion(q) {
+    currentQuestion = q;
+    let answered = false;
+    const ring = timerRing(64);
+    const options = liveOptions(q.options, async (o, i) => {
+      if (answered) return;
+      answered = true;
+      [...options.children].forEach((tile, j) => {
+        tile.disabled = true;
+        tile.classList.add(j === i ? 'selected' : 'dim');
+      });
+      try {
+        await api('/api/games/' + me.pin + '/answer', { method: 'POST', body: {
+          playerId: me.playerId, token: me.token, sessionQuestionId: q.sessionQuestionId, optionId: o.id } });
+        // Ако сме последни што одговориле, резултатот може да стигне преку WebSocket
+        // пред одговорот на ова барање: тогаш не го покриваме со екранот за чекање.
+        if (currentQuestion === q && resultShownFor !== q.sessionQuestionId) {
+          waiting(['send', 'zap', 'target'][q.index % 3], t('play.sent'), t('play.sentText'));
+        }
+      } catch (e) {
+        toast(errorText(e), 'error');
+      }
+    });
+    show(
+      h('div', { class: 'quiz-header' },
+        h('div', { class: 'info' },
+          h('div', { class: 'quiz-title' }, avatarEl(me.avatar, 'avatar-sm'), joinTexts(' · ', me.nickname, t('nav.live'))),
+          h('div', { class: 'quiz-count' }, t('common.questionOf', { n: q.index, total: q.total }))),
+        h('span', { class: 'spacer' }),
+        scoreChip(),
+        ring.el),
+      h('div', { class: 'steps', 'aria-hidden': 'true' },
+        Array.from({ length: q.total }, (_, i) => h('span', { class: i < q.index - 1 ? 'done' : i === q.index - 1 ? 'current' : '' }))),
+      h('div', { class: 'card question-card' },
+        q.category ? h('span', { class: 'badge badge-soft' }, loc(q.category)) : null,
+        h('h1', { class: 'question-text' }, rich(q.text))),
+      options);
+    stopCountdown = startTimer(ring, q.endsAt, q.timeLimitSeconds * 1000, () => {
+      if (!answered) {
+        answered = true;
+        [...options.children].forEach(tile => { tile.disabled = true; });
+      }
+    });
+  }
+
+  function showResult(r) {
+    resultShownFor = r.sessionQuestionId;
+    const mine = r.results[me.playerId] || { answered: false, correct: false, points: 0, score: lastScore };
+    lastScore = mine.score;
+    const myEntry = r.leaderboard.find(e => e.playerId === me.playerId);
+    const correctText = currentQuestion
+      ? (currentQuestion.options.find(o => o.id === r.correctOptionId) || {}).text : null;
+
+    let ic = 'x', tone = 'danger', title = t('review.wrong');
+    if (mine.correct) { ic = 'check'; tone = 'success'; title = t('play.right', { points: mine.points }); }
+    else if (!mine.answered) { ic = 'hourglass'; tone = 'warning'; title = t('play.tooLate'); }
+
+    show(h('div', { class: 'card waiting mt-lg' },
+      h('div', { class: 'waiting-icon ' + tone, style: 'animation:pop .4s' }, icon(ic, { size: 40, stroke: 2.5 })),
+      h('h1', { style: 'font-size:1.8rem;margin:0 0 8px' }, title),
+      correctText ? h('p', {}, t('common.correctAnswer'), ' ', h('b', {}, rich(correctText))) : null,
+      h('div', { class: 'result-chips' },
+        myEntry ? h('span', { class: 'chip' }, icon('trophy', { size: 16 }), t('play.rank'), ' ', h('b', {}, myEntry.rank)) : null,
+        h('span', { class: 'chip' }, icon('star', { size: 16 }), h('b', {}, mine.score), ' ', t('common.points'))),
+      h('p', { class: 'text-muted mt' }, r.last ? t('play.lastQuestion') : t('play.waitNext'))));
+  }
+
+  function showGameOver(p) {
+    currentQuestion = null;
+    const mine = p.leaderboard.find(e => e.playerId === me.playerId);
+    show(
+      h('div', { class: 'center' },
+        h('div', { class: 'tile-icon gold', style: 'margin:0 auto 12px' }, icon('trophy', { size: 26 })),
+        h('h1', { class: 'title-xl' }, t('host.gameOver')),
+        mine ? h('div', { class: 'result-chips' },
+          h('span', { class: 'chip' }, icon('award', { size: 16 }), t('play.yourPlace'), ' ', h('b', {}, t('play.placeOf', { rank: mine.rank, total: p.leaderboard.length }))),
+          h('span', { class: 'chip' }, icon('star', { size: 16 }), h('b', {}, mine.score), ' ', t('common.points'))) : null),
+      podium(p.leaderboard),
+      leaderboardList(p.leaderboard.slice(0, 10), me.playerId),
+      h('div', { class: 'row center mt-lg' },
+        h('button', { class: 'btn btn-primary btn-lg', onclick: e => showReview(e.currentTarget) }, icon('sparkles', { size: 18 }), t('play.reviewButton')),
+        h('button', { class: 'btn btn-secondary btn-lg', onclick: leave }, icon('refresh', { size: 18 }), t('common.newGame'))));
+  }
+
+  async function showReview(btn) {
+    if (btn) btn.disabled = true;
+    try {
+      const r = await api('/api/games/' + me.pin + '/review', { method: 'POST', body: { playerId: me.playerId, token: me.token } });
+      const correct = r.items.filter(i => i.correct).length;
+      show(
+        h('section', { class: 'card result-hero' },
+          progressRing(r.items.length ? Math.round(correct / r.items.length * 100) : 0, { size: 132, stroke: 12,
+            label: h('span', {}, correct + '/' + r.items.length, h('small', {}, t('play.correctCount'))) }),
+          h('div', {},
+            h('div', { class: 'result-user' }, avatarEl(r.avatar), h('span', { class: 'badge badge-soft' }, icon('radio', { size: 13 }), t('nav.live'))),
+            h('h1', {}, t('play.reviewTitle', { name: r.nickname, rank: r.rank })),
+            h('p', {}, t('play.reviewText', { players: t('unit.players', { n: r.totalPlayers }), points: t('unit.points', { n: r.score }) })),
+            h('div', { class: 'result-actions' },
+              h('button', { class: 'btn btn-primary', onclick: leave }, icon('refresh', { size: 16 }), t('common.newGame')),
+              h('a', { class: 'btn btn-secondary', href: 'index.html' }, icon('grid', { size: 16 }), t('common.courses'))))),
+        h('section', { class: 'section' },
+          h('div', { class: 'section-head' },
+            h('div', {}, h('h2', {}, t('review.title')),
+              h('p', { class: 'text-muted' }, t('review.hint')))),
+          h('div', { class: 'review-list' }, r.items.map(item => reviewItem(item, it => {
+            const auth = { playerId: me.playerId, token: me.token };
+            openChat(plain(it.text),
+              () => api('/api/chat/live/' + it.refId + '/history', { method: 'POST', body: auth }),
+              msg => api('/api/chat/live/' + it.refId, { method: 'POST', body: { ...auth, message: msg } }));
+          })))));
+      window.scrollTo({ top: 0 });
+    } catch (e) {
+      toast(errorText(e), 'error');
+      if (btn) { btn.disabled = false; return; }
+      show(h('div', { class: 'state-box error mt-lg' },
+        h('div', { class: 'state-icon' }, icon('alert', { size: 28 })),
+        h('h3', {}, t('play.reviewError')),
+        h('p', { class: 'text-muted' }, errorText(e)),
+        h('button', { class: 'btn btn-primary', onclick: leave }, icon('refresh', { size: 16 }), t('common.newGame'))));
+    }
+  }
+
+  function leave() {
+    sessionStorage.removeItem(STORAGE_KEY);
+    if (client) client.deactivate();
+    location.href = 'play.html';
+  }
+
+  // ---------------------------------------------------------------- старт
+  (async function init() {
+    const saved = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || 'null');
+    const pinParam = param('pin');
+    if (saved && (!pinParam || pinParam === saved.pin)) {
+      // повторно отворена страница: продолжи ја истата игра
+      me = saved;
+      app.append(loadingBlock(t('play.reconnecting')));
+      try {
+        const info = await api('/api/games/' + me.pin);
+        if (info.status === 'FINISHED') return showReview();
+        client = connectGame(me.pin, onEvent);
+        if (info.status === 'LOBBY') showLobby(info.players);
+        else waiting('refresh', t('play.reconnected', { name: me.nickname }), t('play.reconnectedText'));
+        return;
+      } catch (e) {
+        sessionStorage.removeItem(STORAGE_KEY);
+        me = null;
+      }
+    }
+    showJoinForm(pinParam);
+  })();
+</script>
+</body>
+</html>

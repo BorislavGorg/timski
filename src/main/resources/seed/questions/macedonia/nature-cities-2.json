@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Географија",
+    "question": "Над кој град се издига планината Пелистер?",
+    "answer": "Битола",
+    "wrong": [
+      "Охрид",
+      "Прилеп",
+      "Кичево"
+    ],
+    "explanation": "Пелистер (2.601 m) е на планината Баба, над Битола, и е прогласен за национален парк во 1948 година.",
+    "en": {
+      "question": "Above which city does Mount Pelister rise?",
+      "answer": "Bitola",
+      "wrong": [
+        "Ohrid",
+        "Prilep",
+        "Kičevo"
+      ],
+      "explanation": "Pelister (2,601 m) is part of the Baba mountain above Bitola and was declared a national park in 1948."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која планина и национален парк се наоѓаат меѓу Охридското и Преспанското Езеро?",
+    "answer": "Галичица",
+    "wrong": [
+      "Пелистер",
+      "Маврово",
+      "Јабланица"
+    ],
+    "explanation": "Од Галичица истовремено се гледаат двете езера, а таа е национален парк од 1958 година.",
+    "en": {
+      "question": "Which mountain and national park lie between Lake Ohrid and Lake Prespa?",
+      "answer": "Galičica",
+      "wrong": [
+        "Pelister",
+        "Mavrovo",
+        "Jablanica"
+      ],
+      "explanation": "Both lakes can be seen at the same time from Galičica, which has been a national park since 1958."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое езеро го делат три држави: Македонија, Албанија и Грција?",
+    "answer": "Преспанското Езеро",
+    "wrong": [
+      "Охридското Езеро",
+      "Дојранското Езеро",
+      "Скадарското Езеро"
+    ],
+    "explanation": "Во Големото Преспанско Езеро се среќаваат границите на трите држави.",
+    "en": {
+      "question": "Which lake is shared by three countries: Macedonia, Albania and Greece?",
+      "answer": "Lake Prespa",
+      "wrong": [
+        "Lake Ohrid",
+        "Lake Dojran",
+        "Lake Skadar"
+      ],
+      "explanation": "The borders of the three countries meet in Great Prespa Lake."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку години е старо Охридското Езеро, едно од најстарите во Европа?",
+    "answer": "Повеќе од 1 милион години",
+    "wrong": [
+      "Околу 10.000 години",
+      "Околу 100.000 години",
+      "Околу 500 години"
+    ],
+    "explanation": "Научните дупчења покажуваат дека езерото постои повеќе од милион години, па затоа има многу ендемски видови.",
+    "en": {
+      "question": "How old is Lake Ohrid, one of the oldest lakes in Europe?",
+      "answer": "More than 1 million years",
+      "wrong": [
+        "About 10,000 years",
+        "About 100,000 years",
+        "About 500 years"
+      ],
+      "explanation": "Scientific drilling shows that the lake has existed for more than a million years, which is why it has many endemic species."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој регион во Македонија е на листата на светско природно и културно наследство на УНЕСКО?",
+    "answer": "Охридскиот регион",
+    "wrong": [
+      "Маврово",
+      "Скопското Кале",
+      "Кањонот Матка"
+    ],
+    "explanation": "Охридскиот регион е на листата на УНЕСКО од 1979–1980 година, а во 2019 листата е проширена со албанскиот дел од езерото.",
+    "en": {
+      "question": "Which region in Macedonia is on the UNESCO list of World Natural and Cultural Heritage?",
+      "answer": "The Ohrid region",
+      "wrong": [
+        "Mavrovo",
+        "Skopje Fortress",
+        "The Matka Canyon"
+      ],
+      "explanation": "The Ohrid region has been on the UNESCO list since 1979–1980, and in 2019 the site was extended to include the Albanian part of the lake."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која река истекува од Охридското Езеро?",
+    "answer": "Црн Дрим",
+    "wrong": [
+      "Вардар",
+      "Црна Река",
+      "Треска"
+    ],
+    "explanation": "Црн Дрим истекува од езерото во Струга и тече кон Албанија, каде се влева во Јадранското Море.",
+    "en": {
+      "question": "Which river flows out of Lake Ohrid?",
+      "answer": "The Crn Drim",
+      "wrong": [
+        "The Vardar",
+        "The Crna Reka",
+        "The Treska"
+      ],
+      "explanation": "The Crn Drim leaves the lake in Struga and flows towards Albania, where it empties into the Adriatic Sea."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Во кое море се влева реката Вардар?",
+    "answer": "Во Егејското Море",
+    "wrong": [
+      "Во Јадранското Море",
+      "Во Црното Море",
+      "Во Јонското Море"
+    ],
+    "explanation": "Вардар се влева во Солунскиот Залив на Егејското Море.",
+    "en": {
+      "question": "Into which sea does the River Vardar flow?",
+      "answer": "The Aegean Sea",
+      "wrong": [
+        "The Adriatic Sea",
+        "The Black Sea",
+        "The Ionian Sea"
+      ],
+      "explanation": "The Vardar flows into the Thermaic Gulf of the Aegean Sea."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое е најмалото од трите големи природни езера во Македонија?",
+    "answer": "Дојранското Езеро",
+    "wrong": [
+      "Охридското Езеро",
+      "Преспанското Езеро",
+      "Сите се исти по големина"
+    ],
+    "explanation": "Дојранското Езеро има површина од околу 43 km², многу помалку од Охридското и Преспанското.",
+    "en": {
+      "question": "Which is the smallest of the three large natural lakes in Macedonia?",
+      "answer": "Lake Dojran",
+      "wrong": [
+        "Lake Ohrid",
+        "Lake Prespa",
+        "They are all the same size"
+      ],
+      "explanation": "Lake Dojran has an area of about 43 km², much smaller than Lake Ohrid and Lake Prespa."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Под која планина се наоѓа Тетово?",
+    "answer": "Шар Планина",
+    "wrong": [
+      "Бистра",
+      "Јакупица",
+      "Осогово"
+    ],
+    "explanation": "Тетово е во подножјето на Шар Планина, која е национален парк од 2021 година.",
+    "en": {
+      "question": "Below which mountain is Tetovo?",
+      "answer": "Šar Planina",
+      "wrong": [
+        "Bistra",
+        "Jakupica",
+        "Osogovo"
+      ],
+      "explanation": "Tetovo is at the foot of Šar Planina, which has been a national park since 2021."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој ски-центар се наоѓа на Шар Планина, над Тетово?",
+    "answer": "Попова Шапка",
+    "wrong": [
+      "Зарече",
+      "Пониква",
+      "Копанки"
+    ],
+    "explanation": "Попова Шапка е еден од најпознатите ски-центри. Зарече е кај Маврово, Пониква на Осогово, а Копанки на Пелистер.",
+    "en": {
+      "question": "Which ski resort is on Šar Planina, above Tetovo?",
+      "answer": "Popova Šapka",
+      "wrong": [
+        "Zareče",
+        "Ponikva",
+        "Kopanki"
+      ],
+      "explanation": "Popova Šapka is one of the best-known ski resorts. Zareče is near Mavrovo, Ponikva on Osogovo, and Kopanki on Pelister."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која река го формира кањонот Матка?",
+    "answer": "Треска",
+    "wrong": [
+      "Вардар",
+      "Пчиња",
+      "Лепенец"
+    ],
+    "explanation": "Треска го издлабила кањонот, а на неа е изградена браната што го создала езерото Матка.",
+    "en": {
+      "question": "Which river forms the Matka Canyon?",
+      "answer": "The Treska",
+      "wrong": [
+        "The Vardar",
+        "The Pčinja",
+        "The Lepenec"
+      ],
+      "explanation": "The Treska carved the canyon, and the dam built on it created Lake Matka."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која е најголемата котлина (рамнина) во Македонија?",
+    "answer": "Пелагонија",
+    "wrong": [
+      "Полог",
+      "Овче Поле",
+      "Струмичко Поле"
+    ],
+    "explanation": "Пелагонија се протега меѓу Битола и Прилеп и е главен земјоделски регион, познат како „житница“.",
+    "en": {
+      "question": "What is the largest basin (plain) in Macedonia?",
+      "answer": "Pelagonia",
+      "wrong": [
+        "Polog",
+        "Ovče Pole",
+        "Strumica Field"
+      ],
+      "explanation": "Pelagonia stretches between Bitola and Prilep and is the main farming region, known as the country's \"granary\"."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "По кој редок бор, со по пет иглички во сноп, е познат Националниот парк Пелистер?",
+    "answer": "Молика",
+    "wrong": [
+      "Црн бор",
+      "Ела",
+      "Бука"
+    ],
+    "explanation": "Моликата (Pinus peuce) е балкански ендемит, а нејзините најпознати шуми се на Пелистер.",
+    "en": {
+      "question": "For which rare pine, with needles in bundles of five, is Pelister National Park known?",
+      "answer": "Molika",
+      "wrong": [
+        "Black pine",
+        "Fir",
+        "Beech"
+      ],
+      "explanation": "The molika (Pinus peuce) is endemic to the Balkans, and its best-known forests are on Pelister."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Кој античкиот град се наоѓа кај Градско, на соединувањето на Црна Река и Вардар?",
+    "answer": "Стоби",
+    "wrong": [
+      "Хераклеа Линкестис",
+      "Скупи",
+      "Лихнидос"
+    ],
+    "explanation": "Стоби бил важен град во римско време, познат по мозаиците и театарот.",
+    "en": {
+      "question": "Which ancient city is near Gradsko, where the Crna Reka and the Vardar meet?",
+      "answer": "Stobi",
+      "wrong": [
+        "Heraclea Lyncestis",
+        "Scupi",
+        "Lychnidos"
+      ],
+      "explanation": "Stobi was an important city in Roman times, known for its mosaics and theatre."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Кој античкиот град, основан од Филип II Македонски, се наоѓа покрај Битола?",
+    "answer": "Хераклеа Линкестис",
+    "wrong": [
+      "Стоби",
+      "Скупи",
+      "Лихнидос"
+    ],
+    "explanation": "Хераклеа е основана во 4 век п.н.е. и е позната по подните мозаици во ранохристијанските базилики.",
+    "en": {
+      "question": "Which ancient city, founded by Philip II of Macedon, is next to Bitola?",
+      "answer": "Heraclea Lyncestis",
+      "wrong": [
+        "Stobi",
+        "Scupi",
+        "Lychnidos"
+      ],
+      "explanation": "Heraclea was founded in the 4th century BC and is known for the floor mosaics in its early Christian basilicas."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Како се викал античкиот град на местото на денешен Охрид?",
+    "answer": "Лихнидос",
+    "wrong": [
+      "Скупи",
+      "Стоби",
+      "Хераклеа"
+    ],
+    "explanation": "Лихнидос се спомнува уште кај античките автори, а лежел на римскиот пат Via Egnatia.",
+    "en": {
+      "question": "What was the ancient city on the site of today's Ohrid called?",
+      "answer": "Lychnidos",
+      "wrong": [
+        "Scupi",
+        "Stobi",
+        "Heraclea"
+      ],
+      "explanation": "Lychnidos is mentioned by ancient authors and lay on the Roman road Via Egnatia."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Каде се наоѓа праисториската опсерваторија Кокино?",
+    "answer": "Кај Куманово",
+    "wrong": [
+      "Кај Охрид",
+      "Кај Битола",
+      "Кај Штип"
+    ],
+    "explanation": "Кокино е во општина Старо Нагоричане, кај Куманово. Таму со камени ознаки се следеле изгрејсонцата и Месечината.",
+    "en": {
+      "question": "Where is the prehistoric observatory of Kokino?",
+      "answer": "Near Kumanovo",
+      "wrong": [
+        "Near Ohrid",
+        "Near Bitola",
+        "Near Štip"
+      ],
+      "explanation": "Kokino is in the municipality of Staro Nagoričane, near Kumanovo. Sunrises and the Moon were tracked there with stone markers."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Која историска турска бања во Скопје денес е дел од Националната галерија?",
+    "answer": "Даут-пашиниот амам",
+    "wrong": [
+      "Куршумли-ан",
+      "Капан-ан",
+      "Сули-ан"
+    ],
+    "explanation": "Амамот е изграден во 15 век; ановите од понудените одговори биле караван-сараи (гостилници).",
+    "en": {
+      "question": "Which historic Turkish bath in Skopje is now part of the National Gallery?",
+      "answer": "Daut Pasha Hammam",
+      "wrong": [
+        "Kuršumli An",
+        "Kapan An",
+        "Suli An"
+      ],
+      "explanation": "The hammam was built in the 15th century; the \"ans\" among the other answers were caravanserais (inns)."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која река тече низ Битола?",
+    "answer": "Драгор",
+    "wrong": [
+      "Вардар",
+      "Црна Река",
+      "Шемница"
+    ],
+    "explanation": "Драгор извира на Пелистер и тече низ самиот центар на Битола.",
+    "en": {
+      "question": "Which river flows through Bitola?",
+      "answer": "The Dragor",
+      "wrong": [
+        "The Vardar",
+        "The Crna Reka",
+        "The Šemnica"
+      ],
+      "explanation": "The Dragor rises on Pelister and flows right through the centre of Bitola."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која река тече низ Штип?",
+    "answer": "Брегалница",
+    "wrong": [
+      "Вардар",
+      "Злетовска Река",
+      "Пчиња"
+    ],
+    "explanation": "Брегалница е една од најголемите притоки на Вардар.",
+    "en": {
+      "question": "Which river flows through Štip?",
+      "answer": "The Bregalnica",
+      "wrong": [
+        "The Vardar",
+        "The Zletovska Reka",
+        "The Pčinja"
+      ],
+      "explanation": "The Bregalnica is one of the largest tributaries of the Vardar."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која река тече низ Тетово?",
+    "answer": "Пена",
+    "wrong": [
+      "Вардар",
+      "Треска",
+      "Радика"
+    ],
+    "explanation": "Пена извира на Шар Планина и се влева во Вардар.",
+    "en": {
+      "question": "Which river flows through Tetovo?",
+      "answer": "The Pena",
+      "wrong": [
+        "The Vardar",
+        "The Treska",
+        "The Radika"
+      ],
+      "explanation": "The Pena rises on Šar Planina and flows into the Vardar."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку национални паркови има Македонија?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "2",
+      "6"
+    ],
+    "explanation": "Тоа се Пелистер, Маврово, Галичица и Шар Планина.",
+    "en": {
+      "question": "How many national parks does Macedonia have?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "2",
+        "6"
+      ],
+      "explanation": "They are Pelister, Mavrovo, Galičica and Šar Planina."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во близина на кој град се наоѓаат Негорски бањи?",
+    "answer": "Гевгелија",
+    "wrong": [
+      "Струмица",
+      "Кочани",
+      "Дебар"
+    ],
+    "explanation": "Бањите се познати по лековитата топла минерална вода.",
+    "en": {
+      "question": "Near which town is the Negorci Spa?",
+      "answer": "Gevgelija",
+      "wrong": [
+        "Strumica",
+        "Kočani",
+        "Debar"
+      ],
+      "explanation": "The spa is known for its healing warm mineral water."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град е центар на Преспа и е познат по одгледувањето јаболка?",
+    "answer": "Ресен",
+    "wrong": [
+      "Охрид",
+      "Битола",
+      "Кичево"
+    ],
+    "explanation": "Преспанските јаболка се меѓу најпознатите македонски земјоделски производи.",
+    "en": {
+      "question": "Which town is the centre of Prespa and is known for growing apples?",
+      "answer": "Resen",
+      "wrong": [
+        "Ohrid",
+        "Bitola",
+        "Kičevo"
+      ],
+      "explanation": "Prespa apples are among the best-known Macedonian farm products."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во близина на кој град се наоѓа пештерата Пешна?",
+    "answer": "Македонски Брод",
+    "wrong": [
+      "Кичево",
+      "Крушево",
+      "Прилеп"
+    ],
+    "explanation": "Пешна е голема пештера со висок влез, во која има остатоци од средновековна тврдина.",
+    "en": {
+      "question": "Near which town is the Pešna cave?",
+      "answer": "Makedonski Brod",
+      "wrong": [
+        "Kičevo",
+        "Kruševo",
+        "Prilep"
+      ],
+      "explanation": "Pešna is a large cave with a high entrance that contains the remains of a medieval fortress."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во близина на кој град се наоѓа Смоларскиот водопад?",
+    "answer": "Струмица",
+    "wrong": [
+      "Штип",
+      "Кратово",
+      "Берово"
+    ],
+    "explanation": "Водопадот е во селото Смоларе, на планината Беласица.",
+    "en": {
+      "question": "Near which town is the Smolare waterfall?",
+      "answer": "Strumica",
+      "wrong": [
+        "Štip",
+        "Kratovo",
+        "Berovo"
+      ],
+      "explanation": "The waterfall is in the village of Smolare, on Mount Belasica."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во близина на кој град се наоѓа манастирот Свети Јоаким Осоговски?",
+    "answer": "Крива Паланка",
+    "wrong": [
+      "Кочани",
+      "Кратово",
+      "Делчево"
+    ],
+    "explanation": "Манастирот е на падините на планината Осогово.",
+    "en": {
+      "question": "Near which town is the monastery of Saint Joachim of Osogovo?",
+      "answer": "Kriva Palanka",
+      "wrong": [
+        "Kočani",
+        "Kratovo",
+        "Delčevo"
+      ],
+      "explanation": "The monastery is on the slopes of Mount Osogovo."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое ретко диво мачкоподобно животно е заштитено во Мавровскиот и Шарпланинскиот национален парк?",
+    "answer": "Балкански рис",
+    "wrong": [
+      "Леопард",
+      "Тигар",
+      "Ирбис"
+    ],
+    "explanation": "Балканскиот рис е критично загрозен и се смета за природен симбол на Македонија.",
+    "en": {
+      "question": "Which rare wild cat is protected in the Mavrovo and Šar Planina national parks?",
+      "answer": "Balkan lynx",
+      "wrong": [
+        "Leopard",
+        "Tiger",
+        "Snow leopard"
+      ],
+      "explanation": "The Balkan lynx is critically endangered and is considered a natural symbol of Macedonia."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Како се викаат двете високопланински глечерски езера на Пелистер?",
+    "answer": "Пелистерски очи",
+    "wrong": [
+      "Шарски ока",
+      "Бели езера",
+      "Небесни езера"
+    ],
+    "explanation": "Тоа се Големото и Малото Езеро, на над 2.000 m надморска височина.",
+    "en": {
+      "question": "What are the two high-mountain glacial lakes on Pelister called?",
+      "answer": "Pelister's Eyes",
+      "wrong": [
+        "The Eyes of Šar",
+        "The White Lakes",
+        "The Sky Lakes"
+      ],
+      "explanation": "They are the Big Lake and the Small Lake, more than 2,000 m above sea level."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која рамнина се наоѓа околу Свети Николе?",
+    "answer": "Овче Поле",
+    "wrong": [
+      "Пелагонија",
+      "Струмичко Поле",
+      "Полог"
+    ],
+    "explanation": "Овче Поле е познато по сточарството и сувата клима.",
+    "en": {
+      "question": "Which plain is around Sveti Nikole?",
+      "answer": "Ovče Pole",
+      "wrong": [
+        "Pelagonia",
+        "Strumica Field",
+        "Polog"
+      ],
+      "explanation": "Ovče Pole is known for livestock farming and its dry climate."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Во која котлина се наоѓаат Тетово и Гостивар?",
+    "answer": "Полог",
+    "wrong": [
+      "Пелагонија",
+      "Овче Поле",
+      "Кочанска котлина"
+    ],
+    "explanation": "Полог лежи меѓу Шар Планина и Сува Гора, на горниот тек на Вардар.",
+    "en": {
+      "question": "In which valley are Tetovo and Gostivar?",
+      "answer": "Polog",
+      "wrong": [
+        "Pelagonia",
+        "Ovče Pole",
+        "The Kočani valley"
+      ],
+      "explanation": "Polog lies between Šar Planina and Suva Gora, on the upper course of the Vardar."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Како се вика средновековната тврдина над Штип?",
+    "answer": "Исар",
+    "wrong": [
+      "Кале",
+      "Цареви Кули",
+      "Маркови Кули"
+    ],
+    "explanation": "Тврдината Исар се издига над стариот дел на Штип.",
+    "en": {
+      "question": "What is the medieval fortress above Štip called?",
+      "answer": "Isar",
+      "wrong": [
+        "Kale",
+        "Tsar's Towers",
+        "Marko's Towers"
+      ],
+      "explanation": "The Isar fortress rises above the old part of Štip."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град е центар на Тиквешијата, познатата винска област?",
+    "answer": "Кавадарци",
+    "wrong": [
+      "Неготино",
+      "Велес",
+      "Прилеп"
+    ],
+    "explanation": "Во Кавадарци секоја есен се одржува фестивалот на гроздоберот Тиквешки гроздобер.",
+    "en": {
+      "question": "Which town is the centre of Tikveš, the famous wine region?",
+      "answer": "Kavadarci",
+      "wrong": [
+        "Negotino",
+        "Veles",
+        "Prilep"
+      ],
+      "explanation": "Every autumn Kavadarci hosts the Tikveš Grape Harvest festival."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која голема птица е позната по своите колонии на Преспанските Езера?",
+    "answer": "Пеликан",
+    "wrong": [
+      "Фламинго",
+      "Орел",
+      "Лебед"
+    ],
+    "explanation": "На Преспа гнездат кадравиот и белиот пеликан.",
+    "en": {
+      "question": "Which large bird is known for its colonies at the Prespa Lakes?",
+      "answer": "Pelican",
+      "wrong": [
+        "Flamingo",
+        "Eagle",
+        "Swan"
+      ],
+      "explanation": "The Dalmatian pelican and the great white pelican nest at Prespa."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој албански град се наоѓа на брегот на Охридското Езеро?",
+    "answer": "Поградец",
+    "wrong": [
+      "Корча",
+      "Елбасан",
+      "Драч"
+    ],
+    "explanation": "Поградец е на јужниот брег на езерото, недалеку од Свети Наум.",
+    "en": {
+      "question": "Which Albanian town is on the shore of Lake Ohrid?",
+      "answer": "Pogradec",
+      "wrong": [
+        "Korçë",
+        "Elbasan",
+        "Durrës"
+      ],
+      "explanation": "Pogradec is on the southern shore of the lake, not far from Saint Naum."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град се наоѓа во Малешевијата, познат по Беровското Езеро?",
+    "answer": "Берово",
+    "wrong": [
+      "Делчево",
+      "Пехчево",
+      "Виница"
+    ],
+    "explanation": "Малешевијата е планински крај во источна Македонија.",
+    "en": {
+      "question": "Which town is in the Maleševo region and is known for its lake?",
+      "answer": "Berovo",
+      "wrong": [
+        "Delčevo",
+        "Pehčevo",
+        "Vinica"
+      ],
+      "explanation": "Maleševo is a mountainous region in eastern Macedonia, and Lake Berovo lies close to the town."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во близина на кој град се наоѓа Катлановска Бања?",
+    "answer": "Скопје",
+    "wrong": [
+      "Куманово",
+      "Велес",
+      "Тетово"
+    ],
+    "explanation": "Бањата е позната по лековитата вода уште од римско време.",
+    "en": {
+      "question": "Near which city is the Katlanovo Spa?",
+      "answer": "Skopje",
+      "wrong": [
+        "Kumanovo",
+        "Veles",
+        "Tetovo"
+      ],
+      "explanation": "The spa has been known for its healing water since Roman times."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Каде се наоѓа реконструираната праисториска населба на колови „Заливот на коските“?",
+    "answer": "На Охридското Езеро, кај Пештани",
+    "wrong": [
+      "На Преспанското Езеро, кај Стење",
+      "На Дојранското Езеро",
+      "Во кањонот Матка"
+    ],
+    "explanation": "Населбата е стара околу 3.000 години и е обновена како музеј на вода.",
+    "en": {
+      "question": "Where is the \"Bay of the Bones\", a reconstructed prehistoric settlement on stilts?",
+      "answer": "On Lake Ohrid, near Peštani",
+      "wrong": [
+        "On Lake Prespa, near Stenje",
+        "On Lake Dojran",
+        "In the Matka Canyon"
+      ],
+      "explanation": "The settlement is about 3,000 years old and has been rebuilt as a museum on the water."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град е најпознатото место за летање со параглајдер во Македонија?",
+    "answer": "Крушево",
+    "wrong": [
+      "Охрид",
+      "Струмица",
+      "Берово"
+    ],
+    "explanation": "Во Крушево се одржувале и натпревари од Светскиот куп во параглајдинг.",
+    "en": {
+      "question": "Which town is the best-known place for paragliding in Macedonia?",
+      "answer": "Kruševo",
+      "wrong": [
+        "Ohrid",
+        "Strumica",
+        "Berovo"
+      ],
+      "explanation": "Paragliding World Cup competitions have also been held in Kruševo."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "На која река се наоѓа манастирот Свети Јован Бигорски?",
+    "answer": "Радика",
+    "wrong": [
+      "Треска",
+      "Вардар",
+      "Црн Дрим"
+    ],
+    "explanation": "Манастирот е на патот меѓу Гостивар и Дебар.",
+    "en": {
+      "question": "On which river is the monastery of Saint John of Bigor?",
+      "answer": "The Radika",
+      "wrong": [
+        "The Treska",
+        "The Vardar",
+        "The Crn Drim"
+      ],
+      "explanation": "The monastery is on the road between Gostivar and Debar."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во близина на кој град се наоѓа Лесновскиот манастир?",
+    "answer": "Пробиштип",
+    "wrong": [
+      "Кратово",
+      "Кочани",
+      "Свети Николе"
+    ],
+    "explanation": "Манастирот Свети Гаврил Лесновски е од XIV век.",
+    "en": {
+      "question": "Near which town is the Lesnovo Monastery?",
+      "answer": "Probištip",
+      "wrong": [
+        "Kratovo",
+        "Kočani",
+        "Sveti Nikole"
+      ],
+      "explanation": "The monastery of Saint Gabriel of Lesnovo dates from the 14th century."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое од трите големи природни езера има најтопла вода во лето, поради малата длабочина?",
+    "answer": "Дојранското",
+    "wrong": [
+      "Охридското",
+      "Преспанското",
+      "Сите се исто топли"
+    ],
+    "explanation": "Дојранското Езеро е плитко, па водата брзо се затоплува.",
+    "en": {
+      "question": "Which of the three large natural lakes has the warmest water in summer because it is so shallow?",
+      "answer": "Dojran",
+      "wrong": [
+        "Ohrid",
+        "Prespa",
+        "They are all equally warm"
+      ],
+      "explanation": "Lake Dojran is shallow, so the water warms up quickly."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Колку години е стар познатиот чинар (платан) во центарот на Охрид?",
+    "answer": "Повеќе од 900 години",
+    "wrong": [
+      "Околу 100 години",
+      "Околу 300 години",
+      "Повеќе од 3.000 години"
+    ],
+    "explanation": "Чинарот е еден од симболите на Охрид и е заштитен како споменик на природата.",
+    "en": {
+      "question": "How old is the famous plane tree (Činar) in the centre of Ohrid?",
+      "answer": "More than 900 years",
+      "wrong": [
+        "About 100 years",
+        "About 300 years",
+        "More than 3,000 years"
+      ],
+      "explanation": "The Činar is one of the symbols of Ohrid and is protected as a natural monument."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Од кој извор Скопје главно се снабдува со вода за пиење?",
+    "answer": "Рашче",
+    "wrong": [
+      "Вруток",
+      "Матка",
+      "Свети Наум"
+    ],
+    "explanation": "Изворот Рашче е во близина на Скопје, во подножјето на Жеден.",
+    "en": {
+      "question": "From which spring does Skopje get most of its drinking water?",
+      "answer": "Rašče",
+      "wrong": [
+        "Vrutok",
+        "Matka",
+        "Saint Naum"
+      ],
+      "explanation": "The Rašče spring is near Skopje, at the foot of Mount Žeden."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Во која река се влева Брегалница?",
+    "answer": "Вардар",
+    "wrong": [
+      "Струма",
+      "Црна Река",
+      "Пчиња"
+    ],
+    "explanation": "Брегалница целосно тече низ источна Македонија, од Малешевските Планини до Вардар.",
+    "en": {
+      "question": "Into which river does the Bregalnica flow?",
+      "answer": "The Vardar",
+      "wrong": [
+        "The Struma",
+        "The Crna Reka",
+        "The Pčinja"
+      ],
+      "explanation": "The Bregalnica flows entirely through eastern Macedonia, from the Maleševo Mountains to the Vardar."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој манастир се наоѓа во кањонот Матка?",
+    "answer": "Свети Андреја",
+    "wrong": [
+      "Свети Наум",
+      "Свети Пантелејмон",
+      "Свети Јоаким Осоговски"
+    ],
+    "explanation": "Манастирот Свети Андреја е изграден во 1389 година, на брегот на езерото Матка.",
+    "en": {
+      "question": "Which monastery is in the Matka Canyon?",
+      "answer": "Saint Andrew",
+      "wrong": [
+        "Saint Naum",
+        "Saint Panteleimon",
+        "Saint Joachim of Osogovo"
+      ],
+      "explanation": "The monastery of Saint Andrew was built in 1389 on the shore of Lake Matka."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "На која планина се наоѓа врвот Љуботен?",
+    "answer": "Шар Планина",
+    "wrong": [
+      "Кораб",
+      "Јакупица",
+      "Осогово"
+    ],
+    "explanation": "Љуботен е на границата со Косово и се гледа од целата Скопска котлина.",
+    "en": {
+      "question": "On which mountain is the peak of Ljuboten?",
+      "answer": "Šar Planina",
+      "wrong": [
+        "Korab",
+        "Jakupica",
+        "Osogovo"
+      ],
+      "explanation": "Ljuboten is on the border with Kosovo and can be seen from the whole Skopje basin."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Колку жители има Скопје според пописот од 2021 година?",
+    "answer": "Околу 525.000",
+    "wrong": [
+      "Околу 1.000.000",
+      "Околу 250.000",
+      "Околу 800.000"
+    ],
+    "explanation": "Во Скопје живее повеќе од четвртина од населението на Македонија.",
+    "en": {
+      "question": "How many inhabitants does Skopje have according to the 2021 census?",
+      "answer": "About 525,000",
+      "wrong": [
+        "About 1,000,000",
+        "About 250,000",
+        "About 800,000"
+      ],
+      "explanation": "More than a quarter of the population of Macedonia lives in Skopje."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која река тече низ Кавадарци?",
+    "answer": "Луда Мара",
+    "wrong": [
+      "Црна Река",
+      "Вардар",
+      "Брегалница"
+    ],
+    "explanation": "Луда Мара тече низ самиот град, во срцето на Тиквешијата.",
+    "en": {
+      "question": "Which river flows through Kavadarci?",
+      "answer": "The Luda Mara",
+      "wrong": [
+        "The Crna Reka",
+        "The Vardar",
+        "The Bregalnica"
+      ],
+      "explanation": "The Luda Mara flows through the town itself, in the heart of Tikveš."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Како се вика строгиот природен резерват за птици на брегот на Преспанското Езеро?",
+    "answer": "Езерани",
+    "wrong": [
+      "Јасен",
+      "Тајмиште",
+      "Плоче Литотелми"
+    ],
+    "explanation": "Во Езерани престојуваат и гнездат стотици видови птици.",
+    "en": {
+      "question": "What is the strict nature reserve for birds on the shore of Lake Prespa called?",
+      "answer": "Ezerani",
+      "wrong": [
+        "Jasen",
+        "Tajmište",
+        "Ploče Litotelmi"
+      ],
+      "explanation": "Hundreds of bird species stay and nest in Ezerani."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Изолација и истовременост",
+    "question": "Што е „валкано читање“ (dirty read)?",
+    "answer": "Читање податок што друга трансакција сè уште не го потврдила",
+    "wrong": [
+      "Читање од оштетен диск",
+      "Читање без индекс",
+      "Двапати читање на ист ред со ист резултат"
+    ],
+    "explanation": "Ако другата трансакција се поништи, прочитаната вредност никогаш не постоела.",
+    "en": {
+      "question": "What is a dirty read?",
+      "answer": "Reading data another transaction has not yet committed",
+      "wrong": [
+        "Reading from a damaged disk",
+        "Reading without an index",
+        "Reading the same row twice with the same result"
+      ],
+      "explanation": "If the other transaction rolls back, the value read never existed."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "Што е фантомско читање?",
+    "answer": "Повторено барање враќа нови редови што друг ги додал",
+    "wrong": [
+      "Читање на избришана табела",
+      "Редот се чита со погрешен тип",
+      "Барањето не враќа ништо"
+    ],
+    "explanation": "Се спречува на нивото SERIALIZABLE.",
+    "en": {
+      "question": "What is a phantom read?",
+      "answer": "A repeated query returns new rows added by someone else",
+      "wrong": [
+        "Reading a deleted table",
+        "A row is read with the wrong type",
+        "The query returns nothing"
+      ],
+      "explanation": "It is prevented at the SERIALIZABLE level."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "Кое ниво на изолација е најстрого?",
+    "answer": "SERIALIZABLE",
+    "wrong": [
+      "READ COMMITTED",
+      "REPEATABLE READ",
+      "READ UNCOMMITTED"
+    ],
+    "explanation": "Резултатот е како трансакциите да се извршувале една по друга.",
+    "en": {
+      "question": "Which isolation level is the strictest?",
+      "answer": "SERIALIZABLE",
+      "wrong": [
+        "READ COMMITTED",
+        "REPEATABLE READ",
+        "READ UNCOMMITTED"
+      ],
+      "explanation": "The result is as if the transactions ran one after another."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "Кој пристап е „оптимистичко заклучување“?",
+    "answer": "При запишување се проверува дали верзијата на редот е сменета",
+    "wrong": [
+      "Редот се заклучува веднаш при читањето",
+      "Се заклучува целата табела",
+      "Се чува само последната промена без проверка"
+    ],
+    "explanation": "Ако бројот на верзија не се совпаѓа, промената се одбива и се повторува.",
+    "en": {
+      "question": "Which approach is \"optimistic locking\"?",
+      "answer": "On write, checking whether the row's version has changed",
+      "wrong": [
+        "Locking the row as soon as it is read",
+        "Locking the whole table",
+        "Keeping only the last change without a check"
+      ],
+      "explanation": "If the version number does not match, the change is rejected and retried."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "Како MVCC (како во PostgreSQL) дозволува читање без чекање?",
+    "answer": "Читателот гледа постара верзија на редот додека друг ја менува",
+    "wrong": [
+      "Читателот добива празен резултат",
+      "Сите запишувања се одложуваат до полноќ",
+      "Читањето оди на друг сервер"
+    ],
+    "explanation": "Старите верзии подоцна се чистат, во PostgreSQL со VACUUM.",
+    "en": {
+      "question": "How does MVCC (as in PostgreSQL) allow reading without waiting?",
+      "answer": "The reader sees an older version of the row while another changes it",
+      "wrong": [
+        "The reader gets an empty result",
+        "All writes are postponed until midnight",
+        "Reading goes to another server"
+      ],
+      "explanation": "Old versions are cleaned up later, in PostgreSQL by VACUUM."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "Што прави базата кога ќе открие мртва блокада меѓу две трансакции?",
+    "answer": "Прекинува една од нив",
+    "wrong": [
+      "Ги потврдува двете",
+      "Ги чека засекогаш",
+      "Се рестартира"
+    ],
+    "explanation": "Апликацијата треба да ја повтори прекинатата трансакција.",
+    "en": {
+      "question": "What does a database do when it detects a deadlock between two transactions?",
+      "answer": "It aborts one of them",
+      "wrong": [
+        "It commits both",
+        "It waits forever",
+        "It restarts"
+      ],
+      "explanation": "The application should retry the aborted transaction."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "Две трансакции читаат состојба 100 и секоја додава 50. На крајот пишува 150. Како се вика тоа?",
+    "answer": "Изгубено ажурирање",
+    "wrong": [
+      "Фантомско читање",
+      "Валкано читање",
+      "Каскадно бришење"
+    ],
+    "explanation": "Помага `UPDATE ... SET x = x + 50` или заклучување со SELECT ... FOR UPDATE.",
+    "en": {
+      "question": "Two transactions read a balance of 100 and each adds 50. The final value is 150. What is this called?",
+      "answer": "A lost update",
+      "wrong": [
+        "A phantom read",
+        "A dirty read",
+        "A cascading delete"
+      ],
+      "explanation": "`UPDATE ... SET x = x + 50` or locking with SELECT ... FOR UPDATE helps."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "За што служи запишување однапред во дневник (write-ahead log)?",
+    "answer": "За враќање на потврдените промени по пад",
+    "wrong": [
+      "За бележење на грешките во барањата",
+      "За подредување на индексите",
+      "За ограничување на бројот на корисници"
+    ],
+    "explanation": "Промената прво се запишува во дневникот, а дури потоа во табелата.",
+    "en": {
+      "question": "What is a write-ahead log for?",
+      "answer": "Recovering committed changes after a crash",
+      "wrong": [
+        "Recording errors in queries",
+        "Sorting the indexes",
+        "Limiting the number of users"
+      ],
+      "explanation": "A change is first written to the log and only then to the table."
+    }
+  },
+  {
+    "category": "Индекси и планови",
+    "question": "Која структура најчесто се користи за индекси во релациски бази?",
+    "answer": "B+ дрво",
+    "wrong": [
+      "Поврзана листа",
+      "Стек",
+      "Обична низа"
+    ],
+    "explanation": "Плитко е и ги држи клучевите подредени, па е добро и за опсези.",
+    "en": {
+      "question": "Which structure is most often used for indexes in relational databases?",
+      "answer": "A B+ tree",
+      "wrong": [
+        "A linked list",
+        "A stack",
+        "A plain array"
+      ],
+      "explanation": "It is shallow and keeps keys sorted, so it also suits range queries."
+    }
+  },
+  {
+    "category": "Индекси и планови",
+    "question": "За кое барање хеш-индексот НЕ помага?",
+    "answer": "`WHERE cena > 100`",
+    "wrong": [
+      "`WHERE id = 7`",
+      "`WHERE email = 'a@b.mk'`",
+      "`WHERE sifra = 'X1'`"
+    ],
+    "explanation": "Хешот не го чува редоследот, па работи само за еднаквост.",
+    "en": {
+      "question": "For which query does a hash index NOT help?",
+      "answer": "`WHERE price > 100`",
+      "wrong": [
+        "`WHERE id = 7`",
+        "`WHERE email = 'a@b.com'`",
+        "`WHERE code = 'X1'`"
+      ],
+      "explanation": "A hash does not preserve order, so it works only for equality."
+    }
+  },
+  {
+    "category": "Индекси и планови",
+    "question": "Што е „покривен“ (covering) индекс?",
+    "answer": "Ги содржи сите колони што му требаат на барањето",
+    "wrong": [
+      "Ги покрива сите табели во базата",
+      "Ја крие табелата од корисниците",
+      "Индекс што содржи само NULL"
+    ],
+    "explanation": "Базата не мора воопшто да ја чита табелата.",
+    "en": {
+      "question": "What is a covering index?",
+      "answer": "It contains all columns the query needs",
+      "wrong": [
+        "It covers all tables in the database",
+        "It hides the table from users",
+        "An index containing only NULL"
+      ],
+      "explanation": "The database does not need to read the table at all."
+    }
+  },
+  {
+    "category": "Индекси и планови",
+    "question": "Зошто базата понекогаш чита цела табела иако постои индекс?",
+    "answer": "Условот одговара на голем дел од редовите",
+    "wrong": [
+      "Индексот работи само ноќе",
+      "Табелата е премногу голема",
+      "Индексите се користат само за UPDATE"
+    ],
+    "explanation": "Скокањето по индексот за 60% од редовите е поскапо од последователно читање.",
+    "en": {
+      "question": "Why does a database sometimes scan the whole table although an index exists?",
+      "answer": "The condition matches a large share of the rows",
+      "wrong": [
+        "The index works only at night",
+        "The table is too large",
+        "Indexes are used only for UPDATE"
+      ],
+      "explanation": "Jumping through the index for 60% of rows costs more than a sequential read."
+    }
+  },
+  {
+    "category": "Индекси и планови",
+    "question": "Индекс е на `(a, b, c)`. За кој услов НЕ може добро да се искористи?",
+    "answer": "`b = 2 AND c = 3`",
+    "wrong": [
+      "`a = 1`",
+      "`a = 1 AND b = 2`",
+      "`a = 1 AND b > 5`"
+    ],
+    "explanation": "Без првата колона почетокот на подредувањето е непознат.",
+    "en": {
+      "question": "An index is on `(a, b, c)`. For which condition can it NOT be used well?",
+      "answer": "`b = 2 AND c = 3`",
+      "wrong": [
+        "`a = 1`",
+        "`a = 1 AND b = 2`",
+        "`a = 1 AND b > 5`"
+      ],
+      "explanation": "Without the first column the start of the ordering is unknown."
+    }
+  },
+  {
+    "category": "Индекси и планови",
+    "question": "Колку нивоа приближно има B+ дрво со 100 гранки по јазол за милион записи?",
+    "answer": "3",
+    "wrong": [
+      "20",
+      "10",
+      "100"
+    ],
+    "explanation": "100 · 100 · 100 = 1 000 000.",
+    "en": {
+      "question": "About how many levels does a B+ tree with 100 branches per node need for a million records?",
+      "answer": "3",
+      "wrong": [
+        "20",
+        "10",
+        "100"
+      ],
+      "explanation": "100 · 100 · 100 = 1,000,000."
+    }
+  },
+  {
+    "category": "Индекси и планови",
+    "question": "Кој алгоритам за спојување прво гради табела со клучеви од помалата страна?",
+    "answer": "Hash join",
+    "wrong": [
+      "Nested loop join",
+      "Merge join",
+      "Cross join"
+    ],
+    "explanation": "Потоа само еднаш ја поминува поголемата табела; работи за услови со еднаквост.",
+    "en": {
+      "question": "Which join algorithm first builds a keyed table from the smaller side?",
+      "answer": "Hash join",
+      "wrong": [
+        "Nested loop join",
+        "Merge join",
+        "Cross join"
+      ],
+      "explanation": "It then passes over the larger table once; it works for equality conditions."
+    }
+  },
+  {
+    "category": "Индекси и планови",
+    "question": "Зошто статистиките на табелите се важни за оптимизаторот?",
+    "answer": "Според нив проценува колку редови ќе врати секој чекор",
+    "wrong": [
+      "Тие ја шифрираат табелата",
+      "Ги содржат резервните копии",
+      "Ги броат корисниците"
+    ],
+    "explanation": "Застарени статистики често водат до многу бавен план.",
+    "en": {
+      "question": "Why are table statistics important for the optimiser?",
+      "answer": "They let it estimate how many rows each step returns",
+      "wrong": [
+        "They encrypt the table",
+        "They contain the backups",
+        "They count the users"
+      ],
+      "explanation": "Outdated statistics often lead to a very slow plan."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Што враќа `ROW_NUMBER() OVER (PARTITION BY grad ORDER BY plata DESC)`?",
+    "answer": "Реден број по плата, одделно за секој град",
+    "wrong": [
+      "Вкупен број на вработени",
+      "Најголемата плата во земјата",
+      "Просечна плата по град"
+    ],
+    "explanation": "Со услов „= 1“ се добива најплатениот во секој град.",
+    "en": {
+      "question": "What does `ROW_NUMBER() OVER (PARTITION BY city ORDER BY salary DESC)` return?",
+      "answer": "A rank by salary, separately for each city",
+      "wrong": [
+        "The total number of employees",
+        "The highest salary in the country",
+        "The average salary per city"
+      ],
+      "explanation": "With the condition \"= 1\" you get the best paid in each city."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Платите се 900, 900 и 800. Кои рангови ги дава RANK() по опаѓачки редослед?",
+    "answer": "1, 1, 3",
+    "wrong": [
+      "1, 1, 2",
+      "1, 2, 3",
+      "2, 2, 3"
+    ],
+    "explanation": "DENSE_RANK() би дало 1, 1, 2, без прескокнување.",
+    "en": {
+      "question": "Salaries are 900, 900 and 800. What ranks does RANK() give in descending order?",
+      "answer": "1, 1, 3",
+      "wrong": [
+        "1, 1, 2",
+        "1, 2, 3",
+        "2, 2, 3"
+      ],
+      "explanation": "DENSE_RANK() would give 1, 1, 2 without a gap."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Што пресметува `SUM(iznos) OVER (ORDER BY datum)`?",
+    "answer": "Натрупан збир до секој датум",
+    "wrong": [
+      "Вкупен збир во еден ред",
+      "Збир само за последниот датум",
+      "Просек по датум"
+    ],
+    "explanation": "Прозорската функција не ги спојува редовите како GROUP BY.",
+    "en": {
+      "question": "What does `SUM(amount) OVER (ORDER BY date)` compute?",
+      "answer": "A running total up to each date",
+      "wrong": [
+        "The grand total in one row",
+        "The sum for the last date only",
+        "The average per date"
+      ],
+      "explanation": "A window function does not collapse rows as GROUP BY does."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "За што е потребно рекурзивно барање (WITH RECURSIVE)?",
+    "answer": "За хиерархија со непозната длабочина, на пример раководители",
+    "wrong": [
+      "За барање во повеќе бази",
+      "За подредување по две колони",
+      "За барање без FROM"
+    ],
+    "explanation": "Почнува од почетен ред и додава нови додека има што да се додаде.",
+    "en": {
+      "question": "What is a recursive query (WITH RECURSIVE) needed for?",
+      "answer": "A hierarchy of unknown depth, such as managers",
+      "wrong": [
+        "A query over several databases",
+        "Sorting by two columns",
+        "A query without FROM"
+      ],
+      "explanation": "It starts from an initial row and adds new ones while there are any."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Табела има NULL во `b`. Што враќа `WHERE a NOT IN (SELECT b FROM t)`?",
+    "answer": "Ниеден ред",
+    "wrong": [
+      "Сите редови",
+      "Само редовите со a = NULL",
+      "Грешка"
+    ],
+    "explanation": "Споредбата со NULL е непозната, па условот никогаш не е точен; побезбедно е NOT EXISTS.",
+    "en": {
+      "question": "A table has a NULL in `b`. What does `WHERE a NOT IN (SELECT b FROM t)` return?",
+      "answer": "No rows",
+      "wrong": [
+        "All rows",
+        "Only rows with a = NULL",
+        "An error"
+      ],
+      "explanation": "Comparison with NULL is unknown, so the condition is never true; NOT EXISTS is safer."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Услов за десната табела е во WHERE по LEFT JOIN: `WHERE n.status = 'платена'`. Кој е ефектот?",
+    "answer": "Спојувањето се однесува како INNER JOIN",
+    "wrong": [
+      "Редовите без пар добиваат статус",
+      "Барањето не се извршува",
+      "Ништо не се менува"
+    ],
+    "explanation": "Редовите со NULL отпаѓаат; условот треба да е во ON.",
+    "en": {
+      "question": "A condition on the right table is in WHERE after a LEFT JOIN: `WHERE o.status = 'paid'`. What is the effect?",
+      "answer": "The join behaves like an INNER JOIN",
+      "wrong": [
+        "Rows without a match get a status",
+        "The query does not run",
+        "Nothing changes"
+      ],
+      "explanation": "Rows with NULL drop out; the condition belongs in ON."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Како се бришат дупликати по email, а се задржува најмалиот id?",
+    "answer": "Се бришат редовите чиј id не е MIN(id) за нивниот email",
+    "wrong": [
+      "Се брише секој втор ред",
+      "`DELETE DISTINCT email`",
+      "Се бришат сите редови со MIN(id)"
+    ],
+    "explanation": "На пример: `WHERE id NOT IN (SELECT MIN(id) FROM t GROUP BY email)`.",
+    "en": {
+      "question": "How do you delete duplicates by email but keep the smallest id?",
+      "answer": "Delete rows whose id is not MIN(id) for their email",
+      "wrong": [
+        "Delete every second row",
+        "`DELETE DISTINCT email`",
+        "Delete all rows with MIN(id)"
+      ],
+      "explanation": "For example: `WHERE id NOT IN (SELECT MIN(id) FROM t GROUP BY email)`."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Што прави `LAG(cena) OVER (ORDER BY datum)`?",
+    "answer": "Ја дава цената од претходниот ред",
+    "wrong": [
+      "Ја дава цената од следниот ред",
+      "Го мери доцнењето на барањето",
+      "Ја заокружува цената"
+    ],
+    "explanation": "Со него лесно се пресметува промена од ден на ден; LEAD гледа напред.",
+    "en": {
+      "question": "What does `LAG(price) OVER (ORDER BY date)` do?",
+      "answer": "It gives the price from the previous row",
+      "wrong": [
+        "It gives the price from the next row",
+        "It measures query delay",
+        "It rounds the price"
+      ],
+      "explanation": "It makes day-to-day change easy to compute; LEAD looks ahead."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Која релациска операција одговара на „студенти што ги положиле СИТЕ предмети“?",
+    "answer": "Деление",
+    "wrong": [
+      "Унија",
+      "Проекција",
+      "Разлика"
+    ],
+    "explanation": "Во SQL најчесто се пишува со двојно NOT EXISTS или со споредба на COUNT.",
+    "en": {
+      "question": "Which relational operation matches \"students who passed ALL courses\"?",
+      "answer": "Division",
+      "wrong": [
+        "Union",
+        "Projection",
+        "Difference"
+      ],
+      "explanation": "In SQL it is usually written with a double NOT EXISTS or by comparing COUNTs."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "Во табелата (студент, предмет, име_на_предмет, оценка) клучот е (студент, предмет). Која форма е прекршена?",
+    "answer": "Втора",
+    "wrong": [
+      "Прва",
+      "Трета",
+      "Четврта"
+    ],
+    "explanation": "Името зависи само од предметот, односно од дел од клучот.",
+    "en": {
+      "question": "In the table (student, course, course_name, grade) the key is (student, course). Which form is violated?",
+      "answer": "Second",
+      "wrong": [
+        "First",
+        "Third",
+        "Fourth"
+      ],
+      "explanation": "The name depends only on the course, that is, on part of the key."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "Важи A → B и B → C. Што следува?",
+    "answer": "A → C",
+    "wrong": [
+      "C → A",
+      "B → A",
+      "C → B"
+    ],
+    "explanation": "Ова е правилото за транзитивност кај функционалните зависности.",
+    "en": {
+      "question": "Given A → B and B → C, what follows?",
+      "answer": "A → C",
+      "wrong": [
+        "C → A",
+        "B → A",
+        "C → B"
+      ],
+      "explanation": "This is the transitivity rule for functional dependencies."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "За релација R(A, B, C) важи A → B и B → C. Кој е клучот?",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "C",
+      "(B, C)"
+    ],
+    "explanation": "Од A може да се добијат сите други атрибути.",
+    "en": {
+      "question": "In relation R(A, B, C) with A → B and B → C, what is the key?",
+      "answer": "A",
+      "wrong": [
+        "B",
+        "C",
+        "(B, C)"
+      ],
+      "explanation": "All other attributes can be derived from A."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "Кога релацијата е во Бојс-Кодова нормална форма?",
+    "answer": "Кога левата страна на секоја нетривијална зависност е суперклуч",
+    "wrong": [
+      "Кога нема ниеден клуч",
+      "Кога сите колони се броеви",
+      "Кога има точно две колони со NULL"
+    ],
+    "explanation": "Построга е од третата форма, која дозволува исклучок за атрибути од клуч.",
+    "en": {
+      "question": "When is a relation in Boyce–Codd normal form?",
+      "answer": "When the left side of every non-trivial dependency is a superkey",
+      "wrong": [
+        "When it has no key",
+        "When all columns are numbers",
+        "When exactly two columns are NULL"
+      ],
+      "explanation": "It is stricter than third normal form, which allows an exception for key attributes."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "Што значи декомпозиција „без губење“ (lossless)?",
+    "answer": "Со спојување на деловите се добива точно почетната табела",
+    "wrong": [
+      "Не се користи компресија",
+      "Ниедна колона не се повторува",
+      "Базата нема дупликати"
+    ],
+    "explanation": "Заедничките атрибути треба да се клуч барем во еден од деловите.",
+    "en": {
+      "question": "What does a lossless decomposition mean?",
+      "answer": "Joining the parts gives back exactly the original table",
+      "wrong": [
+        "No compression is used",
+        "No column is repeated",
+        "The database has no duplicates"
+      ],
+      "explanation": "The shared attributes should be a key of at least one of the parts."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "Колку најмалку табели се потребни за врска многу кон многу меѓу лекари и пациенти со датум на преглед?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "4"
+    ],
+    "explanation": "Лекари, пациенти и прегледи; датумот е својство на прегледот.",
+    "en": {
+      "question": "What is the minimum number of tables for a many-to-many relationship between doctors and patients with a visit date?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "4"
+      ],
+      "explanation": "Doctors, patients and visits; the date is a property of the visit."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Што е шардинг (sharding)?",
+    "answer": "Делење на редовите на повеќе сервери според клуч",
+    "wrong": [
+      "Копирање на сите податоци на секој сервер",
+      "Бришење на старите податоци",
+      "Шифрирање на колони"
+    ],
+    "explanation": "За разлика од репликацијата, секој сервер чува различен дел.",
+    "en": {
+      "question": "What is sharding?",
+      "answer": "Splitting rows across servers by a key",
+      "wrong": [
+        "Copying all data to every server",
+        "Deleting old data",
+        "Encrypting columns"
+      ],
+      "explanation": "Unlike replication, each server holds a different part."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Што добиваш со реплика само за читање?",
+    "answer": "Повеќе капацитет за читање, но можно мало доцнење",
+    "wrong": [
+      "Побрзо запишување",
+      "Целосна заштита од грешки во кодот",
+      "Помалку сервери"
+    ],
+    "explanation": "Штотуку запишан податок може сè уште да не е на репликата.",
+    "en": {
+      "question": "What does a read replica give you?",
+      "answer": "More read capacity, but possibly a small delay",
+      "wrong": [
+        "Faster writes",
+        "Full protection from bugs in the code",
+        "Fewer servers"
+      ],
+      "explanation": "Newly written data may not yet be on the replica."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Кој клуч за шардинг е лош избор за нарачки?",
+    "answer": "Денешниот датум",
+    "wrong": [
+      "Идентификатор на купувачот",
+      "Хеш од бројот на нарачката",
+      "Случаен идентификатор"
+    ],
+    "explanation": "Сите нови нарачки би завршиле на ист сервер и би го преоптовариле.",
+    "en": {
+      "question": "Which sharding key is a poor choice for orders?",
+      "answer": "Today's date",
+      "wrong": [
+        "The customer id",
+        "A hash of the order number",
+        "A random identifier"
+      ],
+      "explanation": "All new orders would land on the same server and overload it."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "За што е најпогоден Redis?",
+    "answer": "За кеш и бројачи во меморија",
+    "wrong": [
+      "За сложени извештаи со многу спојувања",
+      "За чување на видео",
+      "За цртање ER-дијаграми"
+    ],
+    "explanation": "Тој е база од типот клуч-вредност со многу мало доцнење.",
+    "en": {
+      "question": "What is Redis best suited for?",
+      "answer": "In-memory caching and counters",
+      "wrong": [
+        "Complex reports with many joins",
+        "Storing video",
+        "Drawing ER diagrams"
+      ],
+      "explanation": "It is a key-value store with very low latency."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Кој тип на база е најприроден за „пријатели на пријатели“ до петто ниво?",
+    "answer": "Графовска база, како Neo4j",
+    "wrong": [
+      "База клуч-вредност",
+      "Табела без индекси",
+      "Датотека CSV"
+    ],
+    "explanation": "Врските се чуваат директно, па обиколката не бара пет спојувања.",
+    "en": {
+      "question": "Which type of database is most natural for \"friends of friends\" down to level five?",
+      "answer": "A graph database such as Neo4j",
+      "wrong": [
+        "A key-value store",
+        "A table without indexes",
+        "A CSV file"
+      ],
+      "explanation": "Relationships are stored directly, so traversal does not need five joins."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Што значи „евентуална конзистентност“?",
+    "answer": "Копиите ќе се усогласат ако престанат промените",
+    "wrong": [
+      "Податоците можеби се точни, а можеби не",
+      "Секое читање ја дава најновата вредност",
+      "Конзистентноста се проверува еднаш годишно"
+    ],
+    "explanation": "Прифатлива е за број на лајкови, но не и за состојба на сметка.",
+    "en": {
+      "question": "What does \"eventual consistency\" mean?",
+      "answer": "The copies will agree once changes stop",
+      "wrong": [
+        "Data may or may not be correct",
+        "Every read gives the newest value",
+        "Consistency is checked once a year"
+      ],
+      "explanation": "It is fine for a like count, but not for an account balance."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Зошто аналитичките бази често чуваат податоци по колони?",
+    "answer": "Барањето чита само неколку колони и тие добро се компресираат",
+    "wrong": [
+      "Редовите не може да се чуваат на диск",
+      "Така нема потреба од SQL",
+      "Запишувањето на еден ред е најбрзо"
+    ],
+    "explanation": "За чести поединечни промени е подобро чување по редови.",
+    "en": {
+      "question": "Why do analytical databases often store data by columns?",
+      "answer": "A query reads only a few columns and they compress well",
+      "wrong": [
+        "Rows cannot be stored on disk",
+        "It removes the need for SQL",
+        "Writing a single row is fastest"
+      ],
+      "explanation": "Row storage is better for frequent individual changes."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Во систем со 3 копии се чита од R, а се пишува на W копии. Кој избор гарантира дека се чита најновата вредност?",
+    "answer": "R = 2, W = 2",
+    "wrong": [
+      "R = 1, W = 1",
+      "R = 1, W = 2",
+      "R = 2, W = 1"
+    ],
+    "explanation": "Потребно е R + W > 3, за двете групи секогаш да имаат заедничка копија.",
+    "en": {
+      "question": "In a system with 3 copies, reads use R and writes W copies. Which choice guarantees reading the newest value?",
+      "answer": "R = 2, W = 2",
+      "wrong": [
+        "R = 1, W = 1",
+        "R = 1, W = 2",
+        "R = 2, W = 1"
+      ],
+      "explanation": "You need R + W > 3, so the two groups always share a copy."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Барање бара 200 ms, а 190 ms се чекање на диск. Што најмногу би помогнало?",
+    "answer": "Повеќе меморија за кеш на страниците",
+    "wrong": [
+      "Побрз процесор",
+      "Подобар монитор",
+      "Пократки имиња на колони"
+    ],
+    "explanation": "Процесорот троши само 10 ms, па неговото забрзување е речиси невидливо.",
+    "en": {
+      "question": "A query takes 200 ms, of which 190 ms is waiting for the disk. What would help most?",
+      "answer": "More memory to cache pages",
+      "wrong": [
+        "A faster processor",
+        "A better monitor",
+        "Shorter column names"
+      ],
+      "explanation": "The processor uses only 10 ms, so speeding it up is barely noticeable."
+    }
+  },
+  {
+    "category": "Скалирање и нерелациски бази",
+    "question": "Како се менува структурата на голема табела без прекин на работата?",
+    "answer": "Се додава колона, се полни во делови, па се префрла кодот",
+    "wrong": [
+      "Се исклучува системот преку викенд",
+      "Се брише табелата и се прави нова",
+      "Се забранува читањето додека трае"
+    ],
+    "explanation": "Постарата и поновата верзија на програмата работат истовремено додека трае преминот.",
+    "en": {
+      "question": "How do you change the structure of a large table without downtime?",
+      "answer": "Add a column, fill it in batches, then switch the code",
+      "wrong": [
+        "Shut the system down for a weekend",
+        "Drop the table and create a new one",
+        "Forbid reading while it runs"
+      ],
+      "explanation": "Old and new versions of the program run side by side during the transition."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Табелата има вредности 1, 2, 3 и 4. Што враќа `SELECT COUNT(*) FROM t a JOIN t b ON a.x < b.x`?",
+    "answer": "6",
+    "wrong": [
+      "16",
+      "4",
+      "12"
+    ],
+    "explanation": "Тоа е бројот на парови со помала прва вредност: 4 · 3 / 2.",
+    "en": {
+      "question": "A table has the values 1, 2, 3 and 4. What does `SELECT COUNT(*) FROM t a JOIN t b ON a.x < b.x` return?",
+      "answer": "6",
+      "wrong": [
+        "16",
+        "4",
+        "12"
+      ],
+      "explanation": "It is the number of pairs with a smaller first value: 4 · 3 / 2."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Што е корелирано подбарање?",
+    "answer": "Подбарање што користи колона од надворешното барање",
+    "wrong": [
+      "Подбарање што се извршува само еднаш",
+      "Подбарање без WHERE",
+      "Две барања одделени со точка-запирка"
+    ],
+    "explanation": "Логички се пресметува за секој надворешен ред, па може да биде бавно.",
+    "en": {
+      "question": "What is a correlated subquery?",
+      "answer": "A subquery that uses a column from the outer query",
+      "wrong": [
+        "A subquery that runs only once",
+        "A subquery without WHERE",
+        "Two queries separated by a semicolon"
+      ],
+      "explanation": "Logically it is evaluated for every outer row, so it can be slow."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Што прави „upsert“, на пример `INSERT ... ON CONFLICT DO UPDATE`?",
+    "answer": "Внесува ред, а ако веќе постои го менува",
+    "wrong": [
+      "Внесува ред двапати за сигурност",
+      "Го брише редот што предизвикал конфликт",
+      "Ја заклучува табелата за читање"
+    ],
+    "explanation": "Поединечна наредба е, па нема трка меѓу проверката и внесувањето.",
+    "en": {
+      "question": "What does an \"upsert\" such as `INSERT ... ON CONFLICT DO UPDATE` do?",
+      "answer": "It inserts a row, or updates it if it already exists",
+      "wrong": [
+        "It inserts a row twice for safety",
+        "It deletes the row that caused the conflict",
+        "It locks the table for reading"
+      ],
+      "explanation": "It is a single statement, so there is no race between checking and inserting."
+    }
+  },
+  {
+    "category": "Напреден SQL",
+    "question": "Што е материјализиран поглед?",
+    "answer": "Поглед чиј резултат е зачуван и повремено се освежува",
+    "wrong": [
+      "Поглед што може да се печати",
+      "Поглед што содржи само слики",
+      "Поглед достапен само за администратор"
+    ],
+    "explanation": "Брз е за тешки извештаи, но податоците може да се малку застарени.",
+    "en": {
+      "question": "What is a materialised view?",
+      "answer": "A view whose result is stored and refreshed periodically",
+      "wrong": [
+        "A view that can be printed",
+        "A view containing only images",
+        "A view available only to administrators"
+      ],
+      "explanation": "It is fast for heavy reports, but the data may be slightly stale."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "R(A, B, C, D) со A → B и C → D. Кој е клучот?",
+    "answer": "(A, C)",
+    "wrong": [
+      "A",
+      "C",
+      "(B, D)"
+    ],
+    "explanation": "Од A и C заедно се добиваат сите атрибути, а ниеден од нив не е доволен сам.",
+    "en": {
+      "question": "R(A, B, C, D) with A → B and C → D. What is the key?",
+      "answer": "(A, C)",
+      "wrong": [
+        "A",
+        "C",
+        "(B, D)"
+      ],
+      "explanation": "A and C together give all attributes, and neither is enough alone."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "Во релација со A → B, B → C и C → A, колку кандидат-клучеви има R(A, B, C)?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "0"
+    ],
+    "explanation": "Секој од атрибутите A, B и C ги определува сите други.",
+    "en": {
+      "question": "With A → B, B → C and C → A, how many candidate keys does R(A, B, C) have?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "0"
+      ],
+      "explanation": "Each of A, B and C determines all the others."
+    }
+  },
+  {
+    "category": "Нормални форми",
+    "question": "Каква грешка се појавува ако предмет постои само преку запишаните студенти?",
+    "answer": "Со бришење на последниот студент се губи и предметот",
+    "wrong": [
+      "Студентот се удвојува",
+      "Предметот добива погрешна оценка",
+      "Базата не дозволува студенти"
+    ],
+    "explanation": "Ова е аномалија при бришење; предметите треба да имаат своја табела.",
+    "en": {
+      "question": "What goes wrong if a course exists only through its enrolled students?",
+      "answer": "Deleting the last student also loses the course",
+      "wrong": [
+        "The student is duplicated",
+        "The course gets a wrong grade",
+        "The database allows no students"
+      ],
+      "explanation": "This is a deletion anomaly; courses need their own table."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "Зошто долгата трансакција што чека корисник да притисне „Потврди“ е лоша идеја?",
+    "answer": "Заклучувањата остануваат додека корисникот не одговори",
+    "wrong": [
+      "Корисникот не може да ги види податоците",
+      "Трансакцијата може да содржи само една наредба",
+      "Базата автоматски ги брише промените по секунда"
+    ],
+    "explanation": "Подобро е кратка трансакција со проверка на верзијата при запишување.",
+    "en": {
+      "question": "Why is a long transaction that waits for a user to press \"Confirm\" a bad idea?",
+      "answer": "Locks are held until the user responds",
+      "wrong": [
+        "The user cannot see the data",
+        "A transaction can contain only one statement",
+        "The database deletes changes after a second"
+      ],
+      "explanation": "A short transaction with a version check on write is better."
+    }
+  },
+  {
+    "category": "Изолација и истовременост",
+    "question": "Што значи дека две операции се во конфликт?",
+    "answer": "Работат на ист податок и барем една запишува",
+    "wrong": [
+      "Двете читаат ист податок",
+      "Ги извршува ист корисник",
+      "Имаат различно времетраење"
+    ],
+    "explanation": "Две читања не си пречат, па можат да се извршат во кој било редослед.",
+    "en": {
+      "question": "What does it mean that two operations conflict?",
+      "answer": "They touch the same data and at least one writes",
+      "wrong": [
+        "Both read the same data",
+        "The same user runs them",
+        "They have different durations"
+      ],
+      "explanation": "Two reads do not interfere, so they can run in any order."
+    }
+  }
+]

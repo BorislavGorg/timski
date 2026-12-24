@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Географија",
+    "question": "Кој е главниот град на Македонија?",
+    "answer": "Скопје",
+    "wrong": [
+      "Битола",
+      "Охрид",
+      "Тетово"
+    ],
+    "explanation": "Скопје е главен и најголем град, сместен во Скопската котлина на реката Вардар.",
+    "en": {
+      "question": "What is the capital of Macedonia?",
+      "answer": "Skopje",
+      "wrong": [
+        "Bitola",
+        "Ohrid",
+        "Tetovo"
+      ],
+      "explanation": "Skopje is the capital and largest city, set in the Skopje basin on the River Vardar."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која река тече низ Скопје?",
+    "answer": "Вардар",
+    "wrong": [
+      "Брегалница",
+      "Црна Река",
+      "Струмица"
+    ],
+    "explanation": "Вардар го дели Скопје на два дела, а преку него е Камениот мост, симбол на градот.",
+    "en": {
+      "question": "Which river flows through Skopje?",
+      "answer": "The Vardar",
+      "wrong": [
+        "The Bregalnica",
+        "The Crna Reka",
+        "The Strumica"
+      ],
+      "explanation": "The Vardar divides Skopje into two parts, and across it stands the Stone Bridge, a symbol of the city."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која е најдолгата река во Македонија?",
+    "answer": "Вардар",
+    "wrong": [
+      "Црна Река",
+      "Брегалница",
+      "Пчиња"
+    ],
+    "explanation": "Вардар е долг околу 388 km, од кои околу 300 km се во Македонија, а се влева во Егејското Море.",
+    "en": {
+      "question": "What is the longest river in Macedonia?",
+      "answer": "The Vardar",
+      "wrong": [
+        "The Crna Reka",
+        "The Bregalnica",
+        "The Pčinja"
+      ],
+      "explanation": "The Vardar is about 388 km long, about 300 km of it in Macedonia, and flows into the Aegean Sea."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој е највисокиот врв во Македонија?",
+    "answer": "Голем Кораб",
+    "wrong": [
+      "Пелистер",
+      "Титов Врв",
+      "Солунска Глава"
+    ],
+    "explanation": "Голем Кораб (2.764 m) е на границата со Албанија.",
+    "en": {
+      "question": "What is the highest peak in Macedonia?",
+      "answer": "Golem Korab",
+      "wrong": [
+        "Pelister",
+        "Titov Vrv",
+        "Solunska Glava"
+      ],
+      "explanation": "Golem Korab (2,764 m) is on the border with Albania."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое е најголемото езеро во Македонија?",
+    "answer": "Охридското Езеро",
+    "wrong": [
+      "Преспанското Езеро",
+      "Дојранското Езеро",
+      "Мавровското Езеро"
+    ],
+    "explanation": "Охридското Езеро има површина од околу 358 km² и го делат Македонија и Албанија.",
+    "en": {
+      "question": "What is the largest lake in Macedonia?",
+      "answer": "Lake Ohrid",
+      "wrong": [
+        "Lake Prespa",
+        "Lake Dojran",
+        "Lake Mavrovo"
+      ],
+      "explanation": "Lake Ohrid has an area of about 358 km² and is shared by Macedonia and Albania."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Дали Македонија има излез на море?",
+    "answer": "Не, нема излез на море",
+    "wrong": [
+      "Да, на Јадранското Море",
+      "Да, на Егејското Море",
+      "Да, на Црното Море"
+    ],
+    "explanation": "Македонија е копнена држава; најблиското море е Егејското, каде се влева Вардар.",
+    "en": {
+      "question": "Does Macedonia have access to the sea?",
+      "answer": "No, it has no access to the sea",
+      "wrong": [
+        "Yes, to the Adriatic Sea",
+        "Yes, to the Aegean Sea",
+        "Yes, to the Black Sea"
+      ],
+      "explanation": "Macedonia is a landlocked country; the nearest sea is the Aegean, into which the Vardar flows."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Со која од овие држави Македонија НЕ граничи?",
+    "answer": "Хрватска",
+    "wrong": [
+      "Србија",
+      "Албанија",
+      "Бугарија"
+    ],
+    "explanation": "Македонија граничи со Србија, Косово, Бугарија, Грција и Албанија, но не и со Хрватска.",
+    "en": {
+      "question": "Which of these countries does Macedonia NOT border?",
+      "answer": "Croatia",
+      "wrong": [
+        "Serbia",
+        "Albania",
+        "Bulgaria"
+      ],
+      "explanation": "Macedonia borders Serbia, Kosovo, Bulgaria, Greece and Albania, but not Croatia."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое езеро се наоѓа на југоистокот на земјата, на границата со Грција?",
+    "answer": "Дојранското Езеро",
+    "wrong": [
+      "Охридското Езеро",
+      "Преспанското Езеро",
+      "Козјак"
+    ],
+    "explanation": "Дојранското Езеро е најмалото од трите големи природни езера и го делат Македонија и Грција.",
+    "en": {
+      "question": "Which lake is in the south-east of the country, on the border with Greece?",
+      "answer": "Lake Dojran",
+      "wrong": [
+        "Lake Ohrid",
+        "Lake Prespa",
+        "Kozjak"
+      ],
+      "explanation": "Lake Dojran is the smallest of the three large natural lakes and is shared by Macedonia and Greece."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Близу кој град се наоѓа кањонот Матка?",
+    "answer": "Скопје",
+    "wrong": [
+      "Охрид",
+      "Битола",
+      "Штип"
+    ],
+    "explanation": "Матка е на околу 15 km од центарот на Скопје и е омилено место за излети, кајак и пешачење.",
+    "en": {
+      "question": "Near which city is the Matka Canyon?",
+      "answer": "Skopje",
+      "wrong": [
+        "Ohrid",
+        "Bitola",
+        "Štip"
+      ],
+      "explanation": "Matka is about 15 km from the centre of Skopje and is a favourite place for trips, kayaking and hiking."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "На која планина над Скопје стои Милениумскиот крст?",
+    "answer": "Водно",
+    "wrong": [
+      "Шар Планина",
+      "Бистра",
+      "Јакупица"
+    ],
+    "explanation": "Милениумскиот крст е поставен на врвот Крстовар на Водно во 2002 година, а до него води жичарница.",
+    "en": {
+      "question": "On which mountain above Skopje does the Millennium Cross stand?",
+      "answer": "Vodno",
+      "wrong": [
+        "Šar Planina",
+        "Bistra",
+        "Jakupica"
+      ],
+      "explanation": "The Millennium Cross was put up on Krstovar, the summit of Vodno, in 2002, and a cable car leads to it."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Со која држава Македонија го дели Охридското Езеро?",
+    "answer": "Албанија",
+    "wrong": [
+      "Грција",
+      "Србија",
+      "Бугарија"
+    ],
+    "explanation": "Околу две третини од Охридското Езеро се во Македонија, а околу една третина во Албанија.",
+    "en": {
+      "question": "With which country does Macedonia share Lake Ohrid?",
+      "answer": "Albania",
+      "wrong": [
+        "Greece",
+        "Serbia",
+        "Bulgaria"
+      ],
+      "explanation": "About two thirds of Lake Ohrid are in Macedonia and about one third in Albania."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Како се вика тврдината што се издига над стариот дел на Скопје?",
+    "answer": "Скопско Кале",
+    "wrong": [
+      "Самуилова тврдина",
+      "Маркови Кули",
+      "Исар"
+    ],
+    "explanation": "Калето е над Старата чаршија. Самуиловата тврдина е во Охрид, Марковите Кули кај Прилеп, а Исар во Штип.",
+    "en": {
+      "question": "What is the fortress that rises above the old part of Skopje called?",
+      "answer": "Skopje Fortress (Kale)",
+      "wrong": [
+        "Samuel's Fortress",
+        "Marko's Towers",
+        "Isar"
+      ],
+      "explanation": "The Kale is above the Old Bazaar. Samuel's Fortress is in Ohrid, Marko's Towers are near Prilep, and Isar is in Štip."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Самуиловата тврдина?",
+    "answer": "Охрид",
+    "wrong": [
+      "Прилеп",
+      "Скопје",
+      "Струмица"
+    ],
+    "explanation": "Тврдината е на највисокиот рид во Охрид и е поврзана со царот Самуил, кој владеел од Охрид.",
+    "en": {
+      "question": "In which city is Samuel's Fortress?",
+      "answer": "Ohrid",
+      "wrong": [
+        "Prilep",
+        "Skopje",
+        "Strumica"
+      ],
+      "explanation": "The fortress is on the highest hill in Ohrid and is linked to Tsar Samuel, who ruled from Ohrid."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во близина на кој град се наоѓаат Марковите Кули?",
+    "answer": "Прилеп",
+    "wrong": [
+      "Битола",
+      "Велес",
+      "Кичево"
+    ],
+    "explanation": "Марковите Кули се остатоци од средновековна тврдина над Прилеп, поврзана со легендарниот Крале Марко.",
+    "en": {
+      "question": "Near which city are Marko's Towers?",
+      "answer": "Prilep",
+      "wrong": [
+        "Bitola",
+        "Veles",
+        "Kičevo"
+      ],
+      "explanation": "Marko's Towers are the remains of a medieval fortress above Prilep, linked to the legendary King Marko."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Кој манастир на брегот на Охридското Езеро е познат по пауните и изворите кај него?",
+    "answer": "Свети Наум",
+    "wrong": [
+      "Свети Јован Бигорски",
+      "Свети Пантелејмон во Нерези",
+      "Лесновскиот манастир"
+    ],
+    "explanation": "Манастирот Свети Наум е на јужниот брег на езерото, а до него се изворите што го хранат Охридското Езеро.",
+    "en": {
+      "question": "Which monastery on the shore of Lake Ohrid is known for its peacocks and the springs beside it?",
+      "answer": "Saint Naum",
+      "wrong": [
+        "Saint John of Bigor",
+        "Saint Panteleimon in Nerezi",
+        "Lesnovo Monastery"
+      ],
+      "explanation": "The Monastery of Saint Naum is on the southern shore of the lake, next to the springs that feed Lake Ohrid."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Која црква на карпа над Охридското Езеро е еден од најфотографираните симболи на Македонија?",
+    "answer": "Свети Јован Канео",
+    "wrong": [
+      "Света Софија",
+      "Свети Климент",
+      "Свети Наум"
+    ],
+    "explanation": "Свети Јован Канео е изградена на карпа над езерото, во стариот дел на Охрид.",
+    "en": {
+      "question": "Which church on a cliff above Lake Ohrid is one of the most photographed symbols of Macedonia?",
+      "answer": "Saint John at Kaneo",
+      "wrong": [
+        "Saint Sophia",
+        "Saint Clement",
+        "Saint Naum"
+      ],
+      "explanation": "Saint John at Kaneo is built on a cliff above the lake, in the old part of Ohrid."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Како се вика стариот трговски дел на Скопје, со многу дуќани, анови и џамии?",
+    "answer": "Старата Скопска Чаршија",
+    "wrong": [
+      "Широк Сокак",
+      "Дебар Маало",
+      "Карпош"
+    ],
+    "explanation": "Старата чаршија е една од најголемите на Балканот. Широк Сокак е главната улица во Битола.",
+    "en": {
+      "question": "What is the old trading quarter of Skopje called, with its many shops, inns and mosques?",
+      "answer": "The Old Bazaar",
+      "wrong": [
+        "Širok Sokak",
+        "Debar Maalo",
+        "Karpoš"
+      ],
+      "explanation": "The Old Bazaar is one of the largest in the Balkans. Širok Sokak is the main street in Bitola."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Како се вика најпознатата пешачка улица во Битола?",
+    "answer": "Широк Сокак",
+    "wrong": [
+      "Македонија",
+      "Маршал Тито",
+      "Дебар Маало"
+    ],
+    "explanation": "Широк Сокак е полн со кафулиња и стари куќи. Битола ја викаат и „градот на конзулите“.",
+    "en": {
+      "question": "What is the best-known pedestrian street in Bitola called?",
+      "answer": "Širok Sokak",
+      "wrong": [
+        "Makedonija",
+        "Maršal Tito",
+        "Debar Maalo"
+      ],
+      "explanation": "Širok Sokak is full of cafés and old houses. Bitola is also called the \"City of Consuls\"."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Кој град го викаат „градот на конзулите“?",
+    "answer": "Битола",
+    "wrong": [
+      "Скопје",
+      "Охрид",
+      "Штип"
+    ],
+    "explanation": "Во 19 и почетокот на 20 век во Битола имало конзулати на повеќе европски држави, па оттука потекнува прекарот.",
+    "en": {
+      "question": "Which city is called the \"City of Consuls\"?",
+      "answer": "Bitola",
+      "wrong": [
+        "Skopje",
+        "Ohrid",
+        "Štip"
+      ],
+      "explanation": "In the 19th and early 20th centuries several European countries had consulates in Bitola, which is where the nickname comes from."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој стар камен мост над Вардар е еден од симболите на Скопје?",
+    "answer": "Камениот мост",
+    "wrong": [
+      "Кралскиот мост",
+      "Галатскиот мост",
+      "Карловиот мост"
+    ],
+    "explanation": "Камениот мост го поврзува плоштадот Македонија со Старата чаршија.",
+    "en": {
+      "question": "Which old bridge over the Vardar is one of the symbols of Skopje?",
+      "answer": "The Stone Bridge",
+      "wrong": [
+        "The King's Bridge",
+        "The Galata Bridge",
+        "Charles Bridge"
+      ],
+      "explanation": "The Stone Bridge connects Macedonia Square with the Old Bazaar."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое е второто по големина природно езеро во Македонија?",
+    "answer": "Преспанското Езеро",
+    "wrong": [
+      "Дојранското Езеро",
+      "Мавровското Езеро",
+      "Тиквешкото Езеро"
+    ],
+    "explanation": "Преспанското Езеро е и највисоко поставеното од трите големи природни езера.",
+    "en": {
+      "question": "What is the second-largest natural lake in Macedonia?",
+      "answer": "Lake Prespa",
+      "wrong": [
+        "Lake Dojran",
+        "Lake Mavrovo",
+        "Lake Tikveš"
+      ],
+      "explanation": "Lake Prespa is also the highest of the three large natural lakes."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град, покрај Охрид, лежи на брегот на Охридското Езеро?",
+    "answer": "Струга",
+    "wrong": [
+      "Ресен",
+      "Кичево",
+      "Дебар"
+    ],
+    "explanation": "Во Струга од езерото истекува реката Црн Дрим.",
+    "en": {
+      "question": "Which town besides Ohrid lies on the shore of Lake Ohrid?",
+      "answer": "Struga",
+      "wrong": [
+        "Resen",
+        "Kičevo",
+        "Debar"
+      ],
+      "explanation": "The River Crn Drim flows out of the lake in Struga."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Низ кој од овие градови тече реката Вардар?",
+    "answer": "Велес",
+    "wrong": [
+      "Битола",
+      "Охрид",
+      "Штип"
+    ],
+    "explanation": "Вардар тече низ Гостивар, Скопје, Велес и Гевгелија.",
+    "en": {
+      "question": "Through which of these cities does the River Vardar flow?",
+      "answer": "Veles",
+      "wrong": [
+        "Bitola",
+        "Ohrid",
+        "Štip"
+      ],
+      "explanation": "The Vardar flows through Gostivar, Skopje, Veles and Gevgelija."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Со колку држави граничи Македонија?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "3"
+    ],
+    "explanation": "Соседи се Србија, Косово, Бугарија, Грција и Албанија.",
+    "en": {
+      "question": "How many countries does Macedonia border?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "3"
+      ],
+      "explanation": "The neighbours are Serbia, Kosovo, Bulgaria, Greece and Albania."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Со која држава Македонија граничи на исток?",
+    "answer": "Бугарија",
+    "wrong": [
+      "Албанија",
+      "Грција",
+      "Србија"
+    ],
+    "explanation": "Албанија е на запад, Грција на југ, а Србија и Косово на север.",
+    "en": {
+      "question": "Which country borders Macedonia to the east?",
+      "answer": "Bulgaria",
+      "wrong": [
+        "Albania",
+        "Greece",
+        "Serbia"
+      ],
+      "explanation": "Albania is to the west, Greece to the south, and Serbia and Kosovo to the north."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град се наоѓа на брегот на Дојранското Езеро?",
+    "answer": "Дојран",
+    "wrong": [
+      "Гевгелија",
+      "Валандово",
+      "Струмица"
+    ],
+    "explanation": "Дојран е популарно летувалиште во југоисточниот дел на земјата.",
+    "en": {
+      "question": "Which town is on the shore of Lake Dojran?",
+      "answer": "Dojran",
+      "wrong": [
+        "Gevgelija",
+        "Valandovo",
+        "Strumica"
+      ],
+      "explanation": "Dojran is a popular summer resort in the south-eastern part of the country."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Како се вика централниот плоштад во Скопје?",
+    "answer": "Плоштад Македонија",
+    "wrong": [
+      "Плоштад Слобода",
+      "Плоштад Републиката",
+      "Плоштад Илинден"
+    ],
+    "explanation": "Плоштадот е до Камениот мост, на десниот брег на Вардар.",
+    "en": {
+      "question": "What is the central square in Skopje called?",
+      "answer": "Macedonia Square",
+      "wrong": [
+        "Freedom Square",
+        "Republic Square",
+        "Ilinden Square"
+      ],
+      "explanation": "The square is next to the Stone Bridge, on the right bank of the Vardar."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кои два града во Македонија имаат меѓународни аеродроми?",
+    "answer": "Скопје и Охрид",
+    "wrong": [
+      "Скопје и Битола",
+      "Охрид и Струга",
+      "Скопје и Штип"
+    ],
+    "explanation": "Аеродромот во Скопје е во Петровец, а охридскиот носи име по Свети апостол Павле.",
+    "en": {
+      "question": "Which two cities in Macedonia have international airports?",
+      "answer": "Skopje and Ohrid",
+      "wrong": [
+        "Skopje and Bitola",
+        "Ohrid and Struga",
+        "Skopje and Štip"
+      ],
+      "explanation": "Skopje's airport is in Petrovec, and Ohrid's is named after Saint Paul the Apostle."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која домашна раса куче потекнува од Шар Планина?",
+    "answer": "Шарпланинец",
+    "wrong": [
+      "Доберман",
+      "Сенбернар",
+      "Хаски"
+    ],
+    "explanation": "Шарпланинецот е голем овчарски пес, познат по храброста и верноста.",
+    "en": {
+      "question": "Which native dog breed comes from Šar Planina?",
+      "answer": "Šarplaninec",
+      "wrong": [
+        "Dobermann",
+        "Saint Bernard",
+        "Husky"
+      ],
+      "explanation": "The Šarplaninec is a large sheepdog known for its courage and loyalty."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град, според легендата, некогаш имал 365 цркви, по една за секој ден од годината?",
+    "answer": "Охрид",
+    "wrong": [
+      "Скопје",
+      "Битола",
+      "Прилеп"
+    ],
+    "explanation": "Затоа Охрид често се нарекува и „македонски Ерусалим“.",
+    "en": {
+      "question": "Which city, according to legend, once had 365 churches, one for every day of the year?",
+      "answer": "Ohrid",
+      "wrong": [
+        "Skopje",
+        "Bitola",
+        "Prilep"
+      ],
+      "explanation": "That is why Ohrid is often called the \"Macedonian Jerusalem\"."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој стар часовник-кула е еден од симболите на Битола?",
+    "answer": "Саат-кулата",
+    "wrong": [
+      "Кула Небојша",
+      "Кулата на ветровите",
+      "Белата кула"
+    ],
+    "explanation": "Саат-кулата е во центарот на градот, близу Широк Сокак.",
+    "en": {
+      "question": "Which old clock tower is one of the symbols of Bitola?",
+      "answer": "The Saat Kula",
+      "wrong": [
+        "The Nebojša Tower",
+        "The Tower of the Winds",
+        "The White Tower"
+      ],
+      "explanation": "The Saat Kula (Clock Tower) is in the centre of the city, near Širok Sokak."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "На границата со која држава се наоѓа врвот Голем Кораб?",
+    "answer": "Албанија",
+    "wrong": [
+      "Косово",
+      "Грција",
+      "Бугарија"
+    ],
+    "explanation": "Голем Кораб е највисокиот врв и во Македонија и во Албанија.",
+    "en": {
+      "question": "On the border with which country is the peak of Golem Korab?",
+      "answer": "Albania",
+      "wrong": [
+        "Kosovo",
+        "Greece",
+        "Bulgaria"
+      ],
+      "explanation": "Golem Korab is the highest peak in both Macedonia and Albania."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Во која река се влева Црна Река?",
+    "answer": "Вардар",
+    "wrong": [
+      "Треска",
+      "Брегалница",
+      "Црн Дрим"
+    ],
+    "explanation": "Црна Река се влева во Вардар кај Градско, крај античкиот Стоби.",
+    "en": {
+      "question": "Into which river does the Crna Reka flow?",
+      "answer": "The Vardar",
+      "wrong": [
+        "The Treska",
+        "The Bregalnica",
+        "The Crn Drim"
+      ],
+      "explanation": "The Crna Reka flows into the Vardar near Gradsko, beside ancient Stobi."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "На кој полуостров се наоѓа Македонија?",
+    "answer": "Балкански",
+    "wrong": [
+      "Апенински",
+      "Пиринејски",
+      "Скандинавски"
+    ],
+    "explanation": "Македонија е во средишниот дел на Балканскиот Полуостров.",
+    "en": {
+      "question": "On which peninsula is Macedonia?",
+      "answer": "Balkan",
+      "wrong": [
+        "Apennine",
+        "Iberian",
+        "Scandinavian"
+      ],
+      "explanation": "Macedonia is in the central part of the Balkan Peninsula."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Каква клима има поголемиот дел од Македонија?",
+    "answer": "Умерено-континентална, со медитеранско влијание на југ",
+    "wrong": [
+      "Тропска",
+      "Поларна",
+      "Пустинска"
+    ],
+    "explanation": "Медитеранското влијание навлегува по долината на Вардар.",
+    "en": {
+      "question": "What kind of climate does most of Macedonia have?",
+      "answer": "Temperate continental, with Mediterranean influence in the south",
+      "wrong": [
+        "Tropical",
+        "Polar",
+        "Desert"
+      ],
+      "explanation": "The Mediterranean influence reaches inland along the Vardar valley."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која ендемска риба, позната и како „летница“, живее во Охридското Езеро?",
+    "answer": "Охридска пастрмка",
+    "wrong": [
+      "Крап",
+      "Сом",
+      "Штука"
+    ],
+    "explanation": "Охридската пастрмка не живее природно никаде на друго место во светот.",
+    "en": {
+      "question": "Which endemic fish, also known as \"letnica\", lives in Lake Ohrid?",
+      "answer": "Ohrid trout",
+      "wrong": [
+        "Carp",
+        "Catfish",
+        "Pike"
+      ],
+      "explanation": "The Ohrid trout does not live naturally anywhere else in the world."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое вештачко езеро е познато по потопената црква Свети Никола, што се гледа кога водата ќе опадне?",
+    "answer": "Мавровското Езеро",
+    "wrong": [
+      "Тиквешкото Езеро",
+      "Козјак",
+      "Дебарското Езеро"
+    ],
+    "explanation": "Црквата е потопена кога е создадено езерото во средината на XX век.",
+    "en": {
+      "question": "Which artificial lake is known for the sunken church of Saint Nicholas, which appears when the water level drops?",
+      "answer": "Lake Mavrovo",
+      "wrong": [
+        "Lake Tikveš",
+        "Kozjak",
+        "Lake Debar"
+      ],
+      "explanation": "The church was submerged when the lake was created in the middle of the 20th century."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град е последен пред границата со Грција на автопатот кон Солун?",
+    "answer": "Гевгелија",
+    "wrong": [
+      "Дојран",
+      "Струмица",
+      "Битола"
+    ],
+    "explanation": "Граничниот премин Богородица е веднаш до Гевгелија.",
+    "en": {
+      "question": "Which town is the last one before the Greek border on the motorway to Thessaloniki?",
+      "answer": "Gevgelija",
+      "wrong": [
+        "Dojran",
+        "Strumica",
+        "Bitola"
+      ],
+      "explanation": "The Bogorodica border crossing is right next to Gevgelija."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кои два поголеми града се наоѓаат во Пелагонија?",
+    "answer": "Битола и Прилеп",
+    "wrong": [
+      "Скопје и Велес",
+      "Штип и Кочани",
+      "Охрид и Струга"
+    ],
+    "explanation": "Пелагонија е најголемата рамнина во Македонија.",
+    "en": {
+      "question": "Which two larger cities are in Pelagonia?",
+      "answer": "Bitola and Prilep",
+      "wrong": [
+        "Skopje and Veles",
+        "Štip and Kočani",
+        "Ohrid and Struga"
+      ],
+      "explanation": "Pelagonia is the largest plain in Macedonia."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кои се трите големи природни езера во Македонија?",
+    "answer": "Охридско, Преспанско и Дојранско",
+    "wrong": [
+      "Охридско, Мавровско и Дојранско",
+      "Преспанско, Козјак и Дојранско",
+      "Охридско, Тиквешко и Преспанско"
+    ],
+    "explanation": "Мавровско, Тиквешко и Козјак се вештачки езера.",
+    "en": {
+      "question": "What are the three large natural lakes in Macedonia?",
+      "answer": "Ohrid, Prespa and Dojran",
+      "wrong": [
+        "Ohrid, Mavrovo and Dojran",
+        "Prespa, Kozjak and Dojran",
+        "Ohrid, Tikveš and Prespa"
+      ],
+      "explanation": "Mavrovo, Tikveš and Kozjak are artificial lakes."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Над кој град се издига планината Беласица?",
+    "answer": "Струмица",
+    "wrong": [
+      "Штип",
+      "Велес",
+      "Кичево"
+    ],
+    "explanation": "Беласица е на тромеѓето со Бугарија и Грција.",
+    "en": {
+      "question": "Above which city does Mount Belasica rise?",
+      "answer": "Strumica",
+      "wrong": [
+        "Štip",
+        "Veles",
+        "Kičevo"
+      ],
+      "explanation": "Belasica is at the meeting point of the borders with Bulgaria and Greece."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку жители има Македонија според пописот од 2021 година?",
+    "answer": "Околу 1,8 милиони",
+    "wrong": [
+      "Околу 3 милиони",
+      "Околу 1 милион",
+      "Околу 2,5 милиони"
+    ],
+    "explanation": "Пописот покажа 1.836.713 жители.",
+    "en": {
+      "question": "How many inhabitants does Macedonia have according to the 2021 census?",
+      "answer": "About 1.8 million",
+      "wrong": [
+        "About 3 million",
+        "About 1 million",
+        "About 2.5 million"
+      ],
+      "explanation": "The census recorded 1,836,713 inhabitants."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колкава е површината на Македонија?",
+    "answer": "Околу 25.700 km²",
+    "wrong": [
+      "Околу 10.000 km²",
+      "Околу 50.000 km²",
+      "Околу 88.000 km²"
+    ],
+    "explanation": "Македонија има површина од 25.713 km².",
+    "en": {
+      "question": "What is the area of Macedonia?",
+      "answer": "About 25,700 km²",
+      "wrong": [
+        "About 10,000 km²",
+        "About 50,000 km²",
+        "About 88,000 km²"
+      ],
+      "explanation": "Macedonia has an area of 25,713 km²."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град се наоѓа на брегот на Дебарското Езеро?",
+    "answer": "Дебар",
+    "wrong": [
+      "Струга",
+      "Кичево",
+      "Гостивар"
+    ],
+    "explanation": "Дебарското Езеро е вештачко езеро на реката Црн Дрим.",
+    "en": {
+      "question": "Which town is on the shore of Lake Debar?",
+      "answer": "Debar",
+      "wrong": [
+        "Struga",
+        "Kičevo",
+        "Gostivar"
+      ],
+      "explanation": "Lake Debar is an artificial lake on the River Crn Drim."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во кој град се наоѓа Шарената џамија?",
+    "answer": "Тетово",
+    "wrong": [
+      "Скопје",
+      "Гостивар",
+      "Струга"
+    ],
+    "explanation": "Џамијата е позната по живописно украсените ѕидови.",
+    "en": {
+      "question": "In which city is the Painted Mosque (Šarena Džamija)?",
+      "answer": "Tetovo",
+      "wrong": [
+        "Skopje",
+        "Gostivar",
+        "Struga"
+      ],
+      "explanation": "The mosque is known for its colourfully decorated walls."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој е највисоко поставениот град во Македонија?",
+    "answer": "Крушево",
+    "wrong": [
+      "Битола",
+      "Кратово",
+      "Берово"
+    ],
+    "explanation": "Крушево се наоѓа на околу 1.350 m надморска височина.",
+    "en": {
+      "question": "What is the highest town in Macedonia?",
+      "answer": "Kruševo",
+      "wrong": [
+        "Bitola",
+        "Kratovo",
+        "Berovo"
+      ],
+      "explanation": "Kruševo is about 1,350 m above sea level."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која планина се наоѓа северно од Скопје, кон границата со Косово?",
+    "answer": "Скопска Црна Гора",
+    "wrong": [
+      "Водно",
+      "Јакупица",
+      "Шар Планина"
+    ],
+    "explanation": "Под Скопска Црна Гора се наоѓаат многу стари манастири.",
+    "en": {
+      "question": "Which mountain is north of Skopje, towards the border with Kosovo?",
+      "answer": "Skopska Crna Gora",
+      "wrong": [
+        "Vodno",
+        "Jakupica",
+        "Šar Planina"
+      ],
+      "explanation": "There are many old monasteries at the foot of Skopska Crna Gora."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Како се вика силниот северен ветер што дува по долината на Вардар?",
+    "answer": "Вардарец",
+    "wrong": [
+      "Кошава",
+      "Бура",
+      "Сироко"
+    ],
+    "explanation": "Вардарецот најчесто дува во зима и рана пролет.",
+    "en": {
+      "question": "What is the strong northerly wind that blows down the Vardar valley called?",
+      "answer": "Vardarec",
+      "wrong": [
+        "Košava",
+        "Bora",
+        "Sirocco"
+      ],
+      "explanation": "The Vardarec blows most often in winter and early spring."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во кој дел од Македонија се наоѓа Охрид?",
+    "answer": "На југозапад",
+    "wrong": [
+      "На север",
+      "На исток",
+      "На југоисток"
+    ],
+    "explanation": "Охрид е близу границата со Албанија.",
+    "en": {
+      "question": "In which part of Macedonia is Ohrid?",
+      "answer": "In the south-west",
+      "wrong": [
+        "In the north",
+        "In the east",
+        "In the south-east"
+      ],
+      "explanation": "Ohrid is close to the border with Albania."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Дали некое од трите големи природни езера целосно припаѓа на Македонија?",
+    "answer": "Не, сите три се делат со соседни држави",
+    "wrong": [
+      "Да, Охридското",
+      "Да, Преспанското",
+      "Да, Дојранското"
+    ],
+    "explanation": "Охридското го делиме со Албанија, Преспанското со Албанија и Грција, а Дојранското со Грција.",
+    "en": {
+      "question": "Does any of the three large natural lakes belong entirely to Macedonia?",
+      "answer": "No, all three are shared with neighbouring countries",
+      "wrong": [
+        "Yes, Lake Ohrid",
+        "Yes, Lake Prespa",
+        "Yes, Lake Dojran"
+      ],
+      "explanation": "Lake Ohrid is shared with Albania, Lake Prespa with Albania and Greece, and Lake Dojran with Greece."
+    }
+  }
+]

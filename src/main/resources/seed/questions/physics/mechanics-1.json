@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Движење и брзина",
+    "question": "Автомобил поминува 150 km за 2 часа. Колкава е средната брзина?",
+    "answer": "75 km/h",
+    "wrong": [
+      "300 km/h",
+      "50 km/h",
+      "148 km/h"
+    ],
+    "explanation": "150 : 2.",
+    "en": {
+      "question": "A car covers 150 km in 2 hours. What is its average speed?",
+      "answer": "75 km/h",
+      "wrong": [
+        "300 km/h",
+        "50 km/h",
+        "148 km/h"
+      ],
+      "explanation": "150 ÷ 2."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Пешак оди со 5 km/h. Колку поминува за 3 часа?",
+    "answer": "15 km",
+    "wrong": [
+      "8 km",
+      "1,7 km",
+      "53 km"
+    ],
+    "explanation": "s = v · t.",
+    "en": {
+      "question": "A walker goes at 5 km/h. How far do they get in 3 hours?",
+      "answer": "15 km",
+      "wrong": [
+        "8 km",
+        "1.7 km",
+        "53 km"
+      ],
+      "explanation": "s = v · t."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Колку време треба за 200 m со 10 m/s?",
+    "answer": "20 s",
+    "wrong": [
+      "2 s",
+      "2 000 s",
+      "190 s"
+    ],
+    "explanation": "t = s / v.",
+    "en": {
+      "question": "How long does it take to cover 200 m at 10 m/s?",
+      "answer": "20 s",
+      "wrong": [
+        "2 s",
+        "2,000 s",
+        "190 s"
+      ],
+      "explanation": "t = s / v."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Како се вика движење со постојана брзина по права линија?",
+    "answer": "Рамномерно праволиниско",
+    "wrong": [
+      "Забрзано",
+      "Кружно",
+      "Осцилаторно"
+    ],
+    "explanation": "За еднакви времиња се минуваат еднакви патишта.",
+    "en": {
+      "question": "What is motion in a straight line at constant speed called?",
+      "answer": "Uniform straight-line motion",
+      "wrong": [
+        "Accelerated motion",
+        "Circular motion",
+        "Oscillation"
+      ],
+      "explanation": "Equal distances are covered in equal times."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Што покажува брзиномерот во автомобил?",
+    "answer": "Моменталната брзина",
+    "wrong": [
+      "Средната брзина",
+      "Поминатиот пат",
+      "Забрзувањето"
+    ],
+    "explanation": "Патот го покажува километражата.",
+    "en": {
+      "question": "What does a car's speedometer show?",
+      "answer": "The instantaneous speed",
+      "wrong": [
+        "The average speed",
+        "The distance covered",
+        "The acceleration"
+      ],
+      "explanation": "Distance is shown by the odometer."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Што значи забрзување?",
+    "answer": "Промена на брзината во единица време",
+    "wrong": [
+      "Вкупно поминат пат",
+      "Голема брзина",
+      "Време на пат"
+    ],
+    "explanation": "Се мери во m/s².",
+    "en": {
+      "question": "What does acceleration mean?",
+      "answer": "The change of velocity per unit time",
+      "wrong": [
+        "The total distance",
+        "A high speed",
+        "The travel time"
+      ],
+      "explanation": "It is measured in m/s²."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Автомобил од 0 стигнува до 20 m/s за 5 s. Колкаво е забрзувањето?",
+    "answer": "4 m/s²",
+    "wrong": [
+      "100 m/s²",
+      "15 m/s²",
+      "0,25 m/s²"
+    ],
+    "explanation": "20 : 5.",
+    "en": {
+      "question": "A car goes from 0 to 20 m/s in 5 s. What is its acceleration?",
+      "answer": "4 m/s²",
+      "wrong": [
+        "100 m/s²",
+        "15 m/s²",
+        "0.25 m/s²"
+      ],
+      "explanation": "20 ÷ 5."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Колку m/s е 36 km/h?",
+    "answer": "10",
+    "wrong": [
+      "36",
+      "3,6",
+      "130"
+    ],
+    "explanation": "36 : 3,6.",
+    "en": {
+      "question": "How many m/s is 36 km/h?",
+      "answer": "10",
+      "wrong": [
+        "36",
+        "3.6",
+        "130"
+      ],
+      "explanation": "36 ÷ 3.6."
+    }
+  },
+  {
+    "category": "Сили",
+    "question": "Која сила го забавува лизгањето на санки по снег?",
+    "answer": "Триењето",
+    "wrong": [
+      "Гравитацијата",
+      "Потисокот",
+      "Тежината"
+    ],
+    "explanation": "Делува спротивно од движењето.",
+    "en": {
+      "question": "Which force slows a sledge sliding on snow?",
+      "answer": "Friction",
+      "wrong": [
+        "Gravity",
+        "Buoyancy",
+        "Weight"
+      ],
+      "explanation": "It acts against the motion."
+    }
+  },
+  {
+    "category": "Сили",
+    "question": "Со кој инструмент се мери сила?",
+    "answer": "Динамометар",
+    "wrong": [
+      "Термометар",
+      "Барометар",
+      "Хронометар"
+    ],
+    "explanation": "Содржи пружина што се истегнува.",
+    "en": {
+      "question": "Which instrument measures force?",
+      "answer": "A dynamometer",
+      "wrong": [
+        "A thermometer",
+        "A barometer",
+        "A chronometer"
+      ],
+      "explanation": "It contains a spring that stretches."
+    }
+  },
+  {
+    "category": "Сили",
+    "question": "Две сили од 5 N и 3 N дејствуваат во ист правец и насока. Колкава е резултантата?",
+    "answer": "8 N",
+    "wrong": [
+      "2 N",
+      "15 N",
+      "4 N"
+    ],
+    "explanation": "Се собираат.",
+    "en": {
+      "question": "Two forces of 5 N and 3 N act in the same direction. What is the resultant?",
+      "answer": "8 N",
+      "wrong": [
+        "2 N",
+        "15 N",
+        "4 N"
+      ],
+      "explanation": "They add up."
+    }
+  },
+  {
+    "category": "Сили",
+    "question": "Две сили од 7 N и 4 N дејствуваат во спротивни насоки. Колкава е резултантата?",
+    "answer": "3 N",
+    "wrong": [
+      "11 N",
+      "28 N",
+      "0 N"
+    ],
+    "explanation": "Се одземаат.",
+    "en": {
+      "question": "Two forces of 7 N and 4 N act in opposite directions. What is the resultant?",
+      "answer": "3 N",
+      "wrong": [
+        "11 N",
+        "28 N",
+        "0 N"
+      ],
+      "explanation": "They subtract."
+    }
+  },
+  {
+    "category": "Сили",
+    "question": "Како е тежината на астронаут на Месечината во однос на Земјата?",
+    "answer": "Околу 6 пати помала",
+    "wrong": [
+      "Иста",
+      "Околу 6 пати поголема",
+      "Нула"
+    ],
+    "explanation": "Гравитацијата на Месечината е послаба.",
+    "en": {
+      "question": "How does an astronaut's weight on the Moon compare with Earth?",
+      "answer": "About 6 times smaller",
+      "wrong": [
+        "The same",
+        "About 6 times greater",
+        "Zero"
+      ],
+      "explanation": "The Moon's gravity is weaker."
+    }
+  },
+  {
+    "category": "Сили",
+    "question": "Што останува исто кога астронаутот оди на Месечината?",
+    "answer": "Масата",
+    "wrong": [
+      "Тежината",
+      "Притисокот врз тлото",
+      "Висината на скокот"
+    ],
+    "explanation": "Масата е количество материја.",
+    "en": {
+      "question": "What stays the same when an astronaut goes to the Moon?",
+      "answer": "Mass",
+      "wrong": [
+        "Weight",
+        "Pressure on the ground",
+        "Height of a jump"
+      ],
+      "explanation": "Mass is the amount of matter."
+    }
+  },
+  {
+    "category": "Сили",
+    "question": "Зошто на лед полесно се лизга?",
+    "answer": "Триењето е мало",
+    "wrong": [
+      "Гравитацијата е помала",
+      "Ледот е бел",
+      "Воздухот е ладен"
+    ],
+    "explanation": "Мазна површина и тенок слој вода.",
+    "en": {
+      "question": "Why is it easier to slide on ice?",
+      "answer": "Friction is small",
+      "wrong": [
+        "Gravity is weaker",
+        "Ice is white",
+        "The air is cold"
+      ],
+      "explanation": "A smooth surface and a thin film of water."
+    }
+  },
+  {
+    "category": "Сили",
+    "question": "Што се случува со пружина кога ја влечеш?",
+    "answer": "Се издолжува и влече назад",
+    "wrong": [
+      "Станува потешка",
+      "Се топи",
+      "Не се менува"
+    ],
+    "explanation": "Еластична сила.",
+    "en": {
+      "question": "What happens to a spring when you pull it?",
+      "answer": "It stretches and pulls back",
+      "wrong": [
+        "It gets heavier",
+        "It melts",
+        "Nothing"
+      ],
+      "explanation": "An elastic force."
+    }
+  },
+  {
+    "category": "Њутнови закони",
+    "question": "Патниците одат напред кога автобусот нагло кочи. Која појава е тоа?",
+    "answer": "Инерција",
+    "wrong": [
+      "Потисок",
+      "Гравитација",
+      "Одбивање"
+    ],
+    "explanation": "Телата се стремат да го задржат движењето.",
+    "en": {
+      "question": "Passengers lurch forward when a bus brakes suddenly. What is this?",
+      "answer": "Inertia",
+      "wrong": [
+        "Buoyancy",
+        "Gravity",
+        "Reflection"
+      ],
+      "explanation": "Bodies tend to keep moving."
+    }
+  },
+  {
+    "category": "Њутнови закони",
+    "question": "Колку Њутнови закони за движење има?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "Инерција, F = ma, акција и реакција.",
+    "en": {
+      "question": "How many Newton's laws of motion are there?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "Inertia, F = ma, action and reaction."
+    }
+  },
+  {
+    "category": "Њутнови закони",
+    "question": "Ракетата се движи нагоре затоа што:",
+    "answer": "гасовите излетуваат надолу",
+    "wrong": [
+      "воздухот ја турка",
+      "Месечината ја влече",
+      "е лесна"
+    ],
+    "explanation": "Акција и реакција.",
+    "en": {
+      "question": "A rocket moves up because:",
+      "answer": "gases shoot out downwards",
+      "wrong": [
+        "the air pushes it",
+        "the Moon pulls it",
+        "it is light"
+      ],
+      "explanation": "Action and reaction."
+    }
+  },
+  {
+    "category": "Њутнови закони",
+    "question": "Сила од 10 N дејствува на тело од 2 kg. Колкаво е забрзувањето?",
+    "answer": "5 m/s²",
+    "wrong": [
+      "20 m/s²",
+      "8 m/s²",
+      "12 m/s²"
+    ],
+    "explanation": "a = F / m.",
+    "en": {
+      "question": "A force of 10 N acts on a 2 kg body. What is the acceleration?",
+      "answer": "5 m/s²",
+      "wrong": [
+        "20 m/s²",
+        "8 m/s²",
+        "12 m/s²"
+      ],
+      "explanation": "a = F / m."
+    }
+  },
+  {
+    "category": "Њутнови закони",
+    "question": "Зошто се носи појас во автомобил?",
+    "answer": "Го запира телото заедно со автомобилот",
+    "wrong": [
+      "Го забрзува автомобилот",
+      "Ја намалува масата",
+      "Штити од звук"
+    ],
+    "explanation": "При судир телото би продолжило напред.",
+    "en": {
+      "question": "Why do we wear seat belts?",
+      "answer": "They stop the body with the car",
+      "wrong": [
+        "They speed up the car",
+        "They reduce mass",
+        "They block noise"
+      ],
+      "explanation": "In a crash the body would carry on forward."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Каква енергија има тело поради своето движење?",
+    "answer": "Кинетичка",
+    "wrong": [
+      "Потенцијална",
+      "Хемиска",
+      "Светлинска"
+    ],
+    "explanation": "Расте со брзината.",
+    "en": {
+      "question": "What energy does a body have because it moves?",
+      "answer": "Kinetic",
+      "wrong": [
+        "Potential",
+        "Chemical",
+        "Light"
+      ],
+      "explanation": "It grows with speed."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Каква енергија има книга на висока полица?",
+    "answer": "Потенцијална",
+    "wrong": [
+      "Кинетичка",
+      "Топлинска",
+      "Звучна"
+    ],
+    "explanation": "Поради висината над подот.",
+    "en": {
+      "question": "What energy does a book on a high shelf have?",
+      "answer": "Potential",
+      "wrong": [
+        "Kinetic",
+        "Thermal",
+        "Sound"
+      ],
+      "explanation": "Because of its height above the floor."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Сила од 20 N придвижува тело 3 m во нејзин правец. Колкава е работата?",
+    "answer": "60 J",
+    "wrong": [
+      "23 J",
+      "17 J",
+      "6,7 J"
+    ],
+    "explanation": "A = F · s.",
+    "en": {
+      "question": "A 20 N force moves a body 3 m in its direction. How much work is done?",
+      "answer": "60 J",
+      "wrong": [
+        "23 J",
+        "17 J",
+        "6.7 J"
+      ],
+      "explanation": "W = F · s."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Што е моќност?",
+    "answer": "Работа извршена во единица време",
+    "wrong": [
+      "Сила по површина",
+      "Вкупна енергија",
+      "Маса по волумен"
+    ],
+    "explanation": "Се мери во вати.",
+    "en": {
+      "question": "What is power?",
+      "answer": "Work done per unit time",
+      "wrong": [
+        "Force per area",
+        "Total energy",
+        "Mass per volume"
+      ],
+      "explanation": "It is measured in watts."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Кога топка паѓа, потенцијалната енергија се претвора во:",
+    "answer": "кинетичка",
+    "wrong": [
+      "хемиска",
+      "електрична",
+      "јадрена"
+    ],
+    "explanation": "Вкупната механичка енергија се зачувува (без триење).",
+    "en": {
+      "question": "As a ball falls, its potential energy turns into:",
+      "answer": "kinetic energy",
+      "wrong": [
+        "chemical energy",
+        "electrical energy",
+        "nuclear energy"
+      ],
+      "explanation": "Mechanical energy is conserved (without friction)."
+    }
+  },
+  {
+    "category": "Енергија и работа",
+    "question": "Држиш тешка торба неподвижно. Колкава механичка работа вршиш врз неа?",
+    "answer": "Нула",
+    "wrong": [
+      "Многу голема",
+      "Еднаква на тежината",
+      "Не може да се знае"
+    ],
+    "explanation": "Нема поместување.",
+    "en": {
+      "question": "You hold a heavy bag still. How much mechanical work do you do on it?",
+      "answer": "Zero",
+      "wrong": [
+        "A great deal",
+        "Equal to its weight",
+        "It cannot be known"
+      ],
+      "explanation": "There is no displacement."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "Кој од овие предмети е пример за лост?",
+    "answer": "Клацкалка",
+    "wrong": [
+      "Топка",
+      "Прозорец",
+      "Книга"
+    ],
+    "explanation": "Се врти околу потпорна точка.",
+    "en": {
+      "question": "Which of these is an example of a lever?",
+      "answer": "A seesaw",
+      "wrong": [
+        "A ball",
+        "A window",
+        "A book"
+      ],
+      "explanation": "It turns about a pivot."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "Зошто рампата го олеснува качувањето товар?",
+    "answer": "Потребна е помала сила на подолг пат",
+    "wrong": [
+      "Товарот станува полесен",
+      "Нема гравитација",
+      "Патот е пократок"
+    ],
+    "explanation": "Работата приближно останува иста.",
+    "en": {
+      "question": "Why does a ramp make lifting a load easier?",
+      "answer": "Less force over a longer path",
+      "wrong": [
+        "The load gets lighter",
+        "There is no gravity",
+        "The path is shorter"
+      ],
+      "explanation": "The work stays about the same."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "За што служи макара?",
+    "answer": "За кревање товар со јаже",
+    "wrong": [
+      "За мерење време",
+      "За сечење",
+      "За мешање"
+    ],
+    "explanation": "Ја менува насоката на силата.",
+    "en": {
+      "question": "What is a pulley for?",
+      "answer": "Lifting loads with a rope",
+      "wrong": [
+        "Measuring time",
+        "Cutting",
+        "Mixing"
+      ],
+      "explanation": "It changes the direction of the force."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "Подалеку од шарката вратата се отвора:",
+    "answer": "полесно",
+    "wrong": [
+      "потешко",
+      "исто",
+      "никогаш"
+    ],
+    "explanation": "Поголем крак, поголем момент.",
+    "en": {
+      "question": "A door opens ___ when pushed farther from the hinge.",
+      "answer": "more easily",
+      "wrong": [
+        "with more effort",
+        "just the same",
+        "never"
+      ],
+      "explanation": "A longer arm gives a greater moment."
+    }
+  },
+  {
+    "category": "Прости машини",
+    "question": "Дете од 30 kg седи на 2 m од средината на клацкалка. На колку метри треба да седне дете од 20 kg?",
+    "answer": "3 m",
+    "wrong": [
+      "2 m",
+      "1 m",
+      "4 m"
+    ],
+    "explanation": "30 · 2 = 20 · 3.",
+    "en": {
+      "question": "A 30 kg child sits 2 m from the centre of a seesaw. How far must a 20 kg child sit?",
+      "answer": "3 m",
+      "wrong": [
+        "2 m",
+        "1 m",
+        "4 m"
+      ],
+      "explanation": "30 · 2 = 20 · 3."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Зошто острото сече подобро од тапото сечило?",
+    "answer": "Притисокот е поголем на мала површина",
+    "wrong": [
+      "Е потешко",
+      "Е поладно",
+      "Има помала сила"
+    ],
+    "explanation": "p = F / S.",
+    "en": {
+      "question": "Why does a sharp blade cut better than a blunt one?",
+      "answer": "Pressure is greater on a small area",
+      "wrong": [
+        "It is heavier",
+        "It is colder",
+        "It has less force"
+      ],
+      "explanation": "p = F / A."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Зошто дрвото плива на вода?",
+    "answer": "Има помала густина од водата",
+    "wrong": [
+      "Е потешко од водата",
+      "Водата е топла",
+      "Нема маса"
+    ],
+    "explanation": "Потисокот ја совладува тежината.",
+    "en": {
+      "question": "Why does wood float on water?",
+      "answer": "It is less dense than water",
+      "wrong": [
+        "It is heavier than water",
+        "Water is warm",
+        "It has no mass"
+      ],
+      "explanation": "Buoyancy balances its weight."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Како се менува притисокот кога нуркаш подлабоко?",
+    "answer": "Расте",
+    "wrong": [
+      "Опаѓа",
+      "Не се менува",
+      "Исчезнува"
+    ],
+    "explanation": "Поголем столб вода над телото.",
+    "en": {
+      "question": "How does pressure change as you dive deeper?",
+      "answer": "It rises",
+      "wrong": [
+        "It falls",
+        "It stays the same",
+        "It vanishes"
+      ],
+      "explanation": "There is a taller column of water above."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Кој извикал „Еурека!“ според легендата?",
+    "answer": "Архимед",
+    "wrong": [
+      "Њутн",
+      "Галилеј",
+      "Паскал"
+    ],
+    "explanation": "Го открил законот за потисок.",
+    "en": {
+      "question": "Who shouted \"Eureka!\" according to legend?",
+      "answer": "Archimedes",
+      "wrong": [
+        "Newton",
+        "Galileo",
+        "Pascal"
+      ],
+      "explanation": "He discovered the law of buoyancy."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Тело има маса 200 g и волумен 100 cm³. Колкава е густината?",
+    "answer": "2 g/cm³",
+    "wrong": [
+      "0,5 g/cm³",
+      "100 g/cm³",
+      "300 g/cm³"
+    ],
+    "explanation": "ρ = m / V.",
+    "en": {
+      "question": "A body has mass 200 g and volume 100 cm³. What is its density?",
+      "answer": "2 g/cm³",
+      "wrong": [
+        "0.5 g/cm³",
+        "100 g/cm³",
+        "300 g/cm³"
+      ],
+      "explanation": "ρ = m / V."
+    }
+  },
+  {
+    "category": "Притисок и течности",
+    "question": "Зошто скијачот не тоне во снегот како пешак?",
+    "answer": "Скиите ја зголемуваат површината",
+    "wrong": [
+      "Скијачот е полесен",
+      "Снегот е потопол",
+      "Скиите се направени од дрво"
+    ],
+    "explanation": "Притисокот е помал.",
+    "en": {
+      "question": "Why does a skier not sink into snow like a walker?",
+      "answer": "Skis increase the area",
+      "wrong": [
+        "The skier is lighter",
+        "The snow is warmer",
+        "Skis are made of wood"
+      ],
+      "explanation": "The pressure is smaller."
+    }
+  },
+  {
+    "category": "Паѓање",
+    "question": "Во вакуум паѓаат перо и чекан од иста висина. Кој паѓа прв?",
+    "answer": "Паѓаат истовремено",
+    "wrong": [
+      "Чеканот",
+      "Перото",
+      "Ниту еден не паѓа"
+    ],
+    "explanation": "Без воздух нема отпор.",
+    "en": {
+      "question": "In a vacuum a feather and a hammer fall from the same height. Which lands first?",
+      "answer": "They land together",
+      "wrong": [
+        "The hammer",
+        "The feather",
+        "Neither falls"
+      ],
+      "explanation": "Without air there is no drag."
+    }
+  },
+  {
+    "category": "Паѓање",
+    "question": "Зошто падобранецот паѓа бавно?",
+    "answer": "Отпорот на воздухот е голем",
+    "wrong": [
+      "Гравитацијата исчезнува",
+      "Станува полесен",
+      "Воздухот е топол"
+    ],
+    "explanation": "Падобранот има голема површина.",
+    "en": {
+      "question": "Why does a parachutist fall slowly?",
+      "answer": "Air resistance is large",
+      "wrong": [
+        "Gravity vanishes",
+        "They get lighter",
+        "The air is warm"
+      ],
+      "explanation": "The parachute has a large area."
+    }
+  },
+  {
+    "category": "Паѓање",
+    "question": "Камен слободно паѓа 2 s. Колкава брзина достигнува (g = 10 m/s²)?",
+    "answer": "20 m/s",
+    "wrong": [
+      "10 m/s",
+      "5 m/s",
+      "40 m/s"
+    ],
+    "explanation": "v = g · t.",
+    "en": {
+      "question": "A stone falls freely for 2 s. What speed does it reach (g = 10 m/s²)?",
+      "answer": "20 m/s",
+      "wrong": [
+        "10 m/s",
+        "5 m/s",
+        "40 m/s"
+      ],
+      "explanation": "v = g · t."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Што е период на нишало?",
+    "answer": "Времето на едно целосно нишање",
+    "wrong": [
+      "Должината на конецот",
+      "Масата на топчето",
+      "Најголемата брзина"
+    ],
+    "explanation": "Се мери во секунди.",
+    "en": {
+      "question": "What is the period of a pendulum?",
+      "answer": "The time of one full swing",
+      "wrong": [
+        "The length of the string",
+        "The mass of the bob",
+        "The greatest speed"
+      ],
+      "explanation": "It is measured in seconds."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Нишало прави 10 нишања за 20 s. Колкав е периодот?",
+    "answer": "2 s",
+    "wrong": [
+      "0,5 s",
+      "200 s",
+      "10 s"
+    ],
+    "explanation": "20 : 10.",
+    "en": {
+      "question": "A pendulum makes 10 swings in 20 s. What is its period?",
+      "answer": "2 s",
+      "wrong": [
+        "0.5 s",
+        "200 s",
+        "10 s"
+      ],
+      "explanation": "20 ÷ 10."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Кој стар часовник користи нишало?",
+    "answer": "Ѕидниот часовник со тежини",
+    "wrong": [
+      "Сончевиот часовник",
+      "Песочниот часовник",
+      "Дигиталниот часовник"
+    ],
+    "explanation": "Прв го направил Хајгенс.",
+    "en": {
+      "question": "Which old clock uses a pendulum?",
+      "answer": "The grandfather clock",
+      "wrong": [
+        "The sundial",
+        "The hourglass",
+        "The digital clock"
+      ],
+      "explanation": "Huygens built the first one."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Што правиш со педалите на велосипедот кога сакаш поголемо забрзување?",
+    "answer": "Дејствуваш со поголема сила",
+    "wrong": [
+      "Дејствуваш со помала сила",
+      "Престануваш да вртиш",
+      "Ја зголемуваш масата"
+    ],
+    "explanation": "Забрзувањето расте со силата.",
+    "en": {
+      "question": "What do you do with the pedals to accelerate a bicycle more?",
+      "answer": "Push with more force",
+      "wrong": [
+        "Push with less force",
+        "Stop pedalling",
+        "Increase the mass"
+      ],
+      "explanation": "Acceleration grows with force."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Празна и полна количка се туркаат со иста сила. Која забрзува повеќе?",
+    "answer": "Празната",
+    "wrong": [
+      "Полната",
+      "Исто забрзуваат",
+      "Ниту една"
+    ],
+    "explanation": "Помала маса, поголемо забрзување.",
+    "en": {
+      "question": "An empty and a full trolley are pushed with the same force. Which accelerates more?",
+      "answer": "The empty one",
+      "wrong": [
+        "The full one",
+        "Both the same",
+        "Neither"
+      ],
+      "explanation": "Smaller mass, greater acceleration."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Нога шутира топка. Со каква сила топката дејствува врз ногата?",
+    "answer": "Со иста по големина, спротивна по насока",
+    "wrong": [
+      "Со двојно поголема",
+      "Со помала",
+      "Не дејствува"
+    ],
+    "explanation": "Трет Њутнов закон.",
+    "en": {
+      "question": "A foot kicks a ball. What force does the ball exert on the foot?",
+      "answer": "Equal in size, opposite in direction",
+      "wrong": [
+        "Twice as large",
+        "A smaller one",
+        "None"
+      ],
+      "explanation": "Newton's third law."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Која величина има и големина и насока?",
+    "answer": "Сила",
+    "wrong": [
+      "Маса",
+      "Време",
+      "Температура"
+    ],
+    "explanation": "Такви величини се векторски.",
+    "en": {
+      "question": "Which quantity has both size and direction?",
+      "answer": "Force",
+      "wrong": [
+        "Mass",
+        "Time",
+        "Temperature"
+      ],
+      "explanation": "Such quantities are vectors."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Автомобил стои на семафор. Колкава е неговата кинетичка енергија во однос на патот?",
+    "answer": "Нула",
+    "wrong": [
+      "Најголема можна",
+      "Еднаква на тежината",
+      "Негативна"
+    ],
+    "explanation": "Без брзина нема кинетичка енергија.",
+    "en": {
+      "question": "A car stands at a traffic light. What is its kinetic energy relative to the road?",
+      "answer": "Zero",
+      "wrong": [
+        "The greatest possible",
+        "Equal to its weight",
+        "Negative"
+      ],
+      "explanation": "No speed, no kinetic energy."
+    }
+  },
+  {
+    "category": "Осцилации",
+    "question": "Каде луѓето трошат повеќе енергија: качување по скали или одење по рамно (ист број чекори)?",
+    "answer": "По скали",
+    "wrong": [
+      "По рамно",
+      "Исто",
+      "Никаде"
+    ],
+    "explanation": "Се зголемува потенцијалната енергија.",
+    "en": {
+      "question": "Which takes more energy for the same number of steps: climbing stairs or walking on the flat?",
+      "answer": "Climbing stairs",
+      "wrong": [
+        "Walking on the flat",
+        "The same",
+        "Neither"
+      ],
+      "explanation": "Potential energy increases."
+    }
+  }
+]

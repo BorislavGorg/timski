@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Описна статистика",
+    "question": "Вредности 2, 4, 6. Колкава е варијансата на популацијата?",
+    "answer": "8/3 ≈ 2,67",
+    "wrong": [
+      "4",
+      "2",
+      "12"
+    ],
+    "explanation": "Просек 4; отстапувања −2, 0, 2; (4 + 0 + 4) / 3.",
+    "en": {
+      "question": "Values 2, 4, 6. What is the population variance?",
+      "answer": "8/3 ≈ 2.67",
+      "wrong": [
+        "4",
+        "2",
+        "12"
+      ],
+      "explanation": "Mean 4; deviations −2, 0, 2; (4 + 0 + 4) / 3."
+    }
+  },
+  {
+    "category": "Описна статистика",
+    "question": "Варијансата е 25. Колкава е стандардната девијација?",
+    "answer": "5",
+    "wrong": [
+      "625",
+      "12,5",
+      "2,5"
+    ],
+    "explanation": "Стандардната девијација е корен од варијансата.",
+    "en": {
+      "question": "The variance is 25. What is the standard deviation?",
+      "answer": "5",
+      "wrong": [
+        "625",
+        "12.5",
+        "2.5"
+      ],
+      "explanation": "The standard deviation is the square root of the variance."
+    }
+  },
+  {
+    "category": "Описна статистика",
+    "question": "На сите вредности им додаваме 10. Што се случува со стандардната девијација?",
+    "answer": "Не се менува",
+    "wrong": [
+      "Расте за 10",
+      "Се множи со 10",
+      "Станува нула"
+    ],
+    "explanation": "Поместувањето не го менува растојанието меѓу вредностите.",
+    "en": {
+      "question": "We add 10 to all values. What happens to the standard deviation?",
+      "answer": "It does not change",
+      "wrong": [
+        "It rises by 10",
+        "It is multiplied by 10",
+        "It becomes zero"
+      ],
+      "explanation": "A shift does not change the distances between values."
+    }
+  },
+  {
+    "category": "Описна статистика",
+    "question": "Сите вредности се множат со 3. Што се случува со стандардната девијација?",
+    "answer": "Станува 3 пати поголема",
+    "wrong": [
+      "Не се менува",
+      "Станува 9 пати поголема",
+      "Расте за 3"
+    ],
+    "explanation": "Варијансата, пак, станува 9 пати поголема.",
+    "en": {
+      "question": "All values are multiplied by 3. What happens to the standard deviation?",
+      "answer": "It becomes 3 times larger",
+      "wrong": [
+        "It does not change",
+        "It becomes 9 times larger",
+        "It rises by 3"
+      ],
+      "explanation": "The variance, however, becomes 9 times larger."
+    }
+  },
+  {
+    "category": "Описна статистика",
+    "question": "Q1 = 20, Q3 = 50. Колкав е интерквартилниот опсег?",
+    "answer": "30",
+    "wrong": [
+      "70",
+      "35",
+      "25"
+    ],
+    "explanation": "Q3 − Q1 = 30.",
+    "en": {
+      "question": "Q1 = 20, Q3 = 50. What is the interquartile range?",
+      "answer": "30",
+      "wrong": [
+        "70",
+        "35",
+        "25"
+      ],
+      "explanation": "Q3 − Q1 = 30."
+    }
+  },
+  {
+    "category": "Описна статистика",
+    "question": "Со Q1 = 20 и Q3 = 50, над која вредност податокот е издвоен по правилото 1,5 · IQR?",
+    "answer": "95",
+    "wrong": [
+      "80",
+      "65",
+      "100"
+    ],
+    "explanation": "50 + 1,5 · 30 = 95.",
+    "en": {
+      "question": "With Q1 = 20 and Q3 = 50, above which value is a point an outlier by the 1.5 · IQR rule?",
+      "answer": "95",
+      "wrong": [
+        "80",
+        "65",
+        "100"
+      ],
+      "explanation": "50 + 1.5 · 30 = 95."
+    }
+  },
+  {
+    "category": "Описна статистика",
+    "question": "Што претставува линијата во внатрешноста на кутијата кај box-plot?",
+    "answer": "Медијаната",
+    "wrong": [
+      "Просекот",
+      "Модата",
+      "Најголемата вредност"
+    ],
+    "explanation": "Рабовите на кутијата се Q1 и Q3.",
+    "en": {
+      "question": "What does the line inside a box plot's box represent?",
+      "answer": "The median",
+      "wrong": [
+        "The mean",
+        "The mode",
+        "The largest value"
+      ],
+      "explanation": "The edges of the box are Q1 and Q3."
+    }
+  },
+  {
+    "category": "Описна статистика",
+    "question": "Распределба на плати има долга десна опашка. Како се односат просекот и медијаната?",
+    "answer": "Просекот е поголем од медијаната",
+    "wrong": [
+      "Медијаната е поголема од просекот",
+      "Секогаш се еднакви",
+      "Просекот е нула"
+    ],
+    "explanation": "Неколку многу големи плати го влечат просекот нагоре.",
+    "en": {
+      "question": "A salary distribution has a long right tail. How do the mean and median compare?",
+      "answer": "The mean is greater than the median",
+      "wrong": [
+        "The median is greater than the mean",
+        "They are always equal",
+        "The mean is zero"
+      ],
+      "explanation": "A few very large salaries pull the mean up."
+    }
+  },
+  {
+    "category": "Описна статистика",
+    "question": "Кај нормална распределба, колку податоци се во рамки на една стандардна девијација од просекот?",
+    "answer": "Околу 68%",
+    "wrong": [
+      "Околу 50%",
+      "Околу 95%",
+      "Околу 99,7%"
+    ],
+    "explanation": "За две е околу 95%, а за три 99,7%.",
+    "en": {
+      "question": "In a normal distribution, how much data lies within one standard deviation of the mean?",
+      "answer": "About 68%",
+      "wrong": [
+        "About 50%",
+        "About 95%",
+        "About 99.7%"
+      ],
+      "explanation": "For two it is about 95% and for three 99.7%."
+    }
+  },
+  {
+    "category": "Корелација",
+    "question": "Кој коефициент на корелација покажува најсилна линеарна врска?",
+    "answer": "−0,92",
+    "wrong": [
+      "0,75",
+      "0,10",
+      "−0,40"
+    ],
+    "explanation": "Важна е апсолутната вредност, а знакот ја кажува насоката.",
+    "en": {
+      "question": "Which correlation coefficient shows the strongest linear relation?",
+      "answer": "−0.92",
+      "wrong": [
+        "0.75",
+        "0.10",
+        "−0.40"
+      ],
+      "explanation": "The absolute value matters; the sign gives the direction."
+    }
+  },
+  {
+    "category": "Корелација",
+    "question": "Кога x расте, y секогаш опаѓа по точна права. Колку е r?",
+    "answer": "−1",
+    "wrong": [
+      "1",
+      "0",
+      "−100"
+    ],
+    "explanation": "Совршена негативна линеарна врска.",
+    "en": {
+      "question": "As x grows, y always falls along an exact straight line. What is r?",
+      "answer": "−1",
+      "wrong": [
+        "1",
+        "0",
+        "−100"
+      ],
+      "explanation": "It is a perfect negative linear relation."
+    }
+  },
+  {
+    "category": "Корелација",
+    "question": "Точките лежат на парабола y = x² симетрично околу нула. Колку е r приближно?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "−1",
+      "0,5"
+    ],
+    "explanation": "Врска постои, но не е линеарна. Затоа секогаш се црта график.",
+    "en": {
+      "question": "Points lie on y = x², symmetric about zero. What is r approximately?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "−1",
+        "0.5"
+      ],
+      "explanation": "A relation exists but is not linear. That is why you always plot the data."
+    }
+  },
+  {
+    "category": "Корелација",
+    "question": "Што покажува Анскомбовиот квартет?",
+    "answer": "Исти статистики може да имаат сосема различни графици",
+    "wrong": [
+      "Четири графици секогаш имаат иста форма",
+      "Музиката влијае врз пресметките",
+      "Просекот е подобар од медијаната"
+    ],
+    "explanation": "Четири збирки имаат речиси ист просек, варијанса и корелација.",
+    "en": {
+      "question": "What does Anscombe's quartet show?",
+      "answer": "Equal statistics can have completely different plots",
+      "wrong": [
+        "Four plots always have the same shape",
+        "Music affects calculations",
+        "The mean is better than the median"
+      ],
+      "explanation": "Four datasets share nearly equal means, variances and correlation."
+    }
+  },
+  {
+    "category": "Корелација",
+    "question": "Бројот на пожарникари и штетата од пожар се силно поврзани. Што е веројатниот скриен фактор?",
+    "answer": "Големината на пожарот",
+    "wrong": [
+      "Бојата на возилото",
+      "Возраста на пожарникарите",
+      "Денот во неделата"
+    ],
+    "explanation": "Поголем пожар бара повеќе луѓе и носи поголема штета.",
+    "en": {
+      "question": "The number of firefighters and fire damage are strongly correlated. What is the likely hidden factor?",
+      "answer": "The size of the fire",
+      "wrong": [
+        "The vehicle's colour",
+        "The firefighters' age",
+        "The day of the week"
+      ],
+      "explanation": "A bigger fire needs more people and causes more damage."
+    }
+  },
+  {
+    "category": "Тестирање хипотези",
+    "question": "Што значи p-вредност 0,03?",
+    "answer": "Ако нема ефект, вакви податоци се јавуваат во 3% случаи",
+    "wrong": [
+      "Шансата нултата хипотеза да е точна е 3%",
+      "Ефектот изнесува 3%",
+      "Тестот е погрешен во 97% случаи"
+    ],
+    "explanation": "p-вредноста не е веројатност хипотезата да е точна.",
+    "en": {
+      "question": "What does a p-value of 0.03 mean?",
+      "answer": "If there is no effect, data this extreme occurs 3% of the time",
+      "wrong": [
+        "The null hypothesis has a 3% chance of being true",
+        "The effect is 3%",
+        "The test is wrong in 97% of cases"
+      ],
+      "explanation": "A p-value is not the probability that the hypothesis is true."
+    }
+  },
+  {
+    "category": "Тестирање хипотези",
+    "question": "Што е грешка од прв вид?",
+    "answer": "Отфрлање на точна нулта хипотеза",
+    "wrong": [
+      "Прифаќање на погрешна нулта хипотеза",
+      "Погрешно запишан податок",
+      "Премал примерок"
+    ],
+    "explanation": "Тоа е лажна тревога; нејзината веројатност е α.",
+    "en": {
+      "question": "What is a type I error?",
+      "answer": "Rejecting a true null hypothesis",
+      "wrong": [
+        "Failing to reject a false null hypothesis",
+        "A wrongly recorded value",
+        "A sample that is too small"
+      ],
+      "explanation": "It is a false alarm; its probability is α."
+    }
+  },
+  {
+    "category": "Тестирање хипотези",
+    "question": "Лекот делува, но студијата не го открила тоа. Каква грешка е?",
+    "answer": "Грешка од втор вид",
+    "wrong": [
+      "Грешка од прв вид",
+      "Систематска грешка",
+      "Нема грешка"
+    ],
+    "explanation": "Поголем примерок ја намалува веројатноста за неа.",
+    "en": {
+      "question": "A drug works but the study failed to detect it. What error is it?",
+      "answer": "A type II error",
+      "wrong": [
+        "A type I error",
+        "A systematic error",
+        "No error"
+      ],
+      "explanation": "A larger sample reduces its probability."
+    }
+  },
+  {
+    "category": "Тестирање хипотези",
+    "question": "95% интервал на доверба за разликата е од −1 до 5. Што следува на ниво 0,05?",
+    "answer": "Разликата не е статистички значајна",
+    "wrong": [
+      "Разликата сигурно е 2",
+      "Разликата сигурно не постои",
+      "Примерокот е невалиден"
+    ],
+    "explanation": "Интервалот ја содржи нулата.",
+    "en": {
+      "question": "A 95% confidence interval for the difference is −1 to 5. What follows at level 0.05?",
+      "answer": "The difference is not statistically significant",
+      "wrong": [
+        "The difference is certainly 2",
+        "There is certainly no difference",
+        "The sample is invalid"
+      ],
+      "explanation": "The interval contains zero."
+    }
+  },
+  {
+    "category": "Тестирање хипотези",
+    "question": "Примерокот станува 4 пати поголем. Што се случува со стандардната грешка на просекот?",
+    "answer": "Се преполовува",
+    "wrong": [
+      "Станува 4 пати помала",
+      "Се удвојува",
+      "Не се менува"
+    ],
+    "explanation": "SE = s / √n.",
+    "en": {
+      "question": "The sample becomes 4 times larger. What happens to the standard error of the mean?",
+      "answer": "It halves",
+      "wrong": [
+        "It becomes 4 times smaller",
+        "It doubles",
+        "It does not change"
+      ],
+      "explanation": "SE = s / √n."
+    }
+  },
+  {
+    "category": "Тестирање хипотези",
+    "question": "s = 20, n = 100. Колкава е стандардната грешка?",
+    "answer": "2",
+    "wrong": [
+      "0,2",
+      "20",
+      "5"
+    ],
+    "explanation": "20 / √100 = 2.",
+    "en": {
+      "question": "s = 20, n = 100. What is the standard error?",
+      "answer": "2",
+      "wrong": [
+        "0.2",
+        "20",
+        "5"
+      ],
+      "explanation": "20 / √100 = 2."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Што е A/B тест?",
+    "answer": "Случајна споредба на две верзии врз различни корисници",
+    "wrong": [
+      "Тест со прашања само од А до Б",
+      "Проверка на два компјутера со ист софтвер",
+      "Анкета со два одговора"
+    ],
+    "explanation": "На пример, зелено наспроти сино копче.",
+    "en": {
+      "question": "What is an A/B test?",
+      "answer": "A random comparison of two versions on different users",
+      "wrong": [
+        "A test with questions only from A to B",
+        "Checking two computers with the same software",
+        "A survey with two answers"
+      ],
+      "explanation": "For example, a green versus a blue button."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Верзија А: 50 купувања од 1000 посети; Б: 65 од 1000. Колкав е релативниот пораст?",
+    "answer": "30%",
+    "wrong": [
+      "1,5%",
+      "15%",
+      "65%"
+    ],
+    "explanation": "(6,5% − 5%) / 5% = 0,3.",
+    "en": {
+      "question": "Version A: 50 purchases from 1000 visits; B: 65 from 1000. What is the relative increase?",
+      "answer": "30%",
+      "wrong": [
+        "1.5%",
+        "15%",
+        "65%"
+      ],
+      "explanation": "(6.5% − 5%) / 5% = 0.3."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Зошто корисниците се распределуваат по случаен избор?",
+    "answer": "За групите во просек да се слични во сè друго",
+    "wrong": [
+      "За едната група да биде поголема",
+      "За корисниците да не знаат за сајтот",
+      "За тестот да заврши порано"
+    ],
+    "explanation": "Тогаш разликата може да се припише на промената.",
+    "en": {
+      "question": "Why are users assigned at random?",
+      "answer": "So that groups are on average alike in everything else",
+      "wrong": [
+        "So that one group is bigger",
+        "So that users do not know about the site",
+        "So that the test ends sooner"
+      ],
+      "explanation": "The difference can then be attributed to the change."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Го гледаш тестот секој ден и го запираш штом p < 0,05. Зошто е тоа погрешно?",
+    "answer": "Расте шансата за лажно откритие",
+    "wrong": [
+      "Тестот станува премногу точен",
+      "p-вредноста тогаш е секогаш 1",
+      "Корисниците забележуваат"
+    ],
+    "explanation": "Траењето треба да се одреди однапред.",
+    "en": {
+      "question": "You check a test daily and stop as soon as p < 0.05. Why is it wrong?",
+      "answer": "The chance of a false discovery rises",
+      "wrong": [
+        "The test becomes too accurate",
+        "The p-value is then always 1",
+        "Users notice it"
+      ],
+      "explanation": "The duration should be fixed in advance."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Група со лек и група со апче без активна состојка. Како се вика второто апче?",
+    "answer": "Плацебо",
+    "wrong": [
+      "Витамин",
+      "Катализатор",
+      "Варијанта Б"
+    ],
+    "explanation": "Со него се мери ефектот на самото очекување.",
+    "en": {
+      "question": "One group gets a drug, another a pill with no active ingredient. What is the second pill called?",
+      "answer": "A placebo",
+      "wrong": [
+        "A vitamin",
+        "A catalyst",
+        "Variant B"
+      ],
+      "explanation": "It measures the effect of expectation itself."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Во двојно слепа студија кој не знае кој го добил лекот?",
+    "answer": "Ни пациентите ни истражувачите",
+    "wrong": [
+      "Само пациентите",
+      "Само истражувачите",
+      "Само производителот"
+    ],
+    "explanation": "Така се спречува несвесно влијание врз резултатите.",
+    "en": {
+      "question": "In a double-blind study, who does not know who got the drug?",
+      "answer": "Neither patients nor researchers",
+      "wrong": [
+        "Only the patients",
+        "Only the researchers",
+        "Only the manufacturer"
+      ],
+      "explanation": "This prevents unconscious influence on the results."
+    }
+  },
+  {
+    "category": "pandas и SQL",
+    "question": "Што прави `df.head()`?",
+    "answer": "Ги прикажува првите 5 реда",
+    "wrong": [
+      "Го брише насловот",
+      "Ги прикажува имињата на колоните само",
+      "Го враќа најголемиот ред"
+    ],
+    "explanation": "Со `df.head(10)` се прикажуваат 10.",
+    "en": {
+      "question": "What does `df.head()` do?",
+      "answer": "Shows the first 5 rows",
+      "wrong": [
+        "Deletes the header",
+        "Shows only the column names",
+        "Returns the largest row"
+      ],
+      "explanation": "`df.head(10)` shows 10."
+    }
+  },
+  {
+    "category": "pandas и SQL",
+    "question": "Што избира `df[df[\"age\"] > 30]`?",
+    "answer": "Редови каде возраста е над 30",
+    "wrong": [
+      "Колони со повеќе од 30 вредности",
+      "Првите 30 реда",
+      "Само колоната age"
+    ],
+    "explanation": "Условот создава маска од True и False.",
+    "en": {
+      "question": "What does `df[df[\"age\"] > 30]` select?",
+      "answer": "Rows where age is above 30",
+      "wrong": [
+        "Columns with more than 30 values",
+        "The first 30 rows",
+        "Only the age column"
+      ],
+      "explanation": "The condition creates a mask of True and False."
+    }
+  },
+  {
+    "category": "pandas и SQL",
+    "question": "Што пресметува `df.groupby(\"city\")[\"price\"].mean()`?",
+    "answer": "Просечна цена за секој град",
+    "wrong": [
+      "Вкупна цена на сите градови",
+      "Број на градови",
+      "Најскап град"
+    ],
+    "explanation": "Прво се групира, а потоа се пресметува просекот.",
+    "en": {
+      "question": "What does `df.groupby(\"city\")[\"price\"].mean()` compute?",
+      "answer": "The mean price for each city",
+      "wrong": [
+        "The total price of all cities",
+        "The number of cities",
+        "The most expensive city"
+      ],
+      "explanation": "It groups first and then computes the mean."
+    }
+  },
+  {
+    "category": "pandas и SQL",
+    "question": "Што враќа `df[\"x\"].isna().sum()`?",
+    "answer": "Број на недостасувачки вредности",
+    "wrong": [
+      "Збир на сите вредности",
+      "Број на нули",
+      "Просек без празните"
+    ],
+    "explanation": "True се брои како 1.",
+    "en": {
+      "question": "What does `df[\"x\"].isna().sum()` return?",
+      "answer": "The number of missing values",
+      "wrong": [
+        "The sum of all values",
+        "The number of zeros",
+        "The mean without blanks"
+      ],
+      "explanation": "True counts as 1."
+    }
+  },
+  {
+    "category": "pandas и SQL",
+    "question": "Табелата orders има 1000 реда, а клиентите се во друга табела. Со што се спојуваат по customer_id?",
+    "answer": "`pd.merge`",
+    "wrong": [
+      "`pd.plot`",
+      "`df.drop`",
+      "`df.sort_values`"
+    ],
+    "explanation": "Одговара на JOIN во SQL.",
+    "en": {
+      "question": "The orders table has 1000 rows and customers are in another table. What joins them on customer_id?",
+      "answer": "`pd.merge`",
+      "wrong": [
+        "`pd.plot`",
+        "`df.drop`",
+        "`df.sort_values`"
+      ],
+      "explanation": "It corresponds to JOIN in SQL."
+    }
+  },
+  {
+    "category": "pandas и SQL",
+    "question": "Што печати кодот?\n```\ns = pd.Series([1, None, 3])\nprint(s.mean())\n```",
+    "answer": "2.0",
+    "wrong": [
+      "1.33",
+      "NaN",
+      "4.0"
+    ],
+    "explanation": "pandas ги прескокнува празните вредности: (1 + 3) / 2.",
+    "en": {
+      "question": "What does the code print?\n```\ns = pd.Series([1, None, 3])\nprint(s.mean())\n```",
+      "answer": "2.0",
+      "wrong": [
+        "1.33",
+        "NaN",
+        "4.0"
+      ],
+      "explanation": "pandas skips missing values: (1 + 3) / 2."
+    }
+  },
+  {
+    "category": "pandas и SQL",
+    "question": "Кое SQL барање дава број на нарачки по клиент?",
+    "answer": "`SELECT customer_id, COUNT(*) FROM orders GROUP BY customer_id`",
+    "wrong": [
+      "`SELECT COUNT(customer_id) FROM orders`",
+      "`SELECT customer_id FROM orders ORDER BY customer_id`",
+      "`SELECT DISTINCT customer_id FROM orders`"
+    ],
+    "explanation": "GROUP BY создава по една група за секој клиент.",
+    "en": {
+      "question": "Which SQL query gives the number of orders per customer?",
+      "answer": "`SELECT customer_id, COUNT(*) FROM orders GROUP BY customer_id`",
+      "wrong": [
+        "`SELECT COUNT(customer_id) FROM orders`",
+        "`SELECT customer_id FROM orders ORDER BY customer_id`",
+        "`SELECT DISTINCT customer_id FROM orders`"
+      ],
+      "explanation": "GROUP BY creates one group per customer."
+    }
+  },
+  {
+    "category": "Визуелизација во практика",
+    "question": "Имаш 1 милион точки и сè е црна дамка. Што помага?",
+    "answer": "Провидност или густински приказ",
+    "wrong": [
+      "Поголеми точки",
+      "Повеќе бои по случаен избор",
+      "3D ефект"
+    ],
+    "explanation": "Инаку точките се преклопуваат (overplotting).",
+    "en": {
+      "question": "You have 1 million points and everything is a black blob. What helps?",
+      "answer": "Transparency or a density plot",
+      "wrong": [
+        "Bigger points",
+        "More random colours",
+        "A 3D effect"
+      ],
+      "explanation": "Otherwise points overlap (overplotting)."
+    }
+  },
+  {
+    "category": "Визуелизација во практика",
+    "question": "Вредности од 1 до 1 000 000 на ист график. Која скала е соодветна?",
+    "answer": "Логаритамска",
+    "wrong": [
+      "Линеарна со прекин",
+      "Скала само до 1000",
+      "Без скала"
+    ],
+    "explanation": "Еднакви растојанија тогаш значат еднаков однос.",
+    "en": {
+      "question": "Values from 1 to 1,000,000 on the same chart. Which scale fits?",
+      "answer": "Logarithmic",
+      "wrong": [
+        "Linear with a break",
+        "A scale only up to 1000",
+        "No scale"
+      ],
+      "explanation": "Equal distances then mean equal ratios."
+    }
+  },
+  {
+    "category": "Визуелизација во практика",
+    "question": "Кои бои да се избегнат како единствена разлика заради далтонизам?",
+    "answer": "Црвена и зелена",
+    "wrong": [
+      "Сина и портокалова",
+      "Црна и бела",
+      "Темна и светла сина"
+    ],
+    "explanation": "Околу 8% од мажите потешко ги разликуваат црвената и зелената.",
+    "en": {
+      "question": "Which colours should not be the only distinction because of colour blindness?",
+      "answer": "Red and green",
+      "wrong": [
+        "Blue and orange",
+        "Black and white",
+        "Dark and light blue"
+      ],
+      "explanation": "About 8% of men have difficulty telling red from green."
+    }
+  },
+  {
+    "category": "Визуелизација во практика",
+    "question": "Кружен дијаграм има 18 парчиња. Што е подобро?",
+    "answer": "Подреден столбест график",
+    "wrong": [
+      "Кружен дијаграм во 3D",
+      "Два кружни дијаграми со исти податоци",
+      "Уште повеќе бои"
+    ],
+    "explanation": "Аглите тешко се споредуваат, а должините лесно.",
+    "en": {
+      "question": "A pie chart has 18 slices. What is better?",
+      "answer": "A sorted bar chart",
+      "wrong": [
+        "A 3D pie chart",
+        "Two pie charts of the same data",
+        "Even more colours"
+      ],
+      "explanation": "Angles are hard to compare, lengths are easy."
+    }
+  },
+  {
+    "category": "Визуелизација во практика",
+    "question": "За прикажување корелации меѓу 10 променливи најпрегледна е:",
+    "answer": "топлинска мапа",
+    "wrong": [
+      "кружен дијаграм",
+      "временска линија",
+      "табела само со имиња"
+    ],
+    "explanation": "Боја ја означува силата на секоја врска.",
+    "en": {
+      "question": "To show correlations among 10 variables the clearest is:",
+      "answer": "a heat map",
+      "wrong": [
+        "a pie chart",
+        "a timeline",
+        "a table of names only"
+      ],
+      "explanation": "Colour marks the strength of each relation."
+    }
+  },
+  {
+    "category": "Земање примероци",
+    "question": "Популацијата има 60% жени и 40% мажи. Бираш по случаен избор 60 жени и 40 мажи. Каков примерок е тоа?",
+    "answer": "Стратифициран",
+    "wrong": [
+      "Погоден (по леснина)",
+      "Систематски",
+      "Доброволен"
+    ],
+    "explanation": "Во секоја група се избира случајно, според нејзиниот удел.",
+    "en": {
+      "question": "A population is 60% women and 40% men. You randomly pick 60 women and 40 men. What kind of sample is it?",
+      "answer": "Stratified",
+      "wrong": [
+        "Convenience",
+        "Systematic",
+        "Voluntary"
+      ],
+      "explanation": "Each group is sampled at random in proportion to its share."
+    }
+  },
+  {
+    "category": "Земање примероци",
+    "question": "Се избира секој десетти производ од лентата. Каков примерок е тоа?",
+    "answer": "Систематски",
+    "wrong": [
+      "Стратифициран",
+      "Доброволен",
+      "Целосен попис"
+    ],
+    "explanation": "Може да заведе ако машината греши токму на секој десетти.",
+    "en": {
+      "question": "Every tenth product on the line is chosen. What kind of sample is it?",
+      "answer": "Systematic",
+      "wrong": [
+        "Stratified",
+        "Voluntary",
+        "A full census"
+      ],
+      "explanation": "It can mislead if the machine errs exactly on every tenth."
+    }
+  },
+  {
+    "category": "Земање примероци",
+    "question": "Анкета на сајт ја пополниле само луѓето што сакале. Што е главниот проблем?",
+    "answer": "Одговараат претежно оние со силно мислење",
+    "wrong": [
+      "Прашањата биле премногу кратки",
+      "Нема ниту еден одговор",
+      "Сите одговориле исто"
+    ],
+    "explanation": "Ова е пристрасност на доброволен одговор.",
+    "en": {
+      "question": "Only people who wanted to filled in a website poll. What is the main problem?",
+      "answer": "Mostly those with strong opinions respond",
+      "wrong": [
+        "The questions were too short",
+        "There are no answers at all",
+        "Everyone answered the same"
+      ],
+      "explanation": "This is voluntary response bias."
+    }
+  },
+  {
+    "category": "Земање примероци",
+    "question": "Маргината на грешка е околу 1/√n. Колку приближно изнесува за 1000 испитаници?",
+    "answer": "3%",
+    "wrong": [
+      "1%",
+      "10%",
+      "0,1%"
+    ],
+    "explanation": "1/√1000 ≈ 0,032.",
+    "en": {
+      "question": "The margin of error is about 1/√n. What is it roughly for 1000 respondents?",
+      "answer": "3%",
+      "wrong": [
+        "1%",
+        "10%",
+        "0.1%"
+      ],
+      "explanation": "1/√1000 ≈ 0.032."
+    }
+  },
+  {
+    "category": "Земање примероци",
+    "question": "Анкета дава 48% и 46% со маргина ±3%. Што може да се каже?",
+    "answer": "Нема јасен водач",
+    "wrong": [
+      "Првиот сигурно победува",
+      "Вториот сигурно победува",
+      "Анкетата е погрешна"
+    ],
+    "explanation": "Разликата од 2% е помала од неизвесноста.",
+    "en": {
+      "question": "A poll gives 48% and 46% with a margin of ±3%. What can be said?",
+      "answer": "There is no clear leader",
+      "wrong": [
+        "The first will certainly win",
+        "The second will certainly win",
+        "The poll is wrong"
+      ],
+      "explanation": "The 2% difference is smaller than the uncertainty."
+    }
+  },
+  {
+    "category": "Процес на работа",
+    "question": "Што е истражувачка анализа на податоци (EDA)?",
+    "answer": "Прв преглед со графици и статистики пред моделирање",
+    "wrong": [
+      "Конечен извештај за директорот",
+      "Обука на најсложениот модел",
+      "Бришење на сите необични вредности"
+    ],
+    "explanation": "Открива грешки, шеми и прашања за натаму.",
+    "en": {
+      "question": "What is exploratory data analysis (EDA)?",
+      "answer": "A first look with charts and statistics before modelling",
+      "wrong": [
+        "The final report for the director",
+        "Training the most complex model",
+        "Deleting all unusual values"
+      ],
+      "explanation": "It reveals errors, patterns and further questions."
+    }
+  },
+  {
+    "category": "Процес на работа",
+    "question": "Кој е точниот редослед во ETL?",
+    "answer": "Извлекување, трансформација, вчитување",
+    "wrong": [
+      "Вчитување, извлекување, трансформација",
+      "Трансформација, бришење, печатење",
+      "Извлекување, тестирање, споделување"
+    ],
+    "explanation": "Од англиски: Extract, Transform, Load.",
+    "en": {
+      "question": "What is the correct order in ETL?",
+      "answer": "Extract, transform, load",
+      "wrong": [
+        "Load, extract, transform",
+        "Transform, delete, print",
+        "Extract, test, share"
+      ],
+      "explanation": "The abbreviation follows this order."
+    }
+  },
+  {
+    "category": "Процес на работа",
+    "question": "Зошто анализата треба да биде во скрипта, а не само рачно во Excel?",
+    "answer": "Чекорите може точно да се повторат и проверат",
+    "wrong": [
+      "Скриптите секогаш се пократки од еден ред",
+      "Excel не може да собира броеви",
+      "Рачната работа е забранета"
+    ],
+    "explanation": "Со нови податоци само се извршува повторно.",
+    "en": {
+      "question": "Why should an analysis be a script rather than only manual work in Excel?",
+      "answer": "The steps can be repeated and checked exactly",
+      "wrong": [
+        "Scripts are always shorter than one line",
+        "Excel cannot add numbers",
+        "Manual work is forbidden"
+      ],
+      "explanation": "With new data you simply run it again."
+    }
+  },
+  {
+    "category": "Процес на работа",
+    "question": "Директорот прашува „зошто паѓа продажбата?“. Кој е добар прв чекор?",
+    "answer": "Да се подели падот по производ, регион и време",
+    "wrong": [
+      "Веднаш да се обучи невронска мрежа",
+      "Да се покаже само вкупната бројка",
+      "Да се избришат лошите месеци"
+    ],
+    "explanation": "Така се гледа каде точно настанал падот.",
+    "en": {
+      "question": "The director asks \"why are sales falling?\" What is a good first step?",
+      "answer": "Break the drop down by product, region and time",
+      "wrong": [
+        "Train a neural network at once",
+        "Show only the total figure",
+        "Delete the bad months"
+      ],
+      "explanation": "This shows exactly where the drop occurred."
+    }
+  },
+  {
+    "category": "Процес на работа",
+    "question": "Просечната оцена е 4,8 од 3 гласа, а друг филм има 4,5 од 20 000. Кој е посигурно добар?",
+    "answer": "Вториот, бидејќи има многу повеќе гласови",
+    "wrong": [
+      "Првиот, бидејќи 4,8 е повеќе",
+      "Подеднакво се сигурни",
+      "Ниту еден, оцените не значат ништо"
+    ],
+    "explanation": "Просек од три гласа лесно се менува.",
+    "en": {
+      "question": "One film averages 4.8 from 3 votes, another 4.5 from 20,000. Which is more reliably good?",
+      "answer": "The second, since it has many more votes",
+      "wrong": [
+        "The first, because 4.8 is higher",
+        "They are equally reliable",
+        "Neither, ratings mean nothing"
+      ],
+      "explanation": "An average of three votes changes easily."
+    }
+  },
+  {
+    "category": "Процес на работа",
+    "question": "Конверзијата е 2% на 500 посети. Колку купувања има?",
+    "answer": "10",
+    "wrong": [
+      "2",
+      "100",
+      "25"
+    ],
+    "explanation": "0,02 · 500 = 10.",
+    "en": {
+      "question": "The conversion rate is 2% on 500 visits. How many purchases are there?",
+      "answer": "10",
+      "wrong": [
+        "2",
+        "100",
+        "25"
+      ],
+      "explanation": "0.02 · 500 = 10."
+    }
+  },
+  {
+    "category": "Процес на работа",
+    "question": "Каматата пораснала од 2% на 3%. Како точно се опишува?",
+    "answer": "Пораст за 1 процентен поен, односно 50% релативно",
+    "wrong": [
+      "Пораст за точно 1% релативно",
+      "Пораст за 3 процентни поени",
+      "Пад за 50%"
+    ],
+    "explanation": "Процентен поен е разлика меѓу два процента.",
+    "en": {
+      "question": "Interest rose from 2% to 3%. What is the accurate description?",
+      "answer": "A rise of 1 percentage point, or 50% in relative terms",
+      "wrong": [
+        "A rise of exactly 1% in relative terms",
+        "A rise of 3 percentage points",
+        "A fall of 50%"
+      ],
+      "explanation": "A percentage point is the difference between two percentages."
+    }
+  }
+]

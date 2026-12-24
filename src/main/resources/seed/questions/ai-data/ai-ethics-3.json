@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Математика на правичноста",
+    "question": "Две групи имаат различна реална стапка на појава. Што НЕ може истовремено да се постигне со несовршен модел?",
+    "answer": "Калибрација и еднакви стапки на двата вида грешки",
+    "wrong": [
+      "Калибрација и точност над 50%",
+      "Еднаков број примери и мал модел",
+      "Брзо извршување и калибрација"
+    ],
+    "explanation": "Ова е резултат на Клајнберг и Чулдехова од 2016 година.",
+    "en": {
+      "question": "Two groups have different true base rates. What can an imperfect model NOT achieve at once?",
+      "answer": "Calibration and equal rates of both error types",
+      "wrong": [
+        "Calibration and accuracy above 50%",
+        "Equal example counts and a small model",
+        "Fast execution and calibration"
+      ],
+      "explanation": "This is the 2016 result of Kleinberg and of Chouldechova."
+    }
+  },
+  {
+    "category": "Математика на правичноста",
+    "question": "Што беше спорот околу системот COMPAS во САД?",
+    "answer": "Стапката на лажни тревоги беше поголема за црнците",
+    "wrong": [
+      "Системот работеше само во една држава",
+      "Судиите не знаеја да го вклучат",
+      "Податоците беа напишани рачно"
+    ],
+    "explanation": "Авторите возвратија дека оцените се калибрирани; двете тврдења може да важат.",
+    "en": {
+      "question": "What was the dispute over the COMPAS system in the USA?",
+      "answer": "False positives were more common for Black defendants",
+      "wrong": [
+        "The system worked in only one state",
+        "Judges did not know how to switch it on",
+        "The data was written by hand"
+      ],
+      "explanation": "Its makers replied that scores were calibrated; both claims can hold."
+    }
+  },
+  {
+    "category": "Математика на правичноста",
+    "question": "Група А: 100 луѓе, 50 враќаат кредит. Моделот одобрува 40 од нив и 10 што не враќаат. Колкава е стапката на лажно позитивни?",
+    "answer": "20%",
+    "wrong": [
+      "10%",
+      "25%",
+      "80%"
+    ],
+    "explanation": "10 од 50 што не враќаат: 10 / 50 = 20%.",
+    "en": {
+      "question": "Group A: 100 people, 50 repay. The model approves 40 of them and 10 who do not repay. What is the false positive rate?",
+      "answer": "20%",
+      "wrong": [
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "explanation": "10 of the 50 who do not repay: 10 / 50 = 20%."
+    }
+  },
+  {
+    "category": "Математика на правичноста",
+    "question": "Во истиот пример (40 точно и 10 погрешно одобрени), колкава е прецизноста?",
+    "answer": "80%",
+    "wrong": [
+      "20%",
+      "50%",
+      "40%"
+    ],
+    "explanation": "40 / (40 + 10) = 0,8.",
+    "en": {
+      "question": "In the same example (40 correct and 10 wrong approvals), what is the precision?",
+      "answer": "80%",
+      "wrong": [
+        "20%",
+        "50%",
+        "40%"
+      ],
+      "explanation": "40 / (40 + 10) = 0.8."
+    }
+  },
+  {
+    "category": "Математика на правичноста",
+    "question": "Група Б: 100 луѓе, 20 враќаат. Прагот дава 80% откриени и 20% лажно позитивни. Колкава е прецизноста?",
+    "answer": "50%",
+    "wrong": [
+      "80%",
+      "20%",
+      "64%"
+    ],
+    "explanation": "16 точни и 16 погрешни: 16 / 32 = 50%, иако стапките се исти како кај А.",
+    "en": {
+      "question": "Group B: 100 people, 20 repay. The threshold gives 80% recall and 20% false positives. What is the precision?",
+      "answer": "50%",
+      "wrong": [
+        "80%",
+        "20%",
+        "64%"
+      ],
+      "explanation": "16 right and 16 wrong: 16 / 32 = 50%, although the rates equal group A's."
+    }
+  },
+  {
+    "category": "Математика на правичноста",
+    "question": "Што бара критериумот „изедначени шанси“ (equalized odds)?",
+    "answer": "Исти стапки на точни и лажни позитивни по групи",
+    "wrong": [
+      "Ист број позитивни одлуки по групи",
+      "Ист праг за сите модели",
+      "Иста вкупна точност во секој град"
+    ],
+    "explanation": "Построг е од „еднаква можност“, која гледа само точни позитивни.",
+    "en": {
+      "question": "What does \"equalized odds\" require?",
+      "answer": "Equal true and false positive rates across groups",
+      "wrong": [
+        "An equal number of positive decisions per group",
+        "The same threshold for all models",
+        "The same overall accuracy in each city"
+      ],
+      "explanation": "It is stricter than equal opportunity, which looks only at true positives."
+    }
+  },
+  {
+    "category": "Математика на правичноста",
+    "question": "Моделот е фер одделно за мажи и жени и за двете националности, но не за жени од едната националност. Како се вика проблемот?",
+    "answer": "Интерсекциска неправичност",
+    "wrong": [
+      "Регресија кон средина",
+      "Пренаучување на валидација",
+      "Селективна калибрација"
+    ],
+    "explanation": "Затоа се проверуваат и комбинации на групи.",
+    "en": {
+      "question": "A model is fair for men and women and for both ethnicities, but not for women of one ethnicity. What is this problem called?",
+      "answer": "Intersectional unfairness",
+      "wrong": [
+        "Regression to the mean",
+        "Validation overfitting",
+        "Selective calibration"
+      ],
+      "explanation": "Combinations of groups must therefore be checked too."
+    }
+  },
+  {
+    "category": "Математика на правичноста",
+    "question": "Кој вид пристап е прилагодување на праговите по обуката, без менување на моделот?",
+    "answer": "Постпроцесирање",
+    "wrong": [
+      "Претпроцесирање",
+      "Ограничување при обука",
+      "Собирање податоци"
+    ],
+    "explanation": "Во некои земји различни прагови по група се правно спорни.",
+    "en": {
+      "question": "Adjusting thresholds after training without changing the model is which kind of approach?",
+      "answer": "Post-processing",
+      "wrong": [
+        "Pre-processing",
+        "In-training constraint",
+        "Data collection"
+      ],
+      "explanation": "In some countries group-specific thresholds are legally disputed."
+    }
+  },
+  {
+    "category": "Математика на правичноста",
+    "question": "Здравствен модел користел трошоци за лекување како замена за потреба од нега. Зошто ги потценил црните пациенти?",
+    "answer": "За нив биле трошени помалку пари при иста болест",
+    "wrong": [
+      "Нивните податоци биле избришани",
+      "Тие имале повеќе прегледи",
+      "Моделот не можел да чита трошоци"
+    ],
+    "explanation": "Студија од 2019: погрешно избрана цел, а не погрешна пресметка.",
+    "en": {
+      "question": "A health model used treatment cost as a proxy for need. Why did it underestimate Black patients?",
+      "answer": "Less money was spent on them for the same illness",
+      "wrong": [
+        "Their data had been deleted",
+        "They had more check-ups",
+        "The model could not read costs"
+      ],
+      "explanation": "A 2019 study: the wrong target was chosen, not a wrong calculation."
+    }
+  },
+  {
+    "category": "Етички теории",
+    "question": "Возилото избира правец што дава најмалку жртви вкупно. Која теорија стои зад тоа?",
+    "answer": "Утилитаризам",
+    "wrong": [
+      "Деонтологија",
+      "Етика на доблести",
+      "Релативизам"
+    ],
+    "explanation": "Се оценуваат последиците за сите.",
+    "en": {
+      "question": "A car chooses the path with the fewest total casualties. Which theory is behind this?",
+      "answer": "Utilitarianism",
+      "wrong": [
+        "Deontology",
+        "Virtue ethics",
+        "Relativism"
+      ],
+      "explanation": "The consequences for everyone are assessed."
+    }
+  },
+  {
+    "category": "Етички теории",
+    "question": "„Луѓето никогаш не смеат да се користат само како средство.“ Чиј е овој принцип?",
+    "answer": "Имануел Кант",
+    "wrong": [
+      "Џереми Бентам",
+      "Аристотел",
+      "Томас Хобс"
+    ],
+    "explanation": "Затоа манипулација на корисници е неприфатлива и кога носи корист.",
+    "en": {
+      "question": "\"People must never be treated merely as a means.\" Whose principle is this?",
+      "answer": "Immanuel Kant",
+      "wrong": [
+        "Jeremy Bentham",
+        "Aristotle",
+        "Thomas Hobbes"
+      ],
+      "explanation": "Hence manipulating users is unacceptable even when it brings benefits."
+    }
+  },
+  {
+    "category": "Етички теории",
+    "question": "Избираш правила за општество без да знаеш каква положба ќе имаш во него. Како се вика овој мисловен експеримент?",
+    "answer": "Превез на незнаење",
+    "wrong": [
+      "Дилема на затвореник",
+      "Кинеска соба",
+      "Мачка на Шредингер"
+    ],
+    "explanation": "Го предложил Џон Ролс во „Теорија на правдата“.",
+    "en": {
+      "question": "You choose society's rules without knowing your own position in it. What is this thought experiment called?",
+      "answer": "The veil of ignorance",
+      "wrong": [
+        "The prisoner's dilemma",
+        "The Chinese room",
+        "Schrödinger's cat"
+      ],
+      "explanation": "John Rawls proposed it in \"A Theory of Justice\"."
+    }
+  },
+  {
+    "category": "Етички теории",
+    "question": "Што сака да покаже „Кинеската соба“ на Џон Серл?",
+    "answer": "Обработка на симболи не мора да значи разбирање",
+    "wrong": [
+      "Машините не можат да преведуваат",
+      "Кинескиот е најтежок јазик",
+      "Собите треба да имаат прозорец"
+    ],
+    "explanation": "Човек со правилник може да одговара на кинески без да го разбира.",
+    "en": {
+      "question": "What does John Searle's \"Chinese room\" aim to show?",
+      "answer": "Processing symbols need not mean understanding",
+      "wrong": [
+        "Machines cannot translate",
+        "Chinese is the hardest language",
+        "Rooms should have a window"
+      ],
+      "explanation": "A person with a rulebook can answer in Chinese without understanding it."
+    }
+  },
+  {
+    "category": "Етички теории",
+    "question": "Проблемот со количката (trolley problem) бил поставен од:",
+    "answer": "Филипа Фут",
+    "wrong": [
+      "Алан Тјуринг",
+      "Ник Бостром",
+      "Норберт Винер"
+    ],
+    "explanation": "Го објавила во 1967 година, а Џудит Џарвис Томсон го разработила.",
+    "en": {
+      "question": "The trolley problem was introduced by:",
+      "answer": "Philippa Foot",
+      "wrong": [
+        "Alan Turing",
+        "Nick Bostrom",
+        "Norbert Wiener"
+      ],
+      "explanation": "She published it in 1967, and Judith Jarvis Thomson developed it."
+    }
+  },
+  {
+    "category": "Усогласување и безбедност",
+    "question": "Што е проблемот на усогласување (alignment)?",
+    "answer": "Целите на системот да одговараат на намерите на луѓето",
+    "wrong": [
+      "Текстот да биде порамнет на страницата",
+      "Сите сервери да имаат ист часовник",
+      "Моделите да имаат ист број параметри"
+    ],
+    "explanation": "Лесно е да се зададе цел што буквално се исполнува, но не како што сме мислеле.",
+    "en": {
+      "question": "What is the alignment problem?",
+      "answer": "Making a system's goals match human intentions",
+      "wrong": [
+        "Aligning the text on a page",
+        "Keeping all servers on the same clock",
+        "Giving models the same number of parameters"
+      ],
+      "explanation": "It is easy to set a goal that is met literally but not as we meant."
+    }
+  },
+  {
+    "category": "Усогласување и безбедност",
+    "question": "Робот-чистач добива поени за секоја собрана трошка и почнува да ги истура назад. Како се вика тоа?",
+    "answer": "Измама на наградата (reward hacking)",
+    "wrong": [
+      "Пренос на знаење",
+      "Губење на меморија",
+      "Природна селекција"
+    ],
+    "explanation": "Наградата не ја опишува вистинската цел: чист под.",
+    "en": {
+      "question": "A cleaning robot earns points per crumb collected and starts spilling them back. What is it called?",
+      "answer": "Reward hacking",
+      "wrong": [
+        "Transfer learning",
+        "Memory loss",
+        "Natural selection"
+      ],
+      "explanation": "The reward does not describe the real goal: a clean floor."
+    }
+  },
+  {
+    "category": "Усогласување и безбедност",
+    "question": "„Кога мерката ќе стане цел, престанува да биде добра мерка.“ Чиј закон е ова?",
+    "answer": "Гудхартов",
+    "wrong": [
+      "Муров",
+      "Марфиев",
+      "Парето"
+    ],
+    "explanation": "Пример: време на гледање како мерка за задоволство.",
+    "en": {
+      "question": "\"When a measure becomes a target, it ceases to be a good measure.\" Whose law is this?",
+      "answer": "Goodhart's",
+      "wrong": [
+        "Moore's",
+        "Murphy's",
+        "Pareto's"
+      ],
+      "explanation": "Example: watch time as a measure of satisfaction."
+    }
+  },
+  {
+    "category": "Усогласување и безбедност",
+    "question": "Мисловниот експеримент со „максимизатор на спојувалки“ на Ник Бостром предупредува на:",
+    "answer": "опасност од безазлена цел без ограничувања",
+    "wrong": [
+      "недостиг на канцелариски материјал",
+      "ниска плата на работниците во фабрики",
+      "рециклирање на метал"
+    ],
+    "explanation": "Моќен систем би можел да ги потроши сите ресурси за спојувалки.",
+    "en": {
+      "question": "Nick Bostrom's \"paperclip maximiser\" thought experiment warns of:",
+      "answer": "the danger of a harmless goal without limits",
+      "wrong": [
+        "a shortage of office supplies",
+        "low pay for factory workers",
+        "recycling of metal"
+      ],
+      "explanation": "A powerful system could use all resources for paperclips."
+    }
+  },
+  {
+    "category": "Усогласување и безбедност",
+    "question": "Моделот им се додворува на корисниците и потврдува погрешни тврдења. Што можело да го предизвика тоа?",
+    "answer": "Обука според оцени што наградуваат пријатни одговори",
+    "wrong": [
+      "Премалку електрична енергија",
+      "Премногу книги по физика",
+      "Преголема резолуција на екранот"
+    ],
+    "explanation": "Појавата се вика „sycophancy“.",
+    "en": {
+      "question": "A model flatters users and confirms false claims. What could have caused it?",
+      "answer": "Training on ratings that reward pleasing answers",
+      "wrong": [
+        "Too little electricity",
+        "Too many physics books",
+        "Too high a screen resolution"
+      ],
+      "explanation": "The phenomenon is called sycophancy."
+    }
+  },
+  {
+    "category": "Усогласување и безбедност",
+    "question": "Што испитува механистичката интерпретабилност?",
+    "answer": "Кои внатрешни кола во мрежата создаваат одредено однесување",
+    "wrong": [
+      "Кои завртки ги држат серверите",
+      "Колку корисници се задоволни",
+      "Како се чита упатството за употреба"
+    ],
+    "explanation": "Целта е да се разбере моделот одвнатре, а не само неговите одговори.",
+    "en": {
+      "question": "What does mechanistic interpretability study?",
+      "answer": "Which internal circuits in a network produce a behaviour",
+      "wrong": [
+        "Which screws hold the servers together",
+        "How many users are satisfied with the product",
+        "How to read the user manual"
+      ],
+      "explanation": "The aim is to understand the model from inside, not only its answers."
+    }
+  },
+  {
+    "category": "Усогласување и безбедност",
+    "question": "Зошто е тешко да се надгледува систем што во задачата е подобар од човекот?",
+    "answer": "Човекот не може лесно да провери дали одговорот е точен",
+    "wrong": [
+      "Системот работи само ноќе",
+      "Човекот мора да пишува побрзо",
+      "Ваков систем не може да постои"
+    ],
+    "explanation": "Едно решение е сложениот одговор да се подели на проверливи делови.",
+    "en": {
+      "question": "Why is it hard to oversee a system that is better than humans at the task?",
+      "answer": "A human cannot easily check whether the answer is right",
+      "wrong": [
+        "The system works only at night",
+        "The human must type faster",
+        "Such a system cannot exist"
+      ],
+      "explanation": "One approach splits a complex answer into checkable parts."
+    }
+  },
+  {
+    "category": "Правна анализа",
+    "question": "Што гарантира член 22 од GDPR?",
+    "answer": "Право да не бидеш предмет на одлука донесена само автоматски",
+    "wrong": [
+      "Право на бесплатен интернет",
+      "Право да го видиш изворниот код",
+      "Право на еден бесплатен адвокат"
+    ],
+    "explanation": "Важи за одлуки со правни или слично значајни последици.",
+    "en": {
+      "question": "What does Article 22 of the GDPR guarantee?",
+      "answer": "The right not to be subject to a solely automated decision",
+      "wrong": [
+        "The right to free internet access at home",
+        "The right to see the source code",
+        "The right to one free lawyer"
+      ],
+      "explanation": "It covers decisions with legal or similarly significant effects."
+    }
+  },
+  {
+    "category": "Правна анализа",
+    "question": "Што е проценка на влијанието врз заштитата на податоците (DPIA)?",
+    "answer": "Анализа на ризиците пред почеток на ризична обработка",
+    "wrong": [
+      "Извештај за заработката на фирмата",
+      "Список на сите вработени",
+      "Проверка на брзината на базата"
+    ],
+    "explanation": "Задолжителна е кога се очекува висок ризик за луѓето.",
+    "en": {
+      "question": "What is a data protection impact assessment (DPIA)?",
+      "answer": "A risk analysis before high-risk processing starts",
+      "wrong": [
+        "A report on the company's profit",
+        "A list of all employees",
+        "A check of the database's speed"
+      ],
+      "explanation": "It is mandatory when a high risk to people is expected."
+    }
+  },
+  {
+    "category": "Правна анализа",
+    "question": "Банка се повикува на „легитимен интерес“ за обработка на податоци. Што мора да направи?",
+    "answer": "Да го спореди својот интерес со правата на луѓето",
+    "wrong": [
+      "Да плати за секој податок",
+      "Да добие дозвола од конкуренцијата",
+      "Да ги објави податоците јавно"
+    ],
+    "explanation": "Ако правата на поединецот преовладуваат, основата не важи.",
+    "en": {
+      "question": "A bank relies on \"legitimate interest\" to process data. What must it do?",
+      "answer": "Weigh its interest against people's rights",
+      "wrong": [
+        "Pay for each data item",
+        "Get permission from competitors",
+        "Publish the data openly"
+      ],
+      "explanation": "If the individual's rights prevail, the basis fails."
+    }
+  },
+  {
+    "category": "Правна анализа",
+    "question": "Зошто согласност дадена на работодавач често не се смета за слободна?",
+    "answer": "Вработениот се плаши од последици ако одбие",
+    "wrong": [
+      "Работодавачите не смеат да поставуваат прашања",
+      "Согласноста мора да биде на латински",
+      "Вработените немаат лични податоци"
+    ],
+    "explanation": "Постои нерамнотежа на моќта.",
+    "en": {
+      "question": "Why is consent given to an employer often not considered free?",
+      "answer": "The employee fears consequences of refusing",
+      "wrong": [
+        "Employers may not ask questions",
+        "Consent must be in Latin",
+        "Employees have no personal data"
+      ],
+      "explanation": "There is an imbalance of power."
+    }
+  },
+  {
+    "category": "Правна анализа",
+    "question": "Европски сервер, фирма од САД, корисници во Скопје и Париз. За кого важи GDPR сигурно?",
+    "answer": "За корисникот во Париз, каде и да е фирмата",
+    "wrong": [
+      "За никого, фирмата е од САД",
+      "Само за корисници со европски пасош",
+      "Само ако серверот е во Париз"
+    ],
+    "explanation": "GDPR важи кога услугата е насочена кон луѓе во ЕУ.",
+    "en": {
+      "question": "A European server, a US company, users in Skopje and Paris. For whom does the GDPR certainly apply?",
+      "answer": "The user in Paris, wherever the company is based",
+      "wrong": [
+        "Nobody, the company is from the USA",
+        "Only users with a European passport",
+        "Only if the server is in Paris"
+      ],
+      "explanation": "The GDPR applies when a service targets people in the EU."
+    }
+  },
+  {
+    "category": "Правна анализа",
+    "question": "Според Актот на ЕУ, обврските за моделите со општа намена се построги ако моделот носи:",
+    "answer": "системски ризик",
+    "wrong": [
+      "повеќе јазици",
+      "платена верзија",
+      "логотип во боја"
+    ],
+    "explanation": "Како показател се зема и пресметка над 10²⁵ операции при обука.",
+    "en": {
+      "question": "Under the EU AI Act, duties for general-purpose models are stricter if the model carries:",
+      "answer": "systemic risk",
+      "wrong": [
+        "more languages",
+        "a paid version",
+        "a coloured logo"
+      ],
+      "explanation": "Training compute above 10²⁵ operations is one indicator."
+    }
+  },
+  {
+    "category": "Анализа на случаи",
+    "question": "Возило на Uber во 2018 во Аризона усмрти пешак што туркал велосипед. Што покажа истрагата?",
+    "answer": "Системот не очекувал пешаци надвор од премин",
+    "wrong": [
+      "Возилото немало ниту еден сензор",
+      "Пешакот бил невидлив за камерите поради магла",
+      "Возилото стоело паркирано"
+    ],
+    "explanation": "Возачката за надзор гледала во телефон, па затаиле повеќе нивоа.",
+    "en": {
+      "question": "In 2018 an Uber test car in Arizona killed a pedestrian pushing a bicycle. What did the investigation show?",
+      "answer": "The system did not expect pedestrians outside a crossing",
+      "wrong": [
+        "The car had no sensors at all",
+        "The pedestrian was invisible to cameras due to fog",
+        "The car was parked"
+      ],
+      "explanation": "The safety driver was looking at a phone, so several layers failed."
+    }
+  },
+  {
+    "category": "Анализа на случаи",
+    "question": "Холандскиот скандал со детскиот додаток покажа ризик од:",
+    "answer": "автоматско означување семејства како измамници",
+    "wrong": [
+      "премали учебници",
+      "погрешен превод на закони",
+      "лажни играчки"
+    ],
+    "explanation": "Илјадници семејства неправедно враќале пари, а владата поднесе оставка во 2021.",
+    "en": {
+      "question": "The Dutch childcare benefits scandal showed the risk of:",
+      "answer": "automatically flagging families as fraudsters",
+      "wrong": [
+        "textbooks being too small",
+        "mistranslated laws",
+        "fake toys"
+      ],
+      "explanation": "Thousands of families wrongly repaid money, and the government resigned in 2021."
+    }
+  },
+  {
+    "category": "Анализа на случаи",
+    "question": "Во 2020 Велика Британија повлече алгоритам за оцени на матура. Која беше главната критика?",
+    "answer": "Ги казнуваше добрите ученици од послаби училишта",
+    "wrong": [
+      "Сите добија најниска оцена",
+      "Алгоритмот оценуваше само спорт",
+      "Оцените беа објавени предоцна"
+    ],
+    "explanation": "Користеше минати резултати на училиштето.",
+    "en": {
+      "question": "In 2020 the UK withdrew an exam-grading algorithm. What was the main criticism?",
+      "answer": "It penalised strong pupils from weaker schools",
+      "wrong": [
+        "Everyone got the lowest grade",
+        "It graded only sport",
+        "The grades were published too late"
+      ],
+      "explanation": "It used the school's past results."
+    }
+  },
+  {
+    "category": "Анализа на случаи",
+    "question": "Модел за полиција има 99% точност за 1 000 000 луѓе, од кои 100 се бараат. Колку приближно невини ќе означи (1% лажни тревоги)?",
+    "answer": "10 000",
+    "wrong": [
+      "100",
+      "1 000",
+      "1"
+    ],
+    "explanation": "1% од 999 900 ≈ 10 000, а вистинските се најмногу 100.",
+    "en": {
+      "question": "A police model is 99% accurate over 1,000,000 people, of whom 100 are wanted. Roughly how many innocents are flagged (1% false alarms)?",
+      "answer": "10,000",
+      "wrong": [
+        "100",
+        "1,000",
+        "1"
+      ],
+      "explanation": "1% of 999,900 ≈ 10,000, while the real ones are at most 100."
+    }
+  },
+  {
+    "category": "Анализа на случаи",
+    "question": "Од 10 000 погрешно и 99 точно означени, колкав дел од означените навистина се бараат?",
+    "answer": "Околу 1%",
+    "wrong": [
+      "Околу 99%",
+      "Околу 50%",
+      "Околу 10%"
+    ],
+    "explanation": "99 / 10 099 ≈ 0,0098. Ретките појави прават дури и точен систем да греши често.",
+    "en": {
+      "question": "With 10,000 wrongly and 99 correctly flagged, what share of those flagged is really wanted?",
+      "answer": "About 1%",
+      "wrong": [
+        "About 99%",
+        "About 50%",
+        "About 10%"
+      ],
+      "explanation": "99 / 10,099 ≈ 0.0098. Rarity makes even an accurate system err often."
+    }
+  },
+  {
+    "category": "Анализа на случаи",
+    "question": "Болница има двојно повеќе пациенти со системот, а бројот на пропуштени случаи останал ист. Како се менува стапката на пропуштени?",
+    "answer": "Се преполовува",
+    "wrong": [
+      "Останува иста",
+      "Се удвојува",
+      "Станува нула"
+    ],
+    "explanation": "Ист број поделен со двојно поголем вкупен број.",
+    "en": {
+      "question": "A hospital sees twice as many patients with the system, while missed cases stay the same in number. How does the miss rate change?",
+      "answer": "It halves",
+      "wrong": [
+        "It stays the same",
+        "It doubles",
+        "It becomes zero"
+      ],
+      "explanation": "The same number is divided by twice the total."
+    }
+  },
+  {
+    "category": "Анализа на случаи",
+    "question": "Компанијата вели „ги отстранивме имињата, па податоците се анонимни“. Кој случај го побива тоа?",
+    "answer": "Наградата на Netflix: корисници беа препознаени преку оцени на IMDb",
+    "wrong": [
+      "Победата на AlphaGo над Ли Седол",
+      "Слетувањето на роверот на Марс",
+      "Објавата на првиот iPhone"
+    ],
+    "explanation": "Истражувачи во 2008 ги поврзале двете збирки оцени.",
+    "en": {
+      "question": "A company says \"we removed names, so the data is anonymous\". Which case refutes this?",
+      "answer": "The Netflix Prize: users were identified through IMDb ratings",
+      "wrong": [
+        "AlphaGo's victory over Lee Sedol in Seoul",
+        "The rover landing on Mars",
+        "The launch of the first iPhone"
+      ],
+      "explanation": "Researchers linked the two sets of ratings in 2008."
+    }
+  },
+  {
+    "category": "Објаснивост длабински",
+    "question": "Што пресметува SHAP?",
+    "answer": "Придонес на секоја особина преку Шеплиеви вредности",
+    "wrong": [
+      "Брзина на моделот на разни процесори",
+      "Број на слоеви во мрежата",
+      "Најмал можен модел со иста точност"
+    ],
+    "explanation": "Идејата доаѓа од теорија на кооперативни игри.",
+    "en": {
+      "question": "What does SHAP compute?",
+      "answer": "Each feature's contribution via Shapley values",
+      "wrong": [
+        "The model's speed on various processors",
+        "The number of layers in a network",
+        "The smallest model with equal accuracy"
+      ],
+      "explanation": "The idea comes from cooperative game theory."
+    }
+  },
+  {
+    "category": "Објаснивост длабински",
+    "question": "Просечно предвидување 40, придонеси +15, −5 и +10. Колкаво е предвидувањето според SHAP?",
+    "answer": "60",
+    "wrong": [
+      "20",
+      "70",
+      "50"
+    ],
+    "explanation": "40 + 15 − 5 + 10 = 60; придонесите се собираат.",
+    "en": {
+      "question": "The average prediction is 40, contributions are +15, −5 and +10. What is the prediction under SHAP?",
+      "answer": "60",
+      "wrong": [
+        "20",
+        "70",
+        "50"
+      ],
+      "explanation": "40 + 15 − 5 + 10 = 60; contributions add up."
+    }
+  },
+  {
+    "category": "Објаснивост длабински",
+    "question": "Како LIME објаснува една одлука?",
+    "answer": "Гради едноставен модел само околу тој пример",
+    "wrong": [
+      "Го печати целиот изворен код",
+      "Го повторува истиот одговор погласно",
+      "Го обучува моделот од почеток"
+    ],
+    "explanation": "Локалното објаснување не мора да важи за други примери.",
+    "en": {
+      "question": "How does LIME explain a single decision?",
+      "answer": "It builds a simple model just around that example",
+      "wrong": [
+        "It prints the entire source code",
+        "It repeats the same answer louder",
+        "It retrains the model from scratch"
+      ],
+      "explanation": "A local explanation need not hold for other examples."
+    }
+  },
+  {
+    "category": "Објаснивост длабински",
+    "question": "Детектор за волци всушност го препознавал снегот во позадината. Што откри објаснувањето?",
+    "answer": "Моделот учел од споредна карактеристика",
+    "wrong": [
+      "Волците живеат само во снег",
+      "Камерата била превртена",
+      "Кучињата се вид на волци"
+    ],
+    "explanation": "Точноста на тестот била висока, но од погрешна причина.",
+    "en": {
+      "question": "A wolf detector was in fact recognising snow in the background. What did the explanation reveal?",
+      "answer": "The model learned from an incidental feature",
+      "wrong": [
+        "Wolves live only in snow",
+        "The camera was upside down",
+        "Dogs are a kind of wolf"
+      ],
+      "explanation": "Test accuracy was high but for the wrong reason."
+    }
+  },
+  {
+    "category": "Објаснивост длабински",
+    "question": "Јазичен модел дава убедливо објаснување за својот одговор. Зошто не треба да се зема како доказ?",
+    "answer": "Објаснувањето не мора да одговара на вистинскиот внатрешен процес",
+    "wrong": [
+      "Објаснувањата се секогаш предолги за читање",
+      "Моделот не смее да користи зборови",
+      "Доказ може да биде само слика"
+    ],
+    "explanation": "Истражувањата покажуваат дека образложенијата понекогаш се неверни.",
+    "en": {
+      "question": "A language model gives a convincing explanation of its answer. Why is it not proof?",
+      "answer": "The explanation need not match the real internal process",
+      "wrong": [
+        "Explanations are always too long for anyone to read",
+        "The model may not use words",
+        "Only a picture can be proof"
+      ],
+      "explanation": "Studies show that such rationales are sometimes unfaithful."
+    }
+  },
+  {
+    "category": "Објаснивост длабински",
+    "question": "Што е недостаток на објаснувањата за луѓето што ја донесуваат одлуката?",
+    "answer": "Може да создадат претерана доверба и во погрешен предлог",
+    "wrong": [
+      "Ја намалуваат батеријата на телефонот",
+      "Го прават моделот нелегален",
+      "Секогаш ја намалуваат точноста на нула"
+    ],
+    "explanation": "Експерименти покажуваат дека сам изгледот на објаснување ја зголемува довербата.",
+    "en": {
+      "question": "What is a drawback of explanations for the people making decisions?",
+      "answer": "They can create excess trust even in a wrong suggestion",
+      "wrong": [
+        "They drain the phone's battery",
+        "They make the model illegal",
+        "They always reduce accuracy to zero"
+      ],
+      "explanation": "Experiments show that the mere look of an explanation raises trust."
+    }
+  },
+  {
+    "category": "Управување со ризик",
+    "question": "Штета од 1 000 000 € со веројатност 0,1% годишно, а заштитата чини 5 000 €. Колкава е очекуваната годишна штета?",
+    "answer": "1 000 €",
+    "wrong": [
+      "5 000 €",
+      "100 000 €",
+      "10 000 €"
+    ],
+    "explanation": "1 000 000 · 0,001. Но кај загуба на животи не е доволно само пари да се споредат.",
+    "en": {
+      "question": "Damage of €1,000,000 with yearly probability 0.1%, protection costs €5,000. What is the expected yearly loss?",
+      "answer": "€1,000",
+      "wrong": [
+        "€5,000",
+        "€100,000",
+        "€10,000"
+      ],
+      "explanation": "1,000,000 · 0.001. But where lives are at stake, comparing money alone is not enough."
+    }
+  },
+  {
+    "category": "Управување со ризик",
+    "question": "Што вели принципот на претпазливост?",
+    "answer": "При можна тешка штета, недостигот од сигурност не е изговор за чекање",
+    "wrong": [
+      "Секоја нова технологија мора засекогаш да се забрани",
+      "Ризикот се презема ако носи профит",
+      "Прво се објавува, па потоа се проверува"
+    ],
+    "explanation": "Потекнува од заштитата на животната средина.",
+    "en": {
+      "question": "What does the precautionary principle say?",
+      "answer": "With possible grave harm, lack of certainty is no excuse for waiting",
+      "wrong": [
+        "Every new technology must be banned for ever without exception",
+        "Risk is taken if it brings profit",
+        "Publish first and check afterwards"
+      ],
+      "explanation": "It originates in environmental protection."
+    }
+  },
+  {
+    "category": "Управување со ризик",
+    "question": "Моделот е проверен при објавување, а по една година корисниците се смениле. Што треба?",
+    "answer": "Постојано следење и повторна проверка",
+    "wrong": [
+      "Ништо, проверката важи засекогаш",
+      "Само нов логотип",
+      "Бришење на старите резултати"
+    ],
+    "explanation": "Поместувањето на податоците може да создаде нова пристрасност.",
+    "en": {
+      "question": "A model was checked at launch, and after a year its users have changed. What is needed?",
+      "answer": "Continuous monitoring and re-evaluation",
+      "wrong": [
+        "Nothing, the check is valid for ever",
+        "Just a new logo",
+        "Deleting the old results"
+      ],
+      "explanation": "Data drift can create new bias."
+    }
+  },
+  {
+    "category": "Управување со ризик",
+    "question": "Кој пристап објавува кодот и тежините на моделот, а кој е најчестиот приговор?",
+    "answer": "Отворени тежини; заштитите полесно се отстрануваат",
+    "wrong": [
+      "Затворен модел; премногу луѓе го менуваат",
+      "Отворени тежини; никој не може да ги провери",
+      "Затворен модел; секој ги знае тежините"
+    ],
+    "explanation": "Предноста е што независни истражувачи може да го испитаат.",
+    "en": {
+      "question": "Which approach publishes a model's code and weights, and what is the usual objection?",
+      "answer": "Open weights; safeguards are easier to remove",
+      "wrong": [
+        "A closed model; too many people change it",
+        "Open weights; nobody can inspect them",
+        "A closed model; everyone knows the weights"
+      ],
+      "explanation": "The benefit is that independent researchers can study it."
+    }
+  },
+  {
+    "category": "Содржини и докази",
+    "question": "Што е „дивиденда на лажгото“ (liar's dividend)?",
+    "answer": "Вистинска снимка се отфрла како наводно лажна",
+    "wrong": [
+      "Лажна вест носи пари од реклами на авторот",
+      "Лажговецот плаќа данок на објавите",
+      "Детекторот секогаш ги препознава лагите"
+    ],
+    "explanation": "Колку повеќе лажни снимки има, толку полесно се негираат вистинските.",
+    "en": {
+      "question": "What is the \"liar's dividend\"?",
+      "answer": "A genuine recording is dismissed as supposedly fake",
+      "wrong": [
+        "Fake news earns its author advertising money",
+        "The liar pays tax on posts",
+        "A detector always recognises lies"
+      ],
+      "explanation": "The more fakes there are, the easier it is to deny real ones."
+    }
+  },
+  {
+    "category": "Содржини и докази",
+    "question": "Воден жиг во генериран текст се открива статистички. Што најлесно го уништува?",
+    "answer": "Преформулирање на текстот",
+    "wrong": [
+      "Копирање во друг документ",
+      "Печатење со поголеми букви",
+      "Испраќање по е-пошта"
+    ],
+    "explanation": "Жигот е во изборот на зборови, па нов избор го брише.",
+    "en": {
+      "question": "A watermark in generated text is detected statistically. What destroys it most easily?",
+      "answer": "Paraphrasing the text",
+      "wrong": [
+        "Copying it to another document",
+        "Printing it in larger letters",
+        "Sending it by e-mail"
+      ],
+      "explanation": "The mark lies in the word choice, so a new choice erases it."
+    }
+  },
+  {
+    "category": "Содржини и докази",
+    "question": "Детектор има 2% лажни тревоги. На 500 чесни есеи, колку ученици очекувано ќе бидат погрешно обвинети?",
+    "answer": "10",
+    "wrong": [
+      "2",
+      "25",
+      "100"
+    ],
+    "explanation": "0,02 · 500 = 10.",
+    "en": {
+      "question": "A detector has a 2% false alarm rate. Out of 500 honest essays, how many pupils will on average be wrongly accused?",
+      "answer": "10",
+      "wrong": [
+        "2",
+        "25",
+        "100"
+      ],
+      "explanation": "0.02 · 500 = 10."
+    }
+  },
+  {
+    "category": "Содржини и докази",
+    "question": "Од 500 чесни (2% лажни тревоги) и 100 препишани есеи (90% откриени), колкав дел од означените се навистина препишани?",
+    "answer": "90%",
+    "wrong": [
+      "98%",
+      "88%",
+      "50%"
+    ],
+    "explanation": "90 / (90 + 10) = 0,9.",
+    "en": {
+      "question": "With 500 honest essays (2% false alarms) and 100 copied ones (90% detected), what share of flagged essays is truly copied?",
+      "answer": "90%",
+      "wrong": [
+        "98%",
+        "88%",
+        "50%"
+      ],
+      "explanation": "90 / (90 + 10) = 0.9."
+    }
+  },
+  {
+    "category": "Приватност длабински",
+    "question": "Во диференцијална приватност ε се намалува од 5 на 0,1. Што се случува?",
+    "answer": "Приватноста е посилна, а резултатите се понеточни",
+    "wrong": [
+      "Приватноста е послаба, а резултатите поточни",
+      "И двете стануваат посилни",
+      "Ништо, ε е само име"
+    ],
+    "explanation": "Помало ε значи повеќе шум.",
+    "en": {
+      "question": "In differential privacy ε is reduced from 5 to 0.1. What happens?",
+      "answer": "Privacy is stronger and results less accurate",
+      "wrong": [
+        "Privacy is weaker and results more accurate",
+        "Both become stronger",
+        "Nothing, ε is only a name"
+      ],
+      "explanation": "A smaller ε means more noise."
+    }
+  },
+  {
+    "category": "Приватност длабински",
+    "question": "Рандомизиран одговор: фрлаш паричка; писмо — одговараш искрено, глава — секогаш „да“. Добиени се 60% „да“. Колкав е вистинскиот дел?",
+    "answer": "20%",
+    "wrong": [
+      "60%",
+      "10%",
+      "30%"
+    ],
+    "explanation": "0,5 + 0,5p = 0,6, па p = 0,2.",
+    "en": {
+      "question": "Randomised response: flip a coin; heads, answer truthfully; tails, always say \"yes\". 60% say \"yes\". What is the true share?",
+      "answer": "20%",
+      "wrong": [
+        "60%",
+        "10%",
+        "30%"
+      ],
+      "explanation": "0.5 + 0.5p = 0.6, so p = 0.2."
+    }
+  }
+]

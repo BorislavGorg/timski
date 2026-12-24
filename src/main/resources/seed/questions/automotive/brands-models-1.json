@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е BMW?",
+    "answer": "Германија",
+    "wrong": [
+      "Италија",
+      "Јапонија",
+      "Франција"
+    ],
+    "explanation": "Седиштето е во Минхен.",
+    "en": {
+      "question": "Which country is BMW from?",
+      "answer": "Germany",
+      "wrong": [
+        "Italy",
+        "Japan",
+        "France"
+      ],
+      "explanation": "Its headquarters are in Munich."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Ferrari?",
+    "answer": "Италија",
+    "wrong": [
+      "Шпанија",
+      "Германија",
+      "Франција"
+    ],
+    "explanation": "Фабриката е во Маранело.",
+    "en": {
+      "question": "Which country is Ferrari from?",
+      "answer": "Italy",
+      "wrong": [
+        "Spain",
+        "Germany",
+        "France"
+      ],
+      "explanation": "The factory is in Maranello."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Toyota?",
+    "answer": "Јапонија",
+    "wrong": [
+      "Кина",
+      "Јужна Кореја",
+      "САД"
+    ],
+    "explanation": "Еден од најголемите производители во светот.",
+    "en": {
+      "question": "Which country is Toyota from?",
+      "answer": "Japan",
+      "wrong": [
+        "China",
+        "South Korea",
+        "The USA"
+      ],
+      "explanation": "One of the largest makers in the world."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Renault?",
+    "answer": "Франција",
+    "wrong": [
+      "Белгија",
+      "Италија",
+      "Романија"
+    ],
+    "explanation": "Основана е во 1899 година.",
+    "en": {
+      "question": "Which country is Renault from?",
+      "answer": "France",
+      "wrong": [
+        "Belgium",
+        "Italy",
+        "Romania"
+      ],
+      "explanation": "Founded in 1899."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Ford?",
+    "answer": "САД",
+    "wrong": [
+      "Обединето Кралство",
+      "Канада",
+      "Австралија"
+    ],
+    "explanation": "Основана во близина на Детроит.",
+    "en": {
+      "question": "Which country is Ford from?",
+      "answer": "The USA",
+      "wrong": [
+        "The United Kingdom",
+        "Canada",
+        "Australia"
+      ],
+      "explanation": "Founded near Detroit."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Volvo?",
+    "answer": "Шведска",
+    "wrong": [
+      "Норвешка",
+      "Германија",
+      "Холандија"
+    ],
+    "explanation": "Позната по безбедност.",
+    "en": {
+      "question": "Which country is Volvo from?",
+      "answer": "Sweden",
+      "wrong": [
+        "Norway",
+        "Germany",
+        "The Netherlands"
+      ],
+      "explanation": "It is known for safety."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Škoda?",
+    "answer": "Чешка",
+    "wrong": [
+      "Полска",
+      "Унгарија",
+      "Словачка"
+    ],
+    "explanation": "Фабриката е во Млада Болеслав.",
+    "en": {
+      "question": "Which country is Škoda from?",
+      "answer": "Czechia",
+      "wrong": [
+        "Poland",
+        "Hungary",
+        "Slovakia"
+      ],
+      "explanation": "The factory is in Mladá Boleslav."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Hyundai?",
+    "answer": "Јужна Кореја",
+    "wrong": [
+      "Јапонија",
+      "Кина",
+      "Индија"
+    ],
+    "explanation": "Сестринска марка ѝ е Kia.",
+    "en": {
+      "question": "Which country is Hyundai from?",
+      "answer": "South Korea",
+      "wrong": [
+        "Japan",
+        "China",
+        "India"
+      ],
+      "explanation": "Kia is its sister brand."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е SEAT?",
+    "answer": "Шпанија",
+    "wrong": [
+      "Португалија",
+      "Италија",
+      "Франција"
+    ],
+    "explanation": "Модели се викаат по шпански градови.",
+    "en": {
+      "question": "Which country is SEAT from?",
+      "answer": "Spain",
+      "wrong": [
+        "Portugal",
+        "Italy",
+        "France"
+      ],
+      "explanation": "Its models are named after Spanish towns."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Dacia?",
+    "answer": "Романија",
+    "wrong": [
+      "Бугарија",
+      "Србија",
+      "Турција"
+    ],
+    "explanation": "Дел е од групата Renault.",
+    "en": {
+      "question": "Which country is Dacia from?",
+      "answer": "Romania",
+      "wrong": [
+        "Bulgaria",
+        "Serbia",
+        "Turkey"
+      ],
+      "explanation": "It belongs to the Renault group."
+    }
+  },
+  {
+    "category": "Земја на потекло",
+    "question": "Од која земја е Fiat?",
+    "answer": "Италија",
+    "wrong": [
+      "Франција",
+      "Шпанија",
+      "Полска"
+    ],
+    "explanation": "Првите букви значат фабрика во Торино.",
+    "en": {
+      "question": "Which country is Fiat from?",
+      "answer": "Italy",
+      "wrong": [
+        "France",
+        "Spain",
+        "Poland"
+      ],
+      "explanation": "The initials refer to a factory in Turin."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Која марка има ѕвезда со три крака?",
+    "answer": "Mercedes-Benz",
+    "wrong": [
+      "Audi",
+      "Opel",
+      "Mazda"
+    ],
+    "explanation": "Копно, вода и воздух.",
+    "en": {
+      "question": "Which brand has a three-pointed star?",
+      "answer": "Mercedes-Benz",
+      "wrong": [
+        "Audi",
+        "Opel",
+        "Mazda"
+      ],
+      "explanation": "For land, water and air."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Која марка има четири споени прстени?",
+    "answer": "Audi",
+    "wrong": [
+      "Toyota",
+      "Hyundai",
+      "Volvo"
+    ],
+    "explanation": "Четири обединети компании.",
+    "en": {
+      "question": "Which brand has four linked rings?",
+      "answer": "Audi",
+      "wrong": [
+        "Toyota",
+        "Hyundai",
+        "Volvo"
+      ],
+      "explanation": "For four merged companies."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Кое животно е на амблемот на Ferrari?",
+    "answer": "Коњ",
+    "wrong": [
+      "Бик",
+      "Лав",
+      "Јагуар"
+    ],
+    "explanation": "Исправен црн коњ на жолта основа.",
+    "en": {
+      "question": "Which animal is on the Ferrari badge?",
+      "answer": "A horse",
+      "wrong": [
+        "A bull",
+        "A lion",
+        "A jaguar"
+      ],
+      "explanation": "A black prancing horse on yellow."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Кое животно е на амблемот на Lamborghini?",
+    "answer": "Бик",
+    "wrong": [
+      "Коњ",
+      "Змија",
+      "Орел"
+    ],
+    "explanation": "Основачот бил роден во знакот Бик.",
+    "en": {
+      "question": "Which animal is on the Lamborghini badge?",
+      "answer": "A bull",
+      "wrong": [
+        "A horse",
+        "A snake",
+        "An eagle"
+      ],
+      "explanation": "The founder was born under Taurus."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Која марка има лав во знакот?",
+    "answer": "Peugeot",
+    "wrong": [
+      "Citroën",
+      "Renault",
+      "Opel"
+    ],
+    "explanation": "Од 19 век, првин за пили.",
+    "en": {
+      "question": "Which brand has a lion as its symbol?",
+      "answer": "Peugeot",
+      "wrong": [
+        "Citroën",
+        "Renault",
+        "Opel"
+      ],
+      "explanation": "From the 19th century, first used for saws."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Која марка има молња во круг?",
+    "answer": "Opel",
+    "wrong": [
+      "Honda",
+      "Nissan",
+      "Kia"
+    ],
+    "explanation": "На германски се вика „Blitz“.",
+    "en": {
+      "question": "Which brand has a lightning bolt in a circle?",
+      "answer": "Opel",
+      "wrong": [
+        "Honda",
+        "Nissan",
+        "Kia"
+      ],
+      "explanation": "In German it is called the Blitz."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Која марка има два наопаки V (шеврони)?",
+    "answer": "Citroën",
+    "wrong": [
+      "Ford",
+      "Volvo",
+      "Škoda"
+    ],
+    "explanation": "По запците на запченик.",
+    "en": {
+      "question": "Which brand has two upside-down V shapes (chevrons)?",
+      "answer": "Citroën",
+      "wrong": [
+        "Ford",
+        "Volvo",
+        "Škoda"
+      ],
+      "explanation": "They recall gear teeth."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Кои букви се во знакот на Volkswagen?",
+    "answer": "V и W",
+    "wrong": [
+      "V и O",
+      "W и G",
+      "B и M"
+    ],
+    "explanation": "„Народно возило“.",
+    "en": {
+      "question": "Which letters are on the Volkswagen badge?",
+      "answer": "V and W",
+      "wrong": [
+        "V and O",
+        "W and G",
+        "B and M"
+      ],
+      "explanation": "\"People's car\"."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Каков облик има знакот на Renault?",
+    "answer": "Ромб",
+    "wrong": [
+      "Круг",
+      "Триаголник",
+      "Ѕвезда"
+    ],
+    "explanation": "Го има од 1925 година.",
+    "en": {
+      "question": "What shape is the Renault badge?",
+      "answer": "A diamond",
+      "wrong": [
+        "A circle",
+        "A triangle",
+        "A star"
+      ],
+      "explanation": "Used since 1925."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Кои бои се во средината на знакот на BMW?",
+    "answer": "Сина и бела",
+    "wrong": [
+      "Црвена и црна",
+      "Зелена и жолта",
+      "Златна и сива"
+    ],
+    "explanation": "Боите на Баварија.",
+    "en": {
+      "question": "Which colours are in the centre of the BMW badge?",
+      "answer": "Blue and white",
+      "wrong": [
+        "Red and black",
+        "Green and yellow",
+        "Gold and grey"
+      ],
+      "explanation": "The colours of Bavaria."
+    }
+  },
+  {
+    "category": "Амблеми",
+    "question": "Која марка има крилеста стрела на знакот?",
+    "answer": "Škoda",
+    "wrong": [
+      "SEAT",
+      "Dacia",
+      "Suzuki"
+    ],
+    "explanation": "Обично е зелена.",
+    "en": {
+      "question": "Which brand has a winged arrow on its badge?",
+      "answer": "Škoda",
+      "wrong": [
+        "SEAT",
+        "Dacia",
+        "Suzuki"
+      ],
+      "explanation": "It is usually green."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Golf?",
+    "answer": "Volkswagen",
+    "wrong": [
+      "Opel",
+      "Ford",
+      "Fiat"
+    ],
+    "explanation": "Прв пат во 1974 година.",
+    "en": {
+      "question": "Which brand makes the Golf?",
+      "answer": "Volkswagen",
+      "wrong": [
+        "Opel",
+        "Ford",
+        "Fiat"
+      ],
+      "explanation": "First in 1974."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Corolla?",
+    "answer": "Toyota",
+    "wrong": [
+      "Honda",
+      "Nissan",
+      "Mazda"
+    ],
+    "explanation": "Меѓу најпродаваните во историјата.",
+    "en": {
+      "question": "Which brand makes the Corolla?",
+      "answer": "Toyota",
+      "wrong": [
+        "Honda",
+        "Nissan",
+        "Mazda"
+      ],
+      "explanation": "One of the best-selling cars in history."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Mustang?",
+    "answer": "Ford",
+    "wrong": [
+      "Chevrolet",
+      "Dodge",
+      "Jeep"
+    ],
+    "explanation": "Излезе во 1964 година.",
+    "en": {
+      "question": "Which brand makes the Mustang?",
+      "answer": "Ford",
+      "wrong": [
+        "Chevrolet",
+        "Dodge",
+        "Jeep"
+      ],
+      "explanation": "Launched in 1964."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Clio?",
+    "answer": "Renault",
+    "wrong": [
+      "Peugeot",
+      "Citroën",
+      "Dacia"
+    ],
+    "explanation": "Мал градски автомобил.",
+    "en": {
+      "question": "Which brand makes the Clio?",
+      "answer": "Renault",
+      "wrong": [
+        "Peugeot",
+        "Citroën",
+        "Dacia"
+      ],
+      "explanation": "A small city car."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот 911?",
+    "answer": "Porsche",
+    "wrong": [
+      "BMW",
+      "Audi",
+      "Ferrari"
+    ],
+    "explanation": "Моторот е позади.",
+    "en": {
+      "question": "Which brand makes the 911?",
+      "answer": "Porsche",
+      "wrong": [
+        "BMW",
+        "Audi",
+        "Ferrari"
+      ],
+      "explanation": "Its engine is at the back."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Civic?",
+    "answer": "Honda",
+    "wrong": [
+      "Toyota",
+      "Kia",
+      "Subaru"
+    ],
+    "explanation": "Од 1972 година.",
+    "en": {
+      "question": "Which brand makes the Civic?",
+      "answer": "Honda",
+      "wrong": [
+        "Toyota",
+        "Kia",
+        "Subaru"
+      ],
+      "explanation": "Since 1972."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Octavia?",
+    "answer": "Škoda",
+    "wrong": [
+      "SEAT",
+      "Volvo",
+      "Opel"
+    ],
+    "explanation": "Честа е и како такси.",
+    "en": {
+      "question": "Which brand makes the Octavia?",
+      "answer": "Škoda",
+      "wrong": [
+        "SEAT",
+        "Volvo",
+        "Opel"
+      ],
+      "explanation": "It is often used as a taxi."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Duster?",
+    "answer": "Dacia",
+    "wrong": [
+      "Renault",
+      "Fiat",
+      "Suzuki"
+    ],
+    "explanation": "Достапен теренец.",
+    "en": {
+      "question": "Which brand makes the Duster?",
+      "answer": "Dacia",
+      "wrong": [
+        "Renault",
+        "Fiat",
+        "Suzuki"
+      ],
+      "explanation": "An affordable SUV."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Corsa?",
+    "answer": "Opel",
+    "wrong": [
+      "Ford",
+      "Fiat",
+      "Citroën"
+    ],
+    "explanation": "Во Британија се продава како Vauxhall.",
+    "en": {
+      "question": "Which brand makes the Corsa?",
+      "answer": "Opel",
+      "wrong": [
+        "Ford",
+        "Fiat",
+        "Citroën"
+      ],
+      "explanation": "In Britain it is sold as a Vauxhall."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Model S?",
+    "answer": "Tesla",
+    "wrong": [
+      "Ford",
+      "BMW",
+      "Audi"
+    ],
+    "explanation": "Електрична лимузина од 2012 година.",
+    "en": {
+      "question": "Which brand makes the Model S?",
+      "answer": "Tesla",
+      "wrong": [
+        "Ford",
+        "BMW",
+        "Audi"
+      ],
+      "explanation": "An electric saloon from 2012."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка ја прави познатата „бубачка“?",
+    "answer": "Volkswagen",
+    "wrong": [
+      "Fiat",
+      "Mini",
+      "Trabant"
+    ],
+    "explanation": "Произведени се над 21 милион.",
+    "en": {
+      "question": "Which brand made the famous Beetle?",
+      "answer": "Volkswagen",
+      "wrong": [
+        "Fiat",
+        "Mini",
+        "Trabant"
+      ],
+      "explanation": "Over 21 million were built."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Која марка го прави моделот Qashqai?",
+    "answer": "Nissan",
+    "wrong": [
+      "Mazda",
+      "Mitsubishi",
+      "Toyota"
+    ],
+    "explanation": "Го популаризираше класот кросовери.",
+    "en": {
+      "question": "Which brand makes the Qashqai?",
+      "answer": "Nissan",
+      "wrong": [
+        "Mazda",
+        "Mitsubishi",
+        "Toyota"
+      ],
+      "explanation": "It made crossovers popular."
+    }
+  },
+  {
+    "category": "Балкански и стари автомобили",
+    "question": "Кој популарен мал автомобил се викал „фиќо“ во Југославија?",
+    "answer": "Застава 750",
+    "wrong": [
+      "Рено 4",
+      "Голф 1",
+      "Лада Нива"
+    ],
+    "explanation": "Правен по лиценца на Fiat 600.",
+    "en": {
+      "question": "Which popular small Yugoslav car was nicknamed \"Fićo\"?",
+      "answer": "Zastava 750",
+      "wrong": [
+        "Renault 4",
+        "Golf 1",
+        "Lada Niva"
+      ],
+      "explanation": "It was a licence-built Fiat 600."
+    }
+  },
+  {
+    "category": "Балкански и стари автомобили",
+    "question": "Во кој град се наоѓала фабриката „Застава“?",
+    "answer": "Крагуевац",
+    "wrong": [
+      "Скопје",
+      "Сараево",
+      "Загреб"
+    ],
+    "explanation": "Денес таму е фабрика на Fiat.",
+    "en": {
+      "question": "In which city was the Zastava factory?",
+      "answer": "Kragujevac",
+      "wrong": [
+        "Skopje",
+        "Sarajevo",
+        "Zagreb"
+      ],
+      "explanation": "A Fiat plant is there today."
+    }
+  },
+  {
+    "category": "Балкански и стари автомобили",
+    "question": "Кој југословенски автомобил се извезувал во Америка во 1980-тите?",
+    "answer": "Југо",
+    "wrong": [
+      "Фиќо",
+      "Стојадин",
+      "ТАМ"
+    ],
+    "explanation": "Меѓу најевтините нови автомобили таму.",
+    "en": {
+      "question": "Which Yugoslav car was exported to America in the 1980s?",
+      "answer": "The Yugo",
+      "wrong": [
+        "The Fićo",
+        "The Zastava 101",
+        "The TAM"
+      ],
+      "explanation": "It was among the cheapest new cars there."
+    }
+  },
+  {
+    "category": "Балкански и стари автомобили",
+    "question": "Од која земја доаѓа автомобилот Lada?",
+    "answer": "Русија",
+    "wrong": [
+      "Бугарија",
+      "Чешка",
+      "Полска"
+    ],
+    "explanation": "Моделот Нива е познат теренец.",
+    "en": {
+      "question": "Which country do Lada cars come from?",
+      "answer": "Russia",
+      "wrong": [
+        "Bulgaria",
+        "Czechia",
+        "Poland"
+      ],
+      "explanation": "The Niva is a well-known off-roader."
+    }
+  },
+  {
+    "category": "Балкански и стари автомобили",
+    "question": "Кој автомобил бил симбол на Источна Германија?",
+    "answer": "Трабант",
+    "wrong": [
+      "Мини",
+      "Бубачка",
+      "Рено 4"
+    ],
+    "explanation": "Каросерија од тврда пластика.",
+    "en": {
+      "question": "Which car was a symbol of East Germany?",
+      "answer": "The Trabant",
+      "wrong": [
+        "The Mini",
+        "The Beetle",
+        "The Renault 4"
+      ],
+      "explanation": "Its body was a hard plastic."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Како се вика автомобил без постојан кров?",
+    "answer": "Кабриолет",
+    "wrong": [
+      "Караван",
+      "Лимузина",
+      "Комбе"
+    ],
+    "explanation": "Покривот се спушта.",
+    "en": {
+      "question": "What is a car with a folding roof called?",
+      "answer": "A convertible",
+      "wrong": [
+        "An estate",
+        "A saloon",
+        "A van"
+      ],
+      "explanation": "The roof can be lowered."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Што значи SUV?",
+    "answer": "Спортско-теренско возило",
+    "wrong": [
+      "Многу мал градски автомобил",
+      "Возило за трки",
+      "Автобус"
+    ],
+    "explanation": "Повисоко е од обичен автомобил.",
+    "en": {
+      "question": "What does SUV stand for?",
+      "answer": "Sport utility vehicle",
+      "wrong": [
+        "Small urban vehicle",
+        "Super ultra velocity",
+        "Standard use van"
+      ],
+      "explanation": "It sits higher than an ordinary car."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Која марка е позната по луксузни лимузини со фигура на жена на хаубата?",
+    "answer": "Rolls-Royce",
+    "wrong": [
+      "Mini",
+      "Smart",
+      "Suzuki"
+    ],
+    "explanation": "Фигурата се вика „Духот на екстазата“.",
+    "en": {
+      "question": "Which luxury brand has a female figure on the bonnet?",
+      "answer": "Rolls-Royce",
+      "wrong": [
+        "Mini",
+        "Smart",
+        "Suzuki"
+      ],
+      "explanation": "The figure is the Spirit of Ecstasy."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Која марка го вози Џејмс Бонд најчесто?",
+    "answer": "Aston Martin",
+    "wrong": [
+      "Ferrari",
+      "Porsche",
+      "Audi"
+    ],
+    "explanation": "Најпознат е моделот DB5.",
+    "en": {
+      "question": "Which brand does James Bond usually drive?",
+      "answer": "Aston Martin",
+      "wrong": [
+        "Ferrari",
+        "Porsche",
+        "Audi"
+      ],
+      "explanation": "The DB5 is the most famous."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Кој модел BMW е голем луксузен седан?",
+    "answer": "Серија 7",
+    "wrong": [
+      "Серија 1",
+      "Z4",
+      "i3"
+    ],
+    "explanation": "Најголемата класична лимузина на BMW.",
+    "en": {
+      "question": "Which BMW is a large luxury saloon?",
+      "answer": "The 7 Series",
+      "wrong": [
+        "The 1 Series",
+        "The Z4",
+        "The i3"
+      ],
+      "explanation": "It is BMW's largest classic saloon."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Која марка го прави моделот Punto?",
+    "answer": "Fiat",
+    "wrong": [
+      "Renault",
+      "Opel",
+      "SEAT"
+    ],
+    "explanation": "Продаван од 1993 година.",
+    "en": {
+      "question": "Which brand made the Punto?",
+      "answer": "Fiat",
+      "wrong": [
+        "Renault",
+        "Opel",
+        "SEAT"
+      ],
+      "explanation": "On sale from 1993."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Која марка го прави моделот Focus?",
+    "answer": "Ford",
+    "wrong": [
+      "Volkswagen",
+      "Mazda",
+      "Kia"
+    ],
+    "explanation": "Го замени моделот Escort.",
+    "en": {
+      "question": "Which brand made the Focus?",
+      "answer": "Ford",
+      "wrong": [
+        "Volkswagen",
+        "Mazda",
+        "Kia"
+      ],
+      "explanation": "It replaced the Escort."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Која марка ја прави „серијата 3“?",
+    "answer": "BMW",
+    "wrong": [
+      "Audi",
+      "Mercedes-Benz",
+      "Volvo"
+    ],
+    "explanation": "Од 1975 година.",
+    "en": {
+      "question": "Which brand makes the \"3 Series\"?",
+      "answer": "BMW",
+      "wrong": [
+        "Audi",
+        "Mercedes-Benz",
+        "Volvo"
+      ],
+      "explanation": "Since 1975."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Како се вика возило за превоз на многу патници?",
+    "answer": "Автобус",
+    "wrong": [
+      "Трактор",
+      "Кабриолет",
+      "Камион"
+    ],
+    "explanation": "Има десетици седишта.",
+    "en": {
+      "question": "What is a vehicle for carrying many passengers?",
+      "answer": "A bus",
+      "wrong": [
+        "A tractor",
+        "A convertible",
+        "A lorry"
+      ],
+      "explanation": "It has dozens of seats."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Како се вика автомобил со продолжен заден дел за багаж?",
+    "answer": "Караван",
+    "wrong": [
+      "Кабриолет",
+      "Купе",
+      "Лимузина"
+    ],
+    "explanation": "Удобен е за семејство.",
+    "en": {
+      "question": "What is a car with an extended rear for luggage?",
+      "answer": "An estate",
+      "wrong": [
+        "A convertible",
+        "A coupé",
+        "A limousine"
+      ],
+      "explanation": "It is handy for families."
+    }
+  },
+  {
+    "category": "Видови возила",
+    "question": "Кое возило се користи на нива?",
+    "answer": "Трактор",
+    "wrong": [
+      "Такси",
+      "Лимузина",
+      "Скутер"
+    ],
+    "explanation": "Влече плугови и приколки.",
+    "en": {
+      "question": "Which vehicle is used in fields?",
+      "answer": "A tractor",
+      "wrong": [
+        "A taxi",
+        "A limousine",
+        "A scooter"
+      ],
+      "explanation": "It pulls ploughs and trailers."
+    }
+  }
+]

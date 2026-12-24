@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основи на биоинформатиката",
+    "question": "Со што се занимава биоинформатиката?",
+    "answer": "Со обработка на биолошки податоци со помош на компјутер",
+    "wrong": [
+      "Со правење на компјутери од живи клетки",
+      "Со лекување на пациенти преку интернет",
+      "Со поправка на медицински уреди"
+    ],
+    "explanation": "Таа спојува биологија, информатика и статистика.",
+    "en": {
+      "question": "What does bioinformatics deal with?",
+      "answer": "Processing biological data with computers",
+      "wrong": [
+        "Building computers from living cells",
+        "Treating patients over the internet",
+        "Repairing medical devices"
+      ],
+      "explanation": "It combines biology, computer science and statistics."
+    }
+  },
+  {
+    "category": "Основи на биоинформатиката",
+    "question": "Кој податок најчесто го анализираат биоинформатичарите?",
+    "answer": "Редослед на бази во ДНК",
+    "wrong": [
+      "Број на ординации во градот",
+      "Боја на лабораториски садови",
+      "Цена на лекови"
+    ],
+    "explanation": "Редоследот (секвенцата) се чува како долг текст од букви.",
+    "en": {
+      "question": "Which data do bioinformaticians analyse most often?",
+      "answer": "The order of bases in DNA",
+      "wrong": [
+        "The number of clinics in a city",
+        "The colour of laboratory dishes",
+        "The price of medicines"
+      ],
+      "explanation": "The order (sequence) is stored as a long text of letters."
+    }
+  },
+  {
+    "category": "Основи на биоинформатиката",
+    "question": "Зошто за анализа на геном е потребен компјутер?",
+    "answer": "Геномот има милијарди букви",
+    "wrong": [
+      "ДНК е видлива само на екран",
+      "Лабораториите немаат микроскопи",
+      "Гените се запишани на диск"
+    ],
+    "explanation": "Рачна споредба на толку податоци би траела со години.",
+    "en": {
+      "question": "Why is a computer needed to analyse a genome?",
+      "answer": "A genome has billions of letters",
+      "wrong": [
+        "DNA is visible only on a screen",
+        "Laboratories have no microscopes",
+        "Genes are recorded on a disk"
+      ],
+      "explanation": "Comparing so much data by hand would take years."
+    }
+  },
+  {
+    "category": "Основи на биоинформатиката",
+    "question": "Што е секвенционирање на ДНК?",
+    "answer": "Одредување на редоследот на базите",
+    "wrong": [
+      "Сечење на ДНК на еднакви делови",
+      "Боење на хромозомите",
+      "Мерење на тежината на клетката"
+    ],
+    "explanation": "Резултатот е низа како ATGCCGTA.",
+    "en": {
+      "question": "What is DNA sequencing?",
+      "answer": "Determining the order of the bases",
+      "wrong": [
+        "Cutting DNA into equal parts",
+        "Staining the chromosomes",
+        "Weighing the cell"
+      ],
+      "explanation": "The result is a string such as ATGCCGTA."
+    }
+  },
+  {
+    "category": "Основи на биоинформатиката",
+    "question": "Кој меѓународен проект го прочитал човечкиот геном до 2003 година?",
+    "answer": "Проектот „Човечки геном“",
+    "wrong": [
+      "Проектот „Аполо“",
+      "Проектот „Менхетен“",
+      "Проектот „Хабл“"
+    ],
+    "explanation": "Започнал во 1990 година и траел 13 години.",
+    "en": {
+      "question": "Which international project read the human genome by 2003?",
+      "answer": "The Human Genome Project",
+      "wrong": [
+        "The Apollo project",
+        "The Manhattan Project",
+        "The Hubble project"
+      ],
+      "explanation": "It began in 1990 and took 13 years."
+    }
+  },
+  {
+    "category": "Основи на биоинформатиката",
+    "question": "Што значи „in silico“?",
+    "answer": "Експеримент изведен на компјутер",
+    "wrong": [
+      "Експеримент во епрувета",
+      "Експеримент врз животни",
+      "Експеримент во вселената"
+    ],
+    "explanation": "„In vitro“ е во стакло, а „in vivo“ во жив организам.",
+    "en": {
+      "question": "What does \"in silico\" mean?",
+      "answer": "An experiment done on a computer",
+      "wrong": [
+        "An experiment in a test tube",
+        "An experiment on animals",
+        "An experiment in space"
+      ],
+      "explanation": "\"In vitro\" is in glass and \"in vivo\" in a living organism."
+    }
+  },
+  {
+    "category": "Основи на биоинформатиката",
+    "question": "Каде биоинформатиката помага во медицината?",
+    "answer": "Во откривање на генетски мутации кај пациент",
+    "wrong": [
+      "Во изградба на болници",
+      "Во закажување на прегледи",
+      "Во стерилизација на инструменти"
+    ],
+    "explanation": "Според мутацијата може да се избере посоодветна терапија.",
+    "en": {
+      "question": "Where does bioinformatics help in medicine?",
+      "answer": "Finding genetic mutations in a patient",
+      "wrong": [
+        "Constructing hospitals",
+        "Booking appointments",
+        "Sterilising instruments"
+      ],
+      "explanation": "The mutation can guide the choice of a more suitable therapy."
+    }
+  },
+  {
+    "category": "ДНК и РНК",
+    "question": "Кои четири букви ги означуваат базите во ДНК?",
+    "answer": "A, T, C, G",
+    "wrong": [
+      "A, B, C, D",
+      "A, U, C, G",
+      "X, Y, Z, W"
+    ],
+    "explanation": "Аденин, тимин, цитозин и гванин.",
+    "en": {
+      "question": "Which four letters denote the bases in DNA?",
+      "answer": "A, T, C, G",
+      "wrong": [
+        "A, B, C, D",
+        "A, U, C, G",
+        "X, Y, Z, W"
+      ],
+      "explanation": "Adenine, thymine, cytosine and guanine."
+    }
+  },
+  {
+    "category": "ДНК и РНК",
+    "question": "Која буква во РНК стои на местото на T?",
+    "answer": "U",
+    "wrong": [
+      "A",
+      "X",
+      "S"
+    ],
+    "explanation": "Во РНК има урацил наместо тимин.",
+    "en": {
+      "question": "Which letter in RNA replaces T?",
+      "answer": "U",
+      "wrong": [
+        "A",
+        "X",
+        "S"
+      ],
+      "explanation": "RNA has uracil instead of thymine."
+    }
+  },
+  {
+    "category": "ДНК и РНК",
+    "question": "Едната верига е ATGC. Која е базата по база спарена верига?",
+    "answer": "TACG",
+    "wrong": [
+      "ATGC",
+      "CGTA",
+      "TAGC"
+    ],
+    "explanation": "A со T, T со A, G со C и C со G.",
+    "en": {
+      "question": "One strand is ATGC. What is the base-by-base paired strand?",
+      "answer": "TACG",
+      "wrong": [
+        "ATGC",
+        "CGTA",
+        "TAGC"
+      ],
+      "explanation": "A with T, T with A, G with C and C with G."
+    }
+  },
+  {
+    "category": "ДНК и РНК",
+    "question": "Како се менува ATGGCT кога се препишува во РНК со ист редослед (кодирачка верига)?",
+    "answer": "AUGGCU",
+    "wrong": [
+      "TACCGA",
+      "UACCGA",
+      "ATGGCU"
+    ],
+    "explanation": "Секој T се заменува со U.",
+    "en": {
+      "question": "How does the coding strand ATGGCT look as RNA in the same order?",
+      "answer": "AUGGCU",
+      "wrong": [
+        "TACCGA",
+        "UACCGA",
+        "ATGGCU"
+      ],
+      "explanation": "Each T is replaced by U."
+    }
+  },
+  {
+    "category": "ДНК и РНК",
+    "question": "Како е свиткана ДНК во просторот?",
+    "answer": "Во двојна спирала",
+    "wrong": [
+      "Во рамна плоча",
+      "Во обична права линија",
+      "Во троен прстен"
+    ],
+    "explanation": "Структурата ја опишале Вотсон и Крик во 1953 година.",
+    "en": {
+      "question": "What shape does DNA have in space?",
+      "answer": "A double helix",
+      "wrong": [
+        "A flat sheet",
+        "A plain straight line",
+        "A triple ring"
+      ],
+      "explanation": "Watson and Crick described the structure in 1953."
+    }
+  },
+  {
+    "category": "ДНК и РНК",
+    "question": "Што е ген?",
+    "answer": "Дел од ДНК што носи упатство за одреден производ",
+    "wrong": [
+      "Клетка што ја чува меморијата",
+      "Вид на бактерија во крвта",
+      "Целата ДНК на еден организам"
+    ],
+    "explanation": "Производот најчесто е белковина или РНК.",
+    "en": {
+      "question": "What is a gene?",
+      "answer": "A section of DNA with instructions for a product",
+      "wrong": [
+        "A cell that stores memory",
+        "A type of bacterium in the blood",
+        "All the DNA of an organism"
+      ],
+      "explanation": "The product is usually a protein or an RNA."
+    }
+  },
+  {
+    "category": "ДНК и РНК",
+    "question": "Што е геном?",
+    "answer": "Сета ДНК на еден организам",
+    "wrong": [
+      "Еден ген од клетката",
+      "Само ДНК на бактериите",
+      "Збир на сите белковини"
+    ],
+    "explanation": "Човечкиот геном има околу 3 милијарди парови бази.",
+    "en": {
+      "question": "What is a genome?",
+      "answer": "All the DNA of an organism",
+      "wrong": [
+        "A single gene in a cell",
+        "Only the DNA of bacteria",
+        "The set of all proteins"
+      ],
+      "explanation": "The human genome has about 3 billion base pairs."
+    }
+  },
+  {
+    "category": "ДНК и РНК",
+    "question": "Колку A и C има во низата GATTACA?",
+    "answer": "Три A и едно C",
+    "wrong": [
+      "Две A и две C",
+      "Едно A и три C",
+      "Четири A и едно C"
+    ],
+    "explanation": "G-A-T-T-A-C-A: A се јавува на три места.",
+    "en": {
+      "question": "How many A's and C's are in the string GATTACA?",
+      "answer": "Three A's and one C",
+      "wrong": [
+        "Two A's and two C's",
+        "One A and three C's",
+        "Four A's and one C"
+      ],
+      "explanation": "G-A-T-T-A-C-A: A appears in three places."
+    }
+  },
+  {
+    "category": "Белковини",
+    "question": "Од што се изградени белковините?",
+    "answer": "Од аминокиселини",
+    "wrong": [
+      "Од масни киселини",
+      "Од шеќери",
+      "Од нуклеотиди"
+    ],
+    "explanation": "Има 20 стандардни аминокиселини.",
+    "en": {
+      "question": "What are proteins made of?",
+      "answer": "Amino acids",
+      "wrong": [
+        "Fatty acids",
+        "Sugars",
+        "Nucleotides"
+      ],
+      "explanation": "There are 20 standard amino acids."
+    }
+  },
+  {
+    "category": "Белковини",
+    "question": "Колку бази одредуваат една аминокиселина?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Тројката бази се вика кодон.",
+    "en": {
+      "question": "How many bases specify one amino acid?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "4"
+      ],
+      "explanation": "The triplet of bases is called a codon."
+    }
+  },
+  {
+    "category": "Белковини",
+    "question": "Колку аминокиселини може да кодира дел од 30 бази?",
+    "answer": "10",
+    "wrong": [
+      "30",
+      "90",
+      "15"
+    ],
+    "explanation": "30 / 3 = 10 кодони.",
+    "en": {
+      "question": "How many amino acids can a stretch of 30 bases encode?",
+      "answer": "10",
+      "wrong": [
+        "30",
+        "90",
+        "15"
+      ],
+      "explanation": "30 / 3 = 10 codons."
+    }
+  },
+  {
+    "category": "Белковини",
+    "question": "Кој кодон обично е почеток на белковина?",
+    "answer": "AUG",
+    "wrong": [
+      "UAA",
+      "GGG",
+      "CCC"
+    ],
+    "explanation": "AUG ја кодира и аминокиселината метионин.",
+    "en": {
+      "question": "Which codon usually starts a protein?",
+      "answer": "AUG",
+      "wrong": [
+        "UAA",
+        "GGG",
+        "CCC"
+      ],
+      "explanation": "AUG also codes for the amino acid methionine."
+    }
+  },
+  {
+    "category": "Белковини",
+    "question": "Што означува кодонот UAA?",
+    "answer": "Крај на белковината",
+    "wrong": [
+      "Почеток на белковината",
+      "Почеток на генот",
+      "Мутација"
+    ],
+    "explanation": "Стоп-кодони се UAA, UAG и UGA.",
+    "en": {
+      "question": "What does the codon UAA mean?",
+      "answer": "The end of the protein",
+      "wrong": [
+        "The start of the protein",
+        "The start of the gene",
+        "A mutation"
+      ],
+      "explanation": "The stop codons are UAA, UAG and UGA."
+    }
+  },
+  {
+    "category": "Белковини",
+    "question": "Кој редослед го опишува текот на генетската информација?",
+    "answer": "ДНК → РНК → белковина",
+    "wrong": [
+      "Белковина → РНК → ДНК",
+      "РНК → белковина → ДНК",
+      "ДНК → белковина → РНК"
+    ],
+    "explanation": "Ова е „централната догма“ на молекуларната биологија.",
+    "en": {
+      "question": "Which order describes the flow of genetic information?",
+      "answer": "DNA → RNA → protein",
+      "wrong": [
+        "Protein → RNA → DNA",
+        "RNA → protein → DNA",
+        "DNA → protein → RNA"
+      ],
+      "explanation": "This is the \"central dogma\" of molecular biology."
+    }
+  },
+  {
+    "category": "Белковини",
+    "question": "Зошто е важен тридимензионалниот облик на белковината?",
+    "answer": "Од него зависи нејзината функција",
+    "wrong": [
+      "Од него зависи бројот на гени",
+      "Тој ја одредува бојата на ДНК",
+      "Тој го запира стареењето"
+    ],
+    "explanation": "На пример, ензимот мора да одговара на својата молекула.",
+    "en": {
+      "question": "Why is a protein's 3D shape important?",
+      "answer": "Its function depends on it",
+      "wrong": [
+        "The number of genes depends on it",
+        "It determines the colour of DNA",
+        "It stops ageing"
+      ],
+      "explanation": "An enzyme, for example, must fit its molecule."
+    }
+  },
+  {
+    "category": "Податоци и бази",
+    "question": "За што служи базата GenBank?",
+    "answer": "За чување на ДНК и РНК секвенци",
+    "wrong": [
+      "За чување на лични картони на пациенти",
+      "За продажба на гени",
+      "За снимки од микроскоп"
+    ],
+    "explanation": "Слободно е достапна за сите истражувачи.",
+    "en": {
+      "question": "What is the GenBank database for?",
+      "answer": "Storing DNA and RNA sequences",
+      "wrong": [
+        "Storing patients' medical records",
+        "Selling genes",
+        "Microscope recordings"
+      ],
+      "explanation": "It is freely available to all researchers."
+    }
+  },
+  {
+    "category": "Податоци и бази",
+    "question": "Кој формат е чест за чување на секвенци како обичен текст?",
+    "answer": "FASTA",
+    "wrong": [
+      "MP3",
+      "JPEG",
+      "DOCX"
+    ],
+    "explanation": "Почнува со ред што има знак `>` и име, а потоа следува секвенцата.",
+    "en": {
+      "question": "Which format is common for storing sequences as plain text?",
+      "answer": "FASTA",
+      "wrong": [
+        "MP3",
+        "JPEG",
+        "DOCX"
+      ],
+      "explanation": "It begins with a line with the `>` sign and a name, followed by the sequence."
+    }
+  },
+  {
+    "category": "Податоци и бази",
+    "question": "Со кој знак почнува описот во FASTA-датотека?",
+    "answer": ">",
+    "wrong": [
+      "#",
+      "@",
+      "$"
+    ],
+    "explanation": "На пример `>gen1 Homo sapiens`.",
+    "en": {
+      "question": "Which character starts the description in a FASTA file?",
+      "answer": ">",
+      "wrong": [
+        "#",
+        "@",
+        "$"
+      ],
+      "explanation": "For example `>gene1 Homo sapiens`."
+    }
+  },
+  {
+    "category": "Податоци и бази",
+    "question": "Во која база се чуваат 3D структури на белковини?",
+    "answer": "Protein Data Bank (PDB)",
+    "wrong": [
+      "Google Drive",
+      "Wikipedia",
+      "GenBank"
+    ],
+    "explanation": "Основана е во 1971 година.",
+    "en": {
+      "question": "Which database stores 3D protein structures?",
+      "answer": "Protein Data Bank (PDB)",
+      "wrong": [
+        "Google Drive",
+        "Wikipedia",
+        "GenBank"
+      ],
+      "explanation": "It was founded in 1971."
+    }
+  },
+  {
+    "category": "Податоци и бази",
+    "question": "Што прави алатката BLAST?",
+    "answer": "Наоѓа слични секвенци во база",
+    "wrong": [
+      "Ја слика ДНК",
+      "Создава нови лекови",
+      "Ги брои клетките во крвта"
+    ],
+    "explanation": "Корисна е кога имаш непозната секвенца и сакаш да дознаеш од каде е.",
+    "en": {
+      "question": "What does the BLAST tool do?",
+      "answer": "It finds similar sequences in a database",
+      "wrong": [
+        "It photographs DNA",
+        "It creates new drugs",
+        "It counts blood cells"
+      ],
+      "explanation": "It is useful when you have an unknown sequence and want to know its origin."
+    }
+  },
+  {
+    "category": "Податоци и бази",
+    "question": "Зошто отворените бази на податоци се важни за науката?",
+    "answer": "Истражувачите може да ги проверат и повторно да ги користат податоците",
+    "wrong": [
+      "Податоците тогаш не содржат грешки",
+      "Само еден тим може да ги менува резултатите",
+      "Така секој геном станува ист"
+    ],
+    "explanation": "За време на пандемијата геномот на вирусот бил споделен за неколку дена.",
+    "en": {
+      "question": "Why are open databases important for science?",
+      "answer": "Researchers can check and reuse the data",
+      "wrong": [
+        "The data then contains no errors",
+        "Only one team can change the results",
+        "Every genome then becomes the same"
+      ],
+      "explanation": "During the pandemic the virus genome was shared within days."
+    }
+  },
+  {
+    "category": "Споредба на секвенци",
+    "question": "На колку места се разликуваат ATGCA и ATCCA?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "2",
+      "5"
+    ],
+    "explanation": "Само третата буква е различна: G и C.",
+    "en": {
+      "question": "In how many places do ATGCA and ATCCA differ?",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "2",
+        "5"
+      ],
+      "explanation": "Only the third letter differs: G and C."
+    }
+  },
+  {
+    "category": "Споредба на секвенци",
+    "question": "Што значи порамнување (alignment) на секвенци?",
+    "answer": "Поставување една под друга за да се видат сличностите",
+    "wrong": [
+      "Спојување на две секвенци во една",
+      "Подредување на буквите по азбука",
+      "Бришење на сите разлики"
+    ],
+    "explanation": "Понекогаш се додаваат празнини за деловите да се поклопат.",
+    "en": {
+      "question": "What does aligning sequences mean?",
+      "answer": "Placing them one under another to see similarities",
+      "wrong": [
+        "Joining two sequences into one",
+        "Sorting the letters alphabetically",
+        "Deleting all the differences"
+      ],
+      "explanation": "Gaps are sometimes added so that the parts match."
+    }
+  },
+  {
+    "category": "Споредба на секвенци",
+    "question": "Два вида имаат многу слични гени. На што укажува тоа?",
+    "answer": "На близок заеднички предок",
+    "wrong": [
+      "На иста возраст",
+      "На иста исхрана",
+      "На ист број на поединци"
+    ],
+    "explanation": "Колку повеќе разлики, толку подалечно е сродството.",
+    "en": {
+      "question": "Two species have very similar genes. What does this suggest?",
+      "answer": "A recent common ancestor",
+      "wrong": [
+        "The same age",
+        "The same diet",
+        "The same number of individuals"
+      ],
+      "explanation": "The more differences, the more distant the relationship."
+    }
+  },
+  {
+    "category": "Споредба на секвенци",
+    "question": "Со кое животно човекот дели околу 98–99% сличност во споредливите делови од ДНК?",
+    "answer": "Шимпанзо",
+    "wrong": [
+      "Пчела",
+      "Глушец",
+      "Кокошка"
+    ],
+    "explanation": "Разликата е мала, но зафаќа десетици милиони места.",
+    "en": {
+      "question": "With which animal do humans share about 98–99% similarity in comparable DNA regions?",
+      "answer": "The chimpanzee",
+      "wrong": [
+        "The bee",
+        "The mouse",
+        "The chicken"
+      ],
+      "explanation": "The difference is small, yet it covers tens of millions of positions."
+    }
+  },
+  {
+    "category": "Споредба на секвенци",
+    "question": "Што прикажува филогенетското дрво?",
+    "answer": "Сродство меѓу видови",
+    "wrong": [
+      "Висина на растенија",
+      "Број на хромозоми по возраст",
+      "Семејство на еден пациент"
+    ],
+    "explanation": "Гранките се разделуваат таму каде што постоел заеднички предок.",
+    "en": {
+      "question": "What does a phylogenetic tree show?",
+      "answer": "Relationships between species",
+      "wrong": [
+        "The height of plants",
+        "The number of chromosomes by age",
+        "One patient's family"
+      ],
+      "explanation": "Branches split where a common ancestor existed."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Што е мутација?",
+    "answer": "Промена во редоследот на ДНК",
+    "wrong": [
+      "Делба на клетката",
+      "Раст на организмот",
+      "Копирање без грешка"
+    ],
+    "explanation": "Може да биде штетна, корисна или без ефект.",
+    "en": {
+      "question": "What is a mutation?",
+      "answer": "A change in the DNA sequence",
+      "wrong": [
+        "A cell division",
+        "Growth of an organism",
+        "Copying without an error"
+      ],
+      "explanation": "It may be harmful, beneficial or have no effect."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Од ATGC настанало ATTC. Каква промена е тоа?",
+    "answer": "Замена на една база",
+    "wrong": [
+      "Бришење на една база",
+      "Вметнување на една база",
+      "Удвојување на генот"
+    ],
+    "explanation": "G на третото место е заменето со T.",
+    "en": {
+      "question": "ATGC became ATTC. What kind of change is it?",
+      "answer": "Substitution of one base",
+      "wrong": [
+        "Deletion of one base",
+        "Insertion of one base",
+        "Duplication of the gene"
+      ],
+      "explanation": "G in the third place was replaced by T."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Од ATGC настанало ATC. Што се случило?",
+    "answer": "Избришана е една база",
+    "wrong": [
+      "Вметната е една база",
+      "Заменети се две бази",
+      "Ништо не е сменето"
+    ],
+    "explanation": "Недостига G, па сите следни тројки се поместуваат.",
+    "en": {
+      "question": "ATGC became ATC. What happened?",
+      "answer": "One base was deleted",
+      "wrong": [
+        "One base was inserted",
+        "Two bases were replaced",
+        "Nothing changed"
+      ],
+      "explanation": "G is missing, so all the following triplets shift."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Што може да предизвика мутации?",
+    "answer": "УВ-зрачење",
+    "wrong": [
+      "Пиење вода",
+      "Слушање музика",
+      "Спиење"
+    ],
+    "explanation": "Затоа е важна заштитата од сонце.",
+    "en": {
+      "question": "What can cause mutations?",
+      "answer": "UV radiation",
+      "wrong": [
+        "Drinking water",
+        "Listening to music",
+        "Sleeping"
+      ],
+      "explanation": "That is why sun protection matters."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Кој програмски јазик е многу чест во биоинформатиката?",
+    "answer": "Python",
+    "wrong": [
+      "HTML",
+      "Scratch",
+      "COBOL"
+    ],
+    "explanation": "Чест е и R, особено за статистика и графици.",
+    "en": {
+      "question": "Which programming language is very common in bioinformatics?",
+      "answer": "Python",
+      "wrong": [
+        "HTML",
+        "Scratch",
+        "COBOL"
+      ],
+      "explanation": "R is also common, especially for statistics and charts."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Што враќа `\"ATGCA\".count(\"A\")` во Python?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "5",
+      "0"
+    ],
+    "explanation": "Буквата A се јавува на почетокот и на крајот.",
+    "en": {
+      "question": "What does `\"ATGCA\".count(\"A\")` return in Python?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "5",
+        "0"
+      ],
+      "explanation": "The letter A appears at the start and at the end."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Што враќа `len(\"ATGCCG\")`?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "3",
+      "7"
+    ],
+    "explanation": "Функцијата len ја дава должината на текстот.",
+    "en": {
+      "question": "What does `len(\"ATGCCG\")` return?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "3",
+        "7"
+      ],
+      "explanation": "The len function gives the length of the text."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Која наредба во Python ја претвора ДНК „ATT“ во РНК?",
+    "answer": "`\"ATT\".replace(\"T\", \"U\")`",
+    "wrong": [
+      "`\"ATT\".upper()`",
+      "`\"ATT\".count(\"U\")`",
+      "`\"ATT\".split(\"T\")`"
+    ],
+    "explanation": "Резултатот е „AUU“.",
+    "en": {
+      "question": "Which Python call turns the DNA \"ATT\" into RNA?",
+      "answer": "`\"ATT\".replace(\"T\", \"U\")`",
+      "wrong": [
+        "`\"ATT\".upper()`",
+        "`\"ATT\".count(\"U\")`",
+        "`\"ATT\".split(\"T\")`"
+      ],
+      "explanation": "The result is \"AUU\"."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Во секвенца од 10 бази има 4 G и 2 C. Колкав е GC-процентот?",
+    "answer": "60%",
+    "wrong": [
+      "40%",
+      "20%",
+      "80%"
+    ],
+    "explanation": "(4 + 2) / 10 = 0,6.",
+    "en": {
+      "question": "A 10-base sequence has 4 G and 2 C. What is the GC percentage?",
+      "answer": "60%",
+      "wrong": [
+        "40%",
+        "20%",
+        "80%"
+      ],
+      "explanation": "(4 + 2) / 10 = 0.6."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Како се вика библиотеката за биологија во Python?",
+    "answer": "Biopython",
+    "wrong": [
+      "NumPy",
+      "Pygame",
+      "Django"
+    ],
+    "explanation": "Чита FASTA и GenBank датотеки и преведува секвенци.",
+    "en": {
+      "question": "What is the Python library for biology called?",
+      "answer": "Biopython",
+      "wrong": [
+        "NumPy",
+        "Pygame",
+        "Django"
+      ],
+      "explanation": "It reads FASTA and GenBank files and translates sequences."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Зошто резултатите од компјутерската анализа често се проверуваат во лабораторија?",
+    "answer": "Предвидувањето може да биде погрешно",
+    "wrong": [
+      "Компјутерите не може да чуваат резултати",
+      "Законот не дозволува програми",
+      "Лабораторијата е побрза"
+    ],
+    "explanation": "Програмата предлага, а експериментот потврдува.",
+    "en": {
+      "question": "Why are computer analysis results often checked in a laboratory?",
+      "answer": "A prediction may be wrong",
+      "wrong": [
+        "Computers cannot store results",
+        "The law does not allow programs",
+        "The laboratory is faster"
+      ],
+      "explanation": "The program suggests and the experiment confirms."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Што враќа `\"ATGC\"[0]` во Python?",
+    "answer": "A",
+    "wrong": [
+      "T",
+      "G",
+      "C"
+    ],
+    "explanation": "Броењето на позициите почнува од нула.",
+    "en": {
+      "question": "What does `\"ATGC\"[0]` return in Python?",
+      "answer": "A",
+      "wrong": [
+        "T",
+        "G",
+        "C"
+      ],
+      "explanation": "Positions are counted from zero."
+    }
+  },
+  {
+    "category": "Програмирање за биологија",
+    "question": "Што враќа `\"ATGC\"[::-1]` во Python?",
+    "answer": "CGTA",
+    "wrong": [
+      "ATGC",
+      "TACG",
+      "GCAT"
+    ],
+    "explanation": "Записот `[::-1]` го превртува текстот.",
+    "en": {
+      "question": "What does `\"ATGC\"[::-1]` return in Python?",
+      "answer": "CGTA",
+      "wrong": [
+        "ATGC",
+        "TACG",
+        "GCAT"
+      ],
+      "explanation": "The notation `[::-1]` reverses the text."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како анализата на геномот помага кај бактерии отпорни на антибиотици?",
+    "answer": "Ги открива гените што даваат отпорност",
+    "wrong": [
+      "Ги убива бактериите со компјутер",
+      "Го менува антибиотикот во витамин",
+      "Ја скратува дозата на лекот на половина"
+    ],
+    "explanation": "Лекарот тогаш може да избере антибиотик што сè уште делува.",
+    "en": {
+      "question": "How does genome analysis help with antibiotic-resistant bacteria?",
+      "answer": "It reveals the genes that give resistance",
+      "wrong": [
+        "It kills bacteria with a computer",
+        "It turns the antibiotic into a vitamin",
+        "It cuts the drug's dose in half"
+      ],
+      "explanation": "The doctor can then choose an antibiotic that still works."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како со ДНК се следи ширењето на варијанти на вирус?",
+    "answer": "Се споредуваат секвенци од различни пациенти и датуми",
+    "wrong": [
+      "Се мери температурата на пациентите",
+      "Се брои колку маски се продадени",
+      "Се слика вирусот еднаш годишно"
+    ],
+    "explanation": "Новите мутации покажуваат од каде дошла секоја варијанта.",
+    "en": {
+      "question": "How is the spread of virus variants tracked with sequences?",
+      "answer": "Sequences from different patients and dates are compared",
+      "wrong": [
+        "Patients' temperatures are measured",
+        "The number of masks sold is counted",
+        "The virus is photographed once a year"
+      ],
+      "explanation": "New mutations show where each variant came from."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како ДНК помага во форензиката?",
+    "answer": "Се споредува примерок од местото со ДНК на осомничен",
+    "wrong": [
+      "Се чита мислата на осомничениот",
+      "Се одредува точниот час на настанот",
+      "Се дознава името од редоследот"
+    ],
+    "explanation": "Се споредуваат кратки повторени делови што се разликуваат меѓу луѓето.",
+    "en": {
+      "question": "How does DNA help forensics?",
+      "answer": "A sample from the scene is compared with a suspect's DNA",
+      "wrong": [
+        "It reads the suspect's thoughts",
+        "It gives the exact time of the event",
+        "The sequence reveals the person's name"
+      ],
+      "explanation": "Short repeated regions that differ between people are compared."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што може да се дознае од ДНК на стари коски?",
+    "answer": "Сродство со денешни луѓе и видови",
+    "wrong": [
+      "Гласот на човекот",
+      "Омилената храна",
+      "Името на племето"
+    ],
+    "explanation": "ДНК на неандерталците е прочитана од коски стари десетици илјади години.",
+    "en": {
+      "question": "What can be learned from DNA in ancient bones?",
+      "answer": "Kinship with modern people and species",
+      "wrong": [
+        "The person's voice",
+        "Their favourite food",
+        "The name of the tribe"
+      ],
+      "explanation": "Neanderthal DNA was read from bones tens of thousands of years old."
+    }
+  }
+]

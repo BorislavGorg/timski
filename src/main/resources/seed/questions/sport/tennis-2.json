@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Тенис",
+    "question": "Кој е најстариот тениски турнир во светот, што се игра од 1877 година?",
+    "answer": "Вимблдон",
+    "wrong": [
+      "US Open",
+      "Ролан Гарос",
+      "Отворено првенство на Австралија"
+    ],
+    "explanation": "Вимблдон се игра во Лондон од 1877 година и е најпрестижниот турнир на трева.",
+    "en": {
+      "question": "What is the oldest tennis tournament in the world, played since 1877?",
+      "answer": "Wimbledon",
+      "wrong": [
+        "US Open",
+        "Roland Garros",
+        "Australian Open"
+      ],
+      "explanation": "Wimbledon has been played in London since 1877 and is the most prestigious grass-court tournament."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Колку пати Роџер Федерер го освои Вимблдон во поединечна конкуренција?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "9"
+    ],
+    "explanation": "Федерер има рекордни осум титули на Вимблдон кај мажите, последната во 2017 година.",
+    "en": {
+      "question": "How many times did Roger Federer win the Wimbledon singles title?",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "7",
+        "9"
+      ],
+      "explanation": "Federer has a men's record of eight Wimbledon titles, the last one in 2017."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Колку пати Рафаел Надал го освои Ролан Гарос?",
+    "answer": "14",
+    "wrong": [
+      "10",
+      "12",
+      "13"
+    ],
+    "explanation": "Надал освои 14 титули во Париз, рекорд за еден играч на еден Гренд слем турнир.",
+    "en": {
+      "question": "How many times did Rafael Nadal win Roland Garros?",
+      "answer": "14",
+      "wrong": [
+        "10",
+        "12",
+        "13"
+      ],
+      "explanation": "Nadal won 14 titles in Paris, a record for one player at a single Grand Slam tournament."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Која тенисерка го освои „Златниот слем“ (сите 4 Гренд слема и олимписко злато) во 1988 година?",
+    "answer": "Штефи Граф",
+    "wrong": [
+      "Мартина Навратилова",
+      "Моника Селеш",
+      "Крис Еверт"
+    ],
+    "explanation": "Штефи Граф е единствената тенисерка што ги освоила сите четири Гренд слема и олимписко злато во иста година.",
+    "en": {
+      "question": "Which player won the \"Golden Slam\" (all 4 Grand Slams and Olympic gold) in 1988?",
+      "answer": "Steffi Graf",
+      "wrong": [
+        "Martina Navratilova",
+        "Monica Seles",
+        "Chris Evert"
+      ],
+      "explanation": "Steffi Graf is the only player to have won all four Grand Slams and Olympic gold in the same year."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Како се вика најпознатото екипно натпреварување за машки тениски репрезентации?",
+    "answer": "Дејвис куп",
+    "wrong": [
+      "Били Џин Кинг куп",
+      "Хопман куп",
+      "Рајдер куп"
+    ],
+    "explanation": "Дејвис купот се игра од 1900 година. Били Џин Кинг купот е женскиот еквивалент, а Рајдер купот е во голф.",
+    "en": {
+      "question": "What is the best-known team competition for men's national tennis teams called?",
+      "answer": "Davis Cup",
+      "wrong": [
+        "Billie Jean King Cup",
+        "Hopman Cup",
+        "Ryder Cup"
+      ],
+      "explanation": "The Davis Cup has been played since 1900. The Billie Jean King Cup is the women's equivalent, and the Ryder Cup is a golf event."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "При кој резултат во гемови најчесто се игра тај-брејк?",
+    "answer": "6:6",
+    "wrong": [
+      "5:5",
+      "7:7",
+      "4:4"
+    ],
+    "explanation": "Кога сетот ќе дојде до 6:6, тај-брејкот одлучува кој го добива сетот со 7:6.",
+    "en": {
+      "question": "At what score in games is a tie-break usually played?",
+      "answer": "6:6",
+      "wrong": [
+        "5:5",
+        "7:7",
+        "4:4"
+      ],
+      "explanation": "When a set reaches 6:6, the tie-break decides who wins it 7:6."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "До колку поени се игра стандарден тај-брејк?",
+    "answer": "7, со разлика од најмалку 2",
+    "wrong": [
+      "5, со разлика од 2",
+      "10, без разлика",
+      "6, со разлика од 1"
+    ],
+    "explanation": "Обичниот тај-брејк е до 7 поени со разлика од два; во одлучувачкиот сет на Гренд слемовите се игра до 10.",
+    "en": {
+      "question": "To how many points is a standard tie-break played?",
+      "answer": "7, with a lead of at least 2",
+      "wrong": [
+        "5, with a lead of 2",
+        "10, with no lead needed",
+        "6, with a lead of 1"
+      ],
+      "explanation": "A regular tie-break goes to 7 points with a two-point lead; in the deciding set at Grand Slams it goes to 10."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Како се вика електронскиот систем што ја следи топката и одлучува дали била во терен?",
+    "answer": "Hawk-Eye",
+    "wrong": [
+      "VAR",
+      "TMO",
+      "Goal-line"
+    ],
+    "explanation": "Hawk-Eye („соколово око“) користи повеќе камери за да ја пресмета патеката на топката.",
+    "en": {
+      "question": "What is the electronic system called that tracks the ball and decides whether it was in?",
+      "answer": "Hawk-Eye",
+      "wrong": [
+        "VAR",
+        "TMO",
+        "Goal-line"
+      ],
+      "explanation": "Hawk-Eye uses several cameras to calculate the path of the ball."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кој тенисер има најмногу титули на Отвореното првенство на Австралија?",
+    "answer": "Новак Ѓоковиќ",
+    "wrong": [
+      "Роџер Федерер",
+      "Андре Агаси",
+      "Рафаел Надал"
+    ],
+    "explanation": "Ѓоковиќ го освоил Мелбурн рекорден број пати (10 до 2023 година), повеќе од кој било друг тенисер.",
+    "en": {
+      "question": "Which player has the most Australian Open men's titles?",
+      "answer": "Novak Djokovic",
+      "wrong": [
+        "Roger Federer",
+        "Andre Agassi",
+        "Rafael Nadal"
+      ],
+      "explanation": "Djokovic has won in Melbourne a record number of times (10 by 2023), more than any other man."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Што значи „брејк“ во тенисот?",
+    "answer": "Освоен гем на сервисот на противникот",
+    "wrong": [
+      "Пауза помеѓу сетовите",
+      "Двојна сервис-грешка",
+      "Поен со удар од мрежа"
+    ],
+    "explanation": "Сервисот е предност, па освоен гем на противниковиот сервис (брејк) често го одлучува сетот.",
+    "en": {
+      "question": "What does a \"break\" mean in tennis?",
+      "answer": "A game won on the opponent's serve",
+      "wrong": [
+        "A pause between sets",
+        "A double fault",
+        "A point won with a shot at the net"
+      ],
+      "explanation": "Serving is an advantage, so winning a game on the opponent's serve (a break) often decides the set."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Како се вика ударот кога топката се удира пред да отскокне од теренот?",
+    "answer": "Волеј",
+    "wrong": [
+      "Лоб",
+      "Слајс",
+      "Бекхенд"
+    ],
+    "explanation": "Волејот најчесто се игра блиску до мрежата, пред топката да падне на земја.",
+    "en": {
+      "question": "What is it called when the ball is hit before it bounces on the court?",
+      "answer": "A volley",
+      "wrong": [
+        "A lob",
+        "A slice",
+        "A backhand"
+      ],
+      "explanation": "A volley is usually played near the net, before the ball falls to the ground."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Од која држава е Енди Мареј?",
+    "answer": "Велика Британија (Шкотска)",
+    "wrong": [
+      "Ирска",
+      "Австралија",
+      "Канада"
+    ],
+    "explanation": "Мареј е Шкотланѓанец; во 2013 стана прв британски победник на Вимблдон по 77 години.",
+    "en": {
+      "question": "Which country is Andy Murray from?",
+      "answer": "Great Britain (Scotland)",
+      "wrong": [
+        "Ireland",
+        "Australia",
+        "Canada"
+      ],
+      "explanation": "Murray is a Scot; in 2013 he became the first British men's Wimbledon winner in 77 years."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Која тенисерка од Белорусија ги освои Отворените првенства на Австралија 2023 и 2024?",
+    "answer": "Арина Сабаленка",
+    "wrong": [
+      "Викторија Азаренка",
+      "Ига Швјонтек",
+      "Јелена Рибакина"
+    ],
+    "explanation": "Сабаленка ги освои своите први Гренд слем титули во Мелбурн во 2023 и 2024 година.",
+    "en": {
+      "question": "Which player from Belarus won the Australian Open in 2023 and 2024?",
+      "answer": "Aryna Sabalenka",
+      "wrong": [
+        "Victoria Azarenka",
+        "Iga Świątek",
+        "Elena Rybakina"
+      ],
+      "explanation": "Sabalenka won her first Grand Slam titles in Melbourne in 2023 and 2024."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Која полска тенисерка го освои Ролан Гарос во 2020, 2022, 2023 и 2024 година?",
+    "answer": "Ига Швјонтек",
+    "wrong": [
+      "Агњешка Радвањска",
+      "Магда Линете",
+      "Арина Сабаленка"
+    ],
+    "explanation": "Швјонтек доминираше на шљака во Париз, со четири титули за пет години.",
+    "en": {
+      "question": "Which Polish player won Roland Garros in 2020, 2022, 2023 and 2024?",
+      "answer": "Iga Świątek",
+      "wrong": [
+        "Agnieszka Radwańska",
+        "Magda Linette",
+        "Aryna Sabalenka"
+      ],
+      "explanation": "Świątek dominated on the clay in Paris, with four titles in five years."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Колку гемови треба најмалку да освои тенисер за да го добие сетот?",
+    "answer": "6, со разлика од 2",
+    "wrong": [
+      "4, со разлика од 2",
+      "5, со разлика од 1",
+      "7, без разлика"
+    ],
+    "explanation": "Сетот се добива со 6 гема и разлика од два (6:4), а при 6:6 се игра тај-брејк.",
+    "en": {
+      "question": "What is the minimum number of games a player must win to take a set?",
+      "answer": "6, with a lead of 2",
+      "wrong": [
+        "4, with a lead of 2",
+        "5, with a lead of 1",
+        "7, with no lead needed"
+      ],
+      "explanation": "A set is won with 6 games and a lead of two (6:4), and at 6:6 a tie-break is played."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Како се вика екипното натпреварување за женски тениски репрезентации?",
+    "answer": "Куп Били Џин Кинг",
+    "wrong": [
+      "Хопман куп",
+      "Лејвер куп",
+      "Дејвис куп"
+    ],
+    "explanation": "До 2020 година натпреварувањето се викаше Фед куп.",
+    "en": {
+      "question": "What is the team competition for women's national tennis teams called?",
+      "answer": "Billie Jean King Cup",
+      "wrong": [
+        "Hopman Cup",
+        "Laver Cup",
+        "Davis Cup"
+      ],
+      "explanation": "Until 2020 the competition was called the Fed Cup."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кое тениско натпреварување ги спротивставува тимот на Европа и тимот на остатокот од светот?",
+    "answer": "Лејвер куп",
+    "wrong": [
+      "Дејвис куп",
+      "Хопман куп",
+      "АТП куп"
+    ],
+    "explanation": "Лејвер купот, именуван по Род Лејвер, се игра од 2017 година.",
+    "en": {
+      "question": "Which tennis competition pits Team Europe against a team from the rest of the world?",
+      "answer": "Laver Cup",
+      "wrong": [
+        "Davis Cup",
+        "Hopman Cup",
+        "ATP Cup"
+      ],
+      "explanation": "The Laver Cup, named after Rod Laver, has been played since 2017."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Колку Гренд слем титули во поединечна конкуренција освои Рафаел Надал?",
+    "answer": "22",
+    "wrong": [
+      "20",
+      "24",
+      "19"
+    ],
+    "explanation": "Надал освои 22 титули, од кои 14 на Ролан Гарос.",
+    "en": {
+      "question": "How many Grand Slam singles titles did Rafael Nadal win?",
+      "answer": "22",
+      "wrong": [
+        "20",
+        "24",
+        "19"
+      ],
+      "explanation": "Nadal won 22 titles, 14 of them at Roland Garros."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Колку Гренд слем титули во поединечна конкуренција освои Роџер Федерер?",
+    "answer": "20",
+    "wrong": [
+      "22",
+      "18",
+      "24"
+    ],
+    "explanation": "Федерер беше првиот маж со 20 Гренд слем титули, последната на Австралиското отворено 2018.",
+    "en": {
+      "question": "How many Grand Slam singles titles did Roger Federer win?",
+      "answer": "20",
+      "wrong": [
+        "22",
+        "18",
+        "24"
+      ],
+      "explanation": "Federer was the first man with 20 Grand Slam titles, the last one at the 2018 Australian Open."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "На кој Гренд слем турнир се наоѓа стадионот „Род Лејвер Арена“?",
+    "answer": "Отвореното првенство на Австралија",
+    "wrong": [
+      "Вимблдон",
+      "Ролан Гарос",
+      "Отвореното првенство на САД"
+    ],
+    "explanation": "Централниот терен во Мелбурн го носи името на австралиската легенда Род Лејвер.",
+    "en": {
+      "question": "At which Grand Slam tournament is the Rod Laver Arena?",
+      "answer": "The Australian Open",
+      "wrong": [
+        "Wimbledon",
+        "Roland Garros",
+        "The US Open"
+      ],
+      "explanation": "The centre court in Melbourne is named after the Australian legend Rod Laver."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Како тенисерите го нарекуваат сетот добиен со резултат 6:0?",
+    "answer": "„Ѓевреќ“ (bagel)",
+    "wrong": [
+      "„Палачинка“",
+      "„Ас-сет“",
+      "„Чист брејк“"
+    ],
+    "explanation": "Нулата личи на ѓевреќ, па сетот 6:0 се вика bagel.",
+    "en": {
+      "question": "What do tennis players call a set won 6:0?",
+      "answer": "A \"bagel\"",
+      "wrong": [
+        "A \"pancake\"",
+        "An \"ace set\"",
+        "A \"clean break\""
+      ],
+      "explanation": "The zero looks like a bagel, so a 6:0 set is called a bagel."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кој тенисер го освои Вимблдон во 2023 и 2024 година, двапати во финале против Ѓоковиќ?",
+    "answer": "Карлос Алкараз",
+    "wrong": [
+      "Јаник Синер",
+      "Данил Медведев",
+      "Каспер Руд"
+    ],
+    "explanation": "Алкараз стана еден од најмладите повеќекратни шампиони на Вимблдон.",
+    "en": {
+      "question": "Which player won Wimbledon in 2023 and 2024, both times against Djokovic in the final?",
+      "answer": "Carlos Alcaraz",
+      "wrong": [
+        "Jannik Sinner",
+        "Daniil Medvedev",
+        "Casper Ruud"
+      ],
+      "explanation": "Alcaraz became one of the youngest multiple champions of Wimbledon."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кој тенисер го освои Вимблдон во 2025 година?",
+    "answer": "Јаник Синер",
+    "wrong": [
+      "Карлос Алкараз",
+      "Новак Ѓоковиќ",
+      "Тејлор Фриц"
+    ],
+    "explanation": "Синер го победи Алкараз во финалето и стана првиот италијански шампион на Вимблдон.",
+    "en": {
+      "question": "Which player won the men's title at Wimbledon in 2025?",
+      "answer": "Jannik Sinner",
+      "wrong": [
+        "Carlos Alcaraz",
+        "Novak Djokovic",
+        "Taylor Fritz"
+      ],
+      "explanation": "Sinner beat Alcaraz in the final and became the first Italian Wimbledon champion."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Што се турнирите од категоријата „Мастерс 1000“?",
+    "answer": "Најважните АТП турнири веднаш по Гренд слемовите",
+    "wrong": [
+      "Турнири само за ветерани",
+      "Турнири со 1000 учесници",
+      "Аматерски турнири"
+    ],
+    "explanation": "Победникот на Мастерс 1000 добива 1000 бодови за ранг-листата.",
+    "en": {
+      "question": "What are the tournaments in the \"Masters 1000\" category?",
+      "answer": "The most important ATP tournaments after the Grand Slams",
+      "wrong": [
+        "Tournaments for veterans only",
+        "Tournaments with 1000 participants",
+        "Amateur tournaments"
+      ],
+      "explanation": "The winner of a Masters 1000 gets 1000 ranking points."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "На каква подлога се игра Мастерс турнирот во Монте Карло?",
+    "answer": "Шљака",
+    "wrong": [
+      "Трева",
+      "Тврда подлога",
+      "Тепих"
+    ],
+    "explanation": "Монте Карло ја отвора европската сезона на шљака пред Ролан Гарос.",
+    "en": {
+      "question": "On what surface is the Masters tournament in Monte Carlo played?",
+      "answer": "Clay",
+      "wrong": [
+        "Grass",
+        "Hard court",
+        "Carpet"
+      ],
+      "explanation": "Monte Carlo opens the European clay-court season before Roland Garros."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Која тенисерка го освои Ролан Гарос во 2025 година?",
+    "answer": "Коко Гоф",
+    "wrong": [
+      "Арина Сабаленка",
+      "Ига Швјонтек",
+      "Јасмин Паолини"
+    ],
+    "explanation": "Гоф ја победи Сабаленка во финалето за својот втор Гренд слем.",
+    "en": {
+      "question": "Which player won the women's title at Roland Garros in 2025?",
+      "answer": "Coco Gauff",
+      "wrong": [
+        "Aryna Sabalenka",
+        "Iga Świątek",
+        "Jasmine Paolini"
+      ],
+      "explanation": "Gauff beat Sabalenka in the final for her second Grand Slam."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Што е посебно кај теренот при игра во двојки?",
+    "answer": "Се користат и страничните коридори, па теренот е поширок",
+    "wrong": [
+      "Теренот е подолг",
+      "Мрежата е повисока",
+      "Се игра без сервис-полиња"
+    ],
+    "explanation": "За двојки теренот е широк 10,97 m, наместо 8,23 m за поединечно.",
+    "en": {
+      "question": "What is special about the court when playing doubles?",
+      "answer": "The side alleys are also used, so the court is wider",
+      "wrong": [
+        "The court is longer",
+        "The net is higher",
+        "It is played without service boxes"
+      ],
+      "explanation": "For doubles the court is 10.97 m wide, instead of 8.23 m for singles."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кој шведски тенисер го освои Вимблдон пет пати по ред, од 1976 до 1980 година?",
+    "answer": "Бјорн Борг",
+    "wrong": [
+      "Стефан Едберг",
+      "Матс Виландер",
+      "Џон Мекенро"
+    ],
+    "explanation": "Борг беше познат по смиреноста на теренот, па го викаа „Ледениот човек“.",
+    "en": {
+      "question": "Which Swedish player won Wimbledon five times in a row, from 1976 to 1980?",
+      "answer": "Björn Borg",
+      "wrong": [
+        "Stefan Edberg",
+        "Mats Wilander",
+        "John McEnroe"
+      ],
+      "explanation": "Borg was known for his calmness on court, which is why he was called the \"Ice Man\"."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кој тенисер го освои олимпиското злато во поединечна конкуренција и во Лондон 2012 и во Рио 2016?",
+    "answer": "Енди Мареј",
+    "wrong": [
+      "Роџер Федерер",
+      "Рафаел Надал",
+      "Хуан Мартин дел Потро"
+    ],
+    "explanation": "Мареј е единствениот тенисер со две олимписки златни медали во поединечна конкуренција.",
+    "en": {
+      "question": "Which player won Olympic singles gold both in London in 2012 and in Rio in 2016?",
+      "answer": "Andy Murray",
+      "wrong": [
+        "Roger Federer",
+        "Rafael Nadal",
+        "Juan Martín del Potro"
+      ],
+      "explanation": "Murray is the only tennis player with two Olympic gold medals in singles."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Со каков резултат во гемови завршува сет што е одлучен со тај-брејк?",
+    "answer": "7:6",
+    "wrong": [
+      "6:6",
+      "7:5",
+      "8:6"
+    ],
+    "explanation": "Добиениот тај-брејк се брои како седми гем во сетот.",
+    "en": {
+      "question": "What is the final score in games of a set decided by a tie-break?",
+      "answer": "7:6",
+      "wrong": [
+        "6:6",
+        "7:5",
+        "8:6"
+      ],
+      "explanation": "The tie-break won counts as the seventh game of the set."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Како се вика стилот на игра во кој тенисерот по сервисот веднаш трча кон мрежата?",
+    "answer": "Сервис-волеј",
+    "wrong": [
+      "Игра од основната линија",
+      "Контранапад",
+      "Лоб-тактика"
+    ],
+    "explanation": "Сервис-волејот беше доминантен на тревата на Вимблдон до 2000-тите.",
+    "en": {
+      "question": "What is the style of play called in which a player runs straight to the net after serving?",
+      "answer": "Serve and volley",
+      "wrong": [
+        "Baseline play",
+        "Counter-attack",
+        "Lob tactics"
+      ],
+      "explanation": "Serve and volley was dominant on the Wimbledon grass until the 2000s."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кој тенисер го победи Роџер Федерер во финалето на Вимблдон 2008, често нарекувано најдобар меч во историјата?",
+    "answer": "Рафаел Надал",
+    "wrong": [
+      "Новак Ѓоковиќ",
+      "Енди Родик",
+      "Енди Мареј"
+    ],
+    "explanation": "Мечот траеше речиси пет часа и заврши во самрак со 9:7 во петтиот сет.",
+    "en": {
+      "question": "Which player beat Roger Federer in the 2008 Wimbledon final, often called the best match in history?",
+      "answer": "Rafael Nadal",
+      "wrong": [
+        "Novak Djokovic",
+        "Andy Roddick",
+        "Andy Murray"
+      ],
+      "explanation": "The match lasted almost five hours and ended at dusk, 9:7 in the fifth set."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "На каква подлога се игра Отвореното првенство на Австралија?",
+    "answer": "Тврда подлога",
+    "wrong": [
+      "Трева",
+      "Шљака",
+      "Тепих"
+    ],
+    "explanation": "Од 1988 година Мелбурн е на тврда подлога, а претходно се играше на трева.",
+    "en": {
+      "question": "On what surface is the Australian Open played?",
+      "answer": "Hard court",
+      "wrong": [
+        "Grass",
+        "Clay",
+        "Carpet"
+      ],
+      "explanation": "Melbourne has been on hard courts since 1988; before that it was played on grass."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Колку тенисери учествуваат во главниот жреб на Гренд слем турнир во поединечна конкуренција?",
+    "answer": "128",
+    "wrong": [
+      "64",
+      "96",
+      "256"
+    ],
+    "explanation": "Шампионот мора да добие седум мечеви по ред.",
+    "en": {
+      "question": "How many players take part in the main singles draw of a Grand Slam tournament?",
+      "answer": "128",
+      "wrong": [
+        "64",
+        "96",
+        "256"
+      ],
+      "explanation": "The champion has to win seven matches in a row."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Која тенисерка го освои Отвореното првенство на Австралија во 2025 година?",
+    "answer": "Медисон Киз",
+    "wrong": [
+      "Арина Сабаленка",
+      "Ига Швјонтек",
+      "Коко Гоф"
+    ],
+    "explanation": "Американката Киз ја победи двократната бранителка на титулата Сабаленка во финалето.",
+    "en": {
+      "question": "Which player won the women's title at the Australian Open in 2025?",
+      "answer": "Madison Keys",
+      "wrong": [
+        "Aryna Sabalenka",
+        "Iga Świątek",
+        "Coco Gauff"
+      ],
+      "explanation": "The American Keys beat the two-time defending champion Sabalenka in the final."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Што е „вајлд кард“ (wild card) во тенисот?",
+    "answer": "Покана за турнир без доволно добар ранкинг",
+    "wrong": [
+      "Дополнителен сервис",
+      "Казна за доцнење",
+      "Џокер-поен во тај-брејк"
+    ],
+    "explanation": "Организаторите најчесто доделуваат вајлд кард на домашни или млади тенисери.",
+    "en": {
+      "question": "What is a \"wild card\" in tennis?",
+      "answer": "An invitation to a tournament without a high enough ranking",
+      "wrong": [
+        "An extra serve",
+        "A penalty for being late",
+        "A joker point in a tie-break"
+      ],
+      "explanation": "Organisers usually give wild cards to home or young players."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "По кого го носи името турнирот Ролан Гарос?",
+    "answer": "Француски пилот од Првата светска војна",
+    "wrong": [
+      "Основачот на турнирот",
+      "Првиот француски шампион",
+      "Француски претседател"
+    ],
+    "explanation": "Ролан Гарос беше пионер на авијацијата и прв го прелета Средоземното Море.",
+    "en": {
+      "question": "After whom is the Roland Garros tournament named?",
+      "answer": "A French pilot from the First World War",
+      "wrong": [
+        "The founder of the tournament",
+        "The first French champion",
+        "A French president"
+      ],
+      "explanation": "Roland Garros was an aviation pioneer and the first to fly across the Mediterranean Sea."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "По кој гем тенисерите ги менуваат страните на теренот?",
+    "answer": "По секој непарен гем",
+    "wrong": [
+      "По секој гем",
+      "По секој сет",
+      "По секои четири гема"
+    ],
+    "explanation": "Страните се менуваат по првиот, третиот, петтиот гем итн.",
+    "en": {
+      "question": "After which games do players change ends?",
+      "answer": "After every odd-numbered game",
+      "wrong": [
+        "After every game",
+        "After every set",
+        "After every four games"
+      ],
+      "explanation": "Ends are changed after the first, third, fifth game and so on."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Колку тенисери играат на завршниот АТП турнир (ATP Finals) во поединечна конкуренција?",
+    "answer": "8",
+    "wrong": [
+      "16",
+      "4",
+      "12"
+    ],
+    "explanation": "Осумте најдобри тенисери на сезоната се делат во две групи по четворица.",
+    "en": {
+      "question": "How many players compete in singles at the season-ending ATP Finals?",
+      "answer": "8",
+      "wrong": [
+        "16",
+        "4",
+        "12"
+      ],
+      "explanation": "The eight best players of the season are divided into two groups of four."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Која тенисерка од Казахстан го освои Вимблдон во 2022 година?",
+    "answer": "Елена Рибакина",
+    "wrong": [
+      "Јулија Путинцева",
+      "Арина Сабаленка",
+      "Онс Џабер"
+    ],
+    "explanation": "Рибакина ја победи Онс Џабер во финалето.",
+    "en": {
+      "question": "Which player from Kazakhstan won Wimbledon in 2022?",
+      "answer": "Elena Rybakina",
+      "wrong": [
+        "Yulia Putintseva",
+        "Aryna Sabalenka",
+        "Ons Jabeur"
+      ],
+      "explanation": "Rybakina beat Ons Jabeur in the final."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кој тенисер го освои Отвореното првенство на САД 2021 и го спречи календарскиот Гренд слем на Ѓоковиќ?",
+    "answer": "Данил Медведев",
+    "wrong": [
+      "Александар Зверев",
+      "Доминик Тим",
+      "Стефанос Циципас"
+    ],
+    "explanation": "Ѓоковиќ претходно ги освои сите три Гренд слема во 2021, но загуби во финалето во Њујорк.",
+    "en": {
+      "question": "Which player won the 2021 US Open and denied Djokovic a calendar Grand Slam?",
+      "answer": "Daniil Medvedev",
+      "wrong": [
+        "Alexander Zverev",
+        "Dominic Thiem",
+        "Stefanos Tsitsipas"
+      ],
+      "explanation": "Djokovic had won the other three Grand Slams in 2021 but lost the final in New York."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Колку АТП бодови добива победникот на Гренд слем турнир?",
+    "answer": "2000",
+    "wrong": [
+      "1000",
+      "1500",
+      "500"
+    ],
+    "explanation": "Гренд слемовите носат најмногу бодови, двојно повеќе од Мастерс 1000.",
+    "en": {
+      "question": "How many ATP points does the winner of a Grand Slam tournament get?",
+      "answer": "2000",
+      "wrong": [
+        "1000",
+        "1500",
+        "500"
+      ],
+      "explanation": "Grand Slams bring the most points, twice as many as a Masters 1000."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кој сервира во текот на еден гем?",
+    "answer": "Истиот играч цел гем",
+    "wrong": [
+      "Наизменично, по еден поен",
+      "Наизменично, по два поени",
+      "Тој што го освоил претходниот поен"
+    ],
+    "explanation": "Сервирачот се менува по секој гем, освен во тај-брејкот.",
+    "en": {
+      "question": "Who serves during a single game?",
+      "answer": "The same player for the whole game",
+      "wrong": [
+        "Players take turns, one point each",
+        "Players take turns, two points each",
+        "Whoever won the previous point"
+      ],
+      "explanation": "The server changes after each game, except in a tie-break."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Која држава го освои Дејвис купот во 2023 и 2024 година?",
+    "answer": "Италија",
+    "wrong": [
+      "Австралија",
+      "Холандија",
+      "Шпанија"
+    ],
+    "explanation": "Италија ги победи Австралија (2023) и Холандија (2024) во финалињата.",
+    "en": {
+      "question": "Which country won the Davis Cup in 2023 and 2024?",
+      "answer": "Italy",
+      "wrong": [
+        "Australia",
+        "Netherlands",
+        "Spain"
+      ],
+      "explanation": "Italy beat Australia (2023) and the Netherlands (2024) in the finals."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Како се вика кратката и нежна топка што паѓа веднаш зад мрежата?",
+    "answer": "Скратена топка (дроп-шот)",
+    "wrong": [
+      "Лоб",
+      "Смеч",
+      "Пасинг-шот"
+    ],
+    "explanation": "Скратената топка е ефикасна кога противникот стои далеку зад основната линија.",
+    "en": {
+      "question": "What is the short, soft shot called that drops just behind the net?",
+      "answer": "A drop shot",
+      "wrong": [
+        "A lob",
+        "A smash",
+        "A passing shot"
+      ],
+      "explanation": "A drop shot is effective when the opponent is standing far behind the baseline."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Што се игра во одлучувачкиот сет на Гренд слем турнир при резултат 6:6, според правилото од 2022 година?",
+    "answer": "Тај-брејк до 10 поени",
+    "wrong": [
+      "Се игра до разлика од два гема",
+      "Тај-брејк до 7 поени",
+      "Еден одлучувачки поен"
+    ],
+    "explanation": "Од 2022 сите четири Гренд слема го користат истиот тај-брејк до 10 поени.",
+    "en": {
+      "question": "What is played in the deciding set of a Grand Slam match at 6:6 under the rule from 2022?",
+      "answer": "A tie-break to 10 points",
+      "wrong": [
+        "Play continues until a two-game lead",
+        "A tie-break to 7 points",
+        "One deciding point"
+      ],
+      "explanation": "Since 2022 all four Grand Slams have used the same tie-break to 10 points."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Кои два турнира го сочинуваат „Сончевиот дубл“ (Sunshine Double)?",
+    "answer": "Индијан Велс и Мајами",
+    "wrong": [
+      "Мадрид и Рим",
+      "Монте Карло и Барселона",
+      "Синсинати и Торонто"
+    ],
+    "explanation": "Двата турнира се играат во март во САД, еден по друг.",
+    "en": {
+      "question": "Which two tournaments make up the \"Sunshine Double\"?",
+      "answer": "Indian Wells and Miami",
+      "wrong": [
+        "Madrid and Rome",
+        "Monte Carlo and Barcelona",
+        "Cincinnati and Toronto"
+      ],
+      "explanation": "Both tournaments are played in March in the USA, one after the other."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "На каква подлога се игра турнирот Квинс во Лондон?",
+    "answer": "Трева",
+    "wrong": [
+      "Шљака",
+      "Тврда подлога",
+      "Тепих"
+    ],
+    "explanation": "Квинс е традиционална подготовка за Вимблдон.",
+    "en": {
+      "question": "On what surface is the Queen's tournament in London played?",
+      "answer": "Grass",
+      "wrong": [
+        "Clay",
+        "Hard court",
+        "Carpet"
+      ],
+      "explanation": "Queen's is a traditional warm-up for Wimbledon."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Во кој град се играат завршните WTA турнири (WTA Finals) од 2024 година?",
+    "answer": "Ријад",
+    "wrong": [
+      "Канкун",
+      "Шенжен",
+      "Форт Ворт"
+    ],
+    "explanation": "Завршниот турнир на WTA се сели во Саудиска Арабија во 2024 година.",
+    "en": {
+      "question": "In which city have the season-ending WTA Finals been played since 2024?",
+      "answer": "Riyadh",
+      "wrong": [
+        "Cancún",
+        "Shenzhen",
+        "Fort Worth"
+      ],
+      "explanation": "The WTA's season-ending tournament moved to Saudi Arabia in 2024."
+    }
+  },
+  {
+    "category": "Тенис",
+    "question": "Која тенисерка има освоено најмногу титули на Ролан Гарос, вкупно седум?",
+    "answer": "Крис Еверт",
+    "wrong": [
+      "Штефи Граф",
+      "Моника Селеш",
+      "Жистин Енен"
+    ],
+    "explanation": "Еверт го освои Ролан Гарос седум пати меѓу 1974 и 1986 година.",
+    "en": {
+      "question": "Which player has won the most women's titles at Roland Garros, seven in total?",
+      "answer": "Chris Evert",
+      "wrong": [
+        "Steffi Graf",
+        "Monica Seles",
+        "Justine Henin"
+      ],
+      "explanation": "Evert won Roland Garros seven times between 1974 and 1986."
+    }
+  }
+]

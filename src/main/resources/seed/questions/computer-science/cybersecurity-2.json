@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Криптографија",
+    "question": "Која е разликата меѓу симетрично и асиметрично шифрирање?",
+    "answer": "Симетричното има ист клуч, асиметричното пар клучеви",
+    "wrong": [
+      "Симетричното има пар клучеви, асиметричното еден",
+      "Симетричното е само за текст",
+      "Асиметричното не бара клуч"
+    ],
+    "explanation": "Асиметричното користи јавен и приватен клуч.",
+    "en": {
+      "question": "What is the difference between symmetric and asymmetric encryption?",
+      "answer": "Symmetric uses one key, asymmetric a key pair",
+      "wrong": [
+        "Symmetric uses a key pair, asymmetric one key",
+        "Symmetric is only for text",
+        "Asymmetric needs no key"
+      ],
+      "explanation": "Asymmetric encryption uses a public and a private key."
+    }
+  },
+  {
+    "category": "Криптографија",
+    "question": "Ана сака да му прати тајна порака на Марко. Со кој клуч ја шифрира?",
+    "answer": "Со јавниот клуч на Марко",
+    "wrong": [
+      "Со приватниот клуч на Марко",
+      "Со својот приватен клуч",
+      "Со својот јавен клуч"
+    ],
+    "explanation": "Само приватниот клуч на Марко може да ја отвори.",
+    "en": {
+      "question": "Alice wants to send Bob a secret message. Which key does she encrypt with?",
+      "answer": "Bob's public key",
+      "wrong": [
+        "Bob's private key",
+        "Her own private key",
+        "Her own public key"
+      ],
+      "explanation": "Only Bob's private key can open it."
+    }
+  },
+  {
+    "category": "Криптографија",
+    "question": "Со што Ана ја потпишува пораката дигитално?",
+    "answer": "Со својот приватен клуч",
+    "wrong": [
+      "Со својот јавен клуч",
+      "Со јавниот клуч на примачот",
+      "Со лозинката на серверот"
+    ],
+    "explanation": "Секој може да го провери потписот со нејзиниот јавен клуч.",
+    "en": {
+      "question": "What does Alice use to sign a message digitally?",
+      "answer": "Her private key",
+      "wrong": [
+        "Her public key",
+        "The recipient's public key",
+        "The server's password"
+      ],
+      "explanation": "Anyone can verify the signature with her public key."
+    }
+  },
+  {
+    "category": "Криптографија",
+    "question": "Кој алгоритам е симетричен?",
+    "answer": "AES",
+    "wrong": [
+      "RSA",
+      "ECDSA",
+      "Diffie-Hellman"
+    ],
+    "explanation": "AES е стандард од 2001 година и се користи во Wi-Fi, дискови и веб.",
+    "en": {
+      "question": "Which algorithm is symmetric?",
+      "answer": "AES",
+      "wrong": [
+        "RSA",
+        "ECDSA",
+        "Diffie–Hellman"
+      ],
+      "explanation": "AES has been a standard since 2001 and is used in Wi-Fi, disks and the web."
+    }
+  },
+  {
+    "category": "Криптографија",
+    "question": "Што важи за криптографска хеш-функција?",
+    "answer": "Од резултатот практично не може да се добие влезот",
+    "wrong": [
+      "Секој влез дава различна должина",
+      "Резултатот може да се дешифрира со клуч",
+      "Ист влез дава секогаш различен резултат"
+    ],
+    "explanation": "Мала промена на влезот целосно го менува резултатот.",
+    "en": {
+      "question": "What is true of a cryptographic hash function?",
+      "answer": "The input practically cannot be recovered from the output",
+      "wrong": [
+        "Each input gives a different length",
+        "The output can be decrypted with a key",
+        "The same input always gives a different output"
+      ],
+      "explanation": "A small change in the input completely changes the output."
+    }
+  },
+  {
+    "category": "Криптографија",
+    "question": "Зошто на лозинката ѝ се додава „сол“ (salt) пред хеширање?",
+    "answer": "Исти лозинки да имаат различни хешови",
+    "wrong": [
+      "Хешот да може да се дешифрира",
+      "Лозинката да биде покуса",
+      "Најавата да биде побрза"
+    ],
+    "explanation": "Така претходно пресметаните табели стануваат бескорисни.",
+    "en": {
+      "question": "Why is a salt added to a password before hashing?",
+      "answer": "So that equal passwords have different hashes",
+      "wrong": [
+        "So that the hash can be decrypted",
+        "So that the password is shorter",
+        "So that login is faster"
+      ],
+      "explanation": "Precomputed tables then become useless."
+    }
+  },
+  {
+    "category": "Криптографија",
+    "question": "Која функција е погодна за чување лозинки?",
+    "answer": "bcrypt",
+    "wrong": [
+      "MD5",
+      "CRC32",
+      "SHA-1"
+    ],
+    "explanation": "Намерно е бавна, па масовното погодување е скапо.",
+    "en": {
+      "question": "Which function is suitable for storing passwords?",
+      "answer": "bcrypt",
+      "wrong": [
+        "MD5",
+        "CRC32",
+        "SHA-1"
+      ],
+      "explanation": "It is deliberately slow, so mass guessing is expensive."
+    }
+  },
+  {
+    "category": "Криптографија",
+    "question": "Кој издава дигитални сертификати за веб-сајтови?",
+    "answer": "Сертификациско тело (CA)",
+    "wrong": [
+      "Интернет-операторот",
+      "Антивирусната компанија",
+      "Авторот на прелистувачот за секој сајт"
+    ],
+    "explanation": "Прелистувачот им верува на одреден список такви тела.",
+    "en": {
+      "question": "Who issues digital certificates for websites?",
+      "answer": "A certificate authority (CA)",
+      "wrong": [
+        "The internet provider",
+        "The antivirus company",
+        "The browser's author for each site"
+      ],
+      "explanation": "The browser trusts a certain list of such authorities."
+    }
+  },
+  {
+    "category": "Криптографија",
+    "question": "Што обезбедува шифрирање од крај до крај?",
+    "answer": "Ни давателот на услугата не може да ја прочита пораката",
+    "wrong": [
+      "Пораката автоматски се брише по отворањето",
+      "Пораката стигнува и кога примачот нема интернет",
+      "Пораката ја чита само администраторот на серверот"
+    ],
+    "explanation": "Клучевите се само на уредите на учесниците.",
+    "en": {
+      "question": "What does end-to-end encryption ensure?",
+      "answer": "Not even the service provider can read the message",
+      "wrong": [
+        "The message is deleted automatically after opening",
+        "The message arrives even if the recipient is offline",
+        "Only the server's administrator can read the message"
+      ],
+      "explanation": "The keys are only on the participants' devices."
+    }
+  },
+  {
+    "category": "Веб-безбедност",
+    "question": "Што е SQL-инјекција?",
+    "answer": "Внесениот текст станува дел од барањето до базата",
+    "wrong": [
+      "Премногу истовремени врски до базата",
+      "Копирање на базата без дозвола на диск",
+      "Внесување погрешен тип на податок во табела"
+    ],
+    "explanation": "Се спречува со параметризирани барања.",
+    "en": {
+      "question": "What is SQL injection?",
+      "answer": "Entered text becomes part of the database query",
+      "wrong": [
+        "Too many simultaneous connections to the database",
+        "Copying the database to a disk without permission",
+        "Entering the wrong data type into a table"
+      ],
+      "explanation": "It is prevented with parameterised queries."
+    }
+  },
+  {
+    "category": "Веб-безбедност",
+    "question": "Што овозможува XSS?",
+    "answer": "Туѓ код да се изврши во прелистувачот на посетителот",
+    "wrong": [
+      "Напаѓачот директно да ги чита датотеките на серверот",
+      "Посетителот да ја заобиколи најавата со празна лозинка",
+      "Сајтот да биде преплавен со лажни барања"
+    ],
+    "explanation": "Затоа внесениот текст мора правилно да се прикажува, а не како HTML.",
+    "en": {
+      "question": "What does XSS make possible?",
+      "answer": "Someone else's code runs in the visitor's browser",
+      "wrong": [
+        "The attacker reads files directly on the server",
+        "A visitor bypasses login with an empty password",
+        "The site is flooded with fake requests"
+      ],
+      "explanation": "That is why entered text must be displayed safely and not as HTML."
+    }
+  },
+  {
+    "category": "Веб-безбедност",
+    "question": "Продавница ја зема цената од скриено поле во формуларот. Зошто е тоа пропуст?",
+    "answer": "Корисникот може да ја смени пред праќање",
+    "wrong": [
+      "Скриените полиња не се праќаат до серверот",
+      "Цената ќе се заокружи на цел број",
+      "Прелистувачот ќе ја прикаже цената двапати"
+    ],
+    "explanation": "Цената мора да се земе од базата на серверот.",
+    "en": {
+      "question": "A shop takes the price from a hidden form field. Why is this a flaw?",
+      "answer": "The user can change it before sending",
+      "wrong": [
+        "Hidden fields are not sent to the server",
+        "The price will be rounded to a whole number",
+        "The browser will display the price twice"
+      ],
+      "explanation": "The price must be taken from the database on the server."
+    }
+  },
+  {
+    "category": "Веб-безбедност",
+    "question": "Во адресата `/faktura?id=105` го менуваш бројот во 106 и гледаш туѓа фактура. Што недостига?",
+    "answer": "Проверка дали фактурата му припаѓа на корисникот",
+    "wrong": [
+      "Шифрирана врска меѓу прелистувачот и серверот",
+      "Подолга лозинка за сметката на корисникот",
+      "Индекс на колоната со броеви на фактури"
+    ],
+    "explanation": "Најавен корисник не значи дека има право на секој запис.",
+    "en": {
+      "question": "At `/invoice?id=105` you change the number to 106 and see someone else's invoice. What is missing?",
+      "answer": "A check that the invoice belongs to the user",
+      "wrong": [
+        "An encrypted connection between browser and server",
+        "A longer password for the user's account",
+        "An index on the invoice number column"
+      ],
+      "explanation": "Being logged in does not mean having the right to every record."
+    }
+  },
+  {
+    "category": "Веб-безбедност",
+    "question": "Зошто пораката при неуспешна најава треба да биде „Погрешно име или лозинка“?",
+    "answer": "За да не открие кои сметки постојат",
+    "wrong": [
+      "За да може лесно да се преведе на други јазици",
+      "За корисникот да не знае што погрешил",
+      "За да не се зачува во дневникот"
+    ],
+    "explanation": "„Не постои таков корисник“ би му помогнало на напаѓач да собере имиња.",
+    "en": {
+      "question": "Why should a failed login say \"Wrong username or password\"?",
+      "answer": "So as not to reveal which accounts exist",
+      "wrong": [
+        "So that it can easily be translated",
+        "So that the user does not know what went wrong",
+        "So that it is not stored in the log"
+      ],
+      "explanation": "\"No such user\" would help an attacker collect names."
+    }
+  },
+  {
+    "category": "Веб-безбедност",
+    "question": "Што прави атрибутот HttpOnly на колачето?",
+    "answer": "JavaScript не може да го прочита",
+    "wrong": [
+      "Колачето важи само за HTTP без шифрирање",
+      "Колачето се брише веднаш",
+      "Колачето е видливо за сите сајтови"
+    ],
+    "explanation": "Така XSS потешко краде сесија.",
+    "en": {
+      "question": "What does the HttpOnly attribute on a cookie do?",
+      "answer": "JavaScript cannot read it",
+      "wrong": [
+        "The cookie is only for unencrypted HTTP",
+        "The cookie is deleted at once",
+        "The cookie is visible to all sites"
+      ],
+      "explanation": "This makes it harder for XSS to steal a session."
+    }
+  },
+  {
+    "category": "Веб-безбедност",
+    "question": "Зошто се ограничува бројот на обиди за најава?",
+    "answer": "За да се забави погодувањето на лозинки",
+    "wrong": [
+      "За да се заштеди струја",
+      "За да се избрише сметката",
+      "За да се покаже реклама"
+    ],
+    "explanation": "Може да се комбинира со CAPTCHA и двофакторска заштита.",
+    "en": {
+      "question": "Why is the number of login attempts limited?",
+      "answer": "To slow down password guessing",
+      "wrong": [
+        "To save electricity",
+        "To delete the account",
+        "To show an advert"
+      ],
+      "explanation": "It can be combined with CAPTCHA and two-factor protection."
+    }
+  },
+  {
+    "category": "Напади",
+    "question": "Што е „човек во средина“ (man-in-the-middle)?",
+    "answer": "Напаѓач што тајно стои меѓу две страни",
+    "wrong": [
+      "Вработен со две работни места",
+      "Администратор на средно ниво",
+      "Сервер во средината на мрежата"
+    ],
+    "explanation": "Може да чита и менува пораки ако врската не е проверена и шифрирана.",
+    "en": {
+      "question": "What is a man-in-the-middle attack?",
+      "answer": "An attacker secretly sits between two parties",
+      "wrong": [
+        "An employee with two jobs",
+        "A mid-level administrator",
+        "A server in the middle of the network"
+      ],
+      "explanation": "They can read and change messages if the connection is not verified and encrypted."
+    }
+  },
+  {
+    "category": "Напади",
+    "question": "По што DDoS се разликува од DoS?",
+    "answer": "Нападот доаѓа од многу уреди",
+    "wrong": [
+      "Нападот трае помалку",
+      "Нападот краде лозинки",
+      "Нападот е законски"
+    ],
+    "explanation": "Уредите често се заразени и дел од ботнет.",
+    "en": {
+      "question": "How does DDoS differ from DoS?",
+      "answer": "The attack comes from many devices",
+      "wrong": [
+        "The attack is shorter",
+        "The attack steals passwords",
+        "The attack is legal"
+      ],
+      "explanation": "The devices are often infected and part of a botnet."
+    }
+  },
+  {
+    "category": "Напади",
+    "question": "Што е ботнет?",
+    "answer": "Мрежа од заразени уреди управувани од напаѓач",
+    "wrong": [
+      "Мрежа од сервери што ја делат работата на еден сајт",
+      "Програма што автоматски одговара на пораки",
+      "Група пребарувачи што индексираат страници"
+    ],
+    "explanation": "Сопствениците обично не знаат дека уредот учествува во напад.",
+    "en": {
+      "question": "What is a botnet?",
+      "answer": "A network of infected devices controlled by an attacker",
+      "wrong": [
+        "A network of servers sharing the work of one site",
+        "A program that automatically answers messages",
+        "A group of crawlers that index pages"
+      ],
+      "explanation": "Owners usually do not know their device takes part in an attack."
+    }
+  },
+  {
+    "category": "Напади",
+    "question": "Што е zero-day пропуст?",
+    "answer": "Пропуст за кој сè уште нема поправка",
+    "wrong": [
+      "Пропуст што постои еден ден",
+      "Пропуст стар сто години",
+      "Пропуст што не прави штета"
+    ],
+    "explanation": "Името значи дека производителот имал нула дена да реагира.",
+    "en": {
+      "question": "What is a zero-day vulnerability?",
+      "answer": "A flaw for which there is no fix yet",
+      "wrong": [
+        "A flaw that lasts one day",
+        "A hundred-year-old flaw",
+        "A flaw that does no harm"
+      ],
+      "explanation": "The name means the vendor has had zero days to react."
+    }
+  },
+  {
+    "category": "Напади",
+    "question": "Директор прима мејл „од претседателот“ со итна уплата. Каков вид напад е тоа?",
+    "answer": "Насочен фишинг",
+    "wrong": [
+      "DDoS",
+      "SQL-инјекција",
+      "Груба сила"
+    ],
+    "explanation": "Плаќањата треба да се потврдуваат и преку друг канал, на пример телефон.",
+    "en": {
+      "question": "A director gets an email \"from the CEO\" demanding an urgent payment. What kind of attack is it?",
+      "answer": "Spear phishing",
+      "wrong": [
+        "DDoS",
+        "SQL injection",
+        "Brute force"
+      ],
+      "explanation": "Payments should be confirmed through another channel, such as a phone call."
+    }
+  },
+  {
+    "category": "Напади",
+    "question": "Напаѓачите ја заразиле надградбата на популарна програма. Како се вика тоа?",
+    "answer": "Напад на синџирот на снабдување",
+    "wrong": [
+      "Напад со груба сила",
+      "Социјален инженеринг",
+      "Прислушување"
+    ],
+    "explanation": "Познат случај е SolarWinds од 2020 година.",
+    "en": {
+      "question": "Attackers infected the update of a popular program. What is this called?",
+      "answer": "A supply chain attack",
+      "wrong": [
+        "A brute-force attack",
+        "Social engineering",
+        "Eavesdropping"
+      ],
+      "explanation": "A well-known case is SolarWinds from 2020."
+    }
+  },
+  {
+    "category": "Напади",
+    "question": "Што направил уценувачкиот софтвер WannaCry во 2017 година?",
+    "answer": "Заразил над 200 000 компјутери во околу 150 земји",
+    "wrong": [
+      "Украл само е-пошти од една банка",
+      "Ги исклучил сите сателити",
+      "Ги избришал сите сајтови на Google"
+    ],
+    "explanation": "Користел пропуст во Windows за кој веќе постоела поправка.",
+    "en": {
+      "question": "What did the WannaCry ransomware do in 2017?",
+      "answer": "It infected over 200,000 computers in about 150 countries",
+      "wrong": [
+        "It stole only emails from one bank",
+        "It switched off all satellites",
+        "It deleted all Google sites"
+      ],
+      "explanation": "It used a Windows flaw for which a patch already existed."
+    }
+  },
+  {
+    "category": "Напади",
+    "question": "Што бил Stuxnet, откриен во 2010 година?",
+    "answer": "Црв што оштетил центрифуги за ураниум",
+    "wrong": [
+      "Уценувачки софтвер што заклучувал болници",
+      "Прва мрежа за размена на датотеки",
+      "Тројанец што крадел банкарски лозинки"
+    ],
+    "explanation": "Покажал дека софтвер може да предизвика физичка штета.",
+    "en": {
+      "question": "What was Stuxnet, discovered in 2010?",
+      "answer": "A worm that damaged uranium centrifuges",
+      "wrong": [
+        "Ransomware that locked up hospitals",
+        "The first file-sharing network",
+        "A trojan that stole banking passwords"
+      ],
+      "explanation": "It showed that software can cause physical damage."
+    }
+  },
+  {
+    "category": "Заштита на мрежа и систем",
+    "question": "Што прави систем за откривање напади (IDS)?",
+    "answer": "Го следи сообраќајот и предупредува на сомнителни појави",
+    "wrong": [
+      "Ги шифрира податоците пред да ја напуштат мрежата",
+      "Ги брише сите пораки што доаѓаат однадвор",
+      "Создава резервни копии по секој напад"
+    ],
+    "explanation": "IPS оди чекор понатаму и го блокира сообраќајот.",
+    "en": {
+      "question": "What does an intrusion detection system (IDS) do?",
+      "answer": "It monitors traffic and warns of suspicious events",
+      "wrong": [
+        "It encrypts data before it leaves the network",
+        "It deletes all messages from outside",
+        "It makes backups after every attack"
+      ],
+      "explanation": "An IPS goes a step further and blocks the traffic."
+    }
+  },
+  {
+    "category": "Заштита на мрежа и систем",
+    "question": "Што значи принципот на најмали права?",
+    "answer": "Секој добива само пристап што му е потребен",
+    "wrong": [
+      "Само директорот има пристап",
+      "Секој има еднакви права",
+      "Правата се делат по стаж"
+    ],
+    "explanation": "Ако сметката биде украдена, штетата е помала.",
+    "en": {
+      "question": "What does the principle of least privilege mean?",
+      "answer": "Everyone gets only the access they need",
+      "wrong": [
+        "Only the director has access",
+        "Everyone has equal rights",
+        "Rights are given by seniority"
+      ],
+      "explanation": "If the account is stolen, the damage is smaller."
+    }
+  },
+  {
+    "category": "Заштита на мрежа и систем",
+    "question": "Кој пристап вели „никогаш не верувај, секогаш проверувај“, дури и во внатрешната мрежа?",
+    "answer": "Нулта доверба (Zero Trust)",
+    "wrong": [
+      "Отворена мрежа",
+      "Единствена најава",
+      "Периметарска заштита"
+    ],
+    "explanation": "Секое барање се проверува без оглед од каде доаѓа.",
+    "en": {
+      "question": "Which approach says \"never trust, always verify\", even inside the internal network?",
+      "answer": "Zero Trust",
+      "wrong": [
+        "Open network",
+        "Single sign-on",
+        "Perimeter defence"
+      ],
+      "explanation": "Every request is checked regardless of where it comes from."
+    }
+  },
+  {
+    "category": "Заштита на мрежа и систем",
+    "question": "Што е DMZ во мрежа?",
+    "answer": "Одвоена зона за јавно достапни сервери",
+    "wrong": [
+      "Дел од мрежата без никакви правила за пристап",
+      "Мрежа за гости со ограничена брзина",
+      "Резервна мрежа за време на прекин"
+    ],
+    "explanation": "Ако веб-серверот биде пробиен, внатрешната мрежа останува заштитена.",
+    "en": {
+      "question": "What is a DMZ in a network?",
+      "answer": "A separate zone for publicly accessible servers",
+      "wrong": [
+        "A part of the network with no access rules at all",
+        "A guest network with limited speed",
+        "A backup network used during outages"
+      ],
+      "explanation": "If the web server is breached, the internal network stays protected."
+    }
+  },
+  {
+    "category": "Заштита на мрежа и систем",
+    "question": "Што прави песочник (sandbox)?",
+    "answer": "Извршува сомнителна програма во изолирана средина",
+    "wrong": [
+      "Ги брише привремените датотеки на системот",
+      "Ја скенира мрежата за отворени порти",
+      "Ги враќа датотеките по напад"
+    ],
+    "explanation": "Така се гледа однесувањето без ризик за системот.",
+    "en": {
+      "question": "What does a sandbox do?",
+      "answer": "It runs a suspicious program in an isolated environment",
+      "wrong": [
+        "It deletes the system's temporary files",
+        "It scans the network for open ports",
+        "It restores files after an attack"
+      ],
+      "explanation": "The behaviour can then be observed without risk to the system."
+    }
+  },
+  {
+    "category": "Заштита на мрежа и систем",
+    "question": "Каков е редоследот при одговор на инцидент?",
+    "answer": "Откривање, ограничување, отстранување, обновување",
+    "wrong": [
+      "Обновување, откривање, отстранување, ограничување",
+      "Отстранување, обновување, откривање, ограничување",
+      "Ограничување, обновување, откривање, отстранување"
+    ],
+    "explanation": "На крај се анализира што може да се подобри.",
+    "en": {
+      "question": "What is the order of incident response?",
+      "answer": "Detect, contain, eradicate, recover",
+      "wrong": [
+        "Recover, detect, eradicate, contain",
+        "Eradicate, recover, detect, contain",
+        "Contain, recover, detect, eradicate"
+      ],
+      "explanation": "At the end you analyse what can be improved."
+    }
+  },
+  {
+    "category": "Заштита на мрежа и систем",
+    "question": "Компјутер во фирмата е заразен со уценувачки софтвер. Што е прв чекор?",
+    "answer": "Да се исклучи од мрежата",
+    "wrong": [
+      "Да се плати уцената",
+      "Да се избришат дневниците",
+      "Да се продолжи со работа"
+    ],
+    "explanation": "Така се спречува ширење на другите компјутери.",
+    "en": {
+      "question": "A company computer is infected with ransomware. What is the first step?",
+      "answer": "Disconnect it from the network",
+      "wrong": [
+        "Pay the ransom",
+        "Delete the logs",
+        "Continue working"
+      ],
+      "explanation": "This stops it spreading to other computers."
+    }
+  },
+  {
+    "category": "Заштита на мрежа и систем",
+    "question": "Зошто дневниците (логови) се чуваат на посебен сервер?",
+    "answer": "Напаѓачот да не може да ги избрише трагите",
+    "wrong": [
+      "За корисниците да можат да ги читаат",
+      "За побрзо да работи антивирусот",
+      "За да зафаќаат помалку место вкупно"
+    ],
+    "explanation": "На пробиен компјутер локалните записи не се доверливи.",
+    "en": {
+      "question": "Why are logs kept on a separate server?",
+      "answer": "So that an attacker cannot erase the traces",
+      "wrong": [
+        "So that users can read them",
+        "So that the antivirus works faster",
+        "So that they take up less space overall"
+      ],
+      "explanation": "On a breached computer local records cannot be trusted."
+    }
+  },
+  {
+    "category": "Идентитет и пристап",
+    "question": "Која е разликата меѓу автентикација и авторизација?",
+    "answer": "Автентикација е кој си, авторизација е што смееш",
+    "wrong": [
+      "Автентикација е што смееш, авторизација е кој си",
+      "Двете значат исто",
+      "Авторизација е само за администратори"
+    ],
+    "explanation": "Прво се утврдува идентитетот, па се проверуваат правата.",
+    "en": {
+      "question": "What is the difference between authentication and authorisation?",
+      "answer": "Authentication is who you are, authorisation what you may do",
+      "wrong": [
+        "Authentication is what you may do, authorisation who you are",
+        "Both mean the same",
+        "Authorisation is only for administrators"
+      ],
+      "explanation": "Identity is established first, then rights are checked."
+    }
+  },
+  {
+    "category": "Идентитет и пристап",
+    "question": "Кој втор фактор е најотпорен на фишинг?",
+    "answer": "Хардверски безбедносен клуч",
+    "wrong": [
+      "СМС-код",
+      "Код по е-пошта",
+      "Безбедносно прашање"
+    ],
+    "explanation": "Клучот проверува дали доменот е вистински, па лажен сајт не може да го искористи.",
+    "en": {
+      "question": "Which second factor is most resistant to phishing?",
+      "answer": "A hardware security key",
+      "wrong": [
+        "An SMS code",
+        "An email code",
+        "A security question"
+      ],
+      "explanation": "The key checks that the domain is genuine, so a fake site cannot use it."
+    }
+  },
+  {
+    "category": "Идентитет и пристап",
+    "question": "Зошто СМС-кодот е послаб од апликација за кодови?",
+    "answer": "Бројот може да се преземе со замена на SIM-картичка",
+    "wrong": [
+      "СМС-от е премногу краток",
+      "Апликацијата го знае името",
+      "СМС-от работи само дење"
+    ],
+    "explanation": "Напаѓачот го убедува операторот да му го пренесе бројот.",
+    "en": {
+      "question": "Why is an SMS code weaker than an authenticator app?",
+      "answer": "The number can be hijacked by a SIM swap",
+      "wrong": [
+        "The SMS is too short",
+        "The app knows your name",
+        "SMS works only by day"
+      ],
+      "explanation": "The attacker persuades the operator to transfer the number."
+    }
+  },
+  {
+    "category": "Идентитет и пристап",
+    "question": "Што е единствена најава (SSO)?",
+    "answer": "Една најава за повеќе системи",
+    "wrong": [
+      "Најава само еднаш во животот",
+      "Сметка со еден корисник",
+      "Најава без интернет"
+    ],
+    "explanation": "Погодно е, но главната сметка мора да биде особено заштитена.",
+    "en": {
+      "question": "What is single sign-on (SSO)?",
+      "answer": "One login for several systems",
+      "wrong": [
+        "Logging in only once in a lifetime",
+        "An account with a single user",
+        "Logging in without the internet"
+      ],
+      "explanation": "It is convenient, but the main account must be especially well protected."
+    }
+  },
+  {
+    "category": "Идентитет и пристап",
+    "question": "Вработен ја напушта фирмата. Што е најважно за безбедноста?",
+    "answer": "Веднаш да му се одземат пристапите",
+    "wrong": [
+      "Да му се испечати потврда",
+      "Да му се остави лаптопот",
+      "Да му се смени бојата на профилот"
+    ],
+    "explanation": "Заборавените сметки се чест влез за напади.",
+    "en": {
+      "question": "An employee leaves the company. What is most important for security?",
+      "answer": "Revoke their access at once",
+      "wrong": [
+        "Print them a certificate",
+        "Let them keep the laptop",
+        "Change their profile colour"
+      ],
+      "explanation": "Forgotten accounts are a common entry point for attacks."
+    }
+  },
+  {
+    "category": "Идентитет и пристап",
+    "question": "Кој од овие пристапи е контрола според улоги (RBAC)?",
+    "answer": "„Наставник“ може да внесува оценки, „ученик“ само да ги гледа",
+    "wrong": [
+      "Секој корисник сам си избира права",
+      "Права според боја на компјутерот",
+      "Права по азбучен ред"
+    ],
+    "explanation": "Наместо поединечно, правата се даваат на улога.",
+    "en": {
+      "question": "Which of these is role-based access control (RBAC)?",
+      "answer": "A \"teacher\" may enter grades, a \"student\" only view them",
+      "wrong": [
+        "Each user chooses their own rights",
+        "Rights according to the computer's colour",
+        "Rights in alphabetical order"
+      ],
+      "explanation": "Rights are given to a role rather than to individuals."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Колку различни ПИН-кодови има со 4 цифри?",
+    "answer": "10 000",
+    "wrong": [
+      "9999",
+      "1000",
+      "40"
+    ],
+    "explanation": "Секоја цифра има 10 можности: 10⁴.",
+    "en": {
+      "question": "How many different 4-digit PIN codes are there?",
+      "answer": "10,000",
+      "wrong": [
+        "9999",
+        "1000",
+        "40"
+      ],
+      "explanation": "Each digit has 10 options: 10⁴."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Лозинката има 6 мали латинични букви. Колку пати повеќе комбинации има со 7 букви?",
+    "answer": "26",
+    "wrong": [
+      "7",
+      "2",
+      "100"
+    ],
+    "explanation": "Секоја дополнителна буква го множи бројот со 26.",
+    "en": {
+      "question": "A password has 6 lower-case letters. How many times more combinations are there with 7?",
+      "answer": "26",
+      "wrong": [
+        "7",
+        "2",
+        "100"
+      ],
+      "explanation": "Each extra letter multiplies the number by 26."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Компјутер пробува 1000 ПИН-кодови во секунда. Колку најмногу трае за 4 цифри?",
+    "answer": "10 секунди",
+    "wrong": [
+      "100 секунди",
+      "1 час",
+      "4 секунди"
+    ],
+    "explanation": "10 000 / 1000 = 10. Затоа телефонот се заклучува по неколку обиди.",
+    "en": {
+      "question": "A computer tries 1000 PIN codes a second. How long at most for 4 digits?",
+      "answer": "10 seconds",
+      "wrong": [
+        "100 seconds",
+        "1 hour",
+        "4 seconds"
+      ],
+      "explanation": "10,000 / 1000 = 10. That is why a phone locks after a few attempts."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Клучот е зголемен од 40 на 41 бит. Колку пати потешко е погодувањето?",
+    "answer": "2",
+    "wrong": [
+      "41",
+      "10",
+      "1,025"
+    ],
+    "explanation": "Секој бит го удвојува бројот на можни клучеви.",
+    "en": {
+      "question": "A key is extended from 40 to 41 bits. How many times harder is guessing?",
+      "answer": "2",
+      "wrong": [
+        "41",
+        "10",
+        "1.025"
+      ],
+      "explanation": "Each bit doubles the number of possible keys."
+    }
+  },
+  {
+    "category": "Приватност и право",
+    "question": "Што значи начелото „минимизација на податоци“?",
+    "answer": "Се собираат само податоците што навистина се потребни",
+    "wrong": [
+      "Податоците се чуваат во компресиран облик",
+      "Податоците се бришат на крајот од секој ден",
+      "Пристап до нив има најмалиот број луѓе"
+    ],
+    "explanation": "Она што не е собрано не може ни да протече.",
+    "en": {
+      "question": "What does the \"data minimisation\" principle mean?",
+      "answer": "Only the data really needed is collected",
+      "wrong": [
+        "Data is stored in compressed form",
+        "Data is deleted at the end of every day",
+        "The smallest number of people have access to it"
+      ],
+      "explanation": "What was never collected cannot leak."
+    }
+  },
+  {
+    "category": "Приватност и право",
+    "question": "Во кој рок според GDPR се пријавува сериозно протекување до надлежниот орган?",
+    "answer": "72 часа",
+    "wrong": [
+      "24 минути",
+      "30 дена",
+      "1 година"
+    ],
+    "explanation": "Рокот тече од моментот кога организацијата дознала.",
+    "en": {
+      "question": "Within what period must a serious breach be reported to the authority under GDPR?",
+      "answer": "72 hours",
+      "wrong": [
+        "24 minutes",
+        "30 days",
+        "1 year"
+      ],
+      "explanation": "The clock starts when the organisation becomes aware of it."
+    }
+  },
+  {
+    "category": "Приватност и право",
+    "question": "Компанија ги заменува имињата со шифри, но ја чува табелата за враќање. Како се вика тоа?",
+    "answer": "Псевдонимизација",
+    "wrong": [
+      "Анонимизација",
+      "Шифрирање на диск",
+      "Архивирање"
+    ],
+    "explanation": "Бидејќи може да се врати идентитетот, тоа се сè уште лични податоци.",
+    "en": {
+      "question": "A company replaces names with codes but keeps the lookup table. What is this called?",
+      "answer": "Pseudonymisation",
+      "wrong": [
+        "Anonymisation",
+        "Disk encryption",
+        "Archiving"
+      ],
+      "explanation": "Because identity can be restored, it is still personal data."
+    }
+  },
+  {
+    "category": "Приватност и право",
+    "question": "Што прават колачињата од трети страни?",
+    "answer": "Го следат корисникот низ повеќе сајтови",
+    "wrong": [
+      "Го забрзуваат процесорот",
+      "Го чуваат документот",
+      "Ги шифрираат пораките"
+    ],
+    "explanation": "Затоа многу прелистувачи ги ограничуваат.",
+    "en": {
+      "question": "What do third-party cookies do?",
+      "answer": "They track a user across several sites",
+      "wrong": [
+        "They speed up the processor",
+        "They save the document",
+        "They encrypt messages"
+      ],
+      "explanation": "That is why many browsers restrict them."
+    }
+  },
+  {
+    "category": "Приватност и право",
+    "question": "Кој безбедносен настан го открива сервисот „Have I Been Pwned“?",
+    "answer": "Дали твојата адреса е во познато протекување",
+    "wrong": [
+      "Дали компјутерот има вирус",
+      "Дали Wi-Fi е бавен",
+      "Дали сајтот е недостапен"
+    ],
+    "explanation": "Ако е, лозинката на тој сајт треба да се смени насекаде каде што е користена.",
+    "en": {
+      "question": "What does the service \"Have I Been Pwned\" tell you?",
+      "answer": "Whether your address is in a known data breach",
+      "wrong": [
+        "Whether your computer has a virus",
+        "Whether your Wi-Fi is slow",
+        "Whether a site is down"
+      ],
+      "explanation": "If so, change that password everywhere it was used."
+    }
+  },
+  {
+    "category": "Тестирање и одржување",
+    "question": "Што е пенетрациско тестирање?",
+    "answer": "Договорен обид за пробив за да се најдат слабости",
+    "wrong": [
+      "Проверка колку посетители може да издржи сајтот",
+      "Автоматска проверка дали кодот се компајлира",
+      "Мерење колку далеку стигнува безжичниот сигнал"
+    ],
+    "explanation": "Условите и границите се договараат писмено однапред.",
+    "en": {
+      "question": "What is penetration testing?",
+      "answer": "An agreed attempt to break in to find weaknesses",
+      "wrong": [
+        "Checking how many visitors a site can withstand",
+        "An automatic check that the code compiles",
+        "Measuring how far the wireless signal reaches"
+      ],
+      "explanation": "The terms and limits are agreed in writing beforehand."
+    }
+  },
+  {
+    "category": "Тестирање и одржување",
+    "question": "Што означува бројот CVE-2021-44228?",
+    "answer": "Јавно запишан безбедносен пропуст",
+    "wrong": [
+      "Верзија на Windows",
+      "Сериски број на рутер",
+      "Телефон за поддршка"
+    ],
+    "explanation": "Ова е познатиот пропуст Log4Shell во библиотеката Log4j.",
+    "en": {
+      "question": "What does the number CVE-2021-44228 denote?",
+      "answer": "A publicly recorded security vulnerability",
+      "wrong": [
+        "A version of Windows",
+        "A router's serial number",
+        "A support phone number"
+      ],
+      "explanation": "This is the famous Log4Shell flaw in the Log4j library."
+    }
+  },
+  {
+    "category": "Тестирање и одржување",
+    "question": "Што мери CVSS-оценката од 0 до 10?",
+    "answer": "Колку е сериозен пропустот",
+    "wrong": [
+      "Колку е стар пропустот",
+      "Колку луѓе го знаат",
+      "Колку чини поправката"
+    ],
+    "explanation": "Над 9 се смета за критично и бара итна поправка.",
+    "en": {
+      "question": "What does a CVSS score from 0 to 10 measure?",
+      "answer": "How severe a vulnerability is",
+      "wrong": [
+        "How old it is",
+        "How many people know of it",
+        "How much the fix costs"
+      ],
+      "explanation": "Above 9 is considered critical and needs an urgent fix."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Небо",
+    "question": "Што проучува астрономијата?",
+    "answer": "Ѕвездите, планетите и вселената",
+    "wrong": [
+      "Растенијата",
+      "Старите јазици",
+      "Времето утре"
+    ],
+    "explanation": "Астрологијата не е наука.",
+    "en": {
+      "question": "What does astronomy study?",
+      "answer": "Stars, planets and space",
+      "wrong": [
+        "Plants",
+        "Ancient languages",
+        "Tomorrow's weather"
+      ],
+      "explanation": "Astrology is not a science."
+    }
+  },
+  {
+    "category": "Небо",
+    "question": "Која ѕвезда ни е најблиска?",
+    "answer": "Сонцето",
+    "wrong": [
+      "Северницата",
+      "Сириус",
+      "Вега"
+    ],
+    "explanation": "Оддалечена е околу 150 милиони километри.",
+    "en": {
+      "question": "Which star is closest to us?",
+      "answer": "The Sun",
+      "wrong": [
+        "The North Star",
+        "Sirius",
+        "Vega"
+      ],
+      "explanation": "It is about 150 million kilometres away."
+    }
+  },
+  {
+    "category": "Небо",
+    "question": "Зошто не ги гледаме ѕвездите дење?",
+    "answer": "Сончевата светлина ги надјачува",
+    "wrong": [
+      "Ги нема",
+      "Се гасат",
+      "Ги крие Месечината"
+    ],
+    "explanation": "Тие се тука и дење.",
+    "en": {
+      "question": "Why can we not see stars by day?",
+      "answer": "Sunlight outshines them",
+      "wrong": [
+        "They are gone",
+        "They switch off",
+        "The Moon hides them"
+      ],
+      "explanation": "They are there by day too."
+    }
+  },
+  {
+    "category": "Небо",
+    "question": "Зошто ѕвездите изгледаат ситни?",
+    "answer": "Многу се далеку",
+    "wrong": [
+      "Навистина се мали",
+      "Небото ги стега",
+      "Се гледаат само врвовите"
+    ],
+    "explanation": "Некои се поголеми од Сонцето.",
+    "en": {
+      "question": "Why do stars look tiny?",
+      "answer": "They are very far away",
+      "wrong": [
+        "They really are small",
+        "The sky squeezes them",
+        "We see only their tips"
+      ],
+      "explanation": "Some are larger than the Sun."
+    }
+  },
+  {
+    "category": "Небо",
+    "question": "Зошто ѕвездите трепкаат?",
+    "answer": "Поради движењето на воздухот на Земјата",
+    "wrong": [
+      "Поради гаснење",
+      "Поради ветар во вселената",
+      "Бидејќи се вртат брзо"
+    ],
+    "explanation": "Во вселената не трепкаат.",
+    "en": {
+      "question": "Why do stars twinkle?",
+      "answer": "Because of moving air on Earth",
+      "wrong": [
+        "Because they go out",
+        "Because of wind in space",
+        "Because they spin fast"
+      ],
+      "explanation": "They do not twinkle in space."
+    }
+  },
+  {
+    "category": "Небо",
+    "question": "Што е „ѕвезда паѓалка“?",
+    "answer": "Зрно прашина што согорува во атмосферата",
+    "wrong": [
+      "Вистинска ѕвезда што паѓа",
+      "Сателит",
+      "Молња"
+    ],
+    "explanation": "Научно се вика метеор.",
+    "en": {
+      "question": "What is a \"shooting star\"?",
+      "answer": "A grain of dust burning up in the atmosphere",
+      "wrong": [
+        "A real falling star",
+        "A satellite",
+        "Lightning"
+      ],
+      "explanation": "Scientists call it a meteor."
+    }
+  },
+  {
+    "category": "Небо",
+    "question": "Каде најдобро се гледаат ѕвезди?",
+    "answer": "Далеку од градски светла",
+    "wrong": [
+      "Под улична светилка",
+      "На стадион",
+      "Во облачна ноќ"
+    ],
+    "explanation": "Светлосното загадување ги крие.",
+    "en": {
+      "question": "Where are stars best seen?",
+      "answer": "Far from city lights",
+      "wrong": [
+        "Under a street lamp",
+        "In a stadium",
+        "On a cloudy night"
+      ],
+      "explanation": "Light pollution hides them."
+    }
+  },
+  {
+    "category": "Небо",
+    "question": "Како се вика бледата светлосна лента на ноќното небо?",
+    "answer": "Млечен Пат",
+    "wrong": [
+      "Северна светлина",
+      "Виножито",
+      "Сончев ветер"
+    ],
+    "explanation": "Тоа е нашата галаксија гледана одвнатре.",
+    "en": {
+      "question": "What is the pale band of light in the night sky called?",
+      "answer": "The Milky Way",
+      "wrong": [
+        "The northern lights",
+        "A rainbow",
+        "The solar wind"
+      ],
+      "explanation": "It is our galaxy seen from inside."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Што е соѕвездие?",
+    "answer": "Група ѕвезди што образува слика на небото",
+    "wrong": [
+      "Две планети",
+      "Ѕвезда со опашка",
+      "Вселенски брод"
+    ],
+    "explanation": "Вкупно има 88 официјални.",
+    "en": {
+      "question": "What is a constellation?",
+      "answer": "A group of stars forming a picture in the sky",
+      "wrong": [
+        "Two planets",
+        "A star with a tail",
+        "A spaceship"
+      ],
+      "explanation": "There are 88 official ones."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Што ја покажува Северницата?",
+    "answer": "Страната север",
+    "wrong": [
+      "Точното време",
+      "Месечевата фаза",
+      "Југот"
+    ],
+    "explanation": "Се наоѓа речиси над Северниот Пол.",
+    "en": {
+      "question": "What does the North Star show?",
+      "answer": "The direction north",
+      "wrong": [
+        "The exact time",
+        "The Moon's phase",
+        "The south"
+      ],
+      "explanation": "It lies almost above the North Pole."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Во кое соѕвездие е Северницата?",
+    "answer": "Мала Мечка",
+    "wrong": [
+      "Орион",
+      "Скорпија",
+      "Лебед"
+    ],
+    "explanation": "Таа е крајот на „опашката“.",
+    "en": {
+      "question": "In which constellation is the North Star?",
+      "answer": "Ursa Minor (Little Bear)",
+      "wrong": [
+        "Orion",
+        "Scorpius",
+        "Cygnus"
+      ],
+      "explanation": "It is the tip of the \"tail\"."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Седум светли ѕвезди како тава или кола се дел од:",
+    "answer": "Голема Мечка",
+    "wrong": [
+      "Орион",
+      "Касиопеја",
+      "Бик"
+    ],
+    "explanation": "Помагаат да се најде Северницата.",
+    "en": {
+      "question": "Seven bright stars like a saucepan or plough belong to:",
+      "answer": "Ursa Major (Great Bear)",
+      "wrong": [
+        "Orion",
+        "Cassiopeia",
+        "Taurus"
+      ],
+      "explanation": "They help find the North Star."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Соѕвездието Орион го претставува:",
+    "answer": "ловецот",
+    "wrong": [
+      "лавот",
+      "рибата",
+      "кралицата"
+    ],
+    "explanation": "Се препознава по трите ѕвезди во појасот.",
+    "en": {
+      "question": "The constellation Orion represents:",
+      "answer": "a hunter",
+      "wrong": [
+        "a lion",
+        "a fish",
+        "a queen"
+      ],
+      "explanation": "It is known for the three stars in its belt."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Кое соѕвездие има облик на буквата W или M?",
+    "answer": "Касиопеја",
+    "wrong": [
+      "Орион",
+      "Лира",
+      "Лав"
+    ],
+    "explanation": "Се гледа цела година од Македонија.",
+    "en": {
+      "question": "Which constellation looks like the letter W or M?",
+      "answer": "Cassiopeia",
+      "wrong": [
+        "Orion",
+        "Lyra",
+        "Leo"
+      ],
+      "explanation": "It is visible all year from Macedonia."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Која е најсјајната ѕвезда на ноќното небо?",
+    "answer": "Сириус",
+    "wrong": [
+      "Северницата",
+      "Вега",
+      "Антарес"
+    ],
+    "explanation": "Се наоѓа во соѕвездието Големо Куче.",
+    "en": {
+      "question": "Which is the brightest star in the night sky?",
+      "answer": "Sirius",
+      "wrong": [
+        "The North Star",
+        "Vega",
+        "Antares"
+      ],
+      "explanation": "It is in Canis Major."
+    }
+  },
+  {
+    "category": "Земја и Сонце",
+    "question": "Зошто се менуваат денот и ноќта?",
+    "answer": "Земјата се врти околу својата оска",
+    "wrong": [
+      "Сонцето се гаси",
+      "Месечината го покрива Сонцето",
+      "Облаците го кријат"
+    ],
+    "explanation": "Едно вртење трае околу 24 часа.",
+    "en": {
+      "question": "Why do day and night alternate?",
+      "answer": "Earth spins on its axis",
+      "wrong": [
+        "The Sun goes out",
+        "The Moon covers the Sun",
+        "Clouds hide it"
+      ],
+      "explanation": "One spin takes about 24 hours."
+    }
+  },
+  {
+    "category": "Земја и Сонце",
+    "question": "Колку трае една обиколка на Земјата околу Сонцето?",
+    "answer": "Околу 365 дена",
+    "wrong": [
+      "24 часа",
+      "30 дена",
+      "10 години"
+    ],
+    "explanation": "Точно 365,24 дена.",
+    "en": {
+      "question": "How long does Earth take to go around the Sun?",
+      "answer": "About 365 days",
+      "wrong": [
+        "24 hours",
+        "30 days",
+        "10 years"
+      ],
+      "explanation": "More exactly 365.24 days."
+    }
+  },
+  {
+    "category": "Земја и Сонце",
+    "question": "Зошто имаме годишни времиња?",
+    "answer": "Оската на Земјата е наклонета",
+    "wrong": [
+      "Земјата е поблиску до Сонцето лете",
+      "Сонцето се лади зиме",
+      "Месечината се оддалечува"
+    ],
+    "explanation": "Наклонот е околу 23,4°.",
+    "en": {
+      "question": "Why do we have seasons?",
+      "answer": "Earth's axis is tilted",
+      "wrong": [
+        "Earth is nearer the Sun in summer",
+        "The Sun cools in winter",
+        "The Moon moves away"
+      ],
+      "explanation": "The tilt is about 23.4°."
+    }
+  },
+  {
+    "category": "Земја и Сонце",
+    "question": "Зошто секоја четврта година има 29 февруари?",
+    "answer": "Годината трае околу 365 дена и 6 часа",
+    "wrong": [
+      "Февруари е студен",
+      "Месечината запира",
+      "Поради празник"
+    ],
+    "explanation": "Четири пати по 6 часа е еден ден.",
+    "en": {
+      "question": "Why is there a 29 February every fourth year?",
+      "answer": "A year lasts about 365 days and 6 hours",
+      "wrong": [
+        "February is cold",
+        "The Moon stops",
+        "Because of a holiday"
+      ],
+      "explanation": "Four times 6 hours is a day."
+    }
+  },
+  {
+    "category": "Земја и Сонце",
+    "question": "На која страна изгрева Сонцето?",
+    "answer": "Исток",
+    "wrong": [
+      "Запад",
+      "Север",
+      "Југ"
+    ],
+    "explanation": "Точно на исток само околу рамнодениците.",
+    "en": {
+      "question": "On which side does the Sun rise?",
+      "answer": "East",
+      "wrong": [
+        "West",
+        "North",
+        "South"
+      ],
+      "explanation": "Exactly east only near the equinoxes."
+    }
+  },
+  {
+    "category": "Земја и Сонце",
+    "question": "Кога денот е најдолг на северната полутопка?",
+    "answer": "Околу 21 јуни",
+    "wrong": [
+      "Околу 21 декември",
+      "На 1 јануари",
+      "Околу 21 март"
+    ],
+    "explanation": "Летна долгоденица.",
+    "en": {
+      "question": "When is the longest day in the northern hemisphere?",
+      "answer": "About 21 June",
+      "wrong": [
+        "About 21 December",
+        "On 1 January",
+        "About 21 March"
+      ],
+      "explanation": "The summer solstice."
+    }
+  },
+  {
+    "category": "Земја и Сонце",
+    "question": "Каков облик има Земјата?",
+    "answer": "Топка малку сплесната на половите",
+    "wrong": [
+      "Рамна плоча",
+      "Коцка",
+      "Совршен цилиндар"
+    ],
+    "explanation": "Поради вртењето.",
+    "en": {
+      "question": "What shape is the Earth?",
+      "answer": "A ball slightly flattened at the poles",
+      "wrong": [
+        "A flat plate",
+        "A cube",
+        "A perfect cylinder"
+      ],
+      "explanation": "Because of its spin."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Месечината свети бидејќи:",
+    "answer": "ја одбива сончевата светлина",
+    "wrong": [
+      "гори",
+      "е полна со лава",
+      "има светилки"
+    ],
+    "explanation": "Сама не создава светлина.",
+    "en": {
+      "question": "The Moon shines because it:",
+      "answer": "reflects sunlight",
+      "wrong": [
+        "is on fire",
+        "is full of lava",
+        "has lamps"
+      ],
+      "explanation": "It makes no light of its own."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Колку приближно трае еден циклус од млада до млада месечина?",
+    "answer": "29,5 дена",
+    "wrong": [
+      "7 дена",
+      "14 дена",
+      "365 дена"
+    ],
+    "explanation": "Оттаму и поимот месец.",
+    "en": {
+      "question": "About how long is the cycle from new moon to new moon?",
+      "answer": "29.5 days",
+      "wrong": [
+        "7 days",
+        "14 days",
+        "365 days"
+      ],
+      "explanation": "This is where the word \"month\" comes from."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Кога Месечината е целосно осветена, велиме дека е:",
+    "answer": "полна месечина",
+    "wrong": [
+      "млада месечина",
+      "прва четвртина",
+      "помрачување"
+    ],
+    "explanation": "Изгрева околу зајдисонце.",
+    "en": {
+      "question": "When the Moon's face is fully lit, we call it:",
+      "answer": "a full moon",
+      "wrong": [
+        "a new moon",
+        "a first quarter",
+        "an eclipse"
+      ],
+      "explanation": "It rises around sunset."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "При затемнување на Сонцето, што застанува меѓу Земјата и Сонцето?",
+    "answer": "Месечината",
+    "wrong": [
+      "Марс",
+      "Венера",
+      "Облак"
+    ],
+    "explanation": "Може да се случи само на млада месечина.",
+    "en": {
+      "question": "In a solar eclipse, what comes between Earth and the Sun?",
+      "answer": "The Moon",
+      "wrong": [
+        "Mars",
+        "Venus",
+        "A cloud"
+      ],
+      "explanation": "It happens only at new moon."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "При затемнување на Месечината таа влегува во:",
+    "answer": "сенката на Земјата",
+    "wrong": [
+      "Сонцето",
+      "црна дупка",
+      "облак"
+    ],
+    "explanation": "Често добива црвеникава боја.",
+    "en": {
+      "question": "In a lunar eclipse the Moon enters:",
+      "answer": "Earth's shadow",
+      "wrong": [
+        "the Sun",
+        "a black hole",
+        "a cloud"
+      ],
+      "explanation": "It often turns reddish."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Со што смее безбедно да се гледа затемнување на Сонцето?",
+    "answer": "Со посебни очила за затемнување",
+    "wrong": [
+      "Со голо око",
+      "Со двоглед",
+      "Со обични очила за сонце"
+    ],
+    "explanation": "Гледањето без заштита го оштетува видот.",
+    "en": {
+      "question": "What is safe for viewing a solar eclipse?",
+      "answer": "Special eclipse glasses",
+      "wrong": [
+        "The naked eye",
+        "Binoculars",
+        "Ordinary sunglasses"
+      ],
+      "explanation": "Looking without protection damages sight."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Што предизвикува плима и осека?",
+    "answer": "Главно гравитацијата на Месечината",
+    "wrong": [
+      "Ветерот",
+      "Рибите",
+      "Бродовите"
+    ],
+    "explanation": "Помага и Сонцето.",
+    "en": {
+      "question": "What causes the tides?",
+      "answer": "Mainly the Moon's gravity",
+      "wrong": [
+        "The wind",
+        "Fish",
+        "Ships"
+      ],
+      "explanation": "The Sun helps too."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "За што служи телескопот?",
+    "answer": "За гледање далечни небесни тела",
+    "wrong": [
+      "За гледање клетки",
+      "За слушање музика",
+      "За мерење температура на тело"
+    ],
+    "explanation": "Собира многу светлина.",
+    "en": {
+      "question": "What is a telescope for?",
+      "answer": "Viewing distant celestial objects",
+      "wrong": [
+        "Viewing cells",
+        "Listening to music",
+        "Measuring body temperature"
+      ],
+      "explanation": "It gathers a lot of light."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Кој научник во 1609 година го насочил телескопот кон небото и видел месечини на Јупитер?",
+    "answer": "Галилео Галилеј",
+    "wrong": [
+      "Исак Њутн",
+      "Алберт Ајнштајн",
+      "Аристотел"
+    ],
+    "explanation": "Месечините ги видел во јануари 1610.",
+    "en": {
+      "question": "Who turned a telescope to the sky in 1609 and saw Jupiter's moons?",
+      "answer": "Galileo Galilei",
+      "wrong": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Aristotle"
+      ],
+      "explanation": "He saw the moons in January 1610."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Како се вика познатиот вселенски телескоп лансиран во 1990 година?",
+    "answer": "„Хабл“",
+    "wrong": [
+      "„Аполо“",
+      "„Војаџер“",
+      "„Сојуз“"
+    ],
+    "explanation": "Сликал далечни галаксии.",
+    "en": {
+      "question": "What is the famous space telescope launched in 1990?",
+      "answer": "Hubble",
+      "wrong": [
+        "Apollo",
+        "Voyager",
+        "Soyuz"
+      ],
+      "explanation": "It photographed distant galaxies."
+    }
+  },
+  {
+    "category": "Телескопи",
+    "question": "Зошто опсерваториите се градат на високи планини?",
+    "answer": "Воздухот е чист и сув",
+    "wrong": [
+      "Поблиску се до ѕвездите",
+      "Потопло е",
+      "Има повеќе луѓе"
+    ],
+    "explanation": "Помалку облаци и светла.",
+    "en": {
+      "question": "Why are observatories built on high mountains?",
+      "answer": "The air is clear and dry",
+      "wrong": [
+        "They are nearer the stars",
+        "It is warmer",
+        "There are more people"
+      ],
+      "explanation": "There are fewer clouds and lights."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Што мери светлосната година?",
+    "answer": "Растојание",
+    "wrong": [
+      "Време",
+      "Јачина на светлина",
+      "Тежина"
+    ],
+    "explanation": "Околу 9,5 билиони километри.",
+    "en": {
+      "question": "What does a light-year measure?",
+      "answer": "Distance",
+      "wrong": [
+        "Time",
+        "Brightness",
+        "Weight"
+      ],
+      "explanation": "About 9.5 trillion kilometres."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "За колку време светлината стигнува од Сонцето до Земјата?",
+    "answer": "Околу 8 минути",
+    "wrong": [
+      "1 секунда",
+      "1 ден",
+      "1 година"
+    ],
+    "explanation": "Затоа го гледаме Сонцето „во минатото“.",
+    "en": {
+      "question": "How long does sunlight take to reach Earth?",
+      "answer": "About 8 minutes",
+      "wrong": [
+        "1 second",
+        "1 day",
+        "1 year"
+      ],
+      "explanation": "So we see the Sun \"in the past\"."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Приближно колку е далеку Месечината?",
+    "answer": "384 000 km",
+    "wrong": [
+      "1 000 km",
+      "150 милиони km",
+      "40 000 km"
+    ],
+    "explanation": "Светлината стигнува за малку повеќе од секунда.",
+    "en": {
+      "question": "About how far away is the Moon?",
+      "answer": "384,000 km",
+      "wrong": [
+        "1,000 km",
+        "150 million km",
+        "40,000 km"
+      ],
+      "explanation": "Light gets here in just over a second."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Што се движи најбрзо во вселената?",
+    "answer": "Светлината",
+    "wrong": [
+      "Звукот",
+      "Ракетата",
+      "Кометата"
+    ],
+    "explanation": "Околу 300 000 km во секунда.",
+    "en": {
+      "question": "What travels faster than anything else known in the universe?",
+      "answer": "Light",
+      "wrong": [
+        "Sound",
+        "A rocket",
+        "A comet"
+      ],
+      "explanation": "About 300,000 km per second."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Дали во вселената може да се слушне звук?",
+    "answer": "Не, нема воздух да го пренесе",
+    "wrong": [
+      "Да, многу гласно",
+      "Да, само навечер",
+      "Да, ако викаш"
+    ],
+    "explanation": "Астронаутите разговараат преку радио.",
+    "en": {
+      "question": "Can sound be heard in space?",
+      "answer": "No, there is no air to carry it",
+      "wrong": [
+        "Yes, very loudly",
+        "Yes, only at night",
+        "Yes, if you shout"
+      ],
+      "explanation": "Astronauts talk by radio."
+    }
+  },
+  {
+    "category": "Мерење во вселената",
+    "question": "Која единица е удобна за растојанија меѓу планетите?",
+    "answer": "Астрономска единица",
+    "wrong": [
+      "Сантиметар",
+      "Литар",
+      "Чекор"
+    ],
+    "explanation": "Тоа е просечното растојание Земја–Сонце.",
+    "en": {
+      "question": "Which unit suits distances between planets?",
+      "answer": "Astronomical unit",
+      "wrong": [
+        "Centimetre",
+        "Litre",
+        "Step"
+      ],
+      "explanation": "It is the mean Earth–Sun distance."
+    }
+  },
+  {
+    "category": "Небесни тела",
+    "question": "Која е разликата меѓу ѕвезда и планета?",
+    "answer": "Ѕвездата сама свети, планетата одбива светлина",
+    "wrong": [
+      "Планетата е секогаш поголема",
+      "Ѕвездата е студена",
+      "Нема разлика"
+    ],
+    "explanation": "Сонцето е ѕвезда, Земјата планета.",
+    "en": {
+      "question": "What is the difference between a star and a planet?",
+      "answer": "A star makes its own light, a planet reflects it",
+      "wrong": [
+        "A planet is always bigger",
+        "A star is cold",
+        "There is none"
+      ],
+      "explanation": "The Sun is a star, the Earth a planet."
+    }
+  },
+  {
+    "category": "Небесни тела",
+    "question": "Што кружи околу планета?",
+    "answer": "Месечина (сателит)",
+    "wrong": [
+      "Ѕвезда",
+      "Галаксија",
+      "Соѕвездие"
+    ],
+    "explanation": "Земјата има една природна.",
+    "en": {
+      "question": "What orbits a planet?",
+      "answer": "A moon (satellite)",
+      "wrong": [
+        "A star",
+        "A galaxy",
+        "A constellation"
+      ],
+      "explanation": "Earth has one natural moon."
+    }
+  },
+  {
+    "category": "Небесни тела",
+    "question": "Што е галаксија?",
+    "answer": "Огромна група ѕвезди, гас и прашина",
+    "wrong": [
+      "Една голема планета",
+      "Опашка на комета",
+      "Група од пет ѕвезди"
+    ],
+    "explanation": "Нашата има над 100 милијарди ѕвезди.",
+    "en": {
+      "question": "What is a galaxy?",
+      "answer": "A huge group of stars, gas and dust",
+      "wrong": [
+        "One big planet",
+        "A comet's tail",
+        "A group of five stars"
+      ],
+      "explanation": "Ours has over 100 billion stars."
+    }
+  },
+  {
+    "category": "Небесни тела",
+    "question": "Која „ѕвезда“ сјае најсилно пред изгрејсонце или по зајдисонце, а е планета?",
+    "answer": "Венера",
+    "wrong": [
+      "Нептун",
+      "Плутон",
+      "Уран"
+    ],
+    "explanation": "Ја викаат и Зорница или Вечерница.",
+    "en": {
+      "question": "Which \"star\" shines brightest before sunrise or after sunset but is a planet?",
+      "answer": "Venus",
+      "wrong": [
+        "Neptune",
+        "Pluto",
+        "Uranus"
+      ],
+      "explanation": "It is called the Morning or Evening Star."
+    }
+  },
+  {
+    "category": "Небесни тела",
+    "question": "Кое од овие се гледа со голо око?",
+    "answer": "Јупитер",
+    "wrong": [
+      "Нептун",
+      "Далечна црна дупка",
+      "Бактерија"
+    ],
+    "explanation": "Изгледа како многу светла ѕвезда.",
+    "en": {
+      "question": "Which of these is visible to the naked eye?",
+      "answer": "Jupiter",
+      "wrong": [
+        "Neptune",
+        "A distant black hole",
+        "A bacterium"
+      ],
+      "explanation": "It looks like a very bright star."
+    }
+  },
+  {
+    "category": "Небесни тела",
+    "question": "Што има опашка кога е близу до Сонцето?",
+    "answer": "Комета",
+    "wrong": [
+      "Месечина",
+      "Планета",
+      "Галаксија"
+    ],
+    "explanation": "Опашката е од гас и прашина.",
+    "en": {
+      "question": "What has a tail when it is near the Sun?",
+      "answer": "A comet",
+      "wrong": [
+        "A moon",
+        "A planet",
+        "A galaxy"
+      ],
+      "explanation": "The tail is gas and dust."
+    }
+  },
+  {
+    "category": "Небесни тела",
+    "question": "Камен од вселената што паднал на Земјата се вика:",
+    "answer": "метеорит",
+    "wrong": [
+      "сателит",
+      "квазар",
+      "вулкан"
+    ],
+    "explanation": "Метеор е светлиот траг во воздухот.",
+    "en": {
+      "question": "A space rock that has landed on Earth is called:",
+      "answer": "a meteorite",
+      "wrong": [
+        "a satellite",
+        "a quasar",
+        "a volcano"
+      ],
+      "explanation": "A meteor is the bright streak in the air."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој астроном тврдел дека Земјата кружи околу Сонцето, а не обратно?",
+    "answer": "Никола Коперник",
+    "wrong": [
+      "Птоломеј",
+      "Христофор Колумбо",
+      "Марко Поло"
+    ],
+    "explanation": "Книгата му е објавена во 1543 година.",
+    "en": {
+      "question": "Which astronomer claimed that Earth goes around the Sun?",
+      "answer": "Nicolaus Copernicus",
+      "wrong": [
+        "Ptolemy",
+        "Christopher Columbus",
+        "Marco Polo"
+      ],
+      "explanation": "His book appeared in 1543."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој праисториски споменик во Англија е ориентиран кон изгрејсонцето на долгоденицата?",
+    "answer": "Стоунхенџ",
+    "wrong": [
+      "Биг Бен",
+      "Лондонската кула",
+      "Хадријановиот ѕид"
+    ],
+    "explanation": "Стар е околу 4 500 години.",
+    "en": {
+      "question": "Which prehistoric monument in England lines up with the solstice sunrise?",
+      "answer": "Stonehenge",
+      "wrong": [
+        "Big Ben",
+        "The Tower of London",
+        "Hadrian's Wall"
+      ],
+      "explanation": "It is about 4,500 years old."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Каде во Македонија се наоѓа древна опсерваторија стара околу 3 800 години?",
+    "answer": "Кокино, кај Куманово",
+    "wrong": [
+      "Охрид",
+      "Стоби",
+      "Скопското Кале"
+    ],
+    "explanation": "Служела за следење на Сонцето и Месечината.",
+    "en": {
+      "question": "Where in Macedonia is an ancient observatory about 3,800 years old?",
+      "answer": "Kokino, near Kumanovo",
+      "wrong": [
+        "Ohrid",
+        "Stobi",
+        "Skopje Fortress"
+      ],
+      "explanation": "It was used to follow the Sun and Moon."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Со што древните луѓе го мереле времето преку сенка?",
+    "answer": "Со сончев часовник",
+    "wrong": [
+      "Со песочен часовник",
+      "Со компас",
+      "Со термометар"
+    ],
+    "explanation": "Сенката се движи како што се врти Земјата.",
+    "en": {
+      "question": "What did ancient people use to tell time by a shadow?",
+      "answer": "A sundial",
+      "wrong": [
+        "An hourglass",
+        "A compass",
+        "A thermometer"
+      ],
+      "explanation": "The shadow moves as Earth turns."
+    }
+  }
+]

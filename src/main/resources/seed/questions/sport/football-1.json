@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Фудбал",
+    "question": "Колку играчи има еден фудбалски тим на теренот?",
+    "answer": "11",
+    "wrong": [
+      "10",
+      "9",
+      "12"
+    ],
+    "explanation": "Секој тим игра со 11 играчи, од кои едниот е голман.",
+    "en": {
+      "question": "How many players does a football team have on the pitch?",
+      "answer": "11",
+      "wrong": [
+        "10",
+        "9",
+        "12"
+      ],
+      "explanation": "Each team plays with 11 players, one of whom is the goalkeeper."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку трае регуларниот дел од фудбалски натпревар?",
+    "answer": "90 минути",
+    "wrong": [
+      "60 минути",
+      "80 минути",
+      "120 минути"
+    ],
+    "explanation": "Натпреварот има две полувремиња од по 45 минути, плус надоместок што го одредува судијата.",
+    "en": {
+      "question": "How long is regulation time in a football match?",
+      "answer": "90 minutes",
+      "wrong": [
+        "60 minutes",
+        "80 minutes",
+        "120 minutes"
+      ],
+      "explanation": "A match has two halves of 45 minutes each, plus stoppage time decided by the referee."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој играч смее да ја фаќа топката со раце во својот казнен простор?",
+    "answer": "Голманот",
+    "wrong": [
+      "Капитенот",
+      "Секој одбранбен играч",
+      "Играчот што изведува аут"
+    ],
+    "explanation": "Само голманот смее да ја игра топката со раце, и тоа само во својот казнен простор.",
+    "en": {
+      "question": "Which player is allowed to catch the ball with their hands inside their own penalty area?",
+      "answer": "The goalkeeper",
+      "wrong": [
+        "The captain",
+        "Any defender",
+        "The player taking a throw-in"
+      ],
+      "explanation": "Only the goalkeeper may handle the ball, and only inside their own penalty area."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "На колку години се одржува Светското првенство во фудбал?",
+    "answer": "На секои 4 години",
+    "wrong": [
+      "На секои 2 години",
+      "На секои 3 години",
+      "На секои 5 години"
+    ],
+    "explanation": "Светското првенство (ФИФА) се одржува на секои четири години, како и Олимписките игри.",
+    "en": {
+      "question": "How often is the football World Cup held?",
+      "answer": "Every 4 years",
+      "wrong": [
+        "Every 2 years",
+        "Every 3 years",
+        "Every 5 years"
+      ],
+      "explanation": "The FIFA World Cup is held every four years, just like the Olympic Games."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација го освои Светското првенство 2022 во Катар?",
+    "answer": "Аргентина",
+    "wrong": [
+      "Франција",
+      "Бразил",
+      "Хрватска"
+    ],
+    "explanation": "Аргентина ја победи Франција во финалето по изведување пенали (3:3 по продолженијата), предводена од Лионел Меси.",
+    "en": {
+      "question": "Which national team won the 2022 World Cup in Qatar?",
+      "answer": "Argentina",
+      "wrong": [
+        "France",
+        "Brazil",
+        "Croatia"
+      ],
+      "explanation": "Argentina beat France in the final on penalties (3:3 after extra time), led by Lionel Messi."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во кој клуб Лионел Меси го помина најголемиот дел од кариерата?",
+    "answer": "Барселона",
+    "wrong": [
+      "Реал Мадрид",
+      "Пари Сен Жермен",
+      "Манчестер Сити"
+    ],
+    "explanation": "Меси дојде во академијата на Барселона како дете и играше за првиот тим од 2004 до 2021 година.",
+    "en": {
+      "question": "At which club did Lionel Messi spend most of his career?",
+      "answer": "Barcelona",
+      "wrong": [
+        "Real Madrid",
+        "Paris Saint-Germain",
+        "Manchester City"
+      ],
+      "explanation": "Messi joined Barcelona's academy as a child and played for the first team from 2004 to 2021."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Од која држава е Кристијано Роналдо?",
+    "answer": "Португалија",
+    "wrong": [
+      "Шпанија",
+      "Бразил",
+      "Италија"
+    ],
+    "explanation": "Роналдо е роден на островот Мадеира, Португалија, и е капитен на португалската репрезентација.",
+    "en": {
+      "question": "Which country is Cristiano Ronaldo from?",
+      "answer": "Portugal",
+      "wrong": [
+        "Spain",
+        "Brazil",
+        "Italy"
+      ],
+      "explanation": "Ronaldo was born on the island of Madeira, Portugal, and is the captain of the Portuguese national team."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Што значи кога судијата му покажува црвен картон на играч?",
+    "answer": "Играчот е исклучен од натпреварот",
+    "wrong": [
+      "Играчот добива опомена",
+      "Досудува слободен удар",
+      "Играчот мора да биде заменет"
+    ],
+    "explanation": "Црвениот картон значи исклучување; тимот продолжува со еден играч помалку. Жолтиот картон е опомена.",
+    "en": {
+      "question": "What does it mean when the referee shows a player a red card?",
+      "answer": "The player is sent off",
+      "wrong": [
+        "The player gets a caution",
+        "A free kick is awarded",
+        "The player must be substituted"
+      ],
+      "explanation": "A red card means a sending-off; the team continues with one player fewer. A yellow card is a caution."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Од колку метри од голот се изведува пенал?",
+    "answer": "11 метри",
+    "wrong": [
+      "9 метри",
+      "16 метри",
+      "20 метри"
+    ],
+    "explanation": "Пеналот се изведува од точката на 11 метри (12 јарди) од голот.",
+    "en": {
+      "question": "From how many metres is a penalty kick taken?",
+      "answer": "11 metres",
+      "wrong": [
+        "9 metres",
+        "16 metres",
+        "20 metres"
+      ],
+      "explanation": "A penalty is taken from the spot 11 metres (12 yards) from the goal."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој клуб од Мадрид во името носи збор што значи „кралски“?",
+    "answer": "Реал Мадрид",
+    "wrong": [
+      "Атлетико Мадрид",
+      "Рајо Ваљекано",
+      "Хетафе"
+    ],
+    "explanation": "„Реал“ на шпански значи „кралски“; клубот ја доби титулата од кралот Алфонсо XIII во 1920 година.",
+    "en": {
+      "question": "Which club from Madrid has a word in its name that means \"royal\"?",
+      "answer": "Real Madrid",
+      "wrong": [
+        "Atlético Madrid",
+        "Rayo Vallecano",
+        "Getafe"
+      ],
+      "explanation": "\"Real\" means \"royal\" in Spanish; the club was given the title by King Alfonso XIII in 1920."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Што е хет-трик?",
+    "answer": "Три гола од ист играч на еден натпревар",
+    "wrong": [
+      "Два гола со глава на еден натпревар",
+      "Гол директно од корнер",
+      "Три победи по ред"
+    ],
+    "explanation": "Хет-трик е кога ист играч постигнува три гола на еден натпревар.",
+    "en": {
+      "question": "What is a hat-trick?",
+      "answer": "Three goals by the same player in one match",
+      "wrong": [
+        "Two headed goals in one match",
+        "A goal scored directly from a corner",
+        "Three wins in a row"
+      ],
+      "explanation": "A hat-trick is when the same player scores three goals in one match."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика најсилното клупско фудбалско натпреварување во Европа?",
+    "answer": "Лига на шампиони",
+    "wrong": [
+      "Лига на Европа",
+      "Конференциска лига",
+      "Суперкуп на УЕФА"
+    ],
+    "explanation": "Во Лигата на шампиони на УЕФА играат најдобрите клубови од европските национални лиги.",
+    "en": {
+      "question": "What is the top club football competition in Europe called?",
+      "answer": "Champions League",
+      "wrong": [
+        "Europa League",
+        "Conference League",
+        "UEFA Super Cup"
+      ],
+      "explanation": "The best clubs from Europe's national leagues play in the UEFA Champions League."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика ситуацијата кога напаѓачот при додавањето е поблиску до голот од претпоследниот противнички играч?",
+    "answer": "Офсајд",
+    "wrong": [
+      "Корнер",
+      "Аут",
+      "Пенал"
+    ],
+    "explanation": "Офсајд се свирка кога напаѓачот е зад одбраната во моментот на додавањето и активно учествува во играта.",
+    "en": {
+      "question": "What is it called when, at the moment of the pass, the attacker is closer to the goal than the second-last opponent?",
+      "answer": "Offside",
+      "wrong": [
+        "Corner",
+        "Throw-in",
+        "Penalty"
+      ],
+      "explanation": "Offside is given when the attacker is behind the defence at the moment of the pass and takes an active part in play."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку бода добива тим за победа во лигашки натпревар?",
+    "answer": "3 бода",
+    "wrong": [
+      "1 бод",
+      "2 бода",
+      "4 бода"
+    ],
+    "explanation": "Во речиси сите лиги победата носи 3 бода, нерешениот резултат 1 бод, а поразот 0.",
+    "en": {
+      "question": "How many points does a team get for a win in a league match?",
+      "answer": "3 points",
+      "wrong": [
+        "1 point",
+        "2 points",
+        "4 points"
+      ],
+      "explanation": "In almost all leagues a win is worth 3 points, a draw 1 point and a defeat 0."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во која држава се одржа Светското првенство во фудбал 2022?",
+    "answer": "Катар",
+    "wrong": [
+      "Русија",
+      "Саудиска Арабија",
+      "Обединети Арапски Емирати"
+    ],
+    "explanation": "Катар беше домаќин во 2022 година, а првенството за прв пат се одржа во ноември и декември.",
+    "en": {
+      "question": "In which country was the 2022 football World Cup held?",
+      "answer": "Qatar",
+      "wrong": [
+        "Russia",
+        "Saudi Arabia",
+        "United Arab Emirates"
+      ],
+      "explanation": "Qatar was the host in 2022, and the tournament was held in November and December for the first time."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Со кој дел од телото играчите од поле не смеат намерно да ја играат топката?",
+    "answer": "Со рацете",
+    "wrong": [
+      "Со главата",
+      "Со градите",
+      "Со бутината"
+    ],
+    "explanation": "Играњето со рака е прекршок за сите играчи освен за голманот во неговиот казнен простор.",
+    "en": {
+      "question": "Which part of the body must outfield players not deliberately use to play the ball?",
+      "answer": "Their hands",
+      "wrong": [
+        "Their head",
+        "Their chest",
+        "Their thigh"
+      ],
+      "explanation": "Handball is an offence for every player except the goalkeeper inside their own penalty area."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку жолти картони на ист натпревар значат исклучување на играчот?",
+    "answer": "Два",
+    "wrong": [
+      "Три",
+      "Четири",
+      "Еден"
+    ],
+    "explanation": "Вториот жолт картон автоматски носи црвен картон и исклучување.",
+    "en": {
+      "question": "How many yellow cards in the same match mean a player is sent off?",
+      "answer": "Two",
+      "wrong": [
+        "Three",
+        "Four",
+        "One"
+      ],
+      "explanation": "A second yellow card automatically brings a red card and a sending-off."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика враќањето на топката во игра со раце од страничната линија?",
+    "answer": "Аут",
+    "wrong": [
+      "Корнер",
+      "Удар од гол",
+      "Пенал"
+    ],
+    "explanation": "Кога топката ќе ја помине страничната линија, противничкиот тим ја враќа со фрлање од аут.",
+    "en": {
+      "question": "What is it called when the ball is returned to play by hand from the touchline?",
+      "answer": "Throw-in",
+      "wrong": [
+        "Corner",
+        "Goal kick",
+        "Penalty"
+      ],
+      "explanation": "When the ball crosses the touchline, the opposing team returns it with a throw-in."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кога се досудува корнер (удар од агол)?",
+    "answer": "Кога топката ја поминува голлинијата, а последен ја допрел играч од одбраната",
+    "wrong": [
+      "Кога топката ја поминува страничната линија",
+      "Кога голманот ја фати топката",
+      "По секој фаул во казнениот простор"
+    ],
+    "explanation": "Ако нападот ја исфрли топката преку голлинијата, следува удар од гол; ако тоа го направи одбраната, следува корнер.",
+    "en": {
+      "question": "When is a corner kick awarded?",
+      "answer": "When the ball crosses the goal line after last touching a defending player",
+      "wrong": [
+        "When the ball crosses the touchline",
+        "When the goalkeeper catches the ball",
+        "After every foul in the penalty area"
+      ],
+      "explanation": "If the attacking team puts the ball over the goal line, a goal kick follows; if the defending team does, it is a corner."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку најмногу смее да трае паузата меѓу двете полувремиња?",
+    "answer": "15 минути",
+    "wrong": [
+      "5 минути",
+      "30 минути",
+      "45 минути"
+    ],
+    "explanation": "Правилата на играта дозволуваат пауза од најмногу 15 минути.",
+    "en": {
+      "question": "What is the longest the half-time break may last?",
+      "answer": "15 minutes",
+      "wrong": [
+        "5 minutes",
+        "30 minutes",
+        "45 minutes"
+      ],
+      "explanation": "The Laws of the Game allow a break of no more than 15 minutes."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој англиски клуб е познат по прекарот „Црвените ѓаволи“?",
+    "answer": "Манчестер Јунајтед",
+    "wrong": [
+      "Ливерпул",
+      "Арсенал",
+      "Манчестер Сити"
+    ],
+    "explanation": "„Red Devils“ е прекарот на Манчестер Јунајтед, кој игра на стадионот Олд Трафорд.",
+    "en": {
+      "question": "Which English club is known by the nickname \"the Red Devils\"?",
+      "answer": "Manchester United",
+      "wrong": [
+        "Liverpool",
+        "Arsenal",
+        "Manchester City"
+      ],
+      "explanation": "\"Red Devils\" is the nickname of Manchester United, who play at Old Trafford."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Од која држава е фудбалерот Килијан Мбапе?",
+    "answer": "Франција",
+    "wrong": [
+      "Белгија",
+      "Камерун",
+      "Швајцарија"
+    ],
+    "explanation": "Мбапе е роден во Париз и со Франција стана светски првак во 2018 година.",
+    "en": {
+      "question": "Which country is the footballer Kylian Mbappé from?",
+      "answer": "France",
+      "wrong": [
+        "Belgium",
+        "Cameroon",
+        "Switzerland"
+      ],
+      "explanation": "Mbappé was born in Paris and became a world champion with France in 2018."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Од која држава е фудбалерот Нејмар?",
+    "answer": "Бразил",
+    "wrong": [
+      "Аргентина",
+      "Португалија",
+      "Колумбија"
+    ],
+    "explanation": "Нејмар е бразилски напаѓач, поранешен играч на Барселона и ПСЖ.",
+    "en": {
+      "question": "Which country is the footballer Neymar from?",
+      "answer": "Brazil",
+      "wrong": [
+        "Argentina",
+        "Portugal",
+        "Colombia"
+      ],
+      "explanation": "Neymar is a Brazilian forward and a former Barcelona and PSG player."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Каков картон покажува судијата кога му дава опомена на играч?",
+    "answer": "Жолт",
+    "wrong": [
+      "Црвен",
+      "Зелен",
+      "Син"
+    ],
+    "explanation": "Жолтиот картон е опомена, а црвениот значи исклучување.",
+    "en": {
+      "question": "Which card does the referee show when cautioning a player?",
+      "answer": "Yellow",
+      "wrong": [
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "explanation": "A yellow card is a caution, while a red card means a sending-off."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Што следува ако нокаут-натпревар заврши нерешено и по продолженијата?",
+    "answer": "Изведување пенали",
+    "wrong": [
+      "Нов натпревар",
+      "Ждрепка",
+      "Победува домаќинот"
+    ],
+    "explanation": "Победникот се одлучува со серија пенали, обично по пет за секој тим.",
+    "en": {
+      "question": "What follows if a knockout match is still level after extra time?",
+      "answer": "A penalty shoot-out",
+      "wrong": [
+        "A replay",
+        "A draw of lots",
+        "The home team wins"
+      ],
+      "explanation": "The winner is decided by a penalty shoot-out, usually five kicks per team."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој англиски клуб е познат по прекарот „Топџии“?",
+    "answer": "Арсенал",
+    "wrong": [
+      "Челзи",
+      "Тотенхем",
+      "Вест Хем"
+    ],
+    "explanation": "Арсенал (Gunners) го носи топот во грбот, бидејќи е основан од работници во воена фабрика.",
+    "en": {
+      "question": "Which English club is known by the nickname \"the Gunners\"?",
+      "answer": "Arsenal",
+      "wrong": [
+        "Chelsea",
+        "Tottenham",
+        "West Ham"
+      ],
+      "explanation": "Arsenal has a cannon on its badge because the club was founded by workers from an arms factory."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во која држава игра клубот Бајерн Минхен?",
+    "answer": "Германија",
+    "wrong": [
+      "Австрија",
+      "Швајцарија",
+      "Холандија"
+    ],
+    "explanation": "Бајерн е најуспешниот германски клуб и игра во Бундеслигата.",
+    "en": {
+      "question": "In which country does the club Bayern Munich play?",
+      "answer": "Germany",
+      "wrong": [
+        "Austria",
+        "Switzerland",
+        "Netherlands"
+      ],
+      "explanation": "Bayern is the most successful German club and plays in the Bundesliga."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во кој град е клубот Јувентус?",
+    "answer": "Торино",
+    "wrong": [
+      "Милано",
+      "Рим",
+      "Неапол"
+    ],
+    "explanation": "Јувентус е од Торино (Турин) на северот на Италија.",
+    "en": {
+      "question": "In which city is the club Juventus based?",
+      "answer": "Turin",
+      "wrong": [
+        "Milan",
+        "Rome",
+        "Naples"
+      ],
+      "explanation": "Juventus is from Turin (Torino) in the north of Italy."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика линијата што го дели фудбалскиот терен на две половини?",
+    "answer": "Централна линија",
+    "wrong": [
+      "Голлинија",
+      "Странична линија",
+      "Казнена линија"
+    ],
+    "explanation": "Централната линија ги дели половините, а на неа е центарот од каде се започнува играта.",
+    "en": {
+      "question": "What is the line that divides the football pitch into two halves called?",
+      "answer": "Halfway line",
+      "wrong": [
+        "Goal line",
+        "Touchline",
+        "Penalty line"
+      ],
+      "explanation": "The halfway line separates the two halves, and on it is the centre spot where play begins."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Копа Америка е првенство на репрезентациите од кој континент?",
+    "answer": "Јужна Америка",
+    "wrong": [
+      "Европа",
+      "Африка",
+      "Азија"
+    ],
+    "explanation": "Копа Америка го организира јужноамериканската конфедерација КОНМЕБОЛ.",
+    "en": {
+      "question": "The Copa América is a championship for national teams from which continent?",
+      "answer": "South America",
+      "wrong": [
+        "Europe",
+        "Africa",
+        "Asia"
+      ],
+      "explanation": "The Copa América is organised by the South American confederation CONMEBOL."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која организација го организира Светското првенство во фудбал?",
+    "answer": "ФИФА",
+    "wrong": [
+      "УЕФА",
+      "МОК",
+      "КОНМЕБОЛ"
+    ],
+    "explanation": "ФИФА е светската фудбалска федерација, а УЕФА е европската.",
+    "en": {
+      "question": "Which organisation runs the football World Cup?",
+      "answer": "FIFA",
+      "wrong": [
+        "UEFA",
+        "IOC",
+        "CONMEBOL"
+      ],
+      "explanation": "FIFA is football's world governing body, while UEFA is the European one."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која организација управува со фудбалот во Европа и ја организира Лигата на шампиони?",
+    "answer": "УЕФА",
+    "wrong": [
+      "ФИФА",
+      "КОНКАКАФ",
+      "АФК"
+    ],
+    "explanation": "УЕФА е европската фудбалска унија и ги организира европските клупски и репрезентативни натпреварувања.",
+    "en": {
+      "question": "Which organisation governs football in Europe and runs the Champions League?",
+      "answer": "UEFA",
+      "wrong": [
+        "FIFA",
+        "CONCACAF",
+        "AFC"
+      ],
+      "explanation": "UEFA is the European football union and organises European club and national team competitions."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Од кое место се започнува натпреварот и играта по постигнат гол?",
+    "answer": "Од центарот на теренот",
+    "wrong": [
+      "Од голлинијата",
+      "Од точката за пенал",
+      "Од аголот на теренот"
+    ],
+    "explanation": "Почетниот удар се изведува од центарот, а по гол го изведува тимот што примил гол.",
+    "en": {
+      "question": "From where does a match start and restart after a goal?",
+      "answer": "From the centre of the pitch",
+      "wrong": [
+        "From the goal line",
+        "From the penalty spot",
+        "From the corner of the pitch"
+      ],
+      "explanation": "The kick-off is taken from the centre, and after a goal it is taken by the team that conceded."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Што е автогол?",
+    "answer": "Гол што играч ќе го постигне во сопствената мрежа",
+    "wrong": [
+      "Гол постигнат од пенал",
+      "Гол постигнат со глава",
+      "Гол од слободен удар"
+    ],
+    "explanation": "Автоголот му се запишува на противничкиот тим.",
+    "en": {
+      "question": "What is an own goal?",
+      "answer": "A goal a player scores into their own net",
+      "wrong": [
+        "A goal scored from a penalty",
+        "A headed goal",
+        "A goal from a free kick"
+      ],
+      "explanation": "An own goal counts for the opposing team."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој број на дресот традиционално го носи првиот голман?",
+    "answer": "1",
+    "wrong": [
+      "10",
+      "9",
+      "5"
+    ],
+    "explanation": "Бројот 1 е традиционално резервиран за голманот.",
+    "en": {
+      "question": "Which shirt number does the first-choice goalkeeper traditionally wear?",
+      "answer": "1",
+      "wrong": [
+        "10",
+        "9",
+        "5"
+      ],
+      "explanation": "The number 1 is traditionally reserved for the goalkeeper."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој број на дресот го носеле Пеле, Марадона и Меси во своите репрезентации?",
+    "answer": "10",
+    "wrong": [
+      "7",
+      "9",
+      "11"
+    ],
+    "explanation": "Бројот 10 обично го носи најкреативниот играч, „плејмејкерот“.",
+    "en": {
+      "question": "Which shirt number did Pelé, Maradona and Messi wear for their national teams?",
+      "answer": "10",
+      "wrong": [
+        "7",
+        "9",
+        "11"
+      ],
+      "explanation": "The number 10 is usually worn by the most creative player, the \"playmaker\"."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер е познат по кратенката „CR7“?",
+    "answer": "Кристијано Роналдо",
+    "wrong": [
+      "Роналдињо",
+      "Роналдо Назарио",
+      "Рио Фердинанд"
+    ],
+    "explanation": "CR7 се неговите иницијали и бројот 7 што го носи на дресот.",
+    "en": {
+      "question": "Which footballer is known by the abbreviation \"CR7\"?",
+      "answer": "Cristiano Ronaldo",
+      "wrong": [
+        "Ronaldinho",
+        "Ronaldo Nazário",
+        "Rio Ferdinand"
+      ],
+      "explanation": "CR7 stands for his initials and the number 7 he wears on his shirt."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Од која држава е напаѓачот Ерлинг Халанд?",
+    "answer": "Норвешка",
+    "wrong": [
+      "Шведска",
+      "Данска",
+      "Исланд"
+    ],
+    "explanation": "Халанд е норвешки репрезентативец, познат по рекордите во Премиер лигата.",
+    "en": {
+      "question": "Which country is the striker Erling Haaland from?",
+      "answer": "Norway",
+      "wrong": [
+        "Sweden",
+        "Denmark",
+        "Iceland"
+      ],
+      "explanation": "Haaland is a Norwegian international known for his Premier League records."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика домашниот стадион на Реал Мадрид?",
+    "answer": "Сантијаго Бернабеу",
+    "wrong": [
+      "Камп Ноу",
+      "Метрополитано",
+      "Месталја"
+    ],
+    "explanation": "Стадионот го носи името на поранешниот претседател на клубот Сантијаго Бернабеу.",
+    "en": {
+      "question": "What is Real Madrid's home stadium called?",
+      "answer": "Santiago Bernabéu",
+      "wrong": [
+        "Camp Nou",
+        "Metropolitano",
+        "Mestalla"
+      ],
+      "explanation": "The stadium is named after the club's former president Santiago Bernabéu."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку помошни судии на линија има на фудбалски натпревар?",
+    "answer": "Два",
+    "wrong": [
+      "Еден",
+      "Три",
+      "Четири"
+    ],
+    "explanation": "Двајцата помошни судии се движат покрај страничните линии и сигнализираат аут и офсајд.",
+    "en": {
+      "question": "How many assistant referees are on the lines in a football match?",
+      "answer": "Two",
+      "wrong": [
+        "One",
+        "Three",
+        "Four"
+      ],
+      "explanation": "The two assistant referees move along the touchlines and signal throw-ins and offsides."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку бода добива тимот за нерешен резултат во лигашки натпревар?",
+    "answer": "1 бод",
+    "wrong": [
+      "0 бодови",
+      "2 бода",
+      "3 бода"
+    ],
+    "explanation": "За победа се добиваат 3 бода, за нерешено 1, а за пораз ниту еден.",
+    "en": {
+      "question": "How many points does a team get for a draw in a league match?",
+      "answer": "1 point",
+      "wrong": [
+        "0 points",
+        "2 points",
+        "3 points"
+      ],
+      "explanation": "A win is worth 3 points, a draw 1, and a defeat none."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација го освои Светското првенство 2018 во Русија?",
+    "answer": "Франција",
+    "wrong": [
+      "Хрватска",
+      "Белгија",
+      "Бразил"
+    ],
+    "explanation": "Франција ја победи Хрватска во финалето со 4:2.",
+    "en": {
+      "question": "Which national team won the 2018 World Cup in Russia?",
+      "answer": "France",
+      "wrong": [
+        "Croatia",
+        "Belgium",
+        "Brazil"
+      ],
+      "explanation": "France beat Croatia 4:2 in the final."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која држава беше домаќин на Светското првенство во фудбал 2014?",
+    "answer": "Бразил",
+    "wrong": [
+      "Аргентина",
+      "Германија",
+      "Јужноафриканска Република"
+    ],
+    "explanation": "Бразил беше домаќин и во 1950 и во 2014 година.",
+    "en": {
+      "question": "Which country hosted the 2014 football World Cup?",
+      "answer": "Brazil",
+      "wrong": [
+        "Argentina",
+        "Germany",
+        "South Africa"
+      ],
+      "explanation": "Brazil was the host in both 1950 and 2014."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "На кој стадион игра ФК Ливерпул?",
+    "answer": "Енфилд",
+    "wrong": [
+      "Олд Трафорд",
+      "Гудисон Парк",
+      "Емирејтс"
+    ],
+    "explanation": "Енфилд е дом на Ливерпул од 1892 година.",
+    "en": {
+      "question": "At which stadium does Liverpool FC play?",
+      "answer": "Anfield",
+      "wrong": [
+        "Old Trafford",
+        "Goodison Park",
+        "Emirates"
+      ],
+      "explanation": "Anfield has been Liverpool's home since 1892."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Колку пати Бразил го освоил Светското првенство?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "3",
+      "6"
+    ],
+    "explanation": "Бразил е светски првак во 1958, 1962, 1970, 1994 и 2002 година и е рекордер.",
+    "en": {
+      "question": "How many times has Brazil won the World Cup?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "3",
+        "6"
+      ],
+      "explanation": "Brazil were world champions in 1958, 1962, 1970, 1994 and 2002 and hold the record."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која земја се смета за родина на модерниот фудбал?",
+    "answer": "Англија",
+    "wrong": [
+      "Бразил",
+      "Италија",
+      "Шпанија"
+    ],
+    "explanation": "Правилата на модерниот фудбал се запишани во Англија во 1863 година, кога е основан Фудбалскиот сојуз (FA).",
+    "en": {
+      "question": "Which country is considered the birthplace of modern football?",
+      "answer": "England",
+      "wrong": [
+        "Brazil",
+        "Italy",
+        "Spain"
+      ],
+      "explanation": "The rules of modern football were written down in England in 1863, when the Football Association (FA) was founded."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Кој фудбалер е познат по прекарот „Ла Пулга“ (Болвата)?",
+    "answer": "Лионел Меси",
+    "wrong": [
+      "Нејмар",
+      "Серхио Агуеро",
+      "Диего Марадона"
+    ],
+    "explanation": "Меси го доби прекарот поради малиот раст и брзината.",
+    "en": {
+      "question": "Which footballer is known by the nickname \"La Pulga\" (The Flea)?",
+      "answer": "Lionel Messi",
+      "wrong": [
+        "Neymar",
+        "Sergio Agüero",
+        "Diego Maradona"
+      ],
+      "explanation": "Messi got the nickname because of his small build and speed."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Која репрезентација го освои Светското првенство 2010 во Јужна Африка?",
+    "answer": "Шпанија",
+    "wrong": [
+      "Холандија",
+      "Германија",
+      "Италија"
+    ],
+    "explanation": "Шпанија ја победи Холандија со 1:0 во продолженијата и ја освои првата светска титула.",
+    "en": {
+      "question": "Which national team won the 2010 World Cup in South Africa?",
+      "answer": "Spain",
+      "wrong": [
+        "Netherlands",
+        "Germany",
+        "Italy"
+      ],
+      "explanation": "Spain beat the Netherlands 1:0 in extra time and won their first world title."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Како се вика кога голманот ќе заврши натпревар без примен гол?",
+    "answer": "Чиста мрежа",
+    "wrong": [
+      "Хет-трик",
+      "Офсајд",
+      "Автогол"
+    ],
+    "explanation": "„Чиста мрежа“ (clean sheet) значи дека тимот не примил ниту еден гол.",
+    "en": {
+      "question": "What is it called when a goalkeeper finishes a match without conceding a goal?",
+      "answer": "A clean sheet",
+      "wrong": [
+        "A hat-trick",
+        "An offside",
+        "An own goal"
+      ],
+      "explanation": "A \"clean sheet\" means that the team did not concede a single goal."
+    }
+  },
+  {
+    "category": "Фудбал",
+    "question": "Во кој град се наоѓа стадионот Вембли?",
+    "answer": "Лондон",
+    "wrong": [
+      "Манчестер",
+      "Ливерпул",
+      "Бирмингем"
+    ],
+    "explanation": "Вембли е националниот стадион на Англија во Лондон.",
+    "en": {
+      "question": "In which city is Wembley Stadium?",
+      "answer": "London",
+      "wrong": [
+        "Manchester",
+        "Liverpool",
+        "Birmingham"
+      ],
+      "explanation": "Wembley is England's national stadium, in London."
+    }
+  }
+]

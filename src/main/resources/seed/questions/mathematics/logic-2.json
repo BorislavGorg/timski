@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Таблици на вистинитост",
+    "question": "Колку редови има таблица на вистинитост за 4 исказни променливи?",
+    "answer": "16",
+    "wrong": [
+      "8",
+      "4",
+      "32"
+    ],
+    "explanation": "2⁴.",
+    "en": {
+      "question": "How many rows does a truth table with 4 variables have?",
+      "answer": "16",
+      "wrong": [
+        "8",
+        "4",
+        "32"
+      ],
+      "explanation": "2⁴."
+    }
+  },
+  {
+    "category": "Таблици на вистинитост",
+    "question": "Во колку од 4-те реда импликацијата p ⇒ q е точна?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Неточна е само за p точно и q неточно.",
+    "en": {
+      "question": "In how many of the 4 rows is p ⇒ q true?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "4"
+      ],
+      "explanation": "It is false only for p true and q false."
+    }
+  },
+  {
+    "category": "Таблици на вистинитост",
+    "question": "Кој исказ е тавтологија?",
+    "answer": "p ∨ ¬p",
+    "wrong": [
+      "p ∧ ¬p",
+      "p ⇒ ¬p",
+      "p ∨ q"
+    ],
+    "explanation": "Точен е за секоја вредност на p.",
+    "en": {
+      "question": "Which statement is a tautology?",
+      "answer": "p ∨ ¬p",
+      "wrong": [
+        "p ∧ ¬p",
+        "p ⇒ ¬p",
+        "p ∨ q"
+      ],
+      "explanation": "It is true for every value of p."
+    }
+  },
+  {
+    "category": "Таблици на вистинитост",
+    "question": "Кој исказ е контрадикција?",
+    "answer": "p ∧ ¬p",
+    "wrong": [
+      "p ∨ ¬p",
+      "p ⇒ p",
+      "¬p ∨ q"
+    ],
+    "explanation": "Никогаш не е точен.",
+    "en": {
+      "question": "Which statement is a contradiction?",
+      "answer": "p ∧ ¬p",
+      "wrong": [
+        "p ∨ ¬p",
+        "p ⇒ p",
+        "¬p ∨ q"
+      ],
+      "explanation": "It is never true."
+    }
+  },
+  {
+    "category": "Таблици на вистинитост",
+    "question": "p = точно, q = неточно, r = точно. Колку е (p ∧ q) ∨ r?",
+    "answer": "Точно",
+    "wrong": [
+      "Неточно",
+      "Не може да се одреди",
+      "Исто како q"
+    ],
+    "explanation": "(неточно) ∨ точно.",
+    "en": {
+      "question": "p = true, q = false, r = true. What is (p ∧ q) ∨ r?",
+      "answer": "True",
+      "wrong": [
+        "False",
+        "It cannot be determined",
+        "The same as q"
+      ],
+      "explanation": "(false) ∨ true."
+    }
+  },
+  {
+    "category": "Таблици на вистинитост",
+    "question": "p = неточно, q = точно. Колку е (p ⇒ q) ∧ (q ⇒ p)?",
+    "answer": "Неточно",
+    "wrong": [
+      "Точно",
+      "Не може да се одреди",
+      "Исто како q"
+    ],
+    "explanation": "q ⇒ p е неточно: точно ⇒ неточно.",
+    "en": {
+      "question": "p = false, q = true. What is (p ⇒ q) ∧ (q ⇒ p)?",
+      "answer": "False",
+      "wrong": [
+        "True",
+        "It cannot be determined",
+        "The same as q"
+      ],
+      "explanation": "q ⇒ p is false: true ⇒ false."
+    }
+  },
+  {
+    "category": "Таблици на вистинитост",
+    "question": "Кога p XOR q е точно?",
+    "answer": "Кога точно еден е точен",
+    "wrong": [
+      "Кога двата се точни",
+      "Кога двата се неточни",
+      "Секогаш"
+    ],
+    "explanation": "Исклучива дисјункција.",
+    "en": {
+      "question": "When is p XOR q true?",
+      "answer": "When exactly one is true",
+      "wrong": [
+        "When both are true",
+        "When both are false",
+        "Always"
+      ],
+      "explanation": "It is exclusive disjunction."
+    }
+  },
+  {
+    "category": "Таблици на вистинитост",
+    "question": "Колку различни таблици на вистинитост постојат за две променливи?",
+    "answer": "16",
+    "wrong": [
+      "4",
+      "8",
+      "6"
+    ],
+    "explanation": "Четири реда, во секој 2 можности: 2⁴.",
+    "en": {
+      "question": "How many different truth tables exist for two variables?",
+      "answer": "16",
+      "wrong": [
+        "4",
+        "8",
+        "6"
+      ],
+      "explanation": "Four rows with 2 options each: 2⁴."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "Според Де Морган, ¬(p ∧ q) е еквивалентно на:",
+    "answer": "¬p ∨ ¬q",
+    "wrong": [
+      "¬p ∧ ¬q",
+      "p ∨ q",
+      "¬p ⇒ q"
+    ],
+    "explanation": "„Не е точно дека и двете“ значи „барем едно не“.",
+    "en": {
+      "question": "By De Morgan, ¬(p ∧ q) is equivalent to:",
+      "answer": "¬p ∨ ¬q",
+      "wrong": [
+        "¬p ∧ ¬q",
+        "p ∨ q",
+        "¬p ⇒ q"
+      ],
+      "explanation": "\"Not both\" means \"at least one is not\"."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "¬(p ∨ q) е еквивалентно на:",
+    "answer": "¬p ∧ ¬q",
+    "wrong": [
+      "¬p ∨ ¬q",
+      "p ∧ q",
+      "¬p ⇒ ¬q"
+    ],
+    "explanation": "„Ниту p ниту q“.",
+    "en": {
+      "question": "¬(p ∨ q) is equivalent to:",
+      "answer": "¬p ∧ ¬q",
+      "wrong": [
+        "¬p ∨ ¬q",
+        "p ∧ q",
+        "¬p ⇒ ¬q"
+      ],
+      "explanation": "\"Neither p nor q\"."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "Импликацијата p ⇒ q е еквивалентна на:",
+    "answer": "¬p ∨ q",
+    "wrong": [
+      "p ∨ ¬q",
+      "p ∧ q",
+      "q ⇒ p"
+    ],
+    "explanation": "И двете се неточни само за p точно и q неточно.",
+    "en": {
+      "question": "The implication p ⇒ q is equivalent to:",
+      "answer": "¬p ∨ q",
+      "wrong": [
+        "p ∨ ¬q",
+        "p ∧ q",
+        "q ⇒ p"
+      ],
+      "explanation": "Both are false only for p true and q false."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "Која е контрапозицијата на p ⇒ q?",
+    "answer": "¬q ⇒ ¬p",
+    "wrong": [
+      "q ⇒ p",
+      "¬p ⇒ ¬q",
+      "p ∧ ¬q"
+    ],
+    "explanation": "Секогаш е еквивалентна на почетната импликација.",
+    "en": {
+      "question": "What is the contrapositive of p ⇒ q?",
+      "answer": "¬q ⇒ ¬p",
+      "wrong": [
+        "q ⇒ p",
+        "¬p ⇒ ¬q",
+        "p ∧ ¬q"
+      ],
+      "explanation": "It is always equivalent to the original implication."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "Која е негацијата на p ⇒ q?",
+    "answer": "p ∧ ¬q",
+    "wrong": [
+      "¬p ⇒ ¬q",
+      "q ⇒ p",
+      "¬p ∧ q"
+    ],
+    "explanation": "Условот важи, а последицата не.",
+    "en": {
+      "question": "What is the negation of p ⇒ q?",
+      "answer": "p ∧ ¬q",
+      "wrong": [
+        "¬p ⇒ ¬q",
+        "q ⇒ p",
+        "¬p ∧ q"
+      ],
+      "explanation": "The condition holds but the consequence does not."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "Која е контрапозицијата на „Ако е куче, тогаш е цицач“?",
+    "answer": "Ако не е цицач, не е куче",
+    "wrong": [
+      "Ако е цицач, тогаш е куче",
+      "Ако не е куче, не е цицач",
+      "Кучето е цицач"
+    ],
+    "explanation": "Се заменуваат местата и се негираат двата дела.",
+    "en": {
+      "question": "What is the contrapositive of \"If it is a dog, it is a mammal\"?",
+      "answer": "If it is not a mammal, it is not a dog",
+      "wrong": [
+        "If it is a mammal, it is a dog",
+        "If it is not a dog, it is not a mammal",
+        "A dog is a mammal"
+      ],
+      "explanation": "Swap the parts and negate both."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "Конверзијата (обратната) на „Ако n е делив со 4, тогаш е парен“ е неточна. Кој број го покажува тоа?",
+    "answer": "6",
+    "wrong": [
+      "8",
+      "5",
+      "12"
+    ],
+    "explanation": "6 е парен, а не е делив со 4.",
+    "en": {
+      "question": "The converse of \"If n is divisible by 4, it is even\" is false. Which number shows it?",
+      "answer": "6",
+      "wrong": [
+        "8",
+        "5",
+        "12"
+      ],
+      "explanation": "6 is even but not divisible by 4."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "Упрости: p ∧ (p ∨ q).",
+    "answer": "p",
+    "wrong": [
+      "q",
+      "p ∨ q",
+      "p ∧ q"
+    ],
+    "explanation": "Закон за апсорпција.",
+    "en": {
+      "question": "Simplify p ∧ (p ∨ q).",
+      "answer": "p",
+      "wrong": [
+        "q",
+        "p ∨ q",
+        "p ∧ q"
+      ],
+      "explanation": "The absorption law."
+    }
+  },
+  {
+    "category": "Логички закони",
+    "question": "Кој закон кажува p ∧ (q ∨ r) = (p ∧ q) ∨ (p ∧ r)?",
+    "answer": "Дистрибутивен",
+    "wrong": [
+      "Комутативен",
+      "Асоцијативен",
+      "Закон за апсорпција"
+    ],
+    "explanation": "Исто како a(b + c) = ab + ac.",
+    "en": {
+      "question": "Which law states p ∧ (q ∨ r) = (p ∧ q) ∨ (p ∧ r)?",
+      "answer": "Distributive",
+      "wrong": [
+        "Commutative",
+        "Associative",
+        "Absorption"
+      ],
+      "explanation": "Just like a(b + c) = ab + ac."
+    }
+  },
+  {
+    "category": "Правила на заклучување",
+    "question": "p ⇒ q и p се точни. Според modus ponens следува:",
+    "answer": "q",
+    "wrong": [
+      "¬q",
+      "¬p",
+      "q ⇒ p"
+    ],
+    "explanation": "Најосновното правило на заклучување.",
+    "en": {
+      "question": "p ⇒ q and p are true. By modus ponens we get:",
+      "answer": "q",
+      "wrong": [
+        "¬q",
+        "¬p",
+        "q ⇒ p"
+      ],
+      "explanation": "The most basic rule of inference."
+    }
+  },
+  {
+    "category": "Правила на заклучување",
+    "question": "p ⇒ q и ¬q се точни. Според modus tollens следува:",
+    "answer": "¬p",
+    "wrong": [
+      "p",
+      "q",
+      "¬q ⇒ p"
+    ],
+    "explanation": "Ако последицата не важи, не важи ни условот.",
+    "en": {
+      "question": "p ⇒ q and ¬q are true. By modus tollens we get:",
+      "answer": "¬p",
+      "wrong": [
+        "p",
+        "q",
+        "¬q ⇒ p"
+      ],
+      "explanation": "If the consequence fails, so does the condition."
+    }
+  },
+  {
+    "category": "Правила на заклучување",
+    "question": "p ⇒ q и q ⇒ r. Што следува?",
+    "answer": "p ⇒ r",
+    "wrong": [
+      "r ⇒ p",
+      "p ∧ r",
+      "¬p"
+    ],
+    "explanation": "Хипотетички силогизам — синџир од импликации.",
+    "en": {
+      "question": "p ⇒ q and q ⇒ r. What follows?",
+      "answer": "p ⇒ r",
+      "wrong": [
+        "r ⇒ p",
+        "p ∧ r",
+        "¬p"
+      ],
+      "explanation": "A hypothetical syllogism: a chain of implications."
+    }
+  },
+  {
+    "category": "Правила на заклучување",
+    "question": "„Ако учи, ќе положи. Положи. Значи, учел.“ Каква е ова грешка?",
+    "answer": "Потврдување на последицата",
+    "wrong": [
+      "Modus ponens",
+      "Кружен доказ",
+      "Лажна дилема"
+    ],
+    "explanation": "Можел да положи и на друг начин.",
+    "en": {
+      "question": "\"If he studies, he passes. He passed. So he studied.\" What error is this?",
+      "answer": "Affirming the consequent",
+      "wrong": [
+        "Modus ponens",
+        "Circular proof",
+        "A false dilemma"
+      ],
+      "explanation": "He may have passed in another way."
+    }
+  },
+  {
+    "category": "Правила на заклучување",
+    "question": "„Ако врне, носам чадор. Не врне. Значи, не носам чадор.“ Каков е заклучокот?",
+    "answer": "Невалиден: негирање на условот",
+    "wrong": [
+      "Валиден: modus tollens",
+      "Валиден: контрапозиција",
+      "Невалиден: кружен доказ"
+    ],
+    "explanation": "Може да носи чадор и поради сонце.",
+    "en": {
+      "question": "\"If it rains, I carry an umbrella. It is not raining. So I carry none.\" What is this argument?",
+      "answer": "Invalid: denying the antecedent",
+      "wrong": [
+        "Valid: modus tollens",
+        "Valid: contraposition",
+        "Invalid: circular proof"
+      ],
+      "explanation": "The umbrella may be for the sun."
+    }
+  },
+  {
+    "category": "Правила на заклучување",
+    "question": "Кога е еден аргумент валиден?",
+    "answer": "Кога заклучокот мора да следува од премисите",
+    "wrong": [
+      "Кога сите се согласуваат со него",
+      "Кога премисите се интересни",
+      "Кога заклучокот е точен"
+    ],
+    "explanation": "Валиден аргумент може да има и неточни премиси.",
+    "en": {
+      "question": "When is an argument valid?",
+      "answer": "When the conclusion must follow from the premises",
+      "wrong": [
+        "When everyone agrees with it",
+        "When the premises are interesting",
+        "When the conclusion is true"
+      ],
+      "explanation": "A valid argument may even have false premises."
+    }
+  },
+  {
+    "category": "Правила на заклучување",
+    "question": "Сите A се B. Ниту едно B не е C. Што следува?",
+    "answer": "Ниту едно A не е C",
+    "wrong": [
+      "Некои A се C",
+      "Сите C се A",
+      "Сите B се A"
+    ],
+    "explanation": "A е целосно во B, а B и C немаат заеднички елементи.",
+    "en": {
+      "question": "All A are B. No B is C. What follows?",
+      "answer": "No A is C",
+      "wrong": [
+        "Some A are C",
+        "All C are A",
+        "All B are A"
+      ],
+      "explanation": "A lies fully inside B, and B and C share nothing."
+    }
+  },
+  {
+    "category": "Правила на заклучување",
+    "question": "Некои A се B. Сите B се C. Што следува?",
+    "answer": "Некои A се C",
+    "wrong": [
+      "Сите A се C",
+      "Ниту едно A не е C",
+      "Сите C се B"
+    ],
+    "explanation": "Оние A што се B се и C.",
+    "en": {
+      "question": "Some A are B. All B are C. What follows?",
+      "answer": "Some A are C",
+      "wrong": [
+        "All A are C",
+        "No A is C",
+        "All C are B"
+      ],
+      "explanation": "Those A that are B are also C."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Која е негацијата на ∀x P(x)?",
+    "answer": "∃x ¬P(x)",
+    "wrong": [
+      "∀x ¬P(x)",
+      "∃x P(x)",
+      "¬∃x P(x)"
+    ],
+    "explanation": "Доволен е еден контрапример.",
+    "en": {
+      "question": "What is the negation of ∀x P(x)?",
+      "answer": "∃x ¬P(x)",
+      "wrong": [
+        "∀x ¬P(x)",
+        "∃x P(x)",
+        "¬∃x P(x)"
+      ],
+      "explanation": "One counterexample is enough."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Која е негацијата на ∃x (x² < 0)?",
+    "answer": "∀x (x² ≥ 0)",
+    "wrong": [
+      "∃x (x² ≥ 0)",
+      "∀x (x² < 0)",
+      "∃x (x² > 0)"
+    ],
+    "explanation": "Кај реалните броеви негацијата е точна.",
+    "en": {
+      "question": "What is the negation of ∃x (x² < 0)?",
+      "answer": "∀x (x² ≥ 0)",
+      "wrong": [
+        "∃x (x² ≥ 0)",
+        "∀x (x² < 0)",
+        "∃x (x² > 0)"
+      ],
+      "explanation": "For real numbers the negation is true."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Кој исказ е точен за реалните броеви?",
+    "answer": "∀x ∃y (y > x)",
+    "wrong": [
+      "∃y ∀x (y > x)",
+      "∀x (x² > 0)",
+      "∃x (x² = −1)"
+    ],
+    "explanation": "За секој број има поголем, но нема најголем.",
+    "en": {
+      "question": "Which statement is true for real numbers?",
+      "answer": "∀x ∃y (y > x)",
+      "wrong": [
+        "∃y ∀x (y > x)",
+        "∀x (x² > 0)",
+        "∃x (x² = −1)"
+      ],
+      "explanation": "Every number has a larger one, but there is no largest."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Како се чита „∀x ∃y (x + y = 0)“?",
+    "answer": "Секој број има спротивен број",
+    "wrong": [
+      "Постои број спротивен на сите",
+      "Збирот на сите броеви е 0",
+      "Два броја секогаш се еднакви"
+    ],
+    "explanation": "За x се избира y = −x.",
+    "en": {
+      "question": "How is \"∀x ∃y (x + y = 0)\" read?",
+      "answer": "Every number has an opposite",
+      "wrong": [
+        "One number is opposite to all",
+        "The sum of all numbers is 0",
+        "Two numbers are always equal"
+      ],
+      "explanation": "For x choose y = −x."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Негацијата на „Секој ученик реши барем една задача“ е:",
+    "answer": "Некој ученик не реши ниту една задача",
+    "wrong": [
+      "Ниту еден ученик не реши ниту една",
+      "Секој ученик реши најмногу една",
+      "Некој ученик не реши една задача"
+    ],
+    "explanation": "∀∃ станува ∃∀ со негација.",
+    "en": {
+      "question": "The negation of \"Every pupil solved at least one problem\" is:",
+      "answer": "Some pupil solved no problem",
+      "wrong": [
+        "No pupil solved any problem",
+        "Every pupil solved at most one",
+        "Some pupil missed one problem"
+      ],
+      "explanation": "∀∃ becomes ∃∀ with a negation."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Како почнува доказ со противречност?",
+    "answer": "Се претпоставува спротивното од тврдењето",
+    "wrong": [
+      "Се проверуваат три примери",
+      "Се црта слика",
+      "Се претпоставува дека тврдењето е очигледно"
+    ],
+    "explanation": "Потоа се доаѓа до невозможен заклучок.",
+    "en": {
+      "question": "How does a proof by contradiction begin?",
+      "answer": "By assuming the opposite of the claim",
+      "wrong": [
+        "By checking three examples",
+        "By drawing a picture",
+        "By assuming the claim is obvious"
+      ],
+      "explanation": "It then reaches an impossible conclusion."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Кои два чекора има математичката индукција?",
+    "answer": "База и индуктивен чекор",
+    "wrong": [
+      "Претпоставка и мерење",
+      "Пример и контрапример",
+      "Собирање и одземање"
+    ],
+    "explanation": "Се докажува за n = 1 и дека од n следува n + 1.",
+    "en": {
+      "question": "What are the two steps of mathematical induction?",
+      "answer": "Base case and inductive step",
+      "wrong": [
+        "Assumption and measurement",
+        "Example and counterexample",
+        "Addition and subtraction"
+      ],
+      "explanation": "Prove it for n = 1 and that n implies n + 1."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Со колку контрапримери се побива тврдење за сите броеви?",
+    "answer": "Со еден",
+    "wrong": [
+      "Со десет",
+      "Со бесконечно",
+      "Не може да се побие"
+    ],
+    "explanation": "На пример, 2 го побива „сите прости се непарни“.",
+    "en": {
+      "question": "How many counterexamples refute a claim about all numbers?",
+      "answer": "One",
+      "wrong": [
+        "Ten",
+        "Infinitely many",
+        "It cannot be refuted"
+      ],
+      "explanation": "For example 2 refutes \"all primes are odd\"."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Тврдење е проверено за првите милион броеви. Дали е докажано за сите?",
+    "answer": "Не, може да падне за поголем број",
+    "wrong": [
+      "Да, милион е доволно",
+      "Да, ако е за прости броеви",
+      "Не, треба барем милијарда"
+    ],
+    "explanation": "Потребен е општ доказ.",
+    "en": {
+      "question": "A claim was checked for the first million numbers. Is it proved for all?",
+      "answer": "No, it may fail for a larger number",
+      "wrong": [
+        "Yes, a million is enough",
+        "Yes, if it is about primes",
+        "No, a billion is needed"
+      ],
+      "explanation": "A general proof is required."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Збир на два непарни броја е парен. Кој запис го докажува тоа?",
+    "answer": "(2a + 1) + (2b + 1) = 2(a + b + 1)",
+    "wrong": [
+      "3 + 5 = 8",
+      "2a + 2b = 2(a + b)",
+      "(2a + 1) + 2b = 2(a + b) + 1"
+    ],
+    "explanation": "Општ запис, а не само еден пример.",
+    "en": {
+      "question": "The sum of two odd numbers is even. Which line proves it?",
+      "answer": "(2a + 1) + (2b + 1) = 2(a + b + 1)",
+      "wrong": [
+        "3 + 5 = 8",
+        "2a + 2b = 2(a + b)",
+        "(2a + 1) + 2b = 2(a + b) + 1"
+      ],
+      "explanation": "It is general, not just one example."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Наместо „ако n² е парен, n е парен“ докажуваме: „ако n е непарен, n² е непарен“. Кој метод е тоа?",
+    "answer": "Доказ со контрапозиција",
+    "wrong": [
+      "Индукција",
+      "Исцрпување на случаи",
+      "Доказ со конструкција"
+    ],
+    "explanation": "(2k + 1)² = 2(2k² + 2k) + 1.",
+    "en": {
+      "question": "Instead of \"if n² is even, n is even\" we prove \"if n is odd, n² is odd\". Which method is it?",
+      "answer": "Proof by contraposition",
+      "wrong": [
+        "Induction",
+        "Exhaustion of cases",
+        "Proof by construction"
+      ],
+      "explanation": "(2k + 1)² = 2(2k² + 2k) + 1."
+    }
+  },
+  {
+    "category": "Искази во практика",
+    "question": "Правило: „Ако картичката има самогласка, на другата страна има парен број.“ Гледаш A, K, 4, 7. Кои мора да ги свртиш?",
+    "answer": "A и 7",
+    "wrong": [
+      "A и 4",
+      "Само A",
+      "Сите четири"
+    ],
+    "explanation": "7 не смее да има самогласка; 4 може да има што било (Вејсонов тест).",
+    "en": {
+      "question": "Rule: \"If a card has a vowel, the other side has an even number.\" You see A, K, 4, 7. Which must you turn?",
+      "answer": "A and 7",
+      "wrong": [
+        "A and 4",
+        "Only A",
+        "All four"
+      ],
+      "explanation": "7 must not hide a vowel; 4 may have anything (Wason's test)."
+    }
+  },
+  {
+    "category": "Искази во практика",
+    "question": "Знак: „Влез само за членови.“ Кој логички облик има?",
+    "answer": "Влегуваш ⇒ си член",
+    "wrong": [
+      "Си член ⇒ влегуваш",
+      "Не си член ⇒ влегуваш",
+      "Влегуваш ∧ не си член"
+    ],
+    "explanation": "Членството е потребен услов за влез.",
+    "en": {
+      "question": "A sign: \"Members only may enter.\" What is its logical form?",
+      "answer": "You enter ⇒ you are a member",
+      "wrong": [
+        "You are a member ⇒ you enter",
+        "You are not a member ⇒ you enter",
+        "You enter ∧ you are not a member"
+      ],
+      "explanation": "Membership is a necessary condition."
+    }
+  },
+  {
+    "category": "Искази во практика",
+    "question": "„Делив со 6“ за бројот n е ___ услов да биде парен.",
+    "answer": "доволен, но не и потребен",
+    "wrong": [
+      "потребен, но не и доволен",
+      "и потребен и доволен",
+      "ниту потребен ниту доволен"
+    ],
+    "explanation": "8 е парен, а не е делив со 6.",
+    "en": {
+      "question": "For a number n, \"divisible by 6\" is a ___ condition for being even.",
+      "answer": "sufficient but not necessary",
+      "wrong": [
+        "necessary but not sufficient",
+        "necessary and sufficient",
+        "neither necessary nor sufficient"
+      ],
+      "explanation": "8 is even but not divisible by 6."
+    }
+  },
+  {
+    "category": "Искази во практика",
+    "question": "„Има четири еднакви страни“ е ___ услов фигурата да биде квадрат.",
+    "answer": "потребен, но не и доволен",
+    "wrong": [
+      "доволен, но не и потребен",
+      "и потребен и доволен",
+      "неважен"
+    ],
+    "explanation": "И ромбот има четири еднакви страни.",
+    "en": {
+      "question": "\"Having four equal sides\" is a ___ condition for being a square.",
+      "answer": "necessary but not sufficient",
+      "wrong": [
+        "sufficient but not necessary",
+        "necessary and sufficient",
+        "irrelevant"
+      ],
+      "explanation": "A rhombus also has four equal sides."
+    }
+  },
+  {
+    "category": "Искази во практика",
+    "question": "Кој програмски израз е еквивалентен на `!(a && b)`?",
+    "answer": "`!a || !b`",
+    "wrong": [
+      "`!a && !b`",
+      "`a || b`",
+      "`!a || b`"
+    ],
+    "explanation": "Де Моргановиот закон важи и во код.",
+    "en": {
+      "question": "Which code expression is equivalent to `!(a && b)`?",
+      "answer": "`!a || !b`",
+      "wrong": [
+        "`!a && !b`",
+        "`a || b`",
+        "`!a || b`"
+      ],
+      "explanation": "De Morgan's law holds in code too."
+    }
+  },
+  {
+    "category": "Искази во практика",
+    "question": "„Не е точно дека не дојде никој.“ Што значи тоа логички?",
+    "answer": "Дојде барем еден",
+    "wrong": [
+      "Никој не дојде",
+      "Дојдоа сите",
+      "Не може да се разбере"
+    ],
+    "explanation": "¬¬∃ = ∃.",
+    "en": {
+      "question": "\"It is not true that nobody came.\" What does it mean logically?",
+      "answer": "At least one person came",
+      "wrong": [
+        "Nobody came",
+        "Everybody came",
+        "It cannot be understood"
+      ],
+      "explanation": "¬¬∃ = ∃."
+    }
+  },
+  {
+    "category": "Логички порти",
+    "question": "Кој е излезот на NAND порта кога двата влеза се 1?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "Неопределен"
+    ],
+    "explanation": "NAND е негирано „и“.",
+    "en": {
+      "question": "What is the output of a NAND gate when both inputs are 1?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "2",
+        "Undefined"
+      ],
+      "explanation": "NAND is a negated \"and\"."
+    }
+  },
+  {
+    "category": "Логички порти",
+    "question": "Со која една врста порта може да се направи секоја логичка функција?",
+    "answer": "NAND",
+    "wrong": [
+      "AND",
+      "OR",
+      "XOR"
+    ],
+    "explanation": "На пример, NOT p = p NAND p.",
+    "en": {
+      "question": "Which single gate type can build every logical function?",
+      "answer": "NAND",
+      "wrong": [
+        "AND",
+        "OR",
+        "XOR"
+      ],
+      "explanation": "For example NOT p = p NAND p."
+    }
+  },
+  {
+    "category": "Логички порти",
+    "question": "Светло на скали се гаси и пали од два прекинувачи. Која операција ја опишува поврзаноста?",
+    "answer": "XOR",
+    "wrong": [
+      "AND",
+      "NAND",
+      "Импликација"
+    ],
+    "explanation": "Секоја промена на еден прекинувач ја менува состојбата.",
+    "en": {
+      "question": "A staircase light is switched from two places. Which operation describes the wiring?",
+      "answer": "XOR",
+      "wrong": [
+        "AND",
+        "NAND",
+        "Implication"
+      ],
+      "explanation": "Changing either switch flips the state."
+    }
+  },
+  {
+    "category": "Логички порти",
+    "question": "Два прекинувача се врзани редно со сијалица. Кога свети?",
+    "answer": "Кога се вклучени и двата",
+    "wrong": [
+      "Кога е вклучен барем еден",
+      "Кога се исклучени двата",
+      "Секогаш"
+    ],
+    "explanation": "Редна врска = „и“, паралелна = „или“.",
+    "en": {
+      "question": "Two switches are wired in series with a bulb. When does it light?",
+      "answer": "When both are on",
+      "wrong": [
+        "When at least one is on",
+        "When both are off",
+        "Always"
+      ],
+      "explanation": "Series wiring = \"and\", parallel = \"or\"."
+    }
+  },
+  {
+    "category": "Множества и логика",
+    "question": "Која операција со множества одговара на логичкото „и“?",
+    "answer": "Пресек",
+    "wrong": [
+      "Унија",
+      "Комплемент",
+      "Разлика"
+    ],
+    "explanation": "x ∈ A ∩ B значи x ∈ A и x ∈ B.",
+    "en": {
+      "question": "Which set operation corresponds to logical \"and\"?",
+      "answer": "Intersection",
+      "wrong": [
+        "Union",
+        "Complement",
+        "Difference"
+      ],
+      "explanation": "x ∈ A ∩ B means x ∈ A and x ∈ B."
+    }
+  },
+  {
+    "category": "Множества и логика",
+    "question": "Комплементот на A ∪ B е еднаков на:",
+    "answer": "A′ ∩ B′",
+    "wrong": [
+      "A′ ∪ B′",
+      "A ∩ B",
+      "(A ∩ B)′"
+    ],
+    "explanation": "Де Морган за множества.",
+    "en": {
+      "question": "The complement of A ∪ B equals:",
+      "answer": "A′ ∩ B′",
+      "wrong": [
+        "A′ ∪ B′",
+        "A ∩ B",
+        "(A ∩ B)′"
+      ],
+      "explanation": "De Morgan for sets."
+    }
+  },
+  {
+    "category": "Множества и логика",
+    "question": "A ⊆ B и B ⊆ A. Што следува?",
+    "answer": "A = B",
+    "wrong": [
+      "A ∩ B = ∅",
+      "A е празно",
+      "B е поголемо"
+    ],
+    "explanation": "Така најчесто се докажува еднаквост на множества.",
+    "en": {
+      "question": "A ⊆ B and B ⊆ A. What follows?",
+      "answer": "A = B",
+      "wrong": [
+        "A ∩ B = ∅",
+        "A is empty",
+        "B is larger"
+      ],
+      "explanation": "Equality of sets is usually proved this way."
+    }
+  },
+  {
+    "category": "Множества и логика",
+    "question": "Во група од 50 лица 30 пијат кафе, 25 чај, а 10 и двете. Колку не пијат ништо од тоа?",
+    "answer": "5",
+    "wrong": [
+      "15",
+      "0",
+      "10"
+    ],
+    "explanation": "30 + 25 − 10 = 45.",
+    "en": {
+      "question": "In a group of 50, 30 drink coffee, 25 tea and 10 both. How many drink neither?",
+      "answer": "5",
+      "wrong": [
+        "15",
+        "0",
+        "10"
+      ],
+      "explanation": "30 + 25 − 10 = 45."
+    }
+  }
+]

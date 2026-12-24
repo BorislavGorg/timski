@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Безбедносни системи",
+    "question": "Што прави воздушното перниче?",
+    "answer": "Го штити патникот при судир",
+    "wrong": [
+      "Го лади седиштето",
+      "Ја полни гумата",
+      "Го чисти воздухот"
+    ],
+    "explanation": "Се надувува многу брзо.",
+    "en": {
+      "question": "What does an airbag do?",
+      "answer": "Protects the occupant in a crash",
+      "wrong": [
+        "Cools the seat",
+        "Inflates the tyre",
+        "Cleans the air"
+      ],
+      "explanation": "It inflates very quickly."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Кој систем спречува тркалата да блокираат при кочење?",
+    "answer": "ABS",
+    "wrong": [
+      "GPS",
+      "USB",
+      "LED"
+    ],
+    "explanation": "Возилото останува управливо.",
+    "en": {
+      "question": "Which system stops the wheels locking under braking?",
+      "answer": "ABS",
+      "wrong": [
+        "GPS",
+        "USB",
+        "LED"
+      ],
+      "explanation": "The car can still be steered."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Што прави камерата за рикверц?",
+    "answer": "Покажува што има зад возилото",
+    "wrong": [
+      "Снима музика",
+      "Мери температура",
+      "Го пали моторот"
+    ],
+    "explanation": "Сликата е на екранот во кабината.",
+    "en": {
+      "question": "What does a reversing camera do?",
+      "answer": "Shows what is behind the car",
+      "wrong": [
+        "Records music",
+        "Measures temperature",
+        "Starts the engine"
+      ],
+      "explanation": "The picture appears on the dashboard screen."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Зошто пиштат паркинг-сензорите?",
+    "answer": "Се приближуваме до пречка",
+    "wrong": [
+      "Снема гориво",
+      "Дојде порака",
+      "Почна дожд"
+    ],
+    "explanation": "Колку поблиску, толку почесто.",
+    "en": {
+      "question": "Why do parking sensors beep?",
+      "answer": "We are getting close to an obstacle",
+      "wrong": [
+        "Fuel has run out",
+        "A message arrived",
+        "It started raining"
+      ],
+      "explanation": "The closer, the faster the beeps."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Адаптивниот темпомат сам:",
+    "answer": "држи растојание од возилото напред",
+    "wrong": [
+      "точи гориво",
+      "менува гуми",
+      "купува винета"
+    ],
+    "explanation": "Користи радар или камера.",
+    "en": {
+      "question": "Adaptive cruise control automatically:",
+      "answer": "keeps a distance from the car ahead",
+      "wrong": [
+        "fills up with fuel",
+        "changes tyres",
+        "buys a toll sticker"
+      ],
+      "explanation": "It uses radar or a camera."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Обичниот темпомат служи за:",
+    "answer": "одржување постојана брзина",
+    "wrong": [
+      "греење на кабината",
+      "заклучување на вратите",
+      "гласна музика"
+    ],
+    "explanation": "Корисен е на автопат.",
+    "en": {
+      "question": "Ordinary cruise control is for:",
+      "answer": "keeping a constant speed",
+      "wrong": [
+        "heating the cabin",
+        "locking the doors",
+        "loud music"
+      ],
+      "explanation": "It is handy on motorways."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Што прави системот за автоматско итно кочење?",
+    "answer": "Кочи сам ако се заканува судир",
+    "wrong": [
+      "Запира на секој знак",
+      "Паркира ноќе",
+      "Го гасне радиото"
+    ],
+    "explanation": "Реагира и на пешаци.",
+    "en": {
+      "question": "What does automatic emergency braking do?",
+      "answer": "Brakes by itself if a crash is likely",
+      "wrong": [
+        "Stops at every sign",
+        "Parks at night",
+        "Turns off the radio"
+      ],
+      "explanation": "It reacts to pedestrians too."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Предупредување за напуштање лента се огласува кога:",
+    "answer": "возилото минува преку линијата без мигавец",
+    "wrong": [
+      "вратата е отворена",
+      "сме премногу бавни",
+      "врне"
+    ],
+    "explanation": "Воланот може и да завибрира.",
+    "en": {
+      "question": "Lane departure warning sounds when:",
+      "answer": "the car crosses the line without indicating",
+      "wrong": [
+        "a door is open",
+        "we are too slow",
+        "it rains"
+      ],
+      "explanation": "The wheel may vibrate too."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Кој систем препознава уморен возач?",
+    "answer": "Систем за следење на внимание",
+    "wrong": [
+      "Клима-уред",
+      "Паркинг-сензор",
+      "Централно заклучување"
+    ],
+    "explanation": "Често покажува шолја кафе.",
+    "en": {
+      "question": "Which system recognises a tired driver?",
+      "answer": "Attention monitoring",
+      "wrong": [
+        "Air conditioning",
+        "The parking sensor",
+        "Central locking"
+      ],
+      "explanation": "It often shows a coffee cup."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Дали помошните системи го заменуваат вниманието на возачот?",
+    "answer": "Не, возачот останува одговорен",
+    "wrong": [
+      "Да, секогаш",
+      "Да, само лете",
+      "Да, на автопат може да се спие"
+    ],
+    "explanation": "Тие само помагаат.",
+    "en": {
+      "question": "Do assistance systems replace the driver's attention?",
+      "answer": "No, the driver stays responsible",
+      "wrong": [
+        "Yes, always",
+        "Yes, but only in summer",
+        "Yes, you may sleep on motorways"
+      ],
+      "explanation": "They only help."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Што означува GPS во автомобилот?",
+    "answer": "Систем за одредување положба со сателити",
+    "wrong": [
+      "Вид гориво",
+      "Марка на гуми",
+      "Радиостаница"
+    ],
+    "explanation": "Навигацијата го користи.",
+    "en": {
+      "question": "What does GPS in a car provide?",
+      "answer": "Position from satellites",
+      "wrong": [
+        "A type of fuel",
+        "A tyre brand",
+        "A radio station"
+      ],
+      "explanation": "Navigation uses it."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Со што се отклучуваат повеќето современи автомобили од далечина?",
+    "answer": "Со копче на клучот",
+    "wrong": [
+      "Со свирење",
+      "Со фенер",
+      "Со воланот"
+    ],
+    "explanation": "Клучот праќа радиосигнал.",
+    "en": {
+      "question": "How are most modern cars unlocked from a distance?",
+      "answer": "With a button on the key",
+      "wrong": [
+        "By whistling",
+        "With a torch",
+        "With the steering wheel"
+      ],
+      "explanation": "The key sends a radio signal."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Што прави Bluetooth во автомобилот?",
+    "answer": "Го поврзува телефонот безжично",
+    "wrong": [
+      "Го лади моторот",
+      "Ги пали светлата",
+      "Ги пумпа гумите"
+    ],
+    "explanation": "За разговор без раце и музика.",
+    "en": {
+      "question": "What does Bluetooth do in a car?",
+      "answer": "Connects the phone wirelessly",
+      "wrong": [
+        "Cools the engine",
+        "Turns on the lights",
+        "Inflates the tyres"
+      ],
+      "explanation": "For hands-free calls and music."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Каде се приклучува телефонот за полнење во автомобилот?",
+    "answer": "На USB-приклучок",
+    "wrong": [
+      "На издувот",
+      "На свеќичката",
+      "На кочницата"
+    ],
+    "explanation": "Некои имаат и безжично полнење.",
+    "en": {
+      "question": "Where do you plug in a phone to charge in a car?",
+      "answer": "A USB port",
+      "wrong": [
+        "The exhaust",
+        "The spark plug",
+        "The brake"
+      ],
+      "explanation": "Some have wireless charging too."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Што покажува таблата со инструменти?",
+    "answer": "Брзина, гориво и предупредувања",
+    "wrong": [
+      "Временска прогноза за година",
+      "Само реклами",
+      "Рецепти"
+    ],
+    "explanation": "Кај новите е често целосно дигитална.",
+    "en": {
+      "question": "What does the instrument panel show?",
+      "answer": "Speed, fuel and warnings",
+      "wrong": [
+        "A yearly weather forecast",
+        "Only adverts",
+        "Recipes"
+      ],
+      "explanation": "In new cars it is often fully digital."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Како се вика главниот компјутер што го управува моторот?",
+    "answer": "ECU",
+    "wrong": [
+      "Wi-Fi",
+      "HDMI",
+      "CD"
+    ],
+    "explanation": "Електронска управувачка единица.",
+    "en": {
+      "question": "What is the main computer controlling the engine?",
+      "answer": "ECU",
+      "wrong": [
+        "Wi-Fi",
+        "HDMI",
+        "CD"
+      ],
+      "explanation": "Electronic control unit."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Сензорот за дожд автоматски ги вклучува:",
+    "answer": "бришачите",
+    "wrong": [
+      "грејачите на седиште",
+      "мигавците",
+      "прозорците"
+    ],
+    "explanation": "Мери светлина одбиена од стаклото.",
+    "en": {
+      "question": "A rain sensor automatically turns on the:",
+      "answer": "wipers",
+      "wrong": [
+        "seat heaters",
+        "indicators",
+        "windows"
+      ],
+      "explanation": "It measures light reflected in the glass."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Сензорот за светлина автоматски ги пали:",
+    "answer": "фаровите",
+    "wrong": [
+      "бришачите",
+      "климата",
+      "сирената"
+    ],
+    "explanation": "Корисно на влез во тунел.",
+    "en": {
+      "question": "A light sensor automatically turns on the:",
+      "answer": "headlights",
+      "wrong": [
+        "wipers",
+        "air conditioning",
+        "horn"
+      ],
+      "explanation": "It helps when entering a tunnel."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Централно заклучување значи дека:",
+    "answer": "сите врати се заклучуваат одеднаш",
+    "wrong": [
+      "се заклучува само средната врата",
+      "воланот не се врти",
+      "клучот е голем"
+    ],
+    "explanation": "Со едно притискање.",
+    "en": {
+      "question": "Central locking means that:",
+      "answer": "all doors lock at once",
+      "wrong": [
+        "only the middle door locks",
+        "the wheel cannot turn",
+        "the key is large"
+      ],
+      "explanation": "One press is enough."
+    }
+  },
+  {
+    "category": "Светла и видливост",
+    "question": "Кој тип светла троши најмалку енергија?",
+    "answer": "LED",
+    "wrong": [
+      "Халогени",
+      "Обични сијалици",
+      "Свеќи"
+    ],
+    "explanation": "И траат многу подолго.",
+    "en": {
+      "question": "Which type of light uses the least energy?",
+      "answer": "LED",
+      "wrong": [
+        "Halogen",
+        "Ordinary bulbs",
+        "Candles"
+      ],
+      "explanation": "They also last much longer."
+    }
+  },
+  {
+    "category": "Светла и видливост",
+    "question": "За што служат дневните светла?",
+    "answer": "Да нѐ видат другите и дење",
+    "wrong": [
+      "Да го осветлат тунелот",
+      "Да го греат моторот",
+      "Да ја мерат светлината"
+    ],
+    "explanation": "Се палат автоматски.",
+    "en": {
+      "question": "What are daytime running lights for?",
+      "answer": "So others see us by day too",
+      "wrong": [
+        "To light up tunnels",
+        "To warm the engine",
+        "To measure light"
+      ],
+      "explanation": "They come on automatically."
+    }
+  },
+  {
+    "category": "Светла и видливост",
+    "question": "Head-up дисплејот прикажува информации:",
+    "answer": "на предното стакло",
+    "wrong": [
+      "на кровот",
+      "на задното седиште",
+      "на тркалото"
+    ],
+    "explanation": "Погледот останува на патот.",
+    "en": {
+      "question": "A head-up display shows information:",
+      "answer": "on the windscreen",
+      "wrong": [
+        "on the ceiling",
+        "on the rear seat",
+        "on the wheel"
+      ],
+      "explanation": "Your eyes stay on the road."
+    }
+  },
+  {
+    "category": "Светла и видливост",
+    "question": "Што го одмрзнува задното стакло?",
+    "answer": "Тенки жици што се загреваат",
+    "wrong": [
+      "Мал чекан",
+      "Бришач со вода",
+      "Вентилатор во багажник"
+    ],
+    "explanation": "Се гледаат како линии на стаклото.",
+    "en": {
+      "question": "What clears ice from the rear window?",
+      "answer": "Thin wires that heat up",
+      "wrong": [
+        "A small hammer",
+        "A wiper with water",
+        "A fan in the boot"
+      ],
+      "explanation": "You can see them as lines in the glass."
+    }
+  },
+  {
+    "category": "Светла и видливост",
+    "question": "Зошто долгото светло им пречи на возачите од спротивната насока?",
+    "answer": "Ги заслепува",
+    "wrong": [
+      "Го крие патот зад нив",
+      "Им го празни акумулаторот",
+      "Им ги гасне светлата"
+    ],
+    "explanation": "Некои возила сами го спуштаат.",
+    "en": {
+      "question": "Why is high beam bad for oncoming drivers?",
+      "answer": "It dazzles them",
+      "wrong": [
+        "It hides the road behind them",
+        "It drains their battery",
+        "It switches off their lights"
+      ],
+      "explanation": "Some cars dip it automatically."
+    }
+  },
+  {
+    "category": "Аеродинамика и материјали",
+    "question": "Зошто спортските автомобили се ниски и заоблени?",
+    "answer": "Воздухот полесно ги обиколува",
+    "wrong": [
+      "За да се кријат",
+      "За повеќе багаж",
+      "За да се потешки"
+    ],
+    "explanation": "Помал отпор на воздухот.",
+    "en": {
+      "question": "Why are sports cars low and rounded?",
+      "answer": "Air flows round them more easily",
+      "wrong": [
+        "To hide",
+        "For more luggage",
+        "To be heavier"
+      ],
+      "explanation": "They have less air resistance."
+    }
+  },
+  {
+    "category": "Аеродинамика и материјали",
+    "question": "За што служи спојлерот на заден дел?",
+    "answer": "Да го притиска возилото кон патот",
+    "wrong": [
+      "Да ја држи регистарската табличка",
+      "Да собира дожд",
+      "Да го скрие издувот"
+    ],
+    "explanation": "Важен е при големи брзини.",
+    "en": {
+      "question": "What is a rear spoiler for?",
+      "answer": "Pressing the car onto the road",
+      "wrong": [
+        "Holding the number plate",
+        "Collecting rain",
+        "Hiding the exhaust"
+      ],
+      "explanation": "It matters at high speed."
+    }
+  },
+  {
+    "category": "Аеродинамика и материјали",
+    "question": "Од што најчесто е каросеријата на обичен автомобил?",
+    "answer": "Од челичен лим",
+    "wrong": [
+      "Од стакло",
+      "Од картон",
+      "Од бакар"
+    ],
+    "explanation": "Кај некои е и од алуминиум.",
+    "en": {
+      "question": "What is an ordinary car's body mostly made of?",
+      "answer": "Sheet steel",
+      "wrong": [
+        "Glass",
+        "Cardboard",
+        "Copper"
+      ],
+      "explanation": "Some use aluminium."
+    }
+  },
+  {
+    "category": "Аеродинамика и материјали",
+    "question": "Кој материјал е лесен, цврст и се користи во суперавтомобили?",
+    "answer": "Карбон (јаглеродни влакна)",
+    "wrong": [
+      "Бетон",
+      "Олово",
+      "Памук"
+    ],
+    "explanation": "Скап е за изработка.",
+    "en": {
+      "question": "Which light, strong material is used in supercars?",
+      "answer": "Carbon fibre",
+      "wrong": [
+        "Concrete",
+        "Lead",
+        "Cotton"
+      ],
+      "explanation": "It is expensive to make."
+    }
+  },
+  {
+    "category": "Аеродинамика и материјали",
+    "question": "Предното стакло не се распрснува во парчиња бидејќи:",
+    "answer": "има пластичен слој меѓу две стакла",
+    "wrong": [
+      "е од мраз",
+      "е од метал",
+      "е многу тенко"
+    ],
+    "explanation": "Ламинирано стакло.",
+    "en": {
+      "question": "A windscreen does not shatter into pieces because:",
+      "answer": "there is a plastic layer between two panes",
+      "wrong": [
+        "it is made of ice",
+        "it is metal",
+        "it is very thin"
+      ],
+      "explanation": "It is laminated glass."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Како се вика возило што може да вози само?",
+    "answer": "Автономно возило",
+    "wrong": [
+      "Половно возило",
+      "Такси",
+      "Караван"
+    ],
+    "explanation": "Сè уште се тестира на многу места.",
+    "en": {
+      "question": "What is a car that can drive itself called?",
+      "answer": "An autonomous car",
+      "wrong": [
+        "A used car",
+        "A taxi",
+        "An estate"
+      ],
+      "explanation": "It is still being tested in many places."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Со што „гледа“ автономното возило?",
+    "answer": "Со камери, радари и сензори",
+    "wrong": [
+      "Со очила",
+      "Со издувот",
+      "Со бришачите"
+    ],
+    "explanation": "Компјутер ги обединува податоците.",
+    "en": {
+      "question": "How does an autonomous car \"see\"?",
+      "answer": "With cameras, radar and sensors",
+      "wrong": [
+        "With glasses",
+        "With the exhaust",
+        "With the wipers"
+      ],
+      "explanation": "A computer combines the data."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што прави системот за автоматско паркирање?",
+    "answer": "Го врти воланот и го сместува возилото",
+    "wrong": [
+      "Плаќа паркинг",
+      "Го мие возилото",
+      "Бара изгубен клуч"
+    ],
+    "explanation": "Возачот го надгледува.",
+    "en": {
+      "question": "What does automatic parking do?",
+      "answer": "Steers the car into the space",
+      "wrong": [
+        "Pays for parking",
+        "Washes the car",
+        "Finds a lost key"
+      ],
+      "explanation": "The driver supervises."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што му помага на возилото да ги чита сообраќајните знаци?",
+    "answer": "Предна камера",
+    "wrong": [
+      "Мерач на масло",
+      "Рачна кочница",
+      "Антена за радио"
+    ],
+    "explanation": "Ограничувањето се прикажува на таблата.",
+    "en": {
+      "question": "What helps a car read traffic signs?",
+      "answer": "A front camera",
+      "wrong": [
+        "An oil gauge",
+        "The handbrake",
+        "The radio aerial"
+      ],
+      "explanation": "The limit is shown on the dashboard."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Кој систем повикува помош по тешка несреќа?",
+    "answer": "eCall",
+    "wrong": [
+      "Bluetooth",
+      "ABS",
+      "Темпомат"
+    ],
+    "explanation": "Автоматски го бира 112 во ЕУ.",
+    "en": {
+      "question": "Which system calls for help after a serious crash?",
+      "answer": "eCall",
+      "wrong": [
+        "Bluetooth",
+        "ABS",
+        "Cruise control"
+      ],
+      "explanation": "It dials 112 automatically in the EU."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Каков звук слушаме ако не го врземе појасот?",
+    "answer": "Пиштење за потсетување",
+    "wrong": [
+      "Аплауз",
+      "Ѕвонење на телефон",
+      "Песна"
+    ],
+    "explanation": "И црвено светло свети.",
+    "en": {
+      "question": "What sound do we hear if a belt is not fastened?",
+      "answer": "A reminder beep",
+      "wrong": [
+        "Applause",
+        "A ringing phone",
+        "A song"
+      ],
+      "explanation": "A red light comes on too."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што покажува апликацијата на телефон за некои нови автомобили?",
+    "answer": "Каде е паркиран и колку гориво има",
+    "wrong": [
+      "Кој го направил патот",
+      "Боја на семафорот",
+      "Возачки испит"
+    ],
+    "explanation": "Може и да се заклучи од далечина.",
+    "en": {
+      "question": "What can a phone app show for some new cars?",
+      "answer": "Where it is parked and how much fuel it has",
+      "wrong": [
+        "Who built the road",
+        "The traffic light's colour",
+        "The driver's exam result"
+      ],
+      "explanation": "It can also lock the car remotely."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што е „старт без клуч“?",
+    "answer": "Клучот е во џеб, а се притиска копче",
+    "wrong": [
+      "Се бутка колата",
+      "Се вика полиција",
+      "Се вози без мотор"
+    ],
+    "explanation": "Возилото го препознава клучот по радиосигнал.",
+    "en": {
+      "question": "What is keyless start?",
+      "answer": "The key stays in your pocket and you press a button",
+      "wrong": [
+        "You push the car",
+        "You call the police",
+        "You drive with no engine"
+      ],
+      "explanation": "The car recognises the key by radio."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што прави греено седиште?",
+    "answer": "Го загрева возачот зиме",
+    "wrong": [
+      "Го суши патот",
+      "Го полни акумулаторот",
+      "Го дига возилото"
+    ],
+    "explanation": "Има електрични греачи внатре.",
+    "en": {
+      "question": "What does a heated seat do?",
+      "answer": "Warms the driver in winter",
+      "wrong": [
+        "Dries the road",
+        "Charges the battery",
+        "Lifts the car"
+      ],
+      "explanation": "It has electric heaters inside."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Каде се наоѓа воздушното перниче на возачот?",
+    "answer": "Во воланот",
+    "wrong": [
+      "Во багажникот",
+      "Под моторот",
+      "На кровната антена"
+    ],
+    "explanation": "Има и странични и завеси.",
+    "en": {
+      "question": "Where is the driver's airbag?",
+      "answer": "In the steering wheel",
+      "wrong": [
+        "In the boot",
+        "Under the engine",
+        "On the roof aerial"
+      ],
+      "explanation": "There are side and curtain airbags too."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Кој го измислил појасот во три точки?",
+    "answer": "Инженер на Volvo",
+    "wrong": [
+      "Пилот на Ferrari",
+      "Хенри Форд",
+      "Карл Бенц"
+    ],
+    "explanation": "Нилс Болин, во 1959 година.",
+    "en": {
+      "question": "Who invented the three-point seat belt?",
+      "answer": "A Volvo engineer",
+      "wrong": [
+        "A Ferrari driver",
+        "Henry Ford",
+        "Karl Benz"
+      ],
+      "explanation": "Nils Bohlin, in 1959."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што ги заштитува бебињата при возење?",
+    "answer": "Посебно седиште свртено наназад",
+    "wrong": [
+      "Обичен појас за возрасни",
+      "Перница",
+      "Скут на возачот"
+    ],
+    "explanation": "Така главата и вратот се потпрени.",
+    "en": {
+      "question": "What protects babies in a car?",
+      "answer": "A special rear-facing seat",
+      "wrong": [
+        "An ordinary adult belt",
+        "A pillow",
+        "The driver's lap"
+      ],
+      "explanation": "It supports the head and neck."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што значи црвената зона на екранот од паркинг-сензорите?",
+    "answer": "Многу сме блиску до пречка",
+    "wrong": [
+      "Имаме слободен пат",
+      "Полн резервоар",
+      "Добра музика"
+    ],
+    "explanation": "Треба веднаш да запреме.",
+    "en": {
+      "question": "What does a red zone on the parking sensor display mean?",
+      "answer": "We are very close to an obstacle",
+      "wrong": [
+        "The way is clear",
+        "The tank is full",
+        "The music is good"
+      ],
+      "explanation": "We should stop at once."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Навигацијата вели „сврти десно“, а има знак забрането. Што правиме?",
+    "answer": "Го почитуваме знакот",
+    "wrong": [
+      "Ја слушаме навигацијата",
+      "Одиме назад по автопат",
+      "Забрзуваме"
+    ],
+    "explanation": "Мапите може да се застарени.",
+    "en": {
+      "question": "The navigation says \"turn right\" but a sign forbids it. What do we do?",
+      "answer": "Obey the sign",
+      "wrong": [
+        "Follow the navigation",
+        "Reverse on the motorway",
+        "Speed up"
+      ],
+      "explanation": "Maps may be out of date."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Зошто гумите се црни?",
+    "answer": "Во гумата се додава саѓа за јачина",
+    "wrong": [
+      "Се бојадисани за убавина",
+      "Се нечисти од патот",
+      "Се направени од јаглен"
+    ],
+    "explanation": "Природната гума е светла.",
+    "en": {
+      "question": "Why are tyres black?",
+      "answer": "Carbon black is added for strength",
+      "wrong": [
+        "They are painted for looks",
+        "They are dirty from the road",
+        "They are made of coal"
+      ],
+      "explanation": "Natural rubber is pale."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што е тахограф?",
+    "answer": "Уред што бележи возење и одмор на камионџии",
+    "wrong": [
+      "Уред за музика",
+      "Вид гума",
+      "Мерач на бензин"
+    ],
+    "explanation": "Со него се спречува преуморно возење.",
+    "en": {
+      "question": "What is a tachograph?",
+      "answer": "A device recording lorry drivers' driving and rest",
+      "wrong": [
+        "A music player",
+        "A type of tyre",
+        "A fuel gauge"
+      ],
+      "explanation": "It helps prevent tired driving."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "За што служи камерата зад предното стакло („дешкамера“)?",
+    "answer": "Да го снима патот пред нас",
+    "wrong": [
+      "Да го грее стаклото",
+      "Да мери гориво",
+      "Да слуша радио"
+    ],
+    "explanation": "Снимката може да помогне по несреќа.",
+    "en": {
+      "question": "What is a dashcam for?",
+      "answer": "Recording the road ahead",
+      "wrong": [
+        "Heating the glass",
+        "Measuring fuel",
+        "Playing the radio"
+      ],
+      "explanation": "The recording may help after a crash."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Огледалото што само се затемнува ноќе помага да:",
+    "answer": "не нѐ заслепуваат фаровите одзади",
+    "wrong": [
+      "се видиме подобро себеси",
+      "штедиме гориво",
+      "го скриеме возилото"
+    ],
+    "explanation": "Има сензор за светлина.",
+    "en": {
+      "question": "A mirror that darkens itself at night helps us to:",
+      "answer": "avoid glare from headlights behind",
+      "wrong": [
+        "see ourselves better",
+        "save fuel",
+        "hide the car"
+      ],
+      "explanation": "It has a light sensor."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што е „хибриден“ автомобил?",
+    "answer": "Автомобил со мотор и електромотор",
+    "wrong": [
+      "Автомобил со две кормила",
+      "Автомобил од две бои",
+      "Автомобил и чамец"
+    ],
+    "explanation": "Троши помалку во град.",
+    "en": {
+      "question": "What is a hybrid car?",
+      "answer": "A car with an engine and an electric motor",
+      "wrong": [
+        "A car with two steering wheels",
+        "A two-colour car",
+        "A car and a boat in one"
+      ],
+      "explanation": "It uses less fuel in town."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Кој пишува програми за автомобилските компјутери?",
+    "answer": "Софтверски инженери",
+    "wrong": [
+      "Лимари",
+      "Возачи на автобус",
+      "Продавачи на гуми"
+    ],
+    "explanation": "Во новите возила има милиони редови код.",
+    "en": {
+      "question": "Who writes programs for car computers?",
+      "answer": "Software engineers",
+      "wrong": [
+        "Panel beaters",
+        "Bus drivers",
+        "Tyre sellers"
+      ],
+      "explanation": "New cars hold millions of lines of code."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што е ажурирање „преку воздух“ кај автомобил?",
+    "answer": "Нова верзија на софтвер преку интернет",
+    "wrong": [
+      "Полнење гуми",
+      "Перење со компресор",
+      "Замена на филтер"
+    ],
+    "explanation": "Не мора да се оди во сервис.",
+    "en": {
+      "question": "What is an \"over-the-air\" update for a car?",
+      "answer": "New software through the internet",
+      "wrong": [
+        "Inflating the tyres",
+        "Cleaning with a compressor",
+        "Changing a filter"
+      ],
+      "explanation": "No garage visit is needed."
+    }
+  }
+]

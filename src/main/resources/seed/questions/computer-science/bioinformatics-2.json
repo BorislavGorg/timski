@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Кој алгоритам наоѓа најдобро глобално порамнување?",
+    "answer": "Нидлман-Вунш",
+    "wrong": [
+      "Смит-Вотерман",
+      "Дијкстра",
+      "Хафман"
+    ],
+    "explanation": "Ги порамнува секвенците по целата должина со динамичко програмирање.",
+    "en": {
+      "question": "Which algorithm finds the best global alignment?",
+      "answer": "Needleman–Wunsch",
+      "wrong": [
+        "Smith–Waterman",
+        "Dijkstra",
+        "Huffman"
+      ],
+      "explanation": "It aligns sequences over their whole length with dynamic programming."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Кога е подобро локално порамнување (Смит-Вотерман)?",
+    "answer": "Кога само дел од секвенците е сличен",
+    "wrong": [
+      "Кога секвенците се сосема исти",
+      "Кога секвенците имаат иста должина",
+      "Кога се споредува само една секвенца"
+    ],
+    "explanation": "На пример, кога две белковини делат еден заеднички домен.",
+    "en": {
+      "question": "When is local alignment (Smith–Waterman) better?",
+      "answer": "When only part of the sequences is similar",
+      "wrong": [
+        "When the sequences are identical",
+        "When the sequences have equal length",
+        "When only one sequence is examined"
+      ],
+      "explanation": "For example, when two proteins share one common domain."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Поени: совпаѓање +1, несовпаѓање −1, празнина −2. Колку поени има порамнувањето ATGC / ATCC?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "0"
+    ],
+    "explanation": "Три совпаѓања и едно несовпаѓање: 3 − 1 = 2.",
+    "en": {
+      "question": "Scores: match +1, mismatch −1, gap −2. What is the score of the alignment ATGC / ATCC?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "4",
+        "0"
+      ],
+      "explanation": "Three matches and one mismatch: 3 − 1 = 2."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Со истите поени (+1, −1, −2), колку поени има ATGC / AT-C?",
+    "answer": "1",
+    "wrong": [
+      "3",
+      "2",
+      "−1"
+    ],
+    "explanation": "Три совпаѓања и една празнина: 3 − 2 = 1.",
+    "en": {
+      "question": "With the same scores (+1, −1, −2), what is the score of ATGC / AT-C?",
+      "answer": "1",
+      "wrong": [
+        "3",
+        "2",
+        "−1"
+      ],
+      "explanation": "Three matches and one gap: 3 − 2 = 1."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Што покажува ниска E-вредност кај BLAST, на пример 1e-50?",
+    "answer": "Сличноста тешко може да е случајна",
+    "wrong": [
+      "Секвенцата е многу кратка",
+      "Пребарувањето не успеало",
+      "Сличноста е околу 50%"
+    ],
+    "explanation": "E-вредноста е очекуван број случајни погодоци со таков резултат.",
+    "en": {
+      "question": "What does a low BLAST E-value such as 1e-50 show?",
+      "answer": "The similarity is hardly due to chance",
+      "wrong": [
+        "The sequence is very short",
+        "The search failed",
+        "The similarity is about 50%"
+      ],
+      "explanation": "The E-value is the expected number of chance hits with such a score."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Зошто BLAST е побрз од целосното динамичко програмирање?",
+    "answer": "Бара кратки точни совпаѓања и само нив ги проширува",
+    "wrong": [
+      "Ги споредува само првите 100 букви",
+      "Користи само една база",
+      "Ги прескокнува сите празнини"
+    ],
+    "explanation": "Може да пропушти некоја слаба сличност, но е многу побрз.",
+    "en": {
+      "question": "Why is BLAST faster than full dynamic programming?",
+      "answer": "It finds short exact matches and extends only those",
+      "wrong": [
+        "It compares only the first 100 letters",
+        "It uses only one base",
+        "It skips all gaps"
+      ],
+      "explanation": "It may miss a weak similarity but is much faster."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Што содржат матриците PAM и BLOSUM?",
+    "answer": "Поени за замена на една аминокиселина со друга",
+    "wrong": [
+      "Цени за празнини во ДНК",
+      "Координати на атоми во белковина",
+      "Зачестеност на гени по хромозом"
+    ],
+    "explanation": "Слични аминокиселини добиваат повисоки поени.",
+    "en": {
+      "question": "What do PAM and BLOSUM matrices contain?",
+      "answer": "Scores for replacing one amino acid with another",
+      "wrong": [
+        "Gap costs in DNA",
+        "Atom coordinates in a protein",
+        "Gene frequency per chromosome"
+      ],
+      "explanation": "Similar amino acids get higher scores."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Која програма се користи за BLAST на белковина против база на белковини?",
+    "answer": "blastp",
+    "wrong": [
+      "blastn",
+      "blastx",
+      "tblastn"
+    ],
+    "explanation": "blastn е за нуклеотиди, а blastx прво го преведува прашањето.",
+    "en": {
+      "question": "Which program is used for BLAST of a protein against a protein database?",
+      "answer": "blastp",
+      "wrong": [
+        "blastn",
+        "blastx",
+        "tblastn"
+      ],
+      "explanation": "blastn is for nucleotides, while blastx first translates the query."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "За што служат алатки како Clustal и MUSCLE?",
+    "answer": "За порамнување на повеќе секвенци одеднаш",
+    "wrong": [
+      "За склопување на геном од парчиња",
+      "За мерење на генска експресија",
+      "За цртање на 3D структури"
+    ],
+    "explanation": "Така се гледа кои позиции се зачувани кај сите видови.",
+    "en": {
+      "question": "What are tools such as Clustal and MUSCLE for?",
+      "answer": "Aligning several sequences at once",
+      "wrong": [
+        "Assembling a genome from pieces",
+        "Measuring gene expression",
+        "Drawing 3D structures"
+      ],
+      "explanation": "They reveal which positions are conserved across species."
+    }
+  },
+  {
+    "category": "Порамнување на секвенци",
+    "question": "Во порамнување на 20 позиции 15 се исти. Колкава е идентичноста?",
+    "answer": "75%",
+    "wrong": [
+      "15%",
+      "20%",
+      "80%"
+    ],
+    "explanation": "15 / 20 = 0,75.",
+    "en": {
+      "question": "In an alignment of 20 positions, 15 are identical. What is the identity?",
+      "answer": "75%",
+      "wrong": [
+        "15%",
+        "20%",
+        "80%"
+      ],
+      "explanation": "15 / 20 = 0.75."
+    }
+  },
+  {
+    "category": "Секвенционирање",
+    "question": "Што се „читања“ (reads) кај секвенционирањето?",
+    "answer": "Кратки делови од прочитана ДНК",
+    "wrong": [
+      "Белешки на лаборантот",
+      "Готови гени со име",
+      "Бројот на пациенти"
+    ],
+    "explanation": "Уредот дава милиони делови што потоа се спојуваат или мапираат.",
+    "en": {
+      "question": "What are reads in sequencing?",
+      "answer": "Short pieces of sequenced DNA",
+      "wrong": [
+        "A technician's notes",
+        "Finished genes with names",
+        "The number of patients"
+      ],
+      "explanation": "A machine gives millions of pieces that are then assembled or mapped."
+    }
+  },
+  {
+    "category": "Секвенционирање",
+    "question": "Што чува FASTQ, а FASTA не?",
+    "answer": "Квалитет на секоја прочитана база",
+    "wrong": [
+      "Име на секвенцата",
+      "Редослед на бази",
+      "3D структура"
+    ],
+    "explanation": "Квалитетот се запишува со по еден знак за секоја база.",
+    "en": {
+      "question": "What does FASTQ store that FASTA does not?",
+      "answer": "The quality of each base read",
+      "wrong": [
+        "The sequence's name",
+        "The order of bases",
+        "The 3D structure"
+      ],
+      "explanation": "Quality is written as one character per base."
+    }
+  },
+  {
+    "category": "Секвенционирање",
+    "question": "Phred-квалитет 30 значи колкава веројатност за грешка?",
+    "answer": "1 на 1000",
+    "wrong": [
+      "1 на 30",
+      "1 на 100",
+      "30 на 100"
+    ],
+    "explanation": "Q = −10 · log₁₀ P, па P = 10⁻³.",
+    "en": {
+      "question": "What error probability does a Phred quality of 30 mean?",
+      "answer": "1 in 1000",
+      "wrong": [
+        "1 in 30",
+        "1 in 100",
+        "30 in 100"
+      ],
+      "explanation": "Q = −10 · log₁₀ P, so P = 10⁻³."
+    }
+  },
+  {
+    "category": "Секвенционирање",
+    "question": "Геном од 5 милиони бази е прочитан со вкупно 150 милиони бази. Колкава е покриеноста?",
+    "answer": "30x",
+    "wrong": [
+      "5x",
+      "150x",
+      "3x"
+    ],
+    "explanation": "150 / 5 = 30: секоја база во просек е прочитана 30 пати.",
+    "en": {
+      "question": "A 5-million-base genome is sequenced with 150 million bases in total. What is the coverage?",
+      "answer": "30x",
+      "wrong": [
+        "5x",
+        "150x",
+        "3x"
+      ],
+      "explanation": "150 / 5 = 30: each base is read 30 times on average."
+    }
+  },
+  {
+    "category": "Секвенционирање",
+    "question": "Што прави програма како BWA или Bowtie?",
+    "answer": "Ги наоѓа местата на читањата во референтен геном",
+    "wrong": [
+      "Ги брише повторените гени",
+      "Предвидува структура на белковина",
+      "Црта филогенетско дрво"
+    ],
+    "explanation": "По мапирањето може да се бараат разлики од референцата.",
+    "en": {
+      "question": "What does a program such as BWA or Bowtie do?",
+      "answer": "It finds where reads belong in a reference genome",
+      "wrong": [
+        "It deletes repeated genes",
+        "It predicts protein structure",
+        "It draws a phylogenetic tree"
+      ],
+      "explanation": "After mapping, differences from the reference can be sought."
+    }
+  },
+  {
+    "category": "Секвенционирање",
+    "question": "Што е de novo склопување?",
+    "answer": "Градење на геном од читања без референца",
+    "wrong": [
+      "Повторно читање на познат геном",
+      "Преведување на ДНК во белковина",
+      "Поправка на оштетена ДНК"
+    ],
+    "explanation": "Користи преклопувања меѓу читањата, како сложувалка.",
+    "en": {
+      "question": "What is de novo assembly?",
+      "answer": "Building a genome from reads without a reference",
+      "wrong": [
+        "Re-reading a known genome",
+        "Translating DNA into protein",
+        "Repairing damaged DNA"
+      ],
+      "explanation": "It uses overlaps between reads, like a jigsaw puzzle."
+    }
+  },
+  {
+    "category": "Секвенционирање",
+    "question": "Во која датотека обично се запишуваат најдени варијанти?",
+    "answer": "VCF",
+    "wrong": [
+      "FASTA",
+      "PDB",
+      "CSV со слики"
+    ],
+    "explanation": "Содржи хромозом, позиција, референтна и нова база.",
+    "en": {
+      "question": "Which file usually records the variants found?",
+      "answer": "VCF",
+      "wrong": [
+        "FASTA",
+        "PDB",
+        "CSV with images"
+      ],
+      "explanation": "It contains the chromosome, position, reference base and new base."
+    }
+  },
+  {
+    "category": "Секвенционирање",
+    "question": "Зошто долгите читања (Nanopore, PacBio) помагаат кај повторени делови?",
+    "answer": "Го опфаќаат целото повторување и околината",
+    "wrong": [
+      "Повторувањата тогаш исчезнуваат",
+      "Имаат нула грешки",
+      "Читаат само еден вид база"
+    ],
+    "explanation": "Кратките читања не можат да покажат каде точно припаѓаат.",
+    "en": {
+      "question": "Why do long reads (Nanopore, PacBio) help with repeats?",
+      "answer": "They span the whole repeat and its surroundings",
+      "wrong": [
+        "Repeats then disappear",
+        "They have zero errors",
+        "They read only one kind of base"
+      ],
+      "explanation": "Short reads cannot show where exactly they belong."
+    }
+  },
+  {
+    "category": "Гени и експресија",
+    "question": "Што мери RNA-seq?",
+    "answer": "Колку се активни гените во примерокот",
+    "wrong": [
+      "Колку хромозоми има клетката",
+      "Колкава е масата на белковините",
+      "Каде се наоѓа клетката"
+    ],
+    "explanation": "Повеќе РНК од еден ген значи поголема експресија.",
+    "en": {
+      "question": "What does RNA-seq measure?",
+      "answer": "How active genes are in a sample",
+      "wrong": [
+        "How many chromosomes a cell has",
+        "The mass of proteins",
+        "Where the cell is located"
+      ],
+      "explanation": "More RNA from a gene means higher expression."
+    }
+  },
+  {
+    "category": "Гени и експресија",
+    "question": "Генот има 200 читања во болно и 50 во здраво ткиво (исти услови). Колкава е промената?",
+    "answer": "4 пати зголемена",
+    "wrong": [
+      "4 пати намалена",
+      "150 пати зголемена",
+      "Нема промена"
+    ],
+    "explanation": "200 / 50 = 4, односно log₂ = 2.",
+    "en": {
+      "question": "A gene has 200 reads in diseased and 50 in healthy tissue (same conditions). What is the change?",
+      "answer": "4 times higher",
+      "wrong": [
+        "4 times lower",
+        "150 times higher",
+        "No change"
+      ],
+      "explanation": "200 / 50 = 4, that is log₂ = 2."
+    }
+  },
+  {
+    "category": "Гени и експресија",
+    "question": "Зошто бројот на читања се нормализира според должината на генот?",
+    "answer": "Подолг ген дава повеќе читања и при иста активност",
+    "wrong": [
+      "Подолгите гени се поважни",
+      "Кратките гени немаат РНК",
+      "Така се отстрануваат мутациите"
+    ],
+    "explanation": "Мерки како TPM ги земаат предвид должината и вкупниот број читања.",
+    "en": {
+      "question": "Why are read counts normalised by gene length?",
+      "answer": "A longer gene gives more reads at equal activity",
+      "wrong": [
+        "Longer genes are more important",
+        "Short genes have no RNA",
+        "It removes mutations"
+      ],
+      "explanation": "Measures such as TPM account for length and total reads."
+    }
+  },
+  {
+    "category": "Гени и експресија",
+    "question": "Што е ORF (отворена рамка за читање)?",
+    "answer": "Дел од почетен до стоп-кодон без прекин",
+    "wrong": [
+      "Празен простор меѓу два гена",
+      "Рамка за сликање на гел",
+      "Почеток на хромозомот"
+    ],
+    "explanation": "Долга ORF укажува дека таму можеби има ген.",
+    "en": {
+      "question": "What is an ORF (open reading frame)?",
+      "answer": "A stretch from start to stop codon without interruption",
+      "wrong": [
+        "The empty space between two genes",
+        "A frame for photographing a gel",
+        "The start of a chromosome"
+      ],
+      "explanation": "A long ORF suggests there may be a gene there."
+    }
+  },
+  {
+    "category": "Гени и експресија",
+    "question": "Колку можни рамки за читање има двоверижна ДНК?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "2",
+      "4"
+    ],
+    "explanation": "По три на секоја верига.",
+    "en": {
+      "question": "How many possible reading frames does double-stranded DNA have?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "2",
+        "4"
+      ],
+      "explanation": "Three on each strand."
+    }
+  },
+  {
+    "category": "Гени и експресија",
+    "question": "Која е обратно комплементарната верига на ATGCC?",
+    "answer": "GGCAT",
+    "wrong": [
+      "TACGG",
+      "CCGTA",
+      "GGCTA"
+    ],
+    "explanation": "Комплементот е TACGG, а потоа се чита одназад.",
+    "en": {
+      "question": "What is the reverse complement of ATGCC?",
+      "answer": "GGCAT",
+      "wrong": [
+        "TACGG",
+        "CCGTA",
+        "GGCTA"
+      ],
+      "explanation": "The complement is TACGG, which is then read backwards."
+    }
+  },
+  {
+    "category": "Гени и експресија",
+    "question": "Што се интроните?",
+    "answer": "Делови што се исекуваат од РНК пред преведувањето",
+    "wrong": [
+      "Делови што секогаш кодираат белковина",
+      "Крајни делови на хромозомот",
+      "Гени само кај бактерии"
+    ],
+    "explanation": "Егзоните остануваат и се спојуваат.",
+    "en": {
+      "question": "What are introns?",
+      "answer": "Parts cut out of RNA before translation",
+      "wrong": [
+        "Parts that always encode protein",
+        "The end sections of a chromosome",
+        "Genes found only in bacteria"
+      ],
+      "explanation": "Exons remain and are joined together."
+    }
+  },
+  {
+    "category": "Гени и експресија",
+    "question": "Колкава е вкупната должина на зрелата mRNA ако егзоните се 100, 150 и 50 бази, а интроните 500 и 900?",
+    "answer": "300",
+    "wrong": [
+      "1700",
+      "1400",
+      "600"
+    ],
+    "explanation": "Се собираат само егзоните.",
+    "en": {
+      "question": "How long is the mature mRNA if the exons are 100, 150 and 50 bases and the introns 500 and 900?",
+      "answer": "300",
+      "wrong": [
+        "1700",
+        "1400",
+        "600"
+      ],
+      "explanation": "Only the exons are added."
+    }
+  },
+  {
+    "category": "Еволуција и сродство",
+    "question": "Што се ортолози?",
+    "answer": "Гени со заедничко потекло во различни видови",
+    "wrong": [
+      "Гени удвоени во ист вид",
+      "Гени без никаква функција",
+      "Гени на ист хромозом"
+    ],
+    "explanation": "Паралозите настануваат со удвојување во еден геном.",
+    "en": {
+      "question": "What are orthologs?",
+      "answer": "Genes of common origin in different species",
+      "wrong": [
+        "Genes duplicated within one species",
+        "Genes with no function",
+        "Genes on the same chromosome"
+      ],
+      "explanation": "Paralogs arise by duplication within a genome."
+    }
+  },
+  {
+    "category": "Еволуција и сродство",
+    "question": "Што претставува bootstrap-вредност 95 на гранка од дрво?",
+    "answer": "Гранката се појавила во 95% од повторените анализи",
+    "wrong": [
+      "Гранката е стара 95 милиони години",
+      "Постојат 95 разлики",
+      "Точноста на секвенционирањето е 95%"
+    ],
+    "explanation": "Повисока вредност значи поголема доверба во таа група.",
+    "en": {
+      "question": "What does a bootstrap value of 95 on a tree branch mean?",
+      "answer": "The branch appeared in 95% of resampled analyses",
+      "wrong": [
+        "The branch is 95 million years old",
+        "There are 95 differences",
+        "Sequencing accuracy is 95%"
+      ],
+      "explanation": "A higher value means more confidence in that group."
+    }
+  },
+  {
+    "category": "Еволуција и сродство",
+    "question": "Растојанијата се A–B 2, A–C 8, B–C 8. Кои два вида прво ги спојува UPGMA?",
+    "answer": "A и B",
+    "wrong": [
+      "A и C",
+      "B и C",
+      "Сите три одеднаш"
+    ],
+    "explanation": "Се избира парот со најмало растојание.",
+    "en": {
+      "question": "The distances are A–B 2, A–C 8, B–C 8. Which two species does UPGMA join first?",
+      "answer": "A and B",
+      "wrong": [
+        "A and C",
+        "B and C",
+        "All three at once"
+      ],
+      "explanation": "The pair with the smallest distance is chosen."
+    }
+  },
+  {
+    "category": "Еволуција и сродство",
+    "question": "За што служи надворешната група (outgroup) во дрво?",
+    "answer": "За да се постави коренот",
+    "wrong": [
+      "За да се зголеми бројот на гени",
+      "За да се провери квалитетот на читањата",
+      "За да се избегнат празнини"
+    ],
+    "explanation": "Таа е далечен сродник на сите други видови во анализата.",
+    "en": {
+      "question": "What is an outgroup used for in a tree?",
+      "answer": "Placing the root",
+      "wrong": [
+        "Increasing the number of genes",
+        "Checking read quality",
+        "Avoiding gaps"
+      ],
+      "explanation": "It is a distant relative of all other species in the analysis."
+    }
+  },
+  {
+    "category": "Еволуција и сродство",
+    "question": "Зошто синонимна мутација не ја менува белковината?",
+    "answer": "Новиот кодон ја дава истата аминокиселина",
+    "wrong": [
+      "Мутацијата е надвор од геномот",
+      "Рибозомот ја поправа грешката",
+      "Генот веднаш се исклучува"
+    ],
+    "explanation": "Генетскиот код е излишен: повеќе кодони за иста аминокиселина.",
+    "en": {
+      "question": "Why does a synonymous mutation not change the protein?",
+      "answer": "The new codon gives the same amino acid",
+      "wrong": [
+        "The mutation is outside the genome",
+        "The ribosome repairs the error",
+        "The gene is switched off at once"
+      ],
+      "explanation": "The genetic code is redundant: several codons per amino acid."
+    }
+  },
+  {
+    "category": "Еволуција и сродство",
+    "question": "Бришење на 1 база на почетокот на генот обично е полошо од бришење на 3. Зошто?",
+    "answer": "Ја поместува рамката на читање",
+    "wrong": [
+      "Брише цел хромозом",
+      "Го менува бројот на гени",
+      "Создава нов вид"
+    ],
+    "explanation": "По бришење на 3 бази недостига само една аминокиселина.",
+    "en": {
+      "question": "Deleting 1 base early in a gene is usually worse than deleting 3. Why?",
+      "answer": "It shifts the reading frame",
+      "wrong": [
+        "It deletes a whole chromosome",
+        "It changes the number of genes",
+        "It creates a new species"
+      ],
+      "explanation": "After deleting 3 bases only one amino acid is missing."
+    }
+  },
+  {
+    "category": "Структура на белковини",
+    "question": "Што е примарна структура на белковина?",
+    "answer": "Редоследот на аминокиселини",
+    "wrong": [
+      "Спиралите и листовите",
+      "Целиот 3D облик",
+      "Составот од повеќе вериги"
+    ],
+    "explanation": "Секундарна се спиралите и листовите, а терцијарна целиот облик.",
+    "en": {
+      "question": "What is a protein's primary structure?",
+      "answer": "The order of amino acids",
+      "wrong": [
+        "The helices and sheets",
+        "The whole 3D shape",
+        "The assembly of several chains"
+      ],
+      "explanation": "Helices and sheets are secondary, the whole shape is tertiary."
+    }
+  },
+  {
+    "category": "Структура на белковини",
+    "question": "Што постигна AlphaFold2 во 2020 година?",
+    "answer": "Предвиди структури на белковини со голема точност",
+    "wrong": [
+      "Прочита прв човечки геном",
+      "Создаде вештачка клетка",
+      "Излечи наследна болест"
+    ],
+    "explanation": "Авторите добија дел од Нобеловата награда за хемија во 2024.",
+    "en": {
+      "question": "What did AlphaFold2 achieve in 2020?",
+      "answer": "It predicted protein structures with great accuracy",
+      "wrong": [
+        "It read the first human genome",
+        "It created an artificial cell",
+        "It cured a hereditary disease"
+      ],
+      "explanation": "Its authors shared the 2024 Nobel Prize in Chemistry."
+    }
+  },
+  {
+    "category": "Структура на белковини",
+    "question": "Што е молекуларно вклопување (docking)?",
+    "answer": "Предвидување како лек се врзува за белковина",
+    "wrong": [
+      "Спојување на два хромозома",
+      "Чување примероци на ладно",
+      "Преведување на РНК"
+    ],
+    "explanation": "Така компјутерот може да провери милиони соединенија пред лабораторија.",
+    "en": {
+      "question": "What is molecular docking?",
+      "answer": "Predicting how a drug binds to a protein",
+      "wrong": [
+        "Joining two chromosomes",
+        "Keeping samples cold",
+        "Translating RNA"
+      ],
+      "explanation": "A computer can screen millions of compounds before the laboratory."
+    }
+  },
+  {
+    "category": "Код и алгоритми",
+    "question": "Што пресметува кодот?\n```\ns = \"GGCAT\"\nprint((s.count(\"G\") + s.count(\"C\")) / len(s))\n```",
+    "answer": "0.6",
+    "wrong": [
+      "0.4",
+      "3",
+      "0.5"
+    ],
+    "explanation": "Има две G и едно C: 3 / 5 = 0.6.",
+    "en": {
+      "question": "What does the code compute?\n```\ns = \"GGCAT\"\nprint((s.count(\"G\") + s.count(\"C\")) / len(s))\n```",
+      "answer": "0.6",
+      "wrong": [
+        "0.4",
+        "3",
+        "0.5"
+      ],
+      "explanation": "There are two G and one C: 3 / 5 = 0.6."
+    }
+  },
+  {
+    "category": "Код и алгоритми",
+    "question": "Што печати кодот?\n```\ns = \"ATGGCC\"\nprint([s[i:i+3] for i in range(0, len(s), 3)])\n```",
+    "answer": "`['ATG', 'GCC']`",
+    "wrong": [
+      "`['ATG', 'TGG', 'GGC', 'GCC']`",
+      "`['A', 'T', 'G']`",
+      "`['AT', 'GG', 'CC']`"
+    ],
+    "explanation": "Секвенцата се дели на кодони со чекор 3.",
+    "en": {
+      "question": "What does the code print?\n```\ns = \"ATGGCC\"\nprint([s[i:i+3] for i in range(0, len(s), 3)])\n```",
+      "answer": "`['ATG', 'GCC']`",
+      "wrong": [
+        "`['ATG', 'TGG', 'GGC', 'GCC']`",
+        "`['A', 'T', 'G']`",
+        "`['AT', 'GG', 'CC']`"
+      ],
+      "explanation": "The sequence is split into codons with a step of 3."
+    }
+  },
+  {
+    "category": "Код и алгоритми",
+    "question": "Колку различни k-мери со должина 3 се можни во ДНК?",
+    "answer": "64",
+    "wrong": [
+      "12",
+      "27",
+      "81"
+    ],
+    "explanation": "4³ = 64.",
+    "en": {
+      "question": "How many different k-mers of length 3 are possible in DNA?",
+      "answer": "64",
+      "wrong": [
+        "12",
+        "27",
+        "81"
+      ],
+      "explanation": "4³ = 64."
+    }
+  },
+  {
+    "category": "Код и алгоритми",
+    "question": "Колку k-мери со k = 4 има во секвенца од 10 бази?",
+    "answer": "7",
+    "wrong": [
+      "10",
+      "4",
+      "6"
+    ],
+    "explanation": "L − k + 1 = 10 − 4 + 1.",
+    "en": {
+      "question": "How many k-mers with k = 4 are in a sequence of 10 bases?",
+      "answer": "7",
+      "wrong": [
+        "10",
+        "4",
+        "6"
+      ],
+      "explanation": "L − k + 1 = 10 − 4 + 1."
+    }
+  },
+  {
+    "category": "Код и алгоритми",
+    "question": "Што печати кодот?\n```\ncomp = {\"A\":\"T\",\"T\":\"A\",\"G\":\"C\",\"C\":\"G\"}\nprint(\"\".join(comp[b] for b in reversed(\"AAC\")))\n```",
+    "answer": "GTT",
+    "wrong": [
+      "TTG",
+      "CAA",
+      "AAC"
+    ],
+    "explanation": "Одназад е CAA, а комплементот на C, A, A е G, T, T.",
+    "en": {
+      "question": "What does the code print?\n```\ncomp = {\"A\":\"T\",\"T\":\"A\",\"G\":\"C\",\"C\":\"G\"}\nprint(\"\".join(comp[b] for b in reversed(\"AAC\")))\n```",
+      "answer": "GTT",
+      "wrong": [
+        "TTG",
+        "CAA",
+        "AAC"
+      ],
+      "explanation": "Backwards it is CAA, and the complement of C, A, A is G, T, T."
+    }
+  },
+  {
+    "category": "Код и алгоритми",
+    "question": "Зошто се користи Snakemake или Nextflow?",
+    "answer": "За анализата да може точно да се повтори",
+    "wrong": [
+      "За цртање на белковини",
+      "За пишување лабораториски дневник рачно",
+      "За чување на лозинки"
+    ],
+    "explanation": "Чекорите се запишани и се извршуваат само тие што се потребни.",
+    "en": {
+      "question": "Why use Snakemake or Nextflow?",
+      "answer": "So that an analysis can be repeated exactly",
+      "wrong": [
+        "For drawing proteins",
+        "For writing a lab diary by hand",
+        "For storing passwords"
+      ],
+      "explanation": "The steps are recorded and only the necessary ones are run."
+    }
+  },
+  {
+    "category": "Код и алгоритми",
+    "question": "Од 20 000 тестирани гени 1000 имаат p < 0,05. Зошто мора корекција за повеќе тестови?",
+    "answer": "Околу 1000 би се појавиле и случајно",
+    "wrong": [
+      "Гените не може да се бројат",
+      "p-вредноста секогаш е погрешна",
+      "Примероците се премногу"
+    ],
+    "explanation": "20 000 · 0,05 = 1000, па резултатот може да е само шум.",
+    "en": {
+      "question": "Of 20,000 genes tested, 1000 have p < 0.05. Why is multiple testing correction needed?",
+      "answer": "About 1000 would appear by chance alone",
+      "wrong": [
+        "Genes cannot be counted",
+        "The p-value is always wrong",
+        "There are too many samples"
+      ],
+      "explanation": "20,000 · 0.05 = 1000, so the result may be mere noise."
+    }
+  },
+  {
+    "category": "Варијанти и популации",
+    "question": "Што е SNP?",
+    "answer": "Разлика од една база меѓу поединци",
+    "wrong": [
+      "Дупликат на цел хромозом",
+      "Краток протеин",
+      "Програма за секвенционирање"
+    ],
+    "explanation": "Кај човекот има милиони вакви места.",
+    "en": {
+      "question": "What is a SNP?",
+      "answer": "A single-base difference between individuals",
+      "wrong": [
+        "A duplicate of a whole chromosome",
+        "A short protein",
+        "A sequencing program"
+      ],
+      "explanation": "Humans have millions of such positions."
+    }
+  },
+  {
+    "category": "Варијанти и популации",
+    "question": "На една позиција 14 читања имаат A, а 16 имаат G. Каков е веројатно генотипот?",
+    "answer": "A/G, хетерозигот",
+    "wrong": [
+      "A/A, хомозигот",
+      "G/G, хомозигот",
+      "Не може да се дознае ништо"
+    ],
+    "explanation": "Приближно еднаков број читања укажува на двете верзии.",
+    "en": {
+      "question": "At one position 14 reads show A and 16 show G. What is the likely genotype?",
+      "answer": "A/G, heterozygous",
+      "wrong": [
+        "A/A, homozygous",
+        "G/G, homozygous",
+        "Nothing can be concluded"
+      ],
+      "explanation": "Roughly equal read counts point to both versions."
+    }
+  },
+  {
+    "category": "Варијанти и популации",
+    "question": "На позиција има 40 читања, од кои 1 е различно. Што е највероватно?",
+    "answer": "Грешка при секвенционирање",
+    "wrong": [
+      "Хетерозиготна мутација",
+      "Хомозиготна мутација",
+      "Недостига хромозом"
+    ],
+    "explanation": "Кај хетерозигот би се очекувале околу 20 различни читања.",
+    "en": {
+      "question": "At a position with 40 reads, 1 differs. What is most likely?",
+      "answer": "A sequencing error",
+      "wrong": [
+        "A heterozygous mutation",
+        "A homozygous mutation",
+        "A missing chromosome"
+      ],
+      "explanation": "A heterozygote would show about 20 differing reads."
+    }
+  },
+  {
+    "category": "Варијанти и популации",
+    "question": "Во популација честотата на алелот A е 0,7. Колкав дел е очекуван AA при Харди-Вајнбергова рамнотежа?",
+    "answer": "0,49",
+    "wrong": [
+      "0,7",
+      "0,42",
+      "0,09"
+    ],
+    "explanation": "p² = 0,7 · 0,7 = 0,49.",
+    "en": {
+      "question": "In a population the frequency of allele A is 0.7. What share of AA is expected at Hardy–Weinberg equilibrium?",
+      "answer": "0.49",
+      "wrong": [
+        "0.7",
+        "0.42",
+        "0.09"
+      ],
+      "explanation": "p² = 0.7 · 0.7 = 0.49."
+    }
+  },
+  {
+    "category": "Варијанти и популации",
+    "question": "Што истражува GWAS?",
+    "answer": "Врска меѓу варијанти во геномот и особина",
+    "wrong": [
+      "Движење на белковини во клетката",
+      "Брзина на секвенционирање",
+      "Состав на почвата"
+    ],
+    "explanation": "Се споредуваат илјадници луѓе со и без одредена болест.",
+    "en": {
+      "question": "What does a GWAS study?",
+      "answer": "Links between genome variants and a trait",
+      "wrong": [
+        "Movement of proteins in the cell",
+        "Sequencing speed",
+        "The composition of soil"
+      ],
+      "explanation": "Thousands of people with and without a disease are compared."
+    }
+  },
+  {
+    "category": "Варијанти и популации",
+    "question": "Што испитува метагеномиката?",
+    "answer": "ДНК на сите микроорганизми во примерок",
+    "wrong": [
+      "Само човечки геном",
+      "Еден ген кај повеќе луѓе",
+      "Структура на еден протеин"
+    ],
+    "explanation": "На пример, цревна микрофлора или примерок од почва, без одгледување во лабораторија.",
+    "en": {
+      "question": "What does metagenomics study?",
+      "answer": "DNA of all microorganisms in a sample",
+      "wrong": [
+        "Only the human genome",
+        "One gene in many people",
+        "The structure of one protein"
+      ],
+      "explanation": "For example gut flora or a soil sample, without growing cultures in the lab."
+    }
+  },
+  {
+    "category": "Варијанти и популации",
+    "question": "Кој ген често се користи за препознавање на бактерии во примерок?",
+    "answer": "16S rRNA",
+    "wrong": [
+      "Инсулин",
+      "Хемоглобин",
+      "BRCA1"
+    ],
+    "explanation": "Го имаат сите бактерии, а делови од него се различни по вид.",
+    "en": {
+      "question": "Which gene is often used to identify bacteria in a sample?",
+      "answer": "16S rRNA",
+      "wrong": [
+        "Insulin",
+        "Haemoglobin",
+        "BRCA1"
+      ],
+      "explanation": "All bacteria have it, and parts of it differ between species."
+    }
+  },
+  {
+    "category": "Варијанти и популации",
+    "question": "Мутации во BRCA1 и BRCA2 го зголемуваат ризикот од:",
+    "answer": "рак на дојка и јајници",
+    "wrong": [
+      "далтонизам",
+      "хемофилија",
+      "дијабетес тип 1"
+    ],
+    "explanation": "Овие гени помагаат во поправка на ДНК.",
+    "en": {
+      "question": "Mutations in BRCA1 and BRCA2 increase the risk of:",
+      "answer": "breast and ovarian cancer",
+      "wrong": [
+        "colour blindness",
+        "haemophilia",
+        "type 1 diabetes"
+      ],
+      "explanation": "These genes help repair DNA."
+    }
+  }
+]

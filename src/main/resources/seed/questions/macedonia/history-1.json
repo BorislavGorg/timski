@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Историја",
+    "question": "Кој датум се слави како Ден на независноста?",
+    "answer": "8 Септември",
+    "wrong": [
+      "2 Август",
+      "11 Октомври",
+      "23 Октомври"
+    ],
+    "explanation": "На 8 септември 1991 година граѓаните на референдум гласаа за самостојна и независна држава.",
+    "en": {
+      "question": "Which date is celebrated as Independence Day in Macedonia?",
+      "answer": "8 September",
+      "wrong": [
+        "2 August",
+        "11 October",
+        "23 October"
+      ],
+      "explanation": "On 8 September 1991 citizens voted in a referendum for an independent state."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој датум се слави Илинден?",
+    "answer": "2 Август",
+    "wrong": [
+      "8 Септември",
+      "11 Октомври",
+      "24 Мај"
+    ],
+    "explanation": "На Илинден, 2 август 1903, започна Илинденското востание. На истиот датум во 1944 се одржа Првото заседание на АСНОМ.",
+    "en": {
+      "question": "On which date is Ilinden celebrated?",
+      "answer": "2 August",
+      "wrong": [
+        "8 September",
+        "11 October",
+        "24 May"
+      ],
+      "explanation": "On Ilinden, 2 August 1903, the Ilinden Uprising began. On the same date in 1944 the First Session of ASNOM was held."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во кој град е прогласена Крушевската Република во 1903 година?",
+    "answer": "Крушево",
+    "wrong": [
+      "Битола",
+      "Прилеп",
+      "Охрид"
+    ],
+    "explanation": "За време на Илинденското востание, востаниците го ослободија Крушево и прогласија република, која траеше десетина дена.",
+    "en": {
+      "question": "In which town was the Kruševo Republic proclaimed in 1903?",
+      "answer": "Kruševo",
+      "wrong": [
+        "Bitola",
+        "Prilep",
+        "Ohrid"
+      ],
+      "explanation": "During the Ilinden Uprising, the rebels liberated Kruševo and proclaimed a republic that lasted about ten days."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во која година се случи Илинденското востание?",
+    "answer": "1903",
+    "wrong": [
+      "1878",
+      "1912",
+      "1941"
+    ],
+    "explanation": "Илинденското востание против Османлиската Империја избувна на 2 август 1903 година.",
+    "en": {
+      "question": "In which year did the Ilinden Uprising take place?",
+      "answer": "1903",
+      "wrong": [
+        "1878",
+        "1912",
+        "1941"
+      ],
+      "explanation": "The Ilinden Uprising against the Ottoman Empire broke out on 2 August 1903."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кои браќа ја создадоа глаголицата, првото словенско писмо?",
+    "answer": "Кирил и Методиј",
+    "wrong": [
+      "Климент и Наум",
+      "Браќата Миладиновци",
+      "Браќата Манаки"
+    ],
+    "explanation": "Кирил и Методиј, браќата од Солун, во 9 век ја создадоа глаголицата. Климент и Наум беа нивни ученици.",
+    "en": {
+      "question": "Which brothers created Glagolitic, the first Slavic alphabet?",
+      "answer": "Cyril and Methodius",
+      "wrong": [
+        "Clement and Naum",
+        "The Miladinov brothers",
+        "The Manaki brothers"
+      ],
+      "explanation": "Cyril and Methodius, brothers from Thessaloniki, created Glagolitic in the 9th century. Clement and Naum were their students."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Што се одбележува на 11 Октомври?",
+    "answer": "Почетокот на востанието против фашизмот (1941)",
+    "wrong": [
+      "Денот на независноста",
+      "Илинденското востание",
+      "Денот на Кирил и Методиј"
+    ],
+    "explanation": "На 11 октомври 1941 година во Прилеп и Куманово започна народното востание против фашистичката окупација.",
+    "en": {
+      "question": "What is commemorated on 11 October?",
+      "answer": "The start of the uprising against fascism (1941)",
+      "wrong": [
+        "Independence Day",
+        "The Ilinden Uprising",
+        "The day of Cyril and Methodius"
+      ],
+      "explanation": "On 11 October 1941 the people's uprising against the fascist occupation began in Prilep and Kumanovo."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој празник се слави на 24 Мај?",
+    "answer": "Денот на сесловенските просветители Кирил и Методиј",
+    "wrong": [
+      "Денот на независноста",
+      "Денот на трудот",
+      "Денот на Уставот"
+    ],
+    "explanation": "На 24 Мај се одбележува делото на Кирил и Методиј, создавачите на словенската писменост.",
+    "en": {
+      "question": "Which holiday is celebrated on 24 May?",
+      "answer": "The day of the Slavic educators Cyril and Methodius",
+      "wrong": [
+        "Independence Day",
+        "Labour Day",
+        "Constitution Day"
+      ],
+      "explanation": "24 May honours the work of Cyril and Methodius, the creators of Slavic literacy."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во која година Македонија стана независна држава?",
+    "answer": "1991",
+    "wrong": [
+      "1945",
+      "1993",
+      "2001"
+    ],
+    "explanation": "Независноста е прогласена по референдумот на 8 септември 1991. Во 1993 година државата стана членка на ОН.",
+    "en": {
+      "question": "In which year did Macedonia become an independent state?",
+      "answer": "1991",
+      "wrong": [
+        "1945",
+        "1993",
+        "2001"
+      ],
+      "explanation": "Independence was declared after the referendum of 8 September 1991. In 1993 the country became a member of the UN."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој бил таткото на Александар Македонски?",
+    "answer": "Филип II",
+    "wrong": [
+      "Аминта III",
+      "Пердика III",
+      "Архелај"
+    ],
+    "explanation": "Филип II го зајакна античкото Македонско Кралство, а Александар го наследи во 336 п.н.е.",
+    "en": {
+      "question": "Who was the father of Alexander the Great?",
+      "answer": "Philip II",
+      "wrong": [
+        "Amyntas III",
+        "Perdiccas III",
+        "Archelaus"
+      ],
+      "explanation": "Philip II strengthened the ancient Kingdom of Macedon, and Alexander succeeded him in 336 BC."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој славен филозоф бил учител на младиот Александар Македонски?",
+    "answer": "Аристотел",
+    "wrong": [
+      "Платон",
+      "Сократ",
+      "Питагора"
+    ],
+    "explanation": "Аристотел го подучувал Александар неколку години, од неговата 13. година.",
+    "en": {
+      "question": "Which famous philosopher was the teacher of the young Alexander the Great?",
+      "answer": "Aristotle",
+      "wrong": [
+        "Plato",
+        "Socrates",
+        "Pythagoras"
+      ],
+      "explanation": "Aristotle taught Alexander for several years, from the age of 13."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Како се викал познатиот коњ на Александар Македонски?",
+    "answer": "Буцефал",
+    "wrong": [
+      "Пегаз",
+      "Маренго",
+      "Инцитатус"
+    ],
+    "explanation": "Според преданието, само младиот Александар успеал да го скроти Буцефал.",
+    "en": {
+      "question": "What was the name of Alexander the Great's famous horse?",
+      "answer": "Bucephalus",
+      "wrong": [
+        "Pegasus",
+        "Marengo",
+        "Incitatus"
+      ],
+      "explanation": "According to legend, only the young Alexander managed to tame Bucephalus."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој познат град во Египет го основал Александар Македонски?",
+    "answer": "Александрија",
+    "wrong": [
+      "Каиро",
+      "Луксор",
+      "Гиза"
+    ],
+    "explanation": "Александрија подоцна стана еден од најважните градови на античкиот свет.",
+    "en": {
+      "question": "Which famous city in Egypt did Alexander the Great found?",
+      "answer": "Alexandria",
+      "wrong": [
+        "Cairo",
+        "Luxor",
+        "Giza"
+      ],
+      "explanation": "Alexandria later became one of the most important cities of the ancient world."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "До која далечна земја на исток стигнале походите на Александар Македонски?",
+    "answer": "Индија",
+    "wrong": [
+      "Кина",
+      "Јапонија",
+      "Арабија"
+    ],
+    "explanation": "Војската на Александар стигнала до реката Инд и ја преминала.",
+    "en": {
+      "question": "Which distant land in the east did the campaigns of Alexander the Great reach?",
+      "answer": "India",
+      "wrong": [
+        "China",
+        "Japan",
+        "Arabia"
+      ],
+      "explanation": "Alexander's army reached the River Indus and crossed it."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Против која голема империја војувал Александар Македонски?",
+    "answer": "Персиската Империја",
+    "wrong": [
+      "Римската Империја",
+      "Египетското Царство",
+      "Кинеското Царство"
+    ],
+    "explanation": "Александар го победи персискиот цар Дариј III и го освои неговото царство.",
+    "en": {
+      "question": "Against which great empire did Alexander the Great go to war?",
+      "answer": "The Persian Empire",
+      "wrong": [
+        "The Roman Empire",
+        "The Egyptian Kingdom",
+        "The Chinese Empire"
+      ],
+      "explanation": "Alexander defeated the Persian king Darius III and conquered his empire."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој античкиот владетел создал една од најголемите империи во стариот свет, од Балканот до Индија?",
+    "answer": "Александар Македонски",
+    "wrong": [
+      "Јулиј Цезар",
+      "Дариј III",
+      "Ханибал"
+    ],
+    "explanation": "Својата империја Александар ја создаде за само единаесет години.",
+    "en": {
+      "question": "Which ancient ruler created one of the largest empires of the old world, from the Balkans to India?",
+      "answer": "Alexander the Great",
+      "wrong": [
+        "Julius Caesar",
+        "Darius III",
+        "Hannibal"
+      ],
+      "explanation": "Alexander created his empire in only eleven years."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "На колку години починал Александар Македонски?",
+    "answer": "32",
+    "wrong": [
+      "45",
+      "27",
+      "60"
+    ],
+    "explanation": "Александар е роден во 356, а починал во 323 година пред нашата ера.",
+    "en": {
+      "question": "At what age did Alexander the Great die?",
+      "answer": "32",
+      "wrong": [
+        "45",
+        "27",
+        "60"
+      ],
+      "explanation": "Alexander was born in 356 BC and died in 323 BC."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во кој век пред нашата ера живеел Александар Македонски?",
+    "answer": "IV век",
+    "wrong": [
+      "II век",
+      "VI век",
+      "I век"
+    ],
+    "explanation": "Александар владеел од 336 до 323 година пред нашата ера.",
+    "en": {
+      "question": "In which century BC did Alexander the Great live?",
+      "answer": "4th century",
+      "wrong": [
+        "2nd century",
+        "6th century",
+        "1st century"
+      ],
+      "explanation": "Alexander ruled from 336 to 323 BC."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој град бил престолнина на античка Македонија во времето на Филип II и Александар?",
+    "answer": "Пела",
+    "wrong": [
+      "Атина",
+      "Спарта",
+      "Вавилон"
+    ],
+    "explanation": "Во Пела е роден и Александар Македонски.",
+    "en": {
+      "question": "Which city was the capital of ancient Macedonia in the time of Philip II and Alexander?",
+      "answer": "Pella",
+      "wrong": [
+        "Athens",
+        "Sparta",
+        "Babylon"
+      ],
+      "explanation": "Alexander the Great was also born in Pella."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Како се вика познатиот јазол што Александар Македонски, според легендата, го пресекол со меч?",
+    "answer": "Гордиев јазол",
+    "wrong": [
+      "Херкулов јазол",
+      "Морнарски јазол",
+      "Персиски јазол"
+    ],
+    "explanation": "Според пророштвото, тој што ќе го разврзе јазолот ќе владее со Азија.",
+    "en": {
+      "question": "What is the famous knot that Alexander the Great, according to legend, cut with a sword?",
+      "answer": "The Gordian Knot",
+      "wrong": [
+        "The Knot of Hercules",
+        "The Sailor's Knot",
+        "The Persian Knot"
+      ],
+      "explanation": "According to the prophecy, whoever untied the knot would rule Asia."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Од кој град потекнувале браќата Кирил и Методиј?",
+    "answer": "Солун",
+    "wrong": [
+      "Охрид",
+      "Цариград",
+      "Скопје"
+    ],
+    "explanation": "Затоа често се нарекуваат „Солунските браќа“.",
+    "en": {
+      "question": "Which city were the brothers Cyril and Methodius from?",
+      "answer": "Thessaloniki",
+      "wrong": [
+        "Ohrid",
+        "Constantinople",
+        "Skopje"
+      ],
+      "explanation": "That is why they are often called the \"Thessaloniki brothers\"."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "По кого е именувано кирилското писмо?",
+    "answer": "Свети Кирил",
+    "wrong": [
+      "Свети Климент",
+      "Свети Наум",
+      "Свети Методиј"
+    ],
+    "explanation": "Кирилицата ја создале учениците на Кирил и Методиј и ја именувале во чест на својот учител.",
+    "en": {
+      "question": "After whom is the Cyrillic alphabet named?",
+      "answer": "Saint Cyril",
+      "wrong": [
+        "Saint Clement",
+        "Saint Naum",
+        "Saint Methodius"
+      ],
+      "explanation": "Cyrillic was created by the students of Cyril and Methodius, who named it in honour of their teacher."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во кој век живееле Кирил и Методиј?",
+    "answer": "IX век",
+    "wrong": [
+      "VI век",
+      "XII век",
+      "XV век"
+    ],
+    "explanation": "Нивната мисија во Велика Моравија започна во 863 година.",
+    "en": {
+      "question": "In which century did Cyril and Methodius live?",
+      "answer": "9th century",
+      "wrong": [
+        "6th century",
+        "12th century",
+        "15th century"
+      ],
+      "explanation": "Their mission in Great Moravia began in 863."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кое словенско писмо е постаро: глаголицата или кирилицата?",
+    "answer": "Глаголицата",
+    "wrong": [
+      "Кирилицата",
+      "Настанале во ист ден",
+      "Ниту едното не е словенско"
+    ],
+    "explanation": "Глаголицата ја создал Кирил, а кирилицата настанала подоцна, во кругот на неговите ученици.",
+    "en": {
+      "question": "Which Slavic alphabet is older: Glagolitic or Cyrillic?",
+      "answer": "Glagolitic",
+      "wrong": [
+        "Cyrillic",
+        "They appeared on the same day",
+        "Neither of them is Slavic"
+      ],
+      "explanation": "Glagolitic was created by Cyril, while Cyrillic appeared later, among his students."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Што превеле Кирил и Методиј на словенски јазик?",
+    "answer": "Црковните (богослужбените) книги",
+    "wrong": [
+      "Илијадата и Одисеја",
+      "Римските закони",
+      "Персиски поеми"
+    ],
+    "explanation": "Со преводите тие го направија словенскиот јазик јазик на богослужбата.",
+    "en": {
+      "question": "What did Cyril and Methodius translate into the Slavic language?",
+      "answer": "Church (liturgical) books",
+      "wrong": [
+        "The Iliad and the Odyssey",
+        "Roman laws",
+        "Persian poems"
+      ],
+      "explanation": "With their translations they made Slavic a language of worship."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој светител, соработник на Свети Климент, основал манастир на брегот на Охридското Езеро?",
+    "answer": "Свети Наум",
+    "wrong": [
+      "Свети Ахил",
+      "Свети Прохор",
+      "Свети Јован"
+    ],
+    "explanation": "Свети Наум починал во 910 година и е погребан во својот манастир.",
+    "en": {
+      "question": "Which saint, a companion of Saint Clement, founded a monastery on the shore of Lake Ohrid?",
+      "answer": "Saint Naum",
+      "wrong": [
+        "Saint Achillius",
+        "Saint Prohor",
+        "Saint John"
+      ],
+      "explanation": "Saint Naum died in 910 and is buried in his monastery."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во кој период владеел цар Самуил?",
+    "answer": "Кон крајот на X и почетокот на XI век",
+    "wrong": [
+      "Во VII век",
+      "Во XIV век",
+      "Во XVIII век"
+    ],
+    "explanation": "Самуил владеел до својата смрт во 1014 година.",
+    "en": {
+      "question": "In which period did Tsar Samuel rule?",
+      "answer": "At the end of the 10th and the beginning of the 11th century",
+      "wrong": [
+        "In the 7th century",
+        "In the 14th century",
+        "In the 18th century"
+      ],
+      "explanation": "Samuel ruled until his death in 1014."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Под власт на која империја паднала Македонија по падот на Самуиловото Царство во 1018 година?",
+    "answer": "Византиската Империја",
+    "wrong": [
+      "Отоманската Империја",
+      "Римската Империја",
+      "Хабсбуршката Монархија"
+    ],
+    "explanation": "Византискиот император Василиј II ја освои Самуиловата држава.",
+    "en": {
+      "question": "Under which empire did Macedonia fall after the end of Samuel's Empire in 1018?",
+      "answer": "The Byzantine Empire",
+      "wrong": [
+        "The Ottoman Empire",
+        "The Roman Empire",
+        "The Habsburg Monarchy"
+      ],
+      "explanation": "The Byzantine emperor Basil II conquered Samuel's state."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Под власт на која империја била Македонија речиси пет века, до 1912 година?",
+    "answer": "Отоманската Империја",
+    "wrong": [
+      "Византиската Империја",
+      "Австро-Унгарија",
+      "Персиската Империја"
+    ],
+    "explanation": "Османлиите го освоија Скопје во 1392 година.",
+    "en": {
+      "question": "Under which empire was Macedonia for almost five centuries, until 1912?",
+      "answer": "The Ottoman Empire",
+      "wrong": [
+        "The Byzantine Empire",
+        "Austria-Hungary",
+        "The Persian Empire"
+      ],
+      "explanation": "The Ottomans conquered Skopje in 1392."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Како се викал коњот на Крале Марко во македонските народни приказни?",
+    "answer": "Шарко",
+    "wrong": [
+      "Буцефал",
+      "Дорко",
+      "Сивко"
+    ],
+    "explanation": "Во приказните Шарко е силен и мудар коњ што го спасува својот јунак.",
+    "en": {
+      "question": "What was King Marko's horse called in Macedonian folk tales?",
+      "answer": "Šarko",
+      "wrong": [
+        "Bucephalus",
+        "Dorko",
+        "Sivko"
+      ],
+      "explanation": "In the tales, Šarko is a strong and wise horse that saves his hero."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во која година е основана Македонската револуционерна организација?",
+    "answer": "1893",
+    "wrong": [
+      "1903",
+      "1878",
+      "1912"
+    ],
+    "explanation": "Организацијата е основана со цел ослободување на Македонија од отоманска власт.",
+    "en": {
+      "question": "In which year was the Macedonian Revolutionary Organisation founded?",
+      "answer": "1893",
+      "wrong": [
+        "1903",
+        "1878",
+        "1912"
+      ],
+      "explanation": "The organisation was founded with the aim of freeing Macedonia from Ottoman rule."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Која организација го подготви и го предводеше Илинденското востание?",
+    "answer": "Македонската револуционерна организација",
+    "wrong": [
+      "АСНОМ",
+      "Црвениот крст",
+      "Народноослободителната војска"
+    ],
+    "explanation": "Востанието е кренато на 2 август 1903 година.",
+    "en": {
+      "question": "Which organisation prepared and led the Ilinden Uprising?",
+      "answer": "The Macedonian Revolutionary Organisation",
+      "wrong": [
+        "ASNOM",
+        "The Red Cross",
+        "The People's Liberation Army"
+      ],
+      "explanation": "The uprising was launched on 2 August 1903."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кое беше мотото на македонските револуционери од времето на Илинден?",
+    "answer": "„Слобода или смрт“",
+    "wrong": [
+      "„Братство и единство“",
+      "„Еден за сите, сите за еден“",
+      "„Сила и чест“"
+    ],
+    "explanation": "Мотото стоело на знамињата и печатите на организацијата.",
+    "en": {
+      "question": "What was the motto of the Macedonian revolutionaries of the Ilinden period?",
+      "answer": "\"Freedom or Death\"",
+      "wrong": [
+        "\"Brotherhood and Unity\"",
+        "\"One for all, all for one\"",
+        "\"Strength and Honour\""
+      ],
+      "explanation": "The motto appeared on the flags and seals of the organisation."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "На празникот на кој светител започнало Илинденското востание?",
+    "answer": "Свети Илија",
+    "wrong": [
+      "Свети Никола",
+      "Свети Ѓорѓи",
+      "Свети Димитрија"
+    ],
+    "explanation": "Името „Илинден“ значи „Илиин ден“, празникот на Свети Илија.",
+    "en": {
+      "question": "On the feast day of which saint did the Ilinden Uprising begin?",
+      "answer": "Saint Elijah",
+      "wrong": [
+        "Saint Nicholas",
+        "Saint George",
+        "Saint Demetrius"
+      ],
+      "explanation": "The name \"Ilinden\" means \"Elijah's day\", the feast of Saint Elijah."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој датум се одбележува како Ден на македонската револуционерна борба?",
+    "answer": "23 октомври",
+    "wrong": [
+      "11 октомври",
+      "2 август",
+      "8 септември"
+    ],
+    "explanation": "На 23 октомври 1893 година е основана Македонската револуционерна организација.",
+    "en": {
+      "question": "Which date is marked as the Day of the Macedonian Revolutionary Struggle?",
+      "answer": "23 October",
+      "wrong": [
+        "11 October",
+        "2 August",
+        "8 September"
+      ],
+      "explanation": "The Macedonian Revolutionary Organisation was founded on 23 October 1893."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој празник се слави на 8 декември?",
+    "answer": "Денот на Свети Климент Охридски",
+    "wrong": [
+      "Денот на независноста",
+      "Денот на востанието",
+      "Денот на сесловенските просветители"
+    ],
+    "explanation": "Свети Климент е еден од најважните македонски светители и просветители.",
+    "en": {
+      "question": "Which holiday is celebrated on 8 December?",
+      "answer": "The day of Saint Clement of Ohrid",
+      "wrong": [
+        "Independence Day",
+        "The day of the uprising",
+        "The day of the Slavic educators"
+      ],
+      "explanation": "Saint Clement is one of the most important Macedonian saints and educators."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Чии мошти се чуваат во дворот на црквата Свети Спас во Скопје?",
+    "answer": "Гоце Делчев",
+    "wrong": [
+      "Даме Груев",
+      "Питу Гули",
+      "Никола Карев"
+    ],
+    "explanation": "Моштите на Гоце Делчев се пренесени во Скопје во 1946 година.",
+    "en": {
+      "question": "Whose remains are kept in the courtyard of the Church of the Holy Saviour in Skopje?",
+      "answer": "Goce Delčev",
+      "wrong": [
+        "Dame Gruev",
+        "Pitu Guli",
+        "Nikola Karev"
+      ],
+      "explanation": "The remains of Goce Delčev were brought to Skopje in 1946."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во кои два града започна вооруженото востание на 11 октомври 1941 година?",
+    "answer": "Прилеп и Куманово",
+    "wrong": [
+      "Скопје и Битола",
+      "Охрид и Струга",
+      "Тетово и Гостивар"
+    ],
+    "explanation": "Денот се одбележува како Ден на народното востание.",
+    "en": {
+      "question": "In which two towns did the armed uprising of 11 October 1941 begin?",
+      "answer": "Prilep and Kumanovo",
+      "wrong": [
+        "Skopje and Bitola",
+        "Ohrid and Struga",
+        "Tetovo and Gostivar"
+      ],
+      "explanation": "The date is marked as the Day of the People's Uprising."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Како се викале борците што се бореле против фашистичките окупатори во Втората светска војна?",
+    "answer": "Партизани",
+    "wrong": [
+      "Комити",
+      "Ајдуци",
+      "Јаничари"
+    ],
+    "explanation": "Македонските партизани беа дел од Народноослободителната војска на Југославија.",
+    "en": {
+      "question": "What were the fighters against the fascist occupiers in the Second World War called?",
+      "answer": "Partisans",
+      "wrong": [
+        "Komitas",
+        "Hajduks",
+        "Janissaries"
+      ],
+      "explanation": "The Macedonian partisans were part of the People's Liberation Army of Yugoslavia."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во која година Македонија беше окупирана во Втората светска војна?",
+    "answer": "1941",
+    "wrong": [
+      "1939",
+      "1943",
+      "1944"
+    ],
+    "explanation": "Силите на Оската ја нападнаа Југославија во април 1941 година.",
+    "en": {
+      "question": "In which year was Macedonia occupied in the Second World War?",
+      "answer": "1941",
+      "wrong": [
+        "1939",
+        "1943",
+        "1944"
+      ],
+      "explanation": "The Axis powers attacked Yugoslavia in April 1941."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој настан, освен Илинденското востание, се одбележува на 2 август?",
+    "answer": "Првото заседание на АСНОМ (1944)",
+    "wrong": [
+      "Прогласувањето на независноста",
+      "Ослободувањето на Скопје",
+      "Основањето на МРО"
+    ],
+    "explanation": "На Илинден 1944 година АСНОМ ги постави темелите на македонската држава.",
+    "en": {
+      "question": "Which event besides the Ilinden Uprising is commemorated on 2 August?",
+      "answer": "The First Session of ASNOM (1944)",
+      "wrong": [
+        "The declaration of independence",
+        "The liberation of Skopje",
+        "The founding of the MRO"
+      ],
+      "explanation": "On Ilinden in 1944, ASNOM laid the foundations of the Macedonian state."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во составот на која федерација беше Македонија до 1991 година?",
+    "answer": "Југославија",
+    "wrong": [
+      "Австро-Унгарија",
+      "Советскиот Сојуз",
+      "Чехословачка"
+    ],
+    "explanation": "Македонија беше една од шесте републики на социјалистичка Југославија.",
+    "en": {
+      "question": "Which federation was Macedonia part of until 1991?",
+      "answer": "Yugoslavia",
+      "wrong": [
+        "Austria-Hungary",
+        "The Soviet Union",
+        "Czechoslovakia"
+      ],
+      "explanation": "Macedonia was one of the six republics of socialist Yugoslavia."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Колку републики имаше социјалистичка Југославија?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "8",
+      "5"
+    ],
+    "explanation": "Тоа беа Словенија, Хрватска, Босна и Херцеговина, Србија, Црна Гора и Македонија.",
+    "en": {
+      "question": "How many republics did socialist Yugoslavia have?",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "8",
+        "5"
+      ],
+      "explanation": "They were Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro and Macedonia."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој град беше престолнина на Југославија?",
+    "answer": "Белград",
+    "wrong": [
+      "Загреб",
+      "Сараево",
+      "Скопје"
+    ],
+    "explanation": "Белград е денес главен град на Србија.",
+    "en": {
+      "question": "Which city was the capital of Yugoslavia?",
+      "answer": "Belgrade",
+      "wrong": [
+        "Zagreb",
+        "Sarajevo",
+        "Skopje"
+      ],
+      "explanation": "Belgrade is the capital of Serbia today."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој беше доживотен претседател на социјалистичка Југославија?",
+    "answer": "Јосип Броз Тито",
+    "wrong": [
+      "Лазар Колишевски",
+      "Милован Ѓилас",
+      "Едвард Кардељ"
+    ],
+    "explanation": "Тито ја предводеше Југославија од крајот на Втората светска војна до смртта во 1980 година.",
+    "en": {
+      "question": "Who was the president for life of socialist Yugoslavia?",
+      "answer": "Josip Broz Tito",
+      "wrong": [
+        "Lazar Koliševski",
+        "Milovan Đilas",
+        "Edvard Kardelj"
+      ],
+      "explanation": "Tito led Yugoslavia from the end of the Second World War until his death in 1980."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Што се одржа во Македонија на 8 септември 1991 година?",
+    "answer": "Референдум за независност",
+    "wrong": [
+      "Првото заседание на АСНОМ",
+      "Илинденското востание",
+      "Скопскиот земјотрес"
+    ],
+    "explanation": "Огромното мнозинство гласачи се изјаснија за самостојна и суверена држава.",
+    "en": {
+      "question": "What was held in Macedonia on 8 September 1991?",
+      "answer": "The independence referendum",
+      "wrong": [
+        "The First Session of ASNOM",
+        "The Ilinden Uprising",
+        "The Skopje earthquake"
+      ],
+      "explanation": "The vast majority of voters were in favour of an independent and sovereign state."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Како гласи насловот на македонската државна химна?",
+    "answer": "„Денес над Македонија“",
+    "wrong": [
+      "„Изгреј зора на слободата“",
+      "„Македонско девојче“",
+      "„Јовано, Јованке“"
+    ],
+    "explanation": "Химната е напишана во 1943 година, во време на Втората светска војна.",
+    "en": {
+      "question": "What is the title of the Macedonian national anthem?",
+      "answer": "\"Today over Macedonia\"",
+      "wrong": [
+        "\"The Dawn of Freedom Has Risen\"",
+        "\"Macedonian Girl\"",
+        "\"Jovano, Jovanke\""
+      ],
+      "explanation": "The anthem was written in 1943, during the Second World War."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Со кој договор од 2018 година е решен долгогодишниот спор за името со Грција?",
+    "answer": "Преспанскиот договор",
+    "wrong": [
+      "Охридскиот рамковен договор",
+      "Дејтонскиот договор",
+      "Букурешкиот договор"
+    ],
+    "explanation": "Договорот е потпишан на брегот на Преспанското Езеро.",
+    "en": {
+      "question": "Which agreement of 2018 resolved the long-standing name dispute with Greece?",
+      "answer": "The Prespa Agreement",
+      "wrong": [
+        "The Ohrid Framework Agreement",
+        "The Dayton Agreement",
+        "The Treaty of Bucharest"
+      ],
+      "explanation": "The agreement was signed on the shore of Lake Prespa."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Дали Северна Македонија е членка на Европската унија?",
+    "answer": "Не, таа е кандидат за членство",
+    "wrong": [
+      "Да, од 2004 година",
+      "Да, од 2013 година",
+      "Да, од 2020 година"
+    ],
+    "explanation": "Северна Македонија е кандидат за членство во ЕУ од 2005 година.",
+    "en": {
+      "question": "Is North Macedonia a member of the European Union?",
+      "answer": "No, it is a candidate for membership",
+      "wrong": [
+        "Yes, since 2004",
+        "Yes, since 2013",
+        "Yes, since 2020"
+      ],
+      "explanation": "North Macedonia has been a candidate for EU membership since 2005."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Какво е државното уредување на Северна Македонија?",
+    "answer": "Парламентарна република",
+    "wrong": [
+      "Монархија",
+      "Федерација",
+      "Апсолутна монархија"
+    ],
+    "explanation": "Претседателот е шеф на државата, а владата ја избира Собранието.",
+    "en": {
+      "question": "What is the form of government of North Macedonia?",
+      "answer": "Parliamentary republic",
+      "wrong": [
+        "Monarchy",
+        "Federation",
+        "Absolute monarchy"
+      ],
+      "explanation": "The president is the head of state, and the government is elected by the Assembly."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Како се вика парламентот на Северна Македонија?",
+    "answer": "Собрание",
+    "wrong": [
+      "Сенат",
+      "Скупштина",
+      "Сабор"
+    ],
+    "explanation": "Собранието ги донесува законите и ја избира владата.",
+    "en": {
+      "question": "What is the parliament of North Macedonia called?",
+      "answer": "Sobranie (Assembly)",
+      "wrong": [
+        "Senate",
+        "Skupština",
+        "Sabor"
+      ],
+      "explanation": "The Assembly passes the laws and elects the government."
+    }
+  }
+]

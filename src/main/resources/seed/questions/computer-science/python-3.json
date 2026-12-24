@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Генератори и итератори",
+    "question": "Што враќа повик на функција што содржи `yield`?",
+    "answer": "Генератор",
+    "wrong": [
+      "Листа",
+      "Првата вредност",
+      "None"
+    ],
+    "explanation": "Кодот во функцијата почнува да се извршува дури при првото `next()`.",
+    "en": {
+      "question": "What does calling a function that contains `yield` return?",
+      "answer": "A generator",
+      "wrong": [
+        "A list",
+        "The first value",
+        "None"
+      ],
+      "explanation": "The code inside starts running only at the first `next()`."
+    }
+  },
+  {
+    "category": "Генератори и итератори",
+    "question": "Што ќе се испечати?\n```\ng = (x * x for x in range(3))\nprint(list(g), list(g))\n```",
+    "answer": "[0, 1, 4] []",
+    "wrong": [
+      "[0, 1, 4] [0, 1, 4]",
+      "[] [0, 1, 4]",
+      "[0, 1, 4] None"
+    ],
+    "explanation": "Генераторот може да се измине само еднаш; вториот пат е веќе потрошен.",
+    "en": {
+      "question": "What is printed?\n```\ng = (x * x for x in range(3))\nprint(list(g), list(g))\n```",
+      "answer": "[0, 1, 4] []",
+      "wrong": [
+        "[0, 1, 4] [0, 1, 4]",
+        "[] [0, 1, 4]",
+        "[0, 1, 4] None"
+      ],
+      "explanation": "A generator can be iterated only once; the second time it is exhausted."
+    }
+  },
+  {
+    "category": "Генератори и итератори",
+    "question": "Која е главната предност на `sum(x for x in range(10**8))` пред истото со листа во `[]`?",
+    "answer": "Не ги чува сите елементи во меморија",
+    "wrong": [
+      "Дава поточен резултат",
+      "Се извршува паралелно",
+      "Работи и без Python"
+    ],
+    "explanation": "Генераторот произведува елемент по елемент, па зафаќа константна меморија.",
+    "en": {
+      "question": "What is the main advantage of `sum(x for x in range(10**8))` over the same with a `[]` list?",
+      "answer": "It does not keep all elements in memory",
+      "wrong": [
+        "It gives a more accurate result",
+        "It runs in parallel",
+        "It works without Python"
+      ],
+      "explanation": "A generator produces one element at a time, so it uses constant memory."
+    }
+  },
+  {
+    "category": "Генератори и итератори",
+    "question": "Кои два методи мора да ги има итератор?",
+    "answer": "`__iter__` и `__next__`",
+    "wrong": [
+      "`__init__` и `__del__`",
+      "`__get__` и `__set__`",
+      "`__len__` и `__str__`"
+    ],
+    "explanation": "Кога нема повеќе елементи, `__next__` фрла `StopIteration`.",
+    "en": {
+      "question": "Which two methods must an iterator have?",
+      "answer": "`__iter__` and `__next__`",
+      "wrong": [
+        "`__init__` and `__del__`",
+        "`__get__` and `__set__`",
+        "`__len__` and `__str__`"
+      ],
+      "explanation": "When there are no more elements, `__next__` raises `StopIteration`."
+    }
+  },
+  {
+    "category": "Генератори и итератори",
+    "question": "Што ќе се испечати?\n```\ndef f():\n    x = yield 1\n    yield x * 2\ng = f()\nnext(g)\nprint(g.send(5))\n```",
+    "answer": "10",
+    "wrong": [
+      "1",
+      "5",
+      "None"
+    ],
+    "explanation": "`send(5)` ја прави вредноста на првиот `yield` еднаква на 5, па следната е 5 · 2.",
+    "en": {
+      "question": "What is printed?\n```\ndef f():\n    x = yield 1\n    yield x * 2\ng = f()\nnext(g)\nprint(g.send(5))\n```",
+      "answer": "10",
+      "wrong": [
+        "1",
+        "5",
+        "None"
+      ],
+      "explanation": "`send(5)` makes the first `yield` evaluate to 5, so the next value is 5 · 2."
+    }
+  },
+  {
+    "category": "Генератори и итератори",
+    "question": "Што прави `yield from [1, 2, 3]`?",
+    "answer": "Ги дава елементите еден по еден",
+    "wrong": [
+      "Ја дава целата листа како една вредност",
+      "Ја враќа само последната вредност",
+      "Ја брише листата по користење"
+    ],
+    "explanation": "Исто е како циклус `for x in [1, 2, 3]: yield x`.",
+    "en": {
+      "question": "What does `yield from [1, 2, 3]` do?",
+      "answer": "It yields the elements one by one",
+      "wrong": [
+        "It yields the whole list as one value",
+        "It returns only the last value",
+        "It deletes the list after use"
+      ],
+      "explanation": "It is the same as the loop `for x in [1, 2, 3]: yield x`."
+    }
+  },
+  {
+    "category": "Декоратори и функции",
+    "question": "Што значи `@deko` над дефиницијата на функцијата `f`?",
+    "answer": "`f = deko(f)`",
+    "wrong": [
+      "`deko = f(deko)`",
+      "`f()` се извршува веднаш",
+      "`f` станува класен метод"
+    ],
+    "explanation": "Декораторот прима функција и враќа друга што ја заменува.",
+    "en": {
+      "question": "What does `@deco` above the definition of function `f` mean?",
+      "answer": "`f = deco(f)`",
+      "wrong": [
+        "`deco = f(deco)`",
+        "`f()` runs immediately",
+        "`f` becomes a class method"
+      ],
+      "explanation": "A decorator takes a function and returns another that replaces it."
+    }
+  },
+  {
+    "category": "Декоратори и функции",
+    "question": "Што ќе се испечати?\n```\ndef dva(f):\n    return lambda x: f(f(x))\n@dva\ndef g(x):\n    return x + 3\nprint(g(1))\n```",
+    "answer": "7",
+    "wrong": [
+      "4",
+      "8",
+      "1"
+    ],
+    "explanation": "Функцијата се применува двапати: 1 + 3 + 3 = 7.",
+    "en": {
+      "question": "What is printed?\n```\ndef twice(f):\n    return lambda x: f(f(x))\n@twice\ndef g(x):\n    return x + 3\nprint(g(1))\n```",
+      "answer": "7",
+      "wrong": [
+        "4",
+        "8",
+        "1"
+      ],
+      "explanation": "The function is applied twice: 1 + 3 + 3 = 7."
+    }
+  },
+  {
+    "category": "Декоратори и функции",
+    "question": "За што служи `functools.wraps` во декоратор?",
+    "answer": "Го зачувува името и описот на оригиналната функција",
+    "wrong": [
+      "Ја извршува функцијата во друга нишка",
+      "Го спречува повторното повикување",
+      "Ја преведува функцијата во C"
+    ],
+    "explanation": "Без него `f.__name__` би го покажувало името на обвивката.",
+    "en": {
+      "question": "What is `functools.wraps` used for in a decorator?",
+      "answer": "It preserves the name and docstring of the original function",
+      "wrong": [
+        "It runs the function in another thread",
+        "It prevents repeated calls",
+        "It compiles the function to C"
+      ],
+      "explanation": "Without it `f.__name__` would show the name of the wrapper."
+    }
+  },
+  {
+    "category": "Декоратори и функции",
+    "question": "Што постигнува `@lru_cache` врз рекурзивна функција за Фибоначи?",
+    "answer": "Веќе пресметаните резултати не се пресметуваат повторно",
+    "wrong": [
+      "Рекурзијата се претвора во циклус",
+      "Функцијата прима негативни броеви",
+      "Резултатот се запишува на диск"
+    ],
+    "explanation": "Со паметење сложеноста од експоненцијална станува линеарна.",
+    "en": {
+      "question": "What does `@lru_cache` achieve on a recursive Fibonacci function?",
+      "answer": "Results already computed are not computed again",
+      "wrong": [
+        "The recursion becomes a loop",
+        "The function accepts negative numbers",
+        "The result is written to disk"
+      ],
+      "explanation": "With memoisation the complexity drops from exponential to linear."
+    }
+  },
+  {
+    "category": "Декоратори и функции",
+    "question": "Што ќе се испечати?\n```\ndef f(a, /, b, *, c):\n    return a + b + c\nprint(f(1, b=2, c=3))\n```",
+    "answer": "6",
+    "wrong": [
+      "Грешка бидејќи b е именуван",
+      "Грешка бидејќи c е именуван",
+      "123"
+    ],
+    "explanation": "Пред `/` аргументите се само позициски, а по `*` само именувани; b може и на двата начина.",
+    "en": {
+      "question": "What is printed?\n```\ndef f(a, /, b, *, c):\n    return a + b + c\nprint(f(1, b=2, c=3))\n```",
+      "answer": "6",
+      "wrong": [
+        "An error because b is named",
+        "An error because c is named",
+        "123"
+      ],
+      "explanation": "Arguments before `/` are positional only, after `*` keyword only; b may be either."
+    }
+  },
+  {
+    "category": "Декоратори и функции",
+    "question": "Што ќе се испечати?\n```\ndef brojac():\n    n = 0\n    def f():\n        nonlocal n\n        n += 1\n        return n\n    return f\na = brojac()\na()\nprint(a())\n```",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "0",
+      "Грешка"
+    ],
+    "explanation": "`nonlocal` дозволува внатрешната функција да ја менува променливата од надворешната.",
+    "en": {
+      "question": "What is printed?\n```\ndef counter():\n    n = 0\n    def f():\n        nonlocal n\n        n += 1\n        return n\n    return f\na = counter()\na()\nprint(a())\n```",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "0",
+        "An error"
+      ],
+      "explanation": "`nonlocal` lets the inner function change the outer function's variable."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\na = (1, [2, 3])\na[1].append(4)\nprint(a)\n```",
+    "answer": "(1, [2, 3, 4])",
+    "wrong": [
+      "(1, [2, 3])",
+      "Грешка",
+      "(1, 2, 3, 4)"
+    ],
+    "explanation": "Торката не може да се менува, но листата во неа може.",
+    "en": {
+      "question": "What is printed?\n```\na = (1, [2, 3])\na[1].append(4)\nprint(a)\n```",
+      "answer": "(1, [2, 3, 4])",
+      "wrong": [
+        "(1, [2, 3])",
+        "An error",
+        "(1, 2, 3, 4)"
+      ],
+      "explanation": "A tuple cannot change, but the list inside it can."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nx = 1\ndef f():\n    print(x)\n    x = 2\nf()\n```",
+    "answer": "UnboundLocalError",
+    "wrong": [
+      "1",
+      "2",
+      "None"
+    ],
+    "explanation": "Поради доделувањето подолу, `x` е локална во целата функција и сè уште нема вредност.",
+    "en": {
+      "question": "What is printed?\n```\nx = 1\ndef f():\n    print(x)\n    x = 2\nf()\n```",
+      "answer": "UnboundLocalError",
+      "wrong": [
+        "1",
+        "2",
+        "None"
+      ],
+      "explanation": "Because of the later assignment `x` is local in the whole function and has no value yet."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nprint(True + True, True == 1, True is 1)\n```",
+    "answer": "2 True False",
+    "wrong": [
+      "2 True True",
+      "TrueTrue True False",
+      "1 True False"
+    ],
+    "explanation": "`bool` е подтип на `int`, но `True` и 1 се различни објекти.",
+    "en": {
+      "question": "What is printed?\n```\nprint(True + True, True == 1, True is 1)\n```",
+      "answer": "2 True False",
+      "wrong": [
+        "2 True True",
+        "TrueTrue True False",
+        "1 True False"
+      ],
+      "explanation": "`bool` is a subtype of `int`, but `True` and 1 are different objects."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nd = {1: \"a\", 1.0: \"b\", True: \"c\"}\nprint(d)\n```",
+    "answer": "{1: 'c'}",
+    "wrong": [
+      "{1: 'a', 1.0: 'b', True: 'c'}",
+      "{True: 'c'}",
+      "{1: 'a'}"
+    ],
+    "explanation": "Трите клучеви се еднакви и имаат ист хеш; останува првиот клуч со последната вредност.",
+    "en": {
+      "question": "What is printed?\n```\nd = {1: \"a\", 1.0: \"b\", True: \"c\"}\nprint(d)\n```",
+      "answer": "{1: 'c'}",
+      "wrong": [
+        "{1: 'a', 1.0: 'b', True: 'c'}",
+        "{True: 'c'}",
+        "{1: 'a'}"
+      ],
+      "explanation": "The three keys are equal with the same hash; the first key stays with the last value."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\na = [1, 2, 2, 3]\nfor x in a:\n    if x == 2:\n        a.remove(x)\nprint(a)\n```",
+    "answer": "[1, 2, 3]",
+    "wrong": [
+      "[1, 3]",
+      "[1, 2, 2, 3]",
+      "Грешка"
+    ],
+    "explanation": "По бришењето елементите се поместуваат налево, па втората двојка се прескокнува.",
+    "en": {
+      "question": "What is printed?\n```\na = [1, 2, 2, 3]\nfor x in a:\n    if x == 2:\n        a.remove(x)\nprint(a)\n```",
+      "answer": "[1, 2, 3]",
+      "wrong": [
+        "[1, 3]",
+        "[1, 2, 2, 3]",
+        "An error"
+      ],
+      "explanation": "After the removal the elements shift left, so the second 2 is skipped."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nprint(sorted([3, 1, 2], key=lambda x: -x))\n```",
+    "answer": "[3, 2, 1]",
+    "wrong": [
+      "[1, 2, 3]",
+      "[-3, -2, -1]",
+      "[3, 1, 2]"
+    ],
+    "explanation": "Подредува според негативната вредност, па најголемиот е прв; самите елементи не се менуваат.",
+    "en": {
+      "question": "What is printed?\n```\nprint(sorted([3, 1, 2], key=lambda x: -x))\n```",
+      "answer": "[3, 2, 1]",
+      "wrong": [
+        "[1, 2, 3]",
+        "[-3, -2, -1]",
+        "[3, 1, 2]"
+      ],
+      "explanation": "It sorts by the negated value, so the largest comes first; the elements themselves do not change."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nclass A:\n    x = []\na, b = A(), A()\na.x.append(1)\nprint(b.x)\n```",
+    "answer": "[1]",
+    "wrong": [
+      "[]",
+      "None",
+      "Грешка"
+    ],
+    "explanation": "`x` е поле на класата, па сите објекти ја делат истата листа.",
+    "en": {
+      "question": "What is printed?\n```\nclass A:\n    x = []\na, b = A(), A()\na.x.append(1)\nprint(b.x)\n```",
+      "answer": "[1]",
+      "wrong": [
+        "[]",
+        "None",
+        "An error"
+      ],
+      "explanation": "`x` is a class attribute, so all objects share the same list."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\ntry:\n    raise KeyError(\"k\")\nexcept (ValueError, KeyError) as e:\n    print(type(e).__name__)\n```",
+    "answer": "KeyError",
+    "wrong": [
+      "ValueError",
+      "Exception",
+      "k"
+    ],
+    "explanation": "Торката во `except` фаќа кој било од наведените исклучоци.",
+    "en": {
+      "question": "What is printed?\n```\ntry:\n    raise KeyError(\"k\")\nexcept (ValueError, KeyError) as e:\n    print(type(e).__name__)\n```",
+      "answer": "KeyError",
+      "wrong": [
+        "ValueError",
+        "Exception",
+        "k"
+      ],
+      "explanation": "The tuple in `except` catches any of the listed exceptions."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа `[i for i in range(20) if i % 3 == 0 and i % 2]`?",
+    "answer": "[3, 9, 15]",
+    "wrong": [
+      "[0, 6, 12, 18]",
+      "[3, 6, 9]",
+      "[1, 3, 9, 15]"
+    ],
+    "explanation": "Бараат се непарни броеви деливи со 3: `i % 2` е 1 само кај непарните.",
+    "en": {
+      "question": "What does `[i for i in range(20) if i % 3 == 0 and i % 2]` return?",
+      "answer": "[3, 9, 15]",
+      "wrong": [
+        "[0, 6, 12, 18]",
+        "[3, 6, 9]",
+        "[1, 3, 9, 15]"
+      ],
+      "explanation": "It selects odd numbers divisible by 3: `i % 2` is 1 only for odd numbers."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\na = [1, 2]\nb = a\na = a + [3]\nprint(b)\n```",
+    "answer": "[1, 2]",
+    "wrong": [
+      "[1, 2, 3]",
+      "[3]",
+      "Грешка"
+    ],
+    "explanation": "`a + [3]` создава нова листа; `a += [3]` би ја променило заедничката.",
+    "en": {
+      "question": "What is printed?\n```\na = [1, 2]\nb = a\na = a + [3]\nprint(b)\n```",
+      "answer": "[1, 2]",
+      "wrong": [
+        "[1, 2, 3]",
+        "[3]",
+        "An error"
+      ],
+      "explanation": "`a + [3]` creates a new list; `a += [3]` would have changed the shared one."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nm = [[1, 2], [3, 4], [5, 6]]\nprint(list(zip(*m)))\n```",
+    "answer": "[(1, 3, 5), (2, 4, 6)]",
+    "wrong": [
+      "[(1, 2), (3, 4), (5, 6)]",
+      "[1, 2, 3, 4, 5, 6]",
+      "[(5, 6), (3, 4), (1, 2)]"
+    ],
+    "explanation": "`*m` ги распакува редовите, а `zip` ги спарува колоните: тоа е транспонирање.",
+    "en": {
+      "question": "What is printed?\n```\nm = [[1, 2], [3, 4], [5, 6]]\nprint(list(zip(*m)))\n```",
+      "answer": "[(1, 3, 5), (2, 4, 6)]",
+      "wrong": [
+        "[(1, 2), (3, 4), (5, 6)]",
+        "[1, 2, 3, 4, 5, 6]",
+        "[(5, 6), (3, 4), (1, 2)]"
+      ],
+      "explanation": "`*m` unpacks the rows and `zip` pairs the columns: this is a transpose."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nfor n in range(2, 6):\n    for d in range(2, n):\n        if n % d == 0:\n            break\n    else:\n        print(n, end=\" \")\n```",
+    "answer": "2 3 5",
+    "wrong": [
+      "4",
+      "2 3 4 5",
+      "3 5"
+    ],
+    "explanation": "`else` кај циклус се извршува кога нема `break`, па се печатат простите броеви.",
+    "en": {
+      "question": "What is printed?\n```\nfor n in range(2, 6):\n    for d in range(2, n):\n        if n % d == 0:\n            break\n    else:\n        print(n, end=\" \")\n```",
+      "answer": "2 3 5",
+      "wrong": [
+        "4",
+        "2 3 4 5",
+        "3 5"
+      ],
+      "explanation": "A loop's `else` runs when there was no `break`, so prime numbers are printed."
+    }
+  },
+  {
+    "category": "Класи и протоколи",
+    "question": "Што прави `@property` над метод?",
+    "answer": "Методот се чита како поле, без загради",
+    "wrong": [
+      "Методот станува приватен",
+      "Методот се извршува само еднаш",
+      "Методот може да се повика без објект"
+    ],
+    "explanation": "Така може да се додаде проверка без да се менува кодот што го користи полето.",
+    "en": {
+      "question": "What does `@property` above a method do?",
+      "answer": "The method is read like an attribute, without parentheses",
+      "wrong": [
+        "The method becomes private",
+        "The method runs only once",
+        "The method can be called without an object"
+      ],
+      "explanation": "This allows adding a check without changing the code that uses the attribute."
+    }
+  },
+  {
+    "category": "Класи и протоколи",
+    "question": "Која е разликата меѓу `@classmethod` и `@staticmethod`?",
+    "answer": "classmethod ја прима класата како прв аргумент",
+    "wrong": [
+      "staticmethod ја прима класата како прв аргумент",
+      "classmethod не може да се наследи",
+      "staticmethod мора да врати број"
+    ],
+    "explanation": "Класните методи често се алтернативни конструктори, на пример `dict.fromkeys`.",
+    "en": {
+      "question": "What is the difference between `@classmethod` and `@staticmethod`?",
+      "answer": "A classmethod receives the class as its first argument",
+      "wrong": [
+        "A staticmethod receives the class as its first argument",
+        "A classmethod cannot be inherited",
+        "A staticmethod must return a number"
+      ],
+      "explanation": "Class methods are often alternative constructors, for example `dict.fromkeys`."
+    }
+  },
+  {
+    "category": "Класи и протоколи",
+    "question": "Кој метод треба да се дефинира за објектите да се собираат со `+`?",
+    "answer": "`__add__`",
+    "wrong": [
+      "`__plus__`",
+      "`__sum__`",
+      "`__concat__`"
+    ],
+    "explanation": "`a + b` се претвора во `a.__add__(b)`.",
+    "en": {
+      "question": "Which method must be defined so that objects can be added with `+`?",
+      "answer": "`__add__`",
+      "wrong": [
+        "`__plus__`",
+        "`__sum__`",
+        "`__concat__`"
+      ],
+      "explanation": "`a + b` becomes `a.__add__(b)`."
+    }
+  },
+  {
+    "category": "Класи и протоколи",
+    "question": "Каков редослед на пребарување има `class D(B, C)`, ако B и C ја наследуваат A?",
+    "answer": "D, B, C, A",
+    "wrong": [
+      "D, B, A, C",
+      "D, A, B, C",
+      "A, B, C, D"
+    ],
+    "explanation": "Редоследот (MRO) се добива со C3-линеаризација и се гледа со `D.__mro__`.",
+    "en": {
+      "question": "What is the lookup order of `class D(B, C)` if both B and C inherit from A?",
+      "answer": "D, B, C, A",
+      "wrong": [
+        "D, B, A, C",
+        "D, A, B, C",
+        "A, B, C, D"
+      ],
+      "explanation": "The order (MRO) comes from C3 linearisation and can be seen with `D.__mro__`."
+    }
+  },
+  {
+    "category": "Класи и протоколи",
+    "question": "Што автоматски добива класа со `@dataclass`?",
+    "answer": "`__init__`, `__repr__` и `__eq__`",
+    "wrong": [
+      "Врска со база на податоци",
+      "Нишка за секој објект",
+      "Проверка на типовите при извршување"
+    ],
+    "explanation": "Полињата се опишуваат со типови, а методите се создаваат сами.",
+    "en": {
+      "question": "What does a class with `@dataclass` get automatically?",
+      "answer": "`__init__`, `__repr__` and `__eq__`",
+      "wrong": [
+        "A database connection",
+        "A thread for every object",
+        "Type checking at run time"
+      ],
+      "explanation": "Fields are described with types and the methods are generated."
+    }
+  },
+  {
+    "category": "Класи и протоколи",
+    "question": "Што постигнува `__slots__` во класа со милиони објекти?",
+    "answer": "Помала потрошувачка на меморија",
+    "wrong": [
+      "Паралелно извршување",
+      "Автоматско зачувување на диск",
+      "Заштита од наследување"
+    ],
+    "explanation": "Објектите немаат речник `__dict__`, па секој зафаќа помалку.",
+    "en": {
+      "question": "What does `__slots__` achieve in a class with millions of objects?",
+      "answer": "Lower memory use",
+      "wrong": [
+        "Parallel execution",
+        "Automatic saving to disk",
+        "Protection from inheritance"
+      ],
+      "explanation": "Objects have no `__dict__`, so each one takes less space."
+    }
+  },
+  {
+    "category": "Класи и протоколи",
+    "question": "Што мора да имплементира објект за да работи со `with`?",
+    "answer": "`__enter__` и `__exit__`",
+    "wrong": [
+      "`__open__` и `__close__`",
+      "`__init__` и `__call__`",
+      "`__iter__` и `__next__`"
+    ],
+    "explanation": "`__exit__` се повикува и кога во блокот настанал исклучок.",
+    "en": {
+      "question": "What must an object implement to work with `with`?",
+      "answer": "`__enter__` and `__exit__`",
+      "wrong": [
+        "`__open__` and `__close__`",
+        "`__init__` and `__call__`",
+        "`__iter__` and `__next__`"
+      ],
+      "explanation": "`__exit__` is called even when an exception occurred in the block."
+    }
+  },
+  {
+    "category": "Класи и протоколи",
+    "question": "Зошто листа не може да биде клуч во речник?",
+    "answer": "Не е хеширлива бидејќи може да се менува",
+    "wrong": [
+      "Премногу е долга",
+      "Содржи повеќе типови",
+      "Нема метод `len`"
+    ],
+    "explanation": "Ако клучот се смени, неговиот хеш би се сменил и вредноста не би се нашла.",
+    "en": {
+      "question": "Why can't a list be a dictionary key?",
+      "answer": "It is not hashable because it is mutable",
+      "wrong": [
+        "It is too long",
+        "It contains several types",
+        "It has no `len` method"
+      ],
+      "explanation": "If the key changed, its hash would change and the value could not be found."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Што е GIL во стандардниот CPython?",
+    "answer": "Заклучување поради кое само една нишка извршува бајткод во даден момент",
+    "wrong": [
+      "Библиотека за графика",
+      "Алатка за инсталација на пакети",
+      "Формат за бинарни датотеки"
+    ],
+    "explanation": "Затоа за тешки пресметки се користат процеси; од верзијата 3.13 постои и варијанта без GIL.",
+    "en": {
+      "question": "What is the GIL in standard CPython?",
+      "answer": "A lock that lets only one thread run bytecode at a time",
+      "wrong": [
+        "A graphics library",
+        "A package installation tool",
+        "A binary file format"
+      ],
+      "explanation": "For heavy computation processes are used instead; since 3.13 there is also a build without the GIL."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Кој модул е најсоодветен за забрзување тешка пресметка на 8 јадра?",
+    "answer": "multiprocessing",
+    "wrong": [
+      "threading",
+      "asyncio",
+      "time"
+    ],
+    "explanation": "Секој процес има свој интерпретер, па GIL не ги кочи меѓусебно.",
+    "en": {
+      "question": "Which module is best for speeding up heavy computation on 8 cores?",
+      "answer": "multiprocessing",
+      "wrong": [
+        "threading",
+        "asyncio",
+        "time"
+      ],
+      "explanation": "Each process has its own interpreter, so the GIL does not hold them back."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Што прави `await` во асинхрона функција?",
+    "answer": "Го отстапува извршувањето додека не пристигне резултатот",
+    "wrong": [
+      "Ја запира целата програма",
+      "Создава нов процес",
+      "Ја повторува функцијата"
+    ],
+    "explanation": "Додека се чека, јамката на настани извршува други задачи.",
+    "en": {
+      "question": "What does `await` do in an asynchronous function?",
+      "answer": "It yields control until the result arrives",
+      "wrong": [
+        "It stops the whole program",
+        "It creates a new process",
+        "It repeats the function"
+      ],
+      "explanation": "While waiting, the event loop runs other tasks."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Колкава е просечната сложеност на `x in s` ако `s` е множество (set)?",
+    "answer": "O(1)",
+    "wrong": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "explanation": "Множеството е хеш-табела; кај листа проверката е O(n).",
+    "en": {
+      "question": "What is the average complexity of `x in s` if `s` is a set?",
+      "answer": "O(1)",
+      "wrong": [
+        "O(n)",
+        "O(log n)",
+        "O(n log n)"
+      ],
+      "explanation": "A set is a hash table; for a list the check is O(n)."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Зошто `a.insert(0, x)` е бавно кај долга листа?",
+    "answer": "Сите елементи мора да се поместат за едно место",
+    "wrong": [
+      "Листата се подредува по секое додавање",
+      "Се проверува дали x веќе постои",
+      "Елементот се запишува на диск"
+    ],
+    "explanation": "За додавање на почетокот се користи `collections.deque`.",
+    "en": {
+      "question": "Why is `a.insert(0, x)` slow for a long list?",
+      "answer": "All elements must shift by one place",
+      "wrong": [
+        "The list is sorted after each insertion",
+        "It checks whether x already exists",
+        "The element is written to disk"
+      ],
+      "explanation": "For adding at the front, use `collections.deque`."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Зошто NumPy е многу побрз од циклус низ листа при собирање на милион броеви?",
+    "answer": "Операцијата се извршува во преведен код врз соседна меморија",
+    "wrong": [
+      "NumPy ги прескокнува малите броеви",
+      "NumPy секогаш користи интернет сервер",
+      "Резултатот е само приближен"
+    ],
+    "explanation": "Векторизираните операции ги избегнуваат проверките на Python за секој елемент.",
+    "en": {
+      "question": "Why is NumPy much faster than looping over a list when adding a million numbers?",
+      "answer": "The operation runs in compiled code over contiguous memory",
+      "wrong": [
+        "NumPy skips small numbers",
+        "NumPy always uses an online server",
+        "The result is only approximate"
+      ],
+      "explanation": "Vectorised operations avoid Python's per-element checks."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Со што се наоѓа кој дел од програмата троши најмногу време?",
+    "answer": "cProfile",
+    "wrong": [
+      "pip",
+      "venv",
+      "json"
+    ],
+    "explanation": "Профилерот брои повици и време по функција; оптимизацијата без мерење често промашува.",
+    "en": {
+      "question": "What helps you find which part of a program takes the most time?",
+      "answer": "cProfile",
+      "wrong": [
+        "pip",
+        "venv",
+        "json"
+      ],
+      "explanation": "A profiler counts calls and time per function; optimising without measuring often misses."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Каде е грешката?\n```\ndef dodaj(x, lista=[]):\n    lista.append(x)\n    return lista\n```",
+    "answer": "Стандардната листа се дели меѓу повиците",
+    "wrong": [
+      "append враќа None",
+      "x мора да има тип",
+      "Недостига self"
+    ],
+    "explanation": "Правилно е `lista=None`, а новата листа да се создаде во функцијата.",
+    "en": {
+      "question": "Where is the bug?\n```\ndef add(x, items=[]):\n    items.append(x)\n    return items\n```",
+      "answer": "The default list is shared between calls",
+      "wrong": [
+        "append returns None",
+        "x must have a type",
+        "self is missing"
+      ],
+      "explanation": "The correct way is `items=None` and creating the new list inside the function."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Кодот `if x == None` работи, но зошто се препорачува `if x is None`?",
+    "answer": "Класата на x може да има променет `==`",
+    "wrong": [
+      "`==` не е дозволено со None",
+      "`is` ги споредува и типовите",
+      "`is` прави копија на x"
+    ],
+    "explanation": "`is` проверува дали е истиот објект, а None е само еден.",
+    "en": {
+      "question": "The code `if x == None` works, but why is `if x is None` recommended?",
+      "answer": "The class of x may have redefined `==`",
+      "wrong": [
+        "`==` is not allowed with None",
+        "`is` also compares types",
+        "`is` makes a copy of x"
+      ],
+      "explanation": "`is` checks for the same object, and there is only one None."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Зошто голо `except:` е опасно?",
+    "answer": "Ги фаќа и KeyboardInterrupt и неочекувани грешки",
+    "wrong": [
+      "Не фаќа ниедна грешка",
+      "Работи само во функции",
+      "Го забранува блокот finally"
+    ],
+    "explanation": "Подобро е да се наведе точниот тип, на пример `except ValueError:`.",
+    "en": {
+      "question": "Why is a bare `except:` dangerous?",
+      "answer": "It also catches KeyboardInterrupt and unexpected errors",
+      "wrong": [
+        "It catches no errors at all",
+        "It works only in functions",
+        "It forbids the finally block"
+      ],
+      "explanation": "It is better to name the exact type, for example `except ValueError:`."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Споредбата `0.1 + 0.2 == 0.3` дава False. Која проверка е правилна?",
+    "answer": "`math.isclose(0.1 + 0.2, 0.3)`",
+    "wrong": [
+      "`0.1 + 0.2 is 0.3`",
+      "`int(0.1 + 0.2) == 0.3`",
+      "`str(0.1 + 0.2) == \"0.3\"`"
+    ],
+    "explanation": "Децималните броеви се чуваат приближно, па се споредуваат со мала толеранција.",
+    "en": {
+      "question": "The comparison `0.1 + 0.2 == 0.3` gives False. Which check is correct?",
+      "answer": "`math.isclose(0.1 + 0.2, 0.3)`",
+      "wrong": [
+        "`0.1 + 0.2 is 0.3`",
+        "`int(0.1 + 0.2) == 0.3`",
+        "`str(0.1 + 0.2) == \"0.3\"`"
+      ],
+      "explanation": "Floats are stored approximately, so they are compared with a small tolerance."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Копија направена со `b = a[:]` за листа од листи сепак се менува заедно со `a`. Зошто?",
+    "answer": "Копијата е плитка: внатрешните листи се исти",
+    "wrong": [
+      "Сечењето не прави копија",
+      "b е торка",
+      "Python копира само броеви"
+    ],
+    "explanation": "За целосна копија служи `copy.deepcopy(a)`.",
+    "en": {
+      "question": "A copy made with `b = a[:]` of a list of lists still changes together with `a`. Why?",
+      "answer": "The copy is shallow: the inner lists are the same",
+      "wrong": [
+        "Slicing does not make a copy",
+        "b is a tuple",
+        "Python copies only numbers"
+      ],
+      "explanation": "`copy.deepcopy(a)` makes a full copy."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Што враќа `re.findall(r\"\\d+\", \"a12b3\")`?",
+    "answer": "['12', '3']",
+    "wrong": [
+      "['1', '2', '3']",
+      "[12, 3]",
+      "['a', 'b']"
+    ],
+    "explanation": "`\\d+` значи една или повеќе цифри, а резултатите се текстови.",
+    "en": {
+      "question": "What does `re.findall(r\"\\d+\", \"a12b3\")` return?",
+      "answer": "['12', '3']",
+      "wrong": [
+        "['1', '2', '3']",
+        "[12, 3]",
+        "['a', 'b']"
+      ],
+      "explanation": "`\\d+` means one or more digits, and the results are strings."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Што означуваат типовите во `def f(x: int) -> str:`?",
+    "answer": "Помош за читателот и алатките, без проверка при извршување",
+    "wrong": [
+      "Задолжителна проверка што фрла исклучок",
+      "Автоматско претворање на x во int",
+      "Број на параметри"
+    ],
+    "explanation": "Алатки како mypy ги проверуваат пред извршувањето.",
+    "en": {
+      "question": "What do the types in `def f(x: int) -> str:` mean?",
+      "answer": "Hints for readers and tools, not checked at run time",
+      "wrong": [
+        "A mandatory check that raises an exception",
+        "Automatic conversion of x to int",
+        "The number of parameters"
+      ],
+      "explanation": "Tools such as mypy check them before the code runs."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Што дава `collections.Counter(\"баба\").most_common(1)`?",
+    "answer": "[('б', 2)]",
+    "wrong": [
+      "[('а', 2)]",
+      "{'б': 2, 'а': 2}",
+      "2"
+    ],
+    "explanation": "При ист број појавувања останува редоследот на прво среќавање.",
+    "en": {
+      "question": "What does `collections.Counter(\"noon\").most_common(1)` give?",
+      "answer": "[('n', 2)]",
+      "wrong": [
+        "[('o', 2)]",
+        "{'n': 2, 'o': 2}",
+        "2"
+      ],
+      "explanation": "With equal counts the order of first appearance is kept."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Што прави `asyncio.gather(a(), b())`?",
+    "answer": "Ги извршува двете корутини конкурентно и ги враќа резултатите",
+    "wrong": [
+      "Ги извршува строго една по друга",
+      "Го враќа само побрзиот резултат",
+      "Создава по еден процес за секоја"
+    ],
+    "explanation": "Ако и двете чекаат по 1 секунда на мрежа, вкупно трае околу 1 секунда.",
+    "en": {
+      "question": "What does `asyncio.gather(a(), b())` do?",
+      "answer": "It runs both coroutines concurrently and returns the results",
+      "wrong": [
+        "It runs them strictly one after another",
+        "It returns only the faster result",
+        "It creates one process for each"
+      ],
+      "explanation": "If both wait 1 second for the network, the total is about 1 second."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Која структура од `collections` додава и вади елементи од двата краја за O(1)?",
+    "answer": "deque",
+    "wrong": [
+      "OrderedDict",
+      "namedtuple",
+      "Counter"
+    ],
+    "explanation": "Името е скратено од double-ended queue.",
+    "en": {
+      "question": "Which structure from `collections` adds and removes at both ends in O(1)?",
+      "answer": "deque",
+      "wrong": [
+        "OrderedDict",
+        "namedtuple",
+        "Counter"
+      ],
+      "explanation": "The name is short for double-ended queue."
+    }
+  },
+  {
+    "category": "Перформанси и паралелизам",
+    "question": "Што прави `heapq.heappop(h)`?",
+    "answer": "Го вади најмалиот елемент",
+    "wrong": [
+      "Го вади последниот додаден елемент",
+      "Го вади најголемиот елемент",
+      "Ја подредува целата листа"
+    ],
+    "explanation": "`heapq` е куп со најмал елемент на врвот, погоден за редови со приоритет.",
+    "en": {
+      "question": "What does `heapq.heappop(h)` do?",
+      "answer": "It removes the smallest element",
+      "wrong": [
+        "It removes the last added element",
+        "It removes the largest element",
+        "It sorts the whole list"
+      ],
+      "explanation": "`heapq` is a min-heap, handy for priority queues."
+    }
+  }
+]

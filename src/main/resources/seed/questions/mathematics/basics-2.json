@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Дропки",
+    "question": "Колку е 2/3 + 1/5?",
+    "answer": "13/15",
+    "wrong": [
+      "3/8",
+      "3/15",
+      "11/15"
+    ],
+    "explanation": "10/15 + 3/15 = 13/15.",
+    "en": {
+      "question": "What is 2/3 + 1/5?",
+      "answer": "13/15",
+      "wrong": [
+        "3/8",
+        "3/15",
+        "11/15"
+      ],
+      "explanation": "10/15 + 3/15 = 13/15."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Колку е 3/4 : 2/5?",
+    "answer": "15/8",
+    "wrong": [
+      "6/20",
+      "8/15",
+      "5/4"
+    ],
+    "explanation": "Делиме со множење со реципрочната: 3/4 · 5/2.",
+    "en": {
+      "question": "What is 3/4 ÷ 2/5?",
+      "answer": "15/8",
+      "wrong": [
+        "6/20",
+        "8/15",
+        "5/4"
+      ],
+      "explanation": "Divide by multiplying by the reciprocal: 3/4 · 5/2."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Колку е 2 1/3 · 3?",
+    "answer": "7",
+    "wrong": [
+      "6 1/3",
+      "5 1/3",
+      "9"
+    ],
+    "explanation": "7/3 · 3 = 7.",
+    "en": {
+      "question": "What is 2 1/3 · 3?",
+      "answer": "7",
+      "wrong": [
+        "6 1/3",
+        "5 1/3",
+        "9"
+      ],
+      "explanation": "7/3 · 3 = 7."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Колку е 5/6 − 3/8?",
+    "answer": "11/24",
+    "wrong": [
+      "2/2",
+      "2/24",
+      "1/3"
+    ],
+    "explanation": "20/24 − 9/24 = 11/24.",
+    "en": {
+      "question": "What is 5/6 − 3/8?",
+      "answer": "11/24",
+      "wrong": [
+        "2/2",
+        "2/24",
+        "1/3"
+      ],
+      "explanation": "20/24 − 9/24 = 11/24."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Која дропка е меѓу 1/3 и 1/2?",
+    "answer": "2/5",
+    "wrong": [
+      "1/4",
+      "3/5",
+      "2/3"
+    ],
+    "explanation": "0,333 < 0,4 < 0,5.",
+    "en": {
+      "question": "Which fraction lies between 1/3 and 1/2?",
+      "answer": "2/5",
+      "wrong": [
+        "1/4",
+        "3/5",
+        "2/3"
+      ],
+      "explanation": "0.333 < 0.4 < 0.5."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Резервоар е полн 3/5. По трошење на 12 литри е полн 2/5. Колкав е вкупниот волумен?",
+    "answer": "60 литри",
+    "wrong": [
+      "24 литри",
+      "30 литри",
+      "36 литри"
+    ],
+    "explanation": "1/5 е 12 литри, па целото е 60.",
+    "en": {
+      "question": "A tank is 3/5 full. After using 12 litres it is 2/5 full. What is its capacity?",
+      "answer": "60 litres",
+      "wrong": [
+        "24 litres",
+        "30 litres",
+        "36 litres"
+      ],
+      "explanation": "1/5 is 12 litres, so the whole is 60."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Потроши половина од парите, па третина од остатокот. Кој дел ти остана?",
+    "answer": "1/3",
+    "wrong": [
+      "1/6",
+      "1/2",
+      "1/4"
+    ],
+    "explanation": "1/2 · 2/3 = 1/3.",
+    "en": {
+      "question": "You spend half your money, then a third of the rest. What part is left?",
+      "answer": "1/3",
+      "wrong": [
+        "1/6",
+        "1/2",
+        "1/4"
+      ],
+      "explanation": "1/2 · 2/3 = 1/3."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Како се запишува 0,125 како скратена дропка?",
+    "answer": "1/8",
+    "wrong": [
+      "1/4",
+      "12/5",
+      "1/12"
+    ],
+    "explanation": "125/1000 = 1/8.",
+    "en": {
+      "question": "How is 0.125 written as a reduced fraction?",
+      "answer": "1/8",
+      "wrong": [
+        "1/4",
+        "12/5",
+        "1/12"
+      ],
+      "explanation": "125/1000 = 1/8."
+    }
+  },
+  {
+    "category": "Проценти",
+    "question": "Цена расте за 20%, па паѓа за 20%. Каква е крајната цена во однос на почетната?",
+    "answer": "4% пониска",
+    "wrong": [
+      "Иста",
+      "4% повисока",
+      "20% пониска"
+    ],
+    "explanation": "1,2 · 0,8 = 0,96.",
+    "en": {
+      "question": "A price rises by 20% and then falls by 20%. How does it compare with the original?",
+      "answer": "4% lower",
+      "wrong": [
+        "The same",
+        "4% higher",
+        "20% lower"
+      ],
+      "explanation": "1.2 · 0.8 = 0.96."
+    }
+  },
+  {
+    "category": "Проценти",
+    "question": "По попуст од 30% јакна чини 2 100 денари. Колкава била старата цена?",
+    "answer": "3 000 денари",
+    "wrong": [
+      "2 730 денари",
+      "2 400 денари",
+      "7 000 денари"
+    ],
+    "explanation": "2100 : 0,7 = 3000.",
+    "en": {
+      "question": "After a 30% discount a jacket costs 2,100 denars. What was the old price?",
+      "answer": "3,000 denars",
+      "wrong": [
+        "2,730 denars",
+        "2,400 denars",
+        "7,000 denars"
+      ],
+      "explanation": "2100 ÷ 0.7 = 3000."
+    }
+  },
+  {
+    "category": "Проценти",
+    "question": "Колку проценти е 45 од 180?",
+    "answer": "25%",
+    "wrong": [
+      "40%",
+      "45%",
+      "20%"
+    ],
+    "explanation": "45 / 180 = 0,25.",
+    "en": {
+      "question": "What percentage of 180 is 45?",
+      "answer": "25%",
+      "wrong": [
+        "40%",
+        "45%",
+        "20%"
+      ],
+      "explanation": "45 / 180 = 0.25."
+    }
+  },
+  {
+    "category": "Проценти",
+    "question": "Населението пораснало од 8 000 на 9 200. Колкав е порастот во проценти?",
+    "answer": "15%",
+    "wrong": [
+      "12%",
+      "13%",
+      "20%"
+    ],
+    "explanation": "1 200 / 8 000 = 0,15.",
+    "en": {
+      "question": "A population grew from 8,000 to 9,200. What is the percentage increase?",
+      "answer": "15%",
+      "wrong": [
+        "12%",
+        "13%",
+        "20%"
+      ],
+      "explanation": "1,200 / 8,000 = 0.15."
+    }
+  },
+  {
+    "category": "Проценти",
+    "question": "Кој попуст е најдобар за производ од 1 000 денари?",
+    "answer": "40% одеднаш",
+    "wrong": [
+      "20%, па уште 20%",
+      "30%, па уште 10%",
+      "350 денари"
+    ],
+    "explanation": "40% дава 600; двојните даваат 640 и 630, а третиот 650.",
+    "en": {
+      "question": "Which discount is best for a 1,000-denar product?",
+      "answer": "40% at once",
+      "wrong": [
+        "20%, then another 20%",
+        "30%, then another 10%",
+        "350 denars"
+      ],
+      "explanation": "40% gives 600; the double ones give 640 and 630, and the last 650."
+    }
+  },
+  {
+    "category": "Проценти",
+    "question": "Цена со ДДВ од 18% е 1 180 денари. Колку изнесува ДДВ?",
+    "answer": "180 денари",
+    "wrong": [
+      "212,40 денари",
+      "118 денари",
+      "200 денари"
+    ],
+    "explanation": "Основата е 1180 : 1,18 = 1000.",
+    "en": {
+      "question": "A price including 18% VAT is 1,180 denars. How much is the VAT?",
+      "answer": "180 denars",
+      "wrong": [
+        "212.40 denars",
+        "118 denars",
+        "200 denars"
+      ],
+      "explanation": "The base is 1180 ÷ 1.18 = 1000."
+    }
+  },
+  {
+    "category": "Проценти",
+    "question": "Вложуваш 10 000 денари со 5% годишно, со сложена камата. Колку имаш по 2 години?",
+    "answer": "11 025 денари",
+    "wrong": [
+      "11 000 денари",
+      "10 500 денари",
+      "10 250 денари"
+    ],
+    "explanation": "10 000 · 1,05² = 11 025.",
+    "en": {
+      "question": "You invest 10,000 denars at 5% a year, compounded. How much do you have after 2 years?",
+      "answer": "11,025 denars",
+      "wrong": [
+        "11,000 denars",
+        "10,500 denars",
+        "10,250 denars"
+      ],
+      "explanation": "10,000 · 1.05² = 11,025."
+    }
+  },
+  {
+    "category": "Проценти",
+    "question": "Свежо грозје има 80% вода. Колку сува материја има во 5 kg?",
+    "answer": "1 kg",
+    "wrong": [
+      "4 kg",
+      "0,8 kg",
+      "2 kg"
+    ],
+    "explanation": "20% од 5 kg.",
+    "en": {
+      "question": "Fresh grapes are 80% water. How much dry matter is in 5 kg?",
+      "answer": "1 kg",
+      "wrong": [
+        "4 kg",
+        "0.8 kg",
+        "2 kg"
+      ],
+      "explanation": "20% of 5 kg."
+    }
+  },
+  {
+    "category": "Размери и пропорции",
+    "question": "Подели 600 денари во размер 1 : 2 : 3. Колкав е најголемиот дел?",
+    "answer": "300",
+    "wrong": [
+      "200",
+      "100",
+      "360"
+    ],
+    "explanation": "Вкупно 6 дела по 100; најголемиот е 3 дела.",
+    "en": {
+      "question": "Divide 600 denars in the ratio 1 : 2 : 3. What is the largest share?",
+      "answer": "300",
+      "wrong": [
+        "200",
+        "100",
+        "360"
+      ],
+      "explanation": "There are 6 parts of 100; the largest is 3 parts."
+    }
+  },
+  {
+    "category": "Размери и пропорции",
+    "question": "Карта со размер 1 : 50 000. Колку е во природа растојание од 4 cm?",
+    "answer": "2 km",
+    "wrong": [
+      "20 km",
+      "200 m",
+      "12,5 km"
+    ],
+    "explanation": "4 · 50 000 = 200 000 cm = 2 km.",
+    "en": {
+      "question": "A map has a scale of 1 : 50,000. What real distance is 4 cm?",
+      "answer": "2 km",
+      "wrong": [
+        "20 km",
+        "200 m",
+        "12.5 km"
+      ],
+      "explanation": "4 · 50,000 = 200,000 cm = 2 km."
+    }
+  },
+  {
+    "category": "Размери и пропорции",
+    "question": "6 работници завршуваат работа за 10 дена. Колку дена им требаат на 15 работници?",
+    "answer": "4",
+    "wrong": [
+      "25",
+      "6",
+      "5"
+    ],
+    "explanation": "60 работни денови : 15 = 4. Обратна пропорција.",
+    "en": {
+      "question": "6 workers finish a job in 10 days. How many days do 15 workers need?",
+      "answer": "4",
+      "wrong": [
+        "25",
+        "6",
+        "5"
+      ],
+      "explanation": "60 worker-days ÷ 15 = 4. This is inverse proportion."
+    }
+  },
+  {
+    "category": "Размери и пропорции",
+    "question": "Возило троши 6 литри на 100 km. Колку троши за 350 km?",
+    "answer": "21 литар",
+    "wrong": [
+      "18 литри",
+      "24 литри",
+      "35 литри"
+    ],
+    "explanation": "6 · 3,5 = 21.",
+    "en": {
+      "question": "A car uses 6 litres per 100 km. How much does it use for 350 km?",
+      "answer": "21 litres",
+      "wrong": [
+        "18 litres",
+        "24 litres",
+        "35 litres"
+      ],
+      "explanation": "6 · 3.5 = 21."
+    }
+  },
+  {
+    "category": "Размери и пропорции",
+    "question": "Од равенството x : 6 = 10 : 4, колку е x?",
+    "answer": "15",
+    "wrong": [
+      "12",
+      "2,4",
+      "24"
+    ],
+    "explanation": "4x = 60.",
+    "en": {
+      "question": "From x : 6 = 10 : 4, what is x?",
+      "answer": "15",
+      "wrong": [
+        "12",
+        "2.4",
+        "24"
+      ],
+      "explanation": "4x = 60."
+    }
+  },
+  {
+    "category": "Размери и пропорции",
+    "question": "Во одделение односот момчиња : девојчиња е 3 : 4, вкупно 28 ученици. Колку се девојчиња?",
+    "answer": "16",
+    "wrong": [
+      "12",
+      "14",
+      "21"
+    ],
+    "explanation": "28 : 7 = 4, а 4 · 4 = 16.",
+    "en": {
+      "question": "In a class the ratio of boys to girls is 3 : 4, with 28 pupils in all. How many are girls?",
+      "answer": "16",
+      "wrong": [
+        "12",
+        "14",
+        "21"
+      ],
+      "explanation": "28 ÷ 7 = 4 and 4 · 4 = 16."
+    }
+  },
+  {
+    "category": "Деливост",
+    "question": "Колку е најголемиот заеднички делител на 24 и 36?",
+    "answer": "12",
+    "wrong": [
+      "6",
+      "72",
+      "4"
+    ],
+    "explanation": "24 = 12 · 2, 36 = 12 · 3.",
+    "en": {
+      "question": "What is the greatest common divisor of 24 and 36?",
+      "answer": "12",
+      "wrong": [
+        "6",
+        "72",
+        "4"
+      ],
+      "explanation": "24 = 12 · 2, 36 = 12 · 3."
+    }
+  },
+  {
+    "category": "Деливост",
+    "question": "Колку е најмалиот заеднички содржател на 6 и 8?",
+    "answer": "24",
+    "wrong": [
+      "48",
+      "14",
+      "2"
+    ],
+    "explanation": "Првиот број што е делив и со 6 и со 8.",
+    "en": {
+      "question": "What is the least common multiple of 6 and 8?",
+      "answer": "24",
+      "wrong": [
+        "48",
+        "14",
+        "2"
+      ],
+      "explanation": "It is the first number divisible by both 6 and 8."
+    }
+  },
+  {
+    "category": "Деливост",
+    "question": "Кое е разложувањето на 60 на прости множители?",
+    "answer": "2² · 3 · 5",
+    "wrong": [
+      "2 · 3 · 10",
+      "4 · 15",
+      "2 · 3² · 5"
+    ],
+    "explanation": "4 · 3 · 5 = 60, а 4 = 2².",
+    "en": {
+      "question": "What is the prime factorisation of 60?",
+      "answer": "2² · 3 · 5",
+      "wrong": [
+        "2 · 3 · 10",
+        "4 · 15",
+        "2 · 3² · 5"
+      ],
+      "explanation": "4 · 3 · 5 = 60, and 4 = 2²."
+    }
+  },
+  {
+    "category": "Деливост",
+    "question": "Кој број е делив со 9?",
+    "answer": "4 725",
+    "wrong": [
+      "4 625",
+      "3 128",
+      "9 001"
+    ],
+    "explanation": "Збирот на цифрите 4 + 7 + 2 + 5 = 18 е делив со 9.",
+    "en": {
+      "question": "Which number is divisible by 9?",
+      "answer": "4,725",
+      "wrong": [
+        "4,625",
+        "3,128",
+        "9,001"
+      ],
+      "explanation": "The digit sum 4 + 7 + 2 + 5 = 18 is divisible by 9."
+    }
+  },
+  {
+    "category": "Деливост",
+    "question": "Колку делители има бројот 12?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "5",
+      "3"
+    ],
+    "explanation": "1, 2, 3, 4, 6 и 12.",
+    "en": {
+      "question": "How many divisors does 12 have?",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "5",
+        "3"
+      ],
+      "explanation": "1, 2, 3, 4, 6 and 12."
+    }
+  },
+  {
+    "category": "Деливост",
+    "question": "Два светилника светнуваат на 12 и 18 секунди. Светнаа заедно. По колку секунди пак ќе светнат заедно?",
+    "answer": "36",
+    "wrong": [
+      "30",
+      "216",
+      "6"
+    ],
+    "explanation": "Најмалиот заеднички содржател на 12 и 18 е 36.",
+    "en": {
+      "question": "Two lighthouses flash every 12 and 18 seconds. They flash together now. After how many seconds do they next flash together?",
+      "answer": "36",
+      "wrong": [
+        "30",
+        "216",
+        "6"
+      ],
+      "explanation": "The least common multiple of 12 and 18 is 36."
+    }
+  },
+  {
+    "category": "Деливост",
+    "question": "Која цифра x го прави 52x делив со 3 и со 2?",
+    "answer": "2",
+    "wrong": [
+      "5",
+      "4",
+      "0"
+    ],
+    "explanation": "5 + 2 + 2 = 9 е деливо со 3, а 522 е парен.",
+    "en": {
+      "question": "Which digit x makes 52x divisible by both 3 and 2?",
+      "answer": "2",
+      "wrong": [
+        "5",
+        "4",
+        "0"
+      ],
+      "explanation": "5 + 2 + 2 = 9 is divisible by 3, and 522 is even."
+    }
+  },
+  {
+    "category": "Деливост",
+    "question": "Колку прости броеви има меѓу 10 и 20?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ],
+    "explanation": "11, 13, 17 и 19.",
+    "en": {
+      "question": "How many primes are there between 10 and 20?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "explanation": "11, 13, 17 and 19."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е 2³ · 2⁴?",
+    "answer": "128",
+    "wrong": [
+      "4096",
+      "64",
+      "4⁷"
+    ],
+    "explanation": "Степените се собираат: 2⁷ = 128.",
+    "en": {
+      "question": "What is 2³ · 2⁴?",
+      "answer": "128",
+      "wrong": [
+        "4096",
+        "64",
+        "4⁷"
+      ],
+      "explanation": "Exponents add: 2⁷ = 128."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е 10⁻²?",
+    "answer": "0,01",
+    "wrong": [
+      "−100",
+      "−20",
+      "0,1"
+    ],
+    "explanation": "1 / 10² = 1 / 100.",
+    "en": {
+      "question": "What is 10⁻²?",
+      "answer": "0.01",
+      "wrong": [
+        "−100",
+        "−20",
+        "0.1"
+      ],
+      "explanation": "1 / 10² = 1 / 100."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е 7⁰?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "7",
+      "70"
+    ],
+    "explanation": "Секој ненулти број на степен 0 е 1.",
+    "en": {
+      "question": "What is 7⁰?",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "7",
+        "70"
+      ],
+      "explanation": "Every non-zero number to the power 0 is 1."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Меѓу кои два цели броја е √50?",
+    "answer": "7 и 8",
+    "wrong": [
+      "6 и 7",
+      "24 и 26",
+      "5 и 6"
+    ],
+    "explanation": "49 < 50 < 64.",
+    "en": {
+      "question": "Between which two integers does √50 lie?",
+      "answer": "7 and 8",
+      "wrong": [
+        "6 and 7",
+        "24 and 26",
+        "5 and 6"
+      ],
+      "explanation": "49 < 50 < 64."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Упрости: √72.",
+    "answer": "6√2",
+    "wrong": [
+      "36√2",
+      "2√6",
+      "8√9"
+    ],
+    "explanation": "72 = 36 · 2.",
+    "en": {
+      "question": "Simplify √72.",
+      "answer": "6√2",
+      "wrong": [
+        "36√2",
+        "2√6",
+        "8√9"
+      ],
+      "explanation": "72 = 36 · 2."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е ∛64?",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "16",
+      "21,3"
+    ],
+    "explanation": "4 · 4 · 4 = 64.",
+    "en": {
+      "question": "What is ∛64?",
+      "answer": "4",
+      "wrong": [
+        "8",
+        "16",
+        "21.3"
+      ],
+      "explanation": "4 · 4 · 4 = 64."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Како се запишува 0,00045 во научен запис?",
+    "answer": "4,5 · 10⁻⁴",
+    "wrong": [
+      "4,5 · 10⁻³",
+      "45 · 10⁴",
+      "4,5 · 10⁴"
+    ],
+    "explanation": "Запирката се поместува 4 места надесно.",
+    "en": {
+      "question": "How is 0.00045 written in scientific notation?",
+      "answer": "4.5 · 10⁻⁴",
+      "wrong": [
+        "4.5 · 10⁻³",
+        "45 · 10⁴",
+        "4.5 · 10⁴"
+      ],
+      "explanation": "The decimal point moves 4 places to the right."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е (2³)²?",
+    "answer": "64",
+    "wrong": [
+      "32",
+      "12",
+      "512"
+    ],
+    "explanation": "2³ = 8, а 8² = 64.",
+    "en": {
+      "question": "What is (2³)²?",
+      "answer": "64",
+      "wrong": [
+        "32",
+        "12",
+        "512"
+      ],
+      "explanation": "2³ = 8 and 8² = 64."
+    }
+  },
+  {
+    "category": "Брзина, време и пари",
+    "question": "Возило поминува 210 km за 3 часа. Колкава е просечната брзина?",
+    "answer": "70 km/h",
+    "wrong": [
+      "63 km/h",
+      "630 km/h",
+      "105 km/h"
+    ],
+    "explanation": "210 : 3 = 70.",
+    "en": {
+      "question": "A car covers 210 km in 3 hours. What is its average speed?",
+      "answer": "70 km/h",
+      "wrong": [
+        "63 km/h",
+        "630 km/h",
+        "105 km/h"
+      ],
+      "explanation": "210 ÷ 3 = 70."
+    }
+  },
+  {
+    "category": "Брзина, време и пари",
+    "question": "Колку е 72 km/h во метри во секунда?",
+    "answer": "20 m/s",
+    "wrong": [
+      "72 m/s",
+      "7,2 m/s",
+      "259 m/s"
+    ],
+    "explanation": "72 000 m : 3600 s = 20.",
+    "en": {
+      "question": "What is 72 km/h in metres per second?",
+      "answer": "20 m/s",
+      "wrong": [
+        "72 m/s",
+        "7.2 m/s",
+        "259 m/s"
+      ],
+      "explanation": "72,000 m ÷ 3600 s = 20."
+    }
+  },
+  {
+    "category": "Брзина, време и пари",
+    "question": "Два воза тргнуваат еден кон друг од растојание 300 km, со 80 и 70 km/h. По колку часа се среќаваат?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "2,5"
+    ],
+    "explanation": "Се приближуваат со 150 km/h: 300 : 150 = 2.",
+    "en": {
+      "question": "Two trains start 300 km apart and approach at 80 and 70 km/h. After how many hours do they meet?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "4",
+        "2.5"
+      ],
+      "explanation": "They approach at 150 km/h: 300 ÷ 150 = 2."
+    }
+  },
+  {
+    "category": "Брзина, време и пари",
+    "question": "Сок од 0,75 l чини 60 денари, а од 1,5 l чини 105. Кој е поевтин по литар?",
+    "answer": "Од 1,5 l (70 денари)",
+    "wrong": [
+      "Од 0,75 l (45 денари)",
+      "Исти се",
+      "Од 0,75 l (60 денари)"
+    ],
+    "explanation": "60 : 0,75 = 80, а 105 : 1,5 = 70 денари за литар.",
+    "en": {
+      "question": "A 0.75 l juice costs 60 denars and a 1.5 l one 105. Which is cheaper per litre?",
+      "answer": "1.5 l (70 denars)",
+      "wrong": [
+        "0.75 l (45 denars)",
+        "They are equal",
+        "0.75 l (60 denars)"
+      ],
+      "explanation": "60 ÷ 0.75 = 80, while 105 ÷ 1.5 = 70 denars per litre."
+    }
+  },
+  {
+    "category": "Брзина, време и пари",
+    "question": "Чешма полни базен за 6 часа, друга за 3 часа. За колку време заедно?",
+    "answer": "2 часа",
+    "wrong": [
+      "4,5 часа",
+      "9 часа",
+      "3 часа"
+    ],
+    "explanation": "За час: 1/6 + 1/3 = 1/2 од базенот.",
+    "en": {
+      "question": "One tap fills a pool in 6 hours, another in 3. How long together?",
+      "answer": "2 hours",
+      "wrong": [
+        "4.5 hours",
+        "9 hours",
+        "3 hours"
+      ],
+      "explanation": "Per hour: 1/6 + 1/3 = 1/2 of the pool."
+    }
+  },
+  {
+    "category": "Брзина, време и пари",
+    "question": "Просекот на 4 броја е 15. Три од нив се 12, 14 и 18. Кој е четвртиот?",
+    "answer": "16",
+    "wrong": [
+      "15",
+      "14",
+      "20"
+    ],
+    "explanation": "60 − 44 = 16.",
+    "en": {
+      "question": "The mean of 4 numbers is 15. Three are 12, 14 and 18. What is the fourth?",
+      "answer": "16",
+      "wrong": [
+        "15",
+        "14",
+        "20"
+      ],
+      "explanation": "60 − 44 = 16."
+    }
+  },
+  {
+    "category": "Брзина, време и пари",
+    "question": "Филм почнува во 21:40 и трае 135 минути. Кога завршува?",
+    "answer": "23:55",
+    "wrong": [
+      "23:15",
+      "00:15",
+      "23:45"
+    ],
+    "explanation": "135 минути се 2 часа и 15 минути.",
+    "en": {
+      "question": "A film starts at 21:40 and lasts 135 minutes. When does it end?",
+      "answer": "23:55",
+      "wrong": [
+        "23:15",
+        "00:15",
+        "23:45"
+      ],
+      "explanation": "135 minutes are 2 hours and 15 minutes."
+    }
+  },
+  {
+    "category": "Брзина, време и пари",
+    "question": "Мешаш 2 kg кафе по 400 и 3 kg по 500 денари за килограм. Колку чини килограм од мешавината?",
+    "answer": "460 денари",
+    "wrong": [
+      "450 денари",
+      "900 денари",
+      "440 денари"
+    ],
+    "explanation": "(800 + 1500) : 5 = 460.",
+    "en": {
+      "question": "You mix 2 kg of coffee at 400 and 3 kg at 500 denars per kilogram. What does a kilogram of the mix cost?",
+      "answer": "460 denars",
+      "wrong": [
+        "450 denars",
+        "900 denars",
+        "440 denars"
+      ],
+      "explanation": "(800 + 1500) ÷ 5 = 460."
+    }
+  },
+  {
+    "category": "Редослед на операции",
+    "question": "Колку е 48 : 6 · 2?",
+    "answer": "16",
+    "wrong": [
+      "4",
+      "12",
+      "32"
+    ],
+    "explanation": "Одлево надесно: 48 : 6 = 8, па 8 · 2.",
+    "en": {
+      "question": "What is 48 ÷ 6 · 2?",
+      "answer": "16",
+      "wrong": [
+        "4",
+        "12",
+        "32"
+      ],
+      "explanation": "From left to right: 48 ÷ 6 = 8, then 8 · 2."
+    }
+  },
+  {
+    "category": "Редослед на операции",
+    "question": "Колку е −4²?",
+    "answer": "−16",
+    "wrong": [
+      "16",
+      "−8",
+      "8"
+    ],
+    "explanation": "Степенот е пред знакот: −(4²).",
+    "en": {
+      "question": "What is −4²?",
+      "answer": "−16",
+      "wrong": [
+        "16",
+        "−8",
+        "8"
+      ],
+      "explanation": "The power comes before the sign: −(4²)."
+    }
+  },
+  {
+    "category": "Редослед на операции",
+    "question": "Колку е 3 · (8 − 2 · 3) + 4?",
+    "answer": "10",
+    "wrong": [
+      "58",
+      "22",
+      "18"
+    ],
+    "explanation": "Во заградата 8 − 6 = 2, па 6 + 4.",
+    "en": {
+      "question": "What is 3 · (8 − 2 · 3) + 4?",
+      "answer": "10",
+      "wrong": [
+        "58",
+        "22",
+        "18"
+      ],
+      "explanation": "In the brackets 8 − 6 = 2, then 6 + 4."
+    }
+  },
+  {
+    "category": "Редослед на операции",
+    "question": "Каде треба загради за 4 + 6 · 5 − 2 да стане 22?",
+    "answer": "4 + 6 · (5 − 2)",
+    "wrong": [
+      "(4 + 6) · 5 − 2",
+      "4 + (6 · 5) − 2",
+      "(4 + 6 · 5) − 2"
+    ],
+    "explanation": "5 − 2 = 3, 6 · 3 = 18, а 4 + 18 = 22.",
+    "en": {
+      "question": "Where are brackets needed for 4 + 6 · 5 − 2 to equal 22?",
+      "answer": "4 + 6 · (5 − 2)",
+      "wrong": [
+        "(4 + 6) · 5 − 2",
+        "4 + (6 · 5) − 2",
+        "(4 + 6 · 5) − 2"
+      ],
+      "explanation": "5 − 2 = 3, 6 · 3 = 18 and 4 + 18 = 22."
+    }
+  }
+]

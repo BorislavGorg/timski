@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Динамичко програмирање",
+    "question": "Кај Нидлман-Вунш со празнина −2, која вредност има третото поле од првиот ред (по две празнини)?",
+    "answer": "−4",
+    "wrong": [
+      "−2",
+      "0",
+      "−6"
+    ],
+    "explanation": "Првиот ред содржи 0, −2, −4, −6 и така натаму.",
+    "en": {
+      "question": "In Needleman–Wunsch with a gap of −2, what is the third cell of the first row (after two gaps)?",
+      "answer": "−4",
+      "wrong": [
+        "−2",
+        "0",
+        "−6"
+      ],
+      "explanation": "The first row contains 0, −2, −4, −6 and so on."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Дијагоналата е 3, горе 5, лево 1; совпаѓање +1, празнина −2. Базите се исти. Која е вредноста на полето?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ],
+    "explanation": "max(3 + 1, 5 − 2, 1 − 2) = 4.",
+    "en": {
+      "question": "The diagonal is 3, above 5, left 1; match +1, gap −2. The bases are equal. What is the cell's value?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "explanation": "max(3 + 1, 5 − 2, 1 − 2) = 4."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Во што Смит-Вотерман се разликува во пресметката?",
+    "answer": "Негативните вредности се заменуваат со 0",
+    "wrong": [
+      "Дијагоналата не се користи",
+      "Празнините не се казнуваат",
+      "Се пресметува само последниот ред"
+    ],
+    "explanation": "Така ново локално порамнување може да почне од кое било место.",
+    "en": {
+      "question": "How does the Smith–Waterman calculation differ?",
+      "answer": "Negative values are replaced by 0",
+      "wrong": [
+        "The diagonal is not used",
+        "Gaps are not penalised",
+        "Only the last row is computed"
+      ],
+      "explanation": "A new local alignment can then start anywhere."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Колкава е временската сложеност за порамнување на секвенци со должина m и n?",
+    "answer": "O(m · n)",
+    "wrong": [
+      "O(m + n)",
+      "O(log(m · n))",
+      "O(2^m)"
+    ],
+    "explanation": "Се пополнува табела со m · n полиња.",
+    "en": {
+      "question": "What is the time complexity of aligning sequences of length m and n?",
+      "answer": "O(m · n)",
+      "wrong": [
+        "O(m + n)",
+        "O(log(m · n))",
+        "O(2^m)"
+      ],
+      "explanation": "A table with m · n cells is filled in."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Зошто афината казна (отворање 10, продолжување 1) е биолошки поразумна?",
+    "answer": "Еден настан често брише повеќе бази одеднаш",
+    "wrong": [
+      "Празнините не постојат во природата",
+      "Секоја база се брише одделно",
+      "Така пресметката не бара табела"
+    ],
+    "explanation": "Празнина од 5 бази чини 14, а не 50.",
+    "en": {
+      "question": "Why is an affine gap penalty (open 10, extend 1) biologically more sensible?",
+      "answer": "One event often deletes several bases at once",
+      "wrong": [
+        "Gaps do not exist in nature",
+        "Each base is deleted separately",
+        "The calculation then needs no table"
+      ],
+      "explanation": "A 5-base gap costs 14 rather than 50."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Афина казна: отворање (прва база) 10, секоја следна 1. Колку чини празнина од 4 бази?",
+    "answer": "13",
+    "wrong": [
+      "40",
+      "14",
+      "11"
+    ],
+    "explanation": "10 + 3 · 1 = 13.",
+    "en": {
+      "question": "Affine penalty: opening (first base) 10, each further base 1. What does a 4-base gap cost?",
+      "answer": "13",
+      "wrong": [
+        "40",
+        "14",
+        "11"
+      ],
+      "explanation": "10 + 3 · 1 = 13."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Што овозможува Хиршберговиот алгоритам?",
+    "answer": "Оптимално порамнување со линеарна меморија",
+    "wrong": [
+      "Порамнување за константно време",
+      "Порамнување без празнини",
+      "Порамнување на 3D структури"
+    ],
+    "explanation": "Со „подели па владеј“ времето останува O(m · n).",
+    "en": {
+      "question": "What does Hirschberg's algorithm allow?",
+      "answer": "Optimal alignment in linear memory",
+      "wrong": [
+        "Alignment in constant time",
+        "Alignment without gaps",
+        "Alignment of 3D structures"
+      ],
+      "explanation": "With divide and conquer the time stays O(m · n)."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Зошто точно порамнување на 50 секвенци одеднаш не се прави со динамичко програмирање?",
+    "answer": "Табелата расте експоненцијално со бројот на секвенци",
+    "wrong": [
+      "Секвенците мора да имаат иста должина",
+      "Резултатот би бил секогаш ист",
+      "Компјутерот не поддржува толку букви"
+    ],
+    "explanation": "Затоа се користат прогресивни, приближни методи.",
+    "en": {
+      "question": "Why is exact alignment of 50 sequences at once not done by dynamic programming?",
+      "answer": "The table grows exponentially with the number of sequences",
+      "wrong": [
+        "The sequences must have equal length",
+        "The result would always be the same",
+        "Computers do not support that many letters"
+      ],
+      "explanation": "Progressive, approximate methods are used instead."
+    }
+  },
+  {
+    "category": "Склопување на геном",
+    "question": "Што претставуваат јазлите во де Брајнов граф со k-мери?",
+    "answer": "(k−1)-мери",
+    "wrong": [
+      "Цели хромозоми",
+      "Имиња на гени",
+      "Квалитети на бази"
+    ],
+    "explanation": "Секој k-мер е раб што поврзува два (k−1)-мера.",
+    "en": {
+      "question": "What do the nodes of a de Bruijn graph built from k-mers represent?",
+      "answer": "(k−1)-mers",
+      "wrong": [
+        "Whole chromosomes",
+        "Gene names",
+        "Base qualities"
+      ],
+      "explanation": "Each k-mer is an edge connecting two (k−1)-mers."
+    }
+  },
+  {
+    "category": "Склопување на геном",
+    "question": "Кој пат во де Брајнов граф одговара на склопена секвенца?",
+    "answer": "Ојлеров, што минува секој раб еднаш",
+    "wrong": [
+      "Хамилтонов, што минува секој јазол еднаш",
+      "Најкраток пат меѓу два јазла",
+      "Пат со најмал број рабови"
+    ],
+    "explanation": "Ојлеров пат се наоѓа ефикасно, а Хамилтонов е NP-комплетен проблем.",
+    "en": {
+      "question": "Which path in a de Bruijn graph corresponds to the assembled sequence?",
+      "answer": "An Eulerian path, using every edge once",
+      "wrong": [
+        "A Hamiltonian path, visiting every node once",
+        "The shortest path between two nodes",
+        "The path with the fewest edges"
+      ],
+      "explanation": "An Eulerian path can be found efficiently, a Hamiltonian one is NP-complete."
+    }
+  },
+  {
+    "category": "Склопување на геном",
+    "question": "Од 3-мерите ATG, TGG, GGC и GCA, која секвенца се добива?",
+    "answer": "ATGGCA",
+    "wrong": [
+      "ATGGGCA",
+      "ATGCA",
+      "TGGCAT"
+    ],
+    "explanation": "Секој следен се преклопува со две букви: ATG-G-C-A.",
+    "en": {
+      "question": "Which sequence do the 3-mers ATG, TGG, GGC and GCA give?",
+      "answer": "ATGGCA",
+      "wrong": [
+        "ATGGGCA",
+        "ATGCA",
+        "TGGCAT"
+      ],
+      "explanation": "Each next one overlaps by two letters: ATG-G-C-A."
+    }
+  },
+  {
+    "category": "Склопување на геном",
+    "question": "Контизи имаат должини 80, 70, 50, 40, 30, 20 и 10 (вкупно 300). Колку е N50?",
+    "answer": "70",
+    "wrong": [
+      "50",
+      "40",
+      "80"
+    ],
+    "explanation": "80 + 70 = 150, што е половина од 300.",
+    "en": {
+      "question": "Contigs have lengths 80, 70, 50, 40, 30, 20 and 10 (300 in total). What is N50?",
+      "answer": "70",
+      "wrong": [
+        "50",
+        "40",
+        "80"
+      ],
+      "explanation": "80 + 70 = 150, which is half of 300."
+    }
+  },
+  {
+    "category": "Склопување на геном",
+    "question": "Што се случува во графот ако k е премногу мало?",
+    "answer": "Повторените делови создаваат многу гранки",
+    "wrong": [
+      "Графот останува без ниту еден јазол",
+      "Секвенцата станува пократка",
+      "Грешките исчезнуваат"
+    ],
+    "explanation": "Преголемо k, пак, бара поголема покриеност и ги раскинува патиштата.",
+    "en": {
+      "question": "What happens in the graph if k is too small?",
+      "answer": "Repeats create many branches",
+      "wrong": [
+        "The graph has no nodes at all",
+        "The sequence becomes shorter",
+        "Errors disappear"
+      ],
+      "explanation": "Too large a k needs higher coverage and breaks the paths."
+    }
+  },
+  {
+    "category": "Склопување на геном",
+    "question": "При просечна покриеност 5, кој дел од геномот очекувано останува непрочитан (модел на Ландер-Вотерман)?",
+    "answer": "Околу 0,7%",
+    "wrong": [
+      "Околу 5%",
+      "Околу 20%",
+      "Околу 0,01%"
+    ],
+    "explanation": "e⁻⁵ е приближно 0,0067.",
+    "en": {
+      "question": "At average coverage 5, what share of the genome is expected to stay unread (Lander–Waterman model)?",
+      "answer": "About 0.7%",
+      "wrong": [
+        "About 5%",
+        "About 20%",
+        "About 0.01%"
+      ],
+      "explanation": "e⁻⁵ is about 0.0067."
+    }
+  },
+  {
+    "category": "Склопување на геном",
+    "question": "Со што се поврзуваат контизите во скафолди?",
+    "answer": "Со парни читања на познато растојание",
+    "wrong": [
+      "Со случаен редослед",
+      "Со бројот на G и C",
+      "Со датумот на примерокот"
+    ],
+    "explanation": "Ако две читања од ист пар паднат на различни контизи, тие се блиску.",
+    "en": {
+      "question": "What links contigs into scaffolds?",
+      "answer": "Paired reads at a known distance",
+      "wrong": [
+        "Random order",
+        "The number of G and C",
+        "The sample's date"
+      ],
+      "explanation": "If two reads of a pair fall on different contigs, those are close together."
+    }
+  },
+  {
+    "category": "Индекси и пребарување",
+    "question": "Што користат BWA и Bowtie за да го чуваат геномот во мала меморија?",
+    "answer": "FM-индекс врз Бароуз-Вилерова трансформација",
+    "wrong": [
+      "Хеш-табела со сите можни читања",
+      "Листа на сите мутации",
+      "Копија на геномот за секој процес"
+    ],
+    "explanation": "Индексот овозможува пребарување во време сразмерно на должината на читањето.",
+    "en": {
+      "question": "What do BWA and Bowtie use to keep a genome in little memory?",
+      "answer": "An FM-index on the Burrows–Wheeler transform",
+      "wrong": [
+        "A hash table of all possible reads",
+        "A list of all mutations",
+        "A copy of the genome per process"
+      ],
+      "explanation": "The index allows searching in time proportional to the read's length."
+    }
+  },
+  {
+    "category": "Индекси и пребарување",
+    "question": "Која е Бароуз-Вилеровата трансформација на `ACA$` ($ е најмал)?",
+    "answer": "`AC$A`",
+    "wrong": [
+      "`ACA$`",
+      "`$ACA`",
+      "`A$CA`"
+    ],
+    "explanation": "Подредени ротации: $ACA, A$AC, ACA$, CA$A; се читаат последните букви.",
+    "en": {
+      "question": "What is the Burrows–Wheeler transform of `ACA$` ($ is smallest)?",
+      "answer": "`AC$A`",
+      "wrong": [
+        "`ACA$`",
+        "`$ACA`",
+        "`A$CA`"
+      ],
+      "explanation": "Sorted rotations: $ACA, A$AC, ACA$, CA$A; read the last letters."
+    }
+  },
+  {
+    "category": "Индекси и пребарување",
+    "question": "Колку суфикси има текст од n знаци во суфиксна низа?",
+    "answer": "n",
+    "wrong": [
+      "n²",
+      "2n",
+      "log n"
+    ],
+    "explanation": "По еден суфикс почнува од секоја позиција.",
+    "en": {
+      "question": "How many suffixes does a text of n characters have in a suffix array?",
+      "answer": "n",
+      "wrong": [
+        "n²",
+        "2n",
+        "log n"
+      ],
+      "explanation": "One suffix starts at each position."
+    }
+  },
+  {
+    "category": "Индекси и пребарување",
+    "question": "Зошто minimizer-ите (како во minimap2) го забрзуваат мапирањето?",
+    "answer": "Се чува само мал избран дел од k-мерите",
+    "wrong": [
+      "Се чуваат сите k-мери двапати",
+      "Се споредуваат само првите букви",
+      "Се користи само GC-процентот"
+    ],
+    "explanation": "Од секој прозорец се избира најмалиот k-мер, па слични секвенци избираат исти.",
+    "en": {
+      "question": "Why do minimizers (as in minimap2) speed up mapping?",
+      "answer": "Only a small chosen subset of k-mers is stored",
+      "wrong": [
+        "All k-mers are stored twice",
+        "Only the first letters are compared",
+        "Only the GC percentage is used"
+      ],
+      "explanation": "The smallest k-mer of each window is chosen, so similar sequences pick the same ones."
+    }
+  },
+  {
+    "category": "Веројатносни модели",
+    "question": "Што наоѓа алгоритмот на Витерби кај скриен Марков модел?",
+    "answer": "Најверојатна низа на скриени состојби",
+    "wrong": [
+      "Просечна должина на секвенцата",
+      "Вкупна веројатност на секвенцата",
+      "Најдобар број на состојби"
+    ],
+    "explanation": "Вкупната веројатност ја дава алгоритмот „напред“ (forward).",
+    "en": {
+      "question": "What does the Viterbi algorithm find in a hidden Markov model?",
+      "answer": "The most probable sequence of hidden states",
+      "wrong": [
+        "The average sequence length",
+        "The total probability of the sequence",
+        "The best number of states"
+      ],
+      "explanation": "The total probability is given by the forward algorithm."
+    }
+  },
+  {
+    "category": "Веројатносни модели",
+    "question": "Кога се користи алгоритмот Баум-Велч?",
+    "answer": "За учење на параметрите кога состојбите не се познати",
+    "wrong": [
+      "За наоѓање најкраток пат во граф",
+      "За претворање на ДНК во РНК",
+      "За компресија на FASTQ"
+    ],
+    "explanation": "Тоа е примена на EM: наизменично се проценуваат состојбите и параметрите.",
+    "en": {
+      "question": "When is the Baum–Welch algorithm used?",
+      "answer": "To learn parameters when the states are unknown",
+      "wrong": [
+        "To find the shortest path in a graph",
+        "To convert DNA to RNA",
+        "To compress FASTQ"
+      ],
+      "explanation": "It is an application of EM: states and parameters are estimated in turn."
+    }
+  },
+  {
+    "category": "Веројатносни модели",
+    "question": "Веројатностите на A, C, G и T на една позиција се по 0,25. Колкава информација носи таа?",
+    "answer": "0 бита",
+    "wrong": [
+      "1 бит",
+      "2 бита",
+      "4 бита"
+    ],
+    "explanation": "Најголемата е 2 бита, кога секогаш се јавува иста база.",
+    "en": {
+      "question": "At one position the probabilities of A, C, G and T are 0.25 each. How much information does it carry?",
+      "answer": "0 bits",
+      "wrong": [
+        "1 bit",
+        "2 bits",
+        "4 bits"
+      ],
+      "explanation": "The maximum is 2 bits, when the same base always occurs."
+    }
+  },
+  {
+    "category": "Веројатносни модели",
+    "question": "Мотив бара A со веројатност 0,5, а позадината е 0,25. Колку е log₂-поенот?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0,5",
+      "−1"
+    ],
+    "explanation": "log₂(0,5 / 0,25) = 1.",
+    "en": {
+      "question": "A motif has A with probability 0.5 against a background of 0.25. What is the log₂ score?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "0.5",
+        "−1"
+      ],
+      "explanation": "log₂(0.5 / 0.25) = 1."
+    }
+  },
+  {
+    "category": "Веројатносни модели",
+    "question": "Колку очекувани случајни појави има мотив од 6 бази во геном од 4 096 000 бази (една верига)?",
+    "answer": "Околу 1000",
+    "wrong": [
+      "Околу 6",
+      "Околу 64",
+      "Околу 4096"
+    ],
+    "explanation": "4⁶ = 4096, а 4 096 000 / 4096 = 1000.",
+    "en": {
+      "question": "How many chance occurrences of a 6-base motif are expected in a genome of 4,096,000 bases (one strand)?",
+      "answer": "About 1000",
+      "wrong": [
+        "About 6",
+        "About 64",
+        "About 4096"
+      ],
+      "explanation": "4⁶ = 4096, and 4,096,000 / 4096 = 1000."
+    }
+  },
+  {
+    "category": "Веројатносни модели",
+    "question": "Болест ја има 1 од 1000 луѓе. Тест има чувствителност 100% и специфичност 99%. Колкава е веројатноста позитивен да е болен?",
+    "answer": "Околу 9%",
+    "wrong": [
+      "Околу 99%",
+      "Околу 50%",
+      "Околу 1%"
+    ],
+    "explanation": "Од 1000 луѓе: 1 вистински и околу 10 лажно позитивни.",
+    "en": {
+      "question": "A disease affects 1 in 1000 people. A test has 100% sensitivity and 99% specificity. What is the chance that a positive person is ill?",
+      "answer": "About 9%",
+      "wrong": [
+        "About 99%",
+        "About 50%",
+        "About 1%"
+      ],
+      "explanation": "Of 1000 people: 1 true and about 10 false positives."
+    }
+  },
+  {
+    "category": "Статистика и експресија",
+    "question": "Зошто за бројот на читања се користи негативна биномна, а не Поасонова распределба?",
+    "answer": "Варијансата е поголема од просекот",
+    "wrong": [
+      "Бројот на читања е негативен",
+      "Просекот секогаш е нула",
+      "Поасоновата важи само за белковини"
+    ],
+    "explanation": "Биолошките повторувања варираат повеќе од случајното земање примероци.",
+    "en": {
+      "question": "Why is a negative binomial rather than a Poisson distribution used for read counts?",
+      "answer": "The variance exceeds the mean",
+      "wrong": [
+        "Read counts are negative",
+        "The mean is always zero",
+        "Poisson applies only to proteins"
+      ],
+      "explanation": "Biological replicates vary more than random sampling."
+    }
+  },
+  {
+    "category": "Статистика и експресија",
+    "question": "Што контролира постапката Бенџамини-Хохберг?",
+    "answer": "Очекуваниот дел лажни откритија",
+    "wrong": [
+      "Веројатноста за барем една грешка",
+      "Бројот на примероци",
+      "Должината на гените"
+    ],
+    "explanation": "Бонферони е построг: ја ограничува веројатноста за барем една грешка.",
+    "en": {
+      "question": "What does the Benjamini–Hochberg procedure control?",
+      "answer": "The expected share of false discoveries",
+      "wrong": [
+        "The probability of at least one error",
+        "The number of samples",
+        "The length of genes"
+      ],
+      "explanation": "Bonferroni is stricter: it limits the probability of even one error."
+    }
+  },
+  {
+    "category": "Статистика и експресија",
+    "question": "Тестирани се 10 000 гени. Кој праг дава Бонферони за вкупно ниво 0,05?",
+    "answer": "0,000005",
+    "wrong": [
+      "0,0005",
+      "0,05",
+      "0,00005"
+    ],
+    "explanation": "0,05 / 10 000 = 5 · 10⁻⁶.",
+    "en": {
+      "question": "10,000 genes are tested. What threshold does Bonferroni give for an overall level of 0.05?",
+      "answer": "0.000005",
+      "wrong": [
+        "0.0005",
+        "0.05",
+        "0.00005"
+      ],
+      "explanation": "0.05 / 10,000 = 5 · 10⁻⁶."
+    }
+  },
+  {
+    "category": "Статистика и експресија",
+    "question": "Сите болни примероци се обработени во понеделник, а здравите во петок. Каков е проблемот?",
+    "answer": "Ефектот на серијата не може да се одвои од болеста",
+    "wrong": [
+      "Примероците се премногу свежи",
+      "Гените не работат во петок",
+      "Тестот мора да трае една недела"
+    ],
+    "explanation": "Примероците треба да се измешаат меѓу сериите.",
+    "en": {
+      "question": "All diseased samples were processed on Monday and healthy ones on Friday. What is the problem?",
+      "answer": "The batch effect cannot be separated from the disease",
+      "wrong": [
+        "The samples are too fresh",
+        "Genes do not work on Fridays",
+        "The test must last a week"
+      ],
+      "explanation": "Samples should be mixed across batches."
+    }
+  },
+  {
+    "category": "Статистика и експресија",
+    "question": "Што покажува PCA-график на примероци од RNA-seq?",
+    "answer": "Кои примероци се слични според сите гени",
+    "wrong": [
+      "Кој ген е најдолг",
+      "Колку време траело секвенционирањето",
+      "Структура на рибозомот"
+    ],
+    "explanation": "Примерок што е далеку од својата група може да е заменет или лош.",
+    "en": {
+      "question": "What does a PCA plot of RNA-seq samples show?",
+      "answer": "Which samples are similar across all genes",
+      "wrong": [
+        "Which gene is longest",
+        "How long sequencing took",
+        "The structure of the ribosome"
+      ],
+      "explanation": "A sample far from its group may be swapped or bad."
+    }
+  },
+  {
+    "category": "Статистика и експресија",
+    "question": "Зошто секвенционирањето на поединечни клетки дава многу нули?",
+    "answer": "Малку РНК во клетката, па дел не се открива",
+    "wrong": [
+      "Клетките немаат гени",
+      "Уредот брои само цели броеви над 100",
+      "Нулите се додаваат за заштита"
+    ],
+    "explanation": "Нула може да значи и неактивен ген и неоткриена молекула.",
+    "en": {
+      "question": "Why does single-cell sequencing give many zeros?",
+      "answer": "A cell has little RNA, so some is missed",
+      "wrong": [
+        "The cells have no genes",
+        "The machine counts only numbers over 100",
+        "Zeros are added for protection"
+      ],
+      "explanation": "A zero may mean an inactive gene or an undetected molecule."
+    }
+  },
+  {
+    "category": "Статистика и експресија",
+    "question": "Ген A: 100 читања, должина 1 kb. Ген B: 200 читања, должина 4 kb. Кој е поактивен?",
+    "answer": "A, има 100 наспроти 50 читања на килобаза",
+    "wrong": [
+      "B, има двојно повеќе читања",
+      "Подеднакво се активни",
+      "Не може да се спореди без протеин"
+    ],
+    "explanation": "По нормализација според должината: 100 / 1 и 200 / 4.",
+    "en": {
+      "question": "Gene A: 100 reads, length 1 kb. Gene B: 200 reads, length 4 kb. Which is more active?",
+      "answer": "A, with 100 versus 50 reads per kilobase",
+      "wrong": [
+        "B, with twice as many reads",
+        "They are equally active",
+        "It cannot be compared without protein"
+      ],
+      "explanation": "After length normalisation: 100 / 1 and 200 / 4."
+    }
+  },
+  {
+    "category": "Структури и машинско учење",
+    "question": "Што мери RMSD меѓу две структури?",
+    "answer": "Просечно растојание меѓу соодветните атоми",
+    "wrong": [
+      "Разлика во бројот на аминокиселини",
+      "Енергија на врзување",
+      "Брзина на свиткување"
+    ],
+    "explanation": "Помало RMSD значи послични структури, обично во ангстреми.",
+    "en": {
+      "question": "What does RMSD between two structures measure?",
+      "answer": "The average distance between corresponding atoms",
+      "wrong": [
+        "The difference in number of amino acids",
+        "The binding energy",
+        "The folding speed"
+      ],
+      "explanation": "A smaller RMSD means more similar structures, usually in ångströms."
+    }
+  },
+  {
+    "category": "Структури и машинско учење",
+    "question": "Кој извор на информации му е важен на AlphaFold2 покрај самата секвенца?",
+    "answer": "Порамнување на сродни секвенци",
+    "wrong": [
+      "Фотографии од клетки",
+      "Температура на лабораторијата",
+      "Цена на лекот"
+    ],
+    "explanation": "Позиции што се менуваат заедно често се блиску во просторот.",
+    "en": {
+      "question": "Which source of information besides the sequence matters to AlphaFold2?",
+      "answer": "An alignment of related sequences",
+      "wrong": [
+        "Photographs of cells",
+        "The laboratory's temperature",
+        "The price of the drug"
+      ],
+      "explanation": "Positions that change together are often close in space."
+    }
+  },
+  {
+    "category": "Структури и машинско учење",
+    "question": "Модел за предвидување на функција има 99% точност, но тест-белковините се речиси исти со оние за учење. Што е проблемот?",
+    "answer": "Моделот можеби само ги запомнил примерите",
+    "wrong": [
+      "Точноста е премала",
+      "Белковините се предолги",
+      "Тестот е премногу тежок"
+    ],
+    "explanation": "Секвенците треба да се групираат по сличност пред поделбата.",
+    "en": {
+      "question": "A function-prediction model has 99% accuracy, but the test proteins are nearly identical to training ones. What is the problem?",
+      "answer": "The model may just have memorised the examples",
+      "wrong": [
+        "The accuracy is too low",
+        "The proteins are too long",
+        "The test is too hard"
+      ],
+      "explanation": "Sequences should be clustered by similarity before splitting."
+    }
+  },
+  {
+    "category": "Структури и машинско учење",
+    "question": "Од 1000 примероци 10 се болни. Модел што секогаш вели „здрав“ има каква точност и чувствителност?",
+    "answer": "Точност 99%, чувствителност 0%",
+    "wrong": [
+      "Точност 1%, чувствителност 100%",
+      "Точност 50%, чувствителност 50%",
+      "Точност 99%, чувствителност 99%"
+    ],
+    "explanation": "Затоа кај ретки болести точноста сама не е доволна мерка.",
+    "en": {
+      "question": "Of 1000 samples 10 are ill. What accuracy and sensitivity does a model have that always says \"healthy\"?",
+      "answer": "Accuracy 99%, sensitivity 0%",
+      "wrong": [
+        "Accuracy 1%, sensitivity 100%",
+        "Accuracy 50%, sensitivity 50%",
+        "Accuracy 99%, sensitivity 99%"
+      ],
+      "explanation": "That is why accuracy alone is not enough for rare diseases."
+    }
+  },
+  {
+    "category": "Структури и машинско учење",
+    "question": "Што изразува парадоксот на Левинтал?",
+    "answer": "Белковина не може да ги проба сите облици, а сепак брзо се свиткува",
+    "wrong": [
+      "Секој ген дава точно една белковина",
+      "Подолга ДНК значи посложен организам",
+      "Компјутерот е побавен од клетката кај секоја задача"
+    ],
+    "explanation": "Свиткувањето следи насочени патеки, а не случајно барање.",
+    "en": {
+      "question": "What does Levinthal's paradox express?",
+      "answer": "A protein cannot try all shapes, yet it folds quickly",
+      "wrong": [
+        "Every gene gives exactly one protein",
+        "Longer DNA means a more complex organism",
+        "A computer is slower than a cell at every task"
+      ],
+      "explanation": "Folding follows guided paths rather than a random search."
+    }
+  },
+  {
+    "category": "Еволуциски модели",
+    "question": "Зошто измерената разлика p кај далечни видови ја потценува вистинската?",
+    "answer": "Иста позиција можела да се смени повеќепати",
+    "wrong": [
+      "Секвенците стануваат подолги",
+      "Мутациите престануваат по некое време",
+      "Далечните видови немаат ДНК"
+    ],
+    "explanation": "Моделот Џукс-Кантор ја коригира со логаритам.",
+    "en": {
+      "question": "Why does the observed difference p underestimate the true one for distant species?",
+      "answer": "The same position may have changed several times",
+      "wrong": [
+        "The sequences get longer",
+        "Mutations stop after some time",
+        "Distant species have no DNA"
+      ],
+      "explanation": "The Jukes–Cantor model corrects it with a logarithm."
+    }
+  },
+  {
+    "category": "Еволуциски модели",
+    "question": "Што значи однос dN/dS поголем од 1?",
+    "answer": "Позитивна селекција на промени во белковината",
+    "wrong": [
+      "Генот не се менува воопшто",
+      "Прочистувачка селекција",
+      "Генот е избришан"
+    ],
+    "explanation": "Под 1 значи дека промените претежно се отстрануваат.",
+    "en": {
+      "question": "What does a dN/dS ratio above 1 mean?",
+      "answer": "Positive selection for protein changes",
+      "wrong": [
+        "The gene does not change at all",
+        "Purifying selection",
+        "The gene was deleted"
+      ],
+      "explanation": "Below 1 means that changes are mostly removed."
+    }
+  },
+  {
+    "category": "Еволуциски модели",
+    "question": "Колку некоренувани дрва има за 4 вида?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "6",
+      "15"
+    ],
+    "explanation": "Со 5 вида има веќе 15, а со 10 над 2 милиони.",
+    "en": {
+      "question": "How many unrooted trees are there for 4 species?",
+      "answer": "3",
+      "wrong": [
+        "4",
+        "6",
+        "15"
+      ],
+      "explanation": "With 5 species there are already 15, and with 10 over 2 million."
+    }
+  },
+  {
+    "category": "Еволуциски модели",
+    "question": "Стапката е 1% промена по линија на милион години. Два вида се разликуваат 6%. Кога се разделиле, приближно?",
+    "answer": "Пред 3 милиони години",
+    "wrong": [
+      "Пред 6 милиони години",
+      "Пред 12 милиони години",
+      "Пред 1 милион години"
+    ],
+    "explanation": "Двете линии се менуваат независно: 6% / (2 · 1%).",
+    "en": {
+      "question": "The rate is 1% change per lineage per million years. Two species differ by 6%. When did they split, roughly?",
+      "answer": "3 million years ago",
+      "wrong": [
+        "6 million years ago",
+        "12 million years ago",
+        "1 million years ago"
+      ],
+      "explanation": "Both lineages change independently: 6% / (2 · 1%)."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Што печати кодот?\n```\ndef f(a, b):\n    return sum(x != y for x, y in zip(a, b))\nprint(f(\"GATTACA\", \"GACTATA\"))\n```",
+    "answer": "2",
+    "wrong": [
+      "5",
+      "7",
+      "1"
+    ],
+    "explanation": "Ова е Хаминговото растојание: разлика има на третата и на шестата позиција.",
+    "en": {
+      "question": "What does the code print?\n```\ndef f(a, b):\n    return sum(x != y for x, y in zip(a, b))\nprint(f(\"GATTACA\", \"GACTATA\"))\n```",
+      "answer": "2",
+      "wrong": [
+        "5",
+        "7",
+        "1"
+      ],
+      "explanation": "This is the Hamming distance: positions three and six differ."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Што печати кодот?\n```\ns = \"AAAA\"\nprint(s.count(\"AA\"),\n      sum(s[i:i+2] == \"AA\" for i in range(3)))\n```",
+    "answer": "2 3",
+    "wrong": [
+      "3 3",
+      "2 2",
+      "3 2"
+    ],
+    "explanation": "Методот count брои само појави што не се преклопуваат.",
+    "en": {
+      "question": "What does the code print?\n```\ns = \"AAAA\"\nprint(s.count(\"AA\"),\n      sum(s[i:i+2] == \"AA\" for i in range(3)))\n```",
+      "answer": "2 3",
+      "wrong": [
+        "3 3",
+        "2 2",
+        "3 2"
+      ],
+      "explanation": "The count method counts only non-overlapping occurrences."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Скрипта вчитува FASTQ од 100 GB со `f.read()` и паѓа. Како се поправа?",
+    "answer": "Да се чита запис по запис во циклус",
+    "wrong": [
+      "Да се преименува датотеката",
+      "Да се користи `f.readlines()`",
+      "Да се зголеми бројот на процеси"
+    ],
+    "explanation": "`readlines()` исто така ја чува целата датотека во меморија.",
+    "en": {
+      "question": "A script loads a 100 GB FASTQ with `f.read()` and crashes. How is it fixed?",
+      "answer": "Read record by record in a loop",
+      "wrong": [
+        "Rename the file",
+        "Use `f.readlines()`",
+        "Increase the number of processes"
+      ],
+      "explanation": "`readlines()` also keeps the whole file in memory."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "BED-форматот почнува од 0 и не го вклучува крајот. Колку бази опфаќа `chr1 100 150`?",
+    "answer": "50",
+    "wrong": [
+      "51",
+      "49",
+      "150"
+    ],
+    "explanation": "Должината е крај минус почеток: 150 − 100.",
+    "en": {
+      "question": "The BED format is 0-based and excludes the end. How many bases does `chr1 100 150` cover?",
+      "answer": "50",
+      "wrong": [
+        "51",
+        "49",
+        "150"
+      ],
+      "explanation": "The length is end minus start: 150 − 100."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Позиција 100 во VCF (почнува од 1) е на кој индекс во текст што почнува од 0?",
+    "answer": "99",
+    "wrong": [
+      "100",
+      "101",
+      "0"
+    ],
+    "explanation": "Ваквото поместување за едно е честа грешка во биоинформатиката.",
+    "en": {
+      "question": "Position 100 in a VCF (1-based) has which index in a 0-based string?",
+      "answer": "99",
+      "wrong": [
+        "100",
+        "101",
+        "0"
+      ],
+      "explanation": "This off-by-one shift is a common error in bioinformatics."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "CIGAR-записот е `5M2I3M`. Колку бази од читањето се опфатени?",
+    "answer": "10",
+    "wrong": [
+      "8",
+      "7",
+      "12"
+    ],
+    "explanation": "M и I трошат бази од читањето: 5 + 2 + 3. На референцата се троши 8.",
+    "en": {
+      "question": "A CIGAR string is `5M2I3M`. How many read bases does it cover?",
+      "answer": "10",
+      "wrong": [
+        "8",
+        "7",
+        "12"
+      ],
+      "explanation": "M and I consume read bases: 5 + 2 + 3. It uses 8 on the reference."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "CIGAR-записот е `4M3D6M`. Колкав дел од референцата е опфатен?",
+    "answer": "13",
+    "wrong": [
+      "10",
+      "7",
+      "4"
+    ],
+    "explanation": "M и D трошат бази од референцата: 4 + 3 + 6.",
+    "en": {
+      "question": "A CIGAR string is `4M3D6M`. How much of the reference does it span?",
+      "answer": "13",
+      "wrong": [
+        "10",
+        "7",
+        "4"
+      ],
+      "explanation": "M and D consume reference bases: 4 + 3 + 6."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Две анализи на исти податоци даваат различни варијанти. Што прво се споредува?",
+    "answer": "Верзиите на алатките и на референтниот геном",
+    "wrong": [
+      "Бојата на графиците",
+      "Имињата на авторите",
+      "Големината на екранот"
+    ],
+    "explanation": "Координатите во GRCh37 и GRCh38, на пример, се различни за ист ген.",
+    "en": {
+      "question": "Two analyses of the same data give different variants. What do you compare first?",
+      "answer": "Versions of the tools and the reference genome",
+      "wrong": [
+        "The colours of the charts",
+        "The authors' names",
+        "The screen size"
+      ],
+      "explanation": "Coordinates in GRCh37 and GRCh38, for example, differ for the same gene."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Кој пристап ги забрзува операциите врз цел геном на кластер?",
+    "answer": "Поделба по хромозоми или региони и паралелна обработка",
+    "wrong": [
+      "Еден процес со поголем приоритет",
+      "Читање на датотеката двапати",
+      "Претворање на текстот во слики"
+    ],
+    "explanation": "Регионите се речиси независни, па резултатите на крај се спојуваат.",
+    "en": {
+      "question": "Which approach speeds up whole-genome operations on a cluster?",
+      "answer": "Splitting by chromosome or region and processing in parallel",
+      "wrong": [
+        "One process with a higher priority",
+        "Reading the file twice",
+        "Turning the text into images"
+      ],
+      "explanation": "Regions are almost independent, so results are merged at the end."
+    }
+  }
+]

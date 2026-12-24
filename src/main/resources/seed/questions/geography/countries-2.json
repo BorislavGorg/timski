@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Мачу Пикчу?",
+    "answer": "Перу",
+    "wrong": [
+      "Боливија",
+      "Чиле",
+      "Мексико"
+    ],
+    "explanation": "Мачу Пикчу е град на Инките од 15 век, високо во Андите.",
+    "en": {
+      "question": "In which country is Machu Picchu?",
+      "answer": "Peru",
+      "wrong": [
+        "Bolivia",
+        "Chile",
+        "Mexico"
+      ],
+      "explanation": "Machu Picchu is an Inca city from the 15th century, high in the Andes."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Таџ Махал?",
+    "answer": "Индија",
+    "wrong": [
+      "Пакистан",
+      "Иран",
+      "Бангладеш"
+    ],
+    "explanation": "Таџ Махал во Агра е гробница што царот Шах Џахан ја изградил за својата сопруга.",
+    "en": {
+      "question": "In which country is the Taj Mahal?",
+      "answer": "India",
+      "wrong": [
+        "Pakistan",
+        "Iran",
+        "Bangladesh"
+      ],
+      "explanation": "The Taj Mahal in Agra is a tomb that Emperor Shah Jahan built for his wife."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа древниот град Петра, издлабен во карпи?",
+    "answer": "Јордан",
+    "wrong": [
+      "Египет",
+      "Сирија",
+      "Либан"
+    ],
+    "explanation": "Петра е престолнина на Набатејците, издлабена во розовите карпи на јужен Јордан.",
+    "en": {
+      "question": "In which country is the ancient city of Petra, carved into the rocks?",
+      "answer": "Jordan",
+      "wrong": [
+        "Egypt",
+        "Syria",
+        "Lebanon"
+      ],
+      "explanation": "Petra is the capital of the Nabataeans, carved into the pink rocks of southern Jordan."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која држава, заедно со Русија, граничи со најмногу држави (по 14)?",
+    "answer": "Кина",
+    "wrong": [
+      "Бразил",
+      "Германија",
+      "Индија"
+    ],
+    "explanation": "Кина и Русија граничат со по 14 држави. Бразил граничи со 10, а Германија со 9.",
+    "en": {
+      "question": "Which country, together with Russia, borders the most countries (14 each)?",
+      "answer": "China",
+      "wrong": [
+        "Brazil",
+        "Germany",
+        "India"
+      ],
+      "explanation": "China and Russia each border 14 countries. Brazil borders 10 and Germany 9."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која е најголемата држава во Африка по површина?",
+    "answer": "Алжир",
+    "wrong": [
+      "Судан",
+      "ДР Конго",
+      "Либија"
+    ],
+    "explanation": "Алжир стана најголем во 2011 година, кога Јужен Судан се одвои од Судан.",
+    "en": {
+      "question": "What is the largest country in Africa by area?",
+      "answer": "Algeria",
+      "wrong": [
+        "Sudan",
+        "DR Congo",
+        "Libya"
+      ],
+      "explanation": "Algeria became the largest in 2011, when South Sudan separated from Sudan."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која е најголемата држава на светот без излез на море?",
+    "answer": "Казахстан",
+    "wrong": [
+      "Монголија",
+      "Чад",
+      "Нигер"
+    ],
+    "explanation": "Казахстан е деветта по големина држава на светот, а нема излез на отворено море.",
+    "en": {
+      "question": "What is the largest landlocked country in the world?",
+      "answer": "Kazakhstan",
+      "wrong": [
+        "Mongolia",
+        "Chad",
+        "Niger"
+      ],
+      "explanation": "Kazakhstan is the ninth-largest country in the world, yet it has no access to the open sea."
+    }
+  },
+  {
+    "category": "Карти",
+    "question": "Која замислена линија ја дели Земјата на северна и јужна полутопка?",
+    "answer": "Екваторот",
+    "wrong": [
+      "Гриничкиот меридијан",
+      "Повратникот на Ракот",
+      "Северниот поларен круг"
+    ],
+    "explanation": "Екваторот е на 0° географска ширина, а Гриничкиот меридијан на 0° географска должина.",
+    "en": {
+      "question": "Which imaginary line divides the Earth into the Northern and Southern Hemispheres?",
+      "answer": "The Equator",
+      "wrong": [
+        "The Greenwich meridian",
+        "The Tropic of Cancer",
+        "The Arctic Circle"
+      ],
+      "explanation": "The Equator is at 0° latitude, and the Greenwich meridian at 0° longitude."
+    }
+  },
+  {
+    "category": "Карти",
+    "question": "Во кој град се наоѓа Гринич, низ кој минува нултиот меридијан?",
+    "answer": "Лондон",
+    "wrong": [
+      "Париз",
+      "Мадрид",
+      "Акра"
+    ],
+    "explanation": "Нултиот меридијан минува низ опсерваторијата во Гринич, Лондон, и од него се мери географската должина.",
+    "en": {
+      "question": "In which city is Greenwich, through which the prime meridian passes?",
+      "answer": "London",
+      "wrong": [
+        "Paris",
+        "Madrid",
+        "Accra"
+      ],
+      "explanation": "The prime meridian passes through the observatory in Greenwich, London, and longitude is measured from it."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Кападокија, позната по балоните и карпестите „оџаци“?",
+    "answer": "Турција",
+    "wrong": [
+      "Грција",
+      "Иран",
+      "Ерменија"
+    ],
+    "explanation": "Кападокија е во централна Анадолија, позната по вулканските карпи и подземните градови.",
+    "en": {
+      "question": "In which country is Cappadocia, known for its balloons and rock \"chimneys\"?",
+      "answer": "Turkey",
+      "wrong": [
+        "Greece",
+        "Iran",
+        "Armenia"
+      ],
+      "explanation": "Cappadocia is in central Anatolia and is known for its volcanic rocks and underground cities."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Колку независни држави има во Јужна Америка?",
+    "answer": "12",
+    "wrong": [
+      "10",
+      "14",
+      "9"
+    ],
+    "explanation": "Аргентина, Боливија, Бразил, Чиле, Колумбија, Еквадор, Гвајана, Парагвај, Перу, Суринам, Уругвај и Венецуела.",
+    "en": {
+      "question": "How many independent countries are there in South America?",
+      "answer": "12",
+      "wrong": [
+        "10",
+        "14",
+        "9"
+      ],
+      "explanation": "Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа храмскиот комплекс Ангкор Ват?",
+    "answer": "Камбоџа",
+    "wrong": [
+      "Тајланд",
+      "Виетнам",
+      "Лаос"
+    ],
+    "explanation": "Ангкор Ват е најголемиот религиозен споменик на светот и се наоѓа на знамето на Камбоџа.",
+    "en": {
+      "question": "In which country is the temple complex of Angkor Wat?",
+      "answer": "Cambodia",
+      "wrong": [
+        "Thailand",
+        "Vietnam",
+        "Laos"
+      ],
+      "explanation": "Angkor Wat is the largest religious monument in the world and appears on the flag of Cambodia."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "На која држава припаѓа Велигденскиот Остров со џиновските статуи Моаи?",
+    "answer": "Чиле",
+    "wrong": [
+      "Перу",
+      "Нов Зеланд",
+      "Еквадор"
+    ],
+    "explanation": "Островот е во Тихиот Океан, повеќе од 3.500 km од чилеанскиот брег.",
+    "en": {
+      "question": "To which country does Easter Island, with its giant Moai statues, belong?",
+      "answer": "Chile",
+      "wrong": [
+        "Peru",
+        "New Zealand",
+        "Ecuador"
+      ],
+      "explanation": "The island is in the Pacific Ocean, more than 3,500 km from the Chilean coast."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа маварската палата Алхамбра?",
+    "answer": "Шпанија",
+    "wrong": [
+      "Мароко",
+      "Португалија",
+      "Турција"
+    ],
+    "explanation": "Алхамбра е во Гранада и е изградена од маварските владетели во XIII и XIV век.",
+    "en": {
+      "question": "In which country is the Moorish palace of the Alhambra?",
+      "answer": "Spain",
+      "wrong": [
+        "Morocco",
+        "Portugal",
+        "Turkey"
+      ],
+      "explanation": "The Alhambra is in Granada and was built by Moorish rulers in the 13th and 14th centuries."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа замокот Нојшванштајн, инспирација за замокот на Дизни?",
+    "answer": "Германија",
+    "wrong": [
+      "Австрија",
+      "Швајцарија",
+      "Чешка"
+    ],
+    "explanation": "Замокот го изградил баварскиот крал Лудвиг II во XIX век.",
+    "en": {
+      "question": "In which country is Neuschwanstein Castle, the inspiration for the Disney castle?",
+      "answer": "Germany",
+      "wrong": [
+        "Austria",
+        "Switzerland",
+        "Czech Republic"
+      ],
+      "explanation": "The castle was built by the Bavarian king Ludwig II in the 19th century."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа пирамидата на Маите Чичен Ица?",
+    "answer": "Мексико",
+    "wrong": [
+      "Гватемала",
+      "Перу",
+      "Хондурас"
+    ],
+    "explanation": "Чичен Ица е на полуостровот Јукатан и е едно од Новите седум светски чуда.",
+    "en": {
+      "question": "In which country is the Maya pyramid of Chichén Itzá?",
+      "answer": "Mexico",
+      "wrong": [
+        "Guatemala",
+        "Peru",
+        "Honduras"
+      ],
+      "explanation": "Chichén Itzá is on the Yucatán Peninsula and is one of the New Seven Wonders of the World."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој музеј се чува сликата Мона Лиза?",
+    "answer": "Лувр",
+    "wrong": [
+      "Уфици",
+      "Прадо",
+      "Ермитаж"
+    ],
+    "explanation": "Леонардо да Винчи ја насликал Мона Лиза во почетокот на XVI век.",
+    "en": {
+      "question": "In which museum is the painting of the Mona Lisa kept?",
+      "answer": "The Louvre",
+      "wrong": [
+        "The Uffizi",
+        "The Prado",
+        "The Hermitage"
+      ],
+      "explanation": "Leonardo da Vinci painted the Mona Lisa at the beginning of the 16th century."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Швајцарија?",
+    "answer": "Швајцарски франк",
+    "wrong": [
+      "Евро",
+      "Швајцарска круна",
+      "Марка"
+    ],
+    "explanation": "Швајцарија не е членка на Европската унија и ја задржа својата валута.",
+    "en": {
+      "question": "What is the currency of Switzerland?",
+      "answer": "Swiss franc",
+      "wrong": [
+        "Euro",
+        "Swiss krona",
+        "Mark"
+      ],
+      "explanation": "Switzerland is not a member of the European Union and has kept its own currency."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Индија?",
+    "answer": "Рупија",
+    "wrong": [
+      "Јуан",
+      "Така",
+      "Дирхам"
+    ],
+    "explanation": "Знакот за индиската рупија е ₹.",
+    "en": {
+      "question": "What is the currency of India?",
+      "answer": "Rupee",
+      "wrong": [
+        "Yuan",
+        "Taka",
+        "Dirham"
+      ],
+      "explanation": "The symbol for the Indian rupee is ₹."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Кина?",
+    "answer": "Јуан (ренминби)",
+    "wrong": [
+      "Јен",
+      "Вон",
+      "Рупија"
+    ],
+    "explanation": "Ренминби значи „народна валута“, а јуан е неговата основна единица.",
+    "en": {
+      "question": "What is the currency of China?",
+      "answer": "Yuan (renminbi)",
+      "wrong": [
+        "Yen",
+        "Won",
+        "Rupee"
+      ],
+      "explanation": "Renminbi means \"people's currency\", and the yuan is its basic unit."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Полска?",
+    "answer": "Злот",
+    "wrong": [
+      "Форинта",
+      "Круна",
+      "Лев"
+    ],
+    "explanation": "Полска е членка на ЕУ, но сè уште го користи злотот.",
+    "en": {
+      "question": "What is the currency of Poland?",
+      "answer": "Zloty",
+      "wrong": [
+        "Forint",
+        "Koruna",
+        "Lev"
+      ],
+      "explanation": "Poland is a member of the EU but still uses the zloty."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Унгарија?",
+    "answer": "Форинта",
+    "wrong": [
+      "Злот",
+      "Леј",
+      "Динар"
+    ],
+    "explanation": "Унгарската форинта е воведена во 1946 година.",
+    "en": {
+      "question": "What is the currency of Hungary?",
+      "answer": "Forint",
+      "wrong": [
+        "Zloty",
+        "Leu",
+        "Dinar"
+      ],
+      "explanation": "The Hungarian forint was introduced in 1946."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која држава го воведе еврото на 1 јануари 2023 година?",
+    "answer": "Хрватска",
+    "wrong": [
+      "Словенија",
+      "Србија",
+      "Црна Гора"
+    ],
+    "explanation": "Со еврото Хрватска ја замени својата валута куна.",
+    "en": {
+      "question": "Which country adopted the euro on 1 January 2023?",
+      "answer": "Croatia",
+      "wrong": [
+        "Slovenia",
+        "Serbia",
+        "Montenegro"
+      ],
+      "explanation": "With the euro, Croatia replaced its own currency, the kuna."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кои се службените јазици во Белгија?",
+    "answer": "Холандски, француски и германски",
+    "wrong": [
+      "Само француски",
+      "Француски и англиски",
+      "Холандски и англиски"
+    ],
+    "explanation": "На северот се зборува холандски, на југот француски, а на истокот мал дел германски.",
+    "en": {
+      "question": "What are the official languages of Belgium?",
+      "answer": "Dutch, French and German",
+      "wrong": [
+        "Only French",
+        "French and English",
+        "Dutch and English"
+      ],
+      "explanation": "Dutch is spoken in the north, French in the south, and German in a small part of the east."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Колку национални јазици има Швајцарија?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ],
+    "explanation": "Тоа се германски, француски, италијански и реторомански.",
+    "en": {
+      "question": "How many national languages does Switzerland have?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "5"
+      ],
+      "explanation": "They are German, French, Italian and Romansh."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кој е службениот јазик во Иран?",
+    "answer": "Персиски (фарси)",
+    "wrong": [
+      "Арапски",
+      "Турски",
+      "Курдски"
+    ],
+    "explanation": "Персискиот јазик е индоевропски, иако се пишува со арапско писмо.",
+    "en": {
+      "question": "What is the official language of Iran?",
+      "answer": "Persian (Farsi)",
+      "wrong": [
+        "Arabic",
+        "Turkish",
+        "Kurdish"
+      ],
+      "explanation": "Persian is an Indo-European language, although it is written in the Arabic script."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кој јазик е службен во Ангола и Мозамбик?",
+    "answer": "Португалски",
+    "wrong": [
+      "Француски",
+      "Англиски",
+      "Шпански"
+    ],
+    "explanation": "И двете држави се поранешни португалски колонии.",
+    "en": {
+      "question": "Which language is official in Angola and Mozambique?",
+      "answer": "Portuguese",
+      "wrong": [
+        "French",
+        "English",
+        "Spanish"
+      ],
+      "explanation": "Both countries are former Portuguese colonies."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која држава има знаме со црвен круг на бела позадина?",
+    "answer": "Јапонија",
+    "wrong": [
+      "Јужна Кореја",
+      "Бангладеш",
+      "Палау"
+    ],
+    "explanation": "Кругот го претставува сонцето, па знамето се вика „Хиномару“.",
+    "en": {
+      "question": "Which country has a flag with a red circle on a white background?",
+      "answer": "Japan",
+      "wrong": [
+        "South Korea",
+        "Bangladesh",
+        "Palau"
+      ],
+      "explanation": "The circle represents the sun, so the flag is called the \"Hinomaru\"."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која држава има кедрово дрво на знамето?",
+    "answer": "Либан",
+    "wrong": [
+      "Кипар",
+      "Канада",
+      "Израел"
+    ],
+    "explanation": "Либанскиот кедар е симбол на државата уште од древни времиња.",
+    "en": {
+      "question": "Which country has a cedar tree on its flag?",
+      "answer": "Lebanon",
+      "wrong": [
+        "Cyprus",
+        "Canada",
+        "Israel"
+      ],
+      "explanation": "The Lebanese cedar has been a symbol of the country since ancient times."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која средоземна островска држава има мапа на островот на своето знаме?",
+    "answer": "Кипар",
+    "wrong": [
+      "Малта",
+      "Ирска",
+      "Јамајка"
+    ],
+    "explanation": "Под мапата на Кипар има две маслинови гранчиња, симбол на мирот.",
+    "en": {
+      "question": "Which Mediterranean island country has a map of the island on its flag?",
+      "answer": "Cyprus",
+      "wrong": [
+        "Malta",
+        "Ireland",
+        "Jamaica"
+      ],
+      "explanation": "Below the map of Cyprus there are two olive branches, a symbol of peace."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која држава го има мотото „Ред и напредок“ на своето знаме?",
+    "answer": "Бразил",
+    "wrong": [
+      "Португалија",
+      "Аргентина",
+      "Мексико"
+    ],
+    "explanation": "На знамето е ѕвезденото небо над Рио де Жанеиро.",
+    "en": {
+      "question": "Which country has the motto \"Order and Progress\" on its flag?",
+      "answer": "Brazil",
+      "wrong": [
+        "Portugal",
+        "Argentina",
+        "Mexico"
+      ],
+      "explanation": "The flag shows the starry sky above Rio de Janeiro."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која држава има орел што јаде змија, стоејќи на кактус, на своето знаме?",
+    "answer": "Мексико",
+    "wrong": [
+      "Албанија",
+      "Египет",
+      "Германија"
+    ],
+    "explanation": "Сликата потекнува од ацтечката легенда за основањето на Теночтитлан.",
+    "en": {
+      "question": "Which country has an eagle eating a snake while standing on a cactus on its flag?",
+      "answer": "Mexico",
+      "wrong": [
+        "Albania",
+        "Egypt",
+        "Germany"
+      ],
+      "explanation": "The image comes from the Aztec legend about the founding of Tenochtitlan."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која е најнаселената држава во Европската унија?",
+    "answer": "Германија",
+    "wrong": [
+      "Франција",
+      "Италија",
+      "Шпанија"
+    ],
+    "explanation": "Германија има над 80 милиони жители.",
+    "en": {
+      "question": "What is the most populous country in the European Union?",
+      "answer": "Germany",
+      "wrong": [
+        "France",
+        "Italy",
+        "Spain"
+      ],
+      "explanation": "Germany has more than 80 million inhabitants."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која е најголемата држава во Европската унија по површина?",
+    "answer": "Франција",
+    "wrong": [
+      "Шпанија",
+      "Шведска",
+      "Германија"
+    ],
+    "explanation": "Франција е најголема и без нејзините прекуокеански територии.",
+    "en": {
+      "question": "What is the largest country in the European Union by area?",
+      "answer": "France",
+      "wrong": [
+        "Spain",
+        "Sweden",
+        "Germany"
+      ],
+      "explanation": "France is the largest even without its overseas territories."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која држава се состои од повеќе од 17.000 острови и е најголемата островска држава?",
+    "answer": "Индонезија",
+    "wrong": [
+      "Филипини",
+      "Јапонија",
+      "Малезија"
+    ],
+    "explanation": "Најпознати индонезиски острови се Јава, Суматра и Бали.",
+    "en": {
+      "question": "Which country consists of more than 17,000 islands and is the largest island country?",
+      "answer": "Indonesia",
+      "wrong": [
+        "Philippines",
+        "Japan",
+        "Malaysia"
+      ],
+      "explanation": "The best-known Indonesian islands are Java, Sumatra and Bali."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Колку држави членки има Европската унија?",
+    "answer": "27",
+    "wrong": [
+      "28",
+      "25",
+      "30"
+    ],
+    "explanation": "Бројот се намали од 28 на 27 по излегувањето на Обединетото Кралство.",
+    "en": {
+      "question": "How many member states does the European Union have?",
+      "answer": "27",
+      "wrong": [
+        "28",
+        "25",
+        "30"
+      ],
+      "explanation": "The number fell from 28 to 27 after the United Kingdom left."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа планината Килиманџаро?",
+    "answer": "Танзанија",
+    "wrong": [
+      "Кенија",
+      "Уганда",
+      "Етиопија"
+    ],
+    "explanation": "Килиманџаро е близу границата со Кенија, но целосно е на танзаниска територија.",
+    "en": {
+      "question": "In which country is Mount Kilimanjaro?",
+      "answer": "Tanzania",
+      "wrong": [
+        "Kenya",
+        "Uganda",
+        "Ethiopia"
+      ],
+      "explanation": "Kilimanjaro is close to the border with Kenya but lies entirely on Tanzanian territory."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Во кој град е седиштето на Обединетите нации?",
+    "answer": "Њујорк",
+    "wrong": [
+      "Женева",
+      "Виена",
+      "Брисел"
+    ],
+    "explanation": "Зградата на ООН е на Менхетен, покрај реката Ист Ривер.",
+    "en": {
+      "question": "In which city is the headquarters of the United Nations?",
+      "answer": "New York",
+      "wrong": [
+        "Geneva",
+        "Vienna",
+        "Brussels"
+      ],
+      "explanation": "The UN building is in Manhattan, beside the East River."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Трпезната планина (Table Mountain)?",
+    "answer": "Јужноафриканска Република",
+    "wrong": [
+      "Намибија",
+      "Австралија",
+      "Чиле"
+    ],
+    "explanation": "Планината со рамен врв се издига над Кејптаун.",
+    "en": {
+      "question": "In which country is Table Mountain?",
+      "answer": "South Africa",
+      "wrong": [
+        "Namibia",
+        "Australia",
+        "Chile"
+      ],
+      "explanation": "The flat-topped mountain rises above Cape Town."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Долината на кралевите?",
+    "answer": "Египет",
+    "wrong": [
+      "Судан",
+      "Ирак",
+      "Грција"
+    ],
+    "explanation": "Во долината кај Луксор е пронајдена гробницата на Тутанкамон.",
+    "en": {
+      "question": "In which country is the Valley of the Kings?",
+      "answer": "Egypt",
+      "wrong": [
+        "Sudan",
+        "Iraq",
+        "Greece"
+      ],
+      "explanation": "The tomb of Tutankhamun was found in the valley near Luxor."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓаат урнатините на древниот град Персеполис?",
+    "answer": "Иран",
+    "wrong": [
+      "Ирак",
+      "Турција",
+      "Сирија"
+    ],
+    "explanation": "Персеполис бил свечената престолнина на Ахеменидското Персиско Царство.",
+    "en": {
+      "question": "In which country are the ruins of the ancient city of Persepolis?",
+      "answer": "Iran",
+      "wrong": [
+        "Iraq",
+        "Turkey",
+        "Syria"
+      ],
+      "explanation": "Persepolis was the ceremonial capital of the Achaemenid Persian Empire."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Со која држава е целосно опкружен Ватикан?",
+    "answer": "Италија",
+    "wrong": [
+      "Франција",
+      "Швајцарија",
+      "Сан Марино"
+    ],
+    "explanation": "Ватикан е во самиот центар на Рим.",
+    "en": {
+      "question": "Which country completely surrounds Vatican City?",
+      "answer": "Italy",
+      "wrong": [
+        "France",
+        "Switzerland",
+        "San Marino"
+      ],
+      "explanation": "Vatican City is in the very centre of Rome."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа светата карпа Улуру?",
+    "answer": "Австралија",
+    "wrong": [
+      "Нов Зеланд",
+      "Јужноафриканска Република",
+      "Намибија"
+    ],
+    "explanation": "Улуру е огромна црвена карпа во пустината, света за Абориџините.",
+    "en": {
+      "question": "In which country is the sacred rock Uluru?",
+      "answer": "Australia",
+      "wrong": [
+        "New Zealand",
+        "South Africa",
+        "Namibia"
+      ],
+      "explanation": "Uluru is a huge red rock in the desert, sacred to the Aboriginal people."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа старото крајбрежно гратче Дубровник?",
+    "answer": "Хрватска",
+    "wrong": [
+      "Црна Гора",
+      "Словенија",
+      "Италија"
+    ],
+    "explanation": "Дубровник е заштитен од УНЕСКО и е познат по своите средновековни ѕидини.",
+    "en": {
+      "question": "In which country is the old coastal town of Dubrovnik?",
+      "answer": "Croatia",
+      "wrong": [
+        "Montenegro",
+        "Slovenia",
+        "Italy"
+      ],
+      "explanation": "Dubrovnik is protected by UNESCO and is known for its medieval walls."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓаат манастирите Метеора, изградени на високи карпи?",
+    "answer": "Грција",
+    "wrong": [
+      "Бугарија",
+      "Србија",
+      "Кипар"
+    ],
+    "explanation": "Манастирите се во Тесалија и се дел од светското наследство на УНЕСКО.",
+    "en": {
+      "question": "In which country are the Meteora monasteries, built on high rocks?",
+      "answer": "Greece",
+      "wrong": [
+        "Bulgaria",
+        "Serbia",
+        "Cyprus"
+      ],
+      "explanation": "The monasteries are in Thessaly and are part of the UNESCO World Heritage."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа градот Маракеш?",
+    "answer": "Мароко",
+    "wrong": [
+      "Алжир",
+      "Тунис",
+      "Египет"
+    ],
+    "explanation": "Маракеш е познат по плоштадот Џема ел Фна и шарените пазари.",
+    "en": {
+      "question": "In which country is the city of Marrakesh?",
+      "answer": "Morocco",
+      "wrong": [
+        "Algeria",
+        "Tunisia",
+        "Egypt"
+      ],
+      "explanation": "Marrakesh is known for the Jemaa el-Fnaa square and its colourful markets."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа водопадот Анхел?",
+    "answer": "Венецуела",
+    "wrong": [
+      "Бразил",
+      "Колумбија",
+      "Гвајана"
+    ],
+    "explanation": "Водопадот е именуван по американскиот пилот Џими Ејнџел, кој го прелетал во 1933.",
+    "en": {
+      "question": "In which country is Angel Falls?",
+      "answer": "Venezuela",
+      "wrong": [
+        "Brazil",
+        "Colombia",
+        "Guyana"
+      ],
+      "explanation": "The waterfall is named after the American pilot Jimmie Angel, who flew over it in 1933."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Во која од овие држави возилата возат по левата страна на патот?",
+    "answer": "Обединетото Кралство",
+    "wrong": [
+      "Франција",
+      "Германија",
+      "Италија"
+    ],
+    "explanation": "Левата страна се вози и во Ирска, Малта, Кипар, Јапонија и Австралија.",
+    "en": {
+      "question": "In which of these countries do vehicles drive on the left side of the road?",
+      "answer": "United Kingdom",
+      "wrong": [
+        "France",
+        "Germany",
+        "Italy"
+      ],
+      "explanation": "People also drive on the left in Ireland, Malta, Cyprus, Japan and Australia."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа музејот Ермитаж?",
+    "answer": "Санкт Петербург",
+    "wrong": [
+      "Москва",
+      "Минск",
+      "Киев"
+    ],
+    "explanation": "Ермитаж е во Зимскиот дворец, некогашниот дом на руските цареви.",
+    "en": {
+      "question": "In which city is the Hermitage museum?",
+      "answer": "Saint Petersburg",
+      "wrong": [
+        "Moscow",
+        "Minsk",
+        "Kyiv"
+      ],
+      "explanation": "The Hermitage is in the Winter Palace, once the home of the Russian tsars."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа музејот Прадо?",
+    "answer": "Мадрид",
+    "wrong": [
+      "Барселона",
+      "Лисабон",
+      "Севиља"
+    ],
+    "explanation": "Прадо чува дела од Веласкез, Гоја и Ел Греко.",
+    "en": {
+      "question": "In which city is the Prado museum?",
+      "answer": "Madrid",
+      "wrong": [
+        "Barcelona",
+        "Lisbon",
+        "Seville"
+      ],
+      "explanation": "The Prado holds works by Velázquez, Goya and El Greco."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Во кој град е седиштето на Меѓународниот олимписки комитет?",
+    "answer": "Лозана",
+    "wrong": [
+      "Женева",
+      "Цирих",
+      "Берн"
+    ],
+    "explanation": "МОК е во Лозана од 1915 година, па градот се вика „олимписка престолнина“.",
+    "en": {
+      "question": "In which city is the headquarters of the International Olympic Committee?",
+      "answer": "Lausanne",
+      "wrong": [
+        "Geneva",
+        "Zurich",
+        "Bern"
+      ],
+      "explanation": "The IOC has been in Lausanne since 1915, so the city is called the \"Olympic Capital\"."
+    }
+  }
+]

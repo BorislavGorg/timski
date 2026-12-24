@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што прави науката за податоци?",
+    "answer": "Извлекува корисни сознанија од податоци",
+    "wrong": [
+      "Произведува тврди дискови",
+      "Поправа интернет-кабли",
+      "Продава компјутери"
+    ],
+    "explanation": "Спојува статистика, програмирање и познавање на областа.",
+    "en": {
+      "question": "What does data science do?",
+      "answer": "It draws useful insights from data",
+      "wrong": [
+        "It makes hard disks",
+        "It repairs internet cables",
+        "It sells computers"
+      ],
+      "explanation": "It combines statistics, programming and domain knowledge."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој чекор обично одзема најмногу време во проект со податоци?",
+    "answer": "Чистење и подготовка на податоците",
+    "wrong": [
+      "Избор на боја за графикот",
+      "Печатење на извештајот",
+      "Именување на датотеката"
+    ],
+    "explanation": "Реалните податоци често се нецелосни и неуредни.",
+    "en": {
+      "question": "Which step usually takes the most time in a data project?",
+      "answer": "Cleaning and preparing the data",
+      "wrong": [
+        "Choosing the chart's colour",
+        "Printing the report",
+        "Naming the file"
+      ],
+      "explanation": "Real data is often incomplete and messy."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е збирка податоци (dataset)?",
+    "answer": "Организирана група поврзани податоци",
+    "wrong": [
+      "Папка со празни документи",
+      "Програма за цртање",
+      "Вид на компјутерски вирус"
+    ],
+    "explanation": "На пример, температури за секој ден во годината.",
+    "en": {
+      "question": "What is a dataset?",
+      "answer": "An organised group of related data",
+      "wrong": [
+        "A folder of empty documents",
+        "A drawing program",
+        "A type of computer virus"
+      ],
+      "explanation": "For example, temperatures for every day of the year."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Во табела со ученици, што е колоната „возраст“?",
+    "answer": "Променлива",
+    "wrong": [
+      "Запис",
+      "График",
+      "Наслов на табелата"
+    ],
+    "explanation": "Секој ред е еден ученик, а секоја колона една особина.",
+    "en": {
+      "question": "In a table of pupils, what is the column \"age\"?",
+      "answer": "A variable",
+      "wrong": [
+        "A record",
+        "A chart",
+        "The table's title"
+      ],
+      "explanation": "Each row is one pupil and each column one property."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој податок е квалитативен (описен)?",
+    "answer": "Боја на очи",
+    "wrong": [
+      "Висина во сантиметри",
+      "Број на браќа",
+      "Температура"
+    ],
+    "explanation": "Другите три се бројчани.",
+    "en": {
+      "question": "Which data is qualitative (descriptive)?",
+      "answer": "Eye colour",
+      "wrong": [
+        "Height in centimetres",
+        "Number of brothers",
+        "Temperature"
+      ],
+      "explanation": "The other three are numeric."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој податок може да има само цели вредности?",
+    "answer": "Број на деца во семејство",
+    "wrong": [
+      "Висина на човек",
+      "Тежина на јаболко",
+      "Време на трка"
+    ],
+    "explanation": "Такви податоци се викаат дискретни.",
+    "en": {
+      "question": "Which data can take only whole values?",
+      "answer": "Number of children in a family",
+      "wrong": [
+        "A person's height",
+        "An apple's weight",
+        "A race time"
+      ],
+      "explanation": "Such data is called discrete."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е „голем податок“ (big data)?",
+    "answer": "Податоци што се преобемни за обични алатки",
+    "wrong": [
+      "Документ со голем фонт",
+      "Најголемиот број во табелата",
+      "Датотека од еден мегабајт"
+    ],
+    "explanation": "Карактеристики се обем, брзина и разновидност.",
+    "en": {
+      "question": "What is \"big data\"?",
+      "answer": "Data too vast for ordinary tools",
+      "wrong": [
+        "A document in a large font",
+        "The biggest number in the table",
+        "A one-megabyte file"
+      ],
+      "explanation": "Its traits are volume, velocity and variety."
+    }
+  },
+  {
+    "category": "Просек и средина",
+    "question": "Колкав е просекот на 4, 6 и 11?",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "21",
+      "11"
+    ],
+    "explanation": "(4 + 6 + 11) / 3 = 7.",
+    "en": {
+      "question": "What is the mean of 4, 6 and 11?",
+      "answer": "7",
+      "wrong": [
+        "6",
+        "21",
+        "11"
+      ],
+      "explanation": "(4 + 6 + 11) / 3 = 7."
+    }
+  },
+  {
+    "category": "Просек и средина",
+    "question": "Која е медијаната на 3, 9, 5, 1, 7?",
+    "answer": "5",
+    "wrong": [
+      "7",
+      "9",
+      "25"
+    ],
+    "explanation": "Подредени: 1, 3, 5, 7, 9; средната е 5.",
+    "en": {
+      "question": "What is the median of 3, 9, 5, 1, 7?",
+      "answer": "5",
+      "wrong": [
+        "7",
+        "9",
+        "25"
+      ],
+      "explanation": "Sorted: 1, 3, 5, 7, 9; the middle one is 5."
+    }
+  },
+  {
+    "category": "Просек и средина",
+    "question": "Која е медијаната на 2, 4, 8, 10?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "8",
+      "24"
+    ],
+    "explanation": "Просек од двете средни вредности: (4 + 8) / 2.",
+    "en": {
+      "question": "What is the median of 2, 4, 8, 10?",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "8",
+        "24"
+      ],
+      "explanation": "The average of the two middle values: (4 + 8) / 2."
+    }
+  },
+  {
+    "category": "Просек и средина",
+    "question": "Која е модата на 5, 3, 5, 8, 5, 3?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "8",
+      "4"
+    ],
+    "explanation": "Мода е вредноста што се јавува најчесто.",
+    "en": {
+      "question": "What is the mode of 5, 3, 5, 8, 5, 3?",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "8",
+        "4"
+      ],
+      "explanation": "The mode is the value that occurs most often."
+    }
+  },
+  {
+    "category": "Просек и средина",
+    "question": "Колкав е опсегот на 12, 7, 20, 15?",
+    "answer": "13",
+    "wrong": [
+      "20",
+      "7",
+      "54"
+    ],
+    "explanation": "Најголема минус најмала: 20 − 7.",
+    "en": {
+      "question": "What is the range of 12, 7, 20, 15?",
+      "answer": "13",
+      "wrong": [
+        "20",
+        "7",
+        "54"
+      ],
+      "explanation": "Largest minus smallest: 20 − 7."
+    }
+  },
+  {
+    "category": "Просек и средина",
+    "question": "Девет луѓе заработуваат по 500 евра, а еден 50 000. Што подобро опишува „типична“ плата?",
+    "answer": "Медијаната",
+    "wrong": [
+      "Просекот",
+      "Најголемата вредност",
+      "Збирот"
+    ],
+    "explanation": "Медијаната е 500, а просекот 5450.",
+    "en": {
+      "question": "Nine people earn 500 euros each and one earns 50,000. What better describes a \"typical\" salary?",
+      "answer": "The median",
+      "wrong": [
+        "The mean",
+        "The largest value",
+        "The sum"
+      ],
+      "explanation": "The median is 500 while the mean is 5450."
+    }
+  },
+  {
+    "category": "Просек и средина",
+    "question": "Просекот на 5 оценки е 4. Колкав е нивниот збир?",
+    "answer": "20",
+    "wrong": [
+      "9",
+      "4",
+      "25"
+    ],
+    "explanation": "5 · 4 = 20.",
+    "en": {
+      "question": "The mean of 5 grades is 4. What is their sum?",
+      "answer": "20",
+      "wrong": [
+        "9",
+        "4",
+        "25"
+      ],
+      "explanation": "5 · 4 = 20."
+    }
+  },
+  {
+    "category": "Графици",
+    "question": "Кој график најдобро покажува промена низ време?",
+    "answer": "Линиски",
+    "wrong": [
+      "Кружен",
+      "Облак од зборови",
+      "Табела без наслов"
+    ],
+    "explanation": "На пример, температура по месеци.",
+    "en": {
+      "question": "Which chart best shows change over time?",
+      "answer": "A line chart",
+      "wrong": [
+        "A pie chart",
+        "A word cloud",
+        "An untitled table"
+      ],
+      "explanation": "For example, temperature by month."
+    }
+  },
+  {
+    "category": "Графици",
+    "question": "Кој график споредува број на гости по градови?",
+    "answer": "Столбест",
+    "wrong": [
+      "Линиски со стрелки",
+      "Географска карта без броеви",
+      "Точка на средина"
+    ],
+    "explanation": "Висината на столбот ја покажува вредноста.",
+    "en": {
+      "question": "Which chart compares visitor numbers by city?",
+      "answer": "A bar chart",
+      "wrong": [
+        "A line with arrows",
+        "A map without numbers",
+        "A dot in the middle"
+      ],
+      "explanation": "The height of the bar shows the value."
+    }
+  },
+  {
+    "category": "Графици",
+    "question": "Што прикажува кружниот дијаграм?",
+    "answer": "Делови од една целина",
+    "wrong": [
+      "Движење низ време",
+      "Врска меѓу две мерки",
+      "Редослед на настани"
+    ],
+    "explanation": "Сите делови заедно се 100%.",
+    "en": {
+      "question": "What does a pie chart show?",
+      "answer": "Parts of a whole",
+      "wrong": [
+        "Movement over time",
+        "A relationship between two measures",
+        "A sequence of events"
+      ],
+      "explanation": "All parts together make 100%."
+    }
+  },
+  {
+    "category": "Графици",
+    "question": "Во кружен дијаграм спортот е четвртина. Колку проценти е тоа?",
+    "answer": "25%",
+    "wrong": [
+      "4%",
+      "40%",
+      "14%"
+    ],
+    "explanation": "1/4 = 25%.",
+    "en": {
+      "question": "In a pie chart sport takes up a quarter. What percentage is that?",
+      "answer": "25%",
+      "wrong": [
+        "4%",
+        "40%",
+        "14%"
+      ],
+      "explanation": "1/4 = 25%."
+    }
+  },
+  {
+    "category": "Графици",
+    "question": "Кој график ја покажува врската меѓу висина и тежина на луѓе?",
+    "answer": "Точкест дијаграм",
+    "wrong": [
+      "Кружен дијаграм",
+      "Хистограм на имиња",
+      "Временска линија"
+    ],
+    "explanation": "Секоја точка е еден човек.",
+    "en": {
+      "question": "Which chart shows the relation between people's height and weight?",
+      "answer": "A scatter plot",
+      "wrong": [
+        "A pie chart",
+        "A histogram of names",
+        "A timeline"
+      ],
+      "explanation": "Each dot is one person."
+    }
+  },
+  {
+    "category": "Графици",
+    "question": "Што прикажува хистограмот?",
+    "answer": "Колку вредности има во секој интервал",
+    "wrong": [
+      "Врски меѓу градови",
+      "Редослед на датотеки",
+      "Процент од целина по година"
+    ],
+    "explanation": "На пример, колку ученици имаат од 150 до 160 cm.",
+    "en": {
+      "question": "What does a histogram show?",
+      "answer": "How many values fall in each interval",
+      "wrong": [
+        "Links between cities",
+        "The order of files",
+        "The share of a whole by year"
+      ],
+      "explanation": "For example, how many pupils are 150 to 160 cm tall."
+    }
+  },
+  {
+    "category": "Графици",
+    "question": "Зошто оската кај столбест график треба да почне од нула?",
+    "answer": "Инаку малите разлики изгледаат огромни",
+    "wrong": [
+      "Инаку графикот не може да се испечати",
+      "За да има повеќе бои",
+      "За да се скријат податоците"
+    ],
+    "explanation": "Скратена оска често се користи за манипулација.",
+    "en": {
+      "question": "Why should a bar chart's axis start at zero?",
+      "answer": "Otherwise small differences look huge",
+      "wrong": [
+        "Otherwise it cannot be printed",
+        "To have more colours",
+        "To hide the data"
+      ],
+      "explanation": "A truncated axis is often used to manipulate."
+    }
+  },
+  {
+    "category": "Графици",
+    "question": "Што мора да има секој добар график?",
+    "answer": "Наслов и ознаки на оските",
+    "wrong": [
+      "Барем десет бои",
+      "Тридимензионални сенки",
+      "Музика во позадина"
+    ],
+    "explanation": "Без нив читателот не знае што гледа.",
+    "en": {
+      "question": "What must every good chart have?",
+      "answer": "A title and axis labels",
+      "wrong": [
+        "At least ten colours",
+        "Three-dimensional shadows",
+        "Background music"
+      ],
+      "explanation": "Without them the reader does not know what they see."
+    }
+  },
+  {
+    "category": "Собирање податоци",
+    "question": "Што е анкета?",
+    "answer": "Собирање одговори на исти прашања од повеќе луѓе",
+    "wrong": [
+      "Мерење со термометар",
+      "Пресметување на просек",
+      "Чистење на диск"
+    ],
+    "explanation": "Прашањата треба да се јасни и неутрални.",
+    "en": {
+      "question": "What is a survey?",
+      "answer": "Collecting many people's answers to the same questions",
+      "wrong": [
+        "Measuring with a thermometer",
+        "Calculating a mean",
+        "Cleaning a disk"
+      ],
+      "explanation": "Questions should be clear and neutral."
+    }
+  },
+  {
+    "category": "Собирање податоци",
+    "question": "Кое прашање во анкета е пристрасно?",
+    "answer": "„Зошто ја сакате нашата одлична услуга?“",
+    "wrong": [
+      "„Колку години имате?“",
+      "„Од 1 до 5, колку сте задоволни?“",
+      "„Во кој град живеете?“"
+    ],
+    "explanation": "Прашањето претпоставува дека услугата е одлична.",
+    "en": {
+      "question": "Which survey question is biased?",
+      "answer": "\"Why do you love our excellent service?\"",
+      "wrong": [
+        "\"How old are you?\"",
+        "\"From 1 to 5, how satisfied are you?\"",
+        "\"Which city do you live in?\""
+      ],
+      "explanation": "The question assumes the service is excellent."
+    }
+  },
+  {
+    "category": "Собирање податоци",
+    "question": "Не можеш да прашаш милион луѓе, па прашуваш 1000 случајно избрани. Што се тие 1000?",
+    "answer": "Примерок",
+    "wrong": [
+      "Популација",
+      "Просек",
+      "Грешка"
+    ],
+    "explanation": "Од примерокот се заклучува за целата популација.",
+    "en": {
+      "question": "You cannot ask a million people, so you ask 1000 random ones. What are those 1000?",
+      "answer": "A sample",
+      "wrong": [
+        "A population",
+        "A mean",
+        "An error"
+      ],
+      "explanation": "Conclusions about the population are drawn from the sample."
+    }
+  },
+  {
+    "category": "Собирање податоци",
+    "question": "Зошто примерокот треба да е случаен?",
+    "answer": "За секој да има еднаква шанса да биде избран",
+    "wrong": [
+      "За да биде што помал",
+      "За истражувачот да ги познава сите",
+      "За да нема бројки"
+    ],
+    "explanation": "Така примерокот подобро ја претставува целината.",
+    "en": {
+      "question": "Why should a sample be random?",
+      "answer": "So that everyone has an equal chance of being chosen",
+      "wrong": [
+        "So that it is as small as possible",
+        "So that the researcher knows everyone",
+        "So that there are no numbers"
+      ],
+      "explanation": "The sample then represents the whole better."
+    }
+  },
+  {
+    "category": "Собирање податоци",
+    "question": "Сензор мери температура на секои 10 минути. Колку мерења има за еден ден?",
+    "answer": "144",
+    "wrong": [
+      "24",
+      "60",
+      "240"
+    ],
+    "explanation": "6 мерења на час · 24 часа.",
+    "en": {
+      "question": "A sensor measures temperature every 10 minutes. How many readings are there per day?",
+      "answer": "144",
+      "wrong": [
+        "24",
+        "60",
+        "240"
+      ],
+      "explanation": "6 readings per hour · 24 hours."
+    }
+  },
+  {
+    "category": "Чистење податоци",
+    "question": "Во колоната „град“ има „Скопје“, „скопје“ и „СКОПЈЕ“. Што треба да се направи?",
+    "answer": "Да се изедначи пишувањето",
+    "wrong": [
+      "Да се избришат сите три",
+      "Да се сметаат за три града",
+      "Да се преведат на три јазика"
+    ],
+    "explanation": "Инаку програмата ги брои како различни вредности.",
+    "en": {
+      "question": "The \"city\" column has \"Skopje\", \"skopje\" and \"SKOPJE\". What should be done?",
+      "answer": "Make the spelling uniform",
+      "wrong": [
+        "Delete all three",
+        "Count them as three cities",
+        "Translate them into three languages"
+      ],
+      "explanation": "Otherwise a program counts them as different values."
+    }
+  },
+  {
+    "category": "Чистење податоци",
+    "question": "Во табела стои тежина −70 kg. Што е тоа?",
+    "answer": "Невозможна вредност што треба да се провери",
+    "wrong": [
+      "Тежина на многу слаб човек",
+      "Просечна тежина",
+      "Точна вредност во зима"
+    ],
+    "explanation": "Веројатно е грешен знакот.",
+    "en": {
+      "question": "A table contains a weight of −70 kg. What is it?",
+      "answer": "An impossible value that should be checked",
+      "wrong": [
+        "The weight of a very thin person",
+        "An average weight",
+        "A correct value in winter"
+      ],
+      "explanation": "The sign is probably wrong."
+    }
+  },
+  {
+    "category": "Чистење податоци",
+    "question": "Датумите се „05.03.2024“ и „March 5, 2024“. Што е потребно?",
+    "answer": "Ист облик за сите датуми",
+    "wrong": [
+      "Бришење на колоната",
+      "Собирање на датумите",
+      "Случаен избор на едниот"
+    ],
+    "explanation": "Стандарден запис е 2024-03-05.",
+    "en": {
+      "question": "The dates are \"05.03.2024\" and \"March 5, 2024\". What is needed?",
+      "answer": "One format for all dates",
+      "wrong": [
+        "Deleting the column",
+        "Adding the dates up",
+        "Choosing one at random"
+      ],
+      "explanation": "A standard notation is 2024-03-05."
+    }
+  },
+  {
+    "category": "Чистење податоци",
+    "question": "Што е издвоена вредност (outlier)?",
+    "answer": "Вредност многу различна од другите",
+    "wrong": [
+      "Вредност еднаква на просекот",
+      "Првиот ред во табелата",
+      "Празно поле"
+    ],
+    "explanation": "Може да е грешка, но и важен редок случај.",
+    "en": {
+      "question": "What is an outlier?",
+      "answer": "A value very different from the others",
+      "wrong": [
+        "A value equal to the mean",
+        "The first row of the table",
+        "An empty field"
+      ],
+      "explanation": "It may be an error, but also an important rare case."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "Која алатка се користи за табели и формули?",
+    "answer": "Excel",
+    "wrong": [
+      "Photoshop",
+      "Spotify",
+      "Zoom"
+    ],
+    "explanation": "Добра е за помали збирки податоци.",
+    "en": {
+      "question": "Which tool is used for tables and formulas?",
+      "answer": "Excel",
+      "wrong": [
+        "Photoshop",
+        "Spotify",
+        "Zoom"
+      ],
+      "explanation": "It is good for smaller datasets."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "Која библиотека во Python работи со табели?",
+    "answer": "pandas",
+    "wrong": [
+      "Pygame",
+      "Flask",
+      "Turtle"
+    ],
+    "explanation": "Табелата таму се вика DataFrame.",
+    "en": {
+      "question": "Which Python library works with tables?",
+      "answer": "pandas",
+      "wrong": [
+        "Pygame",
+        "Flask",
+        "Turtle"
+      ],
+      "explanation": "A table there is called a DataFrame."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "Што пресметува формулата `=AVERAGE(A1:A10)` во Excel?",
+    "answer": "Просек на 10 полиња",
+    "wrong": [
+      "Збир на 2 полиња",
+      "Најголема вредност",
+      "Број на букви"
+    ],
+    "explanation": "Опсегот A1:A10 содржи десет полиња.",
+    "en": {
+      "question": "What does `=AVERAGE(A1:A10)` compute in Excel?",
+      "answer": "The mean of 10 cells",
+      "wrong": [
+        "The sum of 2 cells",
+        "The largest value",
+        "The number of letters"
+      ],
+      "explanation": "The range A1:A10 contains ten cells."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "Во каков формат податоците се одделени со запирки?",
+    "answer": "CSV",
+    "wrong": [
+      "MP3",
+      "JPG",
+      "EXE"
+    ],
+    "explanation": "Може да се отвори со Excel и со секој уредувач на текст.",
+    "en": {
+      "question": "In which format is data separated by commas?",
+      "answer": "CSV",
+      "wrong": [
+        "MP3",
+        "JPG",
+        "EXE"
+      ],
+      "explanation": "It can be opened with Excel and any text editor."
+    }
+  },
+  {
+    "category": "Алатки",
+    "question": "Што е Jupyter Notebook?",
+    "answer": "Документ што спојува код, текст и графици",
+    "wrong": [
+      "Хартиена тетратка со планета на корицата",
+      "Преносен компјутер од NASA",
+      "Игра за деца"
+    ],
+    "explanation": "Многу се користи за истражување на податоци.",
+    "en": {
+      "question": "What is a Jupyter Notebook?",
+      "answer": "A document combining code, text and charts",
+      "wrong": [
+        "A paper notebook with a planet on the cover",
+        "A NASA laptop",
+        "A children's game"
+      ],
+      "explanation": "It is widely used to explore data."
+    }
+  },
+  {
+    "category": "Толкување",
+    "question": "Цената пораснала од 50 на 60 евра. Колку проценти е порастот?",
+    "answer": "20%",
+    "wrong": [
+      "10%",
+      "60%",
+      "16,7%"
+    ],
+    "explanation": "10 / 50 = 0,2.",
+    "en": {
+      "question": "The price rose from 50 to 60 euros. What is the percentage increase?",
+      "answer": "20%",
+      "wrong": [
+        "10%",
+        "60%",
+        "16.7%"
+      ],
+      "explanation": "10 / 50 = 0.2."
+    }
+  },
+  {
+    "category": "Толкување",
+    "question": "Во класот има 12 девојчиња и 8 момчиња. Колку проценти се девојчиња?",
+    "answer": "60%",
+    "wrong": [
+      "12%",
+      "40%",
+      "66%"
+    ],
+    "explanation": "12 / 20 = 0,6.",
+    "en": {
+      "question": "A class has 12 girls and 8 boys. What percentage are girls?",
+      "answer": "60%",
+      "wrong": [
+        "12%",
+        "40%",
+        "66%"
+      ],
+      "explanation": "12 / 20 = 0.6."
+    }
+  },
+  {
+    "category": "Толкување",
+    "question": "„9 од 10 стоматолози“, а прашани се само 10. Што е проблемот?",
+    "answer": "Примерокот е премал",
+    "wrong": [
+      "Стоматолозите се премногу",
+      "Бројот 9 е непарен",
+      "Прашањето е за заби"
+    ],
+    "explanation": "Со друга десетка резултатот лесно би бил поинаков.",
+    "en": {
+      "question": "\"9 out of 10 dentists\", but only 10 were asked. What is the problem?",
+      "answer": "The sample is too small",
+      "wrong": [
+        "There are too many dentists",
+        "The number 9 is odd",
+        "The question is about teeth"
+      ],
+      "explanation": "Another ten could easily give a different result."
+    }
+  },
+  {
+    "category": "Толкување",
+    "question": "Каде има повеќе чадори, таму има повеќе дожд. Дали чадорите го носат дождот?",
+    "answer": "Не, дождот е причина за чадорите",
+    "wrong": [
+      "Да, секој чадор носи облак",
+      "Да, но само во есен",
+      "Не може да се знае што е чадор"
+    ],
+    "explanation": "Истовремена појава не кажува што е причина.",
+    "en": {
+      "question": "Where there are more umbrellas there is more rain. Do umbrellas bring rain?",
+      "answer": "No, rain is the reason for umbrellas",
+      "wrong": [
+        "Yes, each umbrella brings a cloud",
+        "Yes, but only in autumn",
+        "One cannot know what an umbrella is"
+      ],
+      "explanation": "Occurring together does not tell us which is the cause."
+    }
+  },
+  {
+    "category": "Толкување",
+    "question": "Анкета за онлајн-купување е направена само преку интернет. Кој недостига?",
+    "answer": "Луѓето што не користат интернет",
+    "wrong": [
+      "Луѓето што купуваат преку интернет",
+      "Сите со телефон",
+      "Никој"
+    ],
+    "explanation": "Резултатот ќе биде пристрасен.",
+    "en": {
+      "question": "A survey on online shopping was done only online. Who is missing?",
+      "answer": "People who do not use the internet",
+      "wrong": [
+        "People who shop online",
+        "Everyone with a phone",
+        "Nobody"
+      ],
+      "explanation": "The result will be biased."
+    }
+  },
+  {
+    "category": "Веројатност за почетници",
+    "question": "Колкава е веројатноста на праведна паричка да падне писмо?",
+    "answer": "50%",
+    "wrong": [
+      "25%",
+      "100%",
+      "10%"
+    ],
+    "explanation": "Има два подеднакво веројатни исхода.",
+    "en": {
+      "question": "What is the chance that a fair coin lands heads?",
+      "answer": "50%",
+      "wrong": [
+        "25%",
+        "100%",
+        "10%"
+      ],
+      "explanation": "There are two equally likely outcomes."
+    }
+  },
+  {
+    "category": "Веројатност за почетници",
+    "question": "Во кутија има 3 црвени и 7 сини топчиња. Колкава е веројатноста да извлечеш црвено?",
+    "answer": "30%",
+    "wrong": [
+      "70%",
+      "3%",
+      "43%"
+    ],
+    "explanation": "3 / 10 = 0,3.",
+    "en": {
+      "question": "A box has 3 red and 7 blue balls. What is the chance of drawing a red one?",
+      "answer": "30%",
+      "wrong": [
+        "70%",
+        "3%",
+        "43%"
+      ],
+      "explanation": "3 / 10 = 0.3."
+    }
+  },
+  {
+    "category": "Веројатност за почетници",
+    "question": "Веројатноста за дожд е 0,8. Колкава е веројатноста да нема дожд?",
+    "answer": "0,2",
+    "wrong": [
+      "0,8",
+      "1,8",
+      "0"
+    ],
+    "explanation": "1 − 0,8 = 0,2.",
+    "en": {
+      "question": "The probability of rain is 0.8. What is the probability of no rain?",
+      "answer": "0.2",
+      "wrong": [
+        "0.8",
+        "1.8",
+        "0"
+      ],
+      "explanation": "1 − 0.8 = 0.2."
+    }
+  },
+  {
+    "category": "Веројатност за почетници",
+    "question": "Која веројатност значи дека настанот сигурно ќе се случи?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "0,5",
+      "10"
+    ],
+    "explanation": "Веројатноста е секогаш меѓу 0 и 1.",
+    "en": {
+      "question": "Which probability means an event will certainly happen?",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "0.5",
+        "10"
+      ],
+      "explanation": "A probability is always between 0 and 1."
+    }
+  },
+  {
+    "category": "Податоци околу нас",
+    "question": "Како продавница може да ги искористи податоците за продажба?",
+    "answer": "Да нарача повеќе од она што се троши брзо",
+    "wrong": [
+      "Да ја смени бојата на касата",
+      "Да ги избрише старите сметки",
+      "Да ги скрие цените"
+    ],
+    "explanation": "На пример, повеќе сладолед пред топли денови.",
+    "en": {
+      "question": "How can a shop use its sales data?",
+      "answer": "To order more of what sells fast",
+      "wrong": [
+        "To change the till's colour",
+        "To delete old receipts",
+        "To hide the prices"
+      ],
+      "explanation": "For example, more ice cream before hot days."
+    }
+  },
+  {
+    "category": "Податоци околу нас",
+    "question": "Паметен часовник брои чекори. Кој заклучок е поддржан од тој податок?",
+    "answer": "Колку одеше денес",
+    "wrong": [
+      "Дали си среќен",
+      "Што ќе јадеш утре",
+      "Колку пари имаш"
+    ],
+    "explanation": "Податокот одговара само на прашање за кое е мерен.",
+    "en": {
+      "question": "A smartwatch counts steps. Which conclusion does that data support?",
+      "answer": "How much you walked today",
+      "wrong": [
+        "Whether you are happy",
+        "What you will eat tomorrow",
+        "How much money you have"
+      ],
+      "explanation": "Data answers only the question it was measured for."
+    }
+  },
+  {
+    "category": "Податоци околу нас",
+    "question": "Кој тим користи податоци за да избере играчи според статистики, како во филмот „Moneyball“?",
+    "answer": "Бејзбол тимот Oakland Athletics",
+    "wrong": [
+      "Фудбалскиот клуб Барселона",
+      "Кошаркарскиот тим Chicago Bulls",
+      "Хокејарскиот тим Boston Bruins"
+    ],
+    "explanation": "Приказната е за сезоната 2002 и менаџерот Били Бин.",
+    "en": {
+      "question": "Which team used statistics to choose players, as in the film \"Moneyball\"?",
+      "answer": "The baseball team Oakland Athletics",
+      "wrong": [
+        "The football club Barcelona",
+        "The basketball team Chicago Bulls",
+        "The hockey team Boston Bruins"
+      ],
+      "explanation": "The story is about the 2002 season and manager Billy Beane."
+    }
+  },
+  {
+    "category": "Податоци околу нас",
+    "question": "Флоренс Најтингел во 19 век со дијаграми покажала дека војниците најмногу умирале од:",
+    "answer": "болести поради лоша хигиена",
+    "wrong": [
+      "рани од битки",
+      "глад",
+      "студ"
+    ],
+    "explanation": "Нејзините дијаграми помогнале да се подобрат болниците.",
+    "en": {
+      "question": "In the 19th century Florence Nightingale's diagrams showed that soldiers died mostly from:",
+      "answer": "diseases due to poor hygiene",
+      "wrong": [
+        "battle wounds",
+        "hunger",
+        "cold"
+      ],
+      "explanation": "Her diagrams helped to improve hospitals."
+    }
+  },
+  {
+    "category": "Податоци околу нас",
+    "question": "Џон Сноу во 1854 година на карта ги означил случаите на колера во Лондон. Што открил?",
+    "answer": "Извор на заразата била една пумпа за вода",
+    "wrong": [
+      "Болеста се ширела преку птици",
+      "Најмногу случаи имало на брод",
+      "Болеста доаѓала од лебот"
+    ],
+    "explanation": "Ова е рана анализа на податоци на карта.",
+    "en": {
+      "question": "In 1854 John Snow marked London's cholera cases on a map. What did he discover?",
+      "answer": "The source was a single water pump",
+      "wrong": [
+        "The disease was spread by birds",
+        "Most cases were on a ship",
+        "The disease came from bread"
+      ],
+      "explanation": "It is an early example of analysing data on a map."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Површини",
+    "question": "Како се одредува возраста на површина без примерок?",
+    "answer": "Со броење кратери",
+    "wrong": [
+      "По бојата",
+      "По температурата",
+      "По името"
+    ],
+    "explanation": "Повеќе кратери значи постара површина.",
+    "en": {
+      "question": "How is a surface dated without a sample?",
+      "answer": "By counting craters",
+      "wrong": [
+        "By its colour",
+        "By its temperature",
+        "By its name"
+      ],
+      "explanation": "More craters mean an older surface."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Лунарните висорамнини се светли бидејќи содржат многу:",
+    "answer": "анортозит",
+    "wrong": [
+      "базалт",
+      "мраз",
+      "железо"
+    ],
+    "explanation": "Базалтот ги сочинува темните мориња.",
+    "en": {
+      "question": "The lunar highlands are bright because they are rich in:",
+      "answer": "anorthosite",
+      "wrong": [
+        "basalt",
+        "ice",
+        "iron"
+      ],
+      "explanation": "Basalt makes the dark maria."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "„KREEP“ на Месечината означува карпи богати со:",
+    "answer": "калиум, ретки земји и фосфор",
+    "wrong": [
+      "јаглерод и водород",
+      "кислород и злато",
+      "калциум и хлор"
+    ],
+    "explanation": "K, REE, P.",
+    "en": {
+      "question": "KREEP on the Moon refers to rocks rich in:",
+      "answer": "potassium, rare earths and phosphorus",
+      "wrong": [
+        "carbon and hydrogen",
+        "oxygen and gold",
+        "calcium and chlorine"
+      ],
+      "explanation": "K, REE, P."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Најголемиот басен од удар на Месечината е:",
+    "answer": "Јужен Пол – Ејткен",
+    "wrong": [
+      "Морето на спокојството",
+      "Тихо",
+      "Коперник"
+    ],
+    "explanation": "Широк околу 2 500 km.",
+    "en": {
+      "question": "The Moon's largest impact basin is:",
+      "answer": "South Pole–Aitken",
+      "wrong": [
+        "the Sea of Tranquillity",
+        "Tycho",
+        "Copernicus"
+      ],
+      "explanation": "About 2,500 km across."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Светлите зраци околу кратерот Тихо укажуваат дека:",
+    "answer": "е релативно млад",
+    "wrong": [
+      "е вулкан",
+      "има вода",
+      "е најстариот"
+    ],
+    "explanation": "Стар е околу 108 милиони години.",
+    "en": {
+      "question": "The bright rays around Tycho show that it is:",
+      "answer": "relatively young",
+      "wrong": [
+        "a volcano",
+        "full of water",
+        "the oldest"
+      ],
+      "explanation": "It is about 108 million years old."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Долгите стрмни гребени на Меркур настанале бидејќи планетата:",
+    "answer": "се смалила при ладење",
+    "wrong": [
+      "се проширила",
+      "се судрила со Венера",
+      "добила океан"
+    ],
+    "explanation": "Кората се набрала.",
+    "en": {
+      "question": "The long cliffs (lobate scarps) on Mercury formed because the planet:",
+      "answer": "shrank as it cooled",
+      "wrong": [
+        "expanded",
+        "hit Venus",
+        "gained an ocean"
+      ],
+      "explanation": "Its crust wrinkled."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Венера има малку кратери и сите се слични по возраст. Веројатно:",
+    "answer": "површината е обновена пред околу 500 милиони години",
+    "wrong": [
+      "нема метеорити",
+      "облаците ги бришат сите",
+      "е најмлада планета"
+    ],
+    "explanation": "Глобален вулканизам.",
+    "en": {
+      "question": "Venus has few craters of similar age. Probably:",
+      "answer": "its surface was renewed about 500 million years ago",
+      "wrong": [
+        "there are no meteorites",
+        "clouds erase them all",
+        "it is the youngest planet"
+      ],
+      "explanation": "Global volcanism."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "„Пајаците“ на јужниот пол на Марс настануваат од:",
+    "answer": "CO₂-гејзери под мразот",
+    "wrong": [
+      "вистински животни",
+      "реки од лава",
+      "удари на комети"
+    ],
+    "explanation": "Гасот пробива под мразот напролет.",
+    "en": {
+      "question": "The \"spiders\" at Mars's south pole form from:",
+      "answer": "CO₂ jets under the ice",
+      "wrong": [
+        "real animals",
+        "lava rivers",
+        "comet impacts"
+      ],
+      "explanation": "Gas bursts through the ice in spring."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Сините „боровинки“ што ги најде „Опортјунити“ се:",
+    "answer": "хематитни топчиња",
+    "wrong": [
+      "метеорити",
+      "фосили",
+      "стакло"
+    ],
+    "explanation": "Укажуваат на некогашна вода.",
+    "en": {
+      "question": "The \"blueberries\" found by Opportunity are:",
+      "answer": "hematite spheres",
+      "wrong": [
+        "meteorites",
+        "fossils",
+        "glass"
+      ],
+      "explanation": "They point to past water."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Рамнината во облик на срце на Плутон, Спутник Планиција, е главно од:",
+    "answer": "азотен мраз",
+    "wrong": [
+      "воден мраз",
+      "CO₂",
+      "сол"
+    ],
+    "explanation": "Полека се меша со конвекција.",
+    "en": {
+      "question": "Pluto's heart-shaped plain, Sputnik Planitia, is mostly:",
+      "answer": "nitrogen ice",
+      "wrong": [
+        "water ice",
+        "CO₂",
+        "salt"
+      ],
+      "explanation": "It slowly churns by convection."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Високиот однос деутериум/водород на Венера укажува дека таа:",
+    "answer": "изгубила многу вода",
+    "wrong": [
+      "секогаш била сува",
+      "има живот",
+      "е поладна од Марс"
+    ],
+    "explanation": "Лесниот водород полесно избегал.",
+    "en": {
+      "question": "Venus's high deuterium-to-hydrogen ratio suggests it:",
+      "answer": "lost a lot of water",
+      "wrong": [
+        "was always dry",
+        "has life",
+        "is colder than Mars"
+      ],
+      "explanation": "Light hydrogen escaped more easily."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Забегана стаклена градина значи дека:",
+    "answer": "затоплувањето создава сè повеќе пареа и топлина",
+    "wrong": [
+      "гасовите исчезнуваат",
+      "планетата се лади",
+      "нема облаци"
+    ],
+    "explanation": "Веројатна судбина на Венера.",
+    "en": {
+      "question": "A runaway greenhouse means that:",
+      "answer": "warming releases ever more vapour and heat",
+      "wrong": [
+        "gases vanish",
+        "the planet cools",
+        "there are no clouds"
+      ],
+      "explanation": "The likely fate of Venus."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Облаците на Венера ја обиколуваат планетата за околу 4 дена, а таа се врти за 243. Ова е:",
+    "answer": "суперротација",
+    "wrong": [
+      "синхрона ротација",
+      "прецесија",
+      "резонанца"
+    ],
+    "explanation": "Ветрови околу 360 km/h.",
+    "en": {
+      "question": "Venus's clouds circle in about 4 days while it spins in 243. This is:",
+      "answer": "superrotation",
+      "wrong": [
+        "synchronous rotation",
+        "precession",
+        "resonance"
+      ],
+      "explanation": "Winds of about 360 km/h."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Мисијата MAVEN покажа дека Марс ја губи атмосферата главно поради:",
+    "answer": "Сончевиот ветер",
+    "wrong": [
+      "вулкани",
+      "мраз",
+      "Фобос"
+    ],
+    "explanation": "Особено при Сончеви бури.",
+    "en": {
+      "question": "MAVEN showed that Mars loses atmosphere mainly due to:",
+      "answer": "the solar wind",
+      "wrong": [
+        "volcanoes",
+        "ice",
+        "Phobos"
+      ],
+      "explanation": "Especially during solar storms."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Метанот на Марс е интересен бидејќи:",
+    "answer": "може да е од геолошки или биолошки процес",
+    "wrong": [
+      "е редок на Земјата",
+      "го прави црвен Марс",
+      "гори сам"
+    ],
+    "explanation": "Мерењата сè уште не се усогласени.",
+    "en": {
+      "question": "Methane on Mars is intriguing because:",
+      "answer": "it could be geological or biological",
+      "wrong": [
+        "it is rare on Earth",
+        "it makes Mars red",
+        "it burns by itself"
+      ],
+      "explanation": "Measurements still disagree."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "На Титан, која улога ја има метанот?",
+    "answer": "Како водата на Земјата",
+    "wrong": [
+      "Како кислородот",
+      "Како озонот",
+      "Како железото"
+    ],
+    "explanation": "Испарува, врне и тече во реки.",
+    "en": {
+      "question": "What role does methane play on Titan?",
+      "answer": "Like water on Earth",
+      "wrong": [
+        "Like oxygen",
+        "Like ozone",
+        "Like iron"
+      ],
+      "explanation": "It evaporates, rains and flows in rivers."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Атмосферата на Плутон се менува бидејќи:",
+    "answer": "азотот мрзне кога е подалеку од Сонцето",
+    "wrong": [
+      "вулканите престануваат",
+      "Харон ја привлекува целата",
+      "се врти брзо"
+    ],
+    "explanation": "Орбитата е многу издолжена.",
+    "en": {
+      "question": "Pluto's atmosphere changes because:",
+      "answer": "nitrogen freezes when it is farther from the Sun",
+      "wrong": [
+        "volcanoes stop",
+        "Charon pulls it all away",
+        "it spins fast"
+      ],
+      "explanation": "Its orbit is very elongated."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Кој редослед по површински притисок е точен?",
+    "answer": "Венера, Титан, Земја, Марс",
+    "wrong": [
+      "Земја, Венера, Марс, Титан",
+      "Марс, Земја, Титан, Венера",
+      "Титан, Венера, Земја, Марс"
+    ],
+    "explanation": "92, 1,5, 1 и 0,006 бари приближно.",
+    "en": {
+      "question": "Which order of surface pressure is correct?",
+      "answer": "Venus, Titan, Earth, Mars",
+      "wrong": [
+        "Earth, Venus, Mars, Titan",
+        "Mars, Earth, Titan, Venus",
+        "Titan, Venus, Earth, Mars"
+      ],
+      "explanation": "About 92, 1.5, 1 and 0.006 bar."
+    }
+  },
+  {
+    "category": "Внатрешност",
+    "question": "Сеизмичките податоци од InSight покажаа дека јадрото на Марс има:",
+    "answer": "голем течен дел",
+    "wrong": [
+      "потполно ладна карпа",
+      "вода",
+      "водород"
+    ],
+    "explanation": "Радиус околу 1 700–1 800 km.",
+    "en": {
+      "question": "InSight's seismic data showed that Mars's core has:",
+      "answer": "a large liquid part",
+      "wrong": [
+        "entirely cold rock",
+        "water",
+        "hydrogen"
+      ],
+      "explanation": "Its radius is about 1,700–1,800 km."
+    }
+  },
+  {
+    "category": "Внатрешност",
+    "question": "Што го загрева внатре Енцелад?",
+    "answer": "Плимно триење од Сатурн",
+    "wrong": [
+      "Сончева светлина",
+      "Фузија",
+      "Удари на метеорити"
+    ],
+    "explanation": "Орбитата му е малку издолжена.",
+    "en": {
+      "question": "What heats Enceladus inside?",
+      "answer": "Tidal friction from Saturn",
+      "wrong": [
+        "Sunlight",
+        "Fusion",
+        "Meteorite impacts"
+      ],
+      "explanation": "Its orbit is slightly elongated."
+    }
+  },
+  {
+    "category": "Внатрешност",
+    "question": "Кој доказ укажува на солен океан под мразот на Европа?",
+    "answer": "Индуцирано магнетно поле",
+    "wrong": [
+      "Видливи бранови",
+      "Риби",
+      "Звук"
+    ],
+    "explanation": "Солената вода спроведува струја.",
+    "en": {
+      "question": "Which evidence suggests a salty ocean under Europa's ice?",
+      "answer": "An induced magnetic field",
+      "wrong": [
+        "Visible waves",
+        "Fish",
+        "Sound"
+      ],
+      "explanation": "Salty water conducts electricity."
+    }
+  },
+  {
+    "category": "Внатрешност",
+    "question": "„Касини“ во млазовите на Енцелад нашла и молекуларен водород. Зошто е важно?",
+    "answer": "Можна енергија за микроби",
+    "wrong": [
+      "Доказ за фузија",
+      "Причина за прстените",
+      "Создава магнетизам"
+    ],
+    "explanation": "Укажува на хидротермални извори.",
+    "en": {
+      "question": "Cassini found molecular hydrogen in Enceladus's plumes. Why does it matter?",
+      "answer": "It could feed microbes",
+      "wrong": [
+        "It proves fusion",
+        "It causes the rings",
+        "It makes magnetism"
+      ],
+      "explanation": "It hints at hydrothermal vents."
+    }
+  },
+  {
+    "category": "Внатрешност",
+    "question": "Гравитацијата измерена од „Јунона“ сугерира дека јадрото на Јупитер е:",
+    "answer": "разредено и измешано",
+    "wrong": [
+      "совршено цврста топка",
+      "празно",
+      "од железо само"
+    ],
+    "explanation": "Нема остра граница.",
+    "en": {
+      "question": "Juno's gravity data suggest that Jupiter's core is:",
+      "answer": "diluted and mixed",
+      "wrong": [
+        "a perfectly solid ball",
+        "hollow",
+        "only iron"
+      ],
+      "explanation": "It has no sharp edge."
+    }
+  },
+  {
+    "category": "Внатрешност",
+    "question": "Внатре во Уран и Нептун под висок притисок може да се создаваат:",
+    "answer": "дијаманти",
+    "wrong": [
+      "златни грутки",
+      "дрвја",
+      "течен кислород"
+    ],
+    "explanation": "Од јаглерод во метанот.",
+    "en": {
+      "question": "Deep inside Uranus and Neptune high pressure may form:",
+      "answer": "diamonds",
+      "wrong": [
+        "gold nuggets",
+        "coal seams",
+        "liquid oxygen"
+      ],
+      "explanation": "From carbon in methane."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Според податоците од „Касини“ прстените на Сатурн можеби се стари:",
+    "answer": "само стотици милиони години",
+    "wrong": [
+      "точно 4,6 милијарди години",
+      "100 години",
+      "13 милијарди години"
+    ],
+    "explanation": "Сè уште се расправа за тоа.",
+    "en": {
+      "question": "Cassini data suggest Saturn's rings may be only:",
+      "answer": "hundreds of millions of years old",
+      "wrong": [
+        "exactly 4.6 billion years old",
+        "100 years old",
+        "13 billion years old"
+      ],
+      "explanation": "This is still debated."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Касиниевата празнина настанува главно поради резонанца со:",
+    "answer": "Мимас",
+    "wrong": [
+      "Титан",
+      "Енцелад",
+      "Јапет"
+    ],
+    "explanation": "Однос 2 : 1.",
+    "en": {
+      "question": "The Cassini Division arises mainly from resonance with:",
+      "answer": "Mimas",
+      "wrong": [
+        "Titan",
+        "Enceladus",
+        "Iapetus"
+      ],
+      "explanation": "A 2 : 1 ratio."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Прстените на Уран се откриени во 1977 година кога:",
+    "answer": "ѕвезда затрепкала пред и по покривањето",
+    "wrong": [
+      "слетала сонда",
+      "се виделе со око",
+      "ги осветлила комета"
+    ],
+    "explanation": "Метод на окултација.",
+    "en": {
+      "question": "Uranus's rings were found in 1977 when:",
+      "answer": "a star blinked before and after being covered",
+      "wrong": [
+        "a probe landed",
+        "they were seen by eye",
+        "a comet lit them"
+      ],
+      "explanation": "The occultation method."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Јанус и Епиметеј, месечини на Сатурн, на секои четири години:",
+    "answer": "ги менуваат орбитите",
+    "wrong": [
+      "се судираат",
+      "исчезнуваат",
+      "ја обиколуваат Земјата"
+    ],
+    "explanation": "Коорбитални месечини.",
+    "en": {
+      "question": "Saturn's moons Janus and Epimetheus every four years:",
+      "answer": "swap orbits",
+      "wrong": [
+        "collide",
+        "vanish",
+        "circle Earth"
+      ],
+      "explanation": "They are co-orbital."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Хиперион се врти:",
+    "answer": "хаотично",
+    "wrong": [
+      "синхроно",
+      "воопшто не",
+      "околу Титан"
+    ],
+    "explanation": "Неправилен облик и влијание од Титан.",
+    "en": {
+      "question": "Saturn's moon Hyperion rotates:",
+      "answer": "chaotically",
+      "wrong": [
+        "synchronously",
+        "not at all",
+        "around Titan"
+      ],
+      "explanation": "Its irregular shape and Titan's pull cause it."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Карактеристичниот изглед на „сунѓер“ на Хиперион е од:",
+    "answer": "мала густина и длабоки кратери",
+    "wrong": [
+      "морски животни",
+      "вулкани",
+      "дожд"
+    ],
+    "explanation": "Половина од него е празен простор.",
+    "en": {
+      "question": "Hyperion's sponge-like look comes from:",
+      "answer": "low density and deep craters",
+      "wrong": [
+        "sea animals",
+        "volcanoes",
+        "rain"
+      ],
+      "explanation": "Nearly half of it is empty space."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Месечините што кружат далеку, наопаку и по наклонети орбити најчесто се:",
+    "answer": "фатени тела",
+    "wrong": [
+      "настанати со планетата",
+      "вештачки",
+      "дел од прстените"
+    ],
+    "explanation": "Неправилни месечини.",
+    "en": {
+      "question": "Moons on distant, backward, tilted orbits are usually:",
+      "answer": "captured bodies",
+      "wrong": [
+        "formed with the planet",
+        "artificial",
+        "parts of rings"
+      ],
+      "explanation": "Irregular moons."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Сондата BepiColombo на ESA и JAXA оди кон:",
+    "answer": "Меркур",
+    "wrong": [
+      "Венера",
+      "Јупитер",
+      "Плутон"
+    ],
+    "explanation": "Лансирана во 2018 година.",
+    "en": {
+      "question": "The BepiColombo probe of ESA and JAXA is heading for:",
+      "answer": "Mercury",
+      "wrong": [
+        "Venus",
+        "Jupiter",
+        "Pluto"
+      ],
+      "explanation": "Launched in 2018."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Мисијата JUICE на ESA, лансирана во 2023 година, ќе кружи околу:",
+    "answer": "Ганимед",
+    "wrong": [
+      "Титан",
+      "Енцелад",
+      "Фобос"
+    ],
+    "explanation": "Прва сонда во орбита околу туѓа месечина.",
+    "en": {
+      "question": "ESA's JUICE mission, launched in 2023, will orbit:",
+      "answer": "Ganymede",
+      "wrong": [
+        "Titan",
+        "Enceladus",
+        "Phobos"
+      ],
+      "explanation": "The first to orbit another planet's moon."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Мисијата „Драгонфлај“ на НАСА планира на Титан да испрати:",
+    "answer": "дрон со повеќе ротори",
+    "wrong": [
+      "подморница",
+      "астронаути",
+      "воз"
+    ],
+    "explanation": "Густиот воздух го олеснува летот.",
+    "en": {
+      "question": "NASA's Dragonfly mission plans to send to Titan:",
+      "answer": "a multi-rotor drone",
+      "wrong": [
+        "a submarine",
+        "astronauts",
+        "a train"
+      ],
+      "explanation": "The dense air makes flying easy."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Зошто е потешко да се стигне до Меркур отколку до Јупитер по потрошено гориво?",
+    "answer": "Сондата мора многу да закочи",
+    "wrong": [
+      "Меркур е подалеку",
+      "Меркур нема гравитација",
+      "Јупитер е посветол"
+    ],
+    "explanation": "Сонцето ја забрзува.",
+    "en": {
+      "question": "Why can Mercury need more fuel to orbit than Jupiter?",
+      "answer": "The probe must brake a lot",
+      "wrong": [
+        "Mercury is farther",
+        "Mercury has no gravity",
+        "Jupiter is brighter"
+      ],
+      "explanation": "The Sun speeds it up."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "„Чанге 6“ во 2024 година првпат донесе:",
+    "answer": "примероци од задната страна на Месечината",
+    "wrong": [
+      "примероци од Марс",
+      "мраз од Европа",
+      "луѓе на Месечината"
+    ],
+    "explanation": "Кинеска мисија.",
+    "en": {
+      "question": "In 2024 Chang'e 6 brought back the first:",
+      "answer": "samples from the Moon's far side",
+      "wrong": [
+        "samples from Mars",
+        "ice from Europa",
+        "people to the Moon"
+      ],
+      "explanation": "A Chinese mission."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Зошто сондите на задната страна на Месечината бараат сателит-посредник?",
+    "answer": "Земјата не се гледа од таму",
+    "wrong": [
+      "Таму нема гравитација",
+      "Батериите не работат",
+      "Температурата е превисока"
+    ],
+    "explanation": "Радиобрановите не минуваат низ Месечината.",
+    "en": {
+      "question": "Why do far-side lunar probes need a relay satellite?",
+      "answer": "Earth is not visible from there",
+      "wrong": [
+        "There is no gravity there",
+        "Batteries do not work",
+        "It is too hot"
+      ],
+      "explanation": "Radio cannot pass through the Moon."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "„Седум минути терор“ се однесува на:",
+    "answer": "слетување на Марс",
+    "wrong": [
+      "лансирање на ракета",
+      "затемнување",
+      "разговор со Плутон"
+    ],
+    "explanation": "Сигналот доцни, па слетувањето е автоматско.",
+    "en": {
+      "question": "\"Seven minutes of terror\" refers to:",
+      "answer": "landing on Mars",
+      "wrong": [
+        "a rocket launch",
+        "an eclipse",
+        "talking to Pluto"
+      ],
+      "explanation": "The signal is delayed, so landing is automatic."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "„Венера 7“ во 1970 година е позната како прва што:",
+    "answer": "праќала податоци од површина на друга планета",
+    "wrong": [
+      "ја обиколила Месечината",
+      "донела примерок",
+      "слетала на Марс"
+    ],
+    "explanation": "Околу 20 минути.",
+    "en": {
+      "question": "In 1970 Venera 7 was the first to:",
+      "answer": "send data from the surface of another planet",
+      "wrong": [
+        "orbit the Moon",
+        "return a sample",
+        "land on Mars"
+      ],
+      "explanation": "For about 20 minutes."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Месечината има 1/81 од масата и околу 0,27 од радиусот на Земјата. Колкав дел од g има?",
+    "answer": "Околу 1/6",
+    "wrong": [
+      "Околу 1/81",
+      "Околу 1/3",
+      "Околу 1/2"
+    ],
+    "explanation": "(1/81) : 0,27² ≈ 0,17.",
+    "en": {
+      "question": "The Moon has 1/81 of Earth's mass and about 0.27 of its radius. What fraction of g does it have?",
+      "answer": "About 1/6",
+      "wrong": [
+        "About 1/81",
+        "About 1/3",
+        "About 1/2"
+      ],
+      "explanation": "(1/81) ÷ 0.27² ≈ 0.17."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Ио кружи за 1,77 дена, а Европа е во резонанца 2 : 1. Колку приближно ѝ треба на Европа?",
+    "answer": "3,55 дена",
+    "wrong": [
+      "1,77 дена",
+      "7,1 дена",
+      "0,9 дена"
+    ],
+    "explanation": "2 · 1,77.",
+    "en": {
+      "question": "Io orbits in 1.77 days and Europa is in a 2 : 1 resonance. About how long does Europa take?",
+      "answer": "3.55 days",
+      "wrong": [
+        "1.77 days",
+        "7.1 days",
+        "0.9 days"
+      ],
+      "explanation": "2 · 1.77."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Ровер прима команда од Земјата за 12 минути. Колку најмалку чекаме потврда?",
+    "answer": "24 минути",
+    "wrong": [
+      "12 минути",
+      "6 минути",
+      "48 минути"
+    ],
+    "explanation": "Сигналот оди и се враќа.",
+    "en": {
+      "question": "A command takes 12 minutes to reach a rover. What is the minimum wait for confirmation?",
+      "answer": "24 minutes",
+      "wrong": [
+        "12 minutes",
+        "6 minutes",
+        "48 minutes"
+      ],
+      "explanation": "The signal goes there and back."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Скокаш 0,5 m на Земјата. Колку приближно би скокнал на Марс (g = 3,7), со иста почетна брзина?",
+    "answer": "1,3 m",
+    "wrong": [
+      "0,5 m",
+      "3 m",
+      "0,2 m"
+    ],
+    "explanation": "0,5 · 9,8 : 3,7.",
+    "en": {
+      "question": "You jump 0.5 m on Earth. About how high on Mars (g = 3.7) at the same take-off speed?",
+      "answer": "1.3 m",
+      "wrong": [
+        "0.5 m",
+        "3 m",
+        "0.2 m"
+      ],
+      "explanation": "0.5 · 9.8 ÷ 3.7."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Месечина со период од 16 дена и друга од 2 дена кружат околу иста планета. Колку пати е подалеку првата?",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "2",
+      "16"
+    ],
+    "explanation": "T² ~ a³: 8² = 64 = 4³.",
+    "en": {
+      "question": "One moon has a period of 16 days, another 2 days, around the same planet. How many times farther is the first?",
+      "answer": "4",
+      "wrong": [
+        "8",
+        "2",
+        "16"
+      ],
+      "explanation": "T² ~ a³: 8² = 64 = 4³."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Кои три услови се најважни за живот каков што го знаеме?",
+    "answer": "Течна вода, енергија и органски хемикалии",
+    "wrong": [
+      "Месечина, прстени и ветер",
+      "Кислород, злато и песок",
+      "Вулкани, снег и трева"
+    ],
+    "explanation": "Затоа Европа и Енцелад се главни цели.",
+    "en": {
+      "question": "Which three conditions matter most for life as we know it?",
+      "answer": "Liquid water, energy and organic chemistry",
+      "wrong": [
+        "A moon, rings and wind",
+        "Oxygen, gold and sand",
+        "Volcanoes, snow and grass"
+      ],
+      "explanation": "So Europa and Enceladus are prime targets."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Што е планетарна заштита во вселенските мисии?",
+    "answer": "Спречување пренос на микроби меѓу светови",
+    "wrong": [
+      "Заштита на планети од астероиди",
+      "Бојадисување на сонди",
+      "Осигурување на ракети"
+    ],
+    "explanation": "Затоа сондите се стерилизираат.",
+    "en": {
+      "question": "What is planetary protection in space missions?",
+      "answer": "Preventing transfer of microbes between worlds",
+      "wrong": [
+        "Shielding planets from asteroids",
+        "Painting probes",
+        "Insuring rockets"
+      ],
+      "explanation": "So probes are sterilised."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Метеоритот ALH84001 е познат бидејќи:",
+    "answer": "во 1996 година тврделе дека содржи марсовски микрофосили",
+    "wrong": [
+      "убил диносаурус",
+      "е од чисто злато",
+      "паднал од Венера"
+    ],
+    "explanation": "Повеќето научници не го прифаќаат тоа.",
+    "en": {
+      "question": "The meteorite ALH84001 is famous because:",
+      "answer": "in 1996 it was claimed to hold Martian microfossils",
+      "wrong": [
+        "it killed a dinosaur",
+        "it is pure gold",
+        "it came from Venus"
+      ],
+      "explanation": "Most scientists do not accept this."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Како знаеме дека некои метеорити се од Марс?",
+    "answer": "Гасот во нив е ист како атмосферата на Марс",
+    "wrong": [
+      "Имаат ознака",
+      "Црвени се однадвор",
+      "Се движат сами"
+    ],
+    "explanation": "Споредено со мерењата на „Викинг“.",
+    "en": {
+      "question": "How do we know some meteorites come from Mars?",
+      "answer": "Their trapped gas matches Mars's atmosphere",
+      "wrong": [
+        "They carry a label",
+        "They are red outside",
+        "They move by themselves"
+      ],
+      "explanation": "Compared with Viking's measurements."
+    }
+  },
+  {
+    "category": "Живот во вселената",
+    "question": "Зошто Енцелад е лесен за истражување на океанот без дупчење?",
+    "answer": "Млазовите сами го исфрлаат во вселената",
+    "wrong": [
+      "Нема мраз",
+      "Поблиску е од Месечината",
+      "Океанот е на површина"
+    ],
+    "explanation": "Сонда може да помине низ млазот.",
+    "en": {
+      "question": "Why can Enceladus's ocean be sampled without drilling?",
+      "answer": "Its plumes throw it into space",
+      "wrong": [
+        "It has no ice",
+        "It is nearer than the Moon",
+        "The ocean is on the surface"
+      ],
+      "explanation": "A probe can fly through the plume."
+    }
+  },
+  {
+    "category": "Орбити",
+    "question": "Плимното заклучување на месечина се случува бидејќи:",
+    "answer": "триењето ја усогласува ротацијата со орбитата",
+    "wrong": [
+      "месечината се смалува",
+      "планетата запира",
+      "светлината ја турка"
+    ],
+    "explanation": "Повеќето големи месечини се заклучени.",
+    "en": {
+      "question": "A moon becomes tidally locked because:",
+      "answer": "friction matches its spin to its orbit",
+      "wrong": [
+        "it shrinks",
+        "the planet stops",
+        "light pushes it"
+      ],
+      "explanation": "Most large moons are locked."
+    }
+  }
+]

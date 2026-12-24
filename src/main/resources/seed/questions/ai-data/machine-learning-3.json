@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Пристрасност и варијанса",
+    "question": "На кои три дела се разложува очекуваната квадратна грешка?",
+    "answer": "Пристрасност², варијанса и неотстранлив шум",
+    "wrong": [
+      "Прецизност, одѕив и точност",
+      "Обука, валидација и тест",
+      "Загуба, градиент и чекор"
+    ],
+    "explanation": "Шумот не може да се отстрани со ниту еден модел.",
+    "en": {
+      "question": "Into which three parts does the expected squared error decompose?",
+      "answer": "Bias², variance and irreducible noise",
+      "wrong": [
+        "Precision, recall and accuracy",
+        "Training, validation and test",
+        "Loss, gradient and step"
+      ],
+      "explanation": "The noise cannot be removed by any model."
+    }
+  },
+  {
+    "category": "Пристрасност и варијанса",
+    "question": "Моделот дава сосема различни резултати кога ќе се смени малку множеството за обука. Што е високо?",
+    "answer": "Варијансата",
+    "wrong": [
+      "Пристрасноста",
+      "Стапката на учење",
+      "Бројот на ознаки"
+    ],
+    "explanation": "Висока варијанса е знак за премногу флексибилен модел.",
+    "en": {
+      "question": "A model gives very different results when the training set changes slightly. What is high?",
+      "answer": "Variance",
+      "wrong": [
+        "Bias",
+        "The learning rate",
+        "The number of labels"
+      ],
+      "explanation": "High variance is a sign of an overly flexible model."
+    }
+  },
+  {
+    "category": "Пристрасност и варијанса",
+    "question": "Што најмногу намалува bagging?",
+    "answer": "Варијансата",
+    "wrong": [
+      "Пристрасноста",
+      "Шумот во податоците",
+      "Бројот на карактеристики"
+    ],
+    "explanation": "Просекот на многу модели ги смирува нивните осцилации.",
+    "en": {
+      "question": "What does bagging mainly reduce?",
+      "answer": "Variance",
+      "wrong": [
+        "Bias",
+        "Noise in the data",
+        "The number of features"
+      ],
+      "explanation": "Averaging many models calms their fluctuations."
+    }
+  },
+  {
+    "category": "Пристрасност и варијанса",
+    "question": "Кривите на учење: грешката на обука и на валидација се блиски, но и двете високи. Што помага?",
+    "answer": "Посложен модел или подобри карактеристики",
+    "wrong": [
+      "Уште повеќе примери од истиот вид",
+      "Посилна регуларизација",
+      "Помалку епохи"
+    ],
+    "explanation": "Ова е висока пристрасност, па нови примери малку помагаат.",
+    "en": {
+      "question": "Learning curves: training and validation errors are close but both high. What helps?",
+      "answer": "A more complex model or better features",
+      "wrong": [
+        "Even more examples of the same kind",
+        "Stronger regularisation",
+        "Fewer epochs"
+      ],
+      "explanation": "This is high bias, so more examples help little."
+    }
+  },
+  {
+    "category": "Пристрасност и варијанса",
+    "question": "Просек од n независни модели со варијанса σ². Колкава е варијансата на просекот?",
+    "answer": "σ² / n",
+    "wrong": [
+      "σ²",
+      "n · σ²",
+      "σ² / n²"
+    ],
+    "explanation": "Во практика моделите се поврзани, па намалувањето е помало.",
+    "en": {
+      "question": "The average of n independent models each with variance σ². What is the variance of the average?",
+      "answer": "σ² / n",
+      "wrong": [
+        "σ²",
+        "n · σ²",
+        "σ² / n²"
+      ],
+      "explanation": "In practice the models are correlated, so the reduction is smaller."
+    }
+  },
+  {
+    "category": "Пристрасност и варијанса",
+    "question": "Колкав дел од примерите во просек НЕ се избира во bootstrap-примерок (големо n)?",
+    "answer": "Околу 37%",
+    "wrong": [
+      "Околу 50%",
+      "Околу 63%",
+      "Околу 10%"
+    ],
+    "explanation": "(1 − 1/n)ⁿ се приближува до 1/e. Тие служат за out-of-bag проценка.",
+    "en": {
+      "question": "What share of examples is on average NOT chosen in a bootstrap sample (large n)?",
+      "answer": "About 37%",
+      "wrong": [
+        "About 50%",
+        "About 63%",
+        "About 10%"
+      ],
+      "explanation": "(1 − 1/n)ⁿ approaches 1/e. They serve for out-of-bag estimation."
+    }
+  },
+  {
+    "category": "Регуларизација",
+    "question": "Од која претпоставка за тежините следува L2-регуларизацијата?",
+    "answer": "Нормална распределба околу нула",
+    "wrong": [
+      "Рамномерна распределба",
+      "Лапласова распределба",
+      "Поасонова распределба"
+    ],
+    "explanation": "L1 одговара на Лапласова распределба.",
+    "en": {
+      "question": "Which prior on the weights corresponds to L2 regularisation?",
+      "answer": "A normal distribution around zero",
+      "wrong": [
+        "A uniform distribution",
+        "A Laplace distribution",
+        "A Poisson distribution"
+      ],
+      "explanation": "L1 corresponds to a Laplace distribution."
+    }
+  },
+  {
+    "category": "Регуларизација",
+    "question": "Зошто L1 дава тежини точно нула, а L2 обично не?",
+    "answer": "Областа на L1 има агли на оските",
+    "wrong": [
+      "L1 ги квадрира малите тежини",
+      "L2 работи само со негативни тежини",
+      "L1 ја менува функцијата на активација"
+    ],
+    "explanation": "Решението често паѓа токму во агол, каде некои координати се нула.",
+    "en": {
+      "question": "Why does L1 give weights of exactly zero while L2 usually does not?",
+      "answer": "The L1 region has corners on the axes",
+      "wrong": [
+        "L1 squares small weights",
+        "L2 works only with negative weights",
+        "L1 changes the activation function"
+      ],
+      "explanation": "The solution often lands in a corner, where some coordinates are zero."
+    }
+  },
+  {
+    "category": "Регуларизација",
+    "question": "Загуба 10, тежини (3, 4), λ = 0,1 со L2-казна λ·‖w‖². Колкава е вкупната загуба?",
+    "answer": "12,5",
+    "wrong": [
+      "10,5",
+      "10,7",
+      "35"
+    ],
+    "explanation": "0,1 · (9 + 16) = 2,5.",
+    "en": {
+      "question": "Loss 10, weights (3, 4), λ = 0.1 with L2 penalty λ·‖w‖². What is the total loss?",
+      "answer": "12.5",
+      "wrong": [
+        "10.5",
+        "10.7",
+        "35"
+      ],
+      "explanation": "0.1 · (9 + 16) = 2.5."
+    }
+  },
+  {
+    "category": "Регуларизација",
+    "question": "Истите тежини (3, 4) и λ = 0,1 со L1-казна. Колку изнесува казната?",
+    "answer": "0,7",
+    "wrong": [
+      "2,5",
+      "0,5",
+      "7"
+    ],
+    "explanation": "0,1 · (3 + 4) = 0,7.",
+    "en": {
+      "question": "The same weights (3, 4) and λ = 0.1 with an L1 penalty. What is the penalty?",
+      "answer": "0.7",
+      "wrong": [
+        "2.5",
+        "0.5",
+        "7"
+      ],
+      "explanation": "0.1 · (3 + 4) = 0.7."
+    }
+  },
+  {
+    "category": "Регуларизација",
+    "question": "Кај риџ-регресија (XᵀX + λI)⁻¹Xᵀy, што решава λ > 0 кога карактеристиките се линеарно зависни?",
+    "answer": "Матрицата станува инвертибилна",
+    "wrong": [
+      "Матрицата станува дијагонална",
+      "Бројот на примери се зголемува",
+      "Грешката на обука станува нула"
+    ],
+    "explanation": "Сите сопствени вредности се зголемуваат за λ.",
+    "en": {
+      "question": "In ridge regression (XᵀX + λI)⁻¹Xᵀy, what does λ > 0 solve when features are linearly dependent?",
+      "answer": "The matrix becomes invertible",
+      "wrong": [
+        "The matrix becomes diagonal",
+        "The number of examples grows",
+        "The training error becomes zero"
+      ],
+      "explanation": "All eigenvalues are increased by λ."
+    }
+  },
+  {
+    "category": "Регуларизација",
+    "question": "Зошто карактеристиките се скалираат пред регуларизација?",
+    "answer": "Казната зависи од единицата во која е мерена карактеристиката",
+    "wrong": [
+      "Регуларизацијата бара сите вредности да бидат цели",
+      "Без скалирање λ мора да е негативна",
+      "Инаку моделот не може да користи повеќе карактеристики"
+    ],
+    "explanation": "Должина во метри и во милиметри би добила различна казна.",
+    "en": {
+      "question": "Why are features scaled before regularisation?",
+      "answer": "The penalty depends on the unit in which a feature is measured",
+      "wrong": [
+        "Regularisation requires all values to be whole numbers",
+        "Without scaling λ must be negative",
+        "Otherwise the model cannot use several features"
+      ],
+      "explanation": "A length in metres and in millimetres would be penalised differently."
+    }
+  },
+  {
+    "category": "Дрва и ансамбли",
+    "question": "Јазол: 8 позитивни, 8 негативни. По поделба лево 8/0, десно 0/8. Колкава е информациската добивка?",
+    "answer": "1 бит",
+    "wrong": [
+      "0 бита",
+      "0,5 бита",
+      "2 бита"
+    ],
+    "explanation": "Ентропијата паѓа од 1 на 0.",
+    "en": {
+      "question": "A node has 8 positive and 8 negative. After the split left is 8/0 and right 0/8. What is the information gain?",
+      "answer": "1 bit",
+      "wrong": [
+        "0 bits",
+        "0.5 bits",
+        "2 bits"
+      ],
+      "explanation": "Entropy falls from 1 to 0."
+    }
+  },
+  {
+    "category": "Дрва и ансамбли",
+    "question": "Поделба дава лево 6 примери (Џини 0) и десно 4 (Џини 0,5). Колку е тежинската нечистотија?",
+    "answer": "0,2",
+    "wrong": [
+      "0,25",
+      "0,5",
+      "0,3"
+    ],
+    "explanation": "0,6 · 0 + 0,4 · 0,5 = 0,2.",
+    "en": {
+      "question": "A split gives 6 examples left (Gini 0) and 4 right (Gini 0.5). What is the weighted impurity?",
+      "answer": "0.2",
+      "wrong": [
+        "0.25",
+        "0.5",
+        "0.3"
+      ],
+      "explanation": "0.6 · 0 + 0.4 · 0.5 = 0.2."
+    }
+  },
+  {
+    "category": "Дрва и ансамбли",
+    "question": "Зошто информациската добивка ја фаворизира колоната „матичен број“?",
+    "answer": "Секоја вредност дава чист лист со еден пример",
+    "wrong": [
+      "Бројот има многу цифри и голема вредност",
+      "Колоната секогаш е прва во табелата",
+      "Дрвото не може да чита текстуални колони"
+    ],
+    "explanation": "Затоа C4.5 користи однос на добивка (gain ratio).",
+    "en": {
+      "question": "Why does information gain favour an \"ID number\" column?",
+      "answer": "Each value gives a pure leaf with one example",
+      "wrong": [
+        "The number has many digits and a large value",
+        "The column is always first in the table",
+        "A tree cannot read text columns"
+      ],
+      "explanation": "That is why C4.5 uses the gain ratio."
+    }
+  },
+  {
+    "category": "Дрва и ансамбли",
+    "question": "Врз што се обучува секое ново дрво во gradient boosting?",
+    "answer": "Врз негативниот градиент на загубата",
+    "wrong": [
+      "Врз случајни ознаки",
+      "Врз примерите што претходно се точни",
+      "Врз сите претходни дрва како влез"
+    ],
+    "explanation": "За квадратна загуба тоа се токму остатоците (резидуали).",
+    "en": {
+      "question": "What is each new tree in gradient boosting fitted to?",
+      "answer": "The negative gradient of the loss",
+      "wrong": [
+        "Random labels",
+        "The examples that were already correct",
+        "All previous trees as input"
+      ],
+      "explanation": "For squared loss these are exactly the residuals."
+    }
+  },
+  {
+    "category": "Дрва и ансамбли",
+    "question": "Вистинско y = 10, почетна прогноза 6, новото дрво предвидува остаток 4, стапка 0,1. Колкава е новата прогноза?",
+    "answer": "6,4",
+    "wrong": [
+      "10",
+      "6,1",
+      "4,6"
+    ],
+    "explanation": "6 + 0,1 · 4 = 6,4.",
+    "en": {
+      "question": "True y = 10, initial prediction 6, the new tree predicts a residual of 4, rate 0.1. What is the new prediction?",
+      "answer": "6.4",
+      "wrong": [
+        "10",
+        "6.1",
+        "4.6"
+      ],
+      "explanation": "6 + 0.1 · 4 = 6.4."
+    }
+  },
+  {
+    "category": "Дрва и ансамбли",
+    "question": "Во AdaBoost слаб класификатор има грешка 0,5. Каква тежина добива?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "0,5",
+      "Бесконечна"
+    ],
+    "explanation": "α = ½ · ln((1 − ε)/ε) = ½ · ln 1 = 0.",
+    "en": {
+      "question": "In AdaBoost a weak classifier has error 0.5. What weight does it get?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "0.5",
+        "Infinite"
+      ],
+      "explanation": "α = ½ · ln((1 − ε)/ε) = ½ · ln 1 = 0."
+    }
+  },
+  {
+    "category": "Дрва и ансамбли",
+    "question": "Две карактеристики се речиси исти. Како може да заведе мерката за важност во случајна шума?",
+    "answer": "Важноста се дели меѓу нив, па и двете изгледаат послаби",
+    "wrong": [
+      "Едната автоматски се брише од податоците",
+      "Двете добиваат важност точно еден",
+      "Важноста станува негативна за сите други"
+    ],
+    "explanation": "Затоа е добро да се проверува и со отстранување на групи карактеристики.",
+    "en": {
+      "question": "Two features are nearly identical. How may a random forest's importance mislead?",
+      "answer": "Importance is shared, so both look weaker",
+      "wrong": [
+        "One is automatically deleted from the data",
+        "Both get an importance of exactly one",
+        "Importance becomes negative for all others"
+      ],
+      "explanation": "It is therefore good to test by removing groups of features too."
+    }
+  },
+  {
+    "category": "Мерки во длабочина",
+    "question": "Што значи AUC = 0,5?",
+    "answer": "Моделот рангира како случајно погодување",
+    "wrong": [
+      "Моделот е точен во сите случаи",
+      "Половина од податоците недостасуваат",
+      "Прецизноста и одѕивот се еднакви"
+    ],
+    "explanation": "AUC е веројатност случаен позитивен да добие поголем резултат од случаен негативен.",
+    "en": {
+      "question": "What does AUC = 0.5 mean?",
+      "answer": "The model ranks like random guessing",
+      "wrong": [
+        "The model is right in all cases",
+        "Half the data is missing",
+        "Precision and recall are equal"
+      ],
+      "explanation": "AUC is the chance that a random positive scores higher than a random negative."
+    }
+  },
+  {
+    "category": "Мерки во длабочина",
+    "question": "Резултати: позитивни 0,9 и 0,4; негативни 0,5 и 0,1. Колку е AUC?",
+    "answer": "0,75",
+    "wrong": [
+      "0,5",
+      "1,0",
+      "0,25"
+    ],
+    "explanation": "Од 4 пара точно подредени се 3: само 0,4 < 0,5 е погрешен.",
+    "en": {
+      "question": "Scores: positives 0.9 and 0.4; negatives 0.5 and 0.1. What is the AUC?",
+      "answer": "0.75",
+      "wrong": [
+        "0.5",
+        "1.0",
+        "0.25"
+      ],
+      "explanation": "Of 4 pairs 3 are ordered correctly: only 0.4 < 0.5 is wrong."
+    }
+  },
+  {
+    "category": "Мерки во длабочина",
+    "question": "Оската y на ROC-кривата е TPR. Што е на оската x?",
+    "answer": "Стапка на лажно позитивни (FPR)",
+    "wrong": [
+      "Прецизност",
+      "Прагот на одлуката",
+      "Бројот на примери"
+    ],
+    "explanation": "FPR = FP / (FP + TN).",
+    "en": {
+      "question": "The y-axis of a ROC curve is TPR. What is on the x-axis?",
+      "answer": "The false positive rate (FPR)",
+      "wrong": [
+        "Precision",
+        "The decision threshold",
+        "The number of examples"
+      ],
+      "explanation": "FPR = FP / (FP + TN)."
+    }
+  },
+  {
+    "category": "Мерки во длабочина",
+    "question": "Кога кривата прецизност–одѕив е покорисна од ROC?",
+    "answer": "Кога позитивната класа е многу ретка",
+    "wrong": [
+      "Кога класите се совршено урамнотежени",
+      "Кога моделот дава само цели броеви",
+      "Кога има повеќе од десет класи"
+    ],
+    "explanation": "Многуте точно негативни ја прават ROC премногу оптимистична.",
+    "en": {
+      "question": "When is a precision–recall curve more useful than ROC?",
+      "answer": "When the positive class is very rare",
+      "wrong": [
+        "When the classes are perfectly balanced",
+        "When the model outputs only integers",
+        "When there are more than ten classes"
+      ],
+      "explanation": "The many true negatives make ROC look too optimistic."
+    }
+  },
+  {
+    "category": "Мерки во длабочина",
+    "question": "Три класи со F1 од 0,9, 0,6 и 0,3. Колку е макро-F1?",
+    "answer": "0,6",
+    "wrong": [
+      "0,9",
+      "0,5",
+      "1,8"
+    ],
+    "explanation": "Прост просек, без оглед на големината на класите.",
+    "en": {
+      "question": "Three classes have F1 of 0.9, 0.6 and 0.3. What is the macro F1?",
+      "answer": "0.6",
+      "wrong": [
+        "0.9",
+        "0.5",
+        "1.8"
+      ],
+      "explanation": "A plain average regardless of class sizes."
+    }
+  },
+  {
+    "category": "Мерки во длабочина",
+    "question": "Моделот дава 0,8 за случаи од кои навистина 80% се позитивни. Каков е моделот?",
+    "answer": "Добро калибриран",
+    "wrong": [
+      "Пренаучен",
+      "Со висока варијанса",
+      "Со точност од 100%"
+    ],
+    "explanation": "Калибрацијата е важна кога веројатноста се користи за одлуки.",
+    "en": {
+      "question": "A model outputs 0.8 for cases of which 80% are truly positive. What is the model?",
+      "answer": "Well calibrated",
+      "wrong": [
+        "Overfitted",
+        "High-variance",
+        "100% accurate"
+      ],
+      "explanation": "Calibration matters when the probability is used for decisions."
+    }
+  },
+  {
+    "category": "Мерки во длабочина",
+    "question": "Вистинска ознака 1, предвидена веројатност 0,5. Колкава е лог-загубата (природен логаритам)?",
+    "answer": "Приближно 0,69",
+    "wrong": [
+      "0,5",
+      "0",
+      "Приближно 0,25"
+    ],
+    "explanation": "−ln 0,5 ≈ 0,693.",
+    "en": {
+      "question": "True label 1, predicted probability 0.5. What is the log loss (natural logarithm)?",
+      "answer": "About 0.69",
+      "wrong": [
+        "0.5",
+        "0",
+        "About 0.25"
+      ],
+      "explanation": "−ln 0.5 ≈ 0.693."
+    }
+  },
+  {
+    "category": "Мерки во длабочина",
+    "question": "Зошто лог-загубата е огромна за предвидување 0,001 кога точната ознака е 1?",
+    "answer": "−ln(p) расте неограничено кога p се стреми кон 0",
+    "wrong": [
+      "Загубата се квадрира двапати по ред",
+      "Вредноста се множи со бројот на класи",
+      "Веројатностите под 0,01 се забранети"
+    ],
+    "explanation": "Казната е најголема за уверени погрешни одговори.",
+    "en": {
+      "question": "Why is log loss huge for a prediction of 0.001 when the true label is 1?",
+      "answer": "−ln(p) grows without bound as p approaches 0",
+      "wrong": [
+        "The loss is squared twice in a row",
+        "The value is multiplied by the number of classes",
+        "Probabilities below 0.01 are forbidden"
+      ],
+      "explanation": "The penalty is greatest for confident wrong answers."
+    }
+  },
+  {
+    "category": "Јадра и растојанија",
+    "question": "Што овозможува „трикот со јадро“ кај SVM?",
+    "answer": "Скаларен производ во повисок простор без да се пресметаат координатите",
+    "wrong": [
+      "Обука без ниту еден потпорен вектор",
+      "Претворање на текст во слики пред класификација",
+      "Автоматско отстранување на сите погрешни ознаки"
+    ],
+    "explanation": "Така и нелинеарни граници се добиваат ефикасно.",
+    "en": {
+      "question": "What does the kernel trick in SVMs allow?",
+      "answer": "Dot products in a higher space without computing coordinates",
+      "wrong": [
+        "Training without a single support vector",
+        "Turning text into images before classification",
+        "Automatic removal of all wrong labels"
+      ],
+      "explanation": "Non-linear boundaries are thus obtained efficiently."
+    }
+  },
+  {
+    "category": "Јадра и растојанија",
+    "question": "Кај RBF-јадро, што предизвикува многу големо γ?",
+    "answer": "Пренаучување, со граница околу секоја точка",
+    "wrong": [
+      "Премногу рамна граница меѓу класите",
+      "Помал број на потпорни вектори секогаш",
+      "Еднакво растојание меѓу сите точки во просторот"
+    ],
+    "explanation": "Секој пример тогаш влијае само на својата непосредна околина.",
+    "en": {
+      "question": "With an RBF kernel, what does a very large γ cause?",
+      "answer": "Overfitting, with a boundary around each point",
+      "wrong": [
+        "An overly flat boundary between classes",
+        "Always fewer support vectors",
+        "Equal distances between all points in space"
+      ],
+      "explanation": "Each example then influences only its immediate neighbourhood."
+    }
+  },
+  {
+    "category": "Јадра и растојанија",
+    "question": "Што е „проклетството на димензионалноста“ за k-NN?",
+    "answer": "Во многу димензии сите точки стануваат речиси подеднакво далечни",
+    "wrong": [
+      "Повеќе димензии секогаш бараат поголемо k од бројот на примери",
+      "Растојанието во повеќе димензии не може да се пресмета",
+      "Во многу димензии сите класи стануваат исти"
+    ],
+    "explanation": "Потребни се експоненцијално повеќе примери за густа покриеност.",
+    "en": {
+      "question": "What is the \"curse of dimensionality\" for k-NN?",
+      "answer": "In many dimensions all points become almost equally distant",
+      "wrong": [
+        "More dimensions always need k above the number of examples",
+        "Distance in many dimensions cannot be computed",
+        "In many dimensions all classes become the same"
+      ],
+      "explanation": "Exponentially more examples are needed for dense coverage."
+    }
+  },
+  {
+    "category": "Јадра и растојанија",
+    "question": "Вектори (1, 0) и (0, 5). Колкава е косинусната сличност?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "5",
+      "0,2"
+    ],
+    "explanation": "Векторите се нормални, па скаларниот производ е 0.",
+    "en": {
+      "question": "Vectors (1, 0) and (0, 5). What is their cosine similarity?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "5",
+        "0.2"
+      ],
+      "explanation": "The vectors are perpendicular, so the dot product is 0."
+    }
+  },
+  {
+    "category": "Јадра и растојанија",
+    "question": "Точки (1, 2) и (4, 6). Колку се Евклидовото и Менхетен-растојанието?",
+    "answer": "5 и 7",
+    "wrong": [
+      "7 и 5",
+      "5 и 12",
+      "25 и 7"
+    ],
+    "explanation": "√(9 + 16) = 5, а 3 + 4 = 7.",
+    "en": {
+      "question": "Points (1, 2) and (4, 6). What are the Euclidean and Manhattan distances?",
+      "answer": "5 and 7",
+      "wrong": [
+        "7 and 5",
+        "5 and 12",
+        "25 and 7"
+      ],
+      "explanation": "√(9 + 16) = 5 and 3 + 4 = 7."
+    }
+  },
+  {
+    "category": "Веројатносен поглед",
+    "question": "Минимизирање на MSE е еквивалентно на најголема веродостојност при кој шум?",
+    "answer": "Нормален со константна варијанса",
+    "wrong": [
+      "Рамномерен",
+      "Поасонов",
+      "Лапласов"
+    ],
+    "explanation": "За Лапласов шум се добива MAE.",
+    "en": {
+      "question": "Minimising MSE is equivalent to maximum likelihood under which noise?",
+      "answer": "Normal with constant variance",
+      "wrong": [
+        "Uniform",
+        "Poisson",
+        "Laplace"
+      ],
+      "explanation": "Laplace noise leads to MAE."
+    }
+  },
+  {
+    "category": "Веројатносен поглед",
+    "question": "Паричка дала 7 писма од 10 фрлања. Која е проценката со најголема веродостојност за веројатноста на писмо?",
+    "answer": "0,7",
+    "wrong": [
+      "0,5",
+      "0,67",
+      "0,75"
+    ],
+    "explanation": "Функцијата p⁷(1 − p)³ има максимум во 7/10.",
+    "en": {
+      "question": "A coin gave 7 heads in 10 tosses. What is the maximum likelihood estimate of the head probability?",
+      "answer": "0.7",
+      "wrong": [
+        "0.5",
+        "0.67",
+        "0.75"
+      ],
+      "explanation": "The function p⁷(1 − p)³ has its maximum at 7/10."
+    }
+  },
+  {
+    "category": "Веројатносен поглед",
+    "question": "Во наивен Бејз зборот „попуст“ никогаш не се јавил во обични пораки. Зошто Лапласово израмнување?",
+    "answer": "Инаку една нулта веројатност го поништува целиот производ",
+    "wrong": [
+      "Инаку зборот би бил броен двапати во секоја порака",
+      "За побрзо подредување на зборовите по азбука",
+      "За да се избегнат предолги пораки во обуката"
+    ],
+    "explanation": "Со додавање 1 на секој број веројатноста не е нула.",
+    "en": {
+      "question": "In naive Bayes the word \"discount\" never occurred in normal mail. Why use Laplace smoothing?",
+      "answer": "Otherwise one zero probability cancels the whole product",
+      "wrong": [
+        "Otherwise the word would be counted twice per message",
+        "To sort words alphabetically faster",
+        "To avoid overly long messages in training"
+      ],
+      "explanation": "Adding 1 to each count makes the probability non-zero."
+    }
+  },
+  {
+    "category": "Веројатносен поглед",
+    "question": "Што се пресметува во E-чекорот на EM за мешавина од Гаусови распределби?",
+    "answer": "Веројатностите точките да припаѓаат на секоја компонента",
+    "wrong": [
+      "Новите средини и коваријанси на компонентите",
+      "Бројот на компоненти во мешавината",
+      "Растојанието меѓу секои две точки"
+    ],
+    "explanation": "Во M-чекорот се ажурираат параметрите.",
+    "en": {
+      "question": "What is computed in the E-step of EM for a Gaussian mixture?",
+      "answer": "The probabilities of points belonging to each component",
+      "wrong": [
+        "The new means and covariances of the components",
+        "The number of components in the mixture",
+        "The distance between every two points"
+      ],
+      "explanation": "The parameters are updated in the M-step."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "f(w) = (w − 3)², w = 0, стапка 0,25. Колку е w по еден чекор на градиентен спуст?",
+    "answer": "1,5",
+    "wrong": [
+      "3",
+      "0,75",
+      "−1,5"
+    ],
+    "explanation": "f′(0) = −6, па 0 + 0,25 · 6 = 1,5.",
+    "en": {
+      "question": "f(w) = (w − 3)², w = 0, rate 0.25. What is w after one gradient descent step?",
+      "answer": "1.5",
+      "wrong": [
+        "3",
+        "0.75",
+        "−1.5"
+      ],
+      "explanation": "f′(0) = −6, so 0 + 0.25 · 6 = 1.5."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Истата функција f(w) = (w − 3)²: за која стапка на учење постапката дивергира?",
+    "answer": "Поголема од 1",
+    "wrong": [
+      "Поголема од 0,5",
+      "Помала од 0,1",
+      "Точно 0,5"
+    ],
+    "explanation": "Грешката се множи со (1 − 2η); апсолутно е над 1 кога η > 1.",
+    "en": {
+      "question": "For the same f(w) = (w − 3)², which learning rate makes the procedure diverge?",
+      "answer": "Greater than 1",
+      "wrong": [
+        "Greater than 0.5",
+        "Less than 0.1",
+        "Exactly 0.5"
+      ],
+      "explanation": "The error is multiplied by (1 − 2η), whose absolute value exceeds 1 when η > 1."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Зошто логистичката регресија со лог-загуба е „лесна“ за оптимизација?",
+    "answer": "Загубата е конвексна, па нема лоши локални минимуми",
+    "wrong": [
+      "Решението секогаш се наоѓа во еден чекор",
+      "Градиентот секогаш е константен",
+      "Нема ниту еден параметар за учење"
+    ],
+    "explanation": "Невронските мрежи ја немаат оваа особина.",
+    "en": {
+      "question": "Why is logistic regression with log loss \"easy\" to optimise?",
+      "answer": "The loss is convex, so there are no bad local minima",
+      "wrong": [
+        "The solution is always found in one step",
+        "The gradient is always constant",
+        "It has no parameters to learn"
+      ],
+      "explanation": "Neural networks lack this property."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "10 000 примери, група (batch) од 100. Колку ажурирања има во 3 епохи?",
+    "answer": "300",
+    "wrong": [
+      "100",
+      "30 000",
+      "30"
+    ],
+    "explanation": "10 000 / 100 = 100 по епоха, па 3 · 100.",
+    "en": {
+      "question": "10,000 examples with a batch of 100. How many updates are there in 3 epochs?",
+      "answer": "300",
+      "wrong": [
+        "100",
+        "30,000",
+        "30"
+      ],
+      "explanation": "10,000 / 100 = 100 per epoch, so 3 · 100."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Што е случајно пребарување на хиперпараметри во споредба со мрежно?",
+    "answer": "Често подобро кога важни се само неколку параметри",
+    "wrong": [
+      "Секогаш бара повеќе проби за ист резултат",
+      "Невозможно ако параметрите се децимални",
+      "Исто, само со друго име"
+    ],
+    "explanation": "Секоја проба испитува нова вредност на важниот параметар.",
+    "en": {
+      "question": "How does random hyperparameter search compare with grid search?",
+      "answer": "Often better when only a few parameters matter",
+      "wrong": [
+        "It always needs more trials for the same result",
+        "Impossible if the parameters are decimal",
+        "The same, just with another name"
+      ],
+      "explanation": "Each trial tests a new value of the important parameter."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "Изборот на 20 најдобри од 5000 карактеристики е направен на сите податоци, па потоа вкрстена валидација. Што е погрешно?",
+    "answer": "Изборот веќе ги видел ознаките од делот за проверка",
+    "wrong": [
+      "Дваесет карактеристики се премалку за вкрстена валидација",
+      "Вкрстена валидација не смее да се користи со избор",
+      "Карактеристиките мора да се избираат по азбучен ред"
+    ],
+    "explanation": "И од чист шум вака може да се добие лажна висока точност.",
+    "en": {
+      "question": "The best 20 of 5000 features were chosen on all data, then cross-validation was run. What is wrong?",
+      "answer": "The selection has already seen the validation labels",
+      "wrong": [
+        "Twenty features are too few for cross-validation",
+        "Cross-validation cannot be used with selection",
+        "Features must be chosen alphabetically"
+      ],
+      "explanation": "Even pure noise can yield a falsely high accuracy this way."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "Модел за волци и хаскија всушност гледал снег во позадината. Како се вика тоа?",
+    "answer": "Лажна врска (кратенка) во податоците",
+    "wrong": [
+      "Премала стапка на учење",
+      "Недоволно научување поради шум",
+      "Преголем број на слоеви"
+    ],
+    "explanation": "Сликите со волци биле со снег, па моделот го научил снегот.",
+    "en": {
+      "question": "A wolf-versus-husky model was actually looking at snow in the background. What is this called?",
+      "answer": "A spurious correlation (shortcut) in the data",
+      "wrong": [
+        "Too small a learning rate",
+        "Underfitting caused by noise",
+        "Too many layers"
+      ],
+      "explanation": "The wolf pictures had snow, so the model learned the snow."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "Банка обучува модел само на клиенти на кои им одобрила кредит. Каков проблем настанува?",
+    "answer": "Пристрасност на избор, бидејќи одбиените не се видени",
+    "wrong": [
+      "Преголема точност за одбиените клиенти",
+      "Нерамнотежа меѓу машки и женски имиња",
+      "Дупликати на истите клиенти во табелата"
+    ],
+    "explanation": "Нема исход за оние што биле одбиени, па моделот не знае за нив.",
+    "en": {
+      "question": "A bank trains a model only on clients whose loans were approved. What problem arises?",
+      "answer": "Selection bias, as rejected clients are not seen",
+      "wrong": [
+        "Too high accuracy for rejected clients",
+        "Imbalance between male and female names",
+        "Duplicates of the same clients in the table"
+      ],
+      "explanation": "There is no outcome for rejected clients, so the model knows nothing about them."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "Моделот А е подобар од Б за 0,3% на 200 тест-примери. Што е разумен заклучок?",
+    "answer": "Разликата може да е случајна, потребни се повеќе примери",
+    "wrong": [
+      "А е сигурно подобар и треба веднаш да се објави",
+      "Б е подобар бидејќи е поедноставен за одржување",
+      "Тестот не смее да има помалку од милион примери"
+    ],
+    "explanation": "0,3% од 200 е помалку од еден пример.",
+    "en": {
+      "question": "Model A beats B by 0.3% on 200 test examples. What is a sensible conclusion?",
+      "answer": "The difference may be chance; more examples are needed",
+      "wrong": [
+        "A is certainly better and should be released at once",
+        "B is better because it is easier to maintain",
+        "A test must never have under a million examples"
+      ],
+      "explanation": "0.3% of 200 is less than one example."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "SHAP-вредностите објаснуваат предвидување. На која идеја се заснова методот?",
+    "answer": "Фер поделба на заслугата од теоријата на игри",
+    "wrong": [
+      "Најкраток пат во граф со позитивни тежини",
+      "Законите за движење на телата",
+      "Компресија на податоци без загуба"
+    ],
+    "explanation": "Шеплиевата вредност го мери придонесот на секој „играч“, тука карактеристика.",
+    "en": {
+      "question": "SHAP values explain a prediction. On which idea is the method based?",
+      "answer": "Fair division of credit from game theory",
+      "wrong": [
+        "The shortest path in a graph with positive weights",
+        "The laws of motion",
+        "Lossless data compression"
+      ],
+      "explanation": "The Shapley value measures each \"player's\" contribution, here a feature."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "Ја одбираш најдобрата од 1000 конфигурации според валидација. Зошто нејзиниот резултат е преоптимистички?",
+    "answer": "Дел од успехот е случајна среќа на тоа множество",
+    "wrong": [
+      "Валидацијата секогаш дава помали бројки од тестот",
+      "Повеќе проби го забавуваат моделот во примена",
+      "Валидациското множество станува поголемо со секоја проба"
+    ],
+    "explanation": "Затоа конечната оценка се прави на недопрен тест.",
+    "en": {
+      "question": "You pick the best of 1000 configurations by validation. Why is its score too optimistic?",
+      "answer": "Part of the success is luck on that set",
+      "wrong": [
+        "Validation always gives lower figures than the test",
+        "More trials slow the model down in use",
+        "The validation set grows with every trial"
+      ],
+      "explanation": "That is why the final evaluation uses an untouched test set."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "Податоци имаат коваријансна матрица со сопствени вредности 6, 3 и 1. Колкав дел од варијансата задржува првата компонента на PCA?",
+    "answer": "60%",
+    "wrong": [
+      "33%",
+      "90%",
+      "6%"
+    ],
+    "explanation": "6 / (6 + 3 + 1) = 0,6; првите две задржуваат 90%.",
+    "en": {
+      "question": "Data has a covariance matrix with eigenvalues 6, 3 and 1. What share of variance does the first PCA component keep?",
+      "answer": "60%",
+      "wrong": [
+        "33%",
+        "90%",
+        "6%"
+      ],
+      "explanation": "6 / (6 + 3 + 1) = 0.6; the first two keep 90%."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "Точка има просечно растојание 2 до својата група и 8 до најблиската друга. Колку е силуетата?",
+    "answer": "0,75",
+    "wrong": [
+      "0,25",
+      "4",
+      "6"
+    ],
+    "explanation": "(8 − 2) / max(8, 2) = 0,75.",
+    "en": {
+      "question": "A point has mean distance 2 to its own cluster and 8 to the nearest other. What is its silhouette?",
+      "answer": "0.75",
+      "wrong": [
+        "0.25",
+        "4",
+        "6"
+      ],
+      "explanation": "(8 − 2) / max(8, 2) = 0.75."
+    }
+  },
+  {
+    "category": "Замки во практика",
+    "question": "Зошто k-means се извршува повеќепати со различни почетни центри?",
+    "answer": "Може да заврши во различни локални минимуми",
+    "wrong": [
+      "Секое извршување додава по една нова група",
+      "Првото извршување служи само за загревање",
+      "Без повторување центрите не се поместуваат"
+    ],
+    "explanation": "Се задржува решението со најмал збир на квадратни растојанија.",
+    "en": {
+      "question": "Why is k-means run several times with different starting centres?",
+      "answer": "It may end in different local minima",
+      "wrong": [
+        "Each run adds one new cluster",
+        "The first run is only a warm-up",
+        "Without repetition the centres do not move"
+      ],
+      "explanation": "The solution with the smallest sum of squared distances is kept."
+    }
+  }
+]

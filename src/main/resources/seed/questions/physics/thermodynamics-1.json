@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Температура",
+    "question": "Со што се мери температура?",
+    "answer": "Термометар",
+    "wrong": [
+      "Барометар",
+      "Вага",
+      "Динамометар"
+    ],
+    "explanation": "Може да биде течен, дигитален или инфрацрвен.",
+    "en": {
+      "question": "What measures temperature?",
+      "answer": "A thermometer",
+      "wrong": [
+        "A barometer",
+        "A scale",
+        "A dynamometer"
+      ],
+      "explanation": "It can be liquid, digital or infrared."
+    }
+  },
+  {
+    "category": "Температура",
+    "question": "На колку °C мрзне водата при нормален притисок?",
+    "answer": "0 °C",
+    "wrong": [
+      "100 °C",
+      "−10 °C",
+      "32 °C"
+    ],
+    "explanation": "Тоа е 32 °F.",
+    "en": {
+      "question": "At how many °C does water freeze at normal pressure?",
+      "answer": "0 °C",
+      "wrong": [
+        "100 °C",
+        "−10 °C",
+        "32 °C"
+      ],
+      "explanation": "That is 32 °F."
+    }
+  },
+  {
+    "category": "Температура",
+    "question": "На колку °C врие водата на морско ниво?",
+    "answer": "100 °C",
+    "wrong": [
+      "90 °C",
+      "212 °C",
+      "120 °C"
+    ],
+    "explanation": "На планина врие на пониска температура.",
+    "en": {
+      "question": "At how many °C does water boil at sea level?",
+      "answer": "100 °C",
+      "wrong": [
+        "90 °C",
+        "212 °C",
+        "120 °C"
+      ],
+      "explanation": "On a mountain it boils lower."
+    }
+  },
+  {
+    "category": "Температура",
+    "question": "Која скала се користи во САД за секојдневна температура?",
+    "answer": "Фаренхајт",
+    "wrong": [
+      "Целзиус",
+      "Келвин",
+      "Рихтер"
+    ],
+    "explanation": "68 °F е 20 °C.",
+    "en": {
+      "question": "Which scale is used daily in the USA for temperature?",
+      "answer": "Fahrenheit",
+      "wrong": [
+        "Celsius",
+        "Kelvin",
+        "Richter"
+      ],
+      "explanation": "68 °F is 20 °C."
+    }
+  },
+  {
+    "category": "Температура",
+    "question": "Која е SI-единицата за температура?",
+    "answer": "Келвин",
+    "wrong": [
+      "Целзиус",
+      "Џул",
+      "Фаренхајт"
+    ],
+    "explanation": "Почнува од апсолутната нула.",
+    "en": {
+      "question": "What is the SI unit of temperature?",
+      "answer": "Kelvin",
+      "wrong": [
+        "Celsius",
+        "Joule",
+        "Fahrenheit"
+      ],
+      "explanation": "It starts from absolute zero."
+    }
+  },
+  {
+    "category": "Температура",
+    "question": "Колку °C е апсолутната нула?",
+    "answer": "−273,15 °C",
+    "wrong": [
+      "−100 °C",
+      "0 °C",
+      "−459,67 °C"
+    ],
+    "explanation": "Тоа е 0 K.",
+    "en": {
+      "question": "What is absolute zero in °C?",
+      "answer": "−273.15 °C",
+      "wrong": [
+        "−100 °C",
+        "0 °C",
+        "−459.67 °C"
+      ],
+      "explanation": "It is 0 K."
+    }
+  },
+  {
+    "category": "Температура",
+    "question": "Колку приближно К е 27 °C?",
+    "answer": "300 K",
+    "wrong": [
+      "246 K",
+      "27 K",
+      "127 K"
+    ],
+    "explanation": "Се додава 273.",
+    "en": {
+      "question": "About how many K is 27 °C?",
+      "answer": "300 K",
+      "wrong": [
+        "246 K",
+        "27 K",
+        "127 K"
+      ],
+      "explanation": "Add 273."
+    }
+  },
+  {
+    "category": "Температура",
+    "question": "Колкава е приближно нормалната температура на човечкото тело?",
+    "answer": "36,6–37 °C",
+    "wrong": [
+      "30–32 °C",
+      "40–41 °C",
+      "25–27 °C"
+    ],
+    "explanation": "Над 38 °C е треска.",
+    "en": {
+      "question": "What is the approximate normal human body temperature?",
+      "answer": "36.6–37 °C",
+      "wrong": [
+        "30–32 °C",
+        "40–41 °C",
+        "25–27 °C"
+      ],
+      "explanation": "Above 38 °C is a fever."
+    }
+  },
+  {
+    "category": "Температура",
+    "question": "Што прават честичките кога телото се загрева?",
+    "answer": "Се движат побрзо",
+    "wrong": [
+      "Запираат",
+      "Стануваат потешки",
+      "Исчезнуваат"
+    ],
+    "explanation": "Температурата е мерка за нивното движење.",
+    "en": {
+      "question": "What do particles do when a body is heated?",
+      "answer": "Move faster",
+      "wrong": [
+        "Stop",
+        "Get heavier",
+        "Disappear"
+      ],
+      "explanation": "Temperature measures their motion."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Кон каде природно преминува топлината?",
+    "answer": "Од потопло кон поладно",
+    "wrong": [
+      "Од поладно кон потопло",
+      "Секогаш нагоре",
+      "Секогаш надолу"
+    ],
+    "explanation": "Додека температурите не се изедначат.",
+    "en": {
+      "question": "Which way does heat flow naturally?",
+      "answer": "From warmer to colder",
+      "wrong": [
+        "From colder to warmer",
+        "Always upwards",
+        "Always downwards"
+      ],
+      "explanation": "Until the temperatures are equal."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Металната лажица во топол чај се загрева по пат на:",
+    "answer": "спроведување",
+    "wrong": [
+      "зрачење",
+      "испарување",
+      "топење"
+    ],
+    "explanation": "Топлината минува од честичка на честичка.",
+    "en": {
+      "question": "A metal spoon in hot tea warms by:",
+      "answer": "conduction",
+      "wrong": [
+        "radiation",
+        "evaporation",
+        "melting"
+      ],
+      "explanation": "Heat passes from particle to particle."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Како топлината од Сонцето стигнува до Земјата?",
+    "answer": "Со зрачење",
+    "wrong": [
+      "Со спроведување",
+      "Со струење",
+      "Со ветер"
+    ],
+    "explanation": "Низ вакуум може само зрачење.",
+    "en": {
+      "question": "How does the Sun's heat reach the Earth?",
+      "answer": "By radiation",
+      "wrong": [
+        "By conduction",
+        "By convection",
+        "By wind"
+      ],
+      "explanation": "Only radiation crosses a vacuum."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Топлиот воздух над радијатор се крева. Како се вика тој пренос?",
+    "answer": "Струење (конвекција)",
+    "wrong": [
+      "Спроведување",
+      "Зрачење",
+      "Мрзнење"
+    ],
+    "explanation": "Топлиот воздух има помала густина.",
+    "en": {
+      "question": "Warm air rises above a radiator. What is this transfer called?",
+      "answer": "Convection",
+      "wrong": [
+        "Conduction",
+        "Radiation",
+        "Freezing"
+      ],
+      "explanation": "Warm air is less dense."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Зошто рачките на тавите се од дрво или пластика?",
+    "answer": "Слабо ја спроведуваат топлината",
+    "wrong": [
+      "Се магнетни",
+      "Се потешки",
+      "Брзо се загреваат"
+    ],
+    "explanation": "Така не се гориме.",
+    "en": {
+      "question": "Why are pan handles made of wood or plastic?",
+      "answer": "They conduct heat poorly",
+      "wrong": [
+        "They are magnetic",
+        "They are heavier",
+        "They heat quickly"
+      ],
+      "explanation": "So we do not get burned."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Кој материјал најдобро ја спроведува топлината?",
+    "answer": "Бакар",
+    "wrong": [
+      "Стиропор",
+      "Волна",
+      "Дрво"
+    ],
+    "explanation": "Металите се добри спроводници.",
+    "en": {
+      "question": "Which material conducts heat best?",
+      "answer": "Copper",
+      "wrong": [
+        "Styrofoam",
+        "Wool",
+        "Wood"
+      ],
+      "explanation": "Metals are good conductors."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Зошто волнениот џемпер нè топли?",
+    "answer": "Воздухот меѓу влакната изолира",
+    "wrong": [
+      "Волната произведува топлина",
+      "Волната е метал",
+      "Привлекува сончева светлина"
+    ],
+    "explanation": "Воздухот е слаб спроводник.",
+    "en": {
+      "question": "Why does a woollen jumper keep us warm?",
+      "answer": "Air between the fibres insulates",
+      "wrong": [
+        "Wool produces heat",
+        "Wool is a metal",
+        "It attracts sunlight"
+      ],
+      "explanation": "Air is a poor conductor."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Каква облека помалку се загрева на сонце?",
+    "answer": "Бела",
+    "wrong": [
+      "Црна",
+      "Темносина",
+      "Кафеава"
+    ],
+    "explanation": "Светлите бои одбиваат повеќе зрачење.",
+    "en": {
+      "question": "Which clothes heat up less in the sun?",
+      "answer": "White",
+      "wrong": [
+        "Black",
+        "Dark blue",
+        "Brown"
+      ],
+      "explanation": "Light colours reflect more radiation."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Што спречува термосот?",
+    "answer": "Размена на топлина со околината",
+    "wrong": [
+      "Растворање на чајот",
+      "Движење на течноста",
+      "Испуштање звук"
+    ],
+    "explanation": "Меѓу ѕидовите има вакуум.",
+    "en": {
+      "question": "What does a thermos flask prevent?",
+      "answer": "Heat exchange with the surroundings",
+      "wrong": [
+        "Tea dissolving",
+        "The liquid moving",
+        "Making noise"
+      ],
+      "explanation": "There is a vacuum between the walls."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Зошто плочките се чинат поладни од тепихот на иста температура?",
+    "answer": "Побрзо ја одведуваат топлината од стапалото",
+    "wrong": [
+      "Навистина се неколку степени поладни",
+      "Во себе содржат ситни парчиња мраз",
+      "Тепихот сам произведува топлина"
+    ],
+    "explanation": "Керамиката подобро спроведува.",
+    "en": {
+      "question": "Why do tiles feel colder than a carpet at the same temperature?",
+      "answer": "They draw heat from the foot faster",
+      "wrong": [
+        "They really are a few degrees colder",
+        "They contain tiny pieces of ice",
+        "The carpet produces its own heat"
+      ],
+      "explanation": "Ceramic conducts better."
+    }
+  },
+  {
+    "category": "Агрегатни состојби",
+    "question": "Како се вика преминот од цврсто во течно?",
+    "answer": "Топење",
+    "wrong": [
+      "Испарување",
+      "Кондензација",
+      "Сублимација"
+    ],
+    "explanation": "На пример, мраз во вода.",
+    "en": {
+      "question": "What is the change from solid to liquid called?",
+      "answer": "Melting",
+      "wrong": [
+        "Evaporation",
+        "Condensation",
+        "Sublimation"
+      ],
+      "explanation": "For example ice to water."
+    }
+  },
+  {
+    "category": "Агрегатни состојби",
+    "question": "Како се вика преминот од гас во течност?",
+    "answer": "Кондензација",
+    "wrong": [
+      "Топење",
+      "Мрзнење",
+      "Испарување"
+    ],
+    "explanation": "Така настануваат капките на ладно стакло.",
+    "en": {
+      "question": "What is the change from gas to liquid called?",
+      "answer": "Condensation",
+      "wrong": [
+        "Melting",
+        "Freezing",
+        "Evaporation"
+      ],
+      "explanation": "It forms drops on cold glass."
+    }
+  },
+  {
+    "category": "Агрегатни состојби",
+    "question": "Сувиот мраз преминува директно во гас. Како се вика тоа?",
+    "answer": "Сублимација",
+    "wrong": [
+      "Топење",
+      "Кондензација",
+      "Растворање"
+    ],
+    "explanation": "Сувиот мраз е цврст CO₂.",
+    "en": {
+      "question": "Dry ice turns straight into gas. What is this called?",
+      "answer": "Sublimation",
+      "wrong": [
+        "Melting",
+        "Condensation",
+        "Dissolving"
+      ],
+      "explanation": "Dry ice is solid CO₂."
+    }
+  },
+  {
+    "category": "Агрегатни состојби",
+    "question": "Зошто алиштата се сушат и кога не е жешко?",
+    "answer": "Водата испарува на секоја температура",
+    "wrong": [
+      "Водата мрзне",
+      "Ткаенината ја јаде водата",
+      "Воздухот ја притиска"
+    ],
+    "explanation": "Испарувањето е на површината.",
+    "en": {
+      "question": "Why does laundry dry even when it is not hot?",
+      "answer": "Water evaporates at any temperature",
+      "wrong": [
+        "Water freezes",
+        "The fabric eats the water",
+        "Air squeezes it"
+      ],
+      "explanation": "Evaporation happens at the surface."
+    }
+  },
+  {
+    "category": "Агрегатни состојби",
+    "question": "Што се случува со температурата додека мразот се топи?",
+    "answer": "Останува 0 °C",
+    "wrong": [
+      "Брзо расте",
+      "Паѓа",
+      "Скока на 100 °C"
+    ],
+    "explanation": "Топлината се троши на топењето.",
+    "en": {
+      "question": "What happens to the temperature while ice is melting?",
+      "answer": "It stays at 0 °C",
+      "wrong": [
+        "It rises fast",
+        "It falls",
+        "It jumps to 100 °C"
+      ],
+      "explanation": "The heat goes into melting."
+    }
+  },
+  {
+    "category": "Агрегатни состојби",
+    "question": "Во која состојба честичките се најдалеку една од друга?",
+    "answer": "Гасовита",
+    "wrong": [
+      "Цврста",
+      "Течна",
+      "Кристална"
+    ],
+    "explanation": "Затоа гасовите лесно се збиваат.",
+    "en": {
+      "question": "In which state are particles farthest apart?",
+      "answer": "Gas",
+      "wrong": [
+        "Solid",
+        "Liquid",
+        "Crystal"
+      ],
+      "explanation": "That is why gases compress easily."
+    }
+  },
+  {
+    "category": "Агрегатни состојби",
+    "question": "Што има постојан волумен, но не и постојан облик?",
+    "answer": "Течност",
+    "wrong": [
+      "Цврсто тело",
+      "Гас",
+      "Кристал"
+    ],
+    "explanation": "Го зема обликот на садот.",
+    "en": {
+      "question": "What has a fixed volume but no fixed shape?",
+      "answer": "A liquid",
+      "wrong": [
+        "A solid",
+        "A gas",
+        "A crystal"
+      ],
+      "explanation": "It takes the shape of its container."
+    }
+  },
+  {
+    "category": "Агрегатни состојби",
+    "question": "Зошто потењето нè лади?",
+    "answer": "Испарувањето одзема топлина",
+    "wrong": [
+      "Потта е ладна",
+      "Солта мрзне",
+      "Кожата се стврднува"
+    ],
+    "explanation": "За испарување е потребна енергија.",
+    "en": {
+      "question": "Why does sweating cool us?",
+      "answer": "Evaporation takes heat away",
+      "wrong": [
+        "Sweat is cold",
+        "Salt freezes",
+        "Skin hardens"
+      ],
+      "explanation": "Evaporation needs energy."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Што се случува со повеќето тела кога се загреваат?",
+    "answer": "Се шират",
+    "wrong": [
+      "Се собираат",
+      "Стануваат полесни",
+      "Исчезнуваат"
+    ],
+    "explanation": "Честичките трепкаат појако.",
+    "en": {
+      "question": "What do most bodies do when heated?",
+      "answer": "Expand",
+      "wrong": [
+        "Shrink",
+        "Get lighter",
+        "Vanish"
+      ],
+      "explanation": "Particles vibrate more strongly."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Зошто меѓу шините се оставале празнини?",
+    "answer": "За да имаат простор за ширење на топло",
+    "wrong": [
+      "За да може да истекува дождовницата",
+      "За да се заштеди малку челик",
+      "За да се слуша подобар звук"
+    ],
+    "explanation": "Инаку би се искривиле лете.",
+    "en": {
+      "question": "Why were gaps left between rails?",
+      "answer": "To allow for expansion in heat",
+      "wrong": [
+        "So that rainwater can drain away",
+        "To save a little steel",
+        "To make a better sound"
+      ],
+      "explanation": "Otherwise they would buckle in summer."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Зошто шише полно вода пука во замрзнувач?",
+    "answer": "Водата се шири кога мрзне",
+    "wrong": [
+      "Стаклото се топи",
+      "Водата се собира",
+      "Воздухот излегува"
+    ],
+    "explanation": "Мразот зафаќа околу 9% повеќе простор.",
+    "en": {
+      "question": "Why does a full water bottle crack in a freezer?",
+      "answer": "Water expands on freezing",
+      "wrong": [
+        "Glass melts",
+        "Water shrinks",
+        "Air escapes"
+      ],
+      "explanation": "Ice takes about 9% more space."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Заглавено метално капаче на тегла полесно се отвора кога:",
+    "answer": "ќе се стави под топла вода",
+    "wrong": [
+      "ќе се излади",
+      "ќе се обои",
+      "ќе се стави во темно"
+    ],
+    "explanation": "Металот се шири повеќе од стаклото.",
+    "en": {
+      "question": "A stuck metal jar lid opens more easily when:",
+      "answer": "held under hot water",
+      "wrong": [
+        "cooled",
+        "painted",
+        "kept in the dark"
+      ],
+      "explanation": "Metal expands more than glass."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Зошто ледот плива на вода?",
+    "answer": "Има помала густина од водата",
+    "wrong": [
+      "Е потежок",
+      "Содржи железо",
+      "Е солен"
+    ],
+    "explanation": "Затоа рибите преживуваат под мразот.",
+    "en": {
+      "question": "Why does ice float on water?",
+      "answer": "It is less dense than water",
+      "wrong": [
+        "It is heavier",
+        "It contains iron",
+        "It is salty"
+      ],
+      "explanation": "So fish survive under the ice."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Зошто топол балон лета?",
+    "answer": "Топлиот воздух внатре е поредок",
+    "wrong": [
+      "Топлиот воздух е потежок",
+      "Го турка звукот",
+      "Нема гравитација"
+    ],
+    "explanation": "Потисокот е поголем од тежината.",
+    "en": {
+      "question": "Why does a hot-air balloon fly?",
+      "answer": "The hot air inside is less dense",
+      "wrong": [
+        "Hot air is heavier",
+        "Sound pushes it",
+        "There is no gravity"
+      ],
+      "explanation": "Buoyancy exceeds the weight."
+    }
+  },
+  {
+    "category": "Топлина и енергија",
+    "question": "Во која единица се мери топлината?",
+    "answer": "Џул",
+    "wrong": [
+      "Келвин",
+      "Њутн",
+      "Ват"
+    ],
+    "explanation": "Топлината е пренесена енергија.",
+    "en": {
+      "question": "In which unit is heat measured?",
+      "answer": "Joule",
+      "wrong": [
+        "Kelvin",
+        "Newton",
+        "Watt"
+      ],
+      "explanation": "Heat is transferred energy."
+    }
+  },
+  {
+    "category": "Топлина и енергија",
+    "question": "Што се калориите на храната?",
+    "answer": "Мерка за енергија",
+    "wrong": [
+      "Мерка за маса",
+      "Вид витамин",
+      "Мерка за вкус"
+    ],
+    "explanation": "1 kcal е околу 4,2 kJ.",
+    "en": {
+      "question": "What are food calories?",
+      "answer": "A measure of energy",
+      "wrong": [
+        "A measure of mass",
+        "A vitamin",
+        "A measure of taste"
+      ],
+      "explanation": "1 kcal is about 4.2 kJ."
+    }
+  },
+  {
+    "category": "Топлина и енергија",
+    "question": "Зошто ги триеме рацете кога ни е ладно?",
+    "answer": "Триењето создава топлина",
+    "wrong": [
+      "Рацете стануваат сини",
+      "Воздухот се суши",
+      "Кожата се лади"
+    ],
+    "explanation": "Работата се претвора во топлина.",
+    "en": {
+      "question": "Why do we rub our hands when cold?",
+      "answer": "Friction produces heat",
+      "wrong": [
+        "Hands turn blue",
+        "The air dries",
+        "The skin cools"
+      ],
+      "explanation": "Work turns into heat."
+    }
+  },
+  {
+    "category": "Топлина и енергија",
+    "question": "Литар вода и чаша вода имаат иста температура. Што содржи повеќе топлинска енергија?",
+    "answer": "Литарот вода",
+    "wrong": [
+      "Чашата",
+      "Исто",
+      "Ниту едно"
+    ],
+    "explanation": "Има повеќе честички.",
+    "en": {
+      "question": "A litre and a glass of water are equally hot. Which holds more thermal energy?",
+      "answer": "The litre",
+      "wrong": [
+        "The glass",
+        "The same",
+        "Neither"
+      ],
+      "explanation": "It has more particles."
+    }
+  },
+  {
+    "category": "Топлина и енергија",
+    "question": "Мешаш иста количина вода од 20 °C и 60 °C. Колкава е крајната температура?",
+    "answer": "40 °C",
+    "wrong": [
+      "80 °C",
+      "60 °C",
+      "20 °C"
+    ],
+    "explanation": "Средината, ако нема загуби.",
+    "en": {
+      "question": "You mix equal amounts of water at 20 °C and 60 °C. What is the final temperature?",
+      "answer": "40 °C",
+      "wrong": [
+        "80 °C",
+        "60 °C",
+        "20 °C"
+      ],
+      "explanation": "The mean, if nothing is lost."
+    }
+  },
+  {
+    "category": "Топлина и енергија",
+    "question": "Каде оди топлината од храната во фрижидерот?",
+    "answer": "Во просторијата, преку решетката позади",
+    "wrong": [
+      "Исчезнува штом ќе се затвори вратата",
+      "Останува заробена во самата храна",
+      "Во цевките на водоводот"
+    ],
+    "explanation": "Затоа позади е топло.",
+    "en": {
+      "question": "Where does the heat from food in a fridge go?",
+      "answer": "Into the room, through the coils at the back",
+      "wrong": [
+        "It vanishes once the door is shut",
+        "It stays trapped in the food itself",
+        "Into the pipes of the water supply"
+      ],
+      "explanation": "That is why the back is warm."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто се маглат очилата кога влегуваш од студ во топло?",
+    "answer": "Водената пареа се кондензира на нив",
+    "wrong": [
+      "Стаклото се топи",
+      "Очилата се потат",
+      "Воздухот е сув"
+    ],
+    "explanation": "Стаклото е поладно од воздухот.",
+    "en": {
+      "question": "Why do glasses fog up when you come in from the cold?",
+      "answer": "Water vapour condenses on them",
+      "wrong": [
+        "The glass melts",
+        "Glasses sweat",
+        "The air is dry"
+      ],
+      "explanation": "The glass is colder than the air."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто на патиштата зиме се фрла сол?",
+    "answer": "Ја намалува температурата на мрзнење",
+    "wrong": [
+      "Ја зголемува топлината на патот",
+      "За украс",
+      "За животните"
+    ],
+    "explanation": "Солената вода мрзне под 0 °C.",
+    "en": {
+      "question": "Why is salt spread on winter roads?",
+      "answer": "It lowers the freezing point",
+      "wrong": [
+        "It warms the road",
+        "For decoration",
+        "For animals"
+      ],
+      "explanation": "Salt water freezes below 0 °C."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто храната побрзо се готви во експрес-лонец?",
+    "answer": "Водата врие на повисока температура",
+    "wrong": [
+      "Нема пареа",
+      "Лонецот е помал",
+      "Притисокот е помал"
+    ],
+    "explanation": "Притисокот внатре е зголемен.",
+    "en": {
+      "question": "Why does food cook faster in a pressure cooker?",
+      "answer": "Water boils at a higher temperature",
+      "wrong": [
+        "There is no steam",
+        "The pot is smaller",
+        "The pressure is lower"
+      ],
+      "explanation": "The pressure inside is raised."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто крај море лете има ветар од морето?",
+    "answer": "Копното побрзо се загрева од водата",
+    "wrong": [
+      "Морето е потопло дење",
+      "Рибите го создаваат",
+      "Месечината го влече"
+    ],
+    "explanation": "Топлиот воздух над копното се крева.",
+    "en": {
+      "question": "Why does wind blow from the sea on summer days?",
+      "answer": "Land heats faster than water",
+      "wrong": [
+        "The sea is warmer by day",
+        "Fish create it",
+        "The Moon pulls it"
+      ],
+      "explanation": "Warm air rises over the land."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто птиците ги бувкаат пердувите зиме?",
+    "answer": "За да задржат повеќе воздух како изолација",
+    "wrong": [
+      "За да може побрзо да летаат кон југ",
+      "За да изгледаат поголеми пред мачка",
+      "За да се разладат од трчањето"
+    ],
+    "explanation": "Воздухот меѓу пердувите изолира.",
+    "en": {
+      "question": "Why do birds fluff up their feathers in winter?",
+      "answer": "To trap more air as insulation",
+      "wrong": [
+        "So that they can fly south faster",
+        "To look bigger in front of a cat",
+        "To cool down after running"
+      ],
+      "explanation": "Air between feathers insulates."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто капакот на лонецот заштедува енергија?",
+    "answer": "Спречува топлата пареа да избега",
+    "wrong": [
+      "Го лади лонецот",
+      "Ја зголемува масата на водата",
+      "Го намалува пламенот"
+    ],
+    "explanation": "Водата побрзо зоврива.",
+    "en": {
+      "question": "Why does a pot lid save energy?",
+      "answer": "It keeps hot steam from escaping",
+      "wrong": [
+        "It cools the pot",
+        "It increases the water's mass",
+        "It lowers the flame"
+      ],
+      "explanation": "The water boils sooner."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Што се меурчињата во водата што врие?",
+    "answer": "Водена пареа",
+    "wrong": [
+      "Воздух од собата",
+      "Водород",
+      "Чад"
+    ],
+    "explanation": "Водата преминува во гас низ целиот волумен.",
+    "en": {
+      "question": "What are the bubbles in boiling water?",
+      "answer": "Water vapour",
+      "wrong": [
+        "Room air",
+        "Hydrogen",
+        "Smoke"
+      ],
+      "explanation": "Water turns to gas throughout its volume."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Што се случува со притисокот во затворена лименка кога се загрева?",
+    "answer": "Расте",
+    "wrong": [
+      "Опаѓа",
+      "Не се менува",
+      "Станува нула"
+    ],
+    "explanation": "Затоа спрејовите не се фрлаат во оган.",
+    "en": {
+      "question": "What happens to the pressure in a closed can when heated?",
+      "answer": "It rises",
+      "wrong": [
+        "It falls",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "explanation": "That is why spray cans must not be put in fire."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Надуен балон се става во ладилник. Што станува со него?",
+    "answer": "Се намалува",
+    "wrong": [
+      "Се зголемува",
+      "Пука веднаш",
+      "Станува потежок"
+    ],
+    "explanation": "Ладниот воздух зафаќа помал волумен.",
+    "en": {
+      "question": "An inflated balloon is put in a fridge. What happens to it?",
+      "answer": "It shrinks",
+      "wrong": [
+        "It grows",
+        "It bursts at once",
+        "It gets heavier"
+      ],
+      "explanation": "Cold air takes up less volume."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Зошто мирисот на парфем се шири низ собата?",
+    "answer": "Честичките на гасот постојано се движат",
+    "wrong": [
+      "Парфемот е многу тежок и паѓа",
+      "Светлината го носи мирисот низ собата",
+      "Ѕидовите го одбиваат мирисот"
+    ],
+    "explanation": "Појавата се вика дифузија.",
+    "en": {
+      "question": "Why does the smell of perfume spread through a room?",
+      "answer": "Gas particles are always moving",
+      "wrong": [
+        "Perfume is very heavy and falls",
+        "Light carries the smell across the room",
+        "The walls reflect the smell"
+      ],
+      "explanation": "This is called diffusion."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Пумпата за велосипед се загрева кога пумпаш. Зошто?",
+    "answer": "Воздухот се загрева кога брзо се збива",
+    "wrong": [
+      "Рацете се жешки",
+      "Гумата гори",
+      "Пумпата е црна"
+    ],
+    "explanation": "Извршената работа ја зголемува внатрешната енергија.",
+    "en": {
+      "question": "A bicycle pump gets warm in use. Why?",
+      "answer": "Air heats up when compressed quickly",
+      "wrong": [
+        "Hands are hot",
+        "The tyre burns",
+        "The pump is black"
+      ],
+      "explanation": "The work done raises internal energy."
+    }
+  }
+]

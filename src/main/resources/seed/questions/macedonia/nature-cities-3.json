@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Географија",
+    "question": "Колку е висок Голем Кораб, највисокиот врв во Македонија?",
+    "answer": "2.764 m",
+    "wrong": [
+      "2.601 m",
+      "2.747 m",
+      "2.540 m"
+    ],
+    "explanation": "2.601 m е висината на Пелистер, 2.747 m на Титов Врв, а 2.540 m на Солунска Глава.",
+    "en": {
+      "question": "How high is Golem Korab, the highest peak in Macedonia?",
+      "answer": "2,764 m",
+      "wrong": [
+        "2,601 m",
+        "2,747 m",
+        "2,540 m"
+      ],
+      "explanation": "2,601 m is the height of Pelister, 2,747 m of Titov Vrv, and 2,540 m of Solunska Glava."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој е највисокиот врв на Шар Планина во Македонија?",
+    "answer": "Титов Врв",
+    "wrong": [
+      "Љуботен",
+      "Пелистер",
+      "Солунска Глава"
+    ],
+    "explanation": "Титов Врв е висок околу 2.747 m. Љуботен е позната пирамидална планина на Шар, но е понизок.",
+    "en": {
+      "question": "What is the highest peak of Šar Planina in Macedonia?",
+      "answer": "Titov Vrv",
+      "wrong": [
+        "Ljuboten",
+        "Pelister",
+        "Solunska Glava"
+      ],
+      "explanation": "Titov Vrv is about 2,747 m high. Ljuboten is a well-known pyramid-shaped peak on Šar, but it is lower."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку е најголемата длабочина на Охридското Езеро?",
+    "answer": "Околу 288 m",
+    "wrong": [
+      "Околу 54 m",
+      "Околу 120 m",
+      "Околу 500 m"
+    ],
+    "explanation": "Охридското Езеро е најдлабокото езеро на Балканот. 54 m е приближната најголема длабочина на Преспанското Езеро.",
+    "en": {
+      "question": "What is the greatest depth of Lake Ohrid?",
+      "answer": "About 288 m",
+      "wrong": [
+        "About 54 m",
+        "About 120 m",
+        "About 500 m"
+      ],
+      "explanation": "Lake Ohrid is the deepest lake in the Balkans. 54 m is roughly the greatest depth of Lake Prespa."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое езеро лежи повисоко и неговата вода подземно се влева во Охридското Езеро?",
+    "answer": "Преспанското Езеро",
+    "wrong": [
+      "Дојранското Езеро",
+      "Мавровското Езеро",
+      "Дебарското Езеро"
+    ],
+    "explanation": "Преспа е на околу 850 m надморска височина, а Охрид на околу 693 m. Водата минува низ карстот на Галичица и излегува на изворите кај Свети Наум.",
+    "en": {
+      "question": "Which lake lies higher and sends its water underground into Lake Ohrid?",
+      "answer": "Lake Prespa",
+      "wrong": [
+        "Lake Dojran",
+        "Lake Mavrovo",
+        "Lake Debar"
+      ],
+      "explanation": "Prespa is about 850 m above sea level and Ohrid about 693 m. The water passes through the karst of Galičica and comes out at the springs near Saint Naum."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Каде извира реката Вардар?",
+    "answer": "Кај селото Вруток, близу Гостивар",
+    "wrong": [
+      "Кај Тетово, на Шар Планина",
+      "Кај Скопје, во Матка",
+      "Кај Охрид, од езерото"
+    ],
+    "explanation": "Вардар извира во Вруток, во Гостиварско, и тече кон југоисток до Солунскиот Залив.",
+    "en": {
+      "question": "Where does the River Vardar rise?",
+      "answer": "Near the village of Vrutok, close to Gostivar",
+      "wrong": [
+        "Near Tetovo, on Šar Planina",
+        "Near Skopje, in Matka",
+        "Near Ohrid, from the lake"
+      ],
+      "explanation": "The Vardar rises in Vrutok, in the Gostivar area, and flows south-east to the Thermaic Gulf."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку е вкупната должина на реката Вардар?",
+    "answer": "Околу 388 km",
+    "wrong": [
+      "Околу 200 km",
+      "Околу 550 km",
+      "Околу 1.000 km"
+    ],
+    "explanation": "Од околу 388 km, приближно 300 km се во Македонија, а остатокот во Грција.",
+    "en": {
+      "question": "What is the total length of the River Vardar?",
+      "answer": "About 388 km",
+      "wrong": [
+        "About 200 km",
+        "About 550 km",
+        "About 1,000 km"
+      ],
+      "explanation": "Of about 388 km, roughly 300 km are in Macedonia and the rest in Greece."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое вештачко езеро е создадено на Црна Река?",
+    "answer": "Тиквешкото Езеро",
+    "wrong": [
+      "Козјак",
+      "Мавровското Езеро",
+      "Стрежево"
+    ],
+    "explanation": "Тиквешкото Езеро е кај Кавадарци. Козјак е на Треска, а Стрежево кај Битола.",
+    "en": {
+      "question": "Which artificial lake was created on the Crna Reka?",
+      "answer": "Lake Tikveš",
+      "wrong": [
+        "Kozjak",
+        "Lake Mavrovo",
+        "Streževo"
+      ],
+      "explanation": "Lake Tikveš is near Kavadarci. Kozjak is on the Treska, and Streževo is near Bitola."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која клисура на Вардар го носи името „Железна врата“?",
+    "answer": "Демир Капија",
+    "wrong": [
+      "Таорска Клисура",
+      "Велешка Клисура",
+      "Кањонот Матка"
+    ],
+    "explanation": "„Демир Капија“ на турски значи „железна врата“. Клисурата е позната по лозјата и карпите за алпинизам.",
+    "en": {
+      "question": "Which gorge on the Vardar has a name that means \"Iron Gate\"?",
+      "answer": "Demir Kapija",
+      "wrong": [
+        "Taor Gorge",
+        "Veles Gorge",
+        "The Matka Canyon"
+      ],
+      "explanation": "\"Demir Kapija\" means \"iron gate\" in Turkish. The gorge is known for its vineyards and its climbing cliffs."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој е најстариот национален парк во Македонија?",
+    "answer": "Пелистер",
+    "wrong": [
+      "Маврово",
+      "Галичица",
+      "Шар Планина"
+    ],
+    "explanation": "Пелистер е прогласен во 1948 година, Маврово во 1949, Галичица во 1958, а Шар Планина во 2021.",
+    "en": {
+      "question": "What is the oldest national park in Macedonia?",
+      "answer": "Pelister",
+      "wrong": [
+        "Mavrovo",
+        "Galičica",
+        "Šar Planina"
+      ],
+      "explanation": "Pelister was declared in 1948, Mavrovo in 1949, Galičica in 1958 and Šar Planina in 2021."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која подводна пештера во кањонот Матка е меѓу најдлабоките подводни пештери во светот?",
+    "answer": "Врело",
+    "wrong": [
+      "Пешна",
+      "Убава",
+      "Даљерца"
+    ],
+    "explanation": "Нурците во Врело стигнале на длабочина поголема од 200 m, а дното уште не е откриено.",
+    "en": {
+      "question": "Which underwater cave in the Matka Canyon is among the deepest underwater caves in the world?",
+      "answer": "Vrelo",
+      "wrong": [
+        "Pešna",
+        "Ubava",
+        "Daljerca"
+      ],
+      "explanation": "Divers in Vrelo have gone deeper than 200 m, and the bottom has still not been found."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "На која планина се наоѓа врвот Солунска Глава?",
+    "answer": "Јакупица",
+    "wrong": [
+      "Шар Планина",
+      "Бистра",
+      "Осогово"
+    ],
+    "explanation": "Солунска Глава (2.540 m) е највисокиот врв на Јакупица, во централна Македонија.",
+    "en": {
+      "question": "On which mountain is the peak of Solunska Glava?",
+      "answer": "Jakupica",
+      "wrong": [
+        "Šar Planina",
+        "Bistra",
+        "Osogovo"
+      ],
+      "explanation": "Solunska Glava (2,540 m) is the highest peak of Jakupica, in central Macedonia."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој град е изграден во кратер на изгаснат вулкан?",
+    "answer": "Кратово",
+    "wrong": [
+      "Крушево",
+      "Кичево",
+      "Делчево"
+    ],
+    "explanation": "Кратово е познато по старите мостови и кули, а е изградено во кратерот на изгаснат вулкан.",
+    "en": {
+      "question": "Which town is built in the crater of an extinct volcano?",
+      "answer": "Kratovo",
+      "wrong": [
+        "Kruševo",
+        "Kičevo",
+        "Delčevo"
+      ],
+      "explanation": "Kratovo is known for its old bridges and towers and is built in the crater of an extinct volcano."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Во близина на кој град се наоѓа природниот феномен Куклица, со стотина камени „кукли“?",
+    "answer": "Кратово",
+    "wrong": [
+      "Пробиштип",
+      "Кочани",
+      "Свети Николе"
+    ],
+    "explanation": "Камените столбови во Куклица се создадени со ерозија, а според легендата се скаменети свадбари.",
+    "en": {
+      "question": "Near which town is the natural phenomenon of Kuklica, with its hundred or so stone \"dolls\"?",
+      "answer": "Kratovo",
+      "wrong": [
+        "Probištip",
+        "Kočani",
+        "Sveti Nikole"
+      ],
+      "explanation": "The stone pillars of Kuklica were created by erosion, and according to legend they are wedding guests turned to stone."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Како се вика единствениот остров во Македонија?",
+    "answer": "Голем Град",
+    "wrong": [
+      "Свети Наум",
+      "Мал Град",
+      "Свети Ахил"
+    ],
+    "explanation": "Голем Град е во Преспанското Езеро, а го викаат и „Змиски остров“. Мал Град е во албанскиот дел на Преспа, а Свети Ахил во грчкиот дел (Мала Преспа).",
+    "en": {
+      "question": "What is the only island in Macedonia called?",
+      "answer": "Golem Grad",
+      "wrong": [
+        "Saint Naum",
+        "Mal Grad",
+        "Saint Achillius"
+      ],
+      "explanation": "Golem Grad is in Lake Prespa and is also called \"Snake Island\". Mal Grad is in the Albanian part of Prespa, and Saint Achillius in the Greek part (Small Prespa)."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Како се вика средновековната тврдина над Струмица?",
+    "answer": "Цареви Кули",
+    "wrong": [
+      "Маркови Кули",
+      "Исар",
+      "Кале"
+    ],
+    "explanation": "Цареви Кули се наоѓаат на рид над Струмица, а таму има траги од живеење уште од античко време.",
+    "en": {
+      "question": "What is the medieval fortress above Strumica called?",
+      "answer": "Tsar's Towers",
+      "wrong": [
+        "Marko's Towers",
+        "Isar",
+        "Kale"
+      ],
+      "explanation": "Tsar's Towers (Carevi Kuli) stand on a hill above Strumica, where there are traces of life since ancient times."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Каде се пронајдени познатите златни погребни маски од 6 век п.н.е.?",
+    "answer": "Во Требеништа, кај Охрид",
+    "wrong": [
+      "Во Стоби, кај Градско",
+      "Во Скупи, кај Скопје",
+      "Во Хераклеа, кај Битола"
+    ],
+    "explanation": "Некрополата во Требеништа е откриена во 1918 година, а најголемиот дел од наодите денес се во музеите во Софија и Белград.",
+    "en": {
+      "question": "Where were the famous golden funeral masks from the 6th century BC found?",
+      "answer": "In Trebeništa, near Ohrid",
+      "wrong": [
+        "In Stobi, near Gradsko",
+        "In Scupi, near Skopje",
+        "In Heraclea, near Bitola"
+      ],
+      "explanation": "The necropolis in Trebeništa was discovered in 1918, and most of the finds are now in museums in Sofia and Belgrade."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кое село кај Куманово е црквата Свети Ѓорѓи, со фрески од почетокот на 14 век?",
+    "answer": "Старо Нагоричане",
+    "wrong": [
+      "Горно Нерези",
+      "Курбиново",
+      "Лесново"
+    ],
+    "explanation": "Фреските во Старо Нагоричане ги насликале зографите Михаил и Еутихиј во 1317–1318 година.",
+    "en": {
+      "question": "In which village near Kumanovo is the Church of Saint George, with frescoes from the early 14th century?",
+      "answer": "Staro Nagoričane",
+      "wrong": [
+        "Gorno Nerezi",
+        "Kurbinovo",
+        "Lesnovo"
+      ],
+      "explanation": "The frescoes in Staro Nagoričane were painted by Michael and Eutychios in 1317–1318."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој е најголемиот национален парк во Македонија по површина?",
+    "answer": "Маврово",
+    "wrong": [
+      "Пелистер",
+      "Галичица",
+      "Шар Планина"
+    ],
+    "explanation": "Националниот парк Маврово зафаќа повеќе од 70.000 хектари.",
+    "en": {
+      "question": "What is the largest national park in Macedonia by area?",
+      "answer": "Mavrovo",
+      "wrong": [
+        "Pelister",
+        "Galičica",
+        "Šar Planina"
+      ],
+      "explanation": "Mavrovo National Park covers more than 70,000 hectares."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Каде се наоѓа најниската точка во Македонија?",
+    "answer": "Кај Гевгелија, каде Вардар ја напушта земјата",
+    "wrong": [
+      "Кај Дојранското Езеро",
+      "Во Скопската котлина",
+      "Во кањонот Матка"
+    ],
+    "explanation": "Таму коритото на Вардар е на само околу 50 m надморска височина.",
+    "en": {
+      "question": "Where is the lowest point in Macedonia?",
+      "answer": "Near Gevgelija, where the Vardar leaves the country",
+      "wrong": [
+        "By Lake Dojran",
+        "In the Skopje basin",
+        "In the Matka Canyon"
+      ],
+      "explanation": "There the bed of the Vardar is only about 50 m above sea level."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку општини има Северна Македонија, не сметајќи го Градот Скопје?",
+    "answer": "80",
+    "wrong": [
+      "84",
+      "70",
+      "123"
+    ],
+    "explanation": "Градот Скопје е посебна единица на локалната самоуправа, составена од 10 општини.",
+    "en": {
+      "question": "How many municipalities does North Macedonia have, not counting the City of Skopje?",
+      "answer": "80",
+      "wrong": [
+        "84",
+        "70",
+        "123"
+      ],
+      "explanation": "The City of Skopje is a special unit of local self-government made up of 10 municipalities."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Со која соседна држава Македонија ја има најдолгата граница?",
+    "answer": "Грција",
+    "wrong": [
+      "Албанија",
+      "Бугарија",
+      "Србија"
+    ],
+    "explanation": "Границата со Грција е долга повеќе од 230 km.",
+    "en": {
+      "question": "With which neighbouring country does Macedonia have the longest border?",
+      "answer": "Greece",
+      "wrong": [
+        "Albania",
+        "Bulgaria",
+        "Serbia"
+      ],
+      "explanation": "The border with Greece is more than 230 km long."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Која река тече низ Струмица?",
+    "answer": "Струмешница",
+    "wrong": [
+      "Струма",
+      "Брегалница",
+      "Вардар"
+    ],
+    "explanation": "Струмешница е притока на Струма, па водите на Струмичко се влеваат во Струма.",
+    "en": {
+      "question": "Which river flows through Strumica?",
+      "answer": "The Strumešnica",
+      "wrong": [
+        "The Struma",
+        "The Bregalnica",
+        "The Vardar"
+      ],
+      "explanation": "The Strumešnica is a tributary of the Struma, so the waters of the Strumica area flow into the Struma."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое вештачко езеро е создадено на реката Треска, нагорно од кањонот Матка?",
+    "answer": "Козјак",
+    "wrong": [
+      "Тиквешко",
+      "Мавровско",
+      "Калиманско"
+    ],
+    "explanation": "Браната Козјак е една од највисоките во Македонија.",
+    "en": {
+      "question": "Which artificial lake was created on the River Treska, upstream of the Matka Canyon?",
+      "answer": "Kozjak",
+      "wrong": [
+        "Tikveš",
+        "Mavrovo",
+        "Kalimanci"
+      ],
+      "explanation": "The Kozjak dam is one of the highest in Macedonia."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој е најновиот национален парк во Македонија, прогласен во 2021 година?",
+    "answer": "Шар Планина",
+    "wrong": [
+      "Галичица",
+      "Маврово",
+      "Осогово"
+    ],
+    "explanation": "Со него Македонија доби четврти национален парк.",
+    "en": {
+      "question": "What is the newest national park in Macedonia, declared in 2021?",
+      "answer": "Šar Planina",
+      "wrong": [
+        "Galičica",
+        "Mavrovo",
+        "Osogovo"
+      ],
+      "explanation": "With it, Macedonia gained its fourth national park."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој е највисокиот врв на планината Галичица?",
+    "answer": "Магаро",
+    "wrong": [
+      "Пелистер",
+      "Солунска Глава",
+      "Руен"
+    ],
+    "explanation": "Магаро е висок 2.254 m, а од него се гледаат и Охридското и Преспанското Езеро.",
+    "en": {
+      "question": "What is the highest peak of Mount Galičica on the Macedonian side?",
+      "answer": "Magaro",
+      "wrong": [
+        "Pelister",
+        "Solunska Glava",
+        "Ruen"
+      ],
+      "explanation": "Magaro is 2,254 m high, and both Lake Ohrid and Lake Prespa can be seen from it."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој врв на планината Ниџе, на границата со Грција, е познат по битката од Првата светска војна?",
+    "answer": "Кајмакчалан",
+    "wrong": [
+      "Магаро",
+      "Љуботен",
+      "Руен"
+    ],
+    "explanation": "Кајмакчалан е висок 2.521 m.",
+    "en": {
+      "question": "Which peak of Mount Nidže, on the border with Greece, is known for a battle of the First World War?",
+      "answer": "Kajmakčalan",
+      "wrong": [
+        "Magaro",
+        "Ljuboten",
+        "Ruen"
+      ],
+      "explanation": "Kajmakčalan is 2,521 m high."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој е највисокиот врв на планината Осогово?",
+    "answer": "Руен",
+    "wrong": [
+      "Магаро",
+      "Љуботен",
+      "Солунска Глава"
+    ],
+    "explanation": "Руен е висок 2.252 m и е на границата со Бугарија.",
+    "en": {
+      "question": "What is the highest peak of Mount Osogovo?",
+      "answer": "Ruen",
+      "wrong": [
+        "Magaro",
+        "Ljuboten",
+        "Solunska Glava"
+      ],
+      "explanation": "Ruen is 2,252 m high and is on the border with Bulgaria."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кој е највисокиот врв на планината Водно над Скопје?",
+    "answer": "Крстовар",
+    "wrong": [
+      "Љуботен",
+      "Пелистер",
+      "Солунска Глава"
+    ],
+    "explanation": "На Крстовар (1.066 m) стои Милениумскиот крст.",
+    "en": {
+      "question": "What is the highest peak of Mount Vodno above Skopje?",
+      "answer": "Krstovar",
+      "wrong": [
+        "Ljuboten",
+        "Pelister",
+        "Solunska Glava"
+      ],
+      "explanation": "The Millennium Cross stands on Krstovar (1,066 m)."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку е висок врвот Пелистер на планината Баба?",
+    "answer": "2.601 m",
+    "wrong": [
+      "2.764 m",
+      "2.254 m",
+      "1.998 m"
+    ],
+    "explanation": "Пелистер е највисокиот врв на планината Баба.",
+    "en": {
+      "question": "How high is the peak of Pelister on the Baba mountain?",
+      "answer": "2,601 m",
+      "wrong": [
+        "2,764 m",
+        "2,254 m",
+        "1,998 m"
+      ],
+      "explanation": "Pelister is the highest peak of the Baba mountain."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колкав дел од Охридското Езеро припаѓа на Македонија?",
+    "answer": "Околу две третини",
+    "wrong": [
+      "Околу половина",
+      "Околу една третина",
+      "Целото езеро"
+    ],
+    "explanation": "Остатокот од езерото, на југозапад, е во Албанија.",
+    "en": {
+      "question": "How much of Lake Ohrid belongs to Macedonia?",
+      "answer": "About two thirds",
+      "wrong": [
+        "About half",
+        "About one third",
+        "The whole lake"
+      ],
+      "explanation": "The rest of the lake, in the south-west, is in Albania."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Како се вика ретко населениот планински крај меѓу Прилеп и границата со Грција, познат по старите села?",
+    "answer": "Мариово",
+    "wrong": [
+      "Малешевија",
+      "Полог",
+      "Пијанец"
+    ],
+    "explanation": "Низ Мариово тече Црна Река, а крајот е познат и по сирењето и по старите народни носии.",
+    "en": {
+      "question": "What is the sparsely populated mountain region between Prilep and the Greek border, known for its old villages, called?",
+      "answer": "Mariovo",
+      "wrong": [
+        "Maleševo",
+        "Polog",
+        "Pijanec"
+      ],
+      "explanation": "The Crna Reka flows through Mariovo, and the region is also known for its cheese and old folk costumes."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Над кој град се наоѓа манастирот Трескавец?",
+    "answer": "Прилеп",
+    "wrong": [
+      "Битола",
+      "Кичево",
+      "Крушево"
+    ],
+    "explanation": "Манастирот е на планината Златоврв, на околу 1.200 m.",
+    "en": {
+      "question": "Above which city is the Treskavec Monastery?",
+      "answer": "Prilep",
+      "wrong": [
+        "Bitola",
+        "Kičevo",
+        "Kruševo"
+      ],
+      "explanation": "The monastery is on Mount Zlatovrv, at about 1,200 m."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Во која година светското наследство Охридски регион беше проширено и на албанскиот брег на езерото?",
+    "answer": "2019",
+    "wrong": [
+      "1980",
+      "2005",
+      "2023"
+    ],
+    "explanation": "Оттогаш наследството го делат Македонија и Албанија.",
+    "en": {
+      "question": "In which year was the Ohrid region World Heritage site extended to the Albanian shore of the lake?",
+      "answer": "2019",
+      "wrong": [
+        "1980",
+        "2005",
+        "2023"
+      ],
+      "explanation": "Since then the site has been shared by Macedonia and Albania."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "На колкава надморска височина се наоѓа Охридското Езеро?",
+    "answer": "Околу 693 m",
+    "wrong": [
+      "Околу 300 m",
+      "Околу 1.100 m",
+      "Околу 853 m"
+    ],
+    "explanation": "Преспанското Езеро е повисоко, на околу 853 m.",
+    "en": {
+      "question": "How high above sea level is Lake Ohrid?",
+      "answer": "About 693 m",
+      "wrong": [
+        "About 300 m",
+        "About 1,100 m",
+        "About 853 m"
+      ],
+      "explanation": "Lake Prespa is higher, at about 853 m."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Во кој град се наоѓа топлиот минерален извор Кежовица?",
+    "answer": "Штип",
+    "wrong": [
+      "Струмица",
+      "Кочани",
+      "Велес"
+    ],
+    "explanation": "Кежовица е позната по радиоактивната лековита вода.",
+    "en": {
+      "question": "In which city is the warm mineral spring of Kežovica?",
+      "answer": "Štip",
+      "wrong": [
+        "Strumica",
+        "Kočani",
+        "Veles"
+      ],
+      "explanation": "Kežovica is known for its radioactive healing water."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колкава е површината на Охридското Езеро?",
+    "answer": "Околу 358 km²",
+    "wrong": [
+      "Околу 100 km²",
+      "Околу 1.000 km²",
+      "Околу 47 km²"
+    ],
+    "explanation": "Охридското Езеро е најголемото езеро во Македонија.",
+    "en": {
+      "question": "What is the area of Lake Ohrid?",
+      "answer": "About 358 km²",
+      "wrong": [
+        "About 100 km²",
+        "About 1,000 km²",
+        "About 47 km²"
+      ],
+      "explanation": "Lake Ohrid is the largest lake in Macedonia."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој македонски град во антиката се викал Астибо?",
+    "answer": "Штип",
+    "wrong": [
+      "Струмица",
+      "Велес",
+      "Кочани"
+    ],
+    "explanation": "Астибо бил пајонски, а потоа римски град на Брегалница.",
+    "en": {
+      "question": "Which Macedonian city was called Astibo in antiquity?",
+      "answer": "Štip",
+      "wrong": [
+        "Strumica",
+        "Veles",
+        "Kočani"
+      ],
+      "explanation": "Astibo was a Paeonian and then a Roman city on the Bregalnica."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кое е старото византиско име на Струмица?",
+    "answer": "Тивериопол",
+    "wrong": [
+      "Лихнидос",
+      "Скупи",
+      "Пелагонија"
+    ],
+    "explanation": "Во Тивериопол, според преданието, пострадале Петнаесетте тивериополски маченици.",
+    "en": {
+      "question": "What is the old Byzantine name of Strumica?",
+      "answer": "Tiberiopolis",
+      "wrong": [
+        "Lychnidos",
+        "Scupi",
+        "Pelagonia"
+      ],
+      "explanation": "According to tradition, the Fifteen Martyrs of Tiberiopolis were killed there."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Како се викал Велес од 1946 до 1996 година?",
+    "answer": "Титов Велес",
+    "wrong": [
+      "Ќуприлија",
+      "Нов Велес",
+      "Вардарски Велес"
+    ],
+    "explanation": "Во отоманско време Велес се викал Ќуприлија.",
+    "en": {
+      "question": "What was Veles called from 1946 to 1996?",
+      "answer": "Titov Veles",
+      "wrong": [
+        "Köprülü",
+        "Nov Veles",
+        "Vardarski Veles"
+      ],
+      "explanation": "In Ottoman times Veles was called Köprülü."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град во отоманско време се викал Монастир (Манастир)?",
+    "answer": "Битола",
+    "wrong": [
+      "Охрид",
+      "Прилеп",
+      "Струга"
+    ],
+    "explanation": "Името доаѓа од бројните манастири во околината на градот.",
+    "en": {
+      "question": "Which city was called Monastir (Manastir) in Ottoman times?",
+      "answer": "Bitola",
+      "wrong": [
+        "Ohrid",
+        "Prilep",
+        "Struga"
+      ],
+      "explanation": "The name comes from the many monasteries around the city."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој град во отоманско време се викал Ускуп?",
+    "answer": "Скопје",
+    "wrong": [
+      "Штип",
+      "Куманово",
+      "Тетово"
+    ],
+    "explanation": "Скопје било важен центар на Скопскиот санџак и Косовскиот вилает.",
+    "en": {
+      "question": "Which city was called Üsküp in Ottoman times?",
+      "answer": "Skopje",
+      "wrong": [
+        "Štip",
+        "Kumanovo",
+        "Tetovo"
+      ],
+      "explanation": "Skopje was an important centre of the Sanjak of Üsküp and the Kosovo Vilayet."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Каде се наоѓа тромеѓето на Македонија, Албанија и Грција?",
+    "answer": "Во Преспанското Езеро",
+    "wrong": [
+      "На Кораб",
+      "Во Охридското Езеро",
+      "На Галичица"
+    ],
+    "explanation": "Преспанското Езеро е единственото езеро што го делат трите држави.",
+    "en": {
+      "question": "Where do the borders of Macedonia, Albania and Greece meet?",
+      "answer": "In Lake Prespa",
+      "wrong": [
+        "On Korab",
+        "In Lake Ohrid",
+        "On Galičica"
+      ],
+      "explanation": "Lake Prespa is the only lake shared by all three countries."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "На која планина се наоѓа тромеѓето на Македонија, Бугарија и Грција?",
+    "answer": "Беласица",
+    "wrong": [
+      "Осогово",
+      "Кожуф",
+      "Огражден"
+    ],
+    "explanation": "Тромеѓето е на врвот Тумба.",
+    "en": {
+      "question": "On which mountain do the borders of Macedonia, Bulgaria and Greece meet?",
+      "answer": "Belasica",
+      "wrong": [
+        "Osogovo",
+        "Kožuf",
+        "Ogražden"
+      ],
+      "explanation": "The three borders meet at the peak of Tumba."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку е висок Милениумскиот крст на Водно?",
+    "answer": "66 m",
+    "wrong": [
+      "33 m",
+      "100 m",
+      "12 m"
+    ],
+    "explanation": "Крстот е поставен во 2002 година, за двилјадагодишнината на христијанството.",
+    "en": {
+      "question": "How high is the Millennium Cross on Vodno?",
+      "answer": "66 m",
+      "wrong": [
+        "33 m",
+        "100 m",
+        "12 m"
+      ],
+      "explanation": "The cross was put up in 2002 to mark two thousand years of Christianity."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Во која година е прогласен Националниот парк Маврово?",
+    "answer": "1949",
+    "wrong": [
+      "1948",
+      "1958",
+      "2021"
+    ],
+    "explanation": "Пелистер е прогласен во 1948, а Галичица во 1958 година.",
+    "en": {
+      "question": "In which year was Mavrovo National Park declared?",
+      "answer": "1949",
+      "wrong": [
+        "1948",
+        "1958",
+        "2021"
+      ],
+      "explanation": "Pelister was declared in 1948 and Galičica in 1958."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колкава е најголемата длабочина на Дојранското Езеро?",
+    "answer": "Околу 10 m",
+    "wrong": [
+      "Околу 50 m",
+      "Околу 150 m",
+      "Околу 288 m"
+    ],
+    "explanation": "Поради малата длабочина езерото е многу чувствително на сушни години.",
+    "en": {
+      "question": "What is the greatest depth of Lake Dojran?",
+      "answer": "About 10 m",
+      "wrong": [
+        "About 50 m",
+        "About 150 m",
+        "About 288 m"
+      ],
+      "explanation": "Because it is so shallow, the lake is very sensitive to dry years."
+    }
+  },
+  {
+    "category": "Градови",
+    "question": "Кој е вториот најголем град во Македонија според пописот од 2021 година?",
+    "answer": "Куманово",
+    "wrong": [
+      "Битола",
+      "Тетово",
+      "Прилеп"
+    ],
+    "explanation": "Куманово има околу 75.000 жители, малку повеќе од Битола.",
+    "en": {
+      "question": "What is the second-largest city in Macedonia according to the 2021 census?",
+      "answer": "Kumanovo",
+      "wrong": [
+        "Bitola",
+        "Tetovo",
+        "Prilep"
+      ],
+      "explanation": "Kumanovo has about 75,000 inhabitants, slightly more than Bitola."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Во кое море на крајот се влева водата од Охридското Езеро?",
+    "answer": "Јадранското Море",
+    "wrong": [
+      "Егејското Море",
+      "Црното Море",
+      "Јонското Море"
+    ],
+    "explanation": "Преку Црн Дрим водата стигнува во Албанија, а потоа во Јадранското Море.",
+    "en": {
+      "question": "Into which sea does the water of Lake Ohrid finally flow?",
+      "answer": "The Adriatic Sea",
+      "wrong": [
+        "The Aegean Sea",
+        "The Black Sea",
+        "The Ionian Sea"
+      ],
+      "explanation": "Through the Crn Drim the water reaches Albania and then the Adriatic Sea."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Кое е најголемото глечерско езеро на Шар Планина?",
+    "answer": "Боговинско Езеро",
+    "wrong": [
+      "Големо Езеро",
+      "Мавровско Езеро",
+      "Црно Езеро"
+    ],
+    "explanation": "Боговинското Езеро е на над 1.900 m надморска височина.",
+    "en": {
+      "question": "What is the largest glacial lake on Šar Planina?",
+      "answer": "Lake Bogovinje",
+      "wrong": [
+        "Golemo Ezero",
+        "Lake Mavrovo",
+        "Crno Ezero"
+      ],
+      "explanation": "Lake Bogovinje is more than 1,900 m above sea level."
+    }
+  },
+  {
+    "category": "Географија",
+    "question": "Колку е долго Охридското Езеро, од Струга до Свети Наум?",
+    "answer": "Околу 30 km",
+    "wrong": [
+      "Околу 10 km",
+      "Околу 60 km",
+      "Околу 100 km"
+    ],
+    "explanation": "Најголемата ширина на езерото е околу 15 km.",
+    "en": {
+      "question": "How long is Lake Ohrid, from Struga to Saint Naum?",
+      "answer": "About 30 km",
+      "wrong": [
+        "About 10 km",
+        "About 60 km",
+        "About 100 km"
+      ],
+      "explanation": "The greatest width of the lake is about 15 km."
+    }
+  }
+]

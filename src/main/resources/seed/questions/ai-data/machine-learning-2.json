@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Матрица на забуна",
+    "question": "TP = 40, FP = 10. Колкава е прецизноста?",
+    "answer": "80%",
+    "wrong": [
+      "40%",
+      "20%",
+      "75%"
+    ],
+    "explanation": "40 / (40 + 10) = 0,8.",
+    "en": {
+      "question": "TP = 40, FP = 10. What is the precision?",
+      "answer": "80%",
+      "wrong": [
+        "40%",
+        "20%",
+        "75%"
+      ],
+      "explanation": "40 / (40 + 10) = 0.8."
+    }
+  },
+  {
+    "category": "Матрица на забуна",
+    "question": "TP = 40, FN = 60. Колкав е одѕивот (recall)?",
+    "answer": "40%",
+    "wrong": [
+      "60%",
+      "67%",
+      "80%"
+    ],
+    "explanation": "40 / (40 + 60) = 0,4.",
+    "en": {
+      "question": "TP = 40, FN = 60. What is the recall?",
+      "answer": "40%",
+      "wrong": [
+        "60%",
+        "67%",
+        "80%"
+      ],
+      "explanation": "40 / (40 + 60) = 0.4."
+    }
+  },
+  {
+    "category": "Матрица на забуна",
+    "question": "TP = 30, TN = 50, FP = 10, FN = 10. Колкава е точноста?",
+    "answer": "80%",
+    "wrong": [
+      "75%",
+      "60%",
+      "90%"
+    ],
+    "explanation": "(30 + 50) / 100 = 0,8.",
+    "en": {
+      "question": "TP = 30, TN = 50, FP = 10, FN = 10. What is the accuracy?",
+      "answer": "80%",
+      "wrong": [
+        "75%",
+        "60%",
+        "90%"
+      ],
+      "explanation": "(30 + 50) / 100 = 0.8."
+    }
+  },
+  {
+    "category": "Матрица на забуна",
+    "question": "Прецизност 0,5 и одѕив 1,0. Колку е F1?",
+    "answer": "0,67",
+    "wrong": [
+      "0,75",
+      "0,5",
+      "1,0"
+    ],
+    "explanation": "2 · 0,5 · 1 / 1,5 ≈ 0,67.",
+    "en": {
+      "question": "Precision is 0.5 and recall 1.0. What is F1?",
+      "answer": "0.67",
+      "wrong": [
+        "0.75",
+        "0.5",
+        "1.0"
+      ],
+      "explanation": "2 · 0.5 · 1 / 1.5 ≈ 0.67."
+    }
+  },
+  {
+    "category": "Матрица на забуна",
+    "question": "Која мерка е најважна кога не смее да се пропушти болен пациент?",
+    "answer": "Одѕив",
+    "wrong": [
+      "Прецизност",
+      "Точност",
+      "Брзина"
+    ],
+    "explanation": "Високиот одѕив значи малку лажно негативни.",
+    "en": {
+      "question": "Which measure matters most when no ill patient may be missed?",
+      "answer": "Recall",
+      "wrong": [
+        "Precision",
+        "Accuracy",
+        "Speed"
+      ],
+      "explanation": "High recall means few false negatives."
+    }
+  },
+  {
+    "category": "Матрица на забуна",
+    "question": "Која мерка е најважна ако секоја лажна пријава за спам е скапа?",
+    "answer": "Прецизност",
+    "wrong": [
+      "Одѕив",
+      "Бројот на примери",
+      "Должината на обуката"
+    ],
+    "explanation": "Високата прецизност значи дека означеното навистина е спам.",
+    "en": {
+      "question": "Which measure matters most if every false spam alarm is costly?",
+      "answer": "Precision",
+      "wrong": [
+        "Recall",
+        "The number of examples",
+        "Training duration"
+      ],
+      "explanation": "High precision means that what is flagged really is spam."
+    }
+  },
+  {
+    "category": "Матрица на забуна",
+    "question": "99% од трансакциите се чесни. Модел секогаш вели „чесна“. Зошто 99% точност заведува?",
+    "answer": "Не открива ниту една измама",
+    "wrong": [
+      "Точноста не може да биде над 95%",
+      "Моделот премногу често јавува измама",
+      "Бројот на трансакции е премал"
+    ],
+    "explanation": "Одѕивот за измамите е 0%.",
+    "en": {
+      "question": "99% of transactions are honest. A model always says \"honest\". Why is 99% accuracy misleading?",
+      "answer": "It detects no fraud at all",
+      "wrong": [
+        "Accuracy cannot exceed 95%",
+        "The model reports fraud too often",
+        "There are too few transactions"
+      ],
+      "explanation": "Recall for fraud is 0%."
+    }
+  },
+  {
+    "category": "Матрица на забуна",
+    "question": "Го зголемуваш прагот од 0,5 на 0,9 за класата „позитивно“. Што обично се случува?",
+    "answer": "Прецизноста расте, а одѕивот опаѓа",
+    "wrong": [
+      "И двете растат",
+      "Прецизноста опаѓа, а одѕивот расте",
+      "Ништо не се менува"
+    ],
+    "explanation": "Само најсигурните случаи се означуваат како позитивни.",
+    "en": {
+      "question": "You raise the threshold for \"positive\" from 0.5 to 0.9. What usually happens?",
+      "answer": "Precision rises and recall falls",
+      "wrong": [
+        "Both rise",
+        "Precision falls and recall rises",
+        "Nothing changes"
+      ],
+      "explanation": "Only the most certain cases are marked positive."
+    }
+  },
+  {
+    "category": "Валидација",
+    "question": "Што е 5-кратна вкрстена валидација?",
+    "answer": "Секој од 5 дела по еднаш служи за проверка",
+    "wrong": [
+      "Моделот се обучува 5 пати на исти податоци",
+      "Податоците се множат со 5",
+      "Пет луѓе ги проверуваат ознаките"
+    ],
+    "explanation": "Резултатот е просек од петте проверки.",
+    "en": {
+      "question": "What is 5-fold cross-validation?",
+      "answer": "Each of 5 parts serves once for validation",
+      "wrong": [
+        "The model is trained 5 times on the same data",
+        "The data is multiplied by 5",
+        "Five people check the labels"
+      ],
+      "explanation": "The result is the average of the five checks."
+    }
+  },
+  {
+    "category": "Валидација",
+    "question": "За што служи валидациското множество, различно од тест-множеството?",
+    "answer": "За избор на модел и поставки",
+    "wrong": [
+      "За конечна непристрасна оценка",
+      "За чување резервна копија",
+      "За прикажување на клиентот"
+    ],
+    "explanation": "Тест-множеството се користи само еднаш, на крај.",
+    "en": {
+      "question": "What is the validation set for, unlike the test set?",
+      "answer": "Choosing the model and its settings",
+      "wrong": [
+        "The final unbiased evaluation",
+        "Keeping a backup copy",
+        "Showing to the client"
+      ],
+      "explanation": "The test set is used only once, at the end."
+    }
+  },
+  {
+    "category": "Валидација",
+    "question": "Просекот за скалирање е пресметан од сите податоци пред поделбата. Каква грешка е тоа?",
+    "answer": "Протекување на информации од тестот",
+    "wrong": [
+      "Делење со нула",
+      "Премала стапка на учење",
+      "Недоволно научување"
+    ],
+    "explanation": "Параметрите за скалирање се пресметуваат само од делот за обука.",
+    "en": {
+      "question": "The scaling mean was computed from all data before splitting. What mistake is it?",
+      "answer": "Leakage of information from the test set",
+      "wrong": [
+        "Division by zero",
+        "Too small a learning rate",
+        "Underfitting"
+      ],
+      "explanation": "Scaling parameters are computed from the training part only."
+    }
+  },
+  {
+    "category": "Валидација",
+    "question": "Предвидуваш цени за утре. Како треба да се подели?",
+    "answer": "Обука на постари, тест на понови податоци",
+    "wrong": [
+      "По случаен избор без оглед на датумот",
+      "Обука на понови, тест на постари податоци",
+      "Според големината на цената"
+    ],
+    "explanation": "Случајна поделба би му ја „покажала“ иднината на моделот.",
+    "en": {
+      "question": "You predict tomorrow's prices. How should the data be split?",
+      "answer": "Train on older, test on newer data",
+      "wrong": [
+        "Randomly, regardless of the date",
+        "Train on newer, test on older data",
+        "By the size of the price"
+      ],
+      "explanation": "A random split would show the model the future."
+    }
+  },
+  {
+    "category": "Валидација",
+    "question": "Имаш 5% позитивни примери. Зошто стратифицирана поделба?",
+    "answer": "За секој дел да има приближно 5% позитивни",
+    "wrong": [
+      "За сите позитивни да бидат во тестот",
+      "За бројот на примери да се удвои",
+      "За ознаките да се сокријат од моделот"
+    ],
+    "explanation": "Инаку некој дел може да остане без позитивни примери.",
+    "en": {
+      "question": "You have 5% positive examples. Why use a stratified split?",
+      "answer": "So that each part has about 5% positives",
+      "wrong": [
+        "So that all positives are in the test",
+        "To double the number of examples",
+        "To hide the labels from the model"
+      ],
+      "explanation": "Otherwise some part might have no positives at all."
+    }
+  },
+  {
+    "category": "Валидација",
+    "question": "Исти пациенти имаат по 10 снимки во обуката и во тестот. Што е проблемот?",
+    "answer": "Моделот може да го препознае пациентот наместо болеста",
+    "wrong": [
+      "Снимките се премногу за еден пациент",
+      "Пациентите мора да се анонимни меѓу себе",
+      "Тестот станува потежок од стварноста"
+    ],
+    "explanation": "Сите снимки на еден пациент треба да се во ист дел.",
+    "en": {
+      "question": "The same patients have 10 scans each in both training and test sets. What is the problem?",
+      "answer": "The model may recognise the patient rather than the disease",
+      "wrong": [
+        "There are too many scans per patient",
+        "Patients must be anonymous to each other",
+        "The test becomes harder than reality"
+      ],
+      "explanation": "All scans of one patient should be in the same part."
+    }
+  },
+  {
+    "category": "Валидација",
+    "question": "Што прави `GridSearchCV`?",
+    "answer": "Проба комбинации на поставки со вкрстена валидација",
+    "wrong": [
+      "Црта мрежа врз графикот на податоците",
+      "Ги пребарува дупликатите во табелата",
+      "Ја дели табелата на еднакви квадрати"
+    ],
+    "explanation": "Ја враќа комбинацијата со најдобар просечен резултат.",
+    "en": {
+      "question": "What does `GridSearchCV` do?",
+      "answer": "Tries combinations of settings with cross-validation",
+      "wrong": [
+        "Draws a grid over the data chart",
+        "Searches for duplicates in the table",
+        "Splits the table into equal squares"
+      ],
+      "explanation": "It returns the combination with the best average score."
+    }
+  },
+  {
+    "category": "Подготовка на податоци",
+    "question": "Како се кодира „боја“ (црвена, сина, зелена) со one-hot?",
+    "answer": "Три колони со 0 и 1",
+    "wrong": [
+      "Една колона со 1, 2 и 3",
+      "Една колона со просек",
+      "Три колони со имиња"
+    ],
+    "explanation": "Така не се внесува лажен редослед меѓу боите.",
+    "en": {
+      "question": "How is \"colour\" (red, blue, green) one-hot encoded?",
+      "answer": "Three columns with 0 and 1",
+      "wrong": [
+        "One column with 1, 2 and 3",
+        "One column with the mean",
+        "Three columns with names"
+      ],
+      "explanation": "This avoids a false order among the colours."
+    }
+  },
+  {
+    "category": "Подготовка на податоци",
+    "question": "Вредност 70, просек 50, стандардна девијација 10. Колкава е стандардизираната вредност?",
+    "answer": "2",
+    "wrong": [
+      "20",
+      "0,7",
+      "7"
+    ],
+    "explanation": "(70 − 50) / 10 = 2.",
+    "en": {
+      "question": "A value of 70, mean 50, standard deviation 10. What is the standardised value?",
+      "answer": "2",
+      "wrong": [
+        "20",
+        "0.7",
+        "7"
+      ],
+      "explanation": "(70 − 50) / 10 = 2."
+    }
+  },
+  {
+    "category": "Подготовка на податоци",
+    "question": "Min-max скалирање: минимум 20, максимум 120. Што станува 70?",
+    "answer": "0,5",
+    "wrong": [
+      "0,7",
+      "0,58",
+      "50"
+    ],
+    "explanation": "(70 − 20) / (120 − 20) = 0,5.",
+    "en": {
+      "question": "Min–max scaling: minimum 20, maximum 120. What does 70 become?",
+      "answer": "0.5",
+      "wrong": [
+        "0.7",
+        "0.58",
+        "50"
+      ],
+      "explanation": "(70 − 20) / (120 − 20) = 0.5."
+    }
+  },
+  {
+    "category": "Подготовка на податоци",
+    "question": "Зошто k-NN бара скалирање кога има плата (до 100 000) и возраст (до 90)?",
+    "answer": "Платата би го одредила речиси целото растојание",
+    "wrong": [
+      "k-NN работи само со броеви под 1",
+      "Возраста мора да биде цел број",
+      "Скалирањето ги брише погрешните вредности"
+    ],
+    "explanation": "Дрвата на одлуки, напротив, не бараат скалирање.",
+    "en": {
+      "question": "Why does k-NN need scaling with salary (up to 100,000) and age (up to 90)?",
+      "answer": "Salary would determine nearly the whole distance",
+      "wrong": [
+        "k-NN works only with numbers below 1",
+        "Age must be a whole number",
+        "Scaling deletes wrong values"
+      ],
+      "explanation": "Decision trees, in contrast, need no scaling."
+    }
+  },
+  {
+    "category": "Подготовка на податоци",
+    "question": "Платите се 300, 310, 320, 330 и 5000. Со што е подобро да се пополни недостасувачка плата?",
+    "answer": "Со медијаната",
+    "wrong": [
+      "Со просекот",
+      "Со максимумот",
+      "Со нула"
+    ],
+    "explanation": "Медијаната е 320, а просекот 1252 поради една крајна вредност.",
+    "en": {
+      "question": "The salaries are 300, 310, 320, 330 and 5000. What is a better fill for a missing salary?",
+      "answer": "The median",
+      "wrong": [
+        "The mean",
+        "The maximum",
+        "Zero"
+      ],
+      "explanation": "The median is 320, while the mean is 1252 due to one extreme value."
+    }
+  },
+  {
+    "category": "Подготовка на податоци",
+    "question": "Од датумот на купување сакаш подобар влез за моделот. Што е корисна нова карактеристика?",
+    "answer": "Ден во неделата",
+    "wrong": [
+      "Бројот на букви во датумот",
+      "Датумот напишан наназад",
+      "Бојата на календарот"
+    ],
+    "explanation": "Продажбата често се разликува во работни денови и викенд.",
+    "en": {
+      "question": "You want a better model input from the purchase date. What is a useful new feature?",
+      "answer": "The day of the week",
+      "wrong": [
+        "The number of letters in the date",
+        "The date written backwards",
+        "The calendar's colour"
+      ],
+      "explanation": "Sales often differ between working days and weekends."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Што дава логистичката регресија како излез?",
+    "answer": "Веројатност меѓу 0 и 1",
+    "wrong": [
+      "Кој било реален број",
+      "Група без ознака",
+      "Дрво со прашања"
+    ],
+    "explanation": "Иако се вика регресија, се користи за класификација.",
+    "en": {
+      "question": "What does logistic regression output?",
+      "answer": "A probability between 0 and 1",
+      "wrong": [
+        "Any real number",
+        "A group without a label",
+        "A tree of questions"
+      ],
+      "explanation": "Despite its name, it is used for classification."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Што бара методот на потпорни вектори (SVM)?",
+    "answer": "Граница со најголемо растојание до класите",
+    "wrong": [
+      "Најкратка патека низ сите точки",
+      "Просек на сите примери",
+      "Најголема група точки"
+    ],
+    "explanation": "Точките најблиску до границата се потпорни вектори.",
+    "en": {
+      "question": "What does a support vector machine (SVM) look for?",
+      "answer": "The boundary with the largest margin to the classes",
+      "wrong": [
+        "The shortest path through all points",
+        "The average of all examples",
+        "The largest group of points"
+      ],
+      "explanation": "The points closest to the boundary are the support vectors."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Кај k-NN, што се случува со k = 1?",
+    "answer": "Моделот е многу чувствителен на погрешни примери",
+    "wrong": [
+      "Моделот секогаш ја дава најчестата класа",
+      "Моделот не може да класифицира ништо",
+      "Моделот го користи просекот на сите точки"
+    ],
+    "explanation": "Преголемо k, пак, премногу ги изедначува разликите.",
+    "en": {
+      "question": "In k-NN, what happens with k = 1?",
+      "answer": "The model is very sensitive to wrong examples",
+      "wrong": [
+        "The model always gives the most common class",
+        "The model cannot classify anything",
+        "The model uses the average of all points"
+      ],
+      "explanation": "Too large a k smooths out the differences too much."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Јазол има 5 позитивни и 5 негативни примери. Колкава е Џини-нечистотијата?",
+    "answer": "0,5",
+    "wrong": [
+      "0",
+      "1",
+      "0,25"
+    ],
+    "explanation": "1 − (0,5² + 0,5²) = 0,5, најголемата за две класи.",
+    "en": {
+      "question": "A node has 5 positive and 5 negative examples. What is its Gini impurity?",
+      "answer": "0.5",
+      "wrong": [
+        "0",
+        "1",
+        "0.25"
+      ],
+      "explanation": "1 − (0.5² + 0.5²) = 0.5, the maximum for two classes."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Јазол содржи само примери од една класа. Колкава е ентропијата?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "0,5",
+      "2"
+    ],
+    "explanation": "Нема неизвесност, па натамошна поделба не треба.",
+    "en": {
+      "question": "A node contains examples of a single class. What is its entropy?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "0.5",
+        "2"
+      ],
+      "explanation": "There is no uncertainty, so no further split is needed."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Во што се разликуваат bagging и boosting?",
+    "answer": "Bagging обучува независно, boosting секвенцијално врз грешките",
+    "wrong": [
+      "Bagging користи еден модел, boosting ниеден",
+      "Bagging е за слики, boosting само за текст",
+      "Bagging е постар, инаку се исти"
+    ],
+    "explanation": "Случајната шума е bagging, а XGBoost boosting.",
+    "en": {
+      "question": "How do bagging and boosting differ?",
+      "answer": "Bagging trains independently, boosting sequentially on errors",
+      "wrong": [
+        "Bagging uses one model, boosting uses none",
+        "Bagging is for images, boosting only for text",
+        "Bagging is older, otherwise they are the same"
+      ],
+      "explanation": "A random forest is bagging, XGBoost is boosting."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Зошто секое дрво во случајна шума гледа случаен дел од карактеристиките?",
+    "answer": "За дрвата да не бидат премногу слични",
+    "wrong": [
+      "За да се скријат лични податоци",
+      "За секое дрво да биде најточно можно",
+      "За да нема потреба од ознаки"
+    ],
+    "explanation": "Просекот на различни модели повеќе ја намалува грешката.",
+    "en": {
+      "question": "Why does each tree in a random forest see a random subset of features?",
+      "answer": "So that the trees are not too similar",
+      "wrong": [
+        "To hide personal data",
+        "To make every tree as accurate as possible",
+        "So that labels are not needed"
+      ],
+      "explanation": "Averaging different models reduces the error more."
+    }
+  },
+  {
+    "category": "Модели",
+    "question": "Зошто се ограничува длабочината на дрво на одлуки?",
+    "answer": "За да се намали пренаучувањето",
+    "wrong": [
+      "За да се зголеми бројот на класи",
+      "За да работи без податоци",
+      "За да се избегне скалирање"
+    ],
+    "explanation": "Предлабоко дрво може да направи лист за секој пример.",
+    "en": {
+      "question": "Why is a decision tree's depth limited?",
+      "answer": "To reduce overfitting",
+      "wrong": [
+        "To increase the number of classes",
+        "To work without data",
+        "To avoid scaling"
+      ],
+      "explanation": "A tree that is too deep may make a leaf for every example."
+    }
+  },
+  {
+    "category": "Учење на параметри",
+    "question": "Што мери функцијата на загуба?",
+    "answer": "Колку предвидувањата отстапуваат од точните",
+    "wrong": [
+      "Колку време трае обуката",
+      "Колку податоци се изгубени",
+      "Колку чини серверот"
+    ],
+    "explanation": "Обуката бара параметри со најмала загуба.",
+    "en": {
+      "question": "What does a loss function measure?",
+      "answer": "How far predictions are from the correct answers",
+      "wrong": [
+        "How long training takes",
+        "How much data was lost",
+        "How much the server costs"
+      ],
+      "explanation": "Training looks for parameters with the smallest loss."
+    }
+  },
+  {
+    "category": "Учење на параметри",
+    "question": "Грешките се 1, −2 и 3. Колкава е средната квадратна грешка (MSE)?",
+    "answer": "Приближно 4,67",
+    "wrong": [
+      "2",
+      "0,67",
+      "14"
+    ],
+    "explanation": "(1 + 4 + 9) / 3 = 14 / 3.",
+    "en": {
+      "question": "The errors are 1, −2 and 3. What is the mean squared error (MSE)?",
+      "answer": "About 4.67",
+      "wrong": [
+        "2",
+        "0.67",
+        "14"
+      ],
+      "explanation": "(1 + 4 + 9) / 3 = 14 / 3."
+    }
+  },
+  {
+    "category": "Учење на параметри",
+    "question": "Зошто MSE посилно ги казнува големите грешки од MAE?",
+    "answer": "Грешката се квадрира",
+    "wrong": [
+      "Грешката се дели со бројот на примери",
+      "Негативните грешки се занемаруваат",
+      "Се зема само најголемата"
+    ],
+    "explanation": "Грешка од 10 придонесува 100 наместо 10.",
+    "en": {
+      "question": "Why does MSE punish large errors more than MAE?",
+      "answer": "The error is squared",
+      "wrong": [
+        "The error is divided by the number of examples",
+        "Negative errors are ignored",
+        "Only the largest is taken"
+      ],
+      "explanation": "An error of 10 contributes 100 instead of 10."
+    }
+  },
+  {
+    "category": "Учење на параметри",
+    "question": "Тежината е 2, градиентот 4, стапката на учење 0,1. Колкава е новата тежина?",
+    "answer": "1,6",
+    "wrong": [
+      "2,4",
+      "1,9",
+      "−2"
+    ],
+    "explanation": "2 − 0,1 · 4 = 1,6.",
+    "en": {
+      "question": "The weight is 2, the gradient 4, the learning rate 0.1. What is the new weight?",
+      "answer": "1.6",
+      "wrong": [
+        "2.4",
+        "1.9",
+        "−2"
+      ],
+      "explanation": "2 − 0.1 · 4 = 1.6."
+    }
+  },
+  {
+    "category": "Учење на параметри",
+    "question": "Загубата скока горе-долу и расте. Што е најверојатната причина?",
+    "answer": "Преголема стапка на учење",
+    "wrong": [
+      "Премала стапка на учење",
+      "Премногу податоци",
+      "Премалку класи"
+    ],
+    "explanation": "Чекорите го прескокнуваат минимумот.",
+    "en": {
+      "question": "The loss jumps up and down and grows. What is the most likely cause?",
+      "answer": "Too large a learning rate",
+      "wrong": [
+        "Too small a learning rate",
+        "Too much data",
+        "Too few classes"
+      ],
+      "explanation": "The steps jump over the minimum."
+    }
+  },
+  {
+    "category": "Учење на параметри",
+    "question": "Каков ефект има L1-регуларизацијата (Lasso)?",
+    "answer": "Некои тежини ги прави точно нула",
+    "wrong": [
+      "Сите тежини ги прави еднакви",
+      "Ги зголемува сите тежини двојно",
+      "Ги брише примерите со голема грешка"
+    ],
+    "explanation": "Затоа служи и за избор на карактеристики.",
+    "en": {
+      "question": "What effect does L1 regularisation (Lasso) have?",
+      "answer": "It makes some weights exactly zero",
+      "wrong": [
+        "It makes all weights equal",
+        "It doubles all the weights",
+        "It deletes examples with large errors"
+      ],
+      "explanation": "It therefore also serves for feature selection."
+    }
+  },
+  {
+    "category": "Учење на параметри",
+    "question": "Што е хиперпараметар?",
+    "answer": "Поставка избрана пред обуката",
+    "wrong": [
+      "Тежина научена од податоците",
+      "Најголемата вредност во табелата",
+      "Точноста на тестот"
+    ],
+    "explanation": "На пример k кај k-NN или длабочината на дрвото.",
+    "en": {
+      "question": "What is a hyperparameter?",
+      "answer": "A setting chosen before training",
+      "wrong": [
+        "A weight learned from data",
+        "The largest value in the table",
+        "The test accuracy"
+      ],
+      "explanation": "For example k in k-NN or the depth of a tree."
+    }
+  },
+  {
+    "category": "Ненадгледувано учење",
+    "question": "Кои два чекора ги повторува k-means?",
+    "answer": "Доделување на точки и поместување на центрите",
+    "wrong": [
+      "Сортирање и бришење на точките",
+      "Делење и множење на растојанијата",
+      "Обука и тестирање со ознаки"
+    ],
+    "explanation": "Завршува кога центрите повеќе не се менуваат.",
+    "en": {
+      "question": "Which two steps does k-means repeat?",
+      "answer": "Assigning points and moving the centres",
+      "wrong": [
+        "Sorting and deleting points",
+        "Dividing and multiplying distances",
+        "Training and testing with labels"
+      ],
+      "explanation": "It ends when the centres no longer move."
+    }
+  },
+  {
+    "category": "Ненадгледувано учење",
+    "question": "Точките 1, 2, 3 се во една група. Каде ќе биде новиот центар?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "6"
+    ],
+    "explanation": "Центарот е просек на точките.",
+    "en": {
+      "question": "Points 1, 2 and 3 are in one group. Where will the new centre be?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "6"
+      ],
+      "explanation": "The centre is the mean of the points."
+    }
+  },
+  {
+    "category": "Ненадгледувано учење",
+    "question": "За што служи методот „лакт“ (elbow)?",
+    "answer": "За избор на бројот на групи k",
+    "wrong": [
+      "За избор на стапка на учење",
+      "За отстранување на дупликати",
+      "За мерење прецизност"
+    ],
+    "explanation": "Се бара точката по која грешката опаѓа само малку.",
+    "en": {
+      "question": "What is the elbow method for?",
+      "answer": "Choosing the number of clusters k",
+      "wrong": [
+        "Choosing the learning rate",
+        "Removing duplicates",
+        "Measuring precision"
+      ],
+      "explanation": "You look for the point after which the error drops only slightly."
+    }
+  },
+  {
+    "category": "Ненадгледувано учење",
+    "question": "Што прави PCA?",
+    "answer": "Го намалува бројот на димензии со најмала загуба на варијанса",
+    "wrong": [
+      "Ги дели податоците на обука и тест",
+      "Ги пополнува празните вредности со просек",
+      "Доделува ознаки на необележани примери"
+    ],
+    "explanation": "Новите оски се правци со најголема варијанса.",
+    "en": {
+      "question": "What does PCA do?",
+      "answer": "It reduces dimensions while losing the least variance",
+      "wrong": [
+        "It splits data into training and test sets",
+        "It fills empty values with the mean",
+        "It assigns labels to unlabelled examples"
+      ],
+      "explanation": "The new axes are the directions of greatest variance."
+    }
+  },
+  {
+    "category": "Ненадгледувано учење",
+    "question": "Која е предноста на DBSCAN пред k-means?",
+    "answer": "Наоѓа групи со неправилен облик и издвоени точки",
+    "wrong": [
+      "Секогаш наоѓа точно две групи во податоците",
+      "Не користи растојание меѓу точките",
+      "Работи само со означени примери"
+    ],
+    "explanation": "Не мора однапред да се зададе бројот на групи.",
+    "en": {
+      "question": "What is an advantage of DBSCAN over k-means?",
+      "answer": "It finds irregularly shaped clusters and outliers",
+      "wrong": [
+        "It always finds exactly two clusters in the data",
+        "It uses no distance between points",
+        "It works only with labelled examples"
+      ],
+      "explanation": "The number of clusters need not be given in advance."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Што не е во ред?\n```\nmodel.fit(X_test, y_test)\nprint(model.score(X_test, y_test))\n```",
+    "answer": "Моделот се обучува и оценува на исти податоци",
+    "wrong": [
+      "Методот score не постои во scikit-learn",
+      "Прво мора да се повика predict",
+      "y_test мора да биде текст"
+    ],
+    "explanation": "Треба `fit` на X_train, а `score` на X_test.",
+    "en": {
+      "question": "What is wrong here?\n```\nmodel.fit(X_test, y_test)\nprint(model.score(X_test, y_test))\n```",
+      "answer": "The model is trained and scored on the same data",
+      "wrong": [
+        "The score method does not exist in scikit-learn",
+        "predict must be called first",
+        "y_test must be text"
+      ],
+      "explanation": "Use `fit` on X_train and `score` on X_test."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Од 100 дијагнози 95 се здрави. Како може да се ублажи нерамнотежата?",
+    "answer": "Поголема тежина на ретката класа",
+    "wrong": [
+      "Бришење на сите болни примери",
+      "Оценување само според точноста",
+      "Помал број на карактеристики"
+    ],
+    "explanation": "Може и повторно земање примероци од ретката класа.",
+    "en": {
+      "question": "Of 100 diagnoses 95 are healthy. How can the imbalance be eased?",
+      "answer": "A larger weight for the rare class",
+      "wrong": [
+        "Deleting all ill examples",
+        "Judging only by accuracy",
+        "Fewer features"
+      ],
+      "explanation": "Resampling the rare class is another option."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Продажбата на сладолед и бројот на давења растат заедно. Што значи тоа?",
+    "answer": "Двете ги предизвикува топлото време",
+    "wrong": [
+      "Сладоледот предизвикува давење",
+      "Давењето ја зголемува продажбата",
+      "Податоците мора да се погрешни"
+    ],
+    "explanation": "Поврзаност не е исто што и причина.",
+    "en": {
+      "question": "Ice cream sales and drownings rise together. What does it mean?",
+      "answer": "Both are caused by hot weather",
+      "wrong": [
+        "Ice cream causes drowning",
+        "Drowning increases sales",
+        "The data must be wrong"
+      ],
+      "explanation": "Correlation is not the same as causation."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Зошто се фиксира `random_state=42`?",
+    "answer": "За резултатите да може да се повторат",
+    "wrong": [
+      "За моделот да биде поточен",
+      "За да се забрза обуката",
+      "За да се скријат податоците"
+    ],
+    "explanation": "Бројот 42 нема посебно значење, важно е да е ист.",
+    "en": {
+      "question": "Why set `random_state=42`?",
+      "answer": "So that results can be repeated",
+      "wrong": [
+        "To make the model more accurate",
+        "To speed up training",
+        "To hide the data"
+      ],
+      "explanation": "The number 42 has no special meaning; it only has to stay the same."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Моделот е обучен на слики од дневна светлина, а се користи ноќе. Како се вика проблемот?",
+    "answer": "Промена на распределбата на податоците",
+    "wrong": [
+      "Премала стапка на учење",
+      "Мултиколинеарност",
+      "Преголем број класи"
+    ],
+    "explanation": "Се решава со примери од реалните услови на употреба.",
+    "en": {
+      "question": "A model was trained on daylight images but is used at night. What is the problem called?",
+      "answer": "A shift in the data distribution",
+      "wrong": [
+        "Too small a learning rate",
+        "Multicollinearity",
+        "Too many classes"
+      ],
+      "explanation": "It is solved with examples from real conditions of use."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Обуката и валидацијата се подобруваат до 10-та епоха, а потоа валидацијата се влошува. Што да се направи?",
+    "answer": "Да се запре околу 10-та епоха",
+    "wrong": [
+      "Да се обучува уште 100 епохи",
+      "Да се избрише валидациското множество",
+      "Да се зголеми бројот на класи"
+    ],
+    "explanation": "Ова се вика рано запирање.",
+    "en": {
+      "question": "Training and validation improve until epoch 10, then validation gets worse. What should be done?",
+      "answer": "Stop around epoch 10",
+      "wrong": [
+        "Train for another 100 epochs",
+        "Delete the validation set",
+        "Increase the number of classes"
+      ],
+      "explanation": "This is called early stopping."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Два модела имаат иста точност, но едниот е дрво со 5 прашања, а другиот 500 дрва. Кога да се избере првиот?",
+    "answer": "Кога мора да се објасни секоја одлука",
+    "wrong": [
+      "Кога има премногу податоци",
+      "Кога точноста не е важна",
+      "Кога сакаме побавен модел"
+    ],
+    "explanation": "Мало дрво лесно се чита и се проверува.",
+    "en": {
+      "question": "Two models are equally accurate, but one is a 5-question tree and the other 500 trees. When choose the first?",
+      "answer": "When every decision must be explained",
+      "wrong": [
+        "When there is too much data",
+        "When accuracy does not matter",
+        "When we want a slower model"
+      ],
+      "explanation": "A small tree is easy to read and check."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Имаш 50 примери и 2000 карактеристики. Кој е главниот ризик?",
+    "answer": "Пренаучување",
+    "wrong": [
+      "Недоволно меморија за 50 реда",
+      "Предолго предвидување",
+      "Премногу класи"
+    ],
+    "explanation": "Со многу карактеристики лесно се наоѓаат случајни шеми.",
+    "en": {
+      "question": "You have 50 examples and 2000 features. What is the main risk?",
+      "answer": "Overfitting",
+      "wrong": [
+        "Not enough memory for 50 rows",
+        "Too slow prediction",
+        "Too many classes"
+      ],
+      "explanation": "With many features, chance patterns are easily found."
+    }
+  },
+  {
+    "category": "Практика",
+    "question": "Која мерка покажува колкав дел од варијансата објаснува регресискиот модел?",
+    "answer": "R²",
+    "wrong": [
+      "F1",
+      "Одѕив",
+      "Џини"
+    ],
+    "explanation": "R² = 0,8 значи дека е објаснета 80% од варијансата.",
+    "en": {
+      "question": "Which measure shows how much of the variance a regression model explains?",
+      "answer": "R²",
+      "wrong": [
+        "F1",
+        "Recall",
+        "Gini"
+      ],
+      "explanation": "R² = 0.8 means that 80% of the variance is explained."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Периоден систем",
+    "question": "Колку валентни електрони има елемент од група 1?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "7",
+      "8"
+    ],
+    "explanation": "Затоа лесно создава јон 1+.",
+    "en": {
+      "question": "How many valence electrons does a group 1 element have?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "7",
+        "8"
+      ],
+      "explanation": "So it easily forms a 1+ ion."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Колку валентни електрони имаат халогените?",
+    "answer": "7",
+    "wrong": [
+      "1",
+      "8",
+      "5"
+    ],
+    "explanation": "Им недостига еден до полна обвивка.",
+    "en": {
+      "question": "How many valence electrons do halogens have?",
+      "answer": "7",
+      "wrong": [
+        "1",
+        "8",
+        "5"
+      ],
+      "explanation": "They lack one for a full shell."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Како се викаат елементите од група 2?",
+    "answer": "Земноалкални метали",
+    "wrong": [
+      "Алкални метали",
+      "Халогени",
+      "Лантаноиди"
+    ],
+    "explanation": "Берилиум, магнезиум, калциум...",
+    "en": {
+      "question": "What are the group 2 elements called?",
+      "answer": "Alkaline earth metals",
+      "wrong": [
+        "Alkali metals",
+        "Halogens",
+        "Lanthanides"
+      ],
+      "explanation": "Beryllium, magnesium, calcium..."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Што се случува со радиусот на атомот надолу по група?",
+    "answer": "Расте",
+    "wrong": [
+      "Опаѓа",
+      "Не се менува",
+      "Прво опаѓа до нула"
+    ],
+    "explanation": "Се додаваат нови обвивки.",
+    "en": {
+      "question": "What happens to atomic radius down a group?",
+      "answer": "It increases",
+      "wrong": [
+        "It decreases",
+        "It stays the same",
+        "It drops to zero"
+      ],
+      "explanation": "New shells are added."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Што се случува со радиусот на атомот одлево надесно низ периода?",
+    "answer": "Опаѓа",
+    "wrong": [
+      "Расте",
+      "Не се менува",
+      "Се удвојува"
+    ],
+    "explanation": "Поголем полнеж во јадрото ги привлекува електроните.",
+    "en": {
+      "question": "What happens to atomic radius from left to right across a period?",
+      "answer": "It decreases",
+      "wrong": [
+        "It increases",
+        "It stays the same",
+        "It doubles"
+      ],
+      "explanation": "A greater nuclear charge pulls electrons in."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кои елементи се во средината на периодниот систем (групи 3–12)?",
+    "answer": "Преодни метали",
+    "wrong": [
+      "Халогени",
+      "Благородни гасови",
+      "Алкални метали"
+    ],
+    "explanation": "Железо, бакар, злато...",
+    "en": {
+      "question": "Which elements are in the middle of the table (groups 3–12)?",
+      "answer": "Transition metals",
+      "wrong": [
+        "Halogens",
+        "Noble gases",
+        "Alkali metals"
+      ],
+      "explanation": "Iron, copper, gold..."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Во која периода е натриумот (Na, Z = 11)?",
+    "answer": "Трета",
+    "wrong": [
+      "Прва",
+      "Втора",
+      "Четврта"
+    ],
+    "explanation": "Обвивки 2, 8, 1.",
+    "en": {
+      "question": "In which period is sodium (Na, Z = 11)?",
+      "answer": "Third",
+      "wrong": [
+        "First",
+        "Second",
+        "Fourth"
+      ],
+      "explanation": "Shells 2, 8, 1."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Колку неутрони има атомот натриум-23 (Z = 11)?",
+    "answer": "12",
+    "wrong": [
+      "11",
+      "23",
+      "34"
+    ],
+    "explanation": "23 − 11.",
+    "en": {
+      "question": "How many neutrons does sodium-23 (Z = 11) have?",
+      "answer": "12",
+      "wrong": [
+        "11",
+        "23",
+        "34"
+      ],
+      "explanation": "23 − 11."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Менделеев оставил празни места во системот бидејќи:",
+    "answer": "предвидел неоткриени елементи",
+    "wrong": [
+      "немал мастило",
+      "броел погрешно",
+      "сакал украс"
+    ],
+    "explanation": "Галиумот и германиумот го потврдиле предвидувањето.",
+    "en": {
+      "question": "Mendeleev left gaps in his table because he:",
+      "answer": "predicted undiscovered elements",
+      "wrong": [
+        "ran out of ink",
+        "miscounted",
+        "wanted decoration"
+      ],
+      "explanation": "Gallium and germanium confirmed his prediction."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Електронската конфигурација 2, 8, 7 е на:",
+    "answer": "хлор",
+    "wrong": [
+      "натриум",
+      "аргон",
+      "сулфур"
+    ],
+    "explanation": "Z = 17.",
+    "en": {
+      "question": "The electron arrangement 2, 8, 7 belongs to:",
+      "answer": "chlorine",
+      "wrong": [
+        "sodium",
+        "argon",
+        "sulfur"
+      ],
+      "explanation": "Z = 17."
+    }
+  },
+  {
+    "category": "Јони и врски",
+    "question": "Каков јон создава магнезиумот?",
+    "answer": "Mg²⁺",
+    "wrong": [
+      "Mg⁺",
+      "Mg²⁻",
+      "Mg³⁺"
+    ],
+    "explanation": "Губи два електрона.",
+    "en": {
+      "question": "What ion does magnesium form?",
+      "answer": "Mg²⁺",
+      "wrong": [
+        "Mg⁺",
+        "Mg²⁻",
+        "Mg³⁺"
+      ],
+      "explanation": "It loses two electrons."
+    }
+  },
+  {
+    "category": "Јони и врски",
+    "question": "Каков јон создава кислородот?",
+    "answer": "O²⁻",
+    "wrong": [
+      "O²⁺",
+      "O⁻",
+      "O³⁻"
+    ],
+    "explanation": "Прима два електрона.",
+    "en": {
+      "question": "What ion does oxygen form?",
+      "answer": "O²⁻",
+      "wrong": [
+        "O²⁺",
+        "O⁻",
+        "O³⁻"
+      ],
+      "explanation": "It gains two electrons."
+    }
+  },
+  {
+    "category": "Јони и врски",
+    "question": "Која е формулата на алуминиум оксид (Al³⁺, O²⁻)?",
+    "answer": "Al₂O₃",
+    "wrong": [
+      "Al₃O₂",
+      "AlO",
+      "AlO₃"
+    ],
+    "explanation": "Полнежите: 2 · 3 = 3 · 2.",
+    "en": {
+      "question": "What is the formula of aluminium oxide (Al³⁺, O²⁻)?",
+      "answer": "Al₂O₃",
+      "wrong": [
+        "Al₃O₂",
+        "AlO",
+        "AlO₃"
+      ],
+      "explanation": "Charges: 2 · 3 = 3 · 2."
+    }
+  },
+  {
+    "category": "Јони и врски",
+    "question": "Која е формулата на калциум хлорид?",
+    "answer": "CaCl₂",
+    "wrong": [
+      "CaCl",
+      "Ca₂Cl",
+      "CaCl₃"
+    ],
+    "explanation": "Ca²⁺ и два Cl⁻.",
+    "en": {
+      "question": "What is the formula of calcium chloride?",
+      "answer": "CaCl₂",
+      "wrong": [
+        "CaCl",
+        "Ca₂Cl",
+        "CaCl₃"
+      ],
+      "explanation": "Ca²⁺ and two Cl⁻."
+    }
+  },
+  {
+    "category": "Јони и врски",
+    "question": "Во кој вид врска електроните се движат слободно меѓу атомите?",
+    "answer": "Метална",
+    "wrong": [
+      "Јонска",
+      "Ковалентна",
+      "Водородна"
+    ],
+    "explanation": "Затоа металите спроведуваат струја.",
+    "en": {
+      "question": "In which bond do electrons move freely among atoms?",
+      "answer": "Metallic",
+      "wrong": [
+        "Ionic",
+        "Covalent",
+        "Hydrogen"
+      ],
+      "explanation": "So metals conduct electricity."
+    }
+  },
+  {
+    "category": "Јони и врски",
+    "question": "Колку врски најчесто прави јаглеродот?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Има 4 валентни електрони.",
+    "en": {
+      "question": "How many bonds does carbon usually form?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "6"
+      ],
+      "explanation": "It has 4 valence electrons."
+    }
+  },
+  {
+    "category": "Јони и врски",
+    "question": "Каква врска има во молекулата на азот N₂?",
+    "answer": "Тројна",
+    "wrong": [
+      "Единечна",
+      "Двојна",
+      "Јонска"
+    ],
+    "explanation": "Затоа азотот слабо реагира.",
+    "en": {
+      "question": "What bond is in the nitrogen molecule N₂?",
+      "answer": "Triple",
+      "wrong": [
+        "Single",
+        "Double",
+        "Ionic"
+      ],
+      "explanation": "So nitrogen is quite unreactive."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Кој метал е најтврд меѓу чистите метали?",
+    "answer": "Хром",
+    "wrong": [
+      "Злато",
+      "Олово",
+      "Натриум"
+    ],
+    "explanation": "Дава сјајна заштита на челик.",
+    "en": {
+      "question": "Which is the hardest pure metal?",
+      "answer": "Chromium",
+      "wrong": [
+        "Gold",
+        "Lead",
+        "Sodium"
+      ],
+      "explanation": "It gives steel a shiny protective coat."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Кој елемент има највисока точка на топење меѓу металите?",
+    "answer": "Волфрам",
+    "wrong": [
+      "Железо",
+      "Титан",
+      "Платина"
+    ],
+    "explanation": "Околу 3 422 °C.",
+    "en": {
+      "question": "Which metal has the highest melting point?",
+      "answer": "Tungsten",
+      "wrong": [
+        "Iron",
+        "Titanium",
+        "Platinum"
+      ],
+      "explanation": "About 3,422 °C."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Кој метал се топи на дланка (околу 30 °C)?",
+    "answer": "Галиум",
+    "wrong": [
+      "Цинк",
+      "Калај",
+      "Никел"
+    ],
+    "explanation": "Топлината на раката е доволна.",
+    "en": {
+      "question": "Which metal melts in the palm of your hand (about 30 °C)?",
+      "answer": "Gallium",
+      "wrong": [
+        "Zinc",
+        "Tin",
+        "Nickel"
+      ],
+      "explanation": "Body heat is enough."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Кој неметал се чува под вода бидејќи се пали на воздух?",
+    "answer": "Бел фосфор",
+    "wrong": [
+      "Јод",
+      "Графит",
+      "Сулфур"
+    ],
+    "explanation": "Се пали веќе на околу 30–40 °C.",
+    "en": {
+      "question": "Which non-metal is kept under water because it ignites in air?",
+      "answer": "White phosphorus",
+      "wrong": [
+        "Iodine",
+        "Graphite",
+        "Sulfur"
+      ],
+      "explanation": "It ignites at only about 30–40 °C."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Кој халоген е цврст и сублимира во виолетова пареа?",
+    "answer": "Јод",
+    "wrong": [
+      "Хлор",
+      "Бром",
+      "Флуор"
+    ],
+    "explanation": "Кристалите се сивоцрни.",
+    "en": {
+      "question": "Which halogen is solid and sublimes to a violet vapour?",
+      "answer": "Iodine",
+      "wrong": [
+        "Chlorine",
+        "Bromine",
+        "Fluorine"
+      ],
+      "explanation": "Its crystals are grey-black."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Меѓу алкалните метали реактивноста надолу по групата:",
+    "answer": "расте",
+    "wrong": [
+      "опаѓа",
+      "не се менува",
+      "исчезнува"
+    ],
+    "explanation": "Цезиумот е многу побурен од литиумот.",
+    "en": {
+      "question": "Down the alkali metal group reactivity:",
+      "answer": "increases",
+      "wrong": [
+        "decreases",
+        "stays the same",
+        "disappears"
+      ],
+      "explanation": "Caesium is far more violent than lithium."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Меѓу халогените реактивноста надолу по групата:",
+    "answer": "опаѓа",
+    "wrong": [
+      "расте",
+      "не се менува",
+      "станува бесконечна"
+    ],
+    "explanation": "Флуорот е најреактивен.",
+    "en": {
+      "question": "Down the halogen group reactivity:",
+      "answer": "decreases",
+      "wrong": [
+        "increases",
+        "stays the same",
+        "becomes infinite"
+      ],
+      "explanation": "Fluorine is the most reactive."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Кој благороден метал најдолго останува сјаен и се користи во катализатори за автомобили?",
+    "answer": "Платина",
+    "wrong": [
+      "Цинк",
+      "Калај",
+      "Железо"
+    ],
+    "explanation": "Заедно со паладиум и родиум.",
+    "en": {
+      "question": "Which noble metal is used in cars' catalytic converters?",
+      "answer": "Platinum",
+      "wrong": [
+        "Zinc",
+        "Tin",
+        "Iron"
+      ],
+      "explanation": "Together with palladium and rhodium."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Зошто графитот спроведува струја, а дијамантот не?",
+    "answer": "Има слободни електрони меѓу слоевите",
+    "wrong": [
+      "Е потежок",
+      "Содржи метал",
+      "Е течен"
+    ],
+    "explanation": "Секој атом во графитот врзува само три соседи.",
+    "en": {
+      "question": "Why does graphite conduct electricity but diamond not?",
+      "answer": "It has free electrons between layers",
+      "wrong": [
+        "It is heavier",
+        "It contains metal",
+        "It is liquid"
+      ],
+      "explanation": "Each graphite atom bonds only three neighbours."
+    }
+  },
+  {
+    "category": "Својства на елементите",
+    "question": "Кој елемент е најелектронегативен веднаш по флуорот?",
+    "answer": "Кислород",
+    "wrong": [
+      "Хлор",
+      "Азот",
+      "Јаглерод"
+    ],
+    "explanation": "Вредност околу 3,4.",
+    "en": {
+      "question": "Which element is the most electronegative after fluorine?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Chlorine",
+        "Nitrogen",
+        "Carbon"
+      ],
+      "explanation": "A value of about 3.4."
+    }
+  },
+  {
+    "category": "Пламени и докажување",
+    "question": "Која боја на пламенот ја дава калиумот?",
+    "answer": "Светловиолетова",
+    "wrong": [
+      "Жолта",
+      "Зелена",
+      "Црвена"
+    ],
+    "explanation": "Се гледа низ сино стакло.",
+    "en": {
+      "question": "What flame colour does potassium give?",
+      "answer": "Lilac",
+      "wrong": [
+        "Yellow",
+        "Green",
+        "Red"
+      ],
+      "explanation": "It is seen through blue glass."
+    }
+  },
+  {
+    "category": "Пламени и докажување",
+    "question": "Која боја на пламенот ја дава бакарот?",
+    "answer": "Синозелена",
+    "wrong": [
+      "Црвена",
+      "Жолта",
+      "Виолетова"
+    ],
+    "explanation": "Се користи во огномет.",
+    "en": {
+      "question": "What flame colour does copper give?",
+      "answer": "Blue-green",
+      "wrong": [
+        "Red",
+        "Yellow",
+        "Violet"
+      ],
+      "explanation": "It is used in fireworks."
+    }
+  },
+  {
+    "category": "Пламени и докажување",
+    "question": "Кој метал дава длабоко црвена боја на огнометот?",
+    "answer": "Стронциум",
+    "wrong": [
+      "Натриум",
+      "Бариум",
+      "Бакар"
+    ],
+    "explanation": "Бариумот дава зелена.",
+    "en": {
+      "question": "Which metal gives fireworks a deep red colour?",
+      "answer": "Strontium",
+      "wrong": [
+        "Sodium",
+        "Barium",
+        "Copper"
+      ],
+      "explanation": "Barium gives green."
+    }
+  },
+  {
+    "category": "Пламени и докажување",
+    "question": "Како се докажува кислород во епрувета?",
+    "answer": "Тлеечко дрвце повторно се разгорува",
+    "wrong": [
+      "Се слуша „пук“",
+      "Варовата вода се замати",
+      "Станува син"
+    ],
+    "explanation": "„Пук“ е за водород.",
+    "en": {
+      "question": "How is oxygen in a test tube identified?",
+      "answer": "A glowing splint relights",
+      "wrong": [
+        "A \"pop\" is heard",
+        "Limewater turns cloudy",
+        "It turns blue"
+      ],
+      "explanation": "The \"pop\" is for hydrogen."
+    }
+  },
+  {
+    "category": "Пламени и докажување",
+    "question": "Кој гас ја заматува варовата вода?",
+    "answer": "Јаглерод диоксид",
+    "wrong": [
+      "Кислород",
+      "Водород",
+      "Азот"
+    ],
+    "explanation": "Се таложи калциум карбонат.",
+    "en": {
+      "question": "Which gas turns limewater cloudy?",
+      "answer": "Carbon dioxide",
+      "wrong": [
+        "Oxygen",
+        "Hydrogen",
+        "Nitrogen"
+      ],
+      "explanation": "Calcium carbonate precipitates."
+    }
+  },
+  {
+    "category": "Легури",
+    "question": "Од кои метали е бронзата?",
+    "answer": "Бакар и калај",
+    "wrong": [
+      "Бакар и цинк",
+      "Железо и олово",
+      "Злато и сребро"
+    ],
+    "explanation": "По неа е именувано бронзеното време.",
+    "en": {
+      "question": "Which metals make bronze?",
+      "answer": "Copper and tin",
+      "wrong": [
+        "Copper and zinc",
+        "Iron and lead",
+        "Gold and silver"
+      ],
+      "explanation": "The Bronze Age is named after it."
+    }
+  },
+  {
+    "category": "Легури",
+    "question": "Кој елемент го прави челикот нерѓосувачки?",
+    "answer": "Хром",
+    "wrong": [
+      "Олово",
+      "Калциум",
+      "Натриум"
+    ],
+    "explanation": "Создава тенок заштитен оксиден слој.",
+    "en": {
+      "question": "Which element makes steel stainless?",
+      "answer": "Chromium",
+      "wrong": [
+        "Lead",
+        "Calcium",
+        "Sodium"
+      ],
+      "explanation": "It forms a thin protective oxide layer."
+    }
+  },
+  {
+    "category": "Легури",
+    "question": "Златото од 18 карати содржи:",
+    "answer": "75% злато",
+    "wrong": [
+      "18% злато",
+      "100% злато",
+      "50% злато"
+    ],
+    "explanation": "18 од 24 дела.",
+    "en": {
+      "question": "18-carat gold contains:",
+      "answer": "75% gold",
+      "wrong": [
+        "18% gold",
+        "100% gold",
+        "50% gold"
+      ],
+      "explanation": "18 parts of 24."
+    }
+  },
+  {
+    "category": "Легури",
+    "question": "Зошто легурите често се потврди од чистите метали?",
+    "answer": "Атоми со различна големина го попречуваат лизгањето на слоевите",
+    "wrong": [
+      "Се постари",
+      "Содржат вода",
+      "Се полесни"
+    ],
+    "explanation": "Правилната структура е нарушена.",
+    "en": {
+      "question": "Why are alloys often harder than pure metals?",
+      "answer": "Different-sized atoms stop layers sliding",
+      "wrong": [
+        "They are older",
+        "They contain water",
+        "They are lighter"
+      ],
+      "explanation": "The regular structure is disrupted."
+    }
+  },
+  {
+    "category": "Легури",
+    "question": "Легура на жива со друг метал, користена во стоматологија, е:",
+    "answer": "амалгам",
+    "wrong": [
+      "месинг",
+      "дуралуминиум",
+      "челик"
+    ],
+    "explanation": "Денес се избегнува поради живата.",
+    "en": {
+      "question": "An alloy of mercury with another metal, used in dentistry, is:",
+      "answer": "an amalgam",
+      "wrong": [
+        "brass",
+        "duralumin",
+        "steel"
+      ],
+      "explanation": "It is now avoided because of mercury."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Кој германски алхемичар открил фосфор од урина во 1669 година?",
+    "answer": "Хениг Бранд",
+    "wrong": [
+      "Парацелзус",
+      "Антоан Лавоазје",
+      "Јустус Либиг"
+    ],
+    "explanation": "Барал камен на мудроста.",
+    "en": {
+      "question": "Which German alchemist discovered phosphorus from urine in 1669?",
+      "answer": "Hennig Brand",
+      "wrong": [
+        "Paracelsus",
+        "Antoine Lavoisier",
+        "Justus Liebig"
+      ],
+      "explanation": "He was seeking the philosopher's stone."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Кој елемент добил име по татковината на Марија Кири?",
+    "answer": "Полониум",
+    "wrong": [
+      "Франциум",
+      "Германиум",
+      "Скандиум"
+    ],
+    "explanation": "По Полска.",
+    "en": {
+      "question": "Which element is named after Marie Curie's homeland?",
+      "answer": "Polonium",
+      "wrong": [
+        "Francium",
+        "Germanium",
+        "Scandium"
+      ],
+      "explanation": "After Poland."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Четири елементи се именувани по шведското село:",
+    "answer": "Итерби",
+    "wrong": [
+      "Стокхолм",
+      "Упсала",
+      "Малме"
+    ],
+    "explanation": "Итриум, тербиум, ербиум и итербиум.",
+    "en": {
+      "question": "Four elements are named after the Swedish village of:",
+      "answer": "Ytterby",
+      "wrong": [
+        "Stockholm",
+        "Uppsala",
+        "Malmö"
+      ],
+      "explanation": "Yttrium, terbium, erbium and ytterbium."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Кои елементи биле познати уште во стариот век?",
+    "answer": "Злато, бакар и железо",
+    "wrong": [
+      "Хелиум и неон",
+      "Алуминиум и титан",
+      "Ураниум и радиум"
+    ],
+    "explanation": "Се наоѓаат самородни или лесно се топат од руда.",
+    "en": {
+      "question": "Which elements were known in antiquity?",
+      "answer": "Gold, copper and iron",
+      "wrong": [
+        "Helium and neon",
+        "Aluminium and titanium",
+        "Uranium and radium"
+      ],
+      "explanation": "They occur native or are easily smelted."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Симболот Au за злато доаѓа од латинското:",
+    "answer": "aurum",
+    "wrong": [
+      "argentum",
+      "austral",
+      "auto"
+    ],
+    "explanation": "Argentum е сребро (Ag).",
+    "en": {
+      "question": "The symbol Au for gold comes from the Latin:",
+      "answer": "aurum",
+      "wrong": [
+        "argentum",
+        "austral",
+        "auto"
+      ],
+      "explanation": "Argentum is silver (Ag)."
+    }
+  },
+  {
+    "category": "Откритија",
+    "question": "Зошто симболот на железото е Fe?",
+    "answer": "Од латинското ferrum",
+    "wrong": [
+      "Од англискиот збор",
+      "Според научникот Ферми",
+      "Случајно"
+    ],
+    "explanation": "Оттаму и „фери“ и „феро“.",
+    "en": {
+      "question": "Why is iron's symbol Fe?",
+      "answer": "From the Latin ferrum",
+      "wrong": [
+        "From an English word",
+        "After the scientist Fermi",
+        "By chance"
+      ],
+      "explanation": "Hence \"ferrous\" and \"ferric\"."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој елемент се користи во силните магнети за слушалки и мотори?",
+    "answer": "Неодимиум",
+    "wrong": [
+      "Калциум",
+      "Јод",
+      "Хелиум"
+    ],
+    "explanation": "Легура NdFeB.",
+    "en": {
+      "question": "Which element is used in the strong magnets of headphones and motors?",
+      "answer": "Neodymium",
+      "wrong": [
+        "Calcium",
+        "Iodine",
+        "Helium"
+      ],
+      "explanation": "The NdFeB alloy."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Со кој течен елемент се ладат магнетите на МР-скенер?",
+    "answer": "Хелиум",
+    "wrong": [
+      "Кислород",
+      "Жива",
+      "Бром"
+    ],
+    "explanation": "Врие на 4 K.",
+    "en": {
+      "question": "Which liquid element cools MRI magnets?",
+      "answer": "Helium",
+      "wrong": [
+        "Oxygen",
+        "Mercury",
+        "Bromine"
+      ],
+      "explanation": "It boils at 4 K."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој благороден гас се користи при заварување како заштитна атмосфера?",
+    "answer": "Аргон",
+    "wrong": [
+      "Радон",
+      "Кислород",
+      "Хлор"
+    ],
+    "explanation": "Не дозволува металот да оксидира.",
+    "en": {
+      "question": "Which noble gas shields welds from air?",
+      "answer": "Argon",
+      "wrong": [
+        "Radon",
+        "Oxygen",
+        "Chlorine"
+      ],
+      "explanation": "It keeps the metal from oxidising."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој радиоактивен елемент има во многу детектори за чад?",
+    "answer": "Америциум",
+    "wrong": [
+      "Јод",
+      "Калиум",
+      "Радон"
+    ],
+    "explanation": "Количината е многу мала.",
+    "en": {
+      "question": "Which radioactive element is in many smoke detectors?",
+      "answer": "Americium",
+      "wrong": [
+        "Iodine",
+        "Potassium",
+        "Radon"
+      ],
+      "explanation": "The amount is tiny."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кои три елементи се означени со NPK на ѓубриво?",
+    "answer": "Азот, фосфор и калиум",
+    "wrong": [
+      "Натриум, олово и калциум",
+      "Никел, платина и калиум",
+      "Неон, протактиниум и криптон"
+    ],
+    "explanation": "Најважни хранливи елементи за растенијата.",
+    "en": {
+      "question": "Which three elements does NPK on fertiliser denote?",
+      "answer": "Nitrogen, phosphorus and potassium",
+      "wrong": [
+        "Sodium, lead and calcium",
+        "Nickel, platinum and potassium",
+        "Neon, protactinium and krypton"
+      ],
+      "explanation": "The main plant nutrients."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Банана е добар извор на кој елемент важен за мускулите?",
+    "answer": "Калиум",
+    "wrong": [
+      "Олово",
+      "Аргон",
+      "Титан"
+    ],
+    "explanation": "Важен е и за работата на срцето.",
+    "en": {
+      "question": "Bananas are a good source of which element vital for muscles?",
+      "answer": "Potassium",
+      "wrong": [
+        "Lead",
+        "Argon",
+        "Titanium"
+      ],
+      "explanation": "It also matters for the heart."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Од кој метал најчесто се прават имплантите за колк?",
+    "answer": "Титан",
+    "wrong": [
+      "Олово",
+      "Цинк",
+      "Натриум"
+    ],
+    "explanation": "Телото добро го прифаќа.",
+    "en": {
+      "question": "Which metal are hip implants often made of?",
+      "answer": "Titanium",
+      "wrong": [
+        "Lead",
+        "Zinc",
+        "Sodium"
+      ],
+      "explanation": "The body tolerates it well."
+    }
+  }
+]

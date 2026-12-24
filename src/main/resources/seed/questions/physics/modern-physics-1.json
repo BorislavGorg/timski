@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Атоми",
+    "question": "Од што се состои атомот?",
+    "answer": "Јадро и електрони",
+    "wrong": [
+      "Само електрони",
+      "Молекули",
+      "Клетки"
+    ],
+    "explanation": "Речиси целата маса е во јадрото.",
+    "en": {
+      "question": "What does an atom consist of?",
+      "answer": "A nucleus and electrons",
+      "wrong": [
+        "Only electrons",
+        "Molecules",
+        "Cells"
+      ],
+      "explanation": "Nearly all the mass is in the nucleus."
+    }
+  },
+  {
+    "category": "Атоми",
+    "question": "Кои честички се во јадрото?",
+    "answer": "Протони и неутрони",
+    "wrong": [
+      "Електрони и протони",
+      "Само електрони",
+      "Фотони"
+    ],
+    "explanation": "Електроните се околу јадрото.",
+    "en": {
+      "question": "Which particles are in the nucleus?",
+      "answer": "Protons and neutrons",
+      "wrong": [
+        "Electrons and protons",
+        "Only electrons",
+        "Photons"
+      ],
+      "explanation": "Electrons surround the nucleus."
+    }
+  },
+  {
+    "category": "Атоми",
+    "question": "Каков полнеж има протонот?",
+    "answer": "Позитивен",
+    "wrong": [
+      "Негативен",
+      "Нема полнеж",
+      "Променлив"
+    ],
+    "explanation": "Ист по големина како кај електронот.",
+    "en": {
+      "question": "What charge does the proton have?",
+      "answer": "Positive",
+      "wrong": [
+        "Negative",
+        "None",
+        "Changing"
+      ],
+      "explanation": "Equal in size to the electron's."
+    }
+  },
+  {
+    "category": "Атоми",
+    "question": "Каков полнеж има неутронот?",
+    "answer": "Нема полнеж",
+    "wrong": [
+      "Позитивен",
+      "Негативен",
+      "Двоен"
+    ],
+    "explanation": "Затоа се вика така.",
+    "en": {
+      "question": "What charge does the neutron have?",
+      "answer": "None",
+      "wrong": [
+        "Positive",
+        "Negative",
+        "Double"
+      ],
+      "explanation": "Hence its name."
+    }
+  },
+  {
+    "category": "Атоми",
+    "question": "Што го одредува хемискиот елемент?",
+    "answer": "Бројот на протони",
+    "wrong": [
+      "Бројот на неутрони",
+      "Бојата",
+      "Тежината на парчето"
+    ],
+    "explanation": "Тоа е атомскиот број.",
+    "en": {
+      "question": "What determines the chemical element?",
+      "answer": "The number of protons",
+      "wrong": [
+        "The number of neutrons",
+        "Its colour",
+        "The weight of the piece"
+      ],
+      "explanation": "That is the atomic number."
+    }
+  },
+  {
+    "category": "Атоми",
+    "question": "Која од овие честички е најлесна?",
+    "answer": "Електронот",
+    "wrong": [
+      "Протонот",
+      "Неутронот",
+      "Атомот на хелиум"
+    ],
+    "explanation": "Околу 1 836 пати полесен од протонот.",
+    "en": {
+      "question": "Which of these particles is the lightest?",
+      "answer": "The electron",
+      "wrong": [
+        "The proton",
+        "The neutron",
+        "The helium atom"
+      ],
+      "explanation": "About 1,836 times lighter than the proton."
+    }
+  },
+  {
+    "category": "Атоми",
+    "question": "Што има најмногу во атомот според волумен?",
+    "answer": "Празен простор",
+    "wrong": [
+      "Протони",
+      "Вода",
+      "Воздух"
+    ],
+    "explanation": "Јадрото е околу 100 000 пати помало од атомот.",
+    "en": {
+      "question": "What is an atom mostly, by volume?",
+      "answer": "Empty space",
+      "wrong": [
+        "Protons",
+        "Water",
+        "Air"
+      ],
+      "explanation": "The nucleus is about 100,000 times smaller than the atom."
+    }
+  },
+  {
+    "category": "Атоми",
+    "question": "Што значи зборот „атом“ на старогрчки?",
+    "answer": "Неделив",
+    "wrong": [
+      "Мал",
+      "Светлечки",
+      "Тврд"
+    ],
+    "explanation": "Денес знаеме дека може да се подели.",
+    "en": {
+      "question": "What does the word \"atom\" mean in Ancient Greek?",
+      "answer": "Indivisible",
+      "wrong": [
+        "Small",
+        "Shining",
+        "Hard"
+      ],
+      "explanation": "Today we know it can be split."
+    }
+  },
+  {
+    "category": "Атоми",
+    "question": "Атом што изгубил електрон се вика:",
+    "answer": "позитивен јон",
+    "wrong": [
+      "негативен јон",
+      "изотоп",
+      "молекула"
+    ],
+    "explanation": "Има повеќе протони отколку електрони.",
+    "en": {
+      "question": "An atom that has lost an electron is:",
+      "answer": "a positive ion",
+      "wrong": [
+        "a negative ion",
+        "an isotope",
+        "a molecule"
+      ],
+      "explanation": "It has more protons than electrons."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој ја создал теоријата на релативност?",
+    "answer": "Алберт Ајнштајн",
+    "wrong": [
+      "Исак Њутн",
+      "Галилео Галилеј",
+      "Нилс Бор"
+    ],
+    "explanation": "Во 1905 и 1915 година.",
+    "en": {
+      "question": "Who created the theory of relativity?",
+      "answer": "Albert Einstein",
+      "wrong": [
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Niels Bohr"
+      ],
+      "explanation": "In 1905 and 1915."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Која научничка открила радиум и полониум?",
+    "answer": "Марија Кири",
+    "wrong": [
+      "Лиза Мајтнер",
+      "Розалинд Френклин",
+      "Ада Лавлејс"
+    ],
+    "explanation": "Добила две Нобелови награди.",
+    "en": {
+      "question": "Which scientist discovered radium and polonium?",
+      "answer": "Marie Curie",
+      "wrong": [
+        "Lise Meitner",
+        "Rosalind Franklin",
+        "Ada Lovelace"
+      ],
+      "explanation": "She won two Nobel Prizes."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој го открил електронот во 1897 година?",
+    "answer": "Џ. Џ. Томсон",
+    "wrong": [
+      "Ернест Радерфорд",
+      "Џејмс Чедвик",
+      "Макс Планк"
+    ],
+    "explanation": "Со катодни зраци.",
+    "en": {
+      "question": "Who discovered the electron in 1897?",
+      "answer": "J. J. Thomson",
+      "wrong": [
+        "Ernest Rutherford",
+        "James Chadwick",
+        "Max Planck"
+      ],
+      "explanation": "Using cathode rays."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој ги открил рендгенските зраци?",
+    "answer": "Вилхелм Рендген",
+    "wrong": [
+      "Анри Бекерел",
+      "Пјер Кири",
+      "Ото Хан"
+    ],
+    "explanation": "Прва Нобелова награда за физика, 1901.",
+    "en": {
+      "question": "Who discovered X-rays?",
+      "answer": "Wilhelm Röntgen",
+      "wrong": [
+        "Henri Becquerel",
+        "Pierre Curie",
+        "Otto Hahn"
+      ],
+      "explanation": "The first Nobel Prize in Physics, 1901."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој физичар во инвалидска количка ја напишал „Кратка историја на времето“?",
+    "answer": "Стивен Хокинг",
+    "wrong": [
+      "Ричард Фајнман",
+      "Карл Сејган",
+      "Роџер Пенроуз"
+    ],
+    "explanation": "Проучувал црни дупки.",
+    "en": {
+      "question": "Which physicist in a wheelchair wrote \"A Brief History of Time\"?",
+      "answer": "Stephen Hawking",
+      "wrong": [
+        "Richard Feynman",
+        "Carl Sagan",
+        "Roger Penrose"
+      ],
+      "explanation": "He studied black holes."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој го водел научниот дел на проектот „Менхетен“?",
+    "answer": "Роберт Опенхајмер",
+    "wrong": [
+      "Алберт Ајнштајн",
+      "Никола Тесла",
+      "Вернер Хајзенберг"
+    ],
+    "explanation": "За него е снимен и филм во 2023 година.",
+    "en": {
+      "question": "Who led the scientific work of the Manhattan Project?",
+      "answer": "Robert Oppenheimer",
+      "wrong": [
+        "Albert Einstein",
+        "Nikola Tesla",
+        "Werner Heisenberg"
+      ],
+      "explanation": "A 2023 film is about him."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Која е најпознатата равенка на Ајнштајн?",
+    "answer": "E = mc²",
+    "wrong": [
+      "F = ma",
+      "U = IR",
+      "pV = nRT"
+    ],
+    "explanation": "Маса и енергија се еквивалентни.",
+    "en": {
+      "question": "What is Einstein's most famous equation?",
+      "answer": "E = mc²",
+      "wrong": [
+        "F = ma",
+        "V = IR",
+        "pV = nRT"
+      ],
+      "explanation": "Mass and energy are equivalent."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Што значи c во равенката E = mc²?",
+    "answer": "Брзината на светлината",
+    "wrong": [
+      "Температурата",
+      "Полнежот",
+      "Константата на пружина"
+    ],
+    "explanation": "Околу 3 · 10⁸ m/s.",
+    "en": {
+      "question": "What does c stand for in E = mc²?",
+      "answer": "The speed of light",
+      "wrong": [
+        "Temperature",
+        "Charge",
+        "The spring constant"
+      ],
+      "explanation": "About 3 · 10⁸ m/s."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Која е најголемата можна брзина во природата?",
+    "answer": "Брзината на светлината",
+    "wrong": [
+      "Брзината на звукот",
+      "Брзината на ракета",
+      "Нема граница"
+    ],
+    "explanation": "Телата со маса не може да ја достигнат.",
+    "en": {
+      "question": "What is the greatest possible speed in nature?",
+      "answer": "The speed of light",
+      "wrong": [
+        "The speed of sound",
+        "A rocket's speed",
+        "There is no limit"
+      ],
+      "explanation": "Bodies with mass cannot reach it."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Според релативноста, часовникот што се движи многу брзо оди:",
+    "answer": "побавно",
+    "wrong": [
+      "побрзо",
+      "исто",
+      "наназад"
+    ],
+    "explanation": "Дилатација на времето.",
+    "en": {
+      "question": "By relativity a clock moving very fast runs:",
+      "answer": "slower",
+      "wrong": [
+        "faster",
+        "the same",
+        "backwards"
+      ],
+      "explanation": "Time dilation."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Според Ајнштајн, гравитацијата е:",
+    "answer": "закривеност на просторот и времето",
+    "wrong": [
+      "магнетна сила",
+      "ветер во вселената",
+      "електричество"
+    ],
+    "explanation": "Општа теорија на релативноста.",
+    "en": {
+      "question": "According to Einstein, gravity is:",
+      "answer": "a curvature of space and time",
+      "wrong": [
+        "a magnetic force",
+        "a wind in space",
+        "electricity"
+      ],
+      "explanation": "General relativity."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Кој уред во џеб мора да ја земе предвид релативноста за точност?",
+    "answer": "GPS-приемникот",
+    "wrong": [
+      "Калкулаторот",
+      "Ламбата",
+      "Механичкиот часовник"
+    ],
+    "explanation": "Часовниците на сателитите одат поинаку.",
+    "en": {
+      "question": "Which pocket device relies on relativity for accuracy?",
+      "answer": "A GPS receiver",
+      "wrong": [
+        "A calculator",
+        "A torch",
+        "A mechanical watch"
+      ],
+      "explanation": "Satellite clocks run differently."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Како се вика честичката на светлината?",
+    "answer": "Фотон",
+    "wrong": [
+      "Протон",
+      "Електрон",
+      "Неутрино"
+    ],
+    "explanation": "Нема маса во мирување.",
+    "en": {
+      "question": "What is the particle of light called?",
+      "answer": "Photon",
+      "wrong": [
+        "Proton",
+        "Electron",
+        "Neutrino"
+      ],
+      "explanation": "It has no rest mass."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Што е квант?",
+    "answer": "Најмала порција енергија",
+    "wrong": [
+      "Голема ѕвезда",
+      "Вид магнет",
+      "Мерка за време"
+    ],
+    "explanation": "Поимот го вовел Макс Планк.",
+    "en": {
+      "question": "What is a quantum?",
+      "answer": "The smallest portion of energy",
+      "wrong": [
+        "A large star",
+        "A type of magnet",
+        "A measure of time"
+      ],
+      "explanation": "Max Planck introduced the idea."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Кое животно е во познатиот мисловен експеримент на Шредингер?",
+    "answer": "Мачка",
+    "wrong": [
+      "Куче",
+      "Глушец",
+      "Коњ"
+    ],
+    "explanation": "„Истовремено“ жива и мртва додека не погледнеме.",
+    "en": {
+      "question": "Which animal is in Schrödinger's famous thought experiment?",
+      "answer": "A cat",
+      "wrong": [
+        "A dog",
+        "A mouse",
+        "A horse"
+      ],
+      "explanation": "\"Both\" alive and dead until observed."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Светлината се однесува како:",
+    "answer": "и бран и честичка",
+    "wrong": [
+      "само бран",
+      "само честичка",
+      "звук"
+    ],
+    "explanation": "Се вика дуализам.",
+    "en": {
+      "question": "Light behaves as:",
+      "answer": "both a wave and a particle",
+      "wrong": [
+        "only a wave",
+        "only a particle",
+        "a sound"
+      ],
+      "explanation": "This is called duality."
+    }
+  },
+  {
+    "category": "Кванти",
+    "question": "Како се викаат компјутерите што користат квантни битови?",
+    "answer": "Квантни компјутери",
+    "wrong": [
+      "Аналогни компјутери",
+      "Јадрени компјутери",
+      "Парни компјутери"
+    ],
+    "explanation": "Нивната единица е кубит.",
+    "en": {
+      "question": "What are computers that use quantum bits called?",
+      "answer": "Quantum computers",
+      "wrong": [
+        "Analogue computers",
+        "Nuclear computers",
+        "Steam computers"
+      ],
+      "explanation": "Their unit is the qubit."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Што е радиоактивност?",
+    "answer": "Распаѓање на нестабилни јадра со зрачење",
+    "wrong": [
+      "Пренос на радио",
+      "Горење",
+      "Магнетизам"
+    ],
+    "explanation": "Открил ја Бекерел во 1896 година.",
+    "en": {
+      "question": "What is radioactivity?",
+      "answer": "The decay of unstable nuclei with radiation",
+      "wrong": [
+        "Radio broadcasting",
+        "Burning",
+        "Magnetism"
+      ],
+      "explanation": "Becquerel discovered it in 1896."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Кои се трите класични видови радиоактивно зрачење?",
+    "answer": "Алфа, бета и гама",
+    "wrong": [
+      "Црвено, сино и жолто",
+      "Топло, ладно и млако",
+      "Лево, десно и средно"
+    ],
+    "explanation": "Гама е најпродорно.",
+    "en": {
+      "question": "What are the three classic types of radioactive radiation?",
+      "answer": "Alpha, beta and gamma",
+      "wrong": [
+        "Red, blue and yellow",
+        "Hot, cold and warm",
+        "Left, right and middle"
+      ],
+      "explanation": "Gamma is the most penetrating."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Кое зрачење може да го запре лист хартија?",
+    "answer": "Алфа",
+    "wrong": [
+      "Гама",
+      "Рендгенско",
+      "Космичко"
+    ],
+    "explanation": "Алфа-честичките се големи и тешки.",
+    "en": {
+      "question": "Which radiation can a sheet of paper stop?",
+      "answer": "Alpha",
+      "wrong": [
+        "Gamma",
+        "X-ray",
+        "Cosmic"
+      ],
+      "explanation": "Alpha particles are large and heavy."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Со кој материјал најчесто се заштитуваме од рендген?",
+    "answer": "Олово",
+    "wrong": [
+      "Хартија",
+      "Стиропор",
+      "Волна"
+    ],
+    "explanation": "Во болница се носи оловна престилка.",
+    "en": {
+      "question": "Which material most often shields us from X-rays?",
+      "answer": "Lead",
+      "wrong": [
+        "Paper",
+        "Styrofoam",
+        "Wool"
+      ],
+      "explanation": "Hospitals use lead aprons."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Со кој инструмент се мери радиоактивно зрачење?",
+    "answer": "Гајгеров бројач",
+    "wrong": [
+      "Термометар",
+      "Барометар",
+      "Амперметар"
+    ],
+    "explanation": "Чука при секоја честичка.",
+    "en": {
+      "question": "Which instrument measures radioactive radiation?",
+      "answer": "A Geiger counter",
+      "wrong": [
+        "A thermometer",
+        "A barometer",
+        "An ammeter"
+      ],
+      "explanation": "It clicks for each particle."
+    }
+  },
+  {
+    "category": "Радиоактивност",
+    "question": "Каде радиоактивноста му помага на човекот?",
+    "answer": "Во лекување рак",
+    "wrong": [
+      "Во печење леб",
+      "Во миење садови",
+      "Во сликање со боички"
+    ],
+    "explanation": "Зрачењето ги уништува клетките на туморот.",
+    "en": {
+      "question": "Where does radioactivity help people?",
+      "answer": "In cancer treatment",
+      "wrong": [
+        "In baking bread",
+        "In washing dishes",
+        "In drawing with crayons"
+      ],
+      "explanation": "Radiation destroys tumour cells."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Како се вика делењето на тешко јадро?",
+    "answer": "Фисија",
+    "wrong": [
+      "Фузија",
+      "Фотосинтеза",
+      "Дифузија"
+    ],
+    "explanation": "Се користи во нуклеарни централи.",
+    "en": {
+      "question": "What is the splitting of a heavy nucleus called?",
+      "answer": "Fission",
+      "wrong": [
+        "Fusion",
+        "Photosynthesis",
+        "Diffusion"
+      ],
+      "explanation": "It is used in nuclear power plants."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Како се вика спојувањето лесни јадра?",
+    "answer": "Фузија",
+    "wrong": [
+      "Фисија",
+      "Ерозија",
+      "Ферментација"
+    ],
+    "explanation": "Така свети Сонцето.",
+    "en": {
+      "question": "What is the joining of light nuclei called?",
+      "answer": "Fusion",
+      "wrong": [
+        "Fission",
+        "Erosion",
+        "Fermentation"
+      ],
+      "explanation": "That is how the Sun shines."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Кое гориво најчесто се користи во нуклеарните централи?",
+    "answer": "Ураниум",
+    "wrong": [
+      "Јаглен",
+      "Нафта",
+      "Водород"
+    ],
+    "explanation": "Најчесто збогатен ураниум-235.",
+    "en": {
+      "question": "Which fuel is used most in nuclear power plants?",
+      "answer": "Uranium",
+      "wrong": [
+        "Coal",
+        "Oil",
+        "Hydrogen"
+      ],
+      "explanation": "Usually enriched uranium-235."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Во кој град се случила нуклеарната несреќа во 1986 година?",
+    "answer": "Чернобил",
+    "wrong": [
+      "Фукушима",
+      "Хирошима",
+      "Киев"
+    ],
+    "explanation": "Во тогашниот Советски Сојуз, денес Украина.",
+    "en": {
+      "question": "Where did the 1986 nuclear accident happen?",
+      "answer": "Chernobyl",
+      "wrong": [
+        "Fukushima",
+        "Hiroshima",
+        "Kyiv"
+      ],
+      "explanation": "In the then Soviet Union, now Ukraine."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Која нуклеарна несреќа настанала по цунами во 2011 година?",
+    "answer": "Фукушима",
+    "wrong": [
+      "Чернобил",
+      "Три Мајл Ајленд",
+      "Бикини"
+    ],
+    "explanation": "Во Јапонија.",
+    "en": {
+      "question": "Which nuclear accident followed a 2011 tsunami?",
+      "answer": "Fukushima",
+      "wrong": [
+        "Chernobyl",
+        "Three Mile Island",
+        "Bikini"
+      ],
+      "explanation": "In Japan."
+    }
+  },
+  {
+    "category": "Јадрена енергија",
+    "question": "Од каде Сонцето ја добива енергијата?",
+    "answer": "Фузија на водород во хелиум",
+    "wrong": [
+      "Горење јаглен",
+      "Фисија на ураниум",
+      "Триење"
+    ],
+    "explanation": "Во јадрото на околу 15 милиони °C.",
+    "en": {
+      "question": "Where does the Sun get its energy?",
+      "answer": "Fusion of hydrogen into helium",
+      "wrong": [
+        "Burning coal",
+        "Fission of uranium",
+        "Friction"
+      ],
+      "explanation": "In its core at about 15 million °C."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Каде се наоѓа Големиот хадронски судирач (LHC)?",
+    "answer": "На границата меѓу Швајцарија и Франција",
+    "wrong": [
+      "Во САД",
+      "Во Јапонија",
+      "Во Германија"
+    ],
+    "explanation": "Дел од ЦЕРН, кај Женева.",
+    "en": {
+      "question": "Where is the Large Hadron Collider (LHC)?",
+      "answer": "On the Swiss–French border",
+      "wrong": [
+        "In the USA",
+        "In Japan",
+        "In Germany"
+      ],
+      "explanation": "Part of CERN near Geneva."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Што прават забрзувачите на честички?",
+    "answer": "Ги судираат честичките со огромна брзина",
+    "wrong": [
+      "Лекуваат настинка",
+      "Ја загреваат Земјата",
+      "Мерат тежина"
+    ],
+    "explanation": "Така се откриваат нови честички.",
+    "en": {
+      "question": "What do particle accelerators do?",
+      "answer": "Collide particles at enormous speed",
+      "wrong": [
+        "Cure colds",
+        "Heat the Earth",
+        "Measure weight"
+      ],
+      "explanation": "This reveals new particles."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Која честичка открита во 2012 ја нарекоа и „божја честичка“?",
+    "answer": "Хигсов бозон",
+    "wrong": [
+      "Неутрино",
+      "Позитрон",
+      "Фотон"
+    ],
+    "explanation": "Откриена на LHC.",
+    "en": {
+      "question": "Which particle found in 2012 was nicknamed the \"God particle\"?",
+      "answer": "The Higgs boson",
+      "wrong": [
+        "The neutrino",
+        "The positron",
+        "The photon"
+      ],
+      "explanation": "Discovered at the LHC."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Што измислил Тим Бернерс-Ли во ЦЕРН?",
+    "answer": "Мрежата World Wide Web",
+    "wrong": [
+      "Телефонот",
+      "Радарот",
+      "Ласерот"
+    ],
+    "explanation": "За размена на податоци меѓу научници.",
+    "en": {
+      "question": "What did Tim Berners-Lee invent at CERN?",
+      "answer": "The World Wide Web",
+      "wrong": [
+        "The telephone",
+        "Radar",
+        "The laser"
+      ],
+      "explanation": "To share data among scientists."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Кога се доделуваат Нобеловите награди секоја година?",
+    "answer": "Во декември",
+    "wrong": [
+      "Во јануари",
+      "Во јуни",
+      "Во август"
+    ],
+    "explanation": "На 10 декември, годишнината од смртта на Нобел.",
+    "en": {
+      "question": "When are the Nobel Prizes presented each year?",
+      "answer": "In December",
+      "wrong": [
+        "In January",
+        "In June",
+        "In August"
+      ],
+      "explanation": "On 10 December, the anniversary of Nobel's death."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Што гледа научникот во „меурлива комора“?",
+    "answer": "Траги од честички",
+    "wrong": [
+      "Риби",
+      "Бактерии",
+      "Ѕвезди"
+    ],
+    "explanation": "Меурчињата го покажуваат патот на честичката.",
+    "en": {
+      "question": "What does a scientist see in a bubble chamber?",
+      "answer": "Tracks of particles",
+      "wrong": [
+        "Fish",
+        "Bacteria",
+        "Stars"
+      ],
+      "explanation": "Bubbles reveal a particle's path."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Што може да стори светлината што минува крај многу масивна ѕвезда?",
+    "answer": "Да се закриви",
+    "wrong": [
+      "Да запре",
+      "Да стане звук",
+      "Да се замрзне"
+    ],
+    "explanation": "Потврдено при затемнувањето на Сонцето во 1919 година.",
+    "en": {
+      "question": "What can light do when passing a very massive star?",
+      "answer": "Bend",
+      "wrong": [
+        "Stop",
+        "Become sound",
+        "Freeze"
+      ],
+      "explanation": "Confirmed in the 1919 solar eclipse."
+    }
+  },
+  {
+    "category": "Експерименти",
+    "question": "Кој настан го означува почетокот на вселената според современата физика?",
+    "answer": "Големата експлозија",
+    "wrong": [
+      "Настанокот на Сонцето",
+      "Првото затемнување",
+      "Ледената доба"
+    ],
+    "explanation": "Пред околу 13,8 милијарди години.",
+    "en": {
+      "question": "Which event marks the beginning of the universe in modern physics?",
+      "answer": "The Big Bang",
+      "wrong": [
+        "The birth of the Sun",
+        "The first eclipse",
+        "The Ice Age"
+      ],
+      "explanation": "About 13.8 billion years ago."
+    }
+  },
+  {
+    "category": "Технологија",
+    "question": "Кој изум директно се заснова на квантната физика?",
+    "answer": "Ласерот",
+    "wrong": [
+      "Тркалото",
+      "Парната машина",
+      "Клацкалката"
+    ],
+    "explanation": "И транзисторот, и LED.",
+    "en": {
+      "question": "Which invention is directly based on quantum physics?",
+      "answer": "The laser",
+      "wrong": [
+        "The wheel",
+        "The steam engine",
+        "The seesaw"
+      ],
+      "explanation": "So are the transistor and the LED."
+    }
+  },
+  {
+    "category": "Технологија",
+    "question": "Која технологија користи фотони за да произведе струја?",
+    "answer": "Соларниот панел",
+    "wrong": [
+      "Ветерницата",
+      "Хидроцентралата",
+      "Дизел-агрегатот"
+    ],
+    "explanation": "Фотоните ослободуваат електрони во силициумот.",
+    "en": {
+      "question": "Which technology uses photons to make electricity?",
+      "answer": "A solar panel",
+      "wrong": [
+        "A wind turbine",
+        "A hydro plant",
+        "A diesel generator"
+      ],
+      "explanation": "Photons free electrons in silicon."
+    }
+  },
+  {
+    "category": "Технологија",
+    "question": "Каков скенер користи силно магнетно поле и радиобранови за слика на телото?",
+    "answer": "Магнетна резонанца",
+    "wrong": [
+      "Рендген",
+      "Ултразвук",
+      "Термометар"
+    ],
+    "explanation": "Нема јонизирачко зрачење.",
+    "en": {
+      "question": "Which scanner images the body with a strong magnetic field and radio waves?",
+      "answer": "MRI",
+      "wrong": [
+        "X-ray",
+        "Ultrasound",
+        "A thermometer"
+      ],
+      "explanation": "It uses no ionising radiation."
+    }
+  },
+  {
+    "category": "Технологија",
+    "question": "Колку приближно е голем еден атом?",
+    "answer": "0,1 нанометар",
+    "wrong": [
+      "1 милиметар",
+      "1 микрометар",
+      "1 сантиметар"
+    ],
+    "explanation": "Десет милиони атоми во ред чинат 1 mm.",
+    "en": {
+      "question": "About how large is an atom?",
+      "answer": "0.1 nanometres",
+      "wrong": [
+        "1 millimetre",
+        "1 micrometre",
+        "1 centimetre"
+      ],
+      "explanation": "Ten million atoms in a row make 1 mm."
+    }
+  }
+]

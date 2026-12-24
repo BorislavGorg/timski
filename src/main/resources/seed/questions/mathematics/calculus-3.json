@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Граници",
+    "question": "Колку е lim (1 − cos x)/x² кога x → 0?",
+    "answer": "1/2",
+    "wrong": [
+      "0",
+      "1",
+      "∞"
+    ],
+    "explanation": "1 − cos x = 2 sin²(x/2) ≈ x²/2.",
+    "en": {
+      "question": "What is lim (1 − cos x)/x² as x → 0?",
+      "answer": "1/2",
+      "wrong": [
+        "0",
+        "1",
+        "∞"
+      ],
+      "explanation": "1 − cos x = 2 sin²(x/2) ≈ x²/2."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Колку е lim x · ln x кога x → 0⁺?",
+    "answer": "0",
+    "wrong": [
+      "−∞",
+      "1",
+      "−1"
+    ],
+    "explanation": "Лопитал: ln x / (1/x) дава −x.",
+    "en": {
+      "question": "What is lim x · ln x as x → 0⁺?",
+      "answer": "0",
+      "wrong": [
+        "−∞",
+        "1",
+        "−1"
+      ],
+      "explanation": "L'Hôpital: ln x / (1/x) gives −x."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Колку е lim (1 + 3/n)ⁿ кога n → ∞?",
+    "answer": "e³",
+    "wrong": [
+      "3e",
+      "e",
+      "1"
+    ],
+    "explanation": "Општо (1 + a/n)ⁿ → eᵃ.",
+    "en": {
+      "question": "What is lim (1 + 3/n)ⁿ as n → ∞?",
+      "answer": "e³",
+      "wrong": [
+        "3e",
+        "e",
+        "1"
+      ],
+      "explanation": "In general (1 + a/n)ⁿ → eᵃ."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Колку е lim (√(x² + 4x) − x) кога x → ∞?",
+    "answer": "2",
+    "wrong": [
+      "0",
+      "4",
+      "∞"
+    ],
+    "explanation": "4x/(√(x² + 4x) + x) → 4/2.",
+    "en": {
+      "question": "What is lim (√(x² + 4x) − x) as x → ∞?",
+      "answer": "2",
+      "wrong": [
+        "0",
+        "4",
+        "∞"
+      ],
+      "explanation": "4x/(√(x² + 4x) + x) → 4/2."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Колку е lim xˣ кога x → 0⁺?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "∞",
+      "e"
+    ],
+    "explanation": "xˣ = e^(x ln x), а x ln x → 0.",
+    "en": {
+      "question": "What is lim xˣ as x → 0⁺?",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "∞",
+        "e"
+      ],
+      "explanation": "xˣ = e^(x ln x) and x ln x → 0."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Колку е lim x · sin(1/x) кога x → 0?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "Не постои",
+      "∞"
+    ],
+    "explanation": "Теорема за сендвич: вредностите се меѓу `−|x|` и `|x|`.",
+    "en": {
+      "question": "What is lim x · sin(1/x) as x → 0?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "It does not exist",
+        "∞"
+      ],
+      "explanation": "The squeeze theorem: values lie between `−|x|` and `|x|`."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Колку е lim (x − sin x)/x³ кога x → 0?",
+    "answer": "1/6",
+    "wrong": [
+      "0",
+      "1/3",
+      "1"
+    ],
+    "explanation": "sin x = x − x³/6 + …",
+    "en": {
+      "question": "What is lim (x − sin x)/x³ as x → 0?",
+      "answer": "1/6",
+      "wrong": [
+        "0",
+        "1/3",
+        "1"
+      ],
+      "explanation": "sin x = x − x³/6 + …"
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Што расте најбрзо кога n → ∞?",
+    "answer": "n!",
+    "wrong": [
+      "2ⁿ",
+      "n¹⁰⁰",
+      "n · log n"
+    ],
+    "explanation": "Факториелот ги надминува сите експоненцијални функции.",
+    "en": {
+      "question": "Which grows fastest as n → ∞?",
+      "answer": "n!",
+      "wrong": [
+        "2ⁿ",
+        "n¹⁰⁰",
+        "n · log n"
+      ],
+      "explanation": "The factorial outgrows every exponential function."
+    }
+  },
+  {
+    "category": "Изводи",
+    "question": "Колкав е изводот на xˣ за x > 0?",
+    "answer": "xˣ(ln x + 1)",
+    "wrong": [
+      "x · xˣ⁻¹",
+      "xˣ ln x",
+      "xˣ"
+    ],
+    "explanation": "Логаритамско диференцирање: ln y = x ln x.",
+    "en": {
+      "question": "What is the derivative of xˣ for x > 0?",
+      "answer": "xˣ(ln x + 1)",
+      "wrong": [
+        "x · xˣ⁻¹",
+        "xˣ ln x",
+        "xˣ"
+      ],
+      "explanation": "Logarithmic differentiation: ln y = x ln x."
+    }
+  },
+  {
+    "category": "Изводи",
+    "question": "Крива x² + y² = 25. Колку е y′ во точката (3, 4)?",
+    "answer": "−3/4",
+    "wrong": [
+      "3/4",
+      "−4/3",
+      "4/3"
+    ],
+    "explanation": "2x + 2y·y′ = 0, па y′ = −x/y.",
+    "en": {
+      "question": "On the curve x² + y² = 25, what is y′ at (3, 4)?",
+      "answer": "−3/4",
+      "wrong": [
+        "3/4",
+        "−4/3",
+        "4/3"
+      ],
+      "explanation": "2x + 2y·y′ = 0, so y′ = −x/y."
+    }
+  },
+  {
+    "category": "Изводи",
+    "question": "Колкав е изводот на arctan x?",
+    "answer": "1/(1 + x²)",
+    "wrong": [
+      "1/√(1 − x²)",
+      "−1/(1 + x²)",
+      "1/cos²x"
+    ],
+    "explanation": "Од tan y = x следува y′ = cos²y.",
+    "en": {
+      "question": "What is the derivative of arctan x?",
+      "answer": "1/(1 + x²)",
+      "wrong": [
+        "1/√(1 − x²)",
+        "−1/(1 + x²)",
+        "1/cos²x"
+      ],
+      "explanation": "From tan y = x we get y′ = cos²y."
+    }
+  },
+  {
+    "category": "Изводи",
+    "question": "f(x) = x³ + x, g е инверзна на f. Колку е g′(2)?",
+    "answer": "1/4",
+    "wrong": [
+      "4",
+      "1/13",
+      "13"
+    ],
+    "explanation": "f(1) = 2, а g′(2) = 1/f′(1) = 1/4.",
+    "en": {
+      "question": "f(x) = x³ + x and g is its inverse. What is g′(2)?",
+      "answer": "1/4",
+      "wrong": [
+        "4",
+        "1/13",
+        "13"
+      ],
+      "explanation": "f(1) = 2 and g′(2) = 1/f′(1) = 1/4."
+    }
+  },
+  {
+    "category": "Изводи",
+    "question": "Колкав е стотиот извод на sin x?",
+    "answer": "sin x",
+    "wrong": [
+      "cos x",
+      "−sin x",
+      "−cos x"
+    ],
+    "explanation": "Изводите се повторуваат на 4, а 100 е деливо со 4.",
+    "en": {
+      "question": "What is the 100th derivative of sin x?",
+      "answer": "sin x",
+      "wrong": [
+        "cos x",
+        "−sin x",
+        "−cos x"
+      ],
+      "explanation": "Derivatives repeat every 4, and 100 is divisible by 4."
+    }
+  },
+  {
+    "category": "Изводи",
+    "question": "Колкав е изводот на 2ˣ?",
+    "answer": "2ˣ · ln 2",
+    "wrong": [
+      "x · 2ˣ⁻¹",
+      "2ˣ",
+      "2ˣ / ln 2"
+    ],
+    "explanation": "2ˣ = e^(x ln 2).",
+    "en": {
+      "question": "What is the derivative of 2ˣ?",
+      "answer": "2ˣ · ln 2",
+      "wrong": [
+        "x · 2ˣ⁻¹",
+        "2ˣ",
+        "2ˣ / ln 2"
+      ],
+      "explanation": "2ˣ = e^(x ln 2)."
+    }
+  },
+  {
+    "category": "Изводи",
+    "question": "Колку е d/dx ∫₀^(x²) cos t dt?",
+    "answer": "2x cos(x²)",
+    "wrong": [
+      "cos(x²)",
+      "sin(x²)",
+      "2x sin(x²)"
+    ],
+    "explanation": "Верижно правило со горната граница x².",
+    "en": {
+      "question": "What is d/dx ∫₀^(x²) cos t dt?",
+      "answer": "2x cos(x²)",
+      "wrong": [
+        "cos(x²)",
+        "sin(x²)",
+        "2x sin(x²)"
+      ],
+      "explanation": "The chain rule with upper limit x²."
+    }
+  },
+  {
+    "category": "Изводи",
+    "question": "f(x) = x²·sin(1/x) за x ≠ 0, f(0) = 0. Што важи во 0?",
+    "answer": "f′(0) = 0, но f′ не е непрекината таму",
+    "wrong": [
+      "f не е непрекината",
+      "f′(0) не постои",
+      "f′(0) = 1"
+    ],
+    "explanation": "Количникот h·sin(1/h) → 0, а cos(1/x) во f′ осцилира.",
+    "en": {
+      "question": "f(x) = x²·sin(1/x) for x ≠ 0, f(0) = 0. What holds at 0?",
+      "answer": "f′(0) = 0, but f′ is not continuous there",
+      "wrong": [
+        "f is not continuous",
+        "f′(0) does not exist",
+        "f′(0) = 1"
+      ],
+      "explanation": "The quotient h·sin(1/h) → 0, while cos(1/x) in f′ oscillates."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "Колку е ∫ x·eˣ dx?",
+    "answer": "(x − 1)eˣ + C",
+    "wrong": [
+      "x·eˣ + C",
+      "(x + 1)eˣ + C",
+      "x²eˣ/2 + C"
+    ],
+    "explanation": "Парцијална интеграција: x·eˣ − ∫eˣ dx.",
+    "en": {
+      "question": "What is ∫ x·eˣ dx?",
+      "answer": "(x − 1)eˣ + C",
+      "wrong": [
+        "x·eˣ + C",
+        "(x + 1)eˣ + C",
+        "x²eˣ/2 + C"
+      ],
+      "explanation": "Integration by parts: x·eˣ − ∫eˣ dx."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "Колку е ∫ ln x dx?",
+    "answer": "x ln x − x + C",
+    "wrong": [
+      "1/x + C",
+      "x ln x + C",
+      "(ln x)²/2 + C"
+    ],
+    "explanation": "Парцијална интеграција со u = ln x, dv = dx.",
+    "en": {
+      "question": "What is ∫ ln x dx?",
+      "answer": "x ln x − x + C",
+      "wrong": [
+        "1/x + C",
+        "x ln x + C",
+        "(ln x)²/2 + C"
+      ],
+      "explanation": "By parts with u = ln x, dv = dx."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "Колку е ∫₁^∞ 1/x² dx?",
+    "answer": "1",
+    "wrong": [
+      "∞",
+      "1/2",
+      "0"
+    ],
+    "explanation": "−1/x од 1 до ∞.",
+    "en": {
+      "question": "What is ∫₁^∞ 1/x² dx?",
+      "answer": "1",
+      "wrong": [
+        "∞",
+        "1/2",
+        "0"
+      ],
+      "explanation": "−1/x from 1 to ∞."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "За кои p интегралот ∫₁^∞ 1/xᵖ dx конвергира?",
+    "answer": "p > 1",
+    "wrong": [
+      "p ≥ 1",
+      "p < 1",
+      "За сите p > 0"
+    ],
+    "explanation": "За p = 1 се добива ln x, што расте без граница.",
+    "en": {
+      "question": "For which p does ∫₁^∞ 1/xᵖ dx converge?",
+      "answer": "p > 1",
+      "wrong": [
+        "p ≥ 1",
+        "p < 1",
+        "For all p > 0"
+      ],
+      "explanation": "For p = 1 it is ln x, which grows without bound."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "Колку е ∫₀^π sin²x dx?",
+    "answer": "π/2",
+    "wrong": [
+      "π",
+      "1",
+      "2"
+    ],
+    "explanation": "sin²x = (1 − cos 2x)/2.",
+    "en": {
+      "question": "What is ∫₀^π sin²x dx?",
+      "answer": "π/2",
+      "wrong": [
+        "π",
+        "1",
+        "2"
+      ],
+      "explanation": "sin²x = (1 − cos 2x)/2."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "Колку е ∫₀¹ √(1 − x²) dx?",
+    "answer": "π/4",
+    "wrong": [
+      "π/2",
+      "1/2",
+      "2/3"
+    ],
+    "explanation": "Четвртина од кругот со радиус 1.",
+    "en": {
+      "question": "What is ∫₀¹ √(1 − x²) dx?",
+      "answer": "π/4",
+      "wrong": [
+        "π/2",
+        "1/2",
+        "2/3"
+      ],
+      "explanation": "A quarter of the unit disc."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "Колку е ∫ dx/(x² − 1)?",
+    "answer": "`(1/2) ln|(x − 1)/(x + 1)| + C`",
+    "wrong": [
+      "`ln|x² − 1| + C`",
+      "arctan x + C",
+      "−1/x + C"
+    ],
+    "explanation": "Парцијални дропки: 1/2 · (1/(x − 1) − 1/(x + 1)).",
+    "en": {
+      "question": "What is ∫ dx/(x² − 1)?",
+      "answer": "`(1/2) ln|(x − 1)/(x + 1)| + C`",
+      "wrong": [
+        "`ln|x² − 1| + C`",
+        "arctan x + C",
+        "−1/x + C"
+      ],
+      "explanation": "Partial fractions: 1/2 · (1/(x − 1) − 1/(x + 1))."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "Колку е ∫₋∞^∞ e^(−x²) dx?",
+    "answer": "√π",
+    "wrong": [
+      "π",
+      "1",
+      "2√π"
+    ],
+    "explanation": "Гаусовиот интеграл се пресметува со поларни координати.",
+    "en": {
+      "question": "What is ∫₋∞^∞ e^(−x²) dx?",
+      "answer": "√π",
+      "wrong": [
+        "π",
+        "1",
+        "2√π"
+      ],
+      "explanation": "The Gaussian integral is computed with polar coordinates."
+    }
+  },
+  {
+    "category": "Интеграли",
+    "question": "Колку е ∫₀^(π/2) sin x / (sin x + cos x) dx?",
+    "answer": "π/4",
+    "wrong": [
+      "π/2",
+      "1",
+      "1/2"
+    ],
+    "explanation": "Со смена x → π/2 − x двата интеграла се еднакви, а збирот им е π/2.",
+    "en": {
+      "question": "What is ∫₀^(π/2) sin x / (sin x + cos x) dx?",
+      "answer": "π/4",
+      "wrong": [
+        "π/2",
+        "1",
+        "1/2"
+      ],
+      "explanation": "With x → π/2 − x the two integrals are equal and sum to π/2."
+    }
+  },
+  {
+    "category": "Плоштини и волумени",
+    "question": "y = √x од 0 до 4 се врти околу x-оската. Колкав е волуменот?",
+    "answer": "8π",
+    "wrong": [
+      "16π",
+      "4π",
+      "64π/3"
+    ],
+    "explanation": "π∫x dx = π · 16/2.",
+    "en": {
+      "question": "y = √x from 0 to 4 is rotated about the x-axis. What is the volume?",
+      "answer": "8π",
+      "wrong": [
+        "16π",
+        "4π",
+        "64π/3"
+      ],
+      "explanation": "π∫x dx = π · 16/2."
+    }
+  },
+  {
+    "category": "Плоштини и волумени",
+    "question": "y = 1/x за x ≥ 1 се врти околу x-оската (Габриелова труба). Што важи?",
+    "answer": "Волуменот е конечен, а површината бесконечна",
+    "wrong": [
+      "И двете се конечни",
+      "И двете се бесконечни",
+      "Површината е конечна, а волуменот бесконечен"
+    ],
+    "explanation": "V = π, но интегралот за површината дивергира.",
+    "en": {
+      "question": "y = 1/x for x ≥ 1 is rotated about the x-axis (Gabriel's horn). What holds?",
+      "answer": "Finite volume, infinite surface area",
+      "wrong": [
+        "Both are finite",
+        "Both are infinite",
+        "Finite surface area, infinite volume"
+      ],
+      "explanation": "V = π, but the surface integral diverges."
+    }
+  },
+  {
+    "category": "Плоштини и волумени",
+    "question": "Колкава е плоштината меѓу y = x² и y = 4?",
+    "answer": "32/3",
+    "wrong": [
+      "16/3",
+      "8",
+      "64/3"
+    ],
+    "explanation": "∫₋₂² (4 − x²) dx = 16 − 16/3.",
+    "en": {
+      "question": "What is the area between y = x² and y = 4?",
+      "answer": "32/3",
+      "wrong": [
+        "16/3",
+        "8",
+        "64/3"
+      ],
+      "explanation": "∫₋₂² (4 − x²) dx = 16 − 16/3."
+    }
+  },
+  {
+    "category": "Плоштини и волумени",
+    "question": "Која е формулата за должина на лак на y = f(x) од a до b?",
+    "answer": "∫√(1 + f′(x)²) dx",
+    "wrong": [
+      "∫f(x)² dx",
+      "∫√(1 + f(x)) dx",
+      "`∫|f′(x)| dx`"
+    ],
+    "explanation": "Мали отсечки √(dx² + dy²).",
+    "en": {
+      "question": "What is the arc length formula for y = f(x) from a to b?",
+      "answer": "∫√(1 + f′(x)²) dx",
+      "wrong": [
+        "∫f(x)² dx",
+        "∫√(1 + f(x)) dx",
+        "`∫|f′(x)| dx`"
+      ],
+      "explanation": "Small segments √(dx² + dy²)."
+    }
+  },
+  {
+    "category": "Плоштини и волумени",
+    "question": "Која е плоштината на елипса со полуоски 3 и 5?",
+    "answer": "15π",
+    "wrong": [
+      "8π",
+      "34π",
+      "225π"
+    ],
+    "explanation": "πab.",
+    "en": {
+      "question": "What is the area of an ellipse with semi-axes 3 and 5?",
+      "answer": "15π",
+      "wrong": [
+        "8π",
+        "34π",
+        "225π"
+      ],
+      "explanation": "πab."
+    }
+  },
+  {
+    "category": "Редови",
+    "question": "Колку е 1 + 1/4 + 1/9 + 1/16 + …?",
+    "answer": "π²/6",
+    "wrong": [
+      "2",
+      "π/2",
+      "e"
+    ],
+    "explanation": "Базелски проблем, решен од Ојлер.",
+    "en": {
+      "question": "What is 1 + 1/4 + 1/9 + 1/16 + …?",
+      "answer": "π²/6",
+      "wrong": [
+        "2",
+        "π/2",
+        "e"
+      ],
+      "explanation": "The Basel problem, solved by Euler."
+    }
+  },
+  {
+    "category": "Редови",
+    "question": "Колку е 1 − 1/2 + 1/3 − 1/4 + …?",
+    "answer": "ln 2",
+    "wrong": [
+      "0",
+      "1/2",
+      "π/4"
+    ],
+    "explanation": "Редот на ln(1 + x) за x = 1.",
+    "en": {
+      "question": "What is 1 − 1/2 + 1/3 − 1/4 + …?",
+      "answer": "ln 2",
+      "wrong": [
+        "0",
+        "1/2",
+        "π/4"
+      ],
+      "explanation": "The series of ln(1 + x) at x = 1."
+    }
+  },
+  {
+    "category": "Редови",
+    "question": "Колку е 1 + 1 + 1/2! + 1/3! + …?",
+    "answer": "e",
+    "wrong": [
+      "π",
+      "3",
+      "∞"
+    ],
+    "explanation": "Тејлоровиот ред на eˣ за x = 1.",
+    "en": {
+      "question": "What is 1 + 1 + 1/2! + 1/3! + …?",
+      "answer": "e",
+      "wrong": [
+        "π",
+        "3",
+        "∞"
+      ],
+      "explanation": "The Taylor series of eˣ at x = 1."
+    }
+  },
+  {
+    "category": "Редови",
+    "question": "Кои се првите три ненулти члена од Маклореновиот ред на cos x?",
+    "answer": "1 − x²/2 + x⁴/24",
+    "wrong": [
+      "x − x³/6 + x⁵/120",
+      "1 + x + x²/2",
+      "1 − x + x²/2"
+    ],
+    "explanation": "Косинусот е парна функција, па има само парни степени.",
+    "en": {
+      "question": "What are the first three non-zero terms of the Maclaurin series of cos x?",
+      "answer": "1 − x²/2 + x⁴/24",
+      "wrong": [
+        "x − x³/6 + x⁵/120",
+        "1 + x + x²/2",
+        "1 − x + x²/2"
+      ],
+      "explanation": "Cosine is even, so it has only even powers."
+    }
+  },
+  {
+    "category": "Редови",
+    "question": "Колкав е радиусот на конвергенција на Σ n·xⁿ/2ⁿ?",
+    "answer": "2",
+    "wrong": [
+      "1/2",
+      "1",
+      "∞"
+    ],
+    "explanation": "Количник: `|x|/2 < 1`.",
+    "en": {
+      "question": "What is the radius of convergence of Σ n·xⁿ/2ⁿ?",
+      "answer": "2",
+      "wrong": [
+        "1/2",
+        "1",
+        "∞"
+      ],
+      "explanation": "Ratio test: `|x|/2 < 1`."
+    }
+  },
+  {
+    "category": "Редови",
+    "question": "Колку е 1/2 + 2/4 + 3/8 + 4/16 + …?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Σ n·xⁿ = x/(1 − x)², за x = 1/2.",
+    "en": {
+      "question": "What is 1/2 + 2/4 + 3/8 + 4/16 + …?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "Σ n·xⁿ = x/(1 − x)² at x = 1/2."
+    }
+  },
+  {
+    "category": "Редови",
+    "question": "Општиот член aₙ → 0. Што може да се заклучи за Σaₙ?",
+    "answer": "Ништо сигурно",
+    "wrong": [
+      "Сигурно конвергира",
+      "Сигурно дивергира",
+      "Збирот е 0"
+    ],
+    "explanation": "Хармонискиот ред има aₙ → 0, а дивергира.",
+    "en": {
+      "question": "The general term aₙ → 0. What can be concluded about Σaₙ?",
+      "answer": "Nothing certain",
+      "wrong": [
+        "It surely converges",
+        "It surely diverges",
+        "Its sum is 0"
+      ],
+      "explanation": "The harmonic series has aₙ → 0 yet diverges."
+    }
+  },
+  {
+    "category": "Редови",
+    "question": "Редот Σ (−1)ⁿ/n:",
+    "answer": "конвергира условно",
+    "wrong": [
+      "конвергира апсолутно",
+      "дивергира",
+      "има збир 0"
+    ],
+    "explanation": "Со апсолутни вредности станува хармониски ред.",
+    "en": {
+      "question": "The series Σ (−1)ⁿ/n:",
+      "answer": "converges conditionally",
+      "wrong": [
+        "converges absolutely",
+        "diverges",
+        "has sum 0"
+      ],
+      "explanation": "With absolute values it becomes the harmonic series."
+    }
+  },
+  {
+    "category": "Повеќе променливи",
+    "question": "f(x, y) = x²y + 3y. Колку е ∂f/∂x?",
+    "answer": "2xy",
+    "wrong": [
+      "x² + 3",
+      "2x",
+      "2xy + 3"
+    ],
+    "explanation": "y се смета за константа.",
+    "en": {
+      "question": "f(x, y) = x²y + 3y. What is ∂f/∂x?",
+      "answer": "2xy",
+      "wrong": [
+        "x² + 3",
+        "2x",
+        "2xy + 3"
+      ],
+      "explanation": "y is treated as a constant."
+    }
+  },
+  {
+    "category": "Повеќе променливи",
+    "question": "Колкав е градиентот на x² + y² во (1, 2)?",
+    "answer": "(2, 4)",
+    "wrong": [
+      "(1, 2)",
+      "(1, 4)",
+      "(2, 2)"
+    ],
+    "explanation": "(2x, 2y).",
+    "en": {
+      "question": "What is the gradient of x² + y² at (1, 2)?",
+      "answer": "(2, 4)",
+      "wrong": [
+        "(1, 2)",
+        "(1, 4)",
+        "(2, 2)"
+      ],
+      "explanation": "(2x, 2y)."
+    }
+  },
+  {
+    "category": "Повеќе променливи",
+    "question": "Во која насока функцијата расте најбрзо?",
+    "answer": "Во насока на градиентот",
+    "wrong": [
+      "Нормално на градиентот",
+      "Спротивно од градиентот",
+      "По x-оската"
+    ],
+    "explanation": "Нормално на него функцијата не се менува.",
+    "en": {
+      "question": "In which direction does a function grow fastest?",
+      "answer": "Along the gradient",
+      "wrong": [
+        "Perpendicular to the gradient",
+        "Against the gradient",
+        "Along the x-axis"
+      ],
+      "explanation": "Perpendicular to it the function does not change."
+    }
+  },
+  {
+    "category": "Повеќе променливи",
+    "question": "Каква точка е (0, 0) за f(x, y) = x² − y²?",
+    "answer": "Седло",
+    "wrong": [
+      "Минимум",
+      "Максимум",
+      "Прекин"
+    ],
+    "explanation": "По x расте, а по y опаѓа.",
+    "en": {
+      "question": "What kind of point is (0, 0) for f(x, y) = x² − y²?",
+      "answer": "A saddle",
+      "wrong": [
+        "A minimum",
+        "A maximum",
+        "A discontinuity"
+      ],
+      "explanation": "It rises along x and falls along y."
+    }
+  },
+  {
+    "category": "Повеќе променливи",
+    "question": "Најголема вредност на xy при x + y = 10 со Лагранжови множители е:",
+    "answer": "25",
+    "wrong": [
+      "24",
+      "100",
+      "20"
+    ],
+    "explanation": "y = λ, x = λ, па x = y = 5.",
+    "en": {
+      "question": "The maximum of xy subject to x + y = 10, by Lagrange multipliers, is:",
+      "answer": "25",
+      "wrong": [
+        "24",
+        "100",
+        "20"
+      ],
+      "explanation": "y = λ, x = λ, so x = y = 5."
+    }
+  },
+  {
+    "category": "Диференцијални равенки",
+    "question": "Кое е решението на y′ = 3y, y(0) = 2?",
+    "answer": "2e^(3x)",
+    "wrong": [
+      "3e^(2x)",
+      "e^(3x) + 1",
+      "2 + 3x"
+    ],
+    "explanation": "Експоненцијален раст со почетна вредност 2.",
+    "en": {
+      "question": "What is the solution of y′ = 3y, y(0) = 2?",
+      "answer": "2e^(3x)",
+      "wrong": [
+        "3e^(2x)",
+        "e^(3x) + 1",
+        "2 + 3x"
+      ],
+      "explanation": "Exponential growth from initial value 2."
+    }
+  },
+  {
+    "category": "Диференцијални равенки",
+    "question": "Кое е решение на y″ + y = 0?",
+    "answer": "sin x",
+    "wrong": [
+      "eˣ",
+      "x²",
+      "ln x"
+    ],
+    "explanation": "(sin x)″ = −sin x.",
+    "en": {
+      "question": "Which is a solution of y″ + y = 0?",
+      "answer": "sin x",
+      "wrong": [
+        "eˣ",
+        "x²",
+        "ln x"
+      ],
+      "explanation": "(sin x)″ = −sin x."
+    }
+  },
+  {
+    "category": "Диференцијални равенки",
+    "question": "Јаглерод-14 има полуживот 5 730 години. Примерок има 25% од почетната количина. Колку е стар?",
+    "answer": "11 460 години",
+    "wrong": [
+      "5 730 години",
+      "17 190 години",
+      "22 920 години"
+    ],
+    "explanation": "1/4 значи два полуживота.",
+    "en": {
+      "question": "Carbon-14 has a half-life of 5,730 years. A sample has 25% of its original amount. How old is it?",
+      "answer": "11,460 years",
+      "wrong": [
+        "5,730 years",
+        "17,190 years",
+        "22,920 years"
+      ],
+      "explanation": "1/4 means two half-lives."
+    }
+  },
+  {
+    "category": "Диференцијални равенки",
+    "question": "Кафе од 90 °C во соба од 20 °C за 10 min станува 55 °C. Колкава е температурата по уште 10 min (Њутнов закон)?",
+    "answer": "37,5 °C",
+    "wrong": [
+      "20 °C",
+      "40 °C",
+      "27,5 °C"
+    ],
+    "explanation": "Разликата 70 → 35 → 17,5, па 20 + 17,5.",
+    "en": {
+      "question": "Coffee at 90 °C in a 20 °C room cools to 55 °C in 10 min. What is it after 10 more min (Newton's law)?",
+      "answer": "37.5 °C",
+      "wrong": [
+        "20 °C",
+        "40 °C",
+        "27.5 °C"
+      ],
+      "explanation": "The difference goes 70 → 35 → 17.5, so 20 + 17.5."
+    }
+  },
+  {
+    "category": "Диференцијални равенки",
+    "question": "Методот на Њутн за √2 почнува со x₀ = 1. Колку е x₂ (x → (x + 2/x)/2)?",
+    "answer": "17/12",
+    "wrong": [
+      "3/2",
+      "7/5",
+      "1,414"
+    ],
+    "explanation": "x₁ = 3/2, x₂ = (3/2 + 4/3)/2.",
+    "en": {
+      "question": "Newton's method for √2 starts at x₀ = 1. What is x₂ (x → (x + 2/x)/2)?",
+      "answer": "17/12",
+      "wrong": [
+        "3/2",
+        "7/5",
+        "1.414"
+      ],
+      "explanation": "x₁ = 3/2, x₂ = (3/2 + 4/3)/2."
+    }
+  },
+  {
+    "category": "Диференцијални равенки",
+    "question": "Колку е eˣ приближно за x = 0,1 со Тејлоров полином од втор степен?",
+    "answer": "1,105",
+    "wrong": [
+      "1,1",
+      "1,01",
+      "1,15"
+    ],
+    "explanation": "1 + 0,1 + 0,005.",
+    "en": {
+      "question": "What is eˣ at x = 0.1 by the second-degree Taylor polynomial?",
+      "answer": "1.105",
+      "wrong": [
+        "1.1",
+        "1.01",
+        "1.15"
+      ],
+      "explanation": "1 + 0.1 + 0.005."
+    }
+  },
+  {
+    "category": "Диференцијални равенки",
+    "question": "Скала од 5 m се лизга: подножјето се оддалечува со 1 m/s. Колку брзо паѓа врвот кога подножјето е на 3 m?",
+    "answer": "0,75 m/s",
+    "wrong": [
+      "1 m/s",
+      "1,33 m/s",
+      "0,6 m/s"
+    ],
+    "explanation": "x·x′ + y·y′ = 0: 3 · 1 = 4 · y′.",
+    "en": {
+      "question": "A 5 m ladder slides: its foot moves away at 1 m/s. How fast does the top fall when the foot is 3 m out?",
+      "answer": "0.75 m/s",
+      "wrong": [
+        "1 m/s",
+        "1.33 m/s",
+        "0.6 m/s"
+      ],
+      "explanation": "x·x′ + y·y′ = 0: 3 · 1 = 4 · y′."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Елементи",
+    "question": "Која е хемиската ознака на кислородот?",
+    "answer": "O",
+    "wrong": [
+      "K",
+      "Ox",
+      "C"
+    ],
+    "explanation": "Кислородот има атомски број 8.",
+    "en": {
+      "question": "What is the chemical symbol for oxygen?",
+      "answer": "O",
+      "wrong": [
+        "K",
+        "Ox",
+        "C"
+      ],
+      "explanation": "Oxygen has atomic number 8."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Која е хемиската ознака на златото?",
+    "answer": "Au",
+    "wrong": [
+      "Ag",
+      "Zn",
+      "Gd"
+    ],
+    "explanation": "Ознаката доаѓа од латинскиот збор aurum, а Ag е ознаката на среброто.",
+    "en": {
+      "question": "What is the chemical symbol for gold?",
+      "answer": "Au",
+      "wrong": [
+        "Ag",
+        "Zn",
+        "Gd"
+      ],
+      "explanation": "The symbol comes from the Latin word aurum; Ag is the symbol for silver."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Која е хемиската ознака на железото?",
+    "answer": "Fe",
+    "wrong": [
+      "Ir",
+      "F",
+      "Zr"
+    ],
+    "explanation": "Ознаката доаѓа од латинскиот збор ferrum.",
+    "en": {
+      "question": "What is the chemical symbol for iron?",
+      "answer": "Fe",
+      "wrong": [
+        "Ir",
+        "F",
+        "Zr"
+      ],
+      "explanation": "The symbol comes from the Latin word ferrum."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент има хемиска ознака Na?",
+    "answer": "Натриум",
+    "wrong": [
+      "Азот",
+      "Неон",
+      "Никел"
+    ],
+    "explanation": "Ознаката доаѓа од латинското име natrium.",
+    "en": {
+      "question": "Which element has the chemical symbol Na?",
+      "answer": "Sodium",
+      "wrong": [
+        "Nitrogen",
+        "Neon",
+        "Nickel"
+      ],
+      "explanation": "The symbol comes from the Latin name natrium."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој е најлесниот хемиски елемент?",
+    "answer": "Водород",
+    "wrong": [
+      "Хелиум",
+      "Литиум",
+      "Кислород"
+    ],
+    "explanation": "Водородот има само еден протон во јадрото.",
+    "en": {
+      "question": "What is the lightest chemical element?",
+      "answer": "Hydrogen",
+      "wrong": [
+        "Helium",
+        "Lithium",
+        "Oxygen"
+      ],
+      "explanation": "Hydrogen has only one proton in its nucleus."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој гас од воздухот ни е неопходен за дишење?",
+    "answer": "Кислород",
+    "wrong": [
+      "Азот",
+      "Јаглерод диоксид",
+      "Хелиум"
+    ],
+    "explanation": "Воздухот што го вдишуваме содржи околу 21% кислород, а издишаниот околу 16%.",
+    "en": {
+      "question": "Which gas in the air do we need in order to breathe?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Nitrogen",
+        "Carbon dioxide",
+        "Helium"
+      ],
+      "explanation": "The air we breathe in contains about 21% oxygen, and the air we breathe out about 16%."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој гас го има најмногу во воздухот?",
+    "answer": "Азот",
+    "wrong": [
+      "Кислород",
+      "Јаглерод диоксид",
+      "Аргон"
+    ],
+    "explanation": "Азотот сочинува околу 78% од воздухот.",
+    "en": {
+      "question": "Which gas makes up most of the air?",
+      "answer": "Nitrogen",
+      "wrong": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "explanation": "Nitrogen makes up about 78% of the air."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Со кој гас се полнат балоните што сами летаат нагоре?",
+    "answer": "Хелиум",
+    "wrong": [
+      "Кислород",
+      "Азот",
+      "Јаглерод диоксид"
+    ],
+    "explanation": "Хелиумот е полесен од воздухот и не гори.",
+    "en": {
+      "question": "Which gas is used to fill balloons that float upwards by themselves?",
+      "answer": "Helium",
+      "wrong": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide"
+      ],
+      "explanation": "Helium is lighter than air and does not burn."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој метал е течен на собна температура?",
+    "answer": "Жива",
+    "wrong": [
+      "Олово",
+      "Алуминиум",
+      "Калај"
+    ],
+    "explanation": "Живата мрзне дури на околу −39 °C.",
+    "en": {
+      "question": "Which metal is liquid at room temperature?",
+      "answer": "Mercury",
+      "wrong": [
+        "Lead",
+        "Aluminium",
+        "Tin"
+      ],
+      "explanation": "Mercury freezes only at about −39 °C."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент е основата на дијамантот и графитот?",
+    "answer": "Јаглерод",
+    "wrong": [
+      "Силициум",
+      "Сулфур",
+      "Калциум"
+    ],
+    "explanation": "Дијамантот и графитот се два различни облика на чист јаглерод.",
+    "en": {
+      "question": "Which element are both diamond and graphite made of?",
+      "answer": "Carbon",
+      "wrong": [
+        "Silicon",
+        "Sulphur",
+        "Calcium"
+      ],
+      "explanation": "Diamond and graphite are two different forms of pure carbon."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој метал најдобро ја спроведува електричната струја?",
+    "answer": "Сребро",
+    "wrong": [
+      "Бакар",
+      "Злато",
+      "Алуминиум"
+    ],
+    "explanation": "Среброто е најдобар проводник, но бакарот е многу поевтин, па почесто се користи.",
+    "en": {
+      "question": "Which metal conducts electricity best?",
+      "answer": "Silver",
+      "wrong": [
+        "Copper",
+        "Gold",
+        "Aluminium"
+      ],
+      "explanation": "Silver is the best conductor, but copper is much cheaper, so it is used more often."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент е неопходен за здрави коски и заби?",
+    "answer": "Калциум",
+    "wrong": [
+      "Натриум",
+      "Железо",
+      "Јод"
+    ],
+    "explanation": "Млекото и млечните производи се добар извор на калциум.",
+    "en": {
+      "question": "Which element is essential for healthy bones and teeth?",
+      "answer": "Calcium",
+      "wrong": [
+        "Sodium",
+        "Iron",
+        "Iodine"
+      ],
+      "explanation": "Milk and dairy products are a good source of calcium."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој елемент се додава во кујнската сол за правилна работа на штитната жлезда?",
+    "answer": "Јод",
+    "wrong": [
+      "Флуор",
+      "Хлор",
+      "Калиум"
+    ],
+    "explanation": "Јодираната сол помага да се спречи гушавост.",
+    "en": {
+      "question": "Which element is added to table salt to keep the thyroid gland working properly?",
+      "answer": "Iodine",
+      "wrong": [
+        "Fluorine",
+        "Chlorine",
+        "Potassium"
+      ],
+      "explanation": "Iodised salt helps prevent goitre."
+    }
+  },
+  {
+    "category": "Елементи",
+    "question": "Кој метал го има најмногу во Земјината кора?",
+    "answer": "Алуминиум",
+    "wrong": [
+      "Железо",
+      "Бакар",
+      "Злато"
+    ],
+    "explanation": "Алуминиумот сочинува околу 8% од кората; кислородот и силициумот се почести, но тие не се метали.",
+    "en": {
+      "question": "Which metal is the most abundant in the Earth's crust?",
+      "answer": "Aluminium",
+      "wrong": [
+        "Iron",
+        "Copper",
+        "Gold"
+      ],
+      "explanation": "Aluminium makes up about 8% of the crust; oxygen and silicon are more common, but they are not metals."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која е хемиската формула на водата?",
+    "answer": "H₂O",
+    "wrong": [
+      "CO₂",
+      "O₂",
+      "H₂O₂"
+    ],
+    "explanation": "Молекулата на водата има два атома водород и еден атом кислород; H₂O₂ е водород пероксид.",
+    "en": {
+      "question": "What is the chemical formula of water?",
+      "answer": "H₂O",
+      "wrong": [
+        "CO₂",
+        "O₂",
+        "H₂O₂"
+      ],
+      "explanation": "A water molecule has two hydrogen atoms and one oxygen atom; H₂O₂ is hydrogen peroxide."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Кој гас го издишуваме, а растенијата го користат за фотосинтеза?",
+    "answer": "Јаглерод диоксид",
+    "wrong": [
+      "Кислород",
+      "Азот",
+      "Водород"
+    ],
+    "explanation": "Формулата на јаглерод диоксидот е CO₂.",
+    "en": {
+      "question": "Which gas do we breathe out that plants use for photosynthesis?",
+      "answer": "Carbon dioxide",
+      "wrong": [
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "explanation": "The formula of carbon dioxide is CO₂."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Како е хемиското име на кујнската сол?",
+    "answer": "Натриум хлорид",
+    "wrong": [
+      "Калциум карбонат",
+      "Натриум хидроген карбонат",
+      "Калиум нитрат"
+    ],
+    "explanation": "Формулата на натриум хлоридот е NaCl.",
+    "en": {
+      "question": "What is the chemical name of table salt?",
+      "answer": "Sodium chloride",
+      "wrong": [
+        "Calcium carbonate",
+        "Sodium hydrogen carbonate",
+        "Potassium nitrate"
+      ],
+      "explanation": "The formula of sodium chloride is NaCl."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Кое е хемиското име на содата бикарбона?",
+    "answer": "Натриум хидроген карбонат",
+    "wrong": [
+      "Натриум хлорид",
+      "Калциум оксид",
+      "Амониум хлорид"
+    ],
+    "explanation": "Нејзината формула е NaHCO₃, а се користи за тесто и за чистење.",
+    "en": {
+      "question": "What is the chemical name of baking soda?",
+      "answer": "Sodium hydrogen carbonate",
+      "wrong": [
+        "Sodium chloride",
+        "Calcium oxide",
+        "Ammonium chloride"
+      ],
+      "explanation": "Its formula is NaHCO₃, and it is used in baking and for cleaning."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која киселина ја има во оцетот?",
+    "answer": "Оцетна киселина",
+    "wrong": [
+      "Лимонска киселина",
+      "Сулфурна киселина",
+      "Солна киселина"
+    ],
+    "explanation": "Кујнскиот оцет содржи околу 4–8% оцетна киселина.",
+    "en": {
+      "question": "Which acid is found in vinegar?",
+      "answer": "Acetic acid",
+      "wrong": [
+        "Citric acid",
+        "Sulphuric acid",
+        "Hydrochloric acid"
+      ],
+      "explanation": "Household vinegar contains about 4–8% acetic acid."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која киселина ја има најмногу во лимонот?",
+    "answer": "Лимонска киселина",
+    "wrong": [
+      "Оцетна киселина",
+      "Млечна киселина",
+      "Мравја киселина"
+    ],
+    "explanation": "Лимонската киселина се користи и како додаток во храната (E330).",
+    "en": {
+      "question": "Which acid is the main acid in lemons?",
+      "answer": "Citric acid",
+      "wrong": [
+        "Acetic acid",
+        "Lactic acid",
+        "Formic acid"
+      ],
+      "explanation": "Citric acid is also used as a food additive (E330)."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која е главната хемиска состојка на варовникот и мермерот?",
+    "answer": "Калциум карбонат",
+    "wrong": [
+      "Натриум хлорид",
+      "Силициум диоксид",
+      "Железен оксид"
+    ],
+    "explanation": "Формулата на калциум карбонатот е CaCO₃.",
+    "en": {
+      "question": "What is the main chemical component of limestone and marble?",
+      "answer": "Calcium carbonate",
+      "wrong": [
+        "Sodium chloride",
+        "Silicon dioxide",
+        "Iron oxide"
+      ],
+      "explanation": "The formula of calcium carbonate is CaCO₃."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која е главната состојка на песокот и на стаклото?",
+    "answer": "Силициум диоксид",
+    "wrong": [
+      "Калциум карбонат",
+      "Натриум хлорид",
+      "Алуминиум оксид"
+    ],
+    "explanation": "Силициум диоксидот (SiO₂) во природата се среќава како минералот кварц.",
+    "en": {
+      "question": "What is the main component of sand and glass?",
+      "answer": "Silicon dioxide",
+      "wrong": [
+        "Calcium carbonate",
+        "Sodium chloride",
+        "Aluminium oxide"
+      ],
+      "explanation": "Silicon dioxide (SiO₂) occurs in nature as the mineral quartz."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Како се вика црвеникаво-кафеавиот слој што се создава на железото во влажен воздух?",
+    "answer": "Рѓа",
+    "wrong": [
+      "Патина",
+      "Каменец",
+      "Саѓи"
+    ],
+    "explanation": "Рѓата е железен оксид што настанува од реакција со кислородот и водата; патина се создава на бакарот.",
+    "en": {
+      "question": "What is the reddish-brown layer that forms on iron in damp air called?",
+      "answer": "Rust",
+      "wrong": [
+        "Patina",
+        "Limescale",
+        "Soot"
+      ],
+      "explanation": "Rust is an iron oxide formed by a reaction with oxygen and water; patina forms on copper."
+    }
+  },
+  {
+    "category": "Состојби и смеси",
+    "question": "Во која агрегатна состојба е мразот?",
+    "answer": "Цврста",
+    "wrong": [
+      "Течна",
+      "Гасовита",
+      "Плазма"
+    ],
+    "explanation": "Мразот е вода во цврста состојба.",
+    "en": {
+      "question": "In which state of matter is ice?",
+      "answer": "Solid",
+      "wrong": [
+        "Liquid",
+        "Gas",
+        "Plasma"
+      ],
+      "explanation": "Ice is water in the solid state."
+    }
+  },
+  {
+    "category": "Состојби и смеси",
+    "question": "Која е четвртата агрегатна состојба, присутна во ѕвездите и во молњите?",
+    "answer": "Плазма",
+    "wrong": [
+      "Гел",
+      "Пареа",
+      "Кристал"
+    ],
+    "explanation": "Плазмата е јонизиран гас, составен од јони и слободни електрони.",
+    "en": {
+      "question": "What is the fourth state of matter, found in stars and lightning?",
+      "answer": "Plasma",
+      "wrong": [
+        "Gel",
+        "Steam",
+        "Crystal"
+      ],
+      "explanation": "Plasma is an ionised gas made of ions and free electrons."
+    }
+  },
+  {
+    "category": "Состојби и смеси",
+    "question": "Како се вика хомогена смеса во која не се гледаат посебни честички, како шеќер измешан во вода?",
+    "answer": "Раствор",
+    "wrong": [
+      "Суспензија",
+      "Емулзија",
+      "Легура"
+    ],
+    "explanation": "Растворот изгледа како една супстанција, без видливи честички.",
+    "en": {
+      "question": "What is a homogeneous mixture in which no separate particles can be seen, such as sugar stirred into water, called?",
+      "answer": "Solution",
+      "wrong": [
+        "Suspension",
+        "Emulsion",
+        "Alloy"
+      ],
+      "explanation": "A solution looks like a single substance, with no visible particles."
+    }
+  },
+  {
+    "category": "Состојби и смеси",
+    "question": "Како се вика смеса од два или повеќе метали, како бронзата?",
+    "answer": "Легура",
+    "wrong": [
+      "Раствор",
+      "Руда",
+      "Соединение"
+    ],
+    "explanation": "Бронзата е легура на бакар и калај.",
+    "en": {
+      "question": "What is a mixture of two or more metals, such as bronze, called?",
+      "answer": "Alloy",
+      "wrong": [
+        "Solution",
+        "Ore",
+        "Compound"
+      ],
+      "explanation": "Bronze is an alloy of copper and tin."
+    }
+  },
+  {
+    "category": "Состојби и смеси",
+    "question": "Од кои метали е составен месингот?",
+    "answer": "Бакар и цинк",
+    "wrong": [
+      "Бакар и калај",
+      "Железо и никел",
+      "Злато и сребро"
+    ],
+    "explanation": "Бакарот и калајот даваат бронза.",
+    "en": {
+      "question": "Which metals is brass made of?",
+      "answer": "Copper and zinc",
+      "wrong": [
+        "Copper and tin",
+        "Iron and nickel",
+        "Gold and silver"
+      ],
+      "explanation": "Copper and tin give bronze."
+    }
+  },
+  {
+    "category": "Состојби и смеси",
+    "question": "Со кој постапок најлесно се одделува песок од вода?",
+    "answer": "Филтрирање",
+    "wrong": [
+      "Дестилација",
+      "Кристализација",
+      "Сублимација"
+    ],
+    "explanation": "Филтерот ги задржува цврстите честички, а водата минува низ него.",
+    "en": {
+      "question": "Which process is the easiest way to separate sand from water?",
+      "answer": "Filtration",
+      "wrong": [
+        "Distillation",
+        "Crystallisation",
+        "Sublimation"
+      ],
+      "explanation": "The filter holds back the solid particles, and the water passes through it."
+    }
+  },
+  {
+    "category": "Состојби и смеси",
+    "question": "Со кој постапок од морска вода се добива чиста вода, со загревање и ладење на пареата?",
+    "answer": "Дестилација",
+    "wrong": [
+      "Филтрирање",
+      "Декантирање",
+      "Таложење"
+    ],
+    "explanation": "При дестилацијата водата испарува и потоа се кондензира, а солта останува.",
+    "en": {
+      "question": "Which process produces pure water from seawater by heating it and cooling the steam?",
+      "answer": "Distillation",
+      "wrong": [
+        "Filtration",
+        "Decantation",
+        "Sedimentation"
+      ],
+      "explanation": "In distillation the water evaporates and then condenses, while the salt stays behind."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Каков pH има чистата вода на 25 °C?",
+    "answer": "7",
+    "wrong": [
+      "0",
+      "14",
+      "1"
+    ],
+    "explanation": "pH 7 значи неутрален раствор.",
+    "en": {
+      "question": "What is the pH of pure water at 25 °C?",
+      "answer": "7",
+      "wrong": [
+        "0",
+        "14",
+        "1"
+      ],
+      "explanation": "pH 7 means a neutral solution."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Што значи раствор со pH помал од 7?",
+    "answer": "Дека е кисел",
+    "wrong": [
+      "Дека е базен",
+      "Дека е неутрален",
+      "Дека е солен"
+    ],
+    "explanation": "Колку е помал pH, толку е посилна киселоста.",
+    "en": {
+      "question": "What does it mean if a solution has a pH below 7?",
+      "answer": "It is acidic",
+      "wrong": [
+        "It is alkaline",
+        "It is neutral",
+        "It is salty"
+      ],
+      "explanation": "The lower the pH, the stronger the acidity."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Која боја ја добива лакмус-хартијата во киселина?",
+    "answer": "Црвена",
+    "wrong": [
+      "Сина",
+      "Зелена",
+      "Жолта"
+    ],
+    "explanation": "Во базен раствор лакмусот станува син.",
+    "en": {
+      "question": "What colour does litmus paper turn in acid?",
+      "answer": "Red",
+      "wrong": [
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "explanation": "In an alkaline solution litmus turns blue."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Каков pH има сапуницата?",
+    "answer": "Поголем од 7",
+    "wrong": [
+      "Помал од 7",
+      "Точно 7",
+      "Помал од 0"
+    ],
+    "explanation": "Сапуните се благо базни.",
+    "en": {
+      "question": "What is the pH of soapy water?",
+      "answer": "Greater than 7",
+      "wrong": [
+        "Less than 7",
+        "Exactly 7",
+        "Less than 0"
+      ],
+      "explanation": "Soaps are mildly alkaline."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Која киселина се наоѓа во желудникот и помага при варењето?",
+    "answer": "Солна киселина",
+    "wrong": [
+      "Сулфурна киселина",
+      "Азотна киселина",
+      "Оцетна киселина"
+    ],
+    "explanation": "Желудечниот сок содржи разредена солна киселина (HCl).",
+    "en": {
+      "question": "Which acid is found in the stomach and helps with digestion?",
+      "answer": "Hydrochloric acid",
+      "wrong": [
+        "Sulphuric acid",
+        "Nitric acid",
+        "Acetic acid"
+      ],
+      "explanation": "Stomach juice contains dilute hydrochloric acid (HCl)."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Кој гас е потребен за да гори оганот?",
+    "answer": "Кислород",
+    "wrong": [
+      "Азот",
+      "Хелиум",
+      "Јаглерод диоксид"
+    ],
+    "explanation": "Без кислород пламенот се гаси, затоа огнот може да се згасне со ќебе.",
+    "en": {
+      "question": "Which gas is needed for a fire to burn?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Nitrogen",
+        "Helium",
+        "Carbon dioxide"
+      ],
+      "explanation": "Without oxygen a flame goes out, which is why a fire can be put out with a blanket."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Кој гас излегува како бел облак од некои апарати за гаснење пожар?",
+    "answer": "Јаглерод диоксид",
+    "wrong": [
+      "Кислород",
+      "Водород",
+      "Метан"
+    ],
+    "explanation": "CO₂ го потиснува кислородот околу пламенот и огнот се гаси.",
+    "en": {
+      "question": "Which gas comes out of some fire extinguishers as a white cloud?",
+      "answer": "Carbon dioxide",
+      "wrong": [
+        "Oxygen",
+        "Hydrogen",
+        "Methane"
+      ],
+      "explanation": "CO₂ pushes the oxygen away from the flame and the fire goes out."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Каква хемиска реакција е горењето на дрвото?",
+    "answer": "Оксидација (согорување)",
+    "wrong": [
+      "Неутрализација",
+      "Електролиза",
+      "Фотосинтеза"
+    ],
+    "explanation": "При горењето супстанцијата се соединува со кислород и се ослободуваат топлина и светлина.",
+    "en": {
+      "question": "What kind of chemical reaction is the burning of wood?",
+      "answer": "Oxidation (combustion)",
+      "wrong": [
+        "Neutralisation",
+        "Electrolysis",
+        "Photosynthesis"
+      ],
+      "explanation": "During burning a substance combines with oxygen, and heat and light are released."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Како се вика реакцијата на киселина и база при која се добиваат сол и вода?",
+    "answer": "Неутрализација",
+    "wrong": [
+      "Оксидација",
+      "Ферментација",
+      "Полимеризација"
+    ],
+    "explanation": "На пример: HCl + NaOH → NaCl + H₂O.",
+    "en": {
+      "question": "What is the reaction of an acid and a base that gives salt and water called?",
+      "answer": "Neutralisation",
+      "wrong": [
+        "Oxidation",
+        "Fermentation",
+        "Polymerisation"
+      ],
+      "explanation": "For example: HCl + NaOH → NaCl + H₂O."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Што настанува кога сода бикарбона ќе се помеша со оцет?",
+    "answer": "Јаглерод диоксид, што прави пена",
+    "wrong": [
+      "Кислород, што може да гори",
+      "Чиста вода без меурчиња",
+      "Водород, што експлодира"
+    ],
+    "explanation": "Меурчињата се јаглерод диоксид, кој се ослободува при реакцијата.",
+    "en": {
+      "question": "What is produced when baking soda is mixed with vinegar?",
+      "answer": "Carbon dioxide, which makes foam",
+      "wrong": [
+        "Oxygen, which can burn",
+        "Pure water without bubbles",
+        "Hydrogen, which explodes"
+      ],
+      "explanation": "The bubbles are carbon dioxide, which is released in the reaction."
+    }
+  },
+  {
+    "category": "Реакции",
+    "question": "Со кој процес квасецот го претвора шеќерот во алкохол и јаглерод диоксид?",
+    "answer": "Ферментација",
+    "wrong": [
+      "Оксидација",
+      "Дестилација",
+      "Хидролиза"
+    ],
+    "explanation": "Ферментацијата се користи при правењето леб, вино и пиво.",
+    "en": {
+      "question": "By which process does yeast turn sugar into alcohol and carbon dioxide?",
+      "answer": "Fermentation",
+      "wrong": [
+        "Oxidation",
+        "Distillation",
+        "Hydrolysis"
+      ],
+      "explanation": "Fermentation is used in making bread, wine and beer."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој научник ја создал првата позната верзија на периодниот систем на елементите?",
+    "answer": "Дмитриј Менделеев",
+    "wrong": [
+      "Антоан Лавоазје",
+      "Џон Далтон",
+      "Марија Кири"
+    ],
+    "explanation": "Менделеев го објавил системот во 1869 година и оставил празни места за уште неоткриени елементи.",
+    "en": {
+      "question": "Which scientist created the first well-known version of the periodic table of the elements?",
+      "answer": "Dmitri Mendeleev",
+      "wrong": [
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Marie Curie"
+      ],
+      "explanation": "Mendeleev published the table in 1869 and left empty spaces for elements not yet discovered."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Според што се подредени елементите во периодниот систем?",
+    "answer": "Според атомскиот број",
+    "wrong": [
+      "Според азбучниот ред",
+      "Според годината на откривање",
+      "Според бојата"
+    ],
+    "explanation": "Атомскиот број е бројот на протони во јадрото на атомот.",
+    "en": {
+      "question": "How are the elements arranged in the periodic table?",
+      "answer": "By atomic number",
+      "wrong": [
+        "In alphabetical order",
+        "By year of discovery",
+        "By colour"
+      ],
+      "explanation": "The atomic number is the number of protons in the nucleus of the atom."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Како се викаат хоризонталните редови во периодниот систем?",
+    "answer": "Периоди",
+    "wrong": [
+      "Групи",
+      "Серии",
+      "Колони"
+    ],
+    "explanation": "Вертикалните колони се викаат групи.",
+    "en": {
+      "question": "What are the horizontal rows of the periodic table called?",
+      "answer": "Periods",
+      "wrong": [
+        "Groups",
+        "Series",
+        "Columns"
+      ],
+      "explanation": "The vertical columns are called groups."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој е атомскиот број на водородот?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "8"
+    ],
+    "explanation": "Водородот е прв во периодниот систем.",
+    "en": {
+      "question": "What is the atomic number of hydrogen?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "0",
+        "8"
+      ],
+      "explanation": "Hydrogen is the first element in the periodic table."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Како се викаат честичките со позитивен полнеж во атомското јадро?",
+    "answer": "Протони",
+    "wrong": [
+      "Неутрони",
+      "Електрони",
+      "Фотони"
+    ],
+    "explanation": "Бројот на протони го одредува елементот.",
+    "en": {
+      "question": "What are the positively charged particles in the atomic nucleus called?",
+      "answer": "Protons",
+      "wrong": [
+        "Neutrons",
+        "Electrons",
+        "Photons"
+      ],
+      "explanation": "The number of protons determines the element."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Која група елементи, како хелиумот и неонот, речиси не реагира со други елементи?",
+    "answer": "Благородни гасови",
+    "wrong": [
+      "Алкални метали",
+      "Халогени елементи",
+      "Земноалкални метали"
+    ],
+    "explanation": "Тие имаат целосно пополнета надворешна електронска обвивка.",
+    "en": {
+      "question": "Which group of elements, including helium and neon, hardly reacts with other elements?",
+      "answer": "Noble gases",
+      "wrong": [
+        "Alkali metals",
+        "Halogens",
+        "Alkaline earth metals"
+      ],
+      "explanation": "Their outer electron shell is completely filled."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој гас свети со црвено-портокалова боја во светлечките реклами?",
+    "answer": "Неон",
+    "wrong": [
+      "Хелиум",
+      "Азот",
+      "Хлор"
+    ],
+    "explanation": "Цевките се полнат со неон под низок притисок.",
+    "en": {
+      "question": "Which gas glows red-orange in illuminated signs?",
+      "answer": "Neon",
+      "wrong": [
+        "Helium",
+        "Nitrogen",
+        "Chlorine"
+      ],
+      "explanation": "The tubes are filled with neon at low pressure."
+    }
+  },
+  {
+    "category": "Секојдневна хемија",
+    "question": "Кој гас, главно составен од метан, се користи за готвење и греење?",
+    "answer": "Природен гас",
+    "wrong": [
+      "Хелиум",
+      "Кислород",
+      "Азот"
+    ],
+    "explanation": "Природниот гас е главно метан, а во него се додава мирис за да се забележи истекување.",
+    "en": {
+      "question": "Which gas, made up mainly of methane, is used for cooking and heating?",
+      "answer": "Natural gas",
+      "wrong": [
+        "Helium",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "explanation": "Natural gas is mostly methane, and an odour is added to it so that leaks can be noticed."
+    }
+  },
+  {
+    "category": "Секојдневна хемија",
+    "question": "Што се таложи во котлињата и машините за перење кога водата е тврда?",
+    "answer": "Каменец",
+    "wrong": [
+      "Рѓа",
+      "Шеќер",
+      "Песок"
+    ],
+    "explanation": "Каменецот е главно калциум карбонат од тврдата вода.",
+    "en": {
+      "question": "What builds up in kettles and washing machines when the water is hard?",
+      "answer": "Limescale",
+      "wrong": [
+        "Rust",
+        "Sugar",
+        "Sand"
+      ],
+      "explanation": "Limescale is mainly calcium carbonate from hard water."
+    }
+  }
+]

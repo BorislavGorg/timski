@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Гуми",
+    "question": "Што значи ознаката „205“ во 205/55 R16?",
+    "answer": "Ширина на гумата во милиметри",
+    "wrong": [
+      "Висина во сантиметри",
+      "Најголема брзина",
+      "Година на производство"
+    ],
+    "explanation": "R е радијална, а 16 е пречник во инчи.",
+    "en": {
+      "question": "What does \"205\" mean in 205/55 R16?",
+      "answer": "Tyre width in millimetres",
+      "wrong": [
+        "Height in centimetres",
+        "Top speed",
+        "Year of manufacture"
+      ],
+      "explanation": "R is radial and 16 is the rim in inches."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Бројот 55 во 205/55 R16 е:",
+    "answer": "висина на профилот како % од ширината",
+    "wrong": [
+      "притисок",
+      "тежина",
+      "број на шари"
+    ],
+    "explanation": "55% од 205 mm.",
+    "en": {
+      "question": "The number 55 in 205/55 R16 is:",
+      "answer": "the sidewall height as a % of the width",
+      "wrong": [
+        "the pressure",
+        "the weight",
+        "the number of grooves"
+      ],
+      "explanation": "55% of 205 mm."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Каде пишува препорачаниот притисок на гумите?",
+    "answer": "На налепница кај вратата или капачето за гориво",
+    "wrong": [
+      "На воланот",
+      "На регистарската табличка",
+      "На бришачот"
+    ],
+    "explanation": "Има го и во упатството.",
+    "en": {
+      "question": "Where is the recommended tyre pressure shown?",
+      "answer": "On a sticker by the door or fuel flap",
+      "wrong": [
+        "On the steering wheel",
+        "On the number plate",
+        "On the wiper"
+      ],
+      "explanation": "It is also in the manual."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Кога треба да се мери притисокот на гумите?",
+    "answer": "Кога се ладни",
+    "wrong": [
+      "Веднаш по автопат",
+      "Само лете",
+      "Кога врне"
+    ],
+    "explanation": "Топлината го зголемува притисокот.",
+    "en": {
+      "question": "When should tyre pressure be checked?",
+      "answer": "When the tyres are cold",
+      "wrong": [
+        "Right after a motorway trip",
+        "Only in summer",
+        "When it rains"
+      ],
+      "explanation": "Heat raises the pressure."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Премалку воздух во гумите доведува до:",
+    "answer": "поголема потрошувачка и трошење на рабовите",
+    "wrong": [
+      "помала потрошувачка на гориво на автопат",
+      "трошење само по средината на гумата",
+      "пократок пат на кочење по дожд"
+    ],
+    "explanation": "Препумпана гума се троши на средина.",
+    "en": {
+      "question": "Under-inflated tyres cause:",
+      "answer": "higher fuel use and worn edges",
+      "wrong": [
+        "lower fuel use on motorways",
+        "wear only in the centre of the tyre",
+        "a shorter braking distance in rain"
+      ],
+      "explanation": "An over-inflated tyre wears in the centre."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Аквапланинг е кога:",
+    "answer": "гумата лизга по слој вода",
+    "wrong": [
+      "гумата пука",
+      "кочницата прегрева",
+      "патот е сув"
+    ],
+    "explanation": "Треба да се отпушти гасот, без нагло кочење.",
+    "en": {
+      "question": "Aquaplaning is when:",
+      "answer": "the tyre slides on a film of water",
+      "wrong": [
+        "a tyre bursts",
+        "the brake overheats",
+        "the road is dry"
+      ],
+      "explanation": "Ease off the gas and do not brake hard."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Законски минимум за длабочина на шара кај летни гуми е обично:",
+    "answer": "1,6 mm",
+    "wrong": [
+      "5 mm",
+      "0,5 mm",
+      "3 cm"
+    ],
+    "explanation": "За зимски се препорачуваат 4 mm.",
+    "en": {
+      "question": "The usual legal minimum tread depth for summer tyres is:",
+      "answer": "1.6 mm",
+      "wrong": [
+        "5 mm",
+        "0.5 mm",
+        "3 cm"
+      ],
+      "explanation": "4 mm is advised for winter tyres."
+    }
+  },
+  {
+    "category": "Гуми",
+    "question": "Ознаката M+S на гума значи:",
+    "answer": "кал и снег",
+    "wrong": [
+      "мото и спорт",
+      "максимална сила",
+      "мала и средна"
+    ],
+    "explanation": "Од англиски mud and snow.",
+    "en": {
+      "question": "The M+S mark on a tyre means:",
+      "answer": "mud and snow",
+      "wrong": [
+        "motor and sport",
+        "maximum strength",
+        "medium and small"
+      ],
+      "explanation": "Many winter tyres also show a snowflake."
+    }
+  },
+  {
+    "category": "Течности",
+    "question": "Како се проверува нивото на масло?",
+    "answer": "Со шипка, на рамно и по кратко чекање",
+    "wrong": [
+      "Додека моторот работи на високи вртежи",
+      "Со отворање на издувната цевка",
+      "Веднаш по долго возење, на удолница"
+    ],
+    "explanation": "Треба да е меѓу MIN и MAX.",
+    "en": {
+      "question": "How is the oil level checked?",
+      "answer": "With a dipstick, on level ground after a short wait",
+      "wrong": [
+        "While the engine is revving high",
+        "By opening the exhaust pipe",
+        "Right after a long drive, on a slope"
+      ],
+      "explanation": "It should be between MIN and MAX."
+    }
+  },
+  {
+    "category": "Течности",
+    "question": "Што значи 5W-30 на масло?",
+    "answer": "Вискозитет на студено и на топло",
+    "wrong": [
+      "Цена и количина",
+      "Број на километри",
+      "Волти и вати"
+    ],
+    "explanation": "W е од winter (зима).",
+    "en": {
+      "question": "What does 5W-30 on oil mean?",
+      "answer": "Viscosity when cold and when hot",
+      "wrong": [
+        "Price and volume",
+        "Number of kilometres",
+        "Volts and watts"
+      ],
+      "explanation": "W stands for winter."
+    }
+  },
+  {
+    "category": "Течности",
+    "question": "Антифризот во ладилната течност:",
+    "answer": "спречува мрзнење и ја крева точката на вриење",
+    "wrong": [
+      "го подмачкува менувачот и диференцијалот",
+      "го чисти предното стакло од инсекти",
+      "го заменува моторното масло"
+    ],
+    "explanation": "Штити и од 'рѓа.",
+    "en": {
+      "question": "Antifreeze in the coolant:",
+      "answer": "prevents freezing and raises the boiling point",
+      "wrong": [
+        "lubricates the gearbox and differential",
+        "cleans insects off the windscreen",
+        "replaces the engine oil"
+      ],
+      "explanation": "It also prevents rust."
+    }
+  },
+  {
+    "category": "Течности",
+    "question": "Зошто не смее да се отвора капачето на радијатор кога моторот е топол?",
+    "answer": "Врелата течност под притисок може да прсне",
+    "wrong": [
+      "Влегува студен воздух и моторот гасне",
+      "Маслото истекува на патот",
+      "Акумулаторот веднаш се празни"
+    ],
+    "explanation": "Може да предизвика тешки изгореници.",
+    "en": {
+      "question": "Why not open the radiator cap when hot?",
+      "answer": "Hot fluid under pressure may spray out",
+      "wrong": [
+        "Cold air enters and the engine stops",
+        "Oil spills onto the road",
+        "The battery drains at once"
+      ],
+      "explanation": "It can cause severe burns."
+    }
+  },
+  {
+    "category": "Течности",
+    "question": "Зошто течноста за кочници се менува на околу 2 години?",
+    "answer": "Впива влага и точката на вриење паѓа",
+    "wrong": [
+      "Со време се стврднува како гума",
+      "Го губи мирисот и бојата",
+      "Полека се претвора во масло"
+    ],
+    "explanation": "При силно кочење може да се појават меурчиња.",
+    "en": {
+      "question": "Why is brake fluid changed about every 2 years?",
+      "answer": "It absorbs moisture and its boiling point falls",
+      "wrong": [
+        "It hardens like rubber with time",
+        "It loses its smell and colour",
+        "It slowly turns into oil"
+      ],
+      "explanation": "Hard braking could then create bubbles."
+    }
+  },
+  {
+    "category": "Течности",
+    "question": "Сина чадна издувна цевка најчесто значи дека моторот:",
+    "answer": "согорува масло",
+    "wrong": [
+      "е пречист",
+      "е студен",
+      "работи совршено"
+    ],
+    "explanation": "Истрошени прстени или заптивки.",
+    "en": {
+      "question": "Blue exhaust smoke usually means the engine is:",
+      "answer": "burning oil",
+      "wrong": [
+        "too clean",
+        "cold",
+        "running perfectly"
+      ],
+      "explanation": "Worn rings or valve seals."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Што прави филтерот за воздух?",
+    "answer": "Спречува прав да влезе во моторот",
+    "wrong": [
+      "Го лади моторот",
+      "Го чисти горивото",
+      "Го намалува шумот на гумите"
+    ],
+    "explanation": "Затнат филтер ја намалува моќноста.",
+    "en": {
+      "question": "What does the air filter do?",
+      "answer": "Stops dust entering the engine",
+      "wrong": [
+        "Cools the engine",
+        "Cleans the fuel",
+        "Quietens the tyres"
+      ],
+      "explanation": "A blocked filter reduces power."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Филтерот за кабина служи за:",
+    "answer": "воздухот што го дишат патниците",
+    "wrong": [
+      "маслото",
+      "горивото",
+      "ладилната течност"
+    ],
+    "explanation": "Ги задржува поленот и правот.",
+    "en": {
+      "question": "The cabin filter is for:",
+      "answer": "the air passengers breathe",
+      "wrong": [
+        "the oil",
+        "the fuel",
+        "the coolant"
+      ],
+      "explanation": "It traps pollen and dust."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Кога се менува маслото кај повеќето современи автомобили?",
+    "answer": "На околу 10 000–30 000 km или еднаш годишно",
+    "wrong": [
+      "На секои 500 km",
+      "Никогаш",
+      "На 200 000 km"
+    ],
+    "explanation": "Според упатството.",
+    "en": {
+      "question": "When is oil changed in most modern cars?",
+      "answer": "About every 10,000–30,000 km or once a year",
+      "wrong": [
+        "Every 500 km",
+        "Never",
+        "At 200,000 km"
+      ],
+      "explanation": "Follow the manual."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Скинат запчест ремен може да предизвика:",
+    "answer": "тешко оштетување на моторот",
+    "wrong": [
+      "дупната гума",
+      "слаби светла",
+      "посилно кочење"
+    ],
+    "explanation": "Вентилите удираат во клиповите.",
+    "en": {
+      "question": "A snapped timing belt may cause:",
+      "answer": "severe engine damage",
+      "wrong": [
+        "a flat tyre",
+        "dim lights",
+        "stronger braking"
+      ],
+      "explanation": "Valves can hit the pistons."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Чкрипење при кочење најчесто укажува на:",
+    "answer": "истрошени плочки",
+    "wrong": [
+      "празен резервоар",
+      "слаб акумулатор",
+      "премногу масло"
+    ],
+    "explanation": "Многу плочки имаат метален показател.",
+    "en": {
+      "question": "Squealing when braking usually means:",
+      "answer": "worn brake pads",
+      "wrong": [
+        "an empty tank",
+        "a weak battery",
+        "too much oil"
+      ],
+      "explanation": "Many pads have a metal wear indicator."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Ако автомобилот „влече“ на една страна на рамен пат, треба да се провери:",
+    "answer": "центрирањето и притисокот на гумите",
+    "wrong": [
+      "радиото",
+      "бојата",
+      "мигавецот"
+    ],
+    "explanation": "Може да е и заглавена кочница.",
+    "en": {
+      "question": "If a car pulls to one side on a flat road, check:",
+      "answer": "wheel alignment and tyre pressure",
+      "wrong": [
+        "the radio",
+        "the paint",
+        "the indicator"
+      ],
+      "explanation": "It may also be a sticking brake."
+    }
+  },
+  {
+    "category": "Одржување",
+    "question": "Вибрации на воланот на 100 km/h најчесто се од:",
+    "answer": "небалансирани тркала",
+    "wrong": [
+      "студен мотор",
+      "ниско ниво на вода за стакло",
+      "музиката"
+    ],
+    "explanation": "На тркалото му се додаваат мали тегови.",
+    "en": {
+      "question": "Steering wheel vibration at 100 km/h is usually from:",
+      "answer": "unbalanced wheels",
+      "wrong": [
+        "a cold engine",
+        "low washer fluid",
+        "loud music"
+      ],
+      "explanation": "Small weights are added to the rim."
+    }
+  },
+  {
+    "category": "Акумулатор и струја",
+    "question": "Колкав е напонот на акумулаторот кај обичен автомобил?",
+    "answer": "12 V",
+    "wrong": [
+      "220 V",
+      "1,5 V",
+      "48 V"
+    ],
+    "explanation": "Камионите најчесто имаат 24 V.",
+    "en": {
+      "question": "What is the battery voltage in an ordinary car?",
+      "answer": "12 V",
+      "wrong": [
+        "220 V",
+        "1.5 V",
+        "48 V"
+      ],
+      "explanation": "Lorries usually have 24 V."
+    }
+  },
+  {
+    "category": "Акумулатор и струја",
+    "question": "Што го полни акумулаторот додека возиме?",
+    "answer": "Алтернаторот",
+    "wrong": [
+      "Стартерот",
+      "Радијаторот",
+      "Карбураторот"
+    ],
+    "explanation": "Го врти моторот преку ремен.",
+    "en": {
+      "question": "What charges the battery while driving?",
+      "answer": "The alternator",
+      "wrong": [
+        "The starter",
+        "The radiator",
+        "The carburettor"
+      ],
+      "explanation": "The engine drives it with a belt."
+    }
+  },
+  {
+    "category": "Акумулатор и струја",
+    "question": "При палење со кабли, кој кабел прво се поврзува?",
+    "answer": "Црвениот на плус од празниот акумулатор",
+    "wrong": [
+      "Црниот на плус",
+      "Црвениот на минус",
+      "Сеедно е"
+    ],
+    "explanation": "Последен е црниот на маса.",
+    "en": {
+      "question": "With jump leads, which cable is connected first?",
+      "answer": "The red one to the flat battery's plus",
+      "wrong": [
+        "The black one to plus",
+        "The red one to minus",
+        "It does not matter"
+      ],
+      "explanation": "The black one goes to earth last."
+    }
+  },
+  {
+    "category": "Акумулатор и струја",
+    "question": "Зошто акумулаторот често откажува зиме?",
+    "answer": "На студ дава помалку струја, а моторот тешко се врти",
+    "wrong": [
+      "Мразот ги прекинува жиците во него",
+      "Светлата зиме трошат бензин",
+      "Снегот ја блокира вентилацијата"
+    ],
+    "explanation": "Маслото е погусто.",
+    "en": {
+      "question": "Why do batteries often fail in winter?",
+      "answer": "They give less current in the cold and engines are harder to turn",
+      "wrong": [
+        "Ice breaks the wires inside it",
+        "Lights burn petrol in winter",
+        "Snow blocks its ventilation"
+      ],
+      "explanation": "The oil is thicker."
+    }
+  },
+  {
+    "category": "Акумулатор и струја",
+    "question": "Ако се слуша само кликање при палење, најчесто:",
+    "answer": "акумулаторот е слаб",
+    "wrong": [
+      "резервоарот е полн",
+      "гумите се нови",
+      "климата е вклучена"
+    ],
+    "explanation": "Стартерот нема доволно струја.",
+    "en": {
+      "question": "If you hear only a click when starting, usually:",
+      "answer": "the battery is weak",
+      "wrong": [
+        "the tank is full",
+        "the tyres are new",
+        "the air conditioning is on"
+      ],
+      "explanation": "The starter lacks current."
+    }
+  },
+  {
+    "category": "Акумулатор и струја",
+    "question": "За што служи осигурувачот ?",
+    "answer": "Го прекинува колото при премногу струја",
+    "wrong": [
+      "Ја зголемува моќноста",
+      "Го чува клучот",
+      "Ги брои километрите"
+    ],
+    "explanation": "Се заменува со ист број ампери.",
+    "en": {
+      "question": "What does a fuse do?",
+      "answer": "Breaks the circuit when current is too high",
+      "wrong": [
+        "Raises power",
+        "Keeps the key safe",
+        "Counts kilometres"
+      ],
+      "explanation": "Replace it with the same rating."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Патот на запирање се состои од:",
+    "answer": "пат на реакција и пат на кочење",
+    "wrong": [
+      "само пат на кочење",
+      "растојание до дома",
+      "должина на возилото"
+    ],
+    "explanation": "Умор го зголемува првиот дел.",
+    "en": {
+      "question": "Stopping distance consists of:",
+      "answer": "reaction distance and braking distance",
+      "wrong": [
+        "braking distance only",
+        "the distance home",
+        "the car's length"
+      ],
+      "explanation": "Tiredness increases the first part."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Ако брзината се удвои, патот на кочење е приближно:",
+    "answer": "4 пати подолг",
+    "wrong": [
+      "2 пати подолг",
+      "ист",
+      "8 пати подолг"
+    ],
+    "explanation": "Расте со квадратот на брзината.",
+    "en": {
+      "question": "If speed doubles, braking distance is about:",
+      "answer": "4 times longer",
+      "wrong": [
+        "twice as long",
+        "the same",
+        "8 times longer"
+      ],
+      "explanation": "It grows with the square of speed."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Со 72 km/h и реакција од 1 секунда возилото минува:",
+    "answer": "20 m",
+    "wrong": [
+      "72 m",
+      "10 m",
+      "7,2 m"
+    ],
+    "explanation": "72 : 3,6 = 20 m/s.",
+    "en": {
+      "question": "At 72 km/h with a 1-second reaction the car travels:",
+      "answer": "20 m",
+      "wrong": [
+        "72 m",
+        "10 m",
+        "7.2 m"
+      ],
+      "explanation": "72 ÷ 3.6 = 20 m/s."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Мртов агол е:",
+    "answer": "подрачје што возачот не го гледа во огледалата",
+    "wrong": [
+      "агол од 0°",
+      "лоша кривина",
+      "паркинг-место"
+    ],
+    "explanation": "Затоа се гледа и преку рамо.",
+    "en": {
+      "question": "A blind spot is:",
+      "answer": "an area the mirrors do not show",
+      "wrong": [
+        "a 0° angle",
+        "a sharp bend",
+        "a parking space"
+      ],
+      "explanation": "So look over your shoulder too."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Кога треба да се вклучат предните светла за магла?",
+    "answer": "Кога видливоста е многу слаба",
+    "wrong": [
+      "Секогаш ноќе",
+      "На секој автопат",
+      "Кога е сончево"
+    ],
+    "explanation": "Задното за магла заслепува ако е непотребно.",
+    "en": {
+      "question": "When should fog lights be used?",
+      "answer": "When visibility is very poor",
+      "wrong": [
+        "Always at night",
+        "On every motorway",
+        "When it is sunny"
+      ],
+      "explanation": "A rear fog light dazzles if not needed."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Правилната положба на потпирачот за глава е:",
+    "answer": "на висина на главата",
+    "wrong": [
+      "на висина на вратот",
+      "сосема долу",
+      "извадена"
+    ],
+    "explanation": "Штити од повреда на вратот.",
+    "en": {
+      "question": "The correct head restraint position is:",
+      "answer": "level with the head",
+      "wrong": [
+        "level with the neck",
+        "fully down",
+        "removed"
+      ],
+      "explanation": "It protects against whiplash."
+    }
+  },
+  {
+    "category": "Безбедно возење",
+    "question": "Како се кочи на долга стрмна надолнина?",
+    "answer": "Со пониска брзина и моторно кочење",
+    "wrong": [
+      "Со спојката стисната цело време",
+      "Во празен од, само со рачната",
+      "Со кратки забрзувања меѓу кривините"
+    ],
+    "explanation": "Така кочниците не прегреваат.",
+    "en": {
+      "question": "How should you brake on a long steep descent?",
+      "answer": "Use a lower gear and engine braking",
+      "wrong": [
+        "Keep the clutch pressed all the time",
+        "In neutral, using only the handbrake",
+        "With short bursts of speed between bends"
+      ],
+      "explanation": "This keeps the brakes from overheating."
+    }
+  },
+  {
+    "category": "Возење и потрошувачка",
+    "question": "Автомобил троши 6 l на 100 km. Колку гориво му треба за 350 km?",
+    "answer": "21 l",
+    "wrong": [
+      "35 l",
+      "6 l",
+      "58 l"
+    ],
+    "explanation": "3,5 · 6.",
+    "en": {
+      "question": "A car uses 6 l per 100 km. How much fuel for 350 km?",
+      "answer": "21 l",
+      "wrong": [
+        "35 l",
+        "6 l",
+        "58 l"
+      ],
+      "explanation": "3.5 · 6."
+    }
+  },
+  {
+    "category": "Возење и потрошувачка",
+    "question": "Која навика најмногу штеди гориво?",
+    "answer": "Мирно возење без нагло забрзување",
+    "wrong": [
+      "Чести кочења",
+      "Кровен багажник секогаш",
+      "Долго греење во место"
+    ],
+    "explanation": "И правилен притисок во гумите.",
+    "en": {
+      "question": "Which habit saves the most fuel?",
+      "answer": "Smooth driving without hard acceleration",
+      "wrong": [
+        "Frequent braking",
+        "Always having a roof box",
+        "Long idling to warm up"
+      ],
+      "explanation": "And correct tyre pressure."
+    }
+  },
+  {
+    "category": "Возење и потрошувачка",
+    "question": "Отпорот на воздухот е најзначаен:",
+    "answer": "на автопат, при голема брзина",
+    "wrong": [
+      "при паркирање",
+      "на 10 km/h",
+      "кога возилото стои"
+    ],
+    "explanation": "Расте со квадратот на брзината.",
+    "en": {
+      "question": "Air resistance matters most:",
+      "answer": "on a motorway at high speed",
+      "wrong": [
+        "when parking",
+        "at 10 km/h",
+        "when standing still"
+      ],
+      "explanation": "It grows with the square of speed."
+    }
+  },
+  {
+    "category": "Возење и потрошувачка",
+    "question": "Возило поминало 480 km со 36 литри. Колкава е потрошувачката на 100 km?",
+    "answer": "7,5 l",
+    "wrong": [
+      "13,3 l",
+      "8,4 l",
+      "4,8 l"
+    ],
+    "explanation": "36 : 4,8.",
+    "en": {
+      "question": "A car drove 480 km on 36 litres. What is its use per 100 km?",
+      "answer": "7.5 l",
+      "wrong": [
+        "13.3 l",
+        "8.4 l",
+        "4.8 l"
+      ],
+      "explanation": "36 ÷ 4.8."
+    }
+  },
+  {
+    "category": "Возење и потрошувачка",
+    "question": "Бројчаникот што покажува вртежи на моторот се вика:",
+    "answer": "тахометар",
+    "wrong": [
+      "одометар",
+      "барометар",
+      "спидометар"
+    ],
+    "explanation": "Во илјади вртежи во минута.",
+    "en": {
+      "question": "The gauge showing engine speed is the:",
+      "answer": "tachometer",
+      "wrong": [
+        "odometer",
+        "barometer",
+        "speedometer"
+      ],
+      "explanation": "In thousands of revolutions per minute."
+    }
+  },
+  {
+    "category": "Возење и потрошувачка",
+    "question": "Одометарот покажува:",
+    "answer": "вкупно изминати километри",
+    "wrong": [
+      "температура на масло",
+      "брзина на ветер",
+      "ниво на гориво"
+    ],
+    "explanation": "Важен е при купување половно возило.",
+    "en": {
+      "question": "The odometer shows:",
+      "answer": "total distance travelled",
+      "wrong": [
+        "oil temperature",
+        "wind speed",
+        "fuel level"
+      ],
+      "explanation": "It matters when buying a used car."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Жолта ламбичка во облик на мотор („Check engine“) значи:",
+    "answer": "дијагностиката открила грешка во моторот или емисиите",
+    "wrong": [
+      "треба веднаш да се излезе",
+      "моторот е нов",
+      "резервоарот е полн"
+    ],
+    "explanation": "Ако трепка, моторот работи неправилно.",
+    "en": {
+      "question": "A yellow engine-shaped light means:",
+      "answer": "diagnostics found an engine or emissions fault",
+      "wrong": [
+        "you must get out at once",
+        "the engine is new",
+        "the tank is full"
+      ],
+      "explanation": "If it flashes, the engine is misfiring."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Која боја на ламбичка бара веднаш да се запре?",
+    "answer": "Црвена",
+    "wrong": [
+      "Жолта",
+      "Зелена",
+      "Сина"
+    ],
+    "explanation": "Жолтата предупредува, а зелената само известува.",
+    "en": {
+      "question": "Which warning light colour means stop at once?",
+      "answer": "Red",
+      "wrong": [
+        "Yellow",
+        "Green",
+        "Blue"
+      ],
+      "explanation": "Yellow is a caution and green is information."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Што е вклучено кога на таблата свети сина ламбичка?",
+    "answer": "Долгите светла",
+    "wrong": [
+      "Мигавците",
+      "Грејачите",
+      "Бришачите"
+    ],
+    "explanation": "Треба да се изгаснат пред возило во пресрет.",
+    "en": {
+      "question": "What is on when a blue light shows on the dashboard?",
+      "answer": "High beam",
+      "wrong": [
+        "The indicators",
+        "The heater",
+        "The wipers"
+      ],
+      "explanation": "Dip it for oncoming traffic."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Ламбичка со буквите ABS значи дека:",
+    "answer": "системот против блокирање има дефект",
+    "wrong": [
+      "гумите се нови",
+      "кочниците воопшто не работат",
+      "вратата е отворена"
+    ],
+    "explanation": "Обичните кочници сè уште работат.",
+    "en": {
+      "question": "A lit ABS lamp means that:",
+      "answer": "the anti-lock system has a fault",
+      "wrong": [
+        "the tyres are new",
+        "the brakes do not work at all",
+        "a door is open"
+      ],
+      "explanation": "Normal brakes still work."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Ламбичка со потковица и извичник предупредува за:",
+    "answer": "низок притисок во гума",
+    "wrong": [
+      "отворен прозорец",
+      "клуч заборавен во врата",
+      "поледица"
+    ],
+    "explanation": "Системот TPMS.",
+    "en": {
+      "question": "A horseshoe shape with an exclamation mark warns of:",
+      "answer": "low tyre pressure",
+      "wrong": [
+        "an open window",
+        "a key left in the door",
+        "ice"
+      ],
+      "explanation": "It is the TPMS system."
+    }
+  },
+  {
+    "category": "Контролни светла",
+    "question": "Симбол на возило со криви линии зад него што трепка значи:",
+    "answer": "работи системот за стабилност",
+    "wrong": [
+      "возилото е на перење",
+      "патот е нов",
+      "се менува брзина"
+    ],
+    "explanation": "ESP ги коригира тркалата.",
+    "en": {
+      "question": "A flashing car symbol with wavy lines means:",
+      "answer": "stability control is working",
+      "wrong": [
+        "the car is being washed",
+        "the road is new",
+        "the gear is changing"
+      ],
+      "explanation": "ESP is correcting the wheels."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Што прави амортизерот?",
+    "answer": "Го смирува нишањето на пружината",
+    "wrong": [
+      "Го лади моторот",
+      "Го полни акумулаторот",
+      "Го филтрира маслото"
+    ],
+    "explanation": "Истрошен го продолжува патот на кочење.",
+    "en": {
+      "question": "What does a shock absorber do?",
+      "answer": "Damps the spring's bouncing",
+      "wrong": [
+        "Cools the engine",
+        "Charges the battery",
+        "Filters oil"
+      ],
+      "explanation": "A worn one lengthens braking distance."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Катализаторот се наоѓа во:",
+    "answer": "издувниот систем",
+    "wrong": [
+      "менувачот",
+      "кабината",
+      "воланот"
+    ],
+    "explanation": "Ги намалува штетните гасови.",
+    "en": {
+      "question": "The catalytic converter is in:",
+      "answer": "the exhaust system",
+      "wrong": [
+        "the gearbox",
+        "the cabin",
+        "the steering wheel"
+      ],
+      "explanation": "It cuts harmful gases."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Радијаторот на автомобилот служи за:",
+    "answer": "ладење на течноста од моторот",
+    "wrong": [
+      "греење на гумите",
+      "полнење со гориво",
+      "заклучување врати"
+    ],
+    "explanation": "Воздухот минува низ тенки ребра.",
+    "en": {
+      "question": "A car's radiator is for:",
+      "answer": "cooling the engine's fluid",
+      "wrong": [
+        "warming the tyres",
+        "refuelling",
+        "locking doors"
+      ],
+      "explanation": "Air passes through thin fins."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Придушувачот (ауспух-лонец) служи за:",
+    "answer": "намалување на бучавата",
+    "wrong": [
+      "зголемување на брзината",
+      "кочење",
+      "чистење на маслото"
+    ],
+    "explanation": "Звучните бранови се поништуваат во комори.",
+    "en": {
+      "question": "The silencer (muffler) is for:",
+      "answer": "reducing noise",
+      "wrong": [
+        "raising speed",
+        "braking",
+        "cleaning oil"
+      ],
+      "explanation": "Sound waves cancel inside chambers."
+    }
+  }
+]

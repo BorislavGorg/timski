@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Распоред со CSS",
+    "question": "Кој распоред е создаден за редици и колони истовремено?",
+    "answer": "CSS Grid",
+    "wrong": [
+      "Flexbox",
+      "float",
+      "inline"
+    ],
+    "explanation": "Flexbox работи во една насока, а Grid во две.",
+    "en": {
+      "question": "Which layout is designed for rows and columns at the same time?",
+      "answer": "CSS Grid",
+      "wrong": [
+        "Flexbox",
+        "float",
+        "inline"
+      ],
+      "explanation": "Flexbox works in one direction, Grid in two."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Што прави `justify-content: space-between` кај flex-контејнер во ред?",
+    "answer": "Го дели слободниот простор меѓу елементите по хоризонтала",
+    "wrong": [
+      "Ги редува елементите вертикално",
+      "Ги центрира елементите",
+      "Ги прави сите со иста ширина"
+    ],
+    "explanation": "Првиот елемент е на почетокот, а последниот на крајот.",
+    "en": {
+      "question": "What does `justify-content: space-between` do in a row flex container?",
+      "answer": "It spreads the free space between items horizontally",
+      "wrong": [
+        "It stacks items vertically",
+        "It centres the items",
+        "It makes all items the same width"
+      ],
+      "explanation": "The first item is at the start and the last at the end."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Елемент е широк 200px, со padding 20px и border 5px од секоја страна. Колкава е вкупната ширина со `box-sizing: content-box`?",
+    "answer": "250px",
+    "wrong": [
+      "200px",
+      "225px",
+      "220px"
+    ],
+    "explanation": "200 + 2·20 + 2·5 = 250. Со `border-box` вкупната ширина би останала 200px.",
+    "en": {
+      "question": "An element is 200px wide with 20px padding and a 5px border on each side. What is its total width with `box-sizing: content-box`?",
+      "answer": "250px",
+      "wrong": [
+        "200px",
+        "225px",
+        "220px"
+      ],
+      "explanation": "200 + 2·20 + 2·5 = 250. With `border-box` the total would stay 200px."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Во однос на што се поставува елемент со `position: absolute`?",
+    "answer": "На најблискиот предок што е позициониран",
+    "wrong": [
+      "Секогаш на прозорецот",
+      "На претходниот елемент",
+      "На последниот елемент"
+    ],
+    "explanation": "Затоа на родителот често му се дава `position: relative`.",
+    "en": {
+      "question": "What is an element with `position: absolute` placed relative to?",
+      "answer": "The nearest positioned ancestor",
+      "wrong": [
+        "Always the window",
+        "The previous element",
+        "The last element"
+      ],
+      "explanation": "That is why the parent is often given `position: relative`."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Што прави `@media (max-width: 600px) { ... }`?",
+    "answer": "Правилата важат само на екрани до 600px",
+    "wrong": [
+      "Правилата важат само на екрани над 600px",
+      "Ја ограничува страницата на 600px",
+      "Ги смалува сликите на 600px"
+    ],
+    "explanation": "Ова е основа на респонзивниот дизајн.",
+    "en": {
+      "question": "What does `@media (max-width: 600px) { ... }` do?",
+      "answer": "The rules apply only on screens up to 600px",
+      "wrong": [
+        "The rules apply only on screens above 600px",
+        "It limits the page to 600px",
+        "It shrinks images to 600px"
+      ],
+      "explanation": "This is the basis of responsive design."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Која единица зависи од големината на фонтот на коренскиот елемент?",
+    "answer": "rem",
+    "wrong": [
+      "em",
+      "px",
+      "vh"
+    ],
+    "explanation": "`em` зависи од фонтот на самиот елемент, односно родителот.",
+    "en": {
+      "question": "Which unit depends on the font size of the root element?",
+      "answer": "rem",
+      "wrong": [
+        "em",
+        "px",
+        "vh"
+      ],
+      "explanation": "`em` depends on the font of the element itself or its parent."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Кое правило победува за `<p id=\"a\" class=\"b\">`?\n```\n#a { color: red; }\n.b { color: blue; }\np { color: green; }\n```",
+    "answer": "Црвена",
+    "wrong": [
+      "Сина",
+      "Зелена",
+      "Црна"
+    ],
+    "explanation": "Селекторот по id има најголема специфичност, без оглед на редоследот.",
+    "en": {
+      "question": "Which rule wins for `<p id=\"a\" class=\"b\">`?\n```\n#a { color: red; }\n.b { color: blue; }\np { color: green; }\n```",
+      "answer": "Red",
+      "wrong": [
+        "Blue",
+        "Green",
+        "Black"
+      ],
+      "explanation": "An id selector has the highest specificity, regardless of order."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Што значи `1fr` во `grid-template-columns: 1fr 2fr`?",
+    "answer": "Дел од слободниот простор",
+    "wrong": [
+      "Точно еден пиксел",
+      "Еден ред текст",
+      "Една слика во секунда"
+    ],
+    "explanation": "Втората колона добива двојно повеќе простор од првата.",
+    "en": {
+      "question": "What does `1fr` mean in `grid-template-columns: 1fr 2fr`?",
+      "answer": "A share of the free space",
+      "wrong": [
+        "Exactly one pixel",
+        "One line of text",
+        "One frame per second"
+      ],
+      "explanation": "The second column gets twice as much space as the first."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "За што се користат CSS променливите, на пример `--boja`?",
+    "answer": "За иста вредност на едно место, што лесно се менува",
+    "wrong": [
+      "За пресметки на серверот",
+      "За чување лозинки",
+      "За анимација на видео"
+    ],
+    "explanation": "Со нив темен режим се прави со менување на неколку вредности.",
+    "en": {
+      "question": "What are CSS variables such as `--colour` used for?",
+      "answer": "Keeping one value in one easily changed place",
+      "wrong": [
+        "Server-side calculations",
+        "Storing passwords",
+        "Animating video"
+      ],
+      "explanation": "They make dark mode possible by changing only a few values."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што ќе се испечати?\n```\nconsole.log(typeof null);\n```",
+    "answer": "object",
+    "wrong": [
+      "null",
+      "undefined",
+      "number"
+    ],
+    "explanation": "Ова е позната историска грешка во јазикот што не се поправа поради компатибилност.",
+    "en": {
+      "question": "What is printed?\n```\nconsole.log(typeof null);\n```",
+      "answer": "object",
+      "wrong": [
+        "null",
+        "undefined",
+        "number"
+      ],
+      "explanation": "This is a famous historical bug kept for compatibility."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што враќа `[1, 2, 3].map(x => x * 2)`?",
+    "answer": "[2, 4, 6]",
+    "wrong": [
+      "[1, 2, 3]",
+      "12",
+      "[1, 4, 9]"
+    ],
+    "explanation": "`map` создава нова низа, а старата останува иста.",
+    "en": {
+      "question": "What does `[1, 2, 3].map(x => x * 2)` return?",
+      "answer": "[2, 4, 6]",
+      "wrong": [
+        "[1, 2, 3]",
+        "12",
+        "[1, 4, 9]"
+      ],
+      "explanation": "`map` creates a new array and leaves the old one unchanged."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Која е разликата меѓу `==` и `===`?",
+    "answer": "=== ги споредува и типовите",
+    "wrong": [
+      "== ги споредува и типовите",
+      "=== работи само со броеви",
+      "== доделува вредност"
+    ],
+    "explanation": "`\"5\" == 5` е true, а `\"5\" === 5` е false.",
+    "en": {
+      "question": "What is the difference between `==` and `===`?",
+      "answer": "=== also compares types",
+      "wrong": [
+        "== also compares types",
+        "=== works only with numbers",
+        "== assigns a value"
+      ],
+      "explanation": "`\"5\" == 5` is true, while `\"5\" === 5` is false."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што ќе се испечати?\n```\nlet a = [3, 20, 100];\na.sort();\nconsole.log(a);\n```",
+    "answer": "[100, 20, 3]",
+    "wrong": [
+      "[3, 20, 100]",
+      "[3, 100, 20]",
+      "Грешка"
+    ],
+    "explanation": "Без функција за споредба елементите се подредуваат како текст.",
+    "en": {
+      "question": "What is printed?\n```\nlet a = [3, 20, 100];\na.sort();\nconsole.log(a);\n```",
+      "answer": "[100, 20, 3]",
+      "wrong": [
+        "[3, 20, 100]",
+        "[3, 100, 20]",
+        "An error"
+      ],
+      "explanation": "Without a comparison function the elements are sorted as text."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што враќа `fetch(\"/api/kviz\")`?",
+    "answer": "Promise",
+    "wrong": [
+      "Директно податоците",
+      "HTML елемент",
+      "Број"
+    ],
+    "explanation": "Одговорот се чека со `await` или `.then()`.",
+    "en": {
+      "question": "What does `fetch(\"/api/quiz\")` return?",
+      "answer": "A Promise",
+      "wrong": [
+        "The data directly",
+        "An HTML element",
+        "A number"
+      ],
+      "explanation": "The response is awaited with `await` or `.then()`."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Која е вредноста на `x` веднаш по `let x;`?",
+    "answer": "undefined",
+    "wrong": [
+      "null",
+      "0",
+      "\"\""
+    ],
+    "explanation": "`null` мора свесно да се додели.",
+    "en": {
+      "question": "What is the value of `x` right after `let x;`?",
+      "answer": "undefined",
+      "wrong": [
+        "null",
+        "0",
+        "\"\""
+      ],
+      "explanation": "`null` must be assigned deliberately."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што прави `event.preventDefault()` кај испраќање формулар?",
+    "answer": "Спречува страницата да се вчита одново",
+    "wrong": [
+      "Ги брише полињата",
+      "Го испраќа формуларот двапати",
+      "Ја затвора страницата"
+    ],
+    "explanation": "Потоа податоците може да се испратат со `fetch`.",
+    "en": {
+      "question": "What does `event.preventDefault()` do on form submission?",
+      "answer": "It stops the page from reloading",
+      "wrong": [
+        "It clears the fields",
+        "It submits the form twice",
+        "It closes the page"
+      ],
+      "explanation": "The data can then be sent with `fetch`."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што ќе се испечати?\n```\nconst o = { a: 1 };\nconst p = { ...o, b: 2 };\nconsole.log(p.a + p.b, o.b);\n```",
+    "answer": "3 undefined",
+    "wrong": [
+      "3 2",
+      "NaN undefined",
+      "Грешка"
+    ],
+    "explanation": "`...o` ги копира полињата во нов објект, па `o` не добива поле b.",
+    "en": {
+      "question": "What is printed?\n```\nconst o = { a: 1 };\nconst p = { ...o, b: 2 };\nconsole.log(p.a + p.b, o.b);\n```",
+      "answer": "3 undefined",
+      "wrong": [
+        "3 2",
+        "NaN undefined",
+        "An error"
+      ],
+      "explanation": "`...o` copies the fields into a new object, so `o` has no field b."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Каде останува податокот по затворање на прелистувачот?",
+    "answer": "localStorage",
+    "wrong": [
+      "sessionStorage",
+      "Во обична променлива",
+      "Во DOM"
+    ],
+    "explanation": "`sessionStorage` се брише кога ќе се затвори јазичето.",
+    "en": {
+      "question": "Where does data survive closing the browser?",
+      "answer": "localStorage",
+      "wrong": [
+        "sessionStorage",
+        "An ordinary variable",
+        "The DOM"
+      ],
+      "explanation": "`sessionStorage` is cleared when the tab closes."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што враќа `JSON.stringify({a: 1})`?",
+    "answer": "Текст '{\"a\":1}'",
+    "wrong": [
+      "Објект {a: 1}",
+      "Низа [\"a\", 1]",
+      "Број 1"
+    ],
+    "explanation": "Обратната постапка е `JSON.parse`.",
+    "en": {
+      "question": "What does `JSON.stringify({a: 1})` return?",
+      "answer": "The text '{\"a\":1}'",
+      "wrong": [
+        "The object {a: 1}",
+        "The array [\"a\", 1]",
+        "The number 1"
+      ],
+      "explanation": "The reverse operation is `JSON.parse`."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Кој HTTP метод треба само да чита податоци?",
+    "answer": "GET",
+    "wrong": [
+      "POST",
+      "DELETE",
+      "PUT"
+    ],
+    "explanation": "GET не смее да менува ништо на серверот, па безбедно може да се повтори.",
+    "en": {
+      "question": "Which HTTP method should only read data?",
+      "answer": "GET",
+      "wrong": [
+        "POST",
+        "DELETE",
+        "PUT"
+      ],
+      "explanation": "GET must not change anything on the server, so it is safe to repeat."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Кој статусен код значи грешка на серверот?",
+    "answer": "500",
+    "wrong": [
+      "404",
+      "302",
+      "201"
+    ],
+    "explanation": "Кодовите 5xx се за грешки на серверот, а 4xx за грешки во барањето.",
+    "en": {
+      "question": "Which status code means a server error?",
+      "answer": "500",
+      "wrong": [
+        "404",
+        "302",
+        "201"
+      ],
+      "explanation": "5xx codes are server errors, while 4xx are errors in the request."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Која е разликата меѓу 401 и 403?",
+    "answer": "401 бара најава, 403 значи дека немаш право",
+    "wrong": [
+      "401 значи дека немаш право, 403 бара најава",
+      "401 е успех, 403 е грешка",
+      "401 е за слики, 403 за текст"
+    ],
+    "explanation": "Кај 403 серверот знае кој си, но пристапот не е дозволен.",
+    "en": {
+      "question": "What is the difference between 401 and 403?",
+      "answer": "401 asks you to log in, 403 means you lack permission",
+      "wrong": [
+        "401 means you lack permission, 403 asks you to log in",
+        "401 is success, 403 is an error",
+        "401 is for images, 403 for text"
+      ],
+      "explanation": "With 403 the server knows who you are, but access is not allowed."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Која адреса најдобро следи REST-стил за корисникот со број 7?",
+    "answer": "GET /users/7",
+    "wrong": [
+      "GET /getUserById?x=7&do=read",
+      "POST /read-user-7",
+      "GET /users/delete/7"
+    ],
+    "explanation": "Ресурсот е во адресата, а дејството го кажува методот.",
+    "en": {
+      "question": "Which address best follows REST style for user number 7?",
+      "answer": "GET /users/7",
+      "wrong": [
+        "GET /getUserById?x=7&do=read",
+        "POST /read-user-7",
+        "GET /users/delete/7"
+      ],
+      "explanation": "The resource is in the address and the method expresses the action."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Во кој формат најчесто разменуваат податоци современите веб-API?",
+    "answer": "JSON",
+    "wrong": [
+      "PDF",
+      "CSV",
+      "DOCX"
+    ],
+    "explanation": "JSON е краток, читлив и лесно се претвора во објекти.",
+    "en": {
+      "question": "In which format do modern web APIs usually exchange data?",
+      "answer": "JSON",
+      "wrong": [
+        "PDF",
+        "CSV",
+        "DOCX"
+      ],
+      "explanation": "JSON is compact, readable and easily converted to objects."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Зошто податоците од HTTP не се „паметат“ меѓу две барања?",
+    "answer": "Протоколот е без состојба",
+    "wrong": [
+      "Серверот е премногу бавен",
+      "Прелистувачот ги брише страниците",
+      "Кабелот се исклучува"
+    ],
+    "explanation": "Затоа за најава се користат колачиња или токени.",
+    "en": {
+      "question": "Why is nothing \"remembered\" between two HTTP requests?",
+      "answer": "The protocol is stateless",
+      "wrong": [
+        "The server is too slow",
+        "The browser deletes pages",
+        "The cable disconnects"
+      ],
+      "explanation": "That is why cookies or tokens are used for logins."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Кога WebSocket е подобар од обично HTTP барање?",
+    "answer": "За разговор во живо и игри со повеќе играчи",
+    "wrong": [
+      "За преземање една слика",
+      "За прикажување статична страница",
+      "За пребарување на Google"
+    ],
+    "explanation": "Врската останува отворена и серверот може сам да испрати порака.",
+    "en": {
+      "question": "When is WebSocket better than a normal HTTP request?",
+      "answer": "For live chat and multiplayer games",
+      "wrong": [
+        "For downloading a single image",
+        "For showing a static page",
+        "For a Google search"
+      ],
+      "explanation": "The connection stays open and the server can send messages on its own."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Што кажува заглавието `Content-Type: application/json`?",
+    "answer": "Во каков формат е телото на пораката",
+    "wrong": [
+      "Колку е голема пораката",
+      "Кој го испратил барањето",
+      "До кога важи одговорот"
+    ],
+    "explanation": "Без него серверот може погрешно да ги прочита податоците.",
+    "en": {
+      "question": "What does the header `Content-Type: application/json` say?",
+      "answer": "The format of the message body",
+      "wrong": [
+        "The size of the message",
+        "Who sent the request",
+        "How long the response is valid"
+      ],
+      "explanation": "Without it the server may misread the data."
+    }
+  },
+  {
+    "category": "Безбедност и пристапност",
+    "question": "Коментар на корисник содржи `<script>...</script>` и се извршува кај другите. Како се вика нападот?",
+    "answer": "XSS",
+    "wrong": [
+      "SQL-инјекција",
+      "DDoS",
+      "Phishing"
+    ],
+    "explanation": "Заштитата е текстот да се прикажува како текст, на пример со `textContent`.",
+    "en": {
+      "question": "A user's comment contains `<script>...</script>` that runs for other visitors. What is this attack called?",
+      "answer": "XSS",
+      "wrong": [
+        "SQL injection",
+        "DDoS",
+        "Phishing"
+      ],
+      "explanation": "The defence is showing text as text, for example with `textContent`."
+    }
+  },
+  {
+    "category": "Безбедност и пристапност",
+    "question": "Зошто проверката на формулар само во прелистувачот не е доволна?",
+    "answer": "Барањето може да се испрати и без страницата",
+    "wrong": [
+      "Прелистувачот не знае да проверува броеви",
+      "Проверката ја забавува мрежата",
+      "HTML не дозволува проверка"
+    ],
+    "explanation": "Серверот мора повторно да ги провери сите податоци.",
+    "en": {
+      "question": "Why is validating a form only in the browser not enough?",
+      "answer": "A request can be sent without the page",
+      "wrong": [
+        "The browser cannot check numbers",
+        "Validation slows the network",
+        "HTML does not allow validation"
+      ],
+      "explanation": "The server must check all data again."
+    }
+  },
+  {
+    "category": "Безбедност и пристапност",
+    "question": "Што овозможува CORS?",
+    "answer": "Сервер да дозволи барања од страница на друг домен",
+    "wrong": [
+      "Страницата да работи без интернет",
+      "Лозинките да се шифрираат",
+      "Сликите да се вчитаат побрзо"
+    ],
+    "explanation": "Стандардно прелистувачот ги ограничува барањата меѓу различни домени.",
+    "en": {
+      "question": "What does CORS allow?",
+      "answer": "A server to permit requests from a page on another domain",
+      "wrong": [
+        "A page to work offline",
+        "Passwords to be encrypted",
+        "Images to load faster"
+      ],
+      "explanation": "By default browsers restrict requests between different domains."
+    }
+  },
+  {
+    "category": "Безбедност и пристапност",
+    "question": "Каков ефект има `HttpOnly` кај колаче?",
+    "answer": "JavaScript не може да го прочита",
+    "wrong": [
+      "Важи само за HTTP, не за HTTPS",
+      "Се брише по еден час",
+      "Го гледаат сите сајтови"
+    ],
+    "explanation": "Така и при XSS напад колачето за најава е потешко да се украде.",
+    "en": {
+      "question": "What is the effect of `HttpOnly` on a cookie?",
+      "answer": "JavaScript cannot read it",
+      "wrong": [
+        "It works only over HTTP, not HTTPS",
+        "It is deleted after an hour",
+        "All sites can see it"
+      ],
+      "explanation": "Even with an XSS attack, the login cookie is harder to steal."
+    }
+  },
+  {
+    "category": "Безбедност и пристапност",
+    "question": "Кој елемент е најдобар за копче што отвора мени?",
+    "answer": "`<button>`",
+    "wrong": [
+      "`<div>`",
+      "`<span>`",
+      "`<p>`"
+    ],
+    "explanation": "Копчето работи и со тастатура, а екранските читачи го препознаваат.",
+    "en": {
+      "question": "Which element is best for a control that opens a menu?",
+      "answer": "`<button>`",
+      "wrong": [
+        "`<div>`",
+        "`<span>`",
+        "`<p>`"
+      ],
+      "explanation": "A button works with the keyboard and screen readers recognise it."
+    }
+  },
+  {
+    "category": "Безбедност и пристапност",
+    "question": "За што служи атрибутот `aria-label`?",
+    "answer": "Дава име на елемент за екрански читачи",
+    "wrong": [
+      "Ја менува бојата на елементот",
+      "Додава икона",
+      "Го забранува кликот"
+    ],
+    "explanation": "Корисен е кај копче што има само икона.",
+    "en": {
+      "question": "What is the `aria-label` attribute for?",
+      "answer": "Giving an element a name for screen readers",
+      "wrong": [
+        "Changing the element's colour",
+        "Adding an icon",
+        "Disabling clicks"
+      ],
+      "explanation": "It is useful for a button that has only an icon."
+    }
+  },
+  {
+    "category": "Безбедност и пристапност",
+    "question": "Зошто се користат семантички ознаки како `<nav>` и `<main>`?",
+    "answer": "Значењето на деловите е јасно за читачи и пребарувачи",
+    "wrong": [
+      "Страницата автоматски добива бои",
+      "Без нив CSS не работи",
+      "Тие ја шифрираат страницата"
+    ],
+    "explanation": "Корисник на екрански читач може веднаш да скокне до главната содржина.",
+    "en": {
+      "question": "Why are semantic tags such as `<nav>` and `<main>` used?",
+      "answer": "The meaning of parts is clear to readers and search engines",
+      "wrong": [
+        "The page gets colours automatically",
+        "CSS does not work without them",
+        "They encrypt the page"
+      ],
+      "explanation": "A screen reader user can jump straight to the main content."
+    }
+  },
+  {
+    "category": "Перформанси и алатки",
+    "question": "Што прави `loading=\"lazy\"` кај слика?",
+    "answer": "Сликата се вчитува дури кога ќе се приближи до екранот",
+    "wrong": [
+      "Сликата се вчитува прва",
+      "Сликата е со помал квалитет",
+      "Сликата се врти"
+    ],
+    "explanation": "Така долга страница се отвора побрзо.",
+    "en": {
+      "question": "What does `loading=\"lazy\"` do for an image?",
+      "answer": "It loads only when it gets close to the screen",
+      "wrong": [
+        "It loads first",
+        "It has lower quality",
+        "It rotates"
+      ],
+      "explanation": "This makes a long page open faster."
+    }
+  },
+  {
+    "category": "Перформанси и алатки",
+    "question": "Што е минификација на CSS и JavaScript?",
+    "answer": "Отстранување празни места и коментари за помала датотека",
+    "wrong": [
+      "Делење на кодот во повеќе датотеки",
+      "Смалување на фонтот",
+      "Преведување во друг јазик"
+    ],
+    "explanation": "Кодот останува ист по значење, но се презема побрзо.",
+    "en": {
+      "question": "What is minification of CSS and JavaScript?",
+      "answer": "Removing spaces and comments to shrink the file",
+      "wrong": [
+        "Splitting the code into several files",
+        "Making the font smaller",
+        "Translating into another language"
+      ],
+      "explanation": "The code means the same but downloads faster."
+    }
+  },
+  {
+    "category": "Перформанси и алатки",
+    "question": "Зошто `<script defer>` често се користи во `<head>`?",
+    "answer": "Скриптата се презема паралелно и се извршува по читањето на HTML",
+    "wrong": [
+      "Скриптата се извршува пред сè друго",
+      "Скриптата се прескокнува на телефон",
+      "Скриптата се извршува двапати"
+    ],
+    "explanation": "Обична скрипта во главата го запира прикажувањето додека се презема.",
+    "en": {
+      "question": "Why is `<script defer>` often used in the `<head>`?",
+      "answer": "The script downloads in parallel and runs after the HTML is parsed",
+      "wrong": [
+        "The script runs before everything else",
+        "The script is skipped on phones",
+        "The script runs twice"
+      ],
+      "explanation": "An ordinary script in the head blocks rendering while it downloads."
+    }
+  },
+  {
+    "category": "Перформанси и алатки",
+    "question": "Што е CDN?",
+    "answer": "Мрежа од сервери што ја испорачуваат содржината од најблиската локација",
+    "wrong": [
+      "База со кориснички имиња",
+      "Јазик за стилови",
+      "Алатка за цртање"
+    ],
+    "explanation": "Корисник од Скопје ја добива сликата од сервер во Европа, а не од Америка.",
+    "en": {
+      "question": "What is a CDN?",
+      "answer": "A network of servers that delivers content from the nearest location",
+      "wrong": [
+        "A database of user names",
+        "A styling language",
+        "A drawing tool"
+      ],
+      "explanation": "A user in Europe gets an image from a European server, not from America."
+    }
+  },
+  {
+    "category": "Перформанси и алатки",
+    "question": "За што служи `npm`?",
+    "answer": "За инсталирање JavaScript пакети",
+    "wrong": [
+      "За уредување слики",
+      "За регистрација на домени",
+      "За пишување HTML"
+    ],
+    "explanation": "Пакетите се наведени во `package.json`.",
+    "en": {
+      "question": "What is `npm` for?",
+      "answer": "Installing JavaScript packages",
+      "wrong": [
+        "Editing images",
+        "Registering domains",
+        "Writing HTML"
+      ],
+      "explanation": "Packages are listed in `package.json`."
+    }
+  },
+  {
+    "category": "Перформанси и алатки",
+    "question": "Што се React, Vue и Angular?",
+    "answer": "Алатки за градење кориснички интерфејси со JavaScript",
+    "wrong": [
+      "Бази на податоци",
+      "Веб-сервери",
+      "Формати за слики"
+    ],
+    "explanation": "Интерфејсот се дели на компоненти што се менуваат според податоците.",
+    "en": {
+      "question": "What are React, Vue and Angular?",
+      "answer": "Tools for building user interfaces with JavaScript",
+      "wrong": [
+        "Databases",
+        "Web servers",
+        "Image formats"
+      ],
+      "explanation": "The interface is split into components that change with the data."
+    }
+  },
+  {
+    "category": "Перформанси и алатки",
+    "question": "Кој ред е неопходен за страницата да се приспособи на телефон?",
+    "answer": "`<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">`",
+    "wrong": [
+      "`<meta charset=\"utf-8\">`",
+      "`<title>Мобилна</title>`",
+      "`<link rel=\"icon\">`"
+    ],
+    "explanation": "Без него телефонот ја прикажува страницата како на широк екран, само смалена.",
+    "en": {
+      "question": "Which line is needed for a page to adapt to a phone?",
+      "answer": "`<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">`",
+      "wrong": [
+        "`<meta charset=\"utf-8\">`",
+        "`<title>Mobile</title>`",
+        "`<link rel=\"icon\">`"
+      ],
+      "explanation": "Without it a phone shows the page as on a wide screen, just shrunk."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што враќа `[\"a\", \"b\", \"c\"].indexOf(\"c\")`?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "true"
+    ],
+    "explanation": "Ако елементот го нема, се враќа −1.",
+    "en": {
+      "question": "What does `[\"a\", \"b\", \"c\"].indexOf(\"c\")` return?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "true"
+      ],
+      "explanation": "If the element is missing, −1 is returned."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Што враќа `Number(\"12px\")`?",
+    "answer": "NaN",
+    "wrong": [
+      "12",
+      "0",
+      "\"12\""
+    ],
+    "explanation": "`parseInt(\"12px\")` би вратило 12, бидејќи чита до првиот неброен знак.",
+    "en": {
+      "question": "What does `Number(\"12px\")` return?",
+      "answer": "NaN",
+      "wrong": [
+        "12",
+        "0",
+        "\"12\""
+      ],
+      "explanation": "`parseInt(\"12px\")` would return 12 because it reads up to the first non-digit."
+    }
+  },
+  {
+    "category": "JavaScript",
+    "question": "Која вредност ја дава `korisnik?.ime` ако `korisnik` е null?",
+    "answer": "undefined",
+    "wrong": [
+      "Исклучок",
+      "null",
+      "\"\""
+    ],
+    "explanation": "Опционалното поврзување `?.` запира наместо да предизвика грешка.",
+    "en": {
+      "question": "What does `user?.name` give if `user` is null?",
+      "answer": "undefined",
+      "wrong": [
+        "An exception",
+        "null",
+        "\"\""
+      ],
+      "explanation": "Optional chaining `?.` stops instead of causing an error."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Кој е правилниот начин елементот да се центрира во flex-контејнер по двете оски?",
+    "answer": "`justify-content: center; align-items: center;`",
+    "wrong": [
+      "`text-align: middle;`",
+      "`float: center;`",
+      "`margin: center;`"
+    ],
+    "explanation": "Првото својство е за главната оска, а второто за попречната.",
+    "en": {
+      "question": "What is the right way to centre an item in a flex container on both axes?",
+      "answer": "`justify-content: center; align-items: center;`",
+      "wrong": [
+        "`text-align: middle;`",
+        "`float: center;`",
+        "`margin: center;`"
+      ],
+      "explanation": "The first property is for the main axis and the second for the cross axis."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Што прави `z-index`?",
+    "answer": "Одредува кој позициониран елемент е отпред",
+    "wrong": [
+      "Го зумира елементот",
+      "Го врти елементот",
+      "Го нумерира списокот"
+    ],
+    "explanation": "Поголемата вредност е поблиску до корисникот, во ист контекст на редење.",
+    "en": {
+      "question": "What does `z-index` do?",
+      "answer": "It decides which positioned element is in front",
+      "wrong": [
+        "It zooms the element",
+        "It rotates the element",
+        "It numbers the list"
+      ],
+      "explanation": "A higher value is closer to the user within the same stacking context."
+    }
+  },
+  {
+    "category": "Распоред со CSS",
+    "question": "Каква промена прави `transition: opacity .3s`?",
+    "answer": "Проѕирноста се менува постепено за 0,3 секунди",
+    "wrong": [
+      "Елементот исчезнува по 0,3 секунди",
+      "Елементот се појавува на секои 0,3 секунди",
+      "Проѕирноста се поставува на 30%"
+    ],
+    "explanation": "Преминот почнува кога вредноста ќе се смени, на пример при `:hover`.",
+    "en": {
+      "question": "What does `transition: opacity .3s` do?",
+      "answer": "Opacity changes gradually over 0.3 seconds",
+      "wrong": [
+        "The element disappears after 0.3 seconds",
+        "The element appears every 0.3 seconds",
+        "Opacity is set to 30%"
+      ],
+      "explanation": "The transition starts when the value changes, for example on `:hover`."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Што значи одговорот 301?",
+    "answer": "Страницата е трајно преместена на друга адреса",
+    "wrong": [
+      "Страницата привремено не работи",
+      "Формуларот е погрешно пополнет",
+      "Содржината е создадена"
+    ],
+    "explanation": "Прелистувачот и пребарувачите ја користат новата адреса.",
+    "en": {
+      "question": "What does the response 301 mean?",
+      "answer": "The page has moved permanently to another address",
+      "wrong": [
+        "The page is temporarily down",
+        "The form was filled in incorrectly",
+        "The content was created"
+      ],
+      "explanation": "Browsers and search engines then use the new address."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Што содржи делот по `?` во `/baraj?zbor=java&strana=2`?",
+    "answer": "Параметри на барањето",
+    "wrong": [
+      "Лозинка на корисникот",
+      "Име на серверот",
+      "Верзија на HTTP"
+    ],
+    "explanation": "Паровите се одвоени со `&`: zbor е java, а strana е 2.",
+    "en": {
+      "question": "What does the part after `?` in `/search?word=java&page=2` contain?",
+      "answer": "Query parameters",
+      "wrong": [
+        "The user's password",
+        "The server name",
+        "The HTTP version"
+      ],
+      "explanation": "The pairs are separated by `&`: word is java and page is 2."
+    }
+  },
+  {
+    "category": "HTTP и API",
+    "question": "Кој метод обично целосно заменува постоечки ресурс?",
+    "answer": "PUT",
+    "wrong": [
+      "GET",
+      "HEAD",
+      "OPTIONS"
+    ],
+    "explanation": "За делумна промена служи PATCH.",
+    "en": {
+      "question": "Which method normally replaces an existing resource completely?",
+      "answer": "PUT",
+      "wrong": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "explanation": "PATCH is for partial changes."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Површини",
+    "question": "Што има најмногу на површината на Меркур?",
+    "answer": "Кратери",
+    "wrong": [
+      "Езера",
+      "Шуми",
+      "Облаци"
+    ],
+    "explanation": "Личи на Месечината.",
+    "en": {
+      "question": "What covers most of Mercury's surface?",
+      "answer": "Craters",
+      "wrong": [
+        "Lakes",
+        "Forests",
+        "Clouds"
+      ],
+      "explanation": "It looks like our Moon."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Со што е покриена Венера, па површината не се гледа од вселената?",
+    "answer": "Густи облаци",
+    "wrong": [
+      "Снег",
+      "Трева",
+      "Прстени"
+    ],
+    "explanation": "Се снима со радар.",
+    "en": {
+      "question": "What covers Venus so its surface cannot be seen from space?",
+      "answer": "Thick clouds",
+      "wrong": [
+        "Snow",
+        "Grass",
+        "Rings"
+      ],
+      "explanation": "Radar maps it."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Која планета има облаци во светли и темни ленти?",
+    "answer": "Јупитер",
+    "wrong": [
+      "Меркур",
+      "Марс",
+      "Земја"
+    ],
+    "explanation": "Лентите се движат во спротивни насоки.",
+    "en": {
+      "question": "Which planet has clouds in light and dark bands?",
+      "answer": "Jupiter",
+      "wrong": [
+        "Mercury",
+        "Mars",
+        "Earth"
+      ],
+      "explanation": "The bands move in opposite directions."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Може ли да се стои на површината на Сатурн?",
+    "answer": "Не, нема цврста површина",
+    "wrong": [
+      "Да, на песок",
+      "Да, на трева",
+      "Да, на мраз"
+    ],
+    "explanation": "Составен е главно од гас.",
+    "en": {
+      "question": "Can you stand on Saturn's surface?",
+      "answer": "No, it has no solid surface",
+      "wrong": [
+        "Yes, on sand",
+        "Yes, on grass",
+        "Yes, on ice"
+      ],
+      "explanation": "It is mostly gas."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Што покрива голем дел од Марс?",
+    "answer": "Црвена прашина и карпи",
+    "wrong": [
+      "Океан",
+      "Дебел снег",
+      "Зелени алги"
+    ],
+    "explanation": "Има и големи прашински бури.",
+    "en": {
+      "question": "What covers much of Mars?",
+      "answer": "Red dust and rocks",
+      "wrong": [
+        "An ocean",
+        "Deep snow",
+        "Green algae"
+      ],
+      "explanation": "It also has great dust storms."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Темните рамнини на Месечината погрешно биле наречени:",
+    "answer": "мориња",
+    "wrong": [
+      "шуми",
+      "градови",
+      "пустини"
+    ],
+    "explanation": "Всушност се стврдната лава.",
+    "en": {
+      "question": "The dark plains on the Moon were wrongly called:",
+      "answer": "seas",
+      "wrong": [
+        "forests",
+        "cities",
+        "deserts"
+      ],
+      "explanation": "They are really solidified lava."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Од што е површината на месечината Европа?",
+    "answer": "Од мраз",
+    "wrong": [
+      "Од лава",
+      "Од песок",
+      "Од метал"
+    ],
+    "explanation": "Под мразот веројатно има океан.",
+    "en": {
+      "question": "What is the surface of the moon Europa made of?",
+      "answer": "Ice",
+      "wrong": [
+        "Lava",
+        "Sand",
+        "Metal"
+      ],
+      "explanation": "There is probably an ocean below."
+    }
+  },
+  {
+    "category": "Површини",
+    "question": "Која месечина има најмногу активни вулкани со лава?",
+    "answer": "Ио",
+    "wrong": [
+      "Нашата Месечина",
+      "Титан",
+      "Фобос"
+    ],
+    "explanation": "Ио кружи околу Јупитер.",
+    "en": {
+      "question": "Which moon has the most erupting lava volcanoes?",
+      "answer": "Io",
+      "wrong": [
+        "Our Moon",
+        "Titan",
+        "Phobos"
+      ],
+      "explanation": "Io orbits Jupiter."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Која планета речиси нема воздух?",
+    "answer": "Меркур",
+    "wrong": [
+      "Венера",
+      "Земја",
+      "Јупитер"
+    ],
+    "explanation": "Затоа нема ни време како кај нас.",
+    "en": {
+      "question": "Which planet has almost no air?",
+      "answer": "Mercury",
+      "wrong": [
+        "Venus",
+        "Earth",
+        "Jupiter"
+      ],
+      "explanation": "So it has no weather like ours."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Кој гас го дишеме, а на Земјата е околу 21% од воздухот?",
+    "answer": "Кислород",
+    "wrong": [
+      "Азот",
+      "Аргон",
+      "Водород"
+    ],
+    "explanation": "Го создаваат растенијата и алгите.",
+    "en": {
+      "question": "Which gas do we breathe that makes up about 21% of Earth's air?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Nitrogen",
+        "Argon",
+        "Hydrogen"
+      ],
+      "explanation": "Plants and algae make it."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Зошто небото на Месечината е црно и дење?",
+    "answer": "Нема атмосфера",
+    "wrong": [
+      "Сонцето не свети",
+      "Секогаш е ноќ",
+      "Има темни облаци"
+    ],
+    "explanation": "Нема што да ја расејува светлината.",
+    "en": {
+      "question": "Why is the Moon's sky black even by day?",
+      "answer": "It has no atmosphere",
+      "wrong": [
+        "The Sun does not shine",
+        "It is always night",
+        "It has dark clouds"
+      ],
+      "explanation": "Nothing scatters the light."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Од што има најмногу во воздухот на Титан, како и на Земјата?",
+    "answer": "Азот",
+    "wrong": [
+      "Кислород",
+      "Водена пареа",
+      "Хелиум"
+    ],
+    "explanation": "Но е многу студено, −179 °C.",
+    "en": {
+      "question": "What is most common in Titan's air, as on Earth?",
+      "answer": "Nitrogen",
+      "wrong": [
+        "Oxygen",
+        "Water vapour",
+        "Helium"
+      ],
+      "explanation": "But it is very cold, −179 °C."
+    }
+  },
+  {
+    "category": "Атмосфери",
+    "question": "Што се случува со метеорите кога влегуваат во Земјината атмосфера?",
+    "answer": "Повеќето согоруваат",
+    "wrong": [
+      "Се смрзнуваат",
+      "Растат",
+      "Се претвораат во облаци"
+    ],
+    "explanation": "Затоа на Земјата има малку кратери.",
+    "en": {
+      "question": "What happens to meteors entering Earth's atmosphere?",
+      "answer": "Most burn up",
+      "wrong": [
+        "They freeze",
+        "They grow",
+        "They become clouds"
+      ],
+      "explanation": "So Earth has few craters."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Кој прв ги видел прстените на Сатурн низ телескоп, но мислел дека се „уши“?",
+    "answer": "Галилео Галилеј",
+    "wrong": [
+      "Исак Њутн",
+      "Нил Армстронг",
+      "Алберт Ајнштајн"
+    ],
+    "explanation": "Во 1610 година.",
+    "en": {
+      "question": "Who first saw Saturn's rings by telescope but thought they were \"ears\"?",
+      "answer": "Galileo Galilei",
+      "wrong": [
+        "Isaac Newton",
+        "Neil Armstrong",
+        "Albert Einstein"
+      ],
+      "explanation": "In 1610."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Која е најголемата месечина на Сатурн?",
+    "answer": "Титан",
+    "wrong": [
+      "Европа",
+      "Месечината",
+      "Фобос"
+    ],
+    "explanation": "Поголема е и од Меркур.",
+    "en": {
+      "question": "What is Saturn's largest moon?",
+      "answer": "Titan",
+      "wrong": [
+        "Europa",
+        "Our Moon",
+        "Phobos"
+      ],
+      "explanation": "It is even larger than Mercury."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Околу која планета кружи Ганимед?",
+    "answer": "Јупитер",
+    "wrong": [
+      "Сатурн",
+      "Марс",
+      "Уран"
+    ],
+    "explanation": "Најголема месечина од сите.",
+    "en": {
+      "question": "Which planet does Ganymede orbit?",
+      "answer": "Jupiter",
+      "wrong": [
+        "Saturn",
+        "Mars",
+        "Uranus"
+      ],
+      "explanation": "It is the largest moon of all."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Околу која планета кружи Тритон?",
+    "answer": "Нептун",
+    "wrong": [
+      "Јупитер",
+      "Земја",
+      "Марс"
+    ],
+    "explanation": "Кружи во спротивна насока.",
+    "en": {
+      "question": "Which planet does Triton orbit?",
+      "answer": "Neptune",
+      "wrong": [
+        "Jupiter",
+        "Earth",
+        "Mars"
+      ],
+      "explanation": "It orbits backwards."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Која група планети има десетици месечини?",
+    "answer": "Јупитер и Сатурн",
+    "wrong": [
+      "Меркур и Венера",
+      "Земја и Марс",
+      "Венера и Земја"
+    ],
+    "explanation": "Сатурн има над 100 познати.",
+    "en": {
+      "question": "Which planets have dozens of moons?",
+      "answer": "Jupiter and Saturn",
+      "wrong": [
+        "Mercury and Venus",
+        "Earth and Mars",
+        "Venus and Earth"
+      ],
+      "explanation": "Saturn has over 100 known."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Каков облик имаат месечините на Марс?",
+    "answer": "Неправилен, како компир",
+    "wrong": [
+      "Совршена топка",
+      "Коцка",
+      "Прстен"
+    ],
+    "explanation": "Премногу се мали за да бидат топчести.",
+    "en": {
+      "question": "What shape are the moons of Mars?",
+      "answer": "Irregular, like potatoes",
+      "wrong": [
+        "A perfect ball",
+        "A cube",
+        "A ring"
+      ],
+      "explanation": "They are too small to be round."
+    }
+  },
+  {
+    "category": "Прстени и месечини",
+    "question": "Мимас, месечина на Сатурн со огромен кратер, личи на:",
+    "answer": "„Ѕвездата на смртта“ од филм",
+    "wrong": [
+      "Ајфелова кула",
+      "кошница",
+      "ананас"
+    ],
+    "explanation": "Кратерот се вика Хершел.",
+    "en": {
+      "question": "Saturn's moon Mimas with its huge crater looks like:",
+      "answer": "the Death Star from the films",
+      "wrong": [
+        "the Eiffel Tower",
+        "a basket",
+        "a pineapple"
+      ],
+      "explanation": "The crater is called Herschel."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Која мисија првпат однесе луѓе на Месечината?",
+    "answer": "„Аполо 11“",
+    "wrong": [
+      "„Војаџер 1“",
+      "„Спутник 1“",
+      "„Касини“"
+    ],
+    "explanation": "Во јули 1969 година.",
+    "en": {
+      "question": "Which mission first landed people on the Moon?",
+      "answer": "Apollo 11",
+      "wrong": [
+        "Voyager 1",
+        "Sputnik 1",
+        "Cassini"
+      ],
+      "explanation": "In July 1969."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Што е ровер?",
+    "answer": "Возило-робот што се движи по друга планета",
+    "wrong": [
+      "Вселенска станица",
+      "Вид телескоп",
+      "Скафандер"
+    ],
+    "explanation": "На Марс работеле повеќе.",
+    "en": {
+      "question": "What is a rover?",
+      "answer": "A robot vehicle that drives on another world",
+      "wrong": [
+        "A space station",
+        "A kind of telescope",
+        "A spacesuit"
+      ],
+      "explanation": "Several have worked on Mars."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Како се вика роверот што слета на Марс во февруари 2021 година?",
+    "answer": "„Персивиранс“",
+    "wrong": [
+      "„Аполо“",
+      "„Хабл“",
+      "„Орион“"
+    ],
+    "explanation": "Во кратерот Езеро.",
+    "en": {
+      "question": "Which rover landed on Mars in February 2021?",
+      "answer": "Perseverance",
+      "wrong": [
+        "Apollo",
+        "Hubble",
+        "Orion"
+      ],
+      "explanation": "In Jezero crater."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Како се викаше малиот хеликоптер што леташе на Марс?",
+    "answer": "„Инџенјуити“",
+    "wrong": [
+      "„Сојуз“",
+      "„Игл“",
+      "„Чаленџер“"
+    ],
+    "explanation": "Прв лет во април 2021 година.",
+    "en": {
+      "question": "What was the small helicopter that flew on Mars?",
+      "answer": "Ingenuity",
+      "wrong": [
+        "Soyuz",
+        "Eagle",
+        "Challenger"
+      ],
+      "explanation": "Its first flight was in April 2021."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Која сонда ги прати првите блиски слики на Плутон во 2015 година?",
+    "answer": "„Њу Хорајзонс“",
+    "wrong": [
+      "„Касини“",
+      "„Викинг“",
+      "„Маринер“"
+    ],
+    "explanation": "Патувала девет и пол години.",
+    "en": {
+      "question": "Which probe sent the first close-up photos of Pluto in 2015?",
+      "answer": "New Horizons",
+      "wrong": [
+        "Cassini",
+        "Viking",
+        "Mariner"
+      ],
+      "explanation": "It travelled nine and a half years."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Која сонда 13 години кружеше околу Сатурн?",
+    "answer": "„Касини“",
+    "wrong": [
+      "„Њу Хорајзонс“",
+      "„Месенџер“",
+      "„Луна 9“"
+    ],
+    "explanation": "Мисијата заврши во 2017 година.",
+    "en": {
+      "question": "Which probe orbited Saturn for 13 years?",
+      "answer": "Cassini",
+      "wrong": [
+        "New Horizons",
+        "Messenger",
+        "Luna 9"
+      ],
+      "explanation": "The mission ended in 2017."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Што носат сондите „Војаџер“ за можни вонземјани?",
+    "answer": "Златна плоча со звуци и слики",
+    "wrong": [
+      "Храна",
+      "Книги",
+      "Телефон"
+    ],
+    "explanation": "Има и музика и поздрави на 55 јазици.",
+    "en": {
+      "question": "What do the Voyager probes carry for possible aliens?",
+      "answer": "A golden record with sounds and images",
+      "wrong": [
+        "Food",
+        "Books",
+        "A telephone"
+      ],
+      "explanation": "With music and greetings in 55 languages."
+    }
+  },
+  {
+    "category": "Мисии",
+    "question": "Зошто се праќаат роботи, а не луѓе, на далечни планети?",
+    "answer": "Не им треба воздух и храна",
+    "wrong": [
+      "Поубави се",
+      "Побрзи се од светлината",
+      "Луѓето не сакаат"
+    ],
+    "explanation": "Патувањето трае со години.",
+    "en": {
+      "question": "Why are robots, not people, sent to distant planets?",
+      "answer": "They need no air or food",
+      "wrong": [
+        "They look nicer",
+        "Robots outrun light",
+        "People dislike it"
+      ],
+      "explanation": "The trip takes years."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Која планета е поголема од Земјата?",
+    "answer": "Нептун",
+    "wrong": [
+      "Марс",
+      "Венера",
+      "Меркур"
+    ],
+    "explanation": "Околу 4 пати е поширок.",
+    "en": {
+      "question": "Which planet is larger than Earth?",
+      "answer": "Neptune",
+      "wrong": [
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "explanation": "It is about 4 times wider."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Марс во споредба со Земјата е:",
+    "answer": "околу половина од пречникот",
+    "wrong": [
+      "двојно поголем",
+      "исто голем",
+      "десет пати поголем"
+    ],
+    "explanation": "Пречникот му е околу 6 800 km.",
+    "en": {
+      "question": "Compared with Earth, Mars is:",
+      "answer": "about half as wide",
+      "wrong": [
+        "twice as wide",
+        "the same size",
+        "ten times wider"
+      ],
+      "explanation": "It is about 6,800 km across."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "На која планета би бил најтежок?",
+    "answer": "Јупитер",
+    "wrong": [
+      "Марс",
+      "Меркур",
+      "Уран"
+    ],
+    "explanation": "Гравитацијата е околу 2,5 пати поголема.",
+    "en": {
+      "question": "On which planet would you weigh the most?",
+      "answer": "Jupiter",
+      "wrong": [
+        "Mars",
+        "Mercury",
+        "Uranus"
+      ],
+      "explanation": "Gravity is about 2.5 times stronger."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Која планета е најстудена според измерена температура?",
+    "answer": "Уран",
+    "wrong": [
+      "Меркур",
+      "Венера",
+      "Марс"
+    ],
+    "explanation": "Измерено е −224 °C.",
+    "en": {
+      "question": "Which planet has the lowest measured temperature?",
+      "answer": "Uranus",
+      "wrong": [
+        "Mercury",
+        "Venus",
+        "Mars"
+      ],
+      "explanation": "−224 °C was recorded."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Која планета има највисока планина во Сончевиот систем?",
+    "answer": "Марс",
+    "wrong": [
+      "Земја",
+      "Венера",
+      "Меркур"
+    ],
+    "explanation": "Вулканот Олимп Монс, околу 22 km.",
+    "en": {
+      "question": "Which planet has the tallest mountain in the Solar System?",
+      "answer": "Mars",
+      "wrong": [
+        "Earth",
+        "Venus",
+        "Mercury"
+      ],
+      "explanation": "The volcano Olympus Mons, about 22 km."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Каде слета „Аполо 11“?",
+    "answer": "Во Морето на спокојството",
+    "wrong": [
+      "На Марс",
+      "Во Морето на бурите",
+      "На Јужниот Пол"
+    ],
+    "explanation": "Рамно и безбедно место.",
+    "en": {
+      "question": "Where did Apollo 11 land?",
+      "answer": "In the Sea of Tranquillity",
+      "wrong": [
+        "On Mars",
+        "In the Ocean of Storms",
+        "At the South Pole"
+      ],
+      "explanation": "A flat and safe place."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Што рекол Нил Армстронг при првиот чекор?",
+    "answer": "„Мал чекор за човекот, голем скок за човештвото“",
+    "wrong": [
+      "„Хјустон, имаме проблем“",
+      "„Дојдов, видов, победив“",
+      "„Земјата е сина“"
+    ],
+    "explanation": "Го слушале стотици милиони луѓе.",
+    "en": {
+      "question": "What did Neil Armstrong say on his first step?",
+      "answer": "\"One small step for man, one giant leap for mankind\"",
+      "wrong": [
+        "\"Houston, we have a problem\"",
+        "\"I came, I saw, I conquered\"",
+        "\"The Earth is blue\""
+      ],
+      "explanation": "Hundreds of millions listened."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Што донеле астронаутите од Месечината?",
+    "answer": "Камења и прашина",
+    "wrong": [
+      "Вода во шише",
+      "Растенија",
+      "Злато"
+    ],
+    "explanation": "Вкупно 382 kg.",
+    "en": {
+      "question": "What did astronauts bring back from the Moon?",
+      "answer": "Rocks and dust",
+      "wrong": [
+        "A bottle of water",
+        "Plants",
+        "Gold"
+      ],
+      "explanation": "382 kg in total."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Зошто астронаутите носеле скафандери на Месечината?",
+    "answer": "Нема воздух и температурите се крајни",
+    "wrong": [
+      "Поради дожд",
+      "Поради комарци",
+      "За да изгледаат исто"
+    ],
+    "explanation": "Дење е над 100 °C, ноќе под −170 °C.",
+    "en": {
+      "question": "Why did astronauts wear spacesuits on the Moon?",
+      "answer": "There is no air and temperatures are extreme",
+      "wrong": [
+        "Because of rain",
+        "Because of mosquitoes",
+        "To look alike"
+      ],
+      "explanation": "Over 100 °C by day, below −170 °C at night."
+    }
+  },
+  {
+    "category": "Месечина",
+    "question": "Колку долго траело патувањето на „Аполо 11“ до Месечината?",
+    "answer": "Околу 3–4 дена",
+    "wrong": [
+      "1 час",
+      "1 месец",
+      "1 година"
+    ],
+    "explanation": "Лансирана е на 16 јули, слета на 20 јули.",
+    "en": {
+      "question": "How long did Apollo 11 take to reach the Moon?",
+      "answer": "About 3–4 days",
+      "wrong": [
+        "1 hour",
+        "1 month",
+        "1 year"
+      ],
+      "explanation": "Launched on 16 July, landed on 20 July."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кога би тргнал со авион (900 km/h) до Месечината, би патувал околу:",
+    "answer": "18 дена",
+    "wrong": [
+      "2 часа",
+      "5 години",
+      "1 ден"
+    ],
+    "explanation": "384 000 : 900 часа.",
+    "en": {
+      "question": "If you could fly to the Moon by plane (900 km/h), it would take about:",
+      "answer": "18 days",
+      "wrong": [
+        "2 hours",
+        "5 years",
+        "1 day"
+      ],
+      "explanation": "384,000 ÷ 900 hours."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "На која планета Сонцето изгрева на запад?",
+    "answer": "Венера",
+    "wrong": [
+      "Марс",
+      "Јупитер",
+      "Сатурн"
+    ],
+    "explanation": "Се врти наопаку.",
+    "en": {
+      "question": "On which planet does the Sun rise in the west?",
+      "answer": "Venus",
+      "wrong": [
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "explanation": "It spins backwards."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Која планета „се тркала“ по својата орбита, со оска речиси легната?",
+    "answer": "Уран",
+    "wrong": [
+      "Земја",
+      "Сатурн",
+      "Марс"
+    ],
+    "explanation": "Годишните времиња траат по околу 21 година.",
+    "en": {
+      "question": "Which planet \"rolls\" along its orbit with its axis nearly flat?",
+      "answer": "Uranus",
+      "wrong": [
+        "Earth",
+        "Saturn",
+        "Mars"
+      ],
+      "explanation": "Each season lasts about 21 years."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Каква боја има зајдисонцето на Марс?",
+    "answer": "Синкава",
+    "wrong": [
+      "Зелена",
+      "Виолетова",
+      "Црна"
+    ],
+    "explanation": "Обратно од Земјата.",
+    "en": {
+      "question": "What colour is a sunset on Mars?",
+      "answer": "Bluish",
+      "wrong": [
+        "Green",
+        "Purple",
+        "Black"
+      ],
+      "explanation": "The opposite of Earth."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што би се случило со балон со хелиум на Месечината?",
+    "answer": "Би паднал на тлото",
+    "wrong": [
+      "Би полетал високо",
+      "Би запеел",
+      "Би се запалил"
+    ],
+    "explanation": "Нема воздух што би го кренал.",
+    "en": {
+      "question": "What would happen to a helium balloon on the Moon?",
+      "answer": "It would fall to the ground",
+      "wrong": [
+        "It would fly high",
+        "It would sing",
+        "It would catch fire"
+      ],
+      "explanation": "There is no air to lift it."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој спорт го играл астронаутот Алан Шепард на Месечината?",
+    "answer": "Голф",
+    "wrong": [
+      "Фудбал",
+      "Тенис",
+      "Кошарка"
+    ],
+    "explanation": "Во 1971 година, „Аполо 14“.",
+    "en": {
+      "question": "Which sport did astronaut Alan Shepard play on the Moon?",
+      "answer": "Golf",
+      "wrong": [
+        "Football",
+        "Tennis",
+        "Basketball"
+      ],
+      "explanation": "In 1971, on Apollo 14."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Која животинска посада ја обиколила Месечината пред луѓето, во 1968 година?",
+    "answer": "Желки",
+    "wrong": [
+      "Кучиња",
+      "Мачки",
+      "Папагали"
+    ],
+    "explanation": "На советската „Зонд 5“.",
+    "en": {
+      "question": "Which animals flew around the Moon before people, in 1968?",
+      "answer": "Tortoises",
+      "wrong": [
+        "Dogs",
+        "Cats",
+        "Parrots"
+      ],
+      "explanation": "On the Soviet Zond 5."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "На која планета прашински вртлози минуваат низ црвени пустини?",
+    "answer": "Марс",
+    "wrong": [
+      "Нептун",
+      "Уран",
+      "Јупитер"
+    ],
+    "explanation": "Вртлозите ги снимиле роверите.",
+    "en": {
+      "question": "On which planet do dust devils whirl across red deserts?",
+      "answer": "Mars",
+      "wrong": [
+        "Neptune",
+        "Uranus",
+        "Jupiter"
+      ],
+      "explanation": "Rovers filmed them."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кое знаме е поставено на Месечината во 1969 година?",
+    "answer": "На САД",
+    "wrong": [
+      "На Русија",
+      "На Кина",
+      "На Франција"
+    ],
+    "explanation": "Го поставиле Армстронг и Олдрин.",
+    "en": {
+      "question": "Which flag was planted on the Moon in 1969?",
+      "answer": "That of the USA",
+      "wrong": [
+        "That of Russia",
+        "That of China",
+        "That of France"
+      ],
+      "explanation": "Armstrong and Aldrin planted it."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој останал во орбита додека Армстронг и Олдрин биле на Месечината?",
+    "answer": "Мајкл Колинс",
+    "wrong": [
+      "Јуриј Гагарин",
+      "Џон Глен",
+      "Алан Шепард"
+    ],
+    "explanation": "Управувал со модулот „Колумбија“.",
+    "en": {
+      "question": "Who stayed in orbit while Armstrong and Aldrin were on the Moon?",
+      "answer": "Michael Collins",
+      "wrong": [
+        "Yuri Gagarin",
+        "John Glenn",
+        "Alan Shepard"
+      ],
+      "explanation": "He flew the module Columbia."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Со какво возило астронаутите се движеле по Месечината во 1971 година?",
+    "answer": "Со електрично лунарно возило",
+    "wrong": [
+      "Со велосипед",
+      "Со влечка на кучиња",
+      "Со трактор на бензин"
+    ],
+    "explanation": "Првпат на „Аполо 15“.",
+    "en": {
+      "question": "What did astronauts drive on the Moon in 1971?",
+      "answer": "An electric lunar rover",
+      "wrong": [
+        "A bicycle",
+        "A dog sled",
+        "A petrol tractor"
+      ],
+      "explanation": "First on Apollo 15."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Која е најблиската планета до Земјата кога најмногу ѝ се приближува?",
+    "answer": "Венера",
+    "wrong": [
+      "Марс",
+      "Меркур",
+      "Јупитер"
+    ],
+    "explanation": "На околу 38 милиони километри.",
+    "en": {
+      "question": "Which planet comes closest to Earth?",
+      "answer": "Venus",
+      "wrong": [
+        "Mars",
+        "Mercury",
+        "Jupiter"
+      ],
+      "explanation": "Within about 38 million kilometres."
+    }
+  }
+]

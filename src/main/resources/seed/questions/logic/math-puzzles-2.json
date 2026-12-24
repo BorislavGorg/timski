@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Возраст",
+    "question": "Таткото е 4 пати постар од синот. По 20 години ќе биде двапати постар. Колку има синот?",
+    "answer": "10",
+    "wrong": [
+      "8",
+      "12",
+      "5"
+    ],
+    "explanation": "4x + 20 = 2(x + 20).",
+    "en": {
+      "question": "A father is 4 times as old as his son. In 20 years he will be twice as old. How old is the son?",
+      "answer": "10",
+      "wrong": [
+        "8",
+        "12",
+        "5"
+      ],
+      "explanation": "4x + 20 = 2(x + 20)."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Марија и Ива заедно имаат 25 години. Марија е за 7 постара. Колку има Ива?",
+    "answer": "9",
+    "wrong": [
+      "16",
+      "12",
+      "18"
+    ],
+    "explanation": "(25 − 7) : 2.",
+    "en": {
+      "question": "Marija and Iva are 25 together. Marija is 7 years older. How old is Iva?",
+      "answer": "9",
+      "wrong": [
+        "16",
+        "12",
+        "18"
+      ],
+      "explanation": "(25 − 7) ÷ 2."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Производот на годините на три деца е 36, а збирот 13. Едно е најстаро. Колку има најстарото?",
+    "answer": "9",
+    "wrong": [
+      "6",
+      "12",
+      "4"
+    ],
+    "explanation": "9, 2, 2 (кај 6, 6, 1 нема едно најстаро).",
+    "en": {
+      "question": "The ages of three children multiply to 36 and sum to 13. One is the oldest. How old is the oldest?",
+      "answer": "9",
+      "wrong": [
+        "6",
+        "12",
+        "4"
+      ],
+      "explanation": "9, 2, 2 (with 6, 6, 1 there is no single oldest)."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Пред 6 години сестрата била 3 пати постара од братот, а сега е 2 пати. Колку има братот?",
+    "answer": "12",
+    "wrong": [
+      "18",
+      "6",
+      "9"
+    ],
+    "explanation": "2x − 6 = 3(x − 6).",
+    "en": {
+      "question": "Six years ago a sister was 3 times her brother's age; now she is twice. How old is the brother?",
+      "answer": "12",
+      "wrong": [
+        "18",
+        "6",
+        "9"
+      ],
+      "explanation": "2x − 6 = 3(x − 6)."
+    }
+  },
+  {
+    "category": "Возраст",
+    "question": "Дедото има онолку години колку што внукот има месеци. Заедно имаат 78 години. Колку има дедото?",
+    "answer": "72",
+    "wrong": [
+      "60",
+      "66",
+      "75"
+    ],
+    "explanation": "Внукот x години = 12x месеци; 13x = 78.",
+    "en": {
+      "question": "A grandfather is as many years old as his grandson is months. Together they are 78. How old is he?",
+      "answer": "72",
+      "wrong": [
+        "60",
+        "66",
+        "75"
+      ],
+      "explanation": "The grandson is x years = 12x months; 13x = 78."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Од А до Б се оди со 60 km/h, а назад со 40 km/h. Колкава е просечната брзина?",
+    "answer": "48 km/h",
+    "wrong": [
+      "50 km/h",
+      "52 km/h",
+      "45 km/h"
+    ],
+    "explanation": "2 · 60 · 40 : (60 + 40).",
+    "en": {
+      "question": "A trip goes at 60 km/h and returns at 40 km/h. What is the average speed?",
+      "answer": "48 km/h",
+      "wrong": [
+        "50 km/h",
+        "52 km/h",
+        "45 km/h"
+      ],
+      "explanation": "2 · 60 · 40 ÷ (60 + 40)."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Воз долг 200 m минува мост од 400 m со 20 m/s. Колку секунди му требаат?",
+    "answer": "30",
+    "wrong": [
+      "20",
+      "10",
+      "40"
+    ],
+    "explanation": "Минува вкупно 600 m.",
+    "en": {
+      "question": "A 200 m train crosses a 400 m bridge at 20 m/s. How many seconds does it take?",
+      "answer": "30",
+      "wrong": [
+        "20",
+        "10",
+        "40"
+      ],
+      "explanation": "It covers 600 m in total."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Велосипедист тргнува со 15 km/h, а еден час подоцна по него автомобил со 60 km/h. По колку минути го стигнува?",
+    "answer": "20",
+    "wrong": [
+      "15",
+      "30",
+      "25"
+    ],
+    "explanation": "15 km : 45 km/h = 1/3 час.",
+    "en": {
+      "question": "A cyclist leaves at 15 km/h and an hour later a car follows at 60 km/h. After how many minutes does it catch up?",
+      "answer": "20",
+      "wrong": [
+        "15",
+        "30",
+        "25"
+      ],
+      "explanation": "15 km ÷ 45 km/h = 1/3 hour."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Меѓу два воза на 100 km (секој со 50 km/h) лета мува со 80 km/h напред-назад. Колку km ќе прелета до судирот?",
+    "answer": "80",
+    "wrong": [
+      "100",
+      "40",
+      "160"
+    ],
+    "explanation": "Возовите се среќаваат по 1 час.",
+    "en": {
+      "question": "Two trains 100 km apart approach at 50 km/h each, and a fly shuttles between them at 80 km/h. How far does it fly until they meet?",
+      "answer": "80",
+      "wrong": [
+        "100",
+        "40",
+        "160"
+      ],
+      "explanation": "The trains meet after 1 hour."
+    }
+  },
+  {
+    "category": "Брзина",
+    "question": "Чамец низводно оди со 14 km/h, а возводно со 8 km/h. Колкава е брзината на реката?",
+    "answer": "3 km/h",
+    "wrong": [
+      "6 km/h",
+      "11 km/h",
+      "2 km/h"
+    ],
+    "explanation": "(14 − 8) : 2.",
+    "en": {
+      "question": "A boat goes 14 km/h downstream and 8 km/h upstream. How fast is the river?",
+      "answer": "3 km/h",
+      "wrong": [
+        "6 km/h",
+        "11 km/h",
+        "2 km/h"
+      ],
+      "explanation": "(14 − 8) ÷ 2."
+    }
+  },
+  {
+    "category": "Заедничка работа",
+    "question": "Еден водовод полни базен за 3 часа, а друг за 6. За колку часа го полнат заедно?",
+    "answer": "2",
+    "wrong": [
+      "4,5",
+      "9",
+      "3"
+    ],
+    "explanation": "1/3 + 1/6 = 1/2.",
+    "en": {
+      "question": "One pipe fills a pool in 3 hours, another in 6. How long do both take together?",
+      "answer": "2",
+      "wrong": [
+        "4.5",
+        "9",
+        "3"
+      ],
+      "explanation": "1/3 + 1/6 = 1/2."
+    }
+  },
+  {
+    "category": "Заедничка работа",
+    "question": "6 работници градат ѕид за 8 дена. За колку дена 4 работници?",
+    "answer": "12",
+    "wrong": [
+      "6",
+      "10",
+      "16"
+    ],
+    "explanation": "48 работни дена : 4.",
+    "en": {
+      "question": "Six workers build a wall in 8 days. How long do 4 workers take?",
+      "answer": "12",
+      "wrong": [
+        "6",
+        "10",
+        "16"
+      ],
+      "explanation": "48 worker-days ÷ 4."
+    }
+  },
+  {
+    "category": "Заедничка работа",
+    "question": "Ана го бојадисува ѕидот за 4 часа. Со Бојан им требаат 2,4 часа. За колку часа Бојан сам?",
+    "answer": "6",
+    "wrong": [
+      "8",
+      "5",
+      "1,6"
+    ],
+    "explanation": "1/2,4 − 1/4 = 1/6.",
+    "en": {
+      "question": "Ana paints a wall in 4 hours. With Bojan it takes 2.4 hours. How long does Bojan need alone?",
+      "answer": "6",
+      "wrong": [
+        "8",
+        "5",
+        "1.6"
+      ],
+      "explanation": "1/2.4 − 1/4 = 1/6."
+    }
+  },
+  {
+    "category": "Заедничка работа",
+    "question": "Базен се полни за 4 часа, а се празни за 12. За колку часа се полни ако и одводот е отворен?",
+    "answer": "6",
+    "wrong": [
+      "8",
+      "16",
+      "3"
+    ],
+    "explanation": "1/4 − 1/12 = 1/6.",
+    "en": {
+      "question": "A pool fills in 4 hours and drains in 12. How long does filling take with the drain open?",
+      "answer": "6",
+      "wrong": [
+        "8",
+        "16",
+        "3"
+      ],
+      "explanation": "1/4 − 1/12 = 1/6."
+    }
+  },
+  {
+    "category": "Мешавини и проценти",
+    "question": "Со колку вода треба да се разреди 2 l сок од 50% за да стане 20%?",
+    "answer": "3 l",
+    "wrong": [
+      "2 l",
+      "5 l",
+      "1 l"
+    ],
+    "explanation": "1 l чист сок е 20% од 5 l.",
+    "en": {
+      "question": "How much water dilutes 2 l of 50% juice to 20%?",
+      "answer": "3 l",
+      "wrong": [
+        "2 l",
+        "5 l",
+        "1 l"
+      ],
+      "explanation": "1 l of pure juice is 20% of 5 l."
+    }
+  },
+  {
+    "category": "Мешавини и проценти",
+    "question": "Се мешаат 3 l од 10% и 1 l од 30% раствор. Колкав процент се добива?",
+    "answer": "15%",
+    "wrong": [
+      "20%",
+      "40%",
+      "25%"
+    ],
+    "explanation": "(0,3 + 0,3) : 4.",
+    "en": {
+      "question": "You mix 3 l of 10% and 1 l of 30% solution. What is the resulting percentage?",
+      "answer": "15%",
+      "wrong": [
+        "20%",
+        "40%",
+        "25%"
+      ],
+      "explanation": "(0.3 + 0.3) ÷ 4."
+    }
+  },
+  {
+    "category": "Мешавини и проценти",
+    "question": "Цена поскапува за 25%. За колку проценти треба да поевтини за да биде иста како порано?",
+    "answer": "20%",
+    "wrong": [
+      "25%",
+      "15%",
+      "30%"
+    ],
+    "explanation": "125 → 100 е намалување од 25/125.",
+    "en": {
+      "question": "A price rises 25%. By what percentage must it fall to return to the original?",
+      "answer": "20%",
+      "wrong": [
+        "25%",
+        "15%",
+        "30%"
+      ],
+      "explanation": "125 → 100 is a cut of 25/125."
+    }
+  },
+  {
+    "category": "Мешавини и проценти",
+    "question": "Од чаша кафе се истура половина и се дополнува со млеко, па истото уште еднаш. Колкав дел е кафе?",
+    "answer": "1/4",
+    "wrong": [
+      "1/2",
+      "1/8",
+      "0"
+    ],
+    "explanation": "1 → 1/2 → 1/4.",
+    "en": {
+      "question": "Half a cup of coffee is poured out and topped up with milk; then the same again. What part is coffee?",
+      "answer": "1/4",
+      "wrong": [
+        "1/2",
+        "1/8",
+        "0"
+      ],
+      "explanation": "1 → 1/2 → 1/4."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Рекет и топче чинат 110 денари, а рекетот е за 100 поскап. Колку чини топчето?",
+    "answer": "5",
+    "wrong": [
+      "10",
+      "1",
+      "15"
+    ],
+    "explanation": "5 + 105 = 110.",
+    "en": {
+      "question": "A bat and a ball cost 110 denars and the bat costs 100 more. How much is the ball?",
+      "answer": "5",
+      "wrong": [
+        "10",
+        "1",
+        "15"
+      ],
+      "explanation": "5 + 105 = 110."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Трет дел од бројот е за 6 поголем од неговиот петти дел. Кој е бројот?",
+    "answer": "45",
+    "wrong": [
+      "30",
+      "15",
+      "60"
+    ],
+    "explanation": "x/3 − x/5 = 2x/15 = 6.",
+    "en": {
+      "question": "A third of a number exceeds a fifth of it by 6. What is the number?",
+      "answer": "45",
+      "wrong": [
+        "30",
+        "15",
+        "60"
+      ],
+      "explanation": "x/3 − x/5 = 2x/15 = 6."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Ако на секоја клупа седнат по 3, 4 ученици стојат; ако седнат по 4, остануваат 2 празни клупи. Колку ученици има?",
+    "answer": "40",
+    "wrong": [
+      "36",
+      "28",
+      "32"
+    ],
+    "explanation": "3k + 4 = 4(k − 2), k = 12.",
+    "en": {
+      "question": "With 3 pupils per bench 4 stand; with 4 per bench 2 benches stay empty. How many pupils are there?",
+      "answer": "40",
+      "wrong": [
+        "36",
+        "28",
+        "32"
+      ],
+      "explanation": "3k + 4 = 4(k − 2), k = 12."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Во тест точен одговор носи 5, а погрешен одзема 2. Од 20 прашања (сите одговорени) има 65 поени. Колку се точни?",
+    "answer": "15",
+    "wrong": [
+      "13",
+      "17",
+      "16"
+    ],
+    "explanation": "5x − 2(20 − x) = 65.",
+    "en": {
+      "question": "A test gives 5 for right and takes 2 for wrong answers. All 20 are answered for 65 points. How many are right?",
+      "answer": "15",
+      "wrong": [
+        "13",
+        "17",
+        "16"
+      ],
+      "explanation": "5x − 2(20 − x) = 65."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Три пријатели платиле 540 денари; вториот двојно повеќе од првиот, третиот тројно. Колку платил третиот?",
+    "answer": "270",
+    "wrong": [
+      "180",
+      "90",
+      "360"
+    ],
+    "explanation": "x + 2x + 3x = 540.",
+    "en": {
+      "question": "Three friends paid 540 denars; the second twice as much as the first, the third three times. What did the third pay?",
+      "answer": "270",
+      "wrong": [
+        "180",
+        "90",
+        "360"
+      ],
+      "explanation": "x + 2x + 3x = 540."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Со кофи од 3 и 5 литри како се мери точно 4 литри?",
+    "answer": "Полна 5, прелиј 3, преостанатите 2 ги префрли и пак полна 5",
+    "wrong": [
+      "Само се наполни до половина",
+      "Не е можно",
+      "Полна 3 двапати и истури 1"
+    ],
+    "explanation": "Во кофата од 3 има место за 1: 5 − 1 = 4.",
+    "en": {
+      "question": "How do you measure exactly 4 litres with 3- and 5-litre buckets?",
+      "answer": "Fill 5, pour 3 out, move the other 2 over, fill 5 again",
+      "wrong": [
+        "Just fill to halfway",
+        "It is impossible",
+        "Fill 3 twice and pour out 1"
+      ],
+      "explanation": "The 3-litre bucket has room for 1: 5 − 1 = 4."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Од 9 исти топчиња едно е потешко. Колку најмалку мерења на теразии се потребни?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "8"
+    ],
+    "explanation": "Групи по три, па по едно.",
+    "en": {
+      "question": "One of 9 identical balls is heavier. What is the least number of balance weighings needed?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "4",
+        "8"
+      ],
+      "explanation": "Groups of three, then single balls."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Со песочни часовници од 7 и 11 минути, како се мерат 15 минути?",
+    "answer": "Се пуштаат двата; кога истече 7, почнува мерењето",
+    "wrong": [
+      "Не е можно",
+      "Со двапати по 7",
+      "Со 11 и половина од 7"
+    ],
+    "explanation": "Остануваат 4 минути на вториот, па 11: вкупно 15.",
+    "en": {
+      "question": "How do you measure 15 minutes with 7- and 11-minute hourglasses?",
+      "answer": "Start both; begin timing when the 7 runs out",
+      "wrong": [
+        "It is impossible",
+        "Use the 7 twice",
+        "Use 11 and half of 7"
+      ],
+      "explanation": "4 minutes remain in the second, then 11 more: 15."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Со тегови од 1, 3 и 9 kg на двете страни на теразијата, до која маса се мери секој цел број kg?",
+    "answer": "13",
+    "wrong": [
+      "12",
+      "9",
+      "27"
+    ],
+    "explanation": "1 + 3 + 9; тегот може и на страната на товарот.",
+    "en": {
+      "question": "With weights of 1, 3 and 9 kg on both pans, up to what mass can every whole kg be weighed?",
+      "answer": "13",
+      "wrong": [
+        "12",
+        "9",
+        "27"
+      ],
+      "explanation": "1 + 3 + 9; weights may join the load's pan."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Збирот на цифрите на двоцифрен број е 9, а со заменети цифри се зголемува за 27. Кој е бројот?",
+    "answer": "36",
+    "wrong": [
+      "63",
+      "45",
+      "27"
+    ],
+    "explanation": "63 − 36 = 27.",
+    "en": {
+      "question": "The digits of a two-digit number sum to 9; swapping them adds 27. What is the number?",
+      "answer": "36",
+      "wrong": [
+        "63",
+        "45",
+        "27"
+      ],
+      "explanation": "63 − 36 = 27."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Во играта за 24: со 3, 3, 8, 8 и четирите операции. Кој израз дава 24?",
+    "answer": "8 : (3 − 8 : 3)",
+    "wrong": [
+      "3 · 8 : 3 + 8",
+      "(8 + 8) · 3 : 3",
+      "8 · 3 − 8 : 3"
+    ],
+    "explanation": "3 − 8/3 = 1/3.",
+    "en": {
+      "question": "The 24 game with 3, 3, 8, 8 and the four operations. Which expression gives 24?",
+      "answer": "8 ÷ (3 − 8 ÷ 3)",
+      "wrong": [
+        "3 · 8 ÷ 3 + 8",
+        "(8 + 8) · 3 ÷ 3",
+        "8 · 3 − 8 ÷ 3"
+      ],
+      "explanation": "3 − 8/3 = 1/3."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Во низата од 1 до 100, колку пати се пишува цифрата 9?",
+    "answer": "20",
+    "wrong": [
+      "10",
+      "19",
+      "11"
+    ],
+    "explanation": "10 како единица и 10 како десетка.",
+    "en": {
+      "question": "How many times is the digit 9 written from 1 to 100?",
+      "answer": "20",
+      "wrong": [
+        "10",
+        "19",
+        "11"
+      ],
+      "explanation": "10 as units and 10 as tens."
+    }
+  },
+  {
+    "category": "Броеви",
+    "question": "Книга има 150 страници. Колку цифри се потребни за нумерирање?",
+    "answer": "342",
+    "wrong": [
+      "150",
+      "450",
+      "291"
+    ],
+    "explanation": "9 + 180 + 153.",
+    "en": {
+      "question": "A book has 150 pages. How many digits are needed to number them?",
+      "answer": "342",
+      "wrong": [
+        "150",
+        "450",
+        "291"
+      ],
+      "explanation": "9 + 180 + 153."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Лотос ја удвојува површината секој ден и го покрива езерото за 30 дена. Кој ден покривал половина?",
+    "answer": "29.",
+    "wrong": [
+      "15.",
+      "28.",
+      "20."
+    ],
+    "explanation": "Ден пред крајот.",
+    "en": {
+      "question": "A lily patch doubles every day and covers the lake in 30 days. On which day was it half covered?",
+      "answer": "29th",
+      "wrong": [
+        "15th",
+        "28th",
+        "20th"
+      ],
+      "explanation": "One day before the end."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Прво поле на шаховница 1 зрно, секое следно двојно. Колку зрна има на 11-тото поле?",
+    "answer": "1 024",
+    "wrong": [
+      "2 048",
+      "22",
+      "512"
+    ],
+    "explanation": "2¹⁰.",
+    "en": {
+      "question": "One grain on the first chess square, doubled on each next. How many are on the 11th square?",
+      "answer": "1,024",
+      "wrong": [
+        "2,048",
+        "22",
+        "512"
+      ],
+      "explanation": "2¹⁰."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Гаус како ученик ги собрал броевите 1–100 за миг. Кој трик го користел?",
+    "answer": "Парови со збир 101",
+    "wrong": [
+      "Парови со збир 100",
+      "Множел со 10",
+      "Ги запишал сите"
+    ],
+    "explanation": "50 парови · 101 = 5050.",
+    "en": {
+      "question": "As a pupil Gauss added 1–100 in a moment. What trick did he use?",
+      "answer": "Pairs summing to 101",
+      "wrong": [
+        "Pairs summing to 100",
+        "Multiplying by 10",
+        "Writing them all out"
+      ],
+      "explanation": "50 pairs · 101 = 5050."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Татко остава 17 камили: половина, третина и деветтина за тројца сина. Како се решава?",
+    "answer": "Се позајмува една камила",
+    "wrong": [
+      "Се продава една",
+      "Се сече камила",
+      "Не е можно"
+    ],
+    "explanation": "18: 9 + 6 + 2 = 17, а едната се враќа.",
+    "en": {
+      "question": "A father leaves 17 camels: a half, a third and a ninth to three sons. How is it solved?",
+      "answer": "By borrowing one camel",
+      "wrong": [
+        "By selling one",
+        "By cutting a camel",
+        "It is impossible"
+      ],
+      "explanation": "18: 9 + 6 + 2 = 17, and one is returned."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Стрелките на часовникот се поклопуваат колку пати за 12 часа?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "13",
+      "24"
+    ],
+    "explanation": "На секои 65 5/11 минути.",
+    "en": {
+      "question": "How many times do a clock's hands coincide in 12 hours?",
+      "answer": "11",
+      "wrong": [
+        "12",
+        "13",
+        "24"
+      ],
+      "explanation": "Every 65 5/11 minutes."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Колку пати минутната стрелка е побрза од часовната?",
+    "answer": "12",
+    "wrong": [
+      "60",
+      "24",
+      "6"
+    ],
+    "explanation": "Едната прави цел круг за 1 час, другата за 12.",
+    "en": {
+      "question": "How many times faster is the minute hand than the hour hand?",
+      "answer": "12",
+      "wrong": [
+        "60",
+        "24",
+        "6"
+      ],
+      "explanation": "One makes a full turn in 1 hour, the other in 12."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Јозефов круг: 7 лица, испаѓа секој втор (2, 4, 6, …). Кој останува последен?",
+    "answer": "7",
+    "wrong": [
+      "1",
+      "5",
+      "3"
+    ],
+    "explanation": "Испаѓаат 2, 4, 6, 1, 5, 3.",
+    "en": {
+      "question": "Josephus circle: 7 people, every second drops out (2, 4, 6, …). Who is last?",
+      "answer": "7",
+      "wrong": [
+        "1",
+        "5",
+        "3"
+      ],
+      "explanation": "The order out is 2, 4, 6, 1, 5, 3."
+    }
+  },
+  {
+    "category": "Познати загатки",
+    "question": "Диофант: шестина од животот дете, дванаесеттина младич, седмина до брак, по 5 год. син што живеел половина од татко му, па уште 4 год. Колку живеел?",
+    "answer": "84",
+    "wrong": [
+      "72",
+      "60",
+      "96"
+    ],
+    "explanation": "x/6 + x/12 + x/7 + 5 + x/2 + 4 = x.",
+    "en": {
+      "question": "Diophantus: a sixth of life a child, a twelfth a youth, a seventh until marriage, 5 years later a son who lived half his father's age, then 4 more years. How long did he live?",
+      "answer": "84",
+      "wrong": [
+        "72",
+        "60",
+        "96"
+      ],
+      "explanation": "x/6 + x/12 + x/7 + 5 + x/2 + 4 = x."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Колку квадрати од сите големини има на мрежа 3 × 3?",
+    "answer": "14",
+    "wrong": [
+      "9",
+      "10",
+      "13"
+    ],
+    "explanation": "9 + 4 + 1.",
+    "en": {
+      "question": "How many squares of all sizes are in a 3 × 3 grid?",
+      "answer": "14",
+      "wrong": [
+        "9",
+        "10",
+        "13"
+      ],
+      "explanation": "9 + 4 + 1."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Коцка е обоена и исечена на 27 еднакви коцкички. Колку немаат обоена страна?",
+    "answer": "1",
+    "wrong": [
+      "8",
+      "6",
+      "0"
+    ],
+    "explanation": "Само средната.",
+    "en": {
+      "question": "A cube is painted and cut into 27 equal cubes. How many have no painted face?",
+      "answer": "1",
+      "wrong": [
+        "8",
+        "6",
+        "0"
+      ],
+      "explanation": "Only the central one."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Кај истата коцка (27 коцкички), колку имаат точно две обоени страни?",
+    "answer": "12",
+    "wrong": [
+      "8",
+      "6",
+      "24"
+    ],
+    "explanation": "По една на секој раб.",
+    "en": {
+      "question": "In the same cube (27 small cubes), how many have exactly two painted faces?",
+      "answer": "12",
+      "wrong": [
+        "8",
+        "6",
+        "24"
+      ],
+      "explanation": "One on each edge."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Пица со дијаметар 40 cm или две од 20 cm: што содржи повеќе?",
+    "answer": "Една од 40 cm, двојно повеќе",
+    "wrong": [
+      "Исто е",
+      "Двете од 20 cm",
+      "Една од 40 cm, четири пати повеќе"
+    ],
+    "explanation": "400π наспроти 2 · 100π.",
+    "en": {
+      "question": "One 40 cm pizza or two 20 cm pizzas: which is more?",
+      "answer": "One 40 cm, twice as much",
+      "wrong": [
+        "They are equal",
+        "The two 20 cm ones",
+        "One 40 cm, four times as much"
+      ],
+      "explanation": "400π against 2 · 100π."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Јаже околу Екваторот се продолжува за 1 m и се крева подеднакво насекаде. На која висина е?",
+    "answer": "Околу 16 cm",
+    "wrong": [
+      "Околу 0,16 mm",
+      "Околу 1 m",
+      "Околу 1,6 cm"
+    ],
+    "explanation": "1 / (2π) m, без оглед на радиусот.",
+    "en": {
+      "question": "A rope around the Equator is lengthened by 1 m and raised evenly. How high is it?",
+      "answer": "About 16 cm",
+      "wrong": [
+        "About 0.16 mm",
+        "About 1 m",
+        "About 1.6 cm"
+      ],
+      "explanation": "1 / (2π) m, whatever the radius."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Девет точки (3 × 3) се поврзуваат со 4 прави без кревање на моливот. Кој е трикот?",
+    "answer": "Правите излегуваат надвор од квадратот",
+    "wrong": [
+      "Се превиткува хартијата двапати",
+      "Се користи крив агол",
+      "Се прескокнува средната точка"
+    ],
+    "explanation": "Оттаму доаѓа изразот „размислувај надвор од кутијата“.",
+    "en": {
+      "question": "Nine dots (3 × 3) are joined with 4 straight lines without lifting the pen. What is the trick?",
+      "answer": "The lines go outside the square",
+      "wrong": [
+        "Folding the paper twice",
+        "Using a curved line",
+        "Skipping the middle dot"
+      ],
+      "explanation": "Hence the phrase \"think outside the box\"."
+    }
+  },
+  {
+    "category": "Геометриски загатки",
+    "question": "Од 6 чкорчиња се прават 4 еднакви рамнострани триаголници. Како?",
+    "answer": "Во простор, како тетраедар",
+    "wrong": [
+      "Со кршење на чкорчињата",
+      "Во рамнина, еден до друг",
+      "Не е можно"
+    ],
+    "explanation": "Тетраедарот има 6 раба и 4 страни.",
+    "en": {
+      "question": "Four equal equilateral triangles are made from 6 matches. How?",
+      "answer": "In space, as a tetrahedron",
+      "wrong": [
+        "By breaking the matches",
+        "Flat, side by side",
+        "It is impossible"
+      ],
+      "explanation": "A tetrahedron has 6 edges and 4 faces."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Паркинг: 18 возила (автомобили и мотоцикли) со 58 тркала. Колку мотоцикли има?",
+    "answer": "7",
+    "wrong": [
+      "11",
+      "9",
+      "8"
+    ],
+    "explanation": "(72 − 58) : 2.",
+    "en": {
+      "question": "A car park: 18 vehicles (cars and motorcycles) with 58 wheels. How many motorcycles are there?",
+      "answer": "7",
+      "wrong": [
+        "11",
+        "9",
+        "8"
+      ],
+      "explanation": "(72 − 58) ÷ 2."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Продавачка продала половина јајца и уште половина јајце, и останале 3 цели. Колку имала?",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "8",
+      "5"
+    ],
+    "explanation": "7 − 3,5 − 0,5 = 3; ниту едно не се скршило.",
+    "en": {
+      "question": "A seller sold half her eggs and half an egg more, leaving 3 whole ones. How many did she have?",
+      "answer": "7",
+      "wrong": [
+        "6",
+        "8",
+        "5"
+      ],
+      "explanation": "7 − 3.5 − 0.5 = 3; none was broken."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Риба: главата е 9 cm, опашката колку главата и пола тело, телото колку глава и опашка заедно. Колку е долга рибата?",
+    "answer": "72 cm",
+    "wrong": [
+      "54 cm",
+      "36 cm",
+      "63 cm"
+    ],
+    "explanation": "Опашка 27, тело 36.",
+    "en": {
+      "question": "A fish: its head is 9 cm, the tail equals the head plus half the body, the body equals head plus tail. How long is the fish?",
+      "answer": "72 cm",
+      "wrong": [
+        "54 cm",
+        "36 cm",
+        "63 cm"
+      ],
+      "explanation": "Tail 27, body 36."
+    }
+  },
+  {
+    "category": "Равенки со зборови",
+    "question": "Кој ден во годината е ден бр. 100 ако годината не е престапна?",
+    "answer": "10 април",
+    "wrong": [
+      "9 април",
+      "1 април",
+      "11 април"
+    ],
+    "explanation": "31 + 28 + 31 = 90.",
+    "en": {
+      "question": "Which date is day number 100 of a non-leap year?",
+      "answer": "April 10",
+      "wrong": [
+        "April 9",
+        "April 1",
+        "April 11"
+      ],
+      "explanation": "31 + 28 + 31 = 90."
+    }
+  }
+]

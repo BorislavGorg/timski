@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни веројатности",
+    "question": "Колкава е веројатноста да падне 6 на праведна коцка?",
+    "answer": "1/6",
+    "wrong": [
+      "1/2",
+      "6",
+      "1/3"
+    ],
+    "explanation": "Еден поволен од шест можни исходи.",
+    "en": {
+      "question": "What is the probability of rolling a 6 on a fair die?",
+      "answer": "1/6",
+      "wrong": [
+        "1/2",
+        "6",
+        "1/3"
+      ],
+      "explanation": "One favourable outcome of six."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Колкава е веројатноста на коцка да падне парен број?",
+    "answer": "1/2",
+    "wrong": [
+      "1/3",
+      "1/6",
+      "2/3"
+    ],
+    "explanation": "Парни се 2, 4 и 6.",
+    "en": {
+      "question": "What is the probability of an even number on a die?",
+      "answer": "1/2",
+      "wrong": [
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "explanation": "The even numbers are 2, 4 and 6."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Колкава е веројатноста на невозможен настан?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "−1",
+      "1/2"
+    ],
+    "explanation": "На пример, 7 на обична коцка.",
+    "en": {
+      "question": "What is the probability of an impossible event?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "−1",
+        "1/2"
+      ],
+      "explanation": "For example a 7 on an ordinary die."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Во кесе има 4 црвени и 6 зелени бонбони. Колкава е веројатноста за црвена?",
+    "answer": "2/5",
+    "wrong": [
+      "4/6",
+      "1/4",
+      "3/5"
+    ],
+    "explanation": "4/10 = 2/5.",
+    "en": {
+      "question": "A bag has 4 red and 6 green sweets. What is the probability of a red one?",
+      "answer": "2/5",
+      "wrong": [
+        "4/6",
+        "1/4",
+        "3/5"
+      ],
+      "explanation": "4/10 = 2/5."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Која вредност НЕ може да биде веројатност?",
+    "answer": "1,2",
+    "wrong": [
+      "0",
+      "0,99",
+      "1/7"
+    ],
+    "explanation": "Веројатноста не може да биде поголема од 1.",
+    "en": {
+      "question": "Which value can NOT be a probability?",
+      "answer": "1.2",
+      "wrong": [
+        "0",
+        "0.99",
+        "1/7"
+      ],
+      "explanation": "A probability cannot exceed 1."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Веројатноста за победа е 0,35. Колкава е веројатноста да нема победа?",
+    "answer": "0,65",
+    "wrong": [
+      "0,35",
+      "1,35",
+      "0,75"
+    ],
+    "explanation": "1 − 0,35.",
+    "en": {
+      "question": "The chance of winning is 0.35. What is the chance of not winning?",
+      "answer": "0.65",
+      "wrong": [
+        "0.35",
+        "1.35",
+        "0.75"
+      ],
+      "explanation": "1 − 0.35."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Од шпил со 52 карти се влече една. Колкава е веројатноста да е ас?",
+    "answer": "1/13",
+    "wrong": [
+      "1/52",
+      "1/4",
+      "4/13"
+    ],
+    "explanation": "4/52 = 1/13.",
+    "en": {
+      "question": "One card is drawn from a 52-card deck. What is the probability of an ace?",
+      "answer": "1/13",
+      "wrong": [
+        "1/52",
+        "1/4",
+        "4/13"
+      ],
+      "explanation": "4/52 = 1/13."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Од истиот шпил, колкава е веројатноста картата да е срце?",
+    "answer": "1/4",
+    "wrong": [
+      "1/13",
+      "1/2",
+      "1/52"
+    ],
+    "explanation": "13 од 52 карти.",
+    "en": {
+      "question": "From the same deck, what is the probability of a heart?",
+      "answer": "1/4",
+      "wrong": [
+        "1/13",
+        "1/2",
+        "1/52"
+      ],
+      "explanation": "13 of 52 cards."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Се бира ден од неделата по случаен избор. Колкава е веројатноста да е викенд?",
+    "answer": "2/7",
+    "wrong": [
+      "1/7",
+      "5/7",
+      "1/2"
+    ],
+    "explanation": "Сабота и недела.",
+    "en": {
+      "question": "A day of the week is chosen at random. What is the probability of the weekend?",
+      "answer": "2/7",
+      "wrong": [
+        "1/7",
+        "5/7",
+        "1/2"
+      ],
+      "explanation": "Saturday and Sunday."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Паричка паднала писмо 5 пати по ред. Колкава е веројатноста за писмо при следното фрлање?",
+    "answer": "1/2",
+    "wrong": [
+      "1/32",
+      "1/6",
+      "0"
+    ],
+    "explanation": "Паричката нема меморија.",
+    "en": {
+      "question": "A coin landed heads 5 times in a row. What is the chance of heads on the next toss?",
+      "answer": "1/2",
+      "wrong": [
+        "1/32",
+        "1/6",
+        "0"
+      ],
+      "explanation": "A coin has no memory."
+    }
+  },
+  {
+    "category": "Основни веројатности",
+    "question": "Колкава е веројатноста на коцка да падне број поголем од 4?",
+    "answer": "1/3",
+    "wrong": [
+      "1/2",
+      "2/3",
+      "1/6"
+    ],
+    "explanation": "Тоа се 5 и 6.",
+    "en": {
+      "question": "What is the probability of a number greater than 4 on a die?",
+      "answer": "1/3",
+      "wrong": [
+        "1/2",
+        "2/3",
+        "1/6"
+      ],
+      "explanation": "Those are 5 and 6."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "Колку исходи има при фрлање две парички?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "8"
+    ],
+    "explanation": "ПП, ПГ, ГП, ГГ.",
+    "en": {
+      "question": "How many outcomes are there when tossing two coins?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "8"
+      ],
+      "explanation": "HH, HT, TH, TT."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "Колку исходи има при фрлање две коцки?",
+    "answer": "36",
+    "wrong": [
+      "12",
+      "6",
+      "66"
+    ],
+    "explanation": "6 · 6.",
+    "en": {
+      "question": "How many outcomes are there when rolling two dice?",
+      "answer": "36",
+      "wrong": [
+        "12",
+        "6",
+        "66"
+      ],
+      "explanation": "6 · 6."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "Имаш 3 маици и 4 пара панталони. Колку комбинации се можни?",
+    "answer": "12",
+    "wrong": [
+      "7",
+      "34",
+      "81"
+    ],
+    "explanation": "3 · 4.",
+    "en": {
+      "question": "You have 3 shirts and 4 pairs of trousers. How many outfits are possible?",
+      "answer": "12",
+      "wrong": [
+        "7",
+        "34",
+        "81"
+      ],
+      "explanation": "3 · 4."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "На колку начини може да застанат 3 лица во ред?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "9",
+      "27"
+    ],
+    "explanation": "3 · 2 · 1.",
+    "en": {
+      "question": "In how many ways can 3 people stand in a row?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "9",
+        "27"
+      ],
+      "explanation": "3 · 2 · 1."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "Колку е 4! (факториел)?",
+    "answer": "24",
+    "wrong": [
+      "16",
+      "4",
+      "10"
+    ],
+    "explanation": "4 · 3 · 2 · 1.",
+    "en": {
+      "question": "What is 4! (factorial)?",
+      "answer": "24",
+      "wrong": [
+        "16",
+        "4",
+        "10"
+      ],
+      "explanation": "4 · 3 · 2 · 1."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "Колку PIN-кодови од 4 цифри постојат?",
+    "answer": "10 000",
+    "wrong": [
+      "9 999",
+      "5 040",
+      "40"
+    ],
+    "explanation": "10 · 10 · 10 · 10, од 0000 до 9999.",
+    "en": {
+      "question": "How many 4-digit PIN codes exist?",
+      "answer": "10,000",
+      "wrong": [
+        "9,999",
+        "5,040",
+        "40"
+      ],
+      "explanation": "10 · 10 · 10 · 10, from 0000 to 9999."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "Колку парови може да се изберат од 4 пријатели?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "8",
+      "12"
+    ],
+    "explanation": "4 · 3 : 2.",
+    "en": {
+      "question": "How many pairs can be chosen from 4 friends?",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "8",
+        "12"
+      ],
+      "explanation": "4 · 3 ÷ 2."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "Колкава е веројатноста двете парички да паднат писмо?",
+    "answer": "1/4",
+    "wrong": [
+      "1/2",
+      "1/3",
+      "3/4"
+    ],
+    "explanation": "1/2 · 1/2.",
+    "en": {
+      "question": "What is the probability that two coins both land heads?",
+      "answer": "1/4",
+      "wrong": [
+        "1/2",
+        "1/3",
+        "3/4"
+      ],
+      "explanation": "1/2 · 1/2."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "На колку начини две коцки даваат збир 12?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "6",
+      "12"
+    ],
+    "explanation": "Само 6 + 6.",
+    "en": {
+      "question": "In how many ways can two dice give a sum of 12?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "6",
+        "12"
+      ],
+      "explanation": "Only 6 + 6."
+    }
+  },
+  {
+    "category": "Броење исходи",
+    "question": "Кој збир на две коцки е најверојатен?",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "12",
+      "2"
+    ],
+    "explanation": "Се добива на 6 од 36 начини.",
+    "en": {
+      "question": "Which sum of two dice is most likely?",
+      "answer": "7",
+      "wrong": [
+        "6",
+        "12",
+        "2"
+      ],
+      "explanation": "It occurs in 6 of 36 ways."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Колкав е просекот на 4, 8 и 9?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "21",
+      "9"
+    ],
+    "explanation": "21 : 3.",
+    "en": {
+      "question": "What is the mean of 4, 8 and 9?",
+      "answer": "7",
+      "wrong": [
+        "8",
+        "21",
+        "9"
+      ],
+      "explanation": "21 ÷ 3."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Која е медијаната на 12, 4, 10, 7, 2?",
+    "answer": "7",
+    "wrong": [
+      "10",
+      "35",
+      "4"
+    ],
+    "explanation": "Подредени: 2, 4, 7, 10, 12.",
+    "en": {
+      "question": "What is the median of 12, 4, 10, 7, 2?",
+      "answer": "7",
+      "wrong": [
+        "10",
+        "35",
+        "4"
+      ],
+      "explanation": "In order: 2, 4, 7, 10, 12."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Која е модата на 2, 3, 3, 5, 7, 3?",
+    "answer": "3",
+    "wrong": [
+      "5",
+      "7",
+      "4"
+    ],
+    "explanation": "3 се појавува најчесто.",
+    "en": {
+      "question": "What is the mode of 2, 3, 3, 5, 7, 3?",
+      "answer": "3",
+      "wrong": [
+        "5",
+        "7",
+        "4"
+      ],
+      "explanation": "3 appears most often."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Која е медијаната на 2, 4, 6, 8?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "20"
+    ],
+    "explanation": "Просек на двата средни: (4 + 6) : 2.",
+    "en": {
+      "question": "What is the median of 2, 4, 6, 8?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "20"
+      ],
+      "explanation": "The mean of the two middle ones: (4 + 6) ÷ 2."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Колкав е опсегот на 12, 5, 19, 8?",
+    "answer": "14",
+    "wrong": [
+      "19",
+      "11",
+      "7"
+    ],
+    "explanation": "19 − 5.",
+    "en": {
+      "question": "What is the range of 12, 5, 19, 8?",
+      "answer": "14",
+      "wrong": [
+        "19",
+        "11",
+        "7"
+      ],
+      "explanation": "19 − 5."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Оцените се 5, 4, 5, 3, 3. Колкав е просекот?",
+    "answer": "4",
+    "wrong": [
+      "5",
+      "3",
+      "4,5"
+    ],
+    "explanation": "20 : 5.",
+    "en": {
+      "question": "The grades are 5, 4, 5, 3, 3. What is the mean?",
+      "answer": "4",
+      "wrong": [
+        "5",
+        "3",
+        "4.5"
+      ],
+      "explanation": "20 ÷ 5."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Сите пет броја се 8. Колкав е нивниот просек?",
+    "answer": "8",
+    "wrong": [
+      "40",
+      "5",
+      "1,6"
+    ],
+    "explanation": "40 : 5.",
+    "en": {
+      "question": "Five numbers are all equal to 8. What is their mean?",
+      "answer": "8",
+      "wrong": [
+        "40",
+        "5",
+        "1.6"
+      ],
+      "explanation": "40 ÷ 5."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Во група плати една е огромна. Која мерка подобро ја опишува типичната плата?",
+    "answer": "Медијаната",
+    "wrong": [
+      "Просекот",
+      "Најголемата вредност",
+      "Опсегот"
+    ],
+    "explanation": "Една екстремна вредност малку ја менува медијаната.",
+    "en": {
+      "question": "One salary in a group is huge. Which measure better describes a typical salary?",
+      "answer": "The median",
+      "wrong": [
+        "The mean",
+        "The largest value",
+        "The range"
+      ],
+      "explanation": "One extreme value barely changes the median."
+    }
+  },
+  {
+    "category": "Просек, медијана, мода",
+    "question": "Просек на два броја е 10, а едниот е 6. Кој е другиот?",
+    "answer": "14",
+    "wrong": [
+      "4",
+      "16",
+      "10"
+    ],
+    "explanation": "Збирот е 20.",
+    "en": {
+      "question": "The mean of two numbers is 10 and one is 6. What is the other?",
+      "answer": "14",
+      "wrong": [
+        "4",
+        "16",
+        "10"
+      ],
+      "explanation": "The sum is 20."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Кој график најдобро покажува делови од целина?",
+    "answer": "Кружен дијаграм",
+    "wrong": [
+      "Линиски график",
+      "Мапа",
+      "Временска линија"
+    ],
+    "explanation": "Сите парчиња заедно се 100%.",
+    "en": {
+      "question": "Which chart best shows parts of a whole?",
+      "answer": "A pie chart",
+      "wrong": [
+        "A line chart",
+        "A map",
+        "A timeline"
+      ],
+      "explanation": "All slices together make 100%."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Температурата е мерена секој час во денот. Со кој график најпрегледно ќе ја прикажеш?",
+    "answer": "Линиски график",
+    "wrong": [
+      "Кружен дијаграм",
+      "Азбучен список",
+      "Фотографија"
+    ],
+    "explanation": "Линијата го покажува текот од час до час.",
+    "en": {
+      "question": "Temperature was measured every hour of the day. Which chart shows it most clearly?",
+      "answer": "A line chart",
+      "wrong": [
+        "A pie chart",
+        "An alphabetical list",
+        "A photograph"
+      ],
+      "explanation": "The line shows how it runs from hour to hour."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "На кружен дијаграм едно парче зафаќа 90°. Колку проценти е тоа?",
+    "answer": "25%",
+    "wrong": [
+      "90%",
+      "30%",
+      "45%"
+    ],
+    "explanation": "90 : 360.",
+    "en": {
+      "question": "A slice of a pie chart covers 90°. What percentage is it?",
+      "answer": "25%",
+      "wrong": [
+        "90%",
+        "30%",
+        "45%"
+      ],
+      "explanation": "90 ÷ 360."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Во анкета 12 од 40 лица избрале чај. Колку проценти се тоа?",
+    "answer": "30%",
+    "wrong": [
+      "12%",
+      "40%",
+      "28%"
+    ],
+    "explanation": "12 / 40 = 0,3.",
+    "en": {
+      "question": "In a poll 12 of 40 people chose tea. What percentage is that?",
+      "answer": "30%",
+      "wrong": [
+        "12%",
+        "40%",
+        "28%"
+      ],
+      "explanation": "12 / 40 = 0.3."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Што покажува висината на столбот во столбест график?",
+    "answer": "Големина на вредноста",
+    "wrong": [
+      "Возраста на авторот",
+      "Редоследот на собирање",
+      "Боја на податокот"
+    ],
+    "explanation": "Повисок столб значи поголема вредност.",
+    "en": {
+      "question": "What does a bar's height in a bar chart show?",
+      "answer": "The size of the value",
+      "wrong": [
+        "The author's age",
+        "The order of collection",
+        "The colour of the data"
+      ],
+      "explanation": "A taller bar means a larger value."
+    }
+  },
+  {
+    "category": "Табели и графици",
+    "question": "Фреквенција на податок е:",
+    "answer": "колку пати се појавува",
+    "wrong": [
+      "неговата големина",
+      "неговото место",
+      "неговата боја"
+    ],
+    "explanation": "На пример, оценката 5 се јавува 7 пати.",
+    "en": {
+      "question": "The frequency of a data value is:",
+      "answer": "how many times it occurs",
+      "wrong": [
+        "its size",
+        "its position",
+        "its colour"
+      ],
+      "explanation": "For example, grade 5 occurs 7 times."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Кои два настани не може да се случат истовремено на една коцка?",
+    "answer": "Паднало 2 и паднало 5",
+    "wrong": [
+      "Паднал парен број и паднало 4",
+      "Паднало помалку од 5 и паднало 3",
+      "Паднал непарен број и паднало 1"
+    ],
+    "explanation": "Се викаат дисјунктни (исклучиви) настани.",
+    "en": {
+      "question": "Which two events cannot both occur on one die?",
+      "answer": "A 2 and a 5",
+      "wrong": [
+        "An even number and a 4",
+        "Less than 5 and a 3",
+        "An odd number and a 1"
+      ],
+      "explanation": "They are called mutually exclusive."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Колкава е веројатноста на коцка да падне 1 или 2?",
+    "answer": "1/3",
+    "wrong": [
+      "1/6",
+      "1/36",
+      "1/2"
+    ],
+    "explanation": "1/6 + 1/6.",
+    "en": {
+      "question": "What is the probability of a 1 or a 2 on a die?",
+      "answer": "1/3",
+      "wrong": [
+        "1/6",
+        "1/36",
+        "1/2"
+      ],
+      "explanation": "1/6 + 1/6."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Фрлаш паричка и коцка. Колкава е веројатноста за писмо и 6?",
+    "answer": "1/12",
+    "wrong": [
+      "1/8",
+      "2/3",
+      "1/6"
+    ],
+    "explanation": "1/2 · 1/6.",
+    "en": {
+      "question": "You toss a coin and roll a die. What is the chance of heads and a 6?",
+      "answer": "1/12",
+      "wrong": [
+        "1/8",
+        "2/3",
+        "1/6"
+      ],
+      "explanation": "1/2 · 1/6."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Коцка е фрлена 600 пати. Колку пати приближно се очекува бројот 3?",
+    "answer": "100",
+    "wrong": [
+      "300",
+      "200",
+      "60"
+    ],
+    "explanation": "600 · 1/6.",
+    "en": {
+      "question": "A die is rolled 600 times. About how many times is a 3 expected?",
+      "answer": "100",
+      "wrong": [
+        "300",
+        "200",
+        "60"
+      ],
+      "explanation": "600 · 1/6."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Од 200 сијалици 6 се расипани. Колкава е веројатноста случајно избрана да е расипана?",
+    "answer": "3%",
+    "wrong": [
+      "6%",
+      "12%",
+      "0,3%"
+    ],
+    "explanation": "6 / 200 = 0,03.",
+    "en": {
+      "question": "Of 200 bulbs 6 are faulty. What is the chance that a random one is faulty?",
+      "answer": "3%",
+      "wrong": [
+        "6%",
+        "12%",
+        "0.3%"
+      ],
+      "explanation": "6 / 200 = 0.03."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Рулет има 37 полиња (0–36). Колкава е веројатноста за бројот 17?",
+    "answer": "1/37",
+    "wrong": [
+      "1/36",
+      "17/37",
+      "1/2"
+    ],
+    "explanation": "Едно поле од 37.",
+    "en": {
+      "question": "A roulette wheel has 37 pockets (0–36). What is the chance of 17?",
+      "answer": "1/37",
+      "wrong": [
+        "1/36",
+        "17/37",
+        "1/2"
+      ],
+      "explanation": "One pocket of 37."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Кој пар настани се независни?",
+    "answer": "Два последователни фрлања на паричка",
+    "wrong": [
+      "Дожд и влажна улица",
+      "Возраст и висина на дете",
+      "Учење и оцена"
+    ],
+    "explanation": "Првото фрлање не влијае врз второто.",
+    "en": {
+      "question": "Which pair of events is independent?",
+      "answer": "Two successive coin tosses",
+      "wrong": [
+        "Rain and a wet street",
+        "A child's age and height",
+        "Studying and the grade"
+      ],
+      "explanation": "The first toss does not affect the second."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Со колкава шанса случајно погодуваш прашање со 4 одговори?",
+    "answer": "25%",
+    "wrong": [
+      "50%",
+      "20%",
+      "40%"
+    ],
+    "explanation": "Еден точен од четири.",
+    "en": {
+      "question": "What is the chance of guessing a question with 4 options?",
+      "answer": "25%",
+      "wrong": [
+        "50%",
+        "20%",
+        "40%"
+      ],
+      "explanation": "One right answer of four."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Лото: се погодуваат 7 од 37 броја. Веројатноста за седмица е:",
+    "answer": "помала од 1 на 10 милиони",
+    "wrong": [
+      "1 на 37",
+      "1 на 1 000",
+      "7 на 37"
+    ],
+    "explanation": "Има 10 295 472 комбинации.",
+    "en": {
+      "question": "Lotto: 7 of 37 numbers are drawn. The chance of all seven is:",
+      "answer": "less than 1 in 10 million",
+      "wrong": [
+        "1 in 37",
+        "1 in 1,000",
+        "7 in 37"
+      ],
+      "explanation": "There are 10,295,472 combinations."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Што значи „50% веројатност за дожд“?",
+    "answer": "Во половина вакви денови врне",
+    "wrong": [
+      "Ќе врне точно 12 часа",
+      "Ќе врне на половина град",
+      "Сигурно ќе врне"
+    ],
+    "explanation": "Прогнозата зборува за слични временски услови.",
+    "en": {
+      "question": "What does \"a 50% chance of rain\" mean?",
+      "answer": "It rains on half of such days",
+      "wrong": [
+        "It will rain for exactly 12 hours",
+        "It will rain over half the city",
+        "It will certainly rain"
+      ],
+      "explanation": "The forecast refers to similar weather conditions."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Во играта „камен, ножици, хартија“ двајца избираат случајно. Колкава е веројатноста за нерешено?",
+    "answer": "1/3",
+    "wrong": [
+      "1/2",
+      "1/9",
+      "2/3"
+    ],
+    "explanation": "3 исти пара од 9 можни.",
+    "en": {
+      "question": "In rock–paper–scissors two people choose at random. What is the chance of a draw?",
+      "answer": "1/3",
+      "wrong": [
+        "1/2",
+        "1/9",
+        "2/3"
+      ],
+      "explanation": "3 equal pairs of 9 possible."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Од буквите на зборот СКОПЈЕ се избира една. Колкава е веројатноста да е самогласка?",
+    "answer": "1/3",
+    "wrong": [
+      "1/2",
+      "1/6",
+      "2/3"
+    ],
+    "explanation": "О и Е се 2 од 6 букви.",
+    "en": {
+      "question": "A letter is chosen from the word PLANET. What is the chance it is a vowel?",
+      "answer": "1/3",
+      "wrong": [
+        "1/2",
+        "1/6",
+        "2/3"
+      ],
+      "explanation": "A and E are 2 of 6 letters."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Во фиока има 5 црни и 5 бели чорапи. Колку најмалку треба да извадиш во темница за сигурно да имаш пар?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "6",
+      "10"
+    ],
+    "explanation": "Со две бои, третиот чорап мора да се повтори.",
+    "en": {
+      "question": "A drawer has 5 black and 5 white socks. How many must you take in the dark to be sure of a pair?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "6",
+        "10"
+      ],
+      "explanation": "With two colours, the third sock must repeat one."
+    }
+  },
+  {
+    "category": "Настани",
+    "question": "Броевите од 1 до 10 се на картички. Колкава е веројатноста да извлечеш број делив со 3?",
+    "answer": "3/10",
+    "wrong": [
+      "1/3",
+      "1/10",
+      "4/10"
+    ],
+    "explanation": "3, 6 и 9.",
+    "en": {
+      "question": "Cards are numbered 1 to 10. What is the chance of drawing a multiple of 3?",
+      "answer": "3/10",
+      "wrong": [
+        "1/3",
+        "1/10",
+        "4/10"
+      ],
+      "explanation": "3, 6 and 9."
+    }
+  }
+]

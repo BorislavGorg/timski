@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знајко</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<main class="page">
+  <div class="container" id="app"></div>
+</main>
+
+<script src="js/icons.js"></script>
+<script src="js/i18n/mk.js"></script>
+<script src="js/i18n/en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/api.js"></script>
+<script src="js/catalog.js"></script>
+<script>
+  // course.html?course=<курс>            → квизовите во курсот
+  // course.html?course=<курс>&quiz=<квиз> → трите нивоа на квизот
+  initPage({ active: 'courses', footer: true });
+  const app = document.getElementById('app');
+  const courseKey = param('course');
+  const quizKey = param('quiz');
+  const OTHER_QUIZZES = 6;
+
+  setPageTitle(t('course.course'));
+
+  const matches = (item, key) => item.slug === key || String(item.id) === key;
+
+  function startLevel(level) {
+    const target = 'quiz.html?level=' + level.id;
+    location.href = Auth.isLoggedIn() ? target : Auth.loginUrl(target);
+  }
+
+  function fact(ic, value, label) {
+    return h('div', { class: 'fact' },
+      h('div', { class: 'v' }, icon(ic, { size: 15 }), value), h('div', { class: 'k' }, label));
+  }
+
+  /** Страничен блок со напредокот низ дадените нивоа (или покана за најава). */
+  function progressSide(levels) {
+    if (!Auth.isLoggedIn()) {
+      return h('div', { class: 'course-progress' },
+        h('div', { class: 'strong' }, t('course.keepProgress')),
+        h('p', { class: 'text-muted small', style: 'margin:4px 0 12px' }, t('course.keepProgressText')),
+        h('a', { class: 'btn btn-primary btn-sm', href: Auth.loginUrl() }, icon('logIn', { size: 16 }), t('course.login')));
+    }
+    const passed = levels.filter(l => l.passed).length;
+    const pct = levels.length ? Math.round(passed / levels.length * 100) : 0;
+    const bar = h('div', { class: 'progress' + (pct === 100 ? ' success' : '') }, h('span'));
+    requestAnimationFrame(() => requestAnimationFrame(() => { bar.firstChild.style.width = pct + '%'; }));
+    return h('div', { class: 'course-progress' },
+      h('div', { class: 'text-muted small' }, t('home.progressLabel')),
+      h('div', { class: 'big' }, pct + '%'),
+      h('div', { class: 'progress-meta', style: 'margin-top:4px' }, h('span', {}, t('course.progressPassed', { passed, n: levels.length }))),
+      bar);
+  }
+
+  function passHint(levels) {
+    const passPercents = [...new Set(levels.map(l => l.passPercent))];
+    return passPercents.length ? passPercents.join('/') + '%' : '';
+  }
+
+  // ---------------------------------------------------------------- курс: листа на квизови
+
+  function quizCard(topic, quiz, index) {
+    const levels = quizLevels(quiz);
+    const passed = levels.filter(l => l.passed).length;
+    const pct = levels.length ? Math.round(passed / levels.length * 100) : 0;
+    const bar = h('div', { class: 'progress' + (pct === 100 ? ' success' : '') }, h('span'));
+    requestAnimationFrame(() => requestAnimationFrame(() => { bar.firstChild.style.width = pct + '%'; }));
+    const perAttempt = levels.length ? levels[0].quizQuestions : 0;
+
+    return h('a', { class: 'card card-hover course-card quiz-card', href: quizUrl(topic, quiz), 'aria-label': t('course.openQuizLabel', { name: quiz.name }) },
+      h('div', { class: 'top' },
+        courseIcon(quiz, index),
+        h('span', { class: 'badge badge-outline' }, icon('layers', { size: 14 }), t('unit.levels', { n: levels.length }))),
+      h('div', { class: 'body' },
+        h('h3', {}, loc(quiz.name)),
+        h('p', {}, loc(quiz.description))),
+      perAttempt ? h('ul', { class: 'meta-list' },
+        h('li', {}, icon('help', { size: 15 }), t('course.perLevel', { questions: t('unit.questions', { n: perAttempt }) }))) : null,
+      Auth.isLoggedIn()
+        ? h('div', {}, h('div', { class: 'progress-meta' }, h('span', {}, t('home.progress')), h('b', {}, t('common.progressOf', { passed, n: levels.length }))), bar)
+        : null,
+      h('div', { class: 'foot' },
+        h('div', { class: 'level-dots', title: joinTexts(' · ', ...levels.map(l => l.name)) }, levels.map(l => h('span', {
+          class: 'level-dot' + (l.passed ? ' passed' : l.unlocked ? ' open' : ''),
+          title: t('course.levelTitle', { n: l.number, name: l.name })
+        }, l.passed ? icon('check', { size: 14, stroke: 3 }) : l.number))),
+        h('span', { class: 'link-arrow' }, t('course.openQuiz'), icon('arrowRight', { size: 16 }))));
+  }
+
+  /** Квизовите во курсот; за поголемите курсеви има и пребарување. */
+  function quizList(topic, quizzes) {
+    const cards = quizzes.map((q, i) => ({ quiz: q, el: quizCard(topic, q, i) }));
+    const grid = h('div', { class: 'course-grid' }, cards.map(c => c.el));
+    if (quizzes.length < 7) return grid;
+    const show = query => {
+      const words = searchKey(query).split(' ').filter(Boolean);
+      const found = cards.filter(c => matchScore(c.quiz, words));
+      grid.classList.toggle('single', !found.length);
+      grid.replaceChildren(...(found.length ? found.map(c => c.el)
+        : [emptyState({ ic: 'search', title: t('catalog.nothing'), text: t('catalog.nothingText', { query: query.trim() }) })]));
+    };
+    return h('div', { class: 'catalog' },
+      h('div', { class: 'catalog-tools' }, searchField({ label: t('catalog.searchQuizzes'), onInput: show }).el), grid);
+  }
+
+  function renderCourse(topic, index) {
+    setPageTitle(topic.name);
+    const quizzes = topicQuizzes(topic);
+    const levels = topicLevels(topic);
+    const perQuiz = [...new Set(quizzes.map(q => q.levels.length))];
+
+    app.innerHTML = '';
+    app.append(
+      h('nav', { class: 'breadcrumb', 'aria-label': t('common.breadcrumb') },
+        h('a', { href: 'index.html' }, t('common.courses')), icon('chevronRight', { size: 14 }), h('span', { class: 'current' }, loc(topic.name))),
+      h('section', { class: 'card course-hero' },
+        courseIcon(topic, index, 'lg'),
+        h('div', { class: 'info' },
+          h('span', { class: 'eyebrow' }, t('course.course')),
+          h('h1', {}, loc(topic.name)),
+          h('p', {}, loc(topic.description)),
+          h('ul', { class: 'meta-list' },
+            h('li', {}, icon('grid', { size: 16 }), t('unit.quizzes', { n: quizzes.length })),
+            h('li', {}, icon('layers', { size: 16 }), perQuiz.length === 1
+              ? t('course.levelsPerQuiz', { levels: t('unit.levels', { n: levels.length }), n: perQuiz[0] })
+              : t('unit.levels', { n: levels.length })))),
+        progressSide(levels)),
+      h('section', { class: 'section' },
+        h('div', { class: 'section-head' },
+          h('div', {},
+            h('h2', {}, t('course.quizzes')),
+            h('p', { class: 'text-muted' }, levels.length ? t('course.quizzesHint', { percent: passHint(levels) }) : null))),
+        quizzes.length
+          ? quizList(topic, quizzes)
+          : emptyState({ ic: 'grid', title: t('course.noQuizzes'), text: t('course.noQuizzesText') })));
+  }
+
+  // ---------------------------------------------------------------- квиз: трите нивоа
+
+  function levelCard(level, prev, count) {
+    const loggedIn = Auth.isLoggedIn();
+    const locked = loggedIn && !level.unlocked;
+    const played = level.bestPercent != null;
+    const tier = levelTier(level, count);
+
+    let status;
+    if (!loggedIn) status = h('span', { class: 'badge badge-outline' }, icon('user', { size: 13 }), t('course.needLogin'));
+    else if (locked) status = h('span', { class: 'badge badge-neutral' }, icon('lock', { size: 13 }), t('course.locked'));
+    else if (level.passed) status = h('span', { class: 'badge badge-success' }, icon('check', { size: 13, stroke: 3 }), t('course.passed'));
+    else if (played) status = h('span', { class: 'badge badge-warning' }, icon('refresh', { size: 13 }), t('course.inProgress'));
+    else status = h('span', { class: 'badge badge-soft' }, icon('play', { size: 12 }), t('course.unlocked'));
+
+    let progress = null;
+    if (loggedIn && played) {
+      const bar = h('div', { class: 'score-bar' + (level.passed ? ' passed' : '') },
+        h('div', { class: 'fill', style: 'width:0' }),
+        h('div', { class: 'mark', style: 'left:' + level.passPercent + '%', title: t('course.required', { percent: level.passPercent }) }));
+      requestAnimationFrame(() => requestAnimationFrame(() => { bar.firstChild.style.width = level.bestPercent + '%'; }));
+      progress = h('div', {},
+        h('div', { class: 'progress-meta' }, h('span', {}, t('course.best')), h('b', {}, level.bestPercent + '%')),
+        bar);
+    } else if (loggedIn && !locked) {
+      progress = h('div', { class: 'lock-note' }, icon('target', { size: 16 }), t('course.notPlayed', { percent: level.passPercent }));
+    }
+
+    let actions;
+    if (locked) {
+      actions = h('div', { class: 'level-actions' },
+        h('div', { class: 'callout neutral' }, icon('lock', { size: 16 }),
+          h('p', {}, prev ? t('course.lockedHint', { name: prev.name, percent: prev.passPercent }) : t('course.lockedPlain'))),
+        h('button', { class: 'btn btn-secondary btn-block', disabled: true }, icon('lock', { size: 16 }), t('course.locked')));
+    } else {
+      actions = h('div', { class: 'level-actions' },
+        h('button', { class: 'btn btn-primary btn-block', onclick: () => startLevel(level) },
+          icon(played ? 'refresh' : 'play', { size: 16 }),
+          !loggedIn ? t('course.loginStart') : played ? t('course.playAgain') : t('course.start')));
+    }
+
+    return h('article', { class: 'card level-card tier-' + tier + (locked ? ' locked' : '') + (level.passed ? ' passed' : '') },
+      h('div', { class: 'level-head' },
+        h('div', { class: 'level-num' }, locked ? icon('lock', { size: 20 }) : level.passed ? icon('check', { size: 22, stroke: 3 }) : level.number),
+        h('div', { class: 'title' }, h('small', {}, t('common.level', { n: level.number })), h('h3', {}, loc(level.name))),
+        status),
+      difficultyMeter(level, count),
+      h('p', { class: 'level-desc' }, levelSummary(level, count)),
+      h('div', { class: 'level-facts' },
+        fact('help', level.quizQuestions, t('course.factQuestions')),
+        fact('clock', t('time.seconds', { s: level.timeLimitSeconds }), t('course.factTime')),
+        fact('target', level.passPercent + '%', t('course.factPass'))),
+      progress,
+      actions);
+  }
+
+  function renderQuiz(topic, topicIndex, quiz, quizIndex) {
+    setPageTitle(quiz.name, topic.name);
+    const levels = quizLevels(quiz);
+    // следните квизови по редот во курсот, за страницата да остане кратка и кај курсевите со многу квизови
+    const all = topicQuizzes(topic), at = all.indexOf(quiz);
+    const others = [...all.slice(at + 1), ...all.slice(0, at)].slice(0, OTHER_QUIZZES);
+    const perAttempt = [...new Set(levels.map(l => l.quizQuestions))];
+
+    app.innerHTML = '';
+    app.append(
+      h('nav', { class: 'breadcrumb', 'aria-label': t('common.breadcrumb') },
+        h('a', { href: 'index.html' }, t('common.courses')), icon('chevronRight', { size: 14 }),
+        h('a', { href: courseUrl(topic) }, loc(topic.name)), icon('chevronRight', { size: 14 }),
+        h('span', { class: 'current' }, loc(quiz.name))),
+      h('section', { class: 'card course-hero' },
+        courseIcon(quiz, quizIndex, 'lg'),
+        h('div', { class: 'info' },
+          h('span', { class: 'eyebrow' }, t('course.quizLabel', { course: topic.name })),
+          h('h1', {}, loc(quiz.name)),
+          h('p', {}, loc(quiz.description)),
+          h('ul', { class: 'meta-list' },
+            h('li', {}, icon('layers', { size: 16 }), t('unit.levels', { n: levels.length })),
+            perAttempt.length === 1 ? h('li', {}, icon('help', { size: 16 }), t('course.perLevel', { questions: t('unit.questions', { n: perAttempt[0] }) })) : null,
+            h('li', {}, icon('shuffle', { size: 16 }), t('course.differentQuestions')))),
+        progressSide(levels)),
+      h('section', { class: 'section' },
+        h('div', { class: 'section-head' },
+          h('div', {},
+            h('h2', {}, t('course.levels')),
+            h('p', { class: 'text-muted' }, t('course.levelsHint', { percent: passHint(levels) })))),
+        levels.length
+          ? h('div', { class: 'level-grid' }, levels.map((l, i) => levelCard(l, levels[i - 1], levels.length)))
+          : emptyState({ ic: 'layers', title: t('course.noLevels'), text: t('course.noLevelsText') })),
+      others.length ? h('section', { class: 'section' },
+        h('div', { class: 'section-head' },
+          h('div', {}, h('h2', {}, t('course.otherQuizzes', { name: topic.name })))),
+        h('div', { class: 'course-grid' }, others.map(q => {
+          const qLevels = quizLevels(q);
+          return h('a', { class: 'card card-hover choice-card', href: quizUrl(topic, q) },
+            courseIcon(q, topicQuizzes(topic).indexOf(q), 'sm'),
+            h('div', { class: 'body' },
+              h('h3', {}, loc(q.name)),
+              h('p', {}, t('unit.levels', { n: qLevels.length }))),
+            icon('chevronRight', { size: 20 }));
+        }))) : null);
+  }
+
+  // ---------------------------------------------------------------- вчитување
+
+  function notFound(title, text, href, label) {
+    setPageTitle(title);
+    app.innerHTML = '';
+    app.append(emptyState({
+      ic: 'book', title, text,
+      action: h('a', { class: 'btn btn-primary', href }, icon('arrowLeft', { size: 16 }), label)
+    }));
+  }
+
+  async function load() {
+    app.innerHTML = '';
+    app.append(h('div', { class: 'skeleton sk-line w-40', style: 'height:14px;margin-bottom:22px' }),
+      h('div', { class: 'card', style: 'display:flex;gap:20px;align-items:center;margin-bottom:44px' },
+        h('div', { class: 'skeleton', style: 'width:76px;height:76px;border-radius:20px' }),
+        h('div', { style: 'flex:1;display:grid;gap:12px' }, h('div', { class: 'skeleton sk-line w-40' }), h('div', { class: 'skeleton sk-line w-90' }))),
+      skeletonCards(3));
+    try {
+      const topics = await api('/api/topics');
+      const index = topics.findIndex(t => matches(t, courseKey));
+      if (index < 0) {
+        return notFound(t('course.notFound'), t('course.notFoundText'),
+          'index.html', t('course.all'));
+      }
+      const topic = topics[index];
+      if (!quizKey) return renderCourse(topic, index);
+      const quizIndex = topicQuizzes(topic).findIndex(q => matches(q, quizKey));
+      if (quizIndex < 0) {
+        return notFound(t('course.quizNotFound'), t('course.quizNotFoundText', { name: topic.name }),
+          courseUrl(topic), t('course.quizzesInCourse'));
+      }
+      renderQuiz(topic, index, topicQuizzes(topic)[quizIndex], quizIndex);
+    } catch (e) {
+      app.innerHTML = '';
+      app.append(errorState(errorText(e), load));
+    }
+  }
+
+  load();
+</script>
+</body>
+</html>

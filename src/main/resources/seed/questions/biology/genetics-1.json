@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Наследување",
+    "question": "Од кого детето ги наследува гените?",
+    "answer": "Половина од мајката, половина од таткото",
+    "wrong": [
+      "Само од мајката",
+      "Само од таткото",
+      "Од околината"
+    ],
+    "explanation": "Преку јајце-клетка и сперматозоид.",
+    "en": {
+      "question": "From whom does a child inherit genes?",
+      "answer": "Half from each parent",
+      "wrong": [
+        "Only the mother",
+        "Only the father",
+        "The environment"
+      ],
+      "explanation": "Via egg and sperm."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Со што се занимава генетиката?",
+    "answer": "Со наследување на особините",
+    "wrong": [
+      "Со проучување ѕвезди",
+      "Со хемија на метали",
+      "Со временска прогноза"
+    ],
+    "explanation": "Наука за гените.",
+    "en": {
+      "question": "What does genetics study?",
+      "answer": "The inheritance of traits",
+      "wrong": [
+        "The stars",
+        "The chemistry of metals",
+        "The weather"
+      ],
+      "explanation": "It is the science of genes."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Со кое растение Мендел ги открил законите на наследување?",
+    "answer": "Грашок",
+    "wrong": [
+      "Пченка",
+      "Роза",
+      "Даб"
+    ],
+    "explanation": "Во манастирска градина во Брно.",
+    "en": {
+      "question": "With which plant did Mendel discover the laws of heredity?",
+      "answer": "Pea",
+      "wrong": [
+        "Maize",
+        "Rose",
+        "Oak"
+      ],
+      "explanation": "In a monastery garden in Brno."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Која особина е наследна?",
+    "answer": "Бојата на очите",
+    "wrong": [
+      "Знаење возење велосипед",
+      "Лузна од падот",
+      "Омилена песна"
+    ],
+    "explanation": "Ја одредуваат гени.",
+    "en": {
+      "question": "Which trait is inherited?",
+      "answer": "Eye colour",
+      "wrong": [
+        "Riding a bicycle",
+        "A scar from a fall",
+        "A favourite song"
+      ],
+      "explanation": "Genes determine it."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Која особина НЕ се наследува преку гените?",
+    "answer": "Научен странски јазик",
+    "wrong": [
+      "Крвна група",
+      "Боја на коса",
+      "Облик на ушите"
+    ],
+    "explanation": "Се стекнува во животот.",
+    "en": {
+      "question": "Which trait is NOT inherited through genes?",
+      "answer": "A learned foreign language",
+      "wrong": [
+        "Blood group",
+        "Hair colour",
+        "Ear shape"
+      ],
+      "explanation": "It is acquired in life."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Како се вика особина што ја „надвладува“ другата?",
+    "answer": "Доминантна",
+    "wrong": [
+      "Рецесивна",
+      "Стекната",
+      "Неутрална"
+    ],
+    "explanation": "Се обележува со голема буква.",
+    "en": {
+      "question": "What is a trait that masks the other called?",
+      "answer": "Dominant",
+      "wrong": [
+        "Recessive",
+        "Acquired",
+        "Neutral"
+      ],
+      "explanation": "It is written with a capital letter."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Кога се изразува рецесивна особина?",
+    "answer": "Кога се наследени две рецесивни копии",
+    "wrong": [
+      "Секогаш",
+      "Кога има една доминантна копија",
+      "Само кај момчиња"
+    ],
+    "explanation": "На пример, генотип aa.",
+    "en": {
+      "question": "When does a recessive trait show?",
+      "answer": "When two recessive copies are inherited",
+      "wrong": [
+        "Always",
+        "With one dominant copy",
+        "Only in boys"
+      ],
+      "explanation": "For example genotype aa."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Зошто браќата и сестрите не се исти?",
+    "answer": "Секој добива друга комбинација од гени",
+    "wrong": [
+      "Имаат различни родители",
+      "Гените исчезнуваат",
+      "Растат во различни соби"
+    ],
+    "explanation": "Исклучок се еднојајчните близнаци.",
+    "en": {
+      "question": "Why are siblings not identical?",
+      "answer": "Each gets a different mix of genes",
+      "wrong": [
+        "They have different parents",
+        "Genes vanish",
+        "They live in different rooms"
+      ],
+      "explanation": "Identical twins are the exception."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Кои близнаци имаат речиси иста ДНК?",
+    "answer": "Еднојајчните",
+    "wrong": [
+      "Двојајчните",
+      "Сите близнаци",
+      "Ниедни"
+    ],
+    "explanation": "Настануваат од една оплодена јајце-клетка.",
+    "en": {
+      "question": "Which twins have almost the same DNA?",
+      "answer": "Identical twins",
+      "wrong": [
+        "Fraternal twins",
+        "All twins",
+        "None"
+      ],
+      "explanation": "They come from one fertilised egg."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Каде се наоѓаат гените?",
+    "answer": "На хромозомите",
+    "wrong": [
+      "Во крвната плазма",
+      "Во забната глеѓ",
+      "Во желудникот"
+    ],
+    "explanation": "Хромозомите се во јадрото.",
+    "en": {
+      "question": "Where are genes located?",
+      "answer": "On chromosomes",
+      "wrong": [
+        "In blood plasma",
+        "In tooth enamel",
+        "In the stomach"
+      ],
+      "explanation": "Chromosomes are in the nucleus."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Колку пара хромозоми има човекот?",
+    "answer": "23",
+    "wrong": [
+      "46",
+      "12",
+      "32"
+    ],
+    "explanation": "Вкупно 46 хромозоми.",
+    "en": {
+      "question": "How many pairs of chromosomes do humans have?",
+      "answer": "23",
+      "wrong": [
+        "46",
+        "12",
+        "32"
+      ],
+      "explanation": "46 chromosomes in total."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Колку хромозоми има во човечката јајце-клетка?",
+    "answer": "23",
+    "wrong": [
+      "46",
+      "92",
+      "2"
+    ],
+    "explanation": "Половина од телесната клетка.",
+    "en": {
+      "question": "How many chromosomes are in a human egg cell?",
+      "answer": "23",
+      "wrong": [
+        "46",
+        "92",
+        "2"
+      ],
+      "explanation": "Half of a body cell."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Кои полови хромозоми ги има жената?",
+    "answer": "XX",
+    "wrong": [
+      "XY",
+      "YY",
+      "Само X"
+    ],
+    "explanation": "Мажот има XY.",
+    "en": {
+      "question": "Which sex chromosomes do women have?",
+      "answer": "XX",
+      "wrong": [
+        "XY",
+        "YY",
+        "Only X"
+      ],
+      "explanation": "Men have XY."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Кој родител го одредува биолошкиот пол на детето?",
+    "answer": "Таткото, преку X или Y",
+    "wrong": [
+      "Мајката, преку Y",
+      "Двајцата подеднакво",
+      "Докторот"
+    ],
+    "explanation": "Мајката секогаш дава X.",
+    "en": {
+      "question": "Which parent determines a child's biological sex?",
+      "answer": "The father, via X or Y",
+      "wrong": [
+        "The mother, via Y",
+        "Both equally",
+        "The doctor"
+      ],
+      "explanation": "The mother always gives X."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Што значи кратенката ДНК?",
+    "answer": "Деоксирибонуклеинска киселина",
+    "wrong": [
+      "Двојна нуклеарна клетка",
+      "Дигитален наследен код",
+      "Дневна норма на калории"
+    ],
+    "explanation": "На англиски DNA.",
+    "en": {
+      "question": "What does DNA stand for?",
+      "answer": "Deoxyribonucleic acid",
+      "wrong": [
+        "Double nuclear atom",
+        "Digital nature archive",
+        "Daily nutrition amount"
+      ],
+      "explanation": "It carries genetic information."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Кои се буквите на генетскиот код во ДНК?",
+    "answer": "A, T, C и G",
+    "wrong": [
+      "A, B, C и D",
+      "X и Y",
+      "D, N и A"
+    ],
+    "explanation": "Аденин, тимин, цитозин и гванин.",
+    "en": {
+      "question": "Which letters make up the DNA code?",
+      "answer": "A, T, C and G",
+      "wrong": [
+        "A, B, C and D",
+        "X and Y",
+        "D, N and A"
+      ],
+      "explanation": "Adenine, thymine, cytosine and guanine."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Со која база се спарува цитозинот?",
+    "answer": "Гванин",
+    "wrong": [
+      "Аденин",
+      "Тимин",
+      "Урацил"
+    ],
+    "explanation": "C–G, A–T.",
+    "en": {
+      "question": "Which base pairs with cytosine?",
+      "answer": "Guanine",
+      "wrong": [
+        "Adenine",
+        "Thymine",
+        "Uracil"
+      ],
+      "explanation": "C–G, A–T."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Едната верига на ДНК е ATC. Која е спротивната?",
+    "answer": "TAG",
+    "wrong": [
+      "ATC",
+      "GTA",
+      "CGT"
+    ],
+    "explanation": "A–T, T–A, C–G.",
+    "en": {
+      "question": "One DNA strand reads ATC. What is the opposite one?",
+      "answer": "TAG",
+      "wrong": [
+        "ATC",
+        "GTA",
+        "CGT"
+      ],
+      "explanation": "A–T, T–A, C–G."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Кои научници го објавиле моделот на двојната спирала во 1953 година?",
+    "answer": "Вотсон и Крик",
+    "wrong": [
+      "Дарвин и Волас",
+      "Кох и Пастер",
+      "Кири и Бекерел"
+    ],
+    "explanation": "Со помош на снимките на Розалинд Френклин.",
+    "en": {
+      "question": "Which scientists published the double helix model in 1953?",
+      "answer": "Watson and Crick",
+      "wrong": [
+        "Darwin and Wallace",
+        "Koch and Pasteur",
+        "Curie and Becquerel"
+      ],
+      "explanation": "With help of Rosalind Franklin's images."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Колку приближно ДНК имаат заедничко два случајни луѓе?",
+    "answer": "99,9%",
+    "wrong": [
+      "50%",
+      "10%",
+      "75%"
+    ],
+    "explanation": "Разликите се во околу 0,1%.",
+    "en": {
+      "question": "About how much DNA do two random people share?",
+      "answer": "99.9%",
+      "wrong": [
+        "50%",
+        "10%",
+        "75%"
+      ],
+      "explanation": "The differences are about 0.1%."
+    }
+  },
+  {
+    "category": "ДНК и хромозоми",
+    "question": "Со кое животно човекот има најслична ДНК меѓу овие?",
+    "answer": "Шимпанзо",
+    "wrong": [
+      "Куче",
+      "Риба",
+      "Пчела"
+    ],
+    "explanation": "Околу 98–99% сличност.",
+    "en": {
+      "question": "Which of these animals has DNA most similar to ours?",
+      "answer": "Chimpanzee",
+      "wrong": [
+        "Dog",
+        "Fish",
+        "Bee"
+      ],
+      "explanation": "About 98–99% similar."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Дауновиот синдром настанува поради:",
+    "answer": "еден хромозом повеќе",
+    "wrong": [
+      "недостиг на витамин",
+      "вирус",
+      "падови во детство"
+    ],
+    "explanation": "Тројка на 21-виот хромозом.",
+    "en": {
+      "question": "Down syndrome results from:",
+      "answer": "an extra chromosome",
+      "wrong": [
+        "a vitamin deficiency",
+        "a virus",
+        "childhood falls"
+      ],
+      "explanation": "A third copy of chromosome 21."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Што е албинизам?",
+    "answer": "Недостиг на пигмент меланин",
+    "wrong": [
+      "Вишок железо",
+      "Вид алергија",
+      "Боја за коса"
+    ],
+    "explanation": "Белузлава кожа и коса, осетливи очи.",
+    "en": {
+      "question": "What is albinism?",
+      "answer": "A lack of the pigment melanin",
+      "wrong": [
+        "Too much iron",
+        "An allergy",
+        "A hair dye"
+      ],
+      "explanation": "Pale skin and hair, sensitive eyes."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Мачка со шарена трибојна боја најчесто е:",
+    "answer": "женска",
+    "wrong": [
+      "машка",
+      "стара",
+      "дива"
+    ],
+    "explanation": "Гените за боја се на X-хромозомот.",
+    "en": {
+      "question": "A tricolour (calico) cat is usually:",
+      "answer": "female",
+      "wrong": [
+        "male",
+        "old",
+        "wild"
+      ],
+      "explanation": "The colour genes are on the X chromosome."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како полицијата ја користи ДНК?",
+    "answer": "За поврзување на траги со лице",
+    "wrong": [
+      "За мерење висина",
+      "За читање мисли",
+      "За утврдување возраст точно на ден"
+    ],
+    "explanation": "Доволни се влакно или капка крв.",
+    "en": {
+      "question": "How do police use DNA?",
+      "answer": "To link traces to a person",
+      "wrong": [
+        "To measure height",
+        "To read minds",
+        "To find someone's exact birthday"
+      ],
+      "explanation": "A hair or drop of blood is enough."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што покажува тест за татковство?",
+    "answer": "Споредба на ДНК на детето и таткото",
+    "wrong": [
+      "Слична боја на очи",
+      "Иста крвна група секогаш",
+      "Ист отпечаток од прст"
+    ],
+    "explanation": "Точноста е над 99%.",
+    "en": {
+      "question": "What does a paternity test compare?",
+      "answer": "The child's and the man's DNA",
+      "wrong": [
+        "Similar eye colour",
+        "Always the same blood group",
+        "Matching fingerprints"
+      ],
+      "explanation": "It is over 99% accurate."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што е клон?",
+    "answer": "Генетски ист организам",
+    "wrong": [
+      "Нов вид",
+      "Многу старо животно",
+      "Мешавина од две животни"
+    ],
+    "explanation": "Овцата Доли била клон.",
+    "en": {
+      "question": "What is a clone?",
+      "answer": "A genetically identical organism",
+      "wrong": [
+        "A new species",
+        "A very old animal",
+        "A mix of two animals"
+      ],
+      "explanation": "Dolly the sheep was a clone."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што значи ГМО?",
+    "answer": "Генетски модифициран организам",
+    "wrong": [
+      "Голем морски организам",
+      "Градинарски метод за овошје",
+      "Гас во метеоролошки облак"
+    ],
+    "explanation": "На пример, пченка отпорна на инсекти.",
+    "en": {
+      "question": "What does GMO mean?",
+      "answer": "Genetically modified organism",
+      "wrong": [
+        "Giant marine organism",
+        "Garden method for oranges",
+        "General medical office"
+      ],
+      "explanation": "For example insect-resistant maize."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како се добиени расите кучиња?",
+    "answer": "Со селективно одгледување од луѓето",
+    "wrong": [
+      "Со лабораториски гени",
+      "Случајно за еден ден",
+      "Од различни видови мачки"
+    ],
+    "explanation": "Во текот на илјадници години од волк.",
+    "en": {
+      "question": "How were dog breeds created?",
+      "answer": "By selective breeding by people",
+      "wrong": [
+        "With laboratory genes",
+        "By chance in a day",
+        "From different cats"
+      ],
+      "explanation": "Over thousands of years from wolves."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што добиваме кога вкрстуваме коњ и магаре?",
+    "answer": "Маска (мул)",
+    "wrong": [
+      "Зебра",
+      "Пони",
+      "Антилопа"
+    ],
+    "explanation": "Најчесто е неплодна.",
+    "en": {
+      "question": "What do we get from crossing a horse and a donkey?",
+      "answer": "A mule",
+      "wrong": [
+        "A zebra",
+        "A pony",
+        "An antelope"
+      ],
+      "explanation": "It is usually sterile."
+    }
+  },
+  {
+    "category": "Човечки особини",
+    "question": "Кои крвни групи може да ги има дете на двајца родители со група 0?",
+    "answer": "Само 0",
+    "wrong": [
+      "A или B",
+      "AB",
+      "Која било"
+    ],
+    "explanation": "Нема ген за A или B.",
+    "en": {
+      "question": "Which blood groups can a child of two group O parents have?",
+      "answer": "Only O",
+      "wrong": [
+        "A or B",
+        "AB",
+        "Any"
+      ],
+      "explanation": "There is no A or B gene."
+    }
+  },
+  {
+    "category": "Човечки особини",
+    "question": "Кафеавата боја на очите во поедноставен модел е:",
+    "answer": "доминантна над сината",
+    "wrong": [
+      "рецесивна",
+      "неутрална",
+      "стекната"
+    ],
+    "explanation": "Навистина влијаат повеќе гени.",
+    "en": {
+      "question": "In a simple model brown eye colour is:",
+      "answer": "dominant over blue",
+      "wrong": [
+        "recessive",
+        "neutral",
+        "acquired"
+      ],
+      "explanation": "In reality several genes matter."
+    }
+  },
+  {
+    "category": "Човечки особини",
+    "question": "Висината на човекот зависи од:",
+    "answer": "многу гени и исхрана",
+    "wrong": [
+      "само еден ген",
+      "само чевлите",
+      "месецот на раѓање"
+    ],
+    "explanation": "Комбинација на гени и средина.",
+    "en": {
+      "question": "A person's height depends on:",
+      "answer": "many genes and nutrition",
+      "wrong": [
+        "a single gene",
+        "shoes only",
+        "the month of birth"
+      ],
+      "explanation": "A mix of genes and environment."
+    }
+  },
+  {
+    "category": "Човечки особини",
+    "question": "Далтонизмот е почест кај:",
+    "answer": "мажите",
+    "wrong": [
+      "жените",
+      "децата под 1 година",
+      "левораките"
+    ],
+    "explanation": "Генот е на X-хромозомот.",
+    "en": {
+      "question": "Colour blindness is more common in:",
+      "answer": "men",
+      "wrong": [
+        "women",
+        "babies under 1",
+        "left-handers"
+      ],
+      "explanation": "The gene is on the X chromosome."
+    }
+  },
+  {
+    "category": "Човечки особини",
+    "question": "Од каде детето ја добива митохондриската ДНК?",
+    "answer": "Од мајката",
+    "wrong": [
+      "Од таткото",
+      "Од двајцата подеднакво",
+      "Од бабата по татко"
+    ],
+    "explanation": "Преку јајце-клетката.",
+    "en": {
+      "question": "From whom does a child get mitochondrial DNA?",
+      "answer": "The mother",
+      "wrong": [
+        "The father",
+        "Both equally",
+        "The father's mother"
+      ],
+      "explanation": "Via the egg cell."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Зошто Чернобил се поврзува со мутации?",
+    "answer": "Поради радиоактивното зрачење",
+    "wrong": [
+      "Поради ладното време",
+      "Поради загаден воздух од сообраќај",
+      "Поради поплави"
+    ],
+    "explanation": "Зрачењето ја оштетува ДНК.",
+    "en": {
+      "question": "Why is Chernobyl linked with mutations?",
+      "answer": "Because of radioactive radiation",
+      "wrong": [
+        "Because of cold weather",
+        "Because of traffic fumes",
+        "Because of floods"
+      ],
+      "explanation": "Radiation damages DNA."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Кога мутацијата може да се пренесе на децата?",
+    "answer": "Кога е во јајце-клетка или сперматозоид",
+    "wrong": [
+      "Кога е во кожата",
+      "Кога е во косата",
+      "Кога е во забот"
+    ],
+    "explanation": "Промените во телесните клетки не се наследуваат.",
+    "en": {
+      "question": "When can a mutation be passed on to children?",
+      "answer": "When it is in an egg or sperm cell",
+      "wrong": [
+        "When it is in the skin",
+        "When it is in the hair",
+        "When it is in a tooth"
+      ],
+      "explanation": "Changes in body cells are not inherited."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Зошто бактериите може да станат отпорни на антибиотик?",
+    "answer": "Поради корисни мутации",
+    "wrong": [
+      "Поради поголема тежина",
+      "Поради студ",
+      "Поради сончева светлина"
+    ],
+    "explanation": "Отпорните преживуваат и се размножуваат.",
+    "en": {
+      "question": "Why can bacteria become resistant to an antibiotic?",
+      "answer": "Because of helpful mutations",
+      "wrong": [
+        "Because they weigh more",
+        "Because of cold",
+        "Because of sunlight"
+      ],
+      "explanation": "Resistant ones survive and multiply."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Како се вика целиот збир на ДНК на еден организам?",
+    "answer": "Геном",
+    "wrong": [
+      "Фенотип",
+      "Хормон",
+      "Протеин"
+    ],
+    "explanation": "Човечкиот е прочитан во почетокот на 21 век.",
+    "en": {
+      "question": "What is the complete set of an organism's DNA called?",
+      "answer": "Genome",
+      "wrong": [
+        "Phenotype",
+        "Hormone",
+        "Protein"
+      ],
+      "explanation": "The human one was read in the early 21st century."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Кое од овие е фенотип?",
+    "answer": "Сини очи",
+    "wrong": [
+      "Генотип aa",
+      "Редослед ATCG",
+      "Хромозом 7"
+    ],
+    "explanation": "Она што се гледа однадвор.",
+    "en": {
+      "question": "Which of these is a phenotype?",
+      "answer": "Blue eyes",
+      "wrong": [
+        "Genotype aa",
+        "The sequence ATCG",
+        "Chromosome 7"
+      ],
+      "explanation": "What can be seen from outside."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Како се викаат различните верзии на еден ген?",
+    "answer": "Алели",
+    "wrong": [
+      "Органели",
+      "Антитела",
+      "Клонови"
+    ],
+    "explanation": "На пример, A и a.",
+    "en": {
+      "question": "What are different versions of one gene called?",
+      "answer": "Alleles",
+      "wrong": [
+        "Organelles",
+        "Antibodies",
+        "Clones"
+      ],
+      "explanation": "For example A and a."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Генотип Aa има:",
+    "answer": "два различни алела",
+    "wrong": [
+      "два исти алела",
+      "еден хромозом",
+      "три алела"
+    ],
+    "explanation": "Се вика хетерозигот.",
+    "en": {
+      "question": "The genotype Aa has:",
+      "answer": "two different alleles",
+      "wrong": [
+        "two identical alleles",
+        "one chromosome",
+        "three alleles"
+      ],
+      "explanation": "It is called heterozygous."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Како се викал „таткото на генетиката“?",
+    "answer": "Грегор Мендел",
+    "wrong": [
+      "Чарлс Дарвин",
+      "Луј Пастер",
+      "Исак Њутн"
+    ],
+    "explanation": "Августински монах од 19 век.",
+    "en": {
+      "question": "Who is called the \"father of genetics\"?",
+      "answer": "Gregor Mendel",
+      "wrong": [
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Isaac Newton"
+      ],
+      "explanation": "A 19th-century Augustinian friar."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Која научничка ја снимила ДНК со рендгенски зраци?",
+    "answer": "Розалинд Френклин",
+    "wrong": [
+      "Марија Кири",
+      "Џејн Гудал",
+      "Ада Лавлејс"
+    ],
+    "explanation": "Нејзината снимка помогнала да се открие спиралата.",
+    "en": {
+      "question": "Which scientist photographed DNA with X-rays?",
+      "answer": "Rosalind Franklin",
+      "wrong": [
+        "Marie Curie",
+        "Jane Goodall",
+        "Ada Lovelace"
+      ],
+      "explanation": "Her image helped reveal the helix."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Како се викал проектот што го прочитал целиот човечки геном?",
+    "answer": "Проект за човечкиот геном",
+    "wrong": [
+      "Аполо",
+      "Менхетен",
+      "Генезис"
+    ],
+    "explanation": "Траел од 1990 до 2003 година.",
+    "en": {
+      "question": "What was the project that read the whole human genome?",
+      "answer": "The Human Genome Project",
+      "wrong": [
+        "Apollo",
+        "Manhattan",
+        "Genesis"
+      ],
+      "explanation": "It ran from 1990 to 2003."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Колку приближно ДНК имаме заедничко со бананата, според честа споредба на гени?",
+    "answer": "Околу половина",
+    "wrong": [
+      "0%",
+      "99%",
+      "1%"
+    ],
+    "explanation": "Основните клеточни процеси се слични.",
+    "en": {
+      "question": "About how many genes do we share with bananas, by a popular comparison?",
+      "answer": "About half",
+      "wrong": [
+        "None",
+        "99%",
+        "1%"
+      ],
+      "explanation": "Basic cell processes are similar."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Колку приближно е долга ДНК од една човечка клетка ако се испружи?",
+    "answer": "2 метра",
+    "wrong": [
+      "2 милиметри",
+      "2 километри",
+      "20 сантиметри"
+    ],
+    "explanation": "Спакувана е во јадро помало од зрно прашина.",
+    "en": {
+      "question": "How long is the DNA of one human cell if stretched out?",
+      "answer": "2 metres",
+      "wrong": [
+        "2 millimetres",
+        "2 kilometres",
+        "20 centimetres"
+      ],
+      "explanation": "It is packed in a nucleus smaller than dust."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Зошто портокаловите мачки почесто се мажјаци?",
+    "answer": "Генот за таа боја е на X-хромозомот",
+    "wrong": [
+      "Мажјаците јадат моркови",
+      "Бојата доаѓа од сонцето",
+      "Женките ја менуваат бојата"
+    ],
+    "explanation": "На мажјакот му е доволна една копија.",
+    "en": {
+      "question": "Why are orange cats more often male?",
+      "answer": "The gene for the colour is on the X chromosome",
+      "wrong": [
+        "Males eat carrots",
+        "The colour comes from the sun",
+        "Females change colour"
+      ],
+      "explanation": "A male needs only one copy."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Од што може да се земе примерок за ДНК-тест?",
+    "answer": "Плунка",
+    "wrong": [
+      "Сенка",
+      "Глас",
+      "Фотографија"
+    ],
+    "explanation": "Плунката содржи клетки од образот.",
+    "en": {
+      "question": "What can a DNA test sample be taken from?",
+      "answer": "Saliva",
+      "wrong": [
+        "A shadow",
+        "A voice",
+        "A photograph"
+      ],
+      "explanation": "Saliva contains cheek cells."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Зошто луѓето одгледуваат растенија со поголеми плодови преку семе од најдобрите?",
+    "answer": "Добрите особини се наследуваат",
+    "wrong": [
+      "Семето е поевтино",
+      "Растението се сеќава",
+      "Земјата станува поплодна"
+    ],
+    "explanation": "Тоа е селективно одгледување.",
+    "en": {
+      "question": "Why do growers keep seed from the plants with the largest fruit?",
+      "answer": "Good traits are inherited",
+      "wrong": [
+        "The seed is cheaper",
+        "The plant remembers",
+        "The soil becomes richer"
+      ],
+      "explanation": "This is selective breeding."
+    }
+  }
+]

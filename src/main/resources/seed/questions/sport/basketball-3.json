@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Кошарка",
+    "question": "Во која сезона НБА ја воведе линијата за три поени?",
+    "answer": "1979/80",
+    "wrong": [
+      "1967/68",
+      "1984/85",
+      "1972/73"
+    ],
+    "explanation": "НБА ја воведе тројката во 1979 година; пред тоа ја користела конкурентската лига АБА.",
+    "en": {
+      "question": "In which season did the NBA introduce the three-point line?",
+      "answer": "1979/80",
+      "wrong": [
+        "1967/68",
+        "1984/85",
+        "1972/73"
+      ],
+      "explanation": "The NBA introduced the three-pointer in 1979; before that, it was used by the rival ABA league."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој е рекордер по број на асистенции во историјата на НБА?",
+    "answer": "Џон Стоктон",
+    "wrong": [
+      "Меџик Џонсон",
+      "Крис Пол",
+      "Стив Неш"
+    ],
+    "explanation": "Стоктон има 15.806 асистенции, сите со Јута Џез, далеку пред сите други.",
+    "en": {
+      "question": "Who holds the record for most assists in NBA history?",
+      "answer": "John Stockton",
+      "wrong": [
+        "Magic Johnson",
+        "Chris Paul",
+        "Steve Nash"
+      ],
+      "explanation": "Stockton has 15,806 assists, all with the Utah Jazz, far ahead of everyone else."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој е рекордер по број на скокови во историјата на НБА?",
+    "answer": "Вилт Чембрлен",
+    "wrong": [
+      "Бил Расел",
+      "Карим Абдул-Џабар",
+      "Денис Родман"
+    ],
+    "explanation": "Чембрлен собра 23.924 скока; втор е неговиот голем ривал Бил Расел.",
+    "en": {
+      "question": "Who holds the record for most rebounds in NBA history?",
+      "answer": "Wilt Chamberlain",
+      "wrong": [
+        "Bill Russell",
+        "Kareem Abdul-Jabbar",
+        "Dennis Rodman"
+      ],
+      "explanation": "Chamberlain collected 23,924 rebounds; second is his great rival Bill Russell."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која репрезентација стана светски првак во кошарка во 1970, 1978 и 1990 година?",
+    "answer": "Југославија",
+    "wrong": [
+      "СССР",
+      "САД",
+      "Бразил"
+    ],
+    "explanation": "Југославија беше светски првак во 1970, 1978 и 1990 година, а под тоа име и во 1998 и 2002.",
+    "en": {
+      "question": "Which national team became basketball world champion in 1970, 1978 and 1990?",
+      "answer": "Yugoslavia",
+      "wrong": [
+        "USSR",
+        "USA",
+        "Brazil"
+      ],
+      "explanation": "Yugoslavia was world champion in 1970, 1978 and 1990, and under that name also in 1998 and 2002."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која репрезентација го освои олимпиското злато во 1972 година, по контроверзно финале против САД?",
+    "answer": "СССР",
+    "wrong": [
+      "Југославија",
+      "Бразил",
+      "Италија"
+    ],
+    "explanation": "СССР победи со 51:50 со кош во последната секунда, по повторување на последните три секунди.",
+    "en": {
+      "question": "Which national team won Olympic gold in 1972 after a controversial final against the USA?",
+      "answer": "USSR",
+      "wrong": [
+        "Yugoslavia",
+        "Brazil",
+        "Italy"
+      ],
+      "explanation": "The USSR won 51:50 with a basket in the last second, after the final three seconds were replayed."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој е првиот играч едногласно избран за MVP на НБА?",
+    "answer": "Стеф Кари",
+    "wrong": [
+      "Леброн Џејмс",
+      "Мајкл Џордан",
+      "Шекил О'Нил"
+    ],
+    "explanation": "Кари ги доби сите 131 први гласови во сезоната 2015/16. Шекил О'Нил во 2000 година остана еден глас под едногласност.",
+    "en": {
+      "question": "Who was the first player to be unanimously voted NBA MVP?",
+      "answer": "Steph Curry",
+      "wrong": [
+        "LeBron James",
+        "Michael Jordan",
+        "Shaquille O'Neal"
+      ],
+      "explanation": "Curry received all 131 first-place votes in the 2015/16 season. Shaquille O'Neal was one vote short of unanimous in 2000."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој тим го избра Леброн Џејмс како прв пик на НБА драфтот 2003?",
+    "answer": "Кливленд Кавалирс",
+    "wrong": [
+      "Мајами Хит",
+      "Лос Анџелес Лејкерс",
+      "Детроит Пистонс"
+    ],
+    "explanation": "Леброн беше избран од Кливленд, тимот од неговиот роден крај Охајо. Детроит со вториот пик го избра Дарко Миличиќ.",
+    "en": {
+      "question": "Which team chose LeBron James with the first pick of the 2003 NBA draft?",
+      "answer": "Cleveland Cavaliers",
+      "wrong": [
+        "Miami Heat",
+        "Los Angeles Lakers",
+        "Detroit Pistons"
+      ],
+      "explanation": "LeBron was chosen by Cleveland, the team from his home state of Ohio. Detroit took Darko Miličić with the second pick."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој тренер на Сан Антонио Спарс освои пет НБА титули?",
+    "answer": "Грег Попович",
+    "wrong": [
+      "Фил Џексон",
+      "Пет Рајли",
+      "Стив Кер"
+    ],
+    "explanation": "Попович ги освои титулите во 1999, 2003, 2005, 2007 и 2014 година и е тренер со најмногу победи во историјата на НБА.",
+    "en": {
+      "question": "Which San Antonio Spurs coach won five NBA titles?",
+      "answer": "Gregg Popovich",
+      "wrong": [
+        "Phil Jackson",
+        "Pat Riley",
+        "Steve Kerr"
+      ],
+      "explanation": "Popovich won the titles in 1999, 2003, 2005, 2007 and 2014 and is the coach with the most wins in NBA history."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку MVP награди освои Карим Абдул-Џабар (рекорд на НБА)?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "4",
+      "7"
+    ],
+    "explanation": "Абдул-Џабар има шест MVP награди; Мајкл Џордан и Бил Расел имаат по пет.",
+    "en": {
+      "question": "How many MVP awards did Kareem Abdul-Jabbar win (an NBA record)?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "4",
+        "7"
+      ],
+      "explanation": "Abdul-Jabbar has six MVP awards; Michael Jordan and Bill Russell have five each."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој клуб има освоено најмногу титули во Евролигата?",
+    "answer": "Реал Мадрид",
+    "wrong": [
+      "ЦСКА Москва",
+      "Панатинаикос",
+      "Макаби Тел Авив"
+    ],
+    "explanation": "Реал Мадрид е најуспешниот клуб во европската клупска кошарка, со најмногу титули во Евролигата (Купот на шампиони).",
+    "en": {
+      "question": "Which club has won the most EuroLeague titles?",
+      "answer": "Real Madrid",
+      "wrong": [
+        "CSKA Moscow",
+        "Panathinaikos",
+        "Maccabi Tel Aviv"
+      ],
+      "explanation": "Real Madrid is the most successful club in European club basketball, with the most titles in the EuroLeague (Champions Cup)."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Во која година е основана лигата што денес се вика НБА?",
+    "answer": "1946",
+    "wrong": [
+      "1891",
+      "1936",
+      "1950"
+    ],
+    "explanation": "Лигата е основана во 1946 година како БАА, а во 1949 по спојување со НБЛ го доби името НБА.",
+    "en": {
+      "question": "In which year was the league now called the NBA founded?",
+      "answer": "1946",
+      "wrong": [
+        "1891",
+        "1936",
+        "1950"
+      ],
+      "explanation": "The league was founded in 1946 as the BAA and took the name NBA in 1949 after merging with the NBL."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој тренер освои вкупно 11 НБА титули со Чикаго Булс и Лос Анџелес Лејкерс?",
+    "answer": "Фил Џексон",
+    "wrong": [
+      "Грег Попович",
+      "Пет Рајли",
+      "Ред Ауербах"
+    ],
+    "explanation": "Фил Џексон освои шест титули со Булс и пет со Лејкерс, рекорд за тренер во НБА.",
+    "en": {
+      "question": "Which coach won a total of 11 NBA titles with the Chicago Bulls and the Los Angeles Lakers?",
+      "answer": "Phil Jackson",
+      "wrong": [
+        "Gregg Popovich",
+        "Pat Riley",
+        "Red Auerbach"
+      ],
+      "explanation": "Phil Jackson won six titles with the Bulls and five with the Lakers, a record for an NBA coach."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку е долг кошаркарскиот терен според правилата на ФИБА?",
+    "answer": "28 метри",
+    "wrong": [
+      "26 метри",
+      "30 метри",
+      "32 метри"
+    ],
+    "explanation": "ФИБА теренот е 28 × 15 метри; НБА теренот е малку подолг, околу 28,65 метри (94 стапки).",
+    "en": {
+      "question": "How long is a basketball court under FIBA rules?",
+      "answer": "28 metres",
+      "wrong": [
+        "26 metres",
+        "30 metres",
+        "32 metres"
+      ],
+      "explanation": "A FIBA court is 28 × 15 metres; an NBA court is slightly longer, about 28.65 metres (94 feet)."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку секунди најмногу смее напаѓачот да стои во рекетот (ограничената зона под кошот)?",
+    "answer": "3 секунди",
+    "wrong": [
+      "5 секунди",
+      "8 секунди",
+      "2 секунди"
+    ],
+    "explanation": "Правилото од три секунди спречува високите играчи постојано да чекаат под кошот.",
+    "en": {
+      "question": "How many seconds at most may an attacker stay in the key (the restricted area under the basket)?",
+      "answer": "3 seconds",
+      "wrong": [
+        "5 seconds",
+        "8 seconds",
+        "2 seconds"
+      ],
+      "explanation": "The three-second rule stops tall players from constantly waiting under the basket."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "За колку секунди нападот мора да ја пренесе топката во противничката половина?",
+    "answer": "8 секунди",
+    "wrong": [
+      "10 секунди",
+      "5 секунди",
+      "24 секунди"
+    ],
+    "explanation": "Во ФИБА и НБА топката мора да ја премине централната линија за 8 секунди (порано беа 10).",
+    "en": {
+      "question": "Within how many seconds must the attacking team bring the ball into the opponent's half?",
+      "answer": "8 seconds",
+      "wrong": [
+        "10 seconds",
+        "5 seconds",
+        "24 seconds"
+      ],
+      "explanation": "In FIBA and the NBA the ball must cross the halfway line within 8 seconds (it used to be 10)."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој клуб ја освои Евролигата во 1992 година со тројката на Александар Ѓорѓевиќ во последната секунда?",
+    "answer": "Партизан",
+    "wrong": [
+      "Црвена Звезда",
+      "Југопластика",
+      "Цибона"
+    ],
+    "explanation": "Партизан го победи Ховентут во финалето во Истанбул.",
+    "en": {
+      "question": "Which club won the EuroLeague in 1992 with Aleksandar Đorđević's three-pointer in the last second?",
+      "answer": "Partizan",
+      "wrong": [
+        "Red Star Belgrade",
+        "Jugoplastika",
+        "Cibona"
+      ],
+      "explanation": "Partizan beat Joventut in the final in Istanbul."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој е првиот европски кошаркар избран за MVP на НБА?",
+    "answer": "Дирк Новицки",
+    "wrong": [
+      "Тони Паркер",
+      "Пау Гасол",
+      "Никола Јокиќ"
+    ],
+    "explanation": "Новицки ја доби наградата во 2007 година како играч на Далас.",
+    "en": {
+      "question": "Who was the first European player to be named NBA MVP?",
+      "answer": "Dirk Nowitzki",
+      "wrong": [
+        "Tony Parker",
+        "Pau Gasol",
+        "Nikola Jokić"
+      ],
+      "explanation": "Nowitzki received the award in 2007 as a Dallas player."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која репрезентација има освоено најмногу европски првенства во кошарка?",
+    "answer": "Советски Сојуз",
+    "wrong": [
+      "Југославија",
+      "Литванија",
+      "Шпанија"
+    ],
+    "explanation": "СССР има 14 европски титули, а Југославија 8.",
+    "en": {
+      "question": "Which national team has won the most European basketball championships?",
+      "answer": "Soviet Union",
+      "wrong": [
+        "Yugoslavia",
+        "Lithuania",
+        "Spain"
+      ],
+      "explanation": "The USSR has 14 European titles and Yugoslavia 8."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која репрезентација го освои олимпиското злато во кошарка во Атина 2004, победувајќи ги и САД?",
+    "answer": "Аргентина",
+    "wrong": [
+      "Италија",
+      "Литванија",
+      "Шпанија"
+    ],
+    "explanation": "„Златната генерација“ на Ману Џинобили ги победи САД во полуфиналето и Италија во финалето.",
+    "en": {
+      "question": "Which national team won Olympic basketball gold in Athens in 2004, beating the USA along the way?",
+      "answer": "Argentina",
+      "wrong": [
+        "Italy",
+        "Lithuania",
+        "Spain"
+      ],
+      "explanation": "Manu Ginóbili's \"golden generation\" beat the USA in the semi-final and Italy in the final."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "На колку секунди се враќа часовникот за напад по скок во напад, по правилата на ФИБА?",
+    "answer": "14",
+    "wrong": [
+      "24",
+      "12",
+      "8"
+    ],
+    "explanation": "Ако топката го допре обрачот и нападот ја собере, тимот има нови 14 секунди.",
+    "en": {
+      "question": "To how many seconds is the shot clock reset after an offensive rebound under FIBA rules?",
+      "answer": "14",
+      "wrong": [
+        "24",
+        "12",
+        "8"
+      ],
+      "explanation": "If the ball touches the rim and the attacking team collects it, the team gets a new 14 seconds."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој бразилски кошаркар е најдобриот стрелец во историјата на олимписките турнири?",
+    "answer": "Оскар Шмит",
+    "wrong": [
+      "Леандро Барбоса",
+      "Нене",
+      "Анде Варежао"
+    ],
+    "explanation": "Оскар Шмит постигна 1.093 поени на пет олимписки игри.",
+    "en": {
+      "question": "Which Brazilian player is the top scorer in the history of Olympic tournaments?",
+      "answer": "Oscar Schmidt",
+      "wrong": [
+        "Leandro Barbosa",
+        "Nenê",
+        "Anderson Varejão"
+      ],
+      "explanation": "Oscar Schmidt scored 1,093 points at five Olympic Games."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој клуб ја освои Евролигата во 2024 година, победувајќи го Реал Мадрид во финалето?",
+    "answer": "Панатинаикос",
+    "wrong": [
+      "Олимпијакос",
+      "Фенербахче",
+      "Барселона"
+    ],
+    "explanation": "Панатинаикос ја освои седмата европска титула во Берлин.",
+    "en": {
+      "question": "Which club won the EuroLeague in 2024, beating Real Madrid in the final?",
+      "answer": "Panathinaikos",
+      "wrong": [
+        "Olympiacos",
+        "Fenerbahçe",
+        "Barcelona"
+      ],
+      "explanation": "Panathinaikos won its seventh European title in Berlin."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој играч на Бостон Селтикс беше MVP на НБА финалето 2024?",
+    "answer": "Џејлен Браун",
+    "wrong": [
+      "Џејсон Тејтум",
+      "Џру Холидеј",
+      "Кристапс Порзингис"
+    ],
+    "explanation": "Браун беше прогласен за најдобар играч на финалето против Далас.",
+    "en": {
+      "question": "Which Boston Celtics player was the 2024 NBA Finals MVP?",
+      "answer": "Jaylen Brown",
+      "wrong": [
+        "Jayson Tatum",
+        "Jrue Holiday",
+        "Kristaps Porziņģis"
+      ],
+      "explanation": "Brown was named the best player of the Finals against Dallas."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој кошаркар ја освои наградата MVP на НБА во 2025 година?",
+    "answer": "Шеј Гилџес-Александер",
+    "wrong": [
+      "Никола Јокиќ",
+      "Јанис Адетокумбо",
+      "Лука Дончиќ"
+    ],
+    "explanation": "Канаѓанецот ја предводеше Оклахома и до титулата истата сезона.",
+    "en": {
+      "question": "Which player won the NBA MVP award in 2025?",
+      "answer": "Shai Gilgeous-Alexander",
+      "wrong": [
+        "Nikola Jokić",
+        "Giannis Antetokounmpo",
+        "Luka Dončić"
+      ],
+      "explanation": "The Canadian also led Oklahoma City to the title in the same season."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Во кој град првично играа Лејкерс, што го објаснува нивното име („езера“)?",
+    "answer": "Минеаполис",
+    "wrong": [
+      "Детроит",
+      "Чикаго",
+      "Милвоки"
+    ],
+    "explanation": "Минесота е „земја на 10.000 езера“; тимот се пресели во Лос Анџелес во 1960 година.",
+    "en": {
+      "question": "In which city did the Lakers originally play, which explains their name (\"lakes\")?",
+      "answer": "Minneapolis",
+      "wrong": [
+        "Detroit",
+        "Chicago",
+        "Milwaukee"
+      ],
+      "explanation": "Minnesota is the \"land of 10,000 lakes\"; the team moved to Los Angeles in 1960."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Чија силуета, според општото верување, е на логото на НБА?",
+    "answer": "Џери Вест",
+    "wrong": [
+      "Мајкл Џордан",
+      "Боб Коузи",
+      "Елџин Бејлор"
+    ],
+    "explanation": "Логото од 1969 година е инспирирано од фотографија на Џери Вест.",
+    "en": {
+      "question": "Whose silhouette is widely believed to be on the NBA logo?",
+      "answer": "Jerry West",
+      "wrong": [
+        "Michael Jordan",
+        "Bob Cousy",
+        "Elgin Baylor"
+      ],
+      "explanation": "The 1969 logo was inspired by a photograph of Jerry West."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Во кој град се наоѓа Куќата на славните на кошарката „Нејсмит“?",
+    "answer": "Спрингфилд",
+    "wrong": [
+      "Чикаго",
+      "Њујорк",
+      "Бостон"
+    ],
+    "explanation": "Спрингфилд во Масачусетс е градот каде Нејсмит ја измислил кошарката.",
+    "en": {
+      "question": "In which city is the Naismith Basketball Hall of Fame?",
+      "answer": "Springfield",
+      "wrong": [
+        "Chicago",
+        "New York",
+        "Boston"
+      ],
+      "explanation": "Springfield, Massachusetts, is the city where Naismith invented basketball."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку поени постигна Коби Брајант на натпреварот против Торонто во 2006 година?",
+    "answer": "81",
+    "wrong": [
+      "71",
+      "100",
+      "65"
+    ],
+    "explanation": "Тоа е вториот најдобар резултат во историјата на НБА, по 100-те поени на Вилт Чембрлен.",
+    "en": {
+      "question": "How many points did Kobe Bryant score in the game against Toronto in 2006?",
+      "answer": "81",
+      "wrong": [
+        "71",
+        "100",
+        "65"
+      ],
+      "explanation": "It is the second-highest total in NBA history, after Wilt Chamberlain's 100 points."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку секунди има играчот за да изведе слободно фрлање по правилата на ФИБА?",
+    "answer": "5",
+    "wrong": [
+      "10",
+      "3",
+      "8"
+    ],
+    "explanation": "Ако не шутира за 5 секунди, фрлањето е изгубено.",
+    "en": {
+      "question": "How many seconds does a player have to take a free throw under FIBA rules?",
+      "answer": "5",
+      "wrong": [
+        "10",
+        "3",
+        "8"
+      ],
+      "explanation": "If the player does not shoot within 5 seconds, the throw is lost."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "По колку лични фаули играчот мора да го напушти натпреварот во НБА?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "4",
+      "7"
+    ],
+    "explanation": "Во НБА граница е шестиот фаул, а по правилата на ФИБА петтиот.",
+    "en": {
+      "question": "After how many personal fouls must a player leave the game in the NBA?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "4",
+        "7"
+      ],
+      "explanation": "In the NBA the limit is the sixth foul, and under FIBA rules the fifth."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Од кој тимски фаул во една четвртина секој следен фаул носи слободни фрлања, по правилата на ФИБА?",
+    "answer": "Од петтиот",
+    "wrong": [
+      "Од четвртиот",
+      "Од шестиот",
+      "Од третиот"
+    ],
+    "explanation": "По четири тимски фаули во четвртината тимот е „во бонус“ и противникот шутира слободни фрлања.",
+    "en": {
+      "question": "From which team foul in a quarter does every further foul lead to free throws under FIBA rules?",
+      "answer": "From the fifth",
+      "wrong": [
+        "From the fourth",
+        "From the sixth",
+        "From the third"
+      ],
+      "explanation": "After four team fouls in a quarter, the team is over the limit and the opponent shoots free throws."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој клуб го освои првото издание на Купот на европските шампиони во кошарка, во 1958 година?",
+    "answer": "АСК Рига",
+    "wrong": [
+      "ЦСКА Москва",
+      "Реал Мадрид",
+      "Олимпија Милано"
+    ],
+    "explanation": "Тимот од Рига ги освои првите три изданија на натпреварувањето.",
+    "en": {
+      "question": "Which club won the first edition of the European Champions Cup in basketball, in 1958?",
+      "answer": "ASK Riga",
+      "wrong": [
+        "CSKA Moscow",
+        "Real Madrid",
+        "Olimpia Milano"
+      ],
+      "explanation": "The team from Riga won the first three editions of the competition."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој хрватски клуб ја освои Евролигата три пати по ред, од 1989 до 1991 година?",
+    "answer": "Југопластика Сплит",
+    "wrong": [
+      "Цибона Загреб",
+      "Задар",
+      "Цедевита"
+    ],
+    "explanation": "Генерацијата на Тони Кукоч и Дино Рађа доминираше во Европа.",
+    "en": {
+      "question": "Which Croatian club won the EuroLeague three times in a row, from 1989 to 1991?",
+      "answer": "Jugoplastika Split",
+      "wrong": [
+        "Cibona Zagreb",
+        "Zadar",
+        "Cedevita"
+      ],
+      "explanation": "The generation of Toni Kukoč and Dino Rađa dominated Europe."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој тренер има освоено најмногу титули во Евролигата?",
+    "answer": "Жељко Обрадовиќ",
+    "wrong": [
+      "Божидар Маљковиќ",
+      "Етори Месина",
+      "Душан Ивковиќ"
+    ],
+    "explanation": "Обрадовиќ има девет титули со пет различни клубови.",
+    "en": {
+      "question": "Which coach has won the most EuroLeague titles?",
+      "answer": "Željko Obradović",
+      "wrong": [
+        "Božidar Maljković",
+        "Ettore Messina",
+        "Dušan Ivković"
+      ],
+      "explanation": "Obradović has nine titles with five different clubs."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој кошаркар е најмладиот MVP во историјата на НБА, на 22 години во 2011?",
+    "answer": "Дерик Роуз",
+    "wrong": [
+      "Леброн Џејмс",
+      "Кевин Дурант",
+      "Меџик Џонсон"
+    ],
+    "explanation": "Роуз ја доби наградата како играч на Чикаго Булс.",
+    "en": {
+      "question": "Which player is the youngest MVP in NBA history, at the age of 22 in 2011?",
+      "answer": "Derrick Rose",
+      "wrong": [
+        "LeBron James",
+        "Kevin Durant",
+        "Magic Johnson"
+      ],
+      "explanation": "Rose received the award as a Chicago Bulls player."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку изнесува дијаметарот на кошаркарскиот обрач?",
+    "answer": "45 cm",
+    "wrong": [
+      "40 cm",
+      "50 cm",
+      "35 cm"
+    ],
+    "explanation": "Обрачот е широк 45 cm, речиси двапати повеќе од топката.",
+    "en": {
+      "question": "What is the diameter of a basketball rim?",
+      "answer": "45 cm",
+      "wrong": [
+        "40 cm",
+        "50 cm",
+        "35 cm"
+      ],
+      "explanation": "The rim is 45 cm wide, almost twice as wide as the ball."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој кинески центар беше прв пик на НБА драфтот во 2002 година?",
+    "answer": "Јао Минг",
+    "wrong": [
+      "Ји Ђјанлијан",
+      "Ванг Џиџи",
+      "Џоу Ќи"
+    ],
+    "explanation": "Јао Минг, висок 2,29 m, играше за Хјустон Рокетс.",
+    "en": {
+      "question": "Which Chinese centre was the first pick of the 2002 NBA draft?",
+      "answer": "Yao Ming",
+      "wrong": [
+        "Yi Jianlian",
+        "Wang Zhizhi",
+        "Zhou Qi"
+      ],
+      "explanation": "Yao Ming, who is 2.29 m tall, played for the Houston Rockets."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој тим изненадувачки ја освои НБА титулата 2004 против Лејкерс на Шак и Коби?",
+    "answer": "Детроит Пистонс",
+    "wrong": [
+      "Сан Антонио Спарс",
+      "Индијана Пејсерс",
+      "Сакраменто Кингс"
+    ],
+    "explanation": "Пистонс победија со 4:1 со тимска игра и одбрана, без голема ѕвезда.",
+    "en": {
+      "question": "Which team surprisingly won the 2004 NBA title against the Lakers of Shaq and Kobe?",
+      "answer": "Detroit Pistons",
+      "wrong": [
+        "San Antonio Spurs",
+        "Indiana Pacers",
+        "Sacramento Kings"
+      ],
+      "explanation": "The Pistons won 4:1 with teamwork and defence, without a big star."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој играч има најмногу трипл-дабл натпревари во историјата на НБА?",
+    "answer": "Расел Вестбрук",
+    "wrong": [
+      "Оскар Робертсон",
+      "Меџик Џонсон",
+      "Никола Јокиќ"
+    ],
+    "explanation": "Вестбрук го собори рекордот на Оскар Робертсон во 2021 година.",
+    "en": {
+      "question": "Which player has the most triple-doubles in NBA history?",
+      "answer": "Russell Westbrook",
+      "wrong": [
+        "Oscar Robertson",
+        "Magic Johnson",
+        "Nikola Jokić"
+      ],
+      "explanation": "Westbrook broke Oscar Robertson's record in 2021."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој тим го држи рекордот од 33 победи по ред во НБА, од сезоната 1971/72?",
+    "answer": "Лос Анџелес Лејкерс",
+    "wrong": [
+      "Голден Стејт Ворриорс",
+      "Мајами Хит",
+      "Чикаго Булс"
+    ],
+    "explanation": "Низата на Лејкерс трае од ноември 1971 до јануари 1972 година.",
+    "en": {
+      "question": "Which team holds the NBA record of 33 wins in a row, from the 1971/72 season?",
+      "answer": "Los Angeles Lakers",
+      "wrong": [
+        "Golden State Warriors",
+        "Miami Heat",
+        "Chicago Bulls"
+      ],
+      "explanation": "The Lakers' streak lasted from November 1971 to January 1972."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој литвански центар го предводеше СССР до олимпиското злато во Сеул 1988?",
+    "answer": "Арвидас Сабонис",
+    "wrong": [
+      "Шарунас Марчуљонис",
+      "Римас Куртинаитис",
+      "Владимир Ткаченко"
+    ],
+    "explanation": "Сабонис подоцна играше за Портланд и е член на Куќата на славните.",
+    "en": {
+      "question": "Which Lithuanian centre led the USSR to Olympic gold in Seoul in 1988?",
+      "answer": "Arvydas Sabonis",
+      "wrong": [
+        "Šarūnas Marčiulionis",
+        "Rimas Kurtinaitis",
+        "Vladimir Tkachenko"
+      ],
+      "explanation": "Sabonis later played for Portland and is a member of the Hall of Fame."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која репрезентација го освои Европското првенство во кошарка 2017 година, со младиот Лука Дончиќ?",
+    "answer": "Словенија",
+    "wrong": [
+      "Србија",
+      "Шпанија",
+      "Русија"
+    ],
+    "explanation": "Словенија ја победи Србија во финалето во Истанбул.",
+    "en": {
+      "question": "Which national team won the 2017 European basketball championship with the young Luka Dončić?",
+      "answer": "Slovenia",
+      "wrong": [
+        "Serbia",
+        "Spain",
+        "Russia"
+      ],
+      "explanation": "Slovenia beat Serbia in the final in Istanbul."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој грчки плејмејкер е познат по прекарот „Кил Бил“?",
+    "answer": "Василис Спанулис",
+    "wrong": [
+      "Димитрис Диамантидис",
+      "Теодорос Папалукас",
+      "Никос Галис"
+    ],
+    "explanation": "Спанулис освои три Евролиги, една со Панатинаикос и две со Олимпијакос.",
+    "en": {
+      "question": "Which Greek point guard is known by the nickname \"Kill Bill\"?",
+      "answer": "Vassilis Spanoulis",
+      "wrong": [
+        "Dimitris Diamantidis",
+        "Theodoros Papaloukas",
+        "Nikos Galis"
+      ],
+      "explanation": "Spanoulis won three EuroLeagues, one with Panathinaikos and two with Olympiacos."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку трае паузата на полувремето на кошаркарски натпревар?",
+    "answer": "15 минути",
+    "wrong": [
+      "10 минути",
+      "5 минути",
+      "20 минути"
+    ],
+    "explanation": "Меѓу втората и третата четвртина паузата е 15 минути, а меѓу другите четвртини 2 минути.",
+    "en": {
+      "question": "How long is the half-time break in a basketball game?",
+      "answer": "15 minutes",
+      "wrong": [
+        "10 minutes",
+        "5 minutes",
+        "20 minutes"
+      ],
+      "explanation": "The break between the second and third quarters is 15 minutes, and between the other quarters 2 minutes."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку тајм-аути има еден тим во регуларниот дел од натпревар по правилата на ФИБА?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "7"
+    ],
+    "explanation": "Тимот има 2 тајм-аути во првото и 3 во второто полувреме.",
+    "en": {
+      "question": "How many time-outs does a team have in regulation time under FIBA rules?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "7"
+      ],
+      "explanation": "A team has 2 time-outs in the first half and 3 in the second."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку е радиусот на полукругот под кошот во кој не се досудува фаул во напад при судир (no-charge)?",
+    "answer": "1,25 метри",
+    "wrong": [
+      "1 метар",
+      "2 метри",
+      "1,5 метри"
+    ],
+    "explanation": "Одбранбениот играч во полукругот не може да „извлече“ фаул во напад.",
+    "en": {
+      "question": "What is the radius of the semicircle under the basket in which no offensive foul is called on contact (no-charge)?",
+      "answer": "1.25 metres",
+      "wrong": [
+        "1 metre",
+        "2 metres",
+        "1.5 metres"
+      ],
+      "explanation": "A defender inside the semicircle cannot draw an offensive foul."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кои три држави беа домаќини на Светското првенство во кошарка 2023?",
+    "answer": "Филипини, Јапонија и Индонезија",
+    "wrong": [
+      "Кина, Јапонија и Јужна Кореја",
+      "Филипини, Тајланд и Малезија",
+      "Јапонија, Кина и Индонезија"
+    ],
+    "explanation": "Финалната фаза се играше во Манила.",
+    "en": {
+      "question": "Which three countries hosted the 2023 Basketball World Cup?",
+      "answer": "Philippines, Japan and Indonesia",
+      "wrong": [
+        "China, Japan and South Korea",
+        "Philippines, Thailand and Malaysia",
+        "Japan, China and Indonesia"
+      ],
+      "explanation": "The final phase was played in Manila."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој играч беше MVP на Светското првенство во кошарка 2023?",
+    "answer": "Денис Шредер",
+    "wrong": [
+      "Богдан Богдановиќ",
+      "Лука Дончиќ",
+      "Франц Вагнер"
+    ],
+    "explanation": "Капитенот на Германија ја предводеше репрезентацијата до титулата.",
+    "en": {
+      "question": "Which player was the MVP of the 2023 Basketball World Cup?",
+      "answer": "Dennis Schröder",
+      "wrong": [
+        "Bogdan Bogdanović",
+        "Luka Dončić",
+        "Franz Wagner"
+      ],
+      "explanation": "The captain of Germany led the national team to the title."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Во која година кошарката стана олимписки спорт?",
+    "answer": "1936",
+    "wrong": [
+      "1948",
+      "1924",
+      "1960"
+    ],
+    "explanation": "Машката кошарка дебитираше на игрите во Берлин 1936, а женската во Монтреал 1976.",
+    "en": {
+      "question": "In which year did basketball become an Olympic sport?",
+      "answer": "1936",
+      "wrong": [
+        "1948",
+        "1924",
+        "1960"
+      ],
+      "explanation": "Men's basketball made its debut at the 1936 Berlin Games, and women's in Montreal in 1976."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која репрезентација го освои Светското првенство во кошарка 2019 во Кина?",
+    "answer": "Шпанија",
+    "wrong": [
+      "Аргентина",
+      "Франција",
+      "Австралија"
+    ],
+    "explanation": "Шпанија ја победи Аргентина во финалето во Пекинг.",
+    "en": {
+      "question": "Which national team won the 2019 Basketball World Cup in China?",
+      "answer": "Spain",
+      "wrong": [
+        "Argentina",
+        "France",
+        "Australia"
+      ],
+      "explanation": "Spain beat Argentina in the final in Beijing."
+    }
+  }
+]

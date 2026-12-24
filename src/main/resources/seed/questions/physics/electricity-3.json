@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Електрични кола",
+    "question": "Извор 12 V со внатрешен отпор 1 Ω и потрошувач 5 Ω. Колкава е струјата?",
+    "answer": "2 A",
+    "wrong": [
+      "2,4 A",
+      "12 A",
+      "3 A"
+    ],
+    "explanation": "12 : (5 + 1).",
+    "en": {
+      "question": "A 12 V source with 1 Ω internal resistance feeds 5 Ω. What is the current?",
+      "answer": "2 A",
+      "wrong": [
+        "2.4 A",
+        "12 A",
+        "3 A"
+      ],
+      "explanation": "12 ÷ (5 + 1)."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Кога потрошувачот добива најголема моќност од извор со внатрешен отпор r?",
+    "answer": "Кога неговиот отпор е r",
+    "wrong": [
+      "Кога е 0",
+      "Кога е бесконечен",
+      "Кога е 2r"
+    ],
+    "explanation": "Тогаш корисноста е само 50%.",
+    "en": {
+      "question": "When does a load get maximum power from a source of internal resistance r?",
+      "answer": "When its resistance is r",
+      "wrong": [
+        "When it is 0",
+        "When it is infinite",
+        "When it is 2r"
+      ],
+      "explanation": "Then the efficiency is only 50%."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Урамнотежен Витстонов мост има R₁ = 2, R₂ = 4, R₃ = 3 Ω (R₁/R₂ = R₃/R₄). Колку е R₄?",
+    "answer": "6 Ω",
+    "wrong": [
+      "1,5 Ω",
+      "5 Ω",
+      "8 Ω"
+    ],
+    "explanation": "4 · 3 : 2.",
+    "en": {
+      "question": "A balanced Wheatstone bridge has R₁ = 2, R₂ = 4, R₃ = 3 Ω (R₁/R₂ = R₃/R₄). What is R₄?",
+      "answer": "6 Ω",
+      "wrong": [
+        "1.5 Ω",
+        "5 Ω",
+        "8 Ω"
+      ],
+      "explanation": "4 · 3 ÷ 2."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Кирхофовиот закон за напони е последица на зачувување на:",
+    "answer": "енергијата",
+    "wrong": [
+      "полнежот",
+      "масата",
+      "импулсот"
+    ],
+    "explanation": "Законот за струи следи од полнежот.",
+    "en": {
+      "question": "Kirchhoff's voltage law follows from conservation of:",
+      "answer": "energy",
+      "wrong": [
+        "charge",
+        "mass",
+        "momentum"
+      ],
+      "explanation": "The current law follows from charge."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "12 отпорници од 1 Ω ги чинат рабовите на коцка. Колкав е отпорот меѓу спротивни темиња?",
+    "answer": "5/6 Ω",
+    "wrong": [
+      "12 Ω",
+      "1 Ω",
+      "7/12 Ω"
+    ],
+    "explanation": "1/3 + 1/6 + 1/3.",
+    "en": {
+      "question": "Twelve 1 Ω resistors form a cube's edges. What is the resistance between opposite vertices?",
+      "answer": "5/6 Ω",
+      "wrong": [
+        "12 Ω",
+        "1 Ω",
+        "7/12 Ω"
+      ],
+      "explanation": "1/3 + 1/6 + 1/3."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Два грејача од по 1 000 W на 230 V се врзуваат редно на 230 V. Колкава е вкупната моќност?",
+    "answer": "500 W",
+    "wrong": [
+      "2 000 W",
+      "1 000 W",
+      "250 W"
+    ],
+    "explanation": "Отпорот е двоен, P = U²/2R.",
+    "en": {
+      "question": "Two 1,000 W, 230 V heaters are put in series on 230 V. What is the total power?",
+      "answer": "500 W",
+      "wrong": [
+        "2,000 W",
+        "1,000 W",
+        "250 W"
+      ],
+      "explanation": "Resistance doubles, P = V²/2R."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Според Тевененовата теорема, секое линеарно коло со два приклучока е еквивалентно на:",
+    "answer": "извор на напон и реден отпорник",
+    "wrong": [
+      "еден кондензатор",
+      "два калема",
+      "само отпорник"
+    ],
+    "explanation": "Нортоновата форма е извор на струја со паралелен отпорник.",
+    "en": {
+      "question": "By Thévenin's theorem any linear two-terminal circuit equals:",
+      "answer": "a voltage source with a series resistor",
+      "wrong": [
+        "one capacitor",
+        "two coils",
+        "a resistor alone"
+      ],
+      "explanation": "The Norton form is a current source with a parallel resistor."
+    }
+  },
+  {
+    "category": "Кондензатори",
+    "question": "Кондензатори од 3 μF и 6 μF се врзани редно. Колкав е вкупниот капацитет?",
+    "answer": "2 μF",
+    "wrong": [
+      "9 μF",
+      "4,5 μF",
+      "18 μF"
+    ],
+    "explanation": "Обратно од отпорниците.",
+    "en": {
+      "question": "Capacitors of 3 μF and 6 μF are in series. What is the total capacitance?",
+      "answer": "2 μF",
+      "wrong": [
+        "9 μF",
+        "4.5 μF",
+        "18 μF"
+      ],
+      "explanation": "The opposite of resistors."
+    }
+  },
+  {
+    "category": "Кондензатори",
+    "question": "Растојанието меѓу плочите се удвојува. Капацитетот:",
+    "answer": "се преполовува",
+    "wrong": [
+      "се удвојува",
+      "не се менува",
+      "расте 4 пати"
+    ],
+    "explanation": "C = ε · S / d.",
+    "en": {
+      "question": "The gap between a capacitor's plates doubles. Its capacitance:",
+      "answer": "halves",
+      "wrong": [
+        "doubles",
+        "stays the same",
+        "grows 4 times"
+      ],
+      "explanation": "C = ε · A / d."
+    }
+  },
+  {
+    "category": "Кондензатори",
+    "question": "Кондензатор од 100 μF е на 10 V. Колкава енергија чува?",
+    "answer": "5 mJ",
+    "wrong": [
+      "10 mJ",
+      "1 J",
+      "0,5 mJ"
+    ],
+    "explanation": "C · U² / 2.",
+    "en": {
+      "question": "A 100 μF capacitor is at 10 V. How much energy does it store?",
+      "answer": "5 mJ",
+      "wrong": [
+        "10 mJ",
+        "1 J",
+        "0.5 mJ"
+      ],
+      "explanation": "C · V² / 2."
+    }
+  },
+  {
+    "category": "Кондензатори",
+    "question": "Колкава е временската константа за R = 10 kΩ и C = 100 μF?",
+    "answer": "1 s",
+    "wrong": [
+      "0,1 s",
+      "10 s",
+      "1 000 s"
+    ],
+    "explanation": "τ = R · C.",
+    "en": {
+      "question": "What is the time constant for R = 10 kΩ and C = 100 μF?",
+      "answer": "1 s",
+      "wrong": [
+        "0.1 s",
+        "10 s",
+        "1,000 s"
+      ],
+      "explanation": "τ = R · C."
+    }
+  },
+  {
+    "category": "Кондензатори",
+    "question": "По време τ кондензаторот што се полни достигнува:",
+    "answer": "околу 63% од напонот",
+    "wrong": [
+      "50% од напонот",
+      "100% од напонот",
+      "околу 37% од напонот"
+    ],
+    "explanation": "1 − 1/e.",
+    "en": {
+      "question": "After a time τ a charging capacitor reaches:",
+      "answer": "about 63% of the voltage",
+      "wrong": [
+        "50% of the voltage",
+        "100% of the voltage",
+        "about 37% of the voltage"
+      ],
+      "explanation": "1 − 1/e."
+    }
+  },
+  {
+    "category": "Кондензатори",
+    "question": "Во исклучен наполнет кондензатор се става диелектрик. Напонот меѓу плочите:",
+    "answer": "се намалува",
+    "wrong": [
+      "расте",
+      "не се менува",
+      "станува наизменичен"
+    ],
+    "explanation": "Полнежот е ист, а капацитетот расте.",
+    "en": {
+      "question": "A dielectric is inserted into a charged, disconnected capacitor. The voltage:",
+      "answer": "falls",
+      "wrong": [
+        "rises",
+        "stays the same",
+        "starts alternating"
+      ],
+      "explanation": "The charge is the same, but capacitance grows."
+    }
+  },
+  {
+    "category": "Кондензатори",
+    "question": "Како се однесува кондензатор во стационарна еднонасочна струја?",
+    "answer": "Како прекин",
+    "wrong": [
+      "Како краток спој",
+      "Како батерија засекогаш",
+      "Како магнет"
+    ],
+    "explanation": "Кога ќе се наполни, струјата престанува.",
+    "en": {
+      "question": "How does a capacitor behave in steady DC?",
+      "answer": "Like an open circuit",
+      "wrong": [
+        "Like a short circuit",
+        "Like an everlasting battery",
+        "Like a magnet"
+      ],
+      "explanation": "Once charged, the current stops."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Колкаво е електричното поле внатре во спроводник во рамнотежа?",
+    "answer": "Нула",
+    "wrong": [
+      "Најголемо",
+      "Еднакво на површинското",
+      "Бесконечно"
+    ],
+    "explanation": "Полнежите се распоредуваат по површината.",
+    "en": {
+      "question": "What is the electric field inside a conductor in equilibrium?",
+      "answer": "Zero",
+      "wrong": [
+        "The greatest",
+        "Equal to that at the surface",
+        "Infinite"
+      ],
+      "explanation": "Charges settle on the surface."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Според Гаусовиот закон, флуксот низ затворена површина зависи од:",
+    "answer": "полнежот внатре",
+    "wrong": [
+      "обликот на површината",
+      "полнежите надвор",
+      "температурата"
+    ],
+    "explanation": "Φ = q / ε₀.",
+    "en": {
+      "question": "By Gauss's law the flux through a closed surface depends on:",
+      "answer": "the charge inside",
+      "wrong": [
+        "the shape of the surface",
+        "charges outside",
+        "temperature"
+      ],
+      "explanation": "Φ = q / ε₀."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Каде е полето најсилно кај наелектризиран спроводник?",
+    "answer": "На острите врвови",
+    "wrong": [
+      "На рамните делови",
+      "Во средината",
+      "Секаде е исто"
+    ],
+    "explanation": "Затоа громобранот е зашилен.",
+    "en": {
+      "question": "Where is the field strongest on a charged conductor?",
+      "answer": "At sharp points",
+      "wrong": [
+        "On flat parts",
+        "In the middle",
+        "It is equal everywhere"
+      ],
+      "explanation": "That is why lightning rods are pointed."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Колкава енергија добива електрон забрзан со 100 V?",
+    "answer": "100 eV",
+    "wrong": [
+      "1 eV",
+      "100 J",
+      "1,6 J"
+    ],
+    "explanation": "1 eV е околу 1,6 · 10⁻¹⁹ J.",
+    "en": {
+      "question": "What energy does an electron accelerated by 100 V gain?",
+      "answer": "100 eV",
+      "wrong": [
+        "1 eV",
+        "100 J",
+        "1.6 J"
+      ],
+      "explanation": "1 eV is about 1.6 · 10⁻¹⁹ J."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Меѓу плочи на 2 cm има 100 V. Колкаво е полето?",
+    "answer": "5 000 V/m",
+    "wrong": [
+      "50 V/m",
+      "200 V/m",
+      "2 000 V/m"
+    ],
+    "explanation": "100 : 0,02.",
+    "en": {
+      "question": "Plates 2 cm apart have 100 V between them. What is the field?",
+      "answer": "5,000 V/m",
+      "wrong": [
+        "50 V/m",
+        "200 V/m",
+        "2,000 V/m"
+      ],
+      "explanation": "100 ÷ 0.02."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Два полнежа +q и +q. Каде на конечно растојание полето е нула?",
+    "answer": "На средината меѓу нив",
+    "wrong": [
+      "На еден од полнежите",
+      "Никаде",
+      "Само на нивните површини"
+    ],
+    "explanation": "Двете полиња се поништуваат.",
+    "en": {
+      "question": "Two charges +q and +q. Where at a finite distance is the field zero?",
+      "answer": "Midway between them",
+      "wrong": [
+        "At one of the charges",
+        "Nowhere",
+        "Only at their surfaces"
+      ],
+      "explanation": "The two fields cancel."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Кој експеримент го измерил полнежот на електронот?",
+    "answer": "Експериментот на Миликен со капки масло",
+    "wrong": [
+      "Експериментот на Јанг со процепи",
+      "Експериментот на Радерфорд со злато",
+      "Експериментот на Мајкелсон и Морли"
+    ],
+    "explanation": "Од 1909 година.",
+    "en": {
+      "question": "Which experiment measured the electron's charge?",
+      "answer": "Millikan's oil-drop experiment",
+      "wrong": [
+        "Young's slit experiment",
+        "Rutherford's gold foil experiment",
+        "The Michelson–Morley experiment"
+      ],
+      "explanation": "From 1909."
+    }
+  },
+  {
+    "category": "Магнетна сила",
+    "question": "Полнеж се движи паралелно со магнетното поле. Колкава е силата?",
+    "answer": "Нула",
+    "wrong": [
+      "Најголема",
+      "q·v·B",
+      "Половина од q·v·B"
+    ],
+    "explanation": "F = qvB sin α.",
+    "en": {
+      "question": "A charge moves parallel to a magnetic field. What is the force?",
+      "answer": "Zero",
+      "wrong": [
+        "The greatest",
+        "q·v·B",
+        "Half of q·v·B"
+      ],
+      "explanation": "F = qvB sin α."
+    }
+  },
+  {
+    "category": "Магнетна сила",
+    "question": "Каква патека има електрон што влегува нормално на хомогено магнетно поле?",
+    "answer": "Кружна",
+    "wrong": [
+      "Права",
+      "Параболична",
+      "Елиптична"
+    ],
+    "explanation": "Силата е секогаш нормална на брзината.",
+    "en": {
+      "question": "What path does an electron entering perpendicular to a uniform magnetic field take?",
+      "answer": "Circular",
+      "wrong": [
+        "Straight",
+        "Parabolic",
+        "Elliptical"
+      ],
+      "explanation": "The force is always perpendicular to velocity."
+    }
+  },
+  {
+    "category": "Магнетна сила",
+    "question": "Каква работа врши магнетната сила врз полнеж во движење?",
+    "answer": "Нула",
+    "wrong": [
+      "q·v·B·s",
+      "Најголема",
+      "Негативна"
+    ],
+    "explanation": "Само ја менува насоката.",
+    "en": {
+      "question": "How much work does the magnetic force do on a moving charge?",
+      "answer": "Zero",
+      "wrong": [
+        "q·v·B·s",
+        "The maximum",
+        "A negative amount"
+      ],
+      "explanation": "It only changes direction."
+    }
+  },
+  {
+    "category": "Магнетна сила",
+    "question": "Жица од 0,5 m со 4 A е нормална на поле од 0,2 T. Колкава е силата?",
+    "answer": "0,4 N",
+    "wrong": [
+      "0,1 N",
+      "4 N",
+      "1,6 N"
+    ],
+    "explanation": "F = B · I · l.",
+    "en": {
+      "question": "A 0.5 m wire carrying 4 A is perpendicular to a 0.2 T field. What is the force?",
+      "answer": "0.4 N",
+      "wrong": [
+        "0.1 N",
+        "4 N",
+        "1.6 N"
+      ],
+      "explanation": "F = B · I · l."
+    }
+  },
+  {
+    "category": "Магнетна сила",
+    "question": "Што покажува Холовиот ефект?",
+    "answer": "Напречен напон во спроводник во магнетно поле",
+    "wrong": [
+      "Светлина од загреан метал",
+      "Звук од магнет",
+      "Губење на полнеж"
+    ],
+    "explanation": "Со него се мери поле и се одредува видот на носителите.",
+    "en": {
+      "question": "What does the Hall effect show?",
+      "answer": "A transverse voltage in a conductor in a magnetic field",
+      "wrong": [
+        "Light from hot metal",
+        "Sound from a magnet",
+        "Loss of charge"
+      ],
+      "explanation": "It measures fields and reveals the type of carriers."
+    }
+  },
+  {
+    "category": "Магнетна сила",
+    "question": "Во масен спектрометар полесниот јон со иста брзина и полнеж се движи по:",
+    "answer": "помал радиус",
+    "wrong": [
+      "поголем радиус",
+      "права линија",
+      "ист радиус"
+    ],
+    "explanation": "r = mv / (qB).",
+    "en": {
+      "question": "In a mass spectrometer a lighter ion of equal speed and charge moves in:",
+      "answer": "a smaller radius",
+      "wrong": [
+        "a larger radius",
+        "a straight line",
+        "the same radius"
+      ],
+      "explanation": "r = mv / (qB)."
+    }
+  },
+  {
+    "category": "Магнетна сила",
+    "question": "Поларната светлина настанува кога:",
+    "answer": "честички од Сонцето се насочуваат од магнетното поле кон атмосферата",
+    "wrong": [
+      "месечината се одбива од мразот",
+      "градовите светат",
+      "се топат ледници"
+    ],
+    "explanation": "Атомите на кислород и азот светат.",
+    "en": {
+      "question": "Auroras arise when:",
+      "answer": "solar particles are guided by the magnetic field into the atmosphere",
+      "wrong": [
+        "the Moon reflects off ice",
+        "cities shine",
+        "glaciers melt"
+      ],
+      "explanation": "Oxygen and nitrogen atoms glow."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Флуксот низ навивка се менува за 0,6 Wb за 0,2 s. Колкава е индуцираната ЕМС?",
+    "answer": "3 V",
+    "wrong": [
+      "0,12 V",
+      "0,8 V",
+      "0,3 V"
+    ],
+    "explanation": "ΔΦ / Δt.",
+    "en": {
+      "question": "The flux through a loop changes by 0.6 Wb in 0.2 s. What EMF is induced?",
+      "answer": "3 V",
+      "wrong": [
+        "0.12 V",
+        "0.8 V",
+        "0.3 V"
+      ],
+      "explanation": "ΔΦ / Δt."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Ленцовото правило вели дека индуцираната струја:",
+    "answer": "се спротивставува на промената што ја создава",
+    "wrong": [
+      "ја засилува промената",
+      "секогаш тече надесно",
+      "е постојана"
+    ],
+    "explanation": "Последица од зачувување на енергијата.",
+    "en": {
+      "question": "Lenz's law says the induced current:",
+      "answer": "opposes the change that causes it",
+      "wrong": [
+        "reinforces the change",
+        "always flows to the right",
+        "is constant"
+      ],
+      "explanation": "A consequence of energy conservation."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Магнет паѓа низ бакарна цевка многу бавно. Зошто?",
+    "answer": "Вртложните струи го кочат",
+    "wrong": [
+      "Бакарот е магнетен",
+      "Воздухот е густ",
+      "Триењето е големо"
+    ],
+    "explanation": "Индуцираните струи создаваат спротивно поле.",
+    "en": {
+      "question": "A magnet falls very slowly through a copper pipe. Why?",
+      "answer": "Eddy currents brake it",
+      "wrong": [
+        "Copper is magnetic",
+        "The air is dense",
+        "Friction is large"
+      ],
+      "explanation": "Induced currents create an opposing field."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Зошто јадрото на трансформаторот е од тенки изолирани лимови?",
+    "answer": "За помали вртложни струи",
+    "wrong": [
+      "За поубав изглед",
+      "За поголема тежина",
+      "За да не 'рѓа"
+    ],
+    "explanation": "Се намалуваат загубите.",
+    "en": {
+      "question": "Why is a transformer core made of thin insulated sheets?",
+      "answer": "To reduce eddy currents",
+      "wrong": [
+        "To look nicer",
+        "To weigh more",
+        "To prevent rust"
+      ],
+      "explanation": "Losses are reduced."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Калем со L = 2 H, струја 3 A. Колкава енергија чува?",
+    "answer": "9 J",
+    "wrong": [
+      "6 J",
+      "18 J",
+      "3 J"
+    ],
+    "explanation": "L · I² / 2.",
+    "en": {
+      "question": "A coil has L = 2 H and carries 3 A. How much energy does it store?",
+      "answer": "9 J",
+      "wrong": [
+        "6 J",
+        "18 J",
+        "3 J"
+      ],
+      "explanation": "L · I² / 2."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Зошто при исклучување голем електромотор се јавува искра?",
+    "answer": "Калемот индуцира висок напон",
+    "wrong": [
+      "Воздухот се лади",
+      "Батеријата се полни",
+      "Моторот се забрзува"
+    ],
+    "explanation": "Струјата нагло се менува.",
+    "en": {
+      "question": "Why does a spark appear when a large motor is switched off?",
+      "answer": "The coil induces a high voltage",
+      "wrong": [
+        "The air cools",
+        "The battery charges",
+        "The motor speeds up"
+      ],
+      "explanation": "The current changes suddenly."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Ефективен напон 230 V. Колкав е врвниот?",
+    "answer": "Околу 325 V",
+    "wrong": [
+      "230 V",
+      "163 V",
+      "460 V"
+    ],
+    "explanation": "Се множи со √2.",
+    "en": {
+      "question": "The RMS voltage is 230 V. What is the peak?",
+      "answer": "About 325 V",
+      "wrong": [
+        "230 V",
+        "163 V",
+        "460 V"
+      ],
+      "explanation": "Multiply by √2."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Како се менува отпорот на кондензатор (реактанса) со поголема фреквенција?",
+    "answer": "Се намалува",
+    "wrong": [
+      "Расте",
+      "Не се менува",
+      "Станува негативен"
+    ],
+    "explanation": "X = 1 / (2πfC).",
+    "en": {
+      "question": "How does a capacitor's reactance change with higher frequency?",
+      "answer": "It falls",
+      "wrong": [
+        "It rises",
+        "It stays the same",
+        "It becomes negative"
+      ],
+      "explanation": "X = 1 / (2πfC)."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Во коло R = 3 Ω, а реактансата X = 4 Ω (редно). Колкава е импедансата?",
+    "answer": "5 Ω",
+    "wrong": [
+      "7 Ω",
+      "1 Ω",
+      "12 Ω"
+    ],
+    "explanation": "√(R² + X²).",
+    "en": {
+      "question": "In a series circuit R = 3 Ω and reactance X = 4 Ω. What is the impedance?",
+      "answer": "5 Ω",
+      "wrong": [
+        "7 Ω",
+        "1 Ω",
+        "12 Ω"
+      ],
+      "explanation": "√(R² + X²)."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Кога настанува резонанца во LC-коло?",
+    "answer": "Кога реактансите на L и C се еднакви",
+    "wrong": [
+      "Кога струјата е еднонасочна",
+      "Кога R е бесконечен",
+      "Кога нема калем"
+    ],
+    "explanation": "f = 1 / (2π√(LC)).",
+    "en": {
+      "question": "When does an LC circuit resonate?",
+      "answer": "When the reactances of L and C are equal",
+      "wrong": [
+        "When the current is DC",
+        "When R is infinite",
+        "When there is no coil"
+      ],
+      "explanation": "f = 1 / (2π√(LC))."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Во чисто индуктивно коло струјата:",
+    "answer": "доцни зад напонот за 90°",
+    "wrong": [
+      "му претходи на напонот за 90°",
+      "е во фаза",
+      "доцни за 180°"
+    ],
+    "explanation": "Кај кондензатор е обратно.",
+    "en": {
+      "question": "In a purely inductive circuit the current:",
+      "answer": "lags the voltage by 90°",
+      "wrong": [
+        "leads the voltage by 90°",
+        "is in phase",
+        "lags by 180°"
+      ],
+      "explanation": "For a capacitor it is the opposite."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Колкава е средната моќност на идеален кондензатор на наизменичен напон?",
+    "answer": "Нула",
+    "wrong": [
+      "U · I",
+      "U · I / 2",
+      "Бесконечна"
+    ],
+    "explanation": "Енергијата се враќа во изворот.",
+    "en": {
+      "question": "What is the average power of an ideal capacitor on AC?",
+      "answer": "Zero",
+      "wrong": [
+        "V · I",
+        "V · I / 2",
+        "Infinite"
+      ],
+      "explanation": "Energy returns to the source."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Колку изнесува фазното поместување во трифазен систем?",
+    "answer": "120°",
+    "wrong": [
+      "90°",
+      "180°",
+      "60°"
+    ],
+    "explanation": "Три еднакви делови од 360°.",
+    "en": {
+      "question": "What is the phase shift in a three-phase system?",
+      "answer": "120°",
+      "wrong": [
+        "90°",
+        "180°",
+        "60°"
+      ],
+      "explanation": "Three equal parts of 360°."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Кој ги обединил електрицитетот и магнетизмот во четири равенки?",
+    "answer": "Максвел",
+    "wrong": [
+      "Фарадеј",
+      "Херц",
+      "Ампер"
+    ],
+    "explanation": "Од нив следува брзината на светлината.",
+    "en": {
+      "question": "Who unified electricity and magnetism in four equations?",
+      "answer": "Maxwell",
+      "wrong": [
+        "Faraday",
+        "Hertz",
+        "Ampère"
+      ],
+      "explanation": "They give the speed of light."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Кој прв експериментално ги докажал електромагнетните бранови?",
+    "answer": "Хајнрих Херц",
+    "wrong": [
+      "Гуљелмо Маркони",
+      "Мајкл Фарадеј",
+      "Џозеф Хенри"
+    ],
+    "explanation": "Околу 1887 година.",
+    "en": {
+      "question": "Who first proved electromagnetic waves experimentally?",
+      "answer": "Heinrich Hertz",
+      "wrong": [
+        "Guglielmo Marconi",
+        "Michael Faraday",
+        "Joseph Henry"
+      ],
+      "explanation": "Around 1887."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Што важи за суперспроводник под критичната температура?",
+    "answer": "Отпорот е нула и го истиснува магнетното поле",
+    "wrong": [
+      "Отпорот е бесконечен",
+      "Станува изолатор",
+      "Почнува да свети"
+    ],
+    "explanation": "Мајснеров ефект.",
+    "en": {
+      "question": "What is true of a superconductor below its critical temperature?",
+      "answer": "Zero resistance and it expels magnetic fields",
+      "wrong": [
+        "Infinite resistance",
+        "It becomes an insulator",
+        "It starts to glow"
+      ],
+      "explanation": "The Meissner effect."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Равенката ∇·B = 0 значи дека:",
+    "answer": "нема магнетни монополи",
+    "wrong": [
+      "нема полнежи",
+      "полето е нула",
+      "струјата е постојана"
+    ],
+    "explanation": "Магнетните линии се затворени.",
+    "en": {
+      "question": "The equation ∇·B = 0 means that:",
+      "answer": "there are no magnetic monopoles",
+      "wrong": [
+        "there are no charges",
+        "the field is zero",
+        "the current is constant"
+      ],
+      "explanation": "Magnetic field lines are closed."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Што додал Максвел во Амперовиот закон?",
+    "answer": "Струја на поместување",
+    "wrong": [
+      "Отпор на жицата",
+      "Маса на електронот",
+      "Температура"
+    ],
+    "explanation": "Променливо електрично поле создава магнетно.",
+    "en": {
+      "question": "What did Maxwell add to Ampère's law?",
+      "answer": "The displacement current",
+      "wrong": [
+        "The wire's resistance",
+        "The electron's mass",
+        "Temperature"
+      ],
+      "explanation": "A changing electric field creates a magnetic one."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Колкава е приближно брзината на насоченото движење на електроните во бакарна жица при обична струја?",
+    "answer": "Помалку од 1 mm/s",
+    "wrong": [
+      "300 000 km/s",
+      "340 m/s",
+      "10 m/s"
+    ],
+    "explanation": "Но полето се шири речиси со брзина на светлината.",
+    "en": {
+      "question": "What is the approximate electron drift speed in a copper wire at ordinary currents?",
+      "answer": "Less than 1 mm/s",
+      "wrong": [
+        "300,000 km/s",
+        "340 m/s",
+        "10 m/s"
+      ],
+      "explanation": "But the field spreads at nearly light speed."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Скин-ефектот значи дека струјата со висока фреквенција:",
+    "answer": "тече главно по површината на жицата",
+    "wrong": [
+      "тече само низ средината",
+      "престанува да тече",
+      "ја менува бојата на жицата"
+    ],
+    "explanation": "Затоа се користат шупливи или повеќежични спроводници.",
+    "en": {
+      "question": "The skin effect means that high-frequency current:",
+      "answer": "flows mainly near the wire's surface",
+      "wrong": [
+        "flows only through the middle",
+        "stops flowing",
+        "changes the wire's colour"
+      ],
+      "explanation": "So hollow or stranded conductors are used."
+    }
+  },
+  {
+    "category": "Полупроводници",
+    "question": "Силициум се допингува со фосфор (5 валентни електрони). Каков полупроводник се добива?",
+    "answer": "n-тип",
+    "wrong": [
+      "p-тип",
+      "Изолатор",
+      "Суперспроводник"
+    ],
+    "explanation": "Вишок електрони.",
+    "en": {
+      "question": "Silicon is doped with phosphorus (5 valence electrons). What type results?",
+      "answer": "n-type",
+      "wrong": [
+        "p-type",
+        "An insulator",
+        "A superconductor"
+      ],
+      "explanation": "Extra electrons."
+    }
+  },
+  {
+    "category": "Полупроводници",
+    "question": "Приближно колкав е падот на напон на проводна силициумска диода?",
+    "answer": "0,7 V",
+    "wrong": [
+      "5 V",
+      "0,07 V",
+      "12 V"
+    ],
+    "explanation": "Кај германиумот е околу 0,3 V.",
+    "en": {
+      "question": "What is the approximate voltage drop of a conducting silicon diode?",
+      "answer": "0.7 V",
+      "wrong": [
+        "5 V",
+        "0.07 V",
+        "12 V"
+      ],
+      "explanation": "For germanium about 0.3 V."
+    }
+  }
+]

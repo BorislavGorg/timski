@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Атмосфера",
+    "question": "Сувиот адијабатски градиент е приближно:",
+    "answer": "9,8 °C на km",
+    "wrong": [
+      "6,5 °C на km",
+      "1 °C на km",
+      "20 °C на km"
+    ],
+    "explanation": "g : cₚ.",
+    "en": {
+      "question": "The dry adiabatic lapse rate is about:",
+      "answer": "9.8 °C per km",
+      "wrong": [
+        "6.5 °C per km",
+        "1 °C per km",
+        "20 °C per km"
+      ],
+      "explanation": "g ÷ cₚ."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Зошто заситениот воздух побавно се лади при издигнување?",
+    "answer": "Кондензацијата ослободува топлина",
+    "wrong": [
+      "Потежок е",
+      "Го грее Сонцето",
+      "Се движи побрзо"
+    ],
+    "explanation": "Околу 5–6 °C на km во топол воздух.",
+    "en": {
+      "question": "Why does saturated air cool more slowly as it rises?",
+      "answer": "Condensation releases heat",
+      "wrong": [
+        "It is heavier",
+        "The Sun heats it",
+        "It moves faster"
+      ],
+      "explanation": "About 5–6 °C per km in warm air."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Воздухот е нестабилен кога температурата со висина опаѓа:",
+    "answer": "побрзо од адијабатскиот градиент",
+    "wrong": [
+      "побавно од адијабатскиот",
+      "воопшто не",
+      "само ноќе"
+    ],
+    "explanation": "Издигнатиот пакет останува потопол.",
+    "en": {
+      "question": "Air is unstable when temperature falls with height:",
+      "answer": "faster than the adiabatic rate",
+      "wrong": [
+        "slower than the adiabatic rate",
+        "not at all",
+        "only at night"
+      ],
+      "explanation": "A rising parcel stays warmer."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Притисокот опаѓа со висината приближно:",
+    "answer": "експоненцијално",
+    "wrong": [
+      "линеарно",
+      "воопшто не",
+      "во случајни чекори"
+    ],
+    "explanation": "На околу 5,5 km е половина.",
+    "en": {
+      "question": "Pressure falls with height roughly:",
+      "answer": "exponentially",
+      "wrong": [
+        "linearly",
+        "not at all",
+        "in random steps"
+      ],
+      "explanation": "It halves by about 5.5 km."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Кој слој има пораст на температурата со висина поради озон?",
+    "answer": "Стратосфера",
+    "wrong": [
+      "Тропосфера",
+      "Мезосфера",
+      "Ниеден"
+    ],
+    "explanation": "Озонот впива УВ-зраци.",
+    "en": {
+      "question": "In which layer does temperature rise with height because of ozone?",
+      "answer": "The stratosphere",
+      "wrong": [
+        "The troposphere",
+        "The mesosphere",
+        "None"
+      ],
+      "explanation": "Ozone absorbs UV."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Мезосферата е позната по:",
+    "answer": "најниските температури во атмосферата",
+    "wrong": [
+      "најголемата влажност",
+      "летање на авиони",
+      "ураганите"
+    ],
+    "explanation": "Околу −90 °C во мезопаузата.",
+    "en": {
+      "question": "The mesosphere is known for:",
+      "answer": "the lowest temperatures in the atmosphere",
+      "wrong": [
+        "the highest humidity",
+        "airliner flights",
+        "hurricanes"
+      ],
+      "explanation": "About −90 °C at the mesopause."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Просечната температура опаѓа со висина до границата:",
+    "answer": "тропопауза",
+    "wrong": [
+      "стратопауза",
+      "мезопауза",
+      "Карманова линија"
+    ],
+    "explanation": "Повисока е над екваторот.",
+    "en": {
+      "question": "Temperature falls with height up to the:",
+      "answer": "tropopause",
+      "wrong": [
+        "stratopause",
+        "mesopause",
+        "Kármán line"
+      ],
+      "explanation": "It is higher over the equator."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Кои три ќелии ја опишуваат глобалната циркулација во секоја полутопка?",
+    "answer": "Хедли, Ферел и поларна",
+    "wrong": [
+      "Бофор, Кепен и Хауард",
+      "Пасат, монсун и фен",
+      "Северна, јужна и средна"
+    ],
+    "explanation": "Меѓу нив се млазните струи.",
+    "en": {
+      "question": "Which three cells describe global circulation in each hemisphere?",
+      "answer": "Hadley, Ferrel and polar",
+      "wrong": [
+        "Beaufort, Köppen and Howard",
+        "Trade, monsoon and föhn",
+        "North, south and middle"
+      ],
+      "explanation": "Jet streams lie between them."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Зошто големите пустини се околу 30° ширина?",
+    "answer": "Таму воздухот од Хедлиевата ќелија се спушта",
+    "wrong": [
+      "Таму е најблиску Сонцето",
+      "Таму има најмногу вулкани",
+      "Морето е пресолено"
+    ],
+    "explanation": "Воздухот што се спушта е сув.",
+    "en": {
+      "question": "Why are great deserts near 30° latitude?",
+      "answer": "Hadley cell air sinks there",
+      "wrong": [
+        "The Sun is nearest there",
+        "Volcanoes are common there",
+        "The sea is too salty"
+      ],
+      "explanation": "Sinking air is dry."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Геострофичкиот ветер е рамнотежа меѓу:",
+    "answer": "сила на притисок и Кориолисов ефект",
+    "wrong": [
+      "гравитација и триење",
+      "топлина и влага",
+      "прилив и осека"
+    ],
+    "explanation": "Дува долж изобарите.",
+    "en": {
+      "question": "Geostrophic wind balances:",
+      "answer": "the pressure force and the Coriolis effect",
+      "wrong": [
+        "gravity and friction",
+        "heat and moisture",
+        "high and low tide"
+      ],
+      "explanation": "It blows along isobars."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "На екваторот Кориолисовиот ефект е:",
+    "answer": "нула",
+    "wrong": [
+      "најголем",
+      "еднаков како на полот",
+      "негативен"
+    ],
+    "explanation": "Затоа таму ретко настануваат урагани.",
+    "en": {
+      "question": "At the equator the Coriolis effect is:",
+      "answer": "zero",
+      "wrong": [
+        "greatest",
+        "the same as at the pole",
+        "negative"
+      ],
+      "explanation": "So hurricanes rarely form there."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Триењето крај земјата прави ветрот да:",
+    "answer": "дува косо кон нискиот притисок",
+    "wrong": [
+      "дува точно по изобарите",
+      "престане целосно",
+      "се крева право нагоре"
+    ],
+    "explanation": "Затоа воздухот се собира во циклонот.",
+    "en": {
+      "question": "Friction near the ground makes wind:",
+      "answer": "blow at an angle towards low pressure",
+      "wrong": [
+        "follow isobars exactly",
+        "stop completely",
+        "rise straight up"
+      ],
+      "explanation": "So air converges into a cyclone."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Моќноста на ветерот расте со кубот на брзината. Ако брзината се удвои, моќноста е:",
+    "answer": "8 пати поголема",
+    "wrong": [
+      "2 пати поголема",
+      "4 пати поголема",
+      "16 пати поголема"
+    ],
+    "explanation": "2³.",
+    "en": {
+      "question": "Wind power grows with the cube of speed. If speed doubles, power is:",
+      "answer": "8 times greater",
+      "wrong": [
+        "twice as great",
+        "4 times greater",
+        "16 times greater"
+      ],
+      "explanation": "2³."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Катабатички ветер е:",
+    "answer": "студен воздух што се спушта по падина",
+    "wrong": [
+      "топол ветер од море",
+      "вртлог од прав",
+      "млазна струја"
+    ],
+    "explanation": "Силен е на Антарктикот.",
+    "en": {
+      "question": "A katabatic wind is:",
+      "answer": "cold air draining down a slope",
+      "wrong": [
+        "a warm sea wind",
+        "a dust whirl",
+        "a jet stream"
+      ],
+      "explanation": "It is strong in Antarctica."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Зошто фенот е потопол на заветрената страна отколку на иста висина од другата?",
+    "answer": "Воздухот ја изгубил влагата, а топлината од кондензација останала",
+    "wrong": [
+      "Сонцето таму грее подолго",
+      "Карпите се жешки од внатре",
+      "Воздухот минал над море"
+    ],
+    "explanation": "Се загрева по сув градиент.",
+    "en": {
+      "question": "Why is föhn air warmer on the lee side than at the same height on the other?",
+      "answer": "It lost moisture but kept the condensation heat",
+      "wrong": [
+        "The Sun shines there longer",
+        "The rocks are hot inside",
+        "The air crossed a sea"
+      ],
+      "explanation": "It warms at the dry rate."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Суперќелија се препознава по:",
+    "answer": "мезоциклон, вртлива струја нагоре",
+    "wrong": [
+      "многу висока влажност без ветер",
+      "отсуство на молњи",
+      "магла на земја"
+    ],
+    "explanation": "Најсилните торнада се од нив.",
+    "en": {
+      "question": "A supercell is recognised by its:",
+      "answer": "mesocyclone, a rotating updraft",
+      "wrong": [
+        "high humidity without wind",
+        "lack of lightning",
+        "ground fog"
+      ],
+      "explanation": "The strongest tornadoes come from them."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Зошто градот расте во големи зрна?",
+    "answer": "Силни струи го носат повторно низ суперладна вода",
+    "wrong": [
+      "Паѓа побавно од дождот",
+      "Се топи и замрзнува на земја",
+      "Содржи прав"
+    ],
+    "explanation": "Се создаваат слоеви мраз.",
+    "en": {
+      "question": "Why does hail grow large?",
+      "answer": "Strong updraughts keep it in supercooled water",
+      "wrong": [
+        "It falls slower than rain",
+        "It melts and refreezes on the ground",
+        "It contains dust"
+      ],
+      "explanation": "Layers of ice build up."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Ветерното смолкнување (wind shear) е:",
+    "answer": "промена на брзина или насока на ветрот со висина",
+    "wrong": [
+      "целосна тишина",
+      "мерење на дожд",
+      "пад на притисок на море"
+    ],
+    "explanation": "Важно за суперќелии и за авиони.",
+    "en": {
+      "question": "Wind shear is:",
+      "answer": "a change of wind speed or direction with height",
+      "wrong": [
+        "total calm",
+        "measuring rain",
+        "a fall in sea pressure"
+      ],
+      "explanation": "It matters for supercells and aircraft."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Најчестиот вид молња од облак кон земја пренесува:",
+    "answer": "негативен полнеж",
+    "wrong": [
+      "позитивен полнеж",
+      "неутрони",
+      "само светлина"
+    ],
+    "explanation": "Позитивните се поретки, но посилни.",
+    "en": {
+      "question": "The commonest cloud-to-ground lightning carries:",
+      "answer": "negative charge",
+      "wrong": [
+        "positive charge",
+        "neutrons",
+        "only light"
+      ],
+      "explanation": "Positive strikes are rarer but stronger."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Полнежот во облакот се раздвојува главно поради:",
+    "answer": "судири на ледени кристали и крупа",
+    "wrong": [
+      "Сончева светлина",
+      "магнетно поле",
+      "радиобранови"
+    ],
+    "explanation": "Полесните кристали одат нагоре.",
+    "en": {
+      "question": "Charge in a cloud separates mainly through:",
+      "answer": "collisions of ice crystals and graupel",
+      "wrong": [
+        "sunlight",
+        "a magnetic field",
+        "radio waves"
+      ],
+      "explanation": "Lighter crystals go up."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Зошто ураганот слабее над копно?",
+    "answer": "Губи извор на топла вода и расте триењето",
+    "wrong": [
+      "Го запира гравитацијата на планините",
+      "Престанува да се врти Земјата",
+      "Копното е подолу од морето"
+    ],
+    "explanation": "Нема испарување за енергија.",
+    "en": {
+      "question": "Why does a hurricane weaken over land?",
+      "answer": "It loses warm water and friction grows",
+      "wrong": [
+        "The gravity of mountains stops it",
+        "Earth stops rotating",
+        "Land is lower than the sea"
+      ],
+      "explanation": "No evaporation feeds it."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Главната причина за смртни случаи при многу урагани е:",
+    "answer": "вода: бран од море и поплави",
+    "wrong": [
+      "студ",
+      "молња",
+      "прав"
+    ],
+    "explanation": "Силниот ветер го турка морето кон брегот.",
+    "en": {
+      "question": "The main cause of death in many hurricanes is:",
+      "answer": "water: storm surge and floods",
+      "wrong": [
+        "cold",
+        "lightning",
+        "dust"
+      ],
+      "explanation": "Strong wind pushes the sea ashore."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Низок притисок од 950 hPa го крева морето приближно (1 cm за 1 hPa) за:",
+    "answer": "63 cm",
+    "wrong": [
+      "6 cm",
+      "6 m",
+      "95 cm"
+    ],
+    "explanation": "1 013 − 950.",
+    "en": {
+      "question": "A low of 950 hPa raises the sea (1 cm per hPa) by about:",
+      "answer": "63 cm",
+      "wrong": [
+        "6 cm",
+        "6 m",
+        "95 cm"
+      ],
+      "explanation": "1,013 − 950."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Што се Миланковичевите циклуси?",
+    "answer": "Долги промени на Земјината орбита и оска",
+    "wrong": [
+      "Циклуси на Сончеви дамки од 11 години",
+      "Годишни монсуни",
+      "Приливи од Месечината"
+    ],
+    "explanation": "Траат 20 000 до 100 000 години.",
+    "en": {
+      "question": "What are Milankovitch cycles?",
+      "answer": "Long changes in Earth's orbit and axis",
+      "wrong": [
+        "11-year sunspot cycles",
+        "Yearly monsoons",
+        "Lunar tides"
+      ],
+      "explanation": "They last 20,000 to 100,000 years."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Кој бил Милутин Миланковиќ, творец на теоријата за ледените доба?",
+    "answer": "Српски научник роден во Далј",
+    "wrong": [
+      "Руски морепловец",
+      "Американски геолог",
+      "Полски свештеник"
+    ],
+    "explanation": "Работел како професор во Белград.",
+    "en": {
+      "question": "Who was Milutin Milanković, author of the ice age theory?",
+      "answer": "A Serbian scientist born in Dalj",
+      "wrong": [
+        "A Russian navigator",
+        "An American geologist",
+        "A Polish priest"
+      ],
+      "explanation": "He was a professor in Belgrade."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Албедо на свеж снег е околу:",
+    "answer": "0,8–0,9",
+    "wrong": [
+      "0,1",
+      "0,3",
+      "0,5"
+    ],
+    "explanation": "Одбива 80–90% од светлината.",
+    "en": {
+      "question": "The albedo of fresh snow is about:",
+      "answer": "0.8–0.9",
+      "wrong": [
+        "0.1",
+        "0.3",
+        "0.5"
+      ],
+      "explanation": "It reflects 80–90% of light."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Топењето на мразот го засилува затоплувањето бидејќи:",
+    "answer": "потемната вода впива повеќе светлина",
+    "wrong": [
+      "водата е посолена",
+      "мразот создава CO₂",
+      "ветерот престанува"
+    ],
+    "explanation": "Позитивна повратна врска.",
+    "en": {
+      "question": "Melting ice amplifies warming because:",
+      "answer": "darker water absorbs more light",
+      "wrong": [
+        "the water is saltier",
+        "ice makes CO₂",
+        "the wind stops"
+      ],
+      "explanation": "A positive feedback."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Кој гас најмногу придонесува за природниот ефект на стаклена градина?",
+    "answer": "Водена пареа",
+    "wrong": [
+      "Јаглерод диоксид",
+      "Метан",
+      "Озон"
+    ],
+    "explanation": "CO₂ сепак ја одредува нејзината количина.",
+    "en": {
+      "question": "Which gas contributes most to the natural greenhouse effect?",
+      "answer": "Water vapour",
+      "wrong": [
+        "Carbon dioxide",
+        "Methane",
+        "Ozone"
+      ],
+      "explanation": "Yet CO₂ controls how much vapour there is."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Кои податоци ги дава леденото јадро од Антарктикот?",
+    "answer": "Стар воздух и температура до 800 000 години",
+    "wrong": [
+      "Движење на птици",
+      "Старост на Месечината",
+      "Длабочина на океан"
+    ],
+    "explanation": "Меурчињата чуваат древен воздух.",
+    "en": {
+      "question": "What does an Antarctic ice core reveal?",
+      "answer": "Old air and temperatures back to 800,000 years",
+      "wrong": [
+        "Bird movements",
+        "The Moon's age",
+        "Ocean depth"
+      ],
+      "explanation": "Bubbles preserve ancient air."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Односот ¹⁸O/¹⁶O во ледот се користи за:",
+    "answer": "реконструкција на температура",
+    "wrong": [
+      "мерење на ветер",
+      "откривање злато",
+      "мерење на звук"
+    ],
+    "explanation": "Во постудено паѓаат полесни изотопи.",
+    "en": {
+      "question": "The ¹⁸O/¹⁶O ratio in ice is used to:",
+      "answer": "reconstruct temperature",
+      "wrong": [
+        "measure wind",
+        "detect gold",
+        "measure sound"
+      ],
+      "explanation": "Colder snow is isotopically lighter."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "„Година без лето“ (1816) ја предизвика:",
+    "answer": "ерупцијата на Тамбора",
+    "wrong": [
+      "Сончево затемнување",
+      "удар на комета",
+      "Ел Нињо"
+    ],
+    "explanation": "Аеросолите ја одбиваа светлината.",
+    "en": {
+      "question": "The \"Year Without a Summer\" (1816) was caused by:",
+      "answer": "the eruption of Tambora",
+      "wrong": [
+        "a solar eclipse",
+        "a comet impact",
+        "El Niño"
+      ],
+      "explanation": "Aerosols reflected sunlight."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "По Ел Нињо често следува ладната фаза:",
+    "answer": "Ла Ниња",
+    "wrong": [
+      "монсун",
+      "Ел Невадо",
+      "фен"
+    ],
+    "explanation": "Заедно се дел од ENSO.",
+    "en": {
+      "question": "El Niño is often followed by the cool phase:",
+      "answer": "La Niña",
+      "wrong": [
+        "the monsoon",
+        "El Nevado",
+        "the föhn"
+      ],
+      "explanation": "Both belong to ENSO."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "За време на Ел Нињо, пасатите:",
+    "answer": "слабеат",
+    "wrong": [
+      "се засилуваат",
+      "се менуваат во снег",
+      "исчезнуваат засекогаш"
+    ],
+    "explanation": "Топлата вода се движи кон Јужна Америка.",
+    "en": {
+      "question": "During El Niño the trade winds:",
+      "answer": "weaken",
+      "wrong": [
+        "strengthen",
+        "turn into snow",
+        "vanish for good"
+      ],
+      "explanation": "Warm water moves towards South America."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Според Кепен, „Cfa“ означува:",
+    "answer": "умерена влажна клима со жешко лето",
+    "wrong": [
+      "поларна тундра",
+      "жешка пустина",
+      "тропска савана"
+    ],
+    "explanation": "C умерена, f без сува сезона, a жешко лето.",
+    "en": {
+      "question": "In Köppen's system \"Cfa\" means:",
+      "answer": "humid temperate with a hot summer",
+      "wrong": [
+        "polar tundra",
+        "hot desert",
+        "tropical savanna"
+      ],
+      "explanation": "C temperate, f no dry season, a hot summer."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Урбан топлотен остров значи дека:",
+    "answer": "градот е потопол од околината",
+    "wrong": [
+      "градот е на остров",
+      "во град секогаш врне",
+      "ноќе нема ветер"
+    ],
+    "explanation": "Асфалт, бетон и малку зеленило.",
+    "en": {
+      "question": "An urban heat island means that:",
+      "answer": "a city is warmer than its surroundings",
+      "wrong": [
+        "the city is on an island",
+        "it always rains in cities",
+        "there is no night wind"
+      ],
+      "explanation": "Asphalt, concrete and little greenery."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Воздух на 0 m е 25 °C, а точката на роса 15 °C. На која висина приближно се создава основата на облак (125 m за °C)?",
+    "answer": "1 250 m",
+    "wrong": [
+      "125 m",
+      "2 500 m",
+      "625 m"
+    ],
+    "explanation": "(25 − 15) · 125.",
+    "en": {
+      "question": "Surface air is 25 °C with a dew point of 15 °C. At about what height is the cloud base (125 m per °C)?",
+      "answer": "1,250 m",
+      "wrong": [
+        "125 m",
+        "2,500 m",
+        "625 m"
+      ],
+      "explanation": "(25 − 15) · 125."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Воздухот содржи 12 g/m³ пареа, а може да прими 20 g/m³. Колкава е релативната влажност?",
+    "answer": "60%",
+    "wrong": [
+      "12%",
+      "80%",
+      "167%"
+    ],
+    "explanation": "12 : 20.",
+    "en": {
+      "question": "Air holds 12 g/m³ of vapour and could hold 20 g/m³. What is the relative humidity?",
+      "answer": "60%",
+      "wrong": [
+        "12%",
+        "80%",
+        "167%"
+      ],
+      "explanation": "12 ÷ 20."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "На слив од 10 km² паѓа 30 mm дожд. Колку вода е тоа?",
+    "answer": "300 000 m³",
+    "wrong": [
+      "30 000 m³",
+      "3 000 m³",
+      "3 милиони m³"
+    ],
+    "explanation": "10 000 000 · 0,03.",
+    "en": {
+      "question": "30 mm of rain falls on a 10 km² basin. How much water is that?",
+      "answer": "300,000 m³",
+      "wrong": [
+        "30,000 m³",
+        "3,000 m³",
+        "3 million m³"
+      ],
+      "explanation": "10,000,000 · 0.03."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "„Поплава од 100 години“ има веројатност секоја година од:",
+    "answer": "1%",
+    "wrong": [
+      "10%",
+      "100%",
+      "0,1%"
+    ],
+    "explanation": "Може да се случи и две години едноподруго.",
+    "en": {
+      "question": "A \"100-year flood\" has a yearly probability of:",
+      "answer": "1%",
+      "wrong": [
+        "10%",
+        "100%",
+        "0.1%"
+      ],
+      "explanation": "It can happen two years in a row."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Температурата пораснала од −15 °C на 9 °C за 4 часа. Колкав е просечниот пораст на час?",
+    "answer": "6 °C",
+    "wrong": [
+      "4 °C",
+      "1,5 °C",
+      "2,4 °C"
+    ],
+    "explanation": "24 : 4.",
+    "en": {
+      "question": "The temperature rose from −15 °C to 9 °C in 4 hours. What is the average rise per hour?",
+      "answer": "6 °C",
+      "wrong": [
+        "4 °C",
+        "1.5 °C",
+        "2.4 °C"
+      ],
+      "explanation": "24 ÷ 4."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Ако веројатноста за дожд е 40% секој од два независни дена, колкава е веројатноста да нема дожд?",
+    "answer": "36%",
+    "wrong": [
+      "20%",
+      "60%",
+      "16%"
+    ],
+    "explanation": "0,6 · 0,6.",
+    "en": {
+      "question": "The chance of rain is 40% on each of two independent days. What is the chance of no rain at all?",
+      "answer": "36%",
+      "wrong": [
+        "20%",
+        "60%",
+        "16%"
+      ],
+      "explanation": "0.6 · 0.6."
+    }
+  },
+  {
+    "category": "Прогнозирање",
+    "question": "Кој научник со едноставен модел открил дека времето е хаотичен систем?",
+    "answer": "Едвард Лоренц",
+    "wrong": [
+      "Милутин Миланковиќ",
+      "Владимир Кепен",
+      "Гаспар Кориолис"
+    ],
+    "explanation": "„Ефект на пеперутка“, 1963 година.",
+    "en": {
+      "question": "Who found with a simple model that weather is chaotic?",
+      "answer": "Edward Lorenz",
+      "wrong": [
+        "Milutin Milanković",
+        "Wladimir Köppen",
+        "Gaspard Coriolis"
+      ],
+      "explanation": "The \"butterfly effect\", 1963."
+    }
+  },
+  {
+    "category": "Прогнозирање",
+    "question": "Ансамбл-прогноза значи:",
+    "answer": "повеќе симулации со малку различни почетни услови",
+    "wrong": [
+      "прогноза од еден експерт",
+      "прогноза за оркестар",
+      "мерење со еден балон"
+    ],
+    "explanation": "Покажува колку е прогнозата сигурна.",
+    "en": {
+      "question": "An ensemble forecast means:",
+      "answer": "many runs with slightly different starting conditions",
+      "wrong": [
+        "one expert's forecast",
+        "a forecast for an orchestra",
+        "one balloon's data"
+      ],
+      "explanation": "It shows how certain a forecast is."
+    }
+  },
+  {
+    "category": "Прогнозирање",
+    "question": "Кој англиски научник во 1922 година предложил бројчена прогноза со илјадници „сметачи“?",
+    "answer": "Луис Фрај Ричардсон",
+    "wrong": [
+      "Роберт Фицрој",
+      "Лук Хауард",
+      "Џон Далтон"
+    ],
+    "explanation": "Неговата прва рачна прогноза не успеала.",
+    "en": {
+      "question": "Which English scientist proposed numerical forecasting with thousands of human computers in 1922?",
+      "answer": "Lewis Fry Richardson",
+      "wrong": [
+        "Robert FitzRoy",
+        "Luke Howard",
+        "John Dalton"
+      ],
+      "explanation": "His first hand-made forecast failed."
+    }
+  },
+  {
+    "category": "Прогнозирање",
+    "question": "Група норвешки метеоролози околу Бјеркнес по Првата светска војна го вовела поимот:",
+    "answer": "фронт",
+    "wrong": [
+      "торнадо",
+      "барометар",
+      "монсун"
+    ],
+    "explanation": "По аналогија со воените фронтови.",
+    "en": {
+      "question": "After the First World War, Bjerknes's Norwegian group introduced the idea of the:",
+      "answer": "front",
+      "wrong": [
+        "tornado",
+        "barometer",
+        "monsoon"
+      ],
+      "explanation": "By analogy with battle fronts."
+    }
+  },
+  {
+    "category": "Прогнозирање",
+    "question": "Доплеровиот радар, покрај дождот, мери и:",
+    "answer": "движење на капките кон радарот или од него",
+    "wrong": [
+      "боја на небото",
+      "возраст на облакот",
+      "соленост на дождот"
+    ],
+    "explanation": "Открива ротација во бурата.",
+    "en": {
+      "question": "Besides rain, Doppler radar measures:",
+      "answer": "motion of drops towards or away from it",
+      "wrong": [
+        "the colour of the sky",
+        "the cloud's age",
+        "how salty the rain is"
+      ],
+      "explanation": "It reveals rotation in storms."
+    }
+  },
+  {
+    "category": "Прогнозирање",
+    "question": "Што најмногу ја ограничува прогнозата за невреме на повеќе од две недели?",
+    "answer": "Хаосот во атмосферата",
+    "wrong": [
+      "Недостигот на сателити",
+      "Брзината на светлината",
+      "Бројот на станици на ТВ"
+    ],
+    "explanation": "Тоа е теоретска граница.",
+    "en": {
+      "question": "What mainly limits daily forecasts beyond two weeks?",
+      "answer": "Chaos in the atmosphere",
+      "wrong": [
+        "A shortage of satellites",
+        "The speed of light",
+        "The number of stations on TV"
+      ],
+      "explanation": "It is a theoretical limit."
+    }
+  },
+  {
+    "category": "Вода во воздухот",
+    "question": "При пораст од 1 °C воздухот може да прими повеќе пареа за околу:",
+    "answer": "7%",
+    "wrong": [
+      "1%",
+      "50%",
+      "0,1%"
+    ],
+    "explanation": "Клаузиус–Клапејронова равенка.",
+    "en": {
+      "question": "For each 1 °C of warming, air can hold about this much more vapour:",
+      "answer": "7%",
+      "wrong": [
+        "1%",
+        "50%",
+        "0.1%"
+      ],
+      "explanation": "The Clausius–Clapeyron relation."
+    }
+  },
+  {
+    "category": "Вода во воздухот",
+    "question": "Бержероновиот процес објаснува зошто во мешан облак:",
+    "answer": "ледените кристали растат на сметка на капките",
+    "wrong": [
+      "капките се претвораат во песок",
+      "се губи полнежот",
+      "снегот станува зелен"
+    ],
+    "explanation": "Притисокот на пареа над мраз е помал.",
+    "en": {
+      "question": "The Bergeron process explains why in a mixed cloud:",
+      "answer": "ice crystals grow at the expense of droplets",
+      "wrong": [
+        "drops turn into sand",
+        "charge disappears",
+        "the cloud turns green"
+      ],
+      "explanation": "Vapour pressure over ice is lower."
+    }
+  },
+  {
+    "category": "Вода во воздухот",
+    "question": "Суперладна вода е:",
+    "answer": "течна вода под 0 °C",
+    "wrong": [
+      "мраз над 0 °C",
+      "вода со сол",
+      "пареа под притисок"
+    ],
+    "explanation": "Мрзне при допир, на пример на авион.",
+    "en": {
+      "question": "Supercooled water is:",
+      "answer": "liquid water below 0 °C",
+      "wrong": [
+        "ice above 0 °C",
+        "salty water",
+        "vapour under pressure"
+      ],
+      "explanation": "It freezes on contact, for example on a plane."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Објектно програмирање",
+    "question": "Која е главната разлика меѓу апстрактна класа и интерфејс?",
+    "answer": "Класа може да имплементира повеќе интерфејси, а да наследи само една класа",
+    "wrong": [
+      "Интерфејсот може да има конструктор и приватни полиња, а апстрактната класа не може",
+      "Апстрактната класа мора да има само апстрактни методи, а интерфејсот не мора",
+      "Интерфејсот се создава со new, а апстрактната класа само преку статички метод"
+    ],
+    "explanation": "Од Java 8 интерфејсите може да имаат и `default` методи со тело.",
+    "en": {
+      "question": "What is the main difference between an abstract class and an interface?",
+      "answer": "A class can implement many interfaces but extend only one class",
+      "wrong": [
+        "An interface can have a constructor and private fields, but an abstract class cannot",
+        "An abstract class may have only abstract methods, while an interface need not",
+        "An interface is created with new, an abstract class only through a static method"
+      ],
+      "explanation": "Since Java 8 interfaces can also have `default` methods with a body."
+    }
+  },
+  {
+    "category": "Објектно програмирање",
+    "question": "Што прави анотацијата `@Override`?",
+    "answer": "Компајлерот проверува дали методот навистина заменува наследен",
+    "wrong": [
+      "Методот се извршува пред сите други методи од класата",
+      "Методот станува достапен и надвор од пакетот",
+      "Дозволува два методи со исто име и исти параметри"
+    ],
+    "explanation": "Ако името е погрешно напишано, грешката се открива веднаш.",
+    "en": {
+      "question": "What does the `@Override` annotation do?",
+      "answer": "The compiler checks that the method really overrides an inherited one",
+      "wrong": [
+        "The method runs before all other methods of the class",
+        "The method becomes available outside the package",
+        "It allows two methods with the same name and parameters"
+      ],
+      "explanation": "If the name is misspelled, the error is found at once."
+    }
+  },
+  {
+    "category": "Објектно програмирање",
+    "question": "Што е преоптоварување (overloading)?",
+    "answer": "Методи со исто име, но различни параметри",
+    "wrong": [
+      "Метод што се повикува самиот себе повеќепати",
+      "Подкласа што го заменува методот на надкласата",
+      "Метод што е премногу долг за еден екран"
+    ],
+    "explanation": "Кој метод ќе се повика се одлучува според типовите на аргументите при преведувањето.",
+    "en": {
+      "question": "What is overloading?",
+      "answer": "Methods with the same name but different parameters",
+      "wrong": [
+        "A method that calls itself several times",
+        "A subclass that replaces a superclass method",
+        "A method that is too long for one screen"
+      ],
+      "explanation": "The method to call is chosen by the argument types at compile time."
+    }
+  },
+  {
+    "category": "Објектно програмирање",
+    "question": "Што ќе се испечати?\n```\nclass A { void f() { System.out.print(\"A\"); } }\nclass B extends A {\n    void f() { super.f(); System.out.print(\"B\"); }\n}\nnew B().f();\n```",
+    "answer": "AB",
+    "wrong": [
+      "B",
+      "A",
+      "BA"
+    ],
+    "explanation": "`super.f()` прво ја извршува верзијата од надкласата.",
+    "en": {
+      "question": "What is printed?\n```\nclass A { void f() { System.out.print(\"A\"); } }\nclass B extends A {\n    void f() { super.f(); System.out.print(\"B\"); }\n}\nnew B().f();\n```",
+      "answer": "AB",
+      "wrong": [
+        "B",
+        "A",
+        "BA"
+      ],
+      "explanation": "`super.f()` first runs the superclass version."
+    }
+  },
+  {
+    "category": "Објектно програмирање",
+    "question": "Кој модификатор го прави методот достапен во подкласите и во истиот пакет, но не секаде?",
+    "answer": "`protected`",
+    "wrong": [
+      "`private`",
+      "`public`",
+      "`final`"
+    ],
+    "explanation": "Без модификатор методот е достапен само во истиот пакет.",
+    "en": {
+      "question": "Which modifier makes a method available to subclasses and the same package, but not everywhere?",
+      "answer": "`protected`",
+      "wrong": [
+        "`private`",
+        "`public`",
+        "`final`"
+      ],
+      "explanation": "With no modifier a method is available only within the same package."
+    }
+  },
+  {
+    "category": "Објектно програмирање",
+    "question": "Што значи `final` пред класа?",
+    "answer": "Класата не може да се наследи",
+    "wrong": [
+      "Класата нема методи",
+      "Од класата се создава само еден објект",
+      "Полињата на класата се нула"
+    ],
+    "explanation": "Такви се, на пример, `String` и `Integer`.",
+    "en": {
+      "question": "What does `final` before a class mean?",
+      "answer": "The class cannot be extended",
+      "wrong": [
+        "The class has no methods",
+        "Only one object of the class can be created",
+        "The fields of the class are zero"
+      ],
+      "explanation": "`String` and `Integer`, for example, are such classes."
+    }
+  },
+  {
+    "category": "Објектно програмирање",
+    "question": "Што е `record Tocka(int x, int y)`?",
+    "answer": "Кратка класа за непроменливи податоци со готови методи",
+    "wrong": [
+      "Метод со два параметри што враќа низа од два броја",
+      "Интерфејс што мора да го имплементираат сите точки",
+      "Променлива што чува најмногу две вредности"
+    ],
+    "explanation": "Компајлерот сам додава конструктор, `equals`, `hashCode` и `toString`.",
+    "en": {
+      "question": "What is `record Point(int x, int y)`?",
+      "answer": "A concise class for immutable data with ready-made methods",
+      "wrong": [
+        "A method with two parameters that returns an array of two numbers",
+        "An interface that all points must implement",
+        "A variable that stores at most two values"
+      ],
+      "explanation": "The compiler adds the constructor, `equals`, `hashCode` and `toString`."
+    }
+  },
+  {
+    "category": "Колекции",
+    "question": "Која колекција не дозволува дупликати?",
+    "answer": "`HashSet`",
+    "wrong": [
+      "`ArrayList`",
+      "`LinkedList`",
+      "`ArrayDeque`"
+    ],
+    "explanation": "`add` враќа `false` ако елементот веќе постои.",
+    "en": {
+      "question": "Which collection does not allow duplicates?",
+      "answer": "`HashSet`",
+      "wrong": [
+        "`ArrayList`",
+        "`LinkedList`",
+        "`ArrayDeque`"
+      ],
+      "explanation": "`add` returns `false` if the element already exists."
+    }
+  },
+  {
+    "category": "Колекции",
+    "question": "Што враќа `m.get(\"x\")` кај `HashMap` ако клучот не постои?",
+    "answer": "null",
+    "wrong": [
+      "0",
+      "Исклучок",
+      "\"x\""
+    ],
+    "explanation": "За стандардна вредност се користи `getOrDefault(\"x\", 0)`.",
+    "en": {
+      "question": "What does `m.get(\"x\")` return for a `HashMap` if the key does not exist?",
+      "answer": "null",
+      "wrong": [
+        "0",
+        "An exception",
+        "\"x\""
+      ],
+      "explanation": "Use `getOrDefault(\"x\", 0)` for a default value."
+    }
+  },
+  {
+    "category": "Колекции",
+    "question": "Која мапа ги чува клучевите подредени?",
+    "answer": "`TreeMap`",
+    "wrong": [
+      "`HashMap`",
+      "`Hashtable`",
+      "`IdentityHashMap`"
+    ],
+    "explanation": "Внатре е црвено-црно дрво, па операциите се O(log n).",
+    "en": {
+      "question": "Which map keeps its keys sorted?",
+      "answer": "`TreeMap`",
+      "wrong": [
+        "`HashMap`",
+        "`Hashtable`",
+        "`IdentityHashMap`"
+      ],
+      "explanation": "It is a red-black tree inside, so operations take O(log n)."
+    }
+  },
+  {
+    "category": "Колекции",
+    "question": "Што ќе се испечати?\n```\nMap<String, Integer> m = new HashMap<>();\nm.put(\"a\", 1);\nm.put(\"a\", 2);\nSystem.out.println(m.size() + \" \" + m.get(\"a\"));\n```",
+    "answer": "1 2",
+    "wrong": [
+      "2 1",
+      "2 2",
+      "1 1"
+    ],
+    "explanation": "Вториот `put` со ист клуч ја заменува вредноста.",
+    "en": {
+      "question": "What is printed?\n```\nMap<String, Integer> m = new HashMap<>();\nm.put(\"a\", 1);\nm.put(\"a\", 2);\nSystem.out.println(m.size() + \" \" + m.get(\"a\"));\n```",
+      "answer": "1 2",
+      "wrong": [
+        "2 1",
+        "2 2",
+        "1 1"
+      ],
+      "explanation": "The second `put` with the same key replaces the value."
+    }
+  },
+  {
+    "category": "Колекции",
+    "question": "Зошто се пишува `List<Integer>`, а не `List<int>`?",
+    "answer": "Генеричките типови работат само со објекти",
+    "wrong": [
+      "int зафаќа повеќе меморија",
+      "Integer е побрз од int",
+      "int не може да биде негативен"
+    ],
+    "explanation": "Java автоматски ги претвора вредностите меѓу `int` и `Integer` (autoboxing).",
+    "en": {
+      "question": "Why do we write `List<Integer>` and not `List<int>`?",
+      "answer": "Generic types work only with objects",
+      "wrong": [
+        "int takes more memory",
+        "Integer is faster than int",
+        "int cannot be negative"
+      ],
+      "explanation": "Java converts between `int` and `Integer` automatically (autoboxing)."
+    }
+  },
+  {
+    "category": "Колекции",
+    "question": "Што се случува со `List.of(1, 2).add(3)`?",
+    "answer": "Се фрла UnsupportedOperationException",
+    "wrong": [
+      "Листата станува [1, 2, 3]",
+      "Кодот не се преведува",
+      "Се враќа false"
+    ],
+    "explanation": "`List.of` создава непроменлива листа.",
+    "en": {
+      "question": "What happens with `List.of(1, 2).add(3)`?",
+      "answer": "An UnsupportedOperationException is thrown",
+      "wrong": [
+        "The list becomes [1, 2, 3]",
+        "The code does not compile",
+        "false is returned"
+      ],
+      "explanation": "`List.of` creates an immutable list."
+    }
+  },
+  {
+    "category": "Колекции",
+    "question": "Што ќе остане во листата?\n```\nList<Integer> l = new ArrayList<>(List.of(5, 3, 7));\nl.remove(1);\n```",
+    "answer": "[5, 7]",
+    "wrong": [
+      "[5, 3]",
+      "[3, 7]",
+      "[5, 3, 7]"
+    ],
+    "explanation": "`remove(int)` брише според индекс, па исчезнува елементот на место 1. За вредност: `remove(Integer.valueOf(3))`.",
+    "en": {
+      "question": "What remains in the list?\n```\nList<Integer> l = new ArrayList<>(List.of(5, 3, 7));\nl.remove(1);\n```",
+      "answer": "[5, 7]",
+      "wrong": [
+        "[5, 3]",
+        "[3, 7]",
+        "[5, 3, 7]"
+      ],
+      "explanation": "`remove(int)` removes by index, so the element at position 1 goes. To remove a value: `remove(Integer.valueOf(3))`."
+    }
+  },
+  {
+    "category": "Исклучоци",
+    "question": "Која е разликата меѓу `throw` и `throws`?",
+    "answer": "throw фрла исклучок, throws најавува во заглавието на методот",
+    "wrong": [
+      "throws фрла исклучок, throw го фаќа",
+      "throw е за грешки во мрежа, throws за датотеки",
+      "Нема разлика"
+    ],
+    "explanation": "На пример: `void citaj() throws IOException { throw new IOException(); }`.",
+    "en": {
+      "question": "What is the difference between `throw` and `throws`?",
+      "answer": "throw raises an exception, throws declares it in the method header",
+      "wrong": [
+        "throws raises an exception, throw catches it",
+        "throw is for network errors, throws for files",
+        "There is no difference"
+      ],
+      "explanation": "For example: `void read() throws IOException { throw new IOException(); }`."
+    }
+  },
+  {
+    "category": "Исклучоци",
+    "question": "Кој од овие исклучоци мора да се фати или најави?",
+    "answer": "`IOException`",
+    "wrong": [
+      "`NullPointerException`",
+      "`ArithmeticException`",
+      "`IllegalArgumentException`"
+    ],
+    "explanation": "Проверените исклучоци не наследуваат од `RuntimeException`.",
+    "en": {
+      "question": "Which of these exceptions must be caught or declared?",
+      "answer": "`IOException`",
+      "wrong": [
+        "`NullPointerException`",
+        "`ArithmeticException`",
+        "`IllegalArgumentException`"
+      ],
+      "explanation": "Checked exceptions do not extend `RuntimeException`."
+    }
+  },
+  {
+    "category": "Исклучоци",
+    "question": "Што ќе се испечати?\n```\ntry {\n    int x = 5 / 0;\n    System.out.print(\"A\");\n} catch (ArithmeticException e) {\n    System.out.print(\"B\");\n} finally {\n    System.out.print(\"C\");\n} \n```",
+    "answer": "BC",
+    "wrong": [
+      "ABC",
+      "B",
+      "AC"
+    ],
+    "explanation": "Делењето со нула го прескокнува остатокот од `try`; `finally` секогаш се извршува.",
+    "en": {
+      "question": "What is printed?\n```\ntry {\n    int x = 5 / 0;\n    System.out.print(\"A\");\n} catch (ArithmeticException e) {\n    System.out.print(\"B\");\n} finally {\n    System.out.print(\"C\");\n} \n```",
+      "answer": "BC",
+      "wrong": [
+        "ABC",
+        "B",
+        "AC"
+      ],
+      "explanation": "Division by zero skips the rest of `try`; `finally` always runs."
+    }
+  },
+  {
+    "category": "Исклучоци",
+    "question": "Што овозможува `try (var in = new FileReader(\"a.txt\"))`?",
+    "answer": "Ресурсот се затвора автоматски",
+    "wrong": [
+      "Датотеката се чита без исклучоци",
+      "Датотеката се создава ако не постои",
+      "Читањето се повторува при грешка"
+    ],
+    "explanation": "Ова е try-with-resources и работи со секој `AutoCloseable`.",
+    "en": {
+      "question": "What does `try (var in = new FileReader(\"a.txt\"))` provide?",
+      "answer": "The resource is closed automatically",
+      "wrong": [
+        "The file is read without exceptions",
+        "The file is created if missing",
+        "Reading is retried on error"
+      ],
+      "explanation": "This is try-with-resources and works with any `AutoCloseable`."
+    }
+  },
+  {
+    "category": "Исклучоци",
+    "question": "Зошто `catch (Exception e)` мора да е по `catch (IOException e)`?",
+    "answer": "Инаку поспецифичниот блок никогаш не би се извршил",
+    "wrong": [
+      "Блоковите се подредуваат по азбука",
+      "IOException е надкласа на Exception",
+      "Exception не може да се фати прв пат"
+    ],
+    "explanation": "Компајлерот јавува грешка ако поопштиот тип е прв.",
+    "en": {
+      "question": "Why must `catch (Exception e)` come after `catch (IOException e)`?",
+      "answer": "Otherwise the more specific block could never run",
+      "wrong": [
+        "Blocks are ordered alphabetically",
+        "IOException is a superclass of Exception",
+        "Exception cannot be caught the first time"
+      ],
+      "explanation": "The compiler reports an error if the more general type comes first."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nString s = \"abc\";\ns.toUpperCase();\nSystem.out.println(s);\n```",
+    "answer": "abc",
+    "wrong": [
+      "ABC",
+      "cba",
+      "null"
+    ],
+    "explanation": "Текстовите се непроменливи; резултатот мора да се зачува: `s = s.toUpperCase();`.",
+    "en": {
+      "question": "What is printed?\n```\nString s = \"abc\";\ns.toUpperCase();\nSystem.out.println(s);\n```",
+      "answer": "abc",
+      "wrong": [
+        "ABC",
+        "cba",
+        "null"
+      ],
+      "explanation": "Strings are immutable; the result must be stored: `s = s.toUpperCase();`."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nint x = 10;\nx -= 3 - 1;\nSystem.out.println(x);\n```",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "7",
+      "12"
+    ],
+    "explanation": "Прво се пресметува десната страна (2), па 10 − 2 = 8.",
+    "en": {
+      "question": "What is printed?\n```\nint x = 10;\nx -= 3 - 1;\nSystem.out.println(x);\n```",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "7",
+        "12"
+      ],
+      "explanation": "The right side is computed first (2), then 10 − 2 = 8."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nSystem.out.println(1 + 2 + \"3\" + 4 + 5);\n```",
+    "answer": "3345",
+    "wrong": [
+      "12345",
+      "339",
+      "15"
+    ],
+    "explanation": "До првиот текст се собираат броеви (3), а потоа сè се допишува.",
+    "en": {
+      "question": "What is printed?\n```\nSystem.out.println(1 + 2 + \"3\" + 4 + 5);\n```",
+      "answer": "3345",
+      "wrong": [
+        "12345",
+        "339",
+        "15"
+      ],
+      "explanation": "Numbers are added until the first string (3), and then everything is appended."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nchar c = 'a';\nc++;\nSystem.out.println(c);\n```",
+    "answer": "b",
+    "wrong": [
+      "a",
+      "98",
+      "Грешка"
+    ],
+    "explanation": "`char` е бројчен тип, па `c++` преминува на следниот знак.",
+    "en": {
+      "question": "What is printed?\n```\nchar c = 'a';\nc++;\nSystem.out.println(c);\n```",
+      "answer": "b",
+      "wrong": [
+        "a",
+        "98",
+        "An error"
+      ],
+      "explanation": "`char` is a numeric type, so `c++` moves to the next character."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nint day = 2;\nswitch (day) {\n    case 1: System.out.print(\"A\");\n    case 2: System.out.print(\"B\");\n    case 3: System.out.print(\"C\");\n} \n```",
+    "answer": "BC",
+    "wrong": [
+      "B",
+      "ABC",
+      "C"
+    ],
+    "explanation": "Без `break` извршувањето продолжува во следните случаи.",
+    "en": {
+      "question": "What is printed?\n```\nint day = 2;\nswitch (day) {\n    case 1: System.out.print(\"A\");\n    case 2: System.out.print(\"B\");\n    case 3: System.out.print(\"C\");\n} \n```",
+      "answer": "BC",
+      "wrong": [
+        "B",
+        "ABC",
+        "C"
+      ],
+      "explanation": "Without `break` execution falls through into the following cases."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nstatic void f(int[] a, int b) { a[0] = 9; b = 9; }\nint[] a = {1};\nint b = 1;\nf(a, b);\nSystem.out.println(a[0] + \" \" + b);\n```",
+    "answer": "9 1",
+    "wrong": [
+      "9 9",
+      "1 1",
+      "1 9"
+    ],
+    "explanation": "Се предава копија на референцата и копија на бројот; содржината на низата е заедничка.",
+    "en": {
+      "question": "What is printed?\n```\nstatic void f(int[] a, int b) { a[0] = 9; b = 9; }\nint[] a = {1};\nint b = 1;\nf(a, b);\nSystem.out.println(a[0] + \" \" + b);\n```",
+      "answer": "9 1",
+      "wrong": [
+        "9 9",
+        "1 1",
+        "1 9"
+      ],
+      "explanation": "A copy of the reference and a copy of the number are passed; the array contents are shared."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nint s = 0;\nfor (int i = 1; i <= 10; i += 3) s += i;\nSystem.out.println(s);\n```",
+    "answer": "22",
+    "wrong": [
+      "55",
+      "12",
+      "18"
+    ],
+    "explanation": "i е 1, 4, 7, 10, а збирот 22.",
+    "en": {
+      "question": "What is printed?\n```\nint s = 0;\nfor (int i = 1; i <= 10; i += 3) s += i;\nSystem.out.println(s);\n```",
+      "answer": "22",
+      "wrong": [
+        "55",
+        "12",
+        "18"
+      ],
+      "explanation": "i is 1, 4, 7, 10, and the sum is 22."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа `\"a,b,,c\".split(\",\").length`?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "2"
+    ],
+    "explanation": "Празниот дел меѓу двете запирки се брои; само празните делови на крајот се отфрлаат.",
+    "en": {
+      "question": "What does `\"a,b,,c\".split(\",\").length` give?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "2"
+      ],
+      "explanation": "The empty part between the two commas counts; only trailing empty parts are dropped."
+    }
+  },
+  {
+    "category": "Ламбди и текови",
+    "question": "Што е `x -> x * 2` во Java?",
+    "answer": "Ламбда израз",
+    "wrong": [
+      "Споредба",
+      "Покажувач",
+      "Коментар"
+    ],
+    "explanation": "Може да се додели на функциски интерфејс, на пример `Function<Integer, Integer>`.",
+    "en": {
+      "question": "What is `x -> x * 2` in Java?",
+      "answer": "A lambda expression",
+      "wrong": [
+        "A comparison",
+        "A pointer",
+        "A comment"
+      ],
+      "explanation": "It can be assigned to a functional interface such as `Function<Integer, Integer>`."
+    }
+  },
+  {
+    "category": "Ламбди и текови",
+    "question": "Што прави `filter` кај текови (Stream)?",
+    "answer": "Ги задржува само елементите што го исполнуваат условот",
+    "wrong": [
+      "Ги подредува елементите",
+      "Го менува секој елемент",
+      "Ги брои елементите"
+    ],
+    "explanation": "За менување на секој елемент служи `map`.",
+    "en": {
+      "question": "What does `filter` do in streams?",
+      "answer": "It keeps only elements that meet the condition",
+      "wrong": [
+        "It sorts the elements",
+        "It changes every element",
+        "It counts the elements"
+      ],
+      "explanation": "`map` is used to change every element."
+    }
+  },
+  {
+    "category": "Ламбди и текови",
+    "question": "Колку е резултатот?\n```\nList.of(1, 2, 3, 4).stream()\n    .mapToInt(x -> x)\n    .filter(x -> x > 2)\n    .sum();\n```",
+    "answer": "7",
+    "wrong": [
+      "10",
+      "2",
+      "3"
+    ],
+    "explanation": "Остануваат 3 и 4, а нивниот збир е 7.",
+    "en": {
+      "question": "What is the result?\n```\nList.of(1, 2, 3, 4).stream()\n    .mapToInt(x -> x)\n    .filter(x -> x > 2)\n    .sum();\n```",
+      "answer": "7",
+      "wrong": [
+        "10",
+        "2",
+        "3"
+      ],
+      "explanation": "3 and 4 remain, and their sum is 7."
+    }
+  },
+  {
+    "category": "Ламбди и текови",
+    "question": "Што претставува `Optional<User>`?",
+    "answer": "Вредност што можеби ја нема",
+    "wrong": [
+      "Листа од корисници",
+      "Корисник без име",
+      "Грешка при читање"
+    ],
+    "explanation": "Така јасно се кажува дека резултатот може да недостига, наместо да се враќа `null`.",
+    "en": {
+      "question": "What does `Optional<User>` represent?",
+      "answer": "A value that may be absent",
+      "wrong": [
+        "A list of users",
+        "A user without a name",
+        "A read error"
+      ],
+      "explanation": "It makes explicit that a result may be missing, instead of returning `null`."
+    }
+  },
+  {
+    "category": "Ламбди и текови",
+    "question": "На што е еднакво `list.forEach(System.out::println)`?",
+    "answer": "`list.forEach(x -> System.out.println(x))`",
+    "wrong": [
+      "`System.out.println(list.size())`",
+      "`list.println()`",
+      "`for (;;) list.next()`"
+    ],
+    "explanation": "`System.out::println` е референца кон метод.",
+    "en": {
+      "question": "What is `list.forEach(System.out::println)` equivalent to?",
+      "answer": "`list.forEach(x -> System.out.println(x))`",
+      "wrong": [
+        "`System.out.println(list.size())`",
+        "`list.println()`",
+        "`for (;;) list.next()`"
+      ],
+      "explanation": "`System.out::println` is a method reference."
+    }
+  },
+  {
+    "category": "Алатки и добра практика",
+    "question": "За што служи Maven?",
+    "answer": "За градење на проектот и управување со библиотеки",
+    "wrong": [
+      "За цртање дијаграми",
+      "За следење на верзии на кодот",
+      "За пишување SQL"
+    ],
+    "explanation": "Зависностите се наведуваат во `pom.xml`; слична алатка е Gradle.",
+    "en": {
+      "question": "What is Maven for?",
+      "answer": "Building a project and managing its libraries",
+      "wrong": [
+        "Drawing diagrams",
+        "Tracking versions of code",
+        "Writing SQL"
+      ],
+      "explanation": "Dependencies are listed in `pom.xml`; Gradle is a similar tool."
+    }
+  },
+  {
+    "category": "Алатки и добра практика",
+    "question": "Која библиотека најчесто се користи за единечни тестови во Java?",
+    "answer": "JUnit",
+    "wrong": [
+      "Jackson",
+      "Hibernate",
+      "Lombok"
+    ],
+    "explanation": "Тест-методите се означуваат со `@Test`.",
+    "en": {
+      "question": "Which library is most often used for unit tests in Java?",
+      "answer": "JUnit",
+      "wrong": [
+        "Jackson",
+        "Hibernate",
+        "Lombok"
+      ],
+      "explanation": "Test methods are marked with `@Test`."
+    }
+  },
+  {
+    "category": "Алатки и добра практика",
+    "question": "Зошто во циклус се препорачува `StringBuilder` наместо `s += x`?",
+    "answer": "Не се создава нов текст при секој чекор",
+    "wrong": [
+      "Резултатот е пократок",
+      "Текстот се проверува за грешки",
+      "StringBuilder користи помала азбука"
+    ],
+    "explanation": "Со `+=` секој пат се копира целиот дотогашен текст.",
+    "en": {
+      "question": "Why is `StringBuilder` recommended in a loop instead of `s += x`?",
+      "answer": "No new string is created at every step",
+      "wrong": [
+        "The result is shorter",
+        "The text is checked for errors",
+        "StringBuilder uses a smaller alphabet"
+      ],
+      "explanation": "With `+=` the whole text so far is copied each time."
+    }
+  },
+  {
+    "category": "Алатки и добра практика",
+    "question": "Што содржи JAR датотека?",
+    "answer": "Преведени класи и ресурси на програмата",
+    "wrong": [
+      "Само изворниот код и коментарите на програмата",
+      "Виртуелната машина и оперативниот систем",
+      "Дневникот на грешки од последното извршување"
+    ],
+    "explanation": "Тоа е ZIP архива што може да се стартува со `java -jar`.",
+    "en": {
+      "question": "What does a JAR file contain?",
+      "answer": "The program's compiled classes and resources",
+      "wrong": [
+        "Only the program's source code and comments",
+        "The virtual machine and operating system",
+        "The error log from the last run"
+      ],
+      "explanation": "It is a ZIP archive that can be started with `java -jar`."
+    }
+  },
+  {
+    "category": "Алатки и добра практика",
+    "question": "Што прави `@Autowired` или конструктор со зависности во Spring?",
+    "answer": "Рамката сама ги внесува потребните објекти",
+    "wrong": [
+      "Ја стартува базата",
+      "Го преведува кодот",
+      "Ја чисти меморијата"
+    ],
+    "explanation": "Ова е вбризгување зависности, основна идеја во Spring.",
+    "en": {
+      "question": "What does `@Autowired` or a constructor with dependencies do in Spring?",
+      "answer": "The framework supplies the needed objects itself",
+      "wrong": [
+        "It starts the database",
+        "It compiles the code",
+        "It cleans the memory"
+      ],
+      "explanation": "This is dependency injection, a core idea of Spring."
+    }
+  },
+  {
+    "category": "Генерика и набројувања",
+    "question": "Што овозможува `class Kutija<T>`?",
+    "answer": "Иста класа за различни типови со проверка при преведување",
+    "wrong": [
+      "Класа од која може да се создаде најмногу еден објект",
+      "Класа чии методи се извршуваат во посебна нишка",
+      "Класа што може да чува само текстови и броеви"
+    ],
+    "explanation": "`Kutija<String>` не дозволува да се стави број.",
+    "en": {
+      "question": "What does `class Box<T>` allow?",
+      "answer": "One class for different types with compile-time checks",
+      "wrong": [
+        "A class of which at most one object can be created",
+        "A class whose methods run in a separate thread",
+        "A class that can store only texts and numbers"
+      ],
+      "explanation": "`Box<String>` does not allow a number to be put in."
+    }
+  },
+  {
+    "category": "Генерика и набројувања",
+    "question": "Кога е најприроден `enum`?",
+    "answer": "За фиксен список вредности, на пример денови во неделата",
+    "wrong": [
+      "За броеви од 1 до милион",
+      "За податоци внесени од корисник",
+      "За текстови на повеќе јазици"
+    ],
+    "explanation": "Компајлерот тогаш не дозволува непостоечка вредност.",
+    "en": {
+      "question": "When is an `enum` most natural?",
+      "answer": "For a fixed list of values, such as days of the week",
+      "wrong": [
+        "For numbers from 1 to a million",
+        "For data entered by a user",
+        "For texts in several languages"
+      ],
+      "explanation": "The compiler then does not allow a non-existent value."
+    }
+  },
+  {
+    "category": "Генерика и набројувања",
+    "question": "Што враќа `Den.PON.ordinal()` за `enum Den { PON, VTO, SRE }`?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "\"PON\"",
+      "3"
+    ],
+    "explanation": "`ordinal` е редниот број, почнувајќи од 0; името го дава `name()`.",
+    "en": {
+      "question": "What does `Day.MON.ordinal()` return for `enum Day { MON, TUE, WED }`?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "\"MON\"",
+        "3"
+      ],
+      "explanation": "`ordinal` is the position starting from 0; `name()` gives the name."
+    }
+  },
+  {
+    "category": "Генерика и набројувања",
+    "question": "Што значи `List<? extends Number>`?",
+    "answer": "Листа од некој тип што е Number или негова подкласа",
+    "wrong": [
+      "Листа што прима само Number",
+      "Листа со непозната должина",
+      "Листа од надкласи на Number"
+    ],
+    "explanation": "Од таква листа може безбедно да се читаат `Number`, но не може да се додава.",
+    "en": {
+      "question": "What does `List<? extends Number>` mean?",
+      "answer": "A list of some type that is Number or a subclass",
+      "wrong": [
+        "A list that accepts only Number",
+        "A list of unknown length",
+        "A list of superclasses of Number"
+      ],
+      "explanation": "You can safely read `Number` from such a list, but not add to it."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "Што значи `static` кај метод?",
+    "answer": "Методот се повикува преку класата, без објект",
+    "wrong": [
+      "Методот не може да се менува",
+      "Методот се извршува само еднаш",
+      "Методот нема параметри"
+    ],
+    "explanation": "На пример `Math.sqrt(9)`; во таков метод нема `this`.",
+    "en": {
+      "question": "What does `static` mean for a method?",
+      "answer": "It is called on the class, without an object",
+      "wrong": [
+        "The method cannot be changed",
+        "The method runs only once",
+        "The method has no parameters"
+      ],
+      "explanation": "For example `Math.sqrt(9)`; there is no `this` in such a method."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "Што прима методот `static int zbir(int... x)`?",
+    "answer": "Произволен број цели броеви",
+    "wrong": [
+      "Точно три броја",
+      "Само една низа со должина 3",
+      "Децимални броеви"
+    ],
+    "explanation": "Внатре `x` е обична низа, па може да се повика и `zbir()` и `zbir(1, 2, 3)`.",
+    "en": {
+      "question": "What does the method `static int sum(int... x)` accept?",
+      "answer": "Any number of integers",
+      "wrong": [
+        "Exactly three numbers",
+        "Only one array of length 3",
+        "Decimal numbers"
+      ],
+      "explanation": "Inside, `x` is an ordinary array, so both `sum()` and `sum(1, 2, 3)` work."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "Кој тип треба за бројот на жители на Земјата (околу 8 милијарди)?",
+    "answer": "`long`",
+    "wrong": [
+      "`int`",
+      "`short`",
+      "`byte`"
+    ],
+    "explanation": "`int` оди најмногу до 2 147 483 647.",
+    "en": {
+      "question": "Which type is needed for the world's population (about 8 billion)?",
+      "answer": "`long`",
+      "wrong": [
+        "`int`",
+        "`short`",
+        "`byte`"
+      ],
+      "explanation": "`int` goes only up to 2,147,483,647."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "Што враќа `b > 0 ? \"plus\" : \"minus\"` за b = −3?",
+    "answer": "\"minus\"",
+    "wrong": [
+      "\"plus\"",
+      "false",
+      "−3"
+    ],
+    "explanation": "Тернарниот оператор ја избира втората вредност кога условот не важи.",
+    "en": {
+      "question": "What does `b > 0 ? \"plus\" : \"minus\"` return for b = −3?",
+      "answer": "\"minus\"",
+      "wrong": [
+        "\"plus\"",
+        "false",
+        "−3"
+      ],
+      "explanation": "The ternary operator picks the second value when the condition is false."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "Што прави `var x = new ArrayList<String>();`?",
+    "answer": "Типот го одредува компајлерот според десната страна",
+    "wrong": [
+      "Променливата може подоцна да смени тип",
+      "Создава глобална променлива",
+      "Создава листа без тип"
+    ],
+    "explanation": "`var` е само пократок запис; x е и понатаму `ArrayList<String>`.",
+    "en": {
+      "question": "What does `var x = new ArrayList<String>();` do?",
+      "answer": "The compiler infers the type from the right side",
+      "wrong": [
+        "The variable can change its type later",
+        "It creates a global variable",
+        "It creates a list with no type"
+      ],
+      "explanation": "`var` is only shorter notation; x is still an `ArrayList<String>`."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "Што треба да се напише за двата објекта `Tocka(1, 2)` да се сметаат за еднакви во `HashSet`?",
+    "answer": "Методите `equals` и `hashCode`",
+    "wrong": [
+      "Само методот `toString`",
+      "Само конструкторот",
+      "Методот `compareTo`"
+    ],
+    "explanation": "Без нив се споредуваат референците, па секој нов објект е различен.",
+    "en": {
+      "question": "What must be written so that two `Point(1, 2)` objects count as equal in a `HashSet`?",
+      "answer": "The methods `equals` and `hashCode`",
+      "wrong": [
+        "Only the method `toString`",
+        "Only the constructor",
+        "The method `compareTo`"
+      ],
+      "explanation": "Without them references are compared, so every new object is different."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "За што служи интерфејсот `Comparable<T>`?",
+    "answer": "За одредување природен редослед на објектите",
+    "wrong": [
+      "За споредба на брзината на методите",
+      "За копирање на објекти",
+      "За печатење на објекти"
+    ],
+    "explanation": "Методот `compareTo` враќа негативен број, нула или позитивен број.",
+    "en": {
+      "question": "What is the interface `Comparable<T>` for?",
+      "answer": "Defining the natural order of objects",
+      "wrong": [
+        "Comparing the speed of methods",
+        "Copying objects",
+        "Printing objects"
+      ],
+      "explanation": "The method `compareTo` returns a negative number, zero or a positive number."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "Како се подредува листа од имиња по должина?",
+    "answer": "`l.sort(Comparator.comparing(String::length))`",
+    "wrong": [
+      "`l.sort(length)`",
+      "`l.orderBy(\"length\")`",
+      "`Collections.length(l)`"
+    ],
+    "explanation": "`Comparator` кажува според што се споредуваат елементите.",
+    "en": {
+      "question": "How do you sort a list of names by length?",
+      "answer": "`l.sort(Comparator.comparing(String::length))`",
+      "wrong": [
+        "`l.sort(length)`",
+        "`l.orderBy(\"length\")`",
+        "`Collections.length(l)`"
+      ],
+      "explanation": "A `Comparator` says what the elements are compared by."
+    }
+  },
+  {
+    "category": "Методи и вредности",
+    "question": "Што прави `Integer.parseInt(\"12a\")`?",
+    "answer": "Фрла NumberFormatException",
+    "wrong": [
+      "Враќа 12",
+      "Враќа 0",
+      "Враќа null"
+    ],
+    "explanation": "Методот бара целиот текст да е број.",
+    "en": {
+      "question": "What does `Integer.parseInt(\"12a\")` do?",
+      "answer": "It throws NumberFormatException",
+      "wrong": [
+        "It returns 12",
+        "It returns 0",
+        "It returns null"
+      ],
+      "explanation": "The method requires the whole text to be a number."
+    }
+  }
+]

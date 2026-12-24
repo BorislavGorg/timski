@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основи на Java",
+    "question": "Со која наредба се печати ред текст во Java?",
+    "answer": "`System.out.println(\"Здраво\");`",
+    "wrong": [
+      "`print(\"Здраво\")`",
+      "`console.log(\"Здраво\");`",
+      "`echo \"Здраво\";`"
+    ],
+    "explanation": "`println` печати и преминува во нов ред, а `print` останува во истиот.",
+    "en": {
+      "question": "Which statement prints a line of text in Java?",
+      "answer": "`System.out.println(\"Hello\");`",
+      "wrong": [
+        "`print(\"Hello\")`",
+        "`console.log(\"Hello\");`",
+        "`echo \"Hello\";`"
+      ],
+      "explanation": "`println` prints and moves to a new line, while `print` stays on the same one."
+    }
+  },
+  {
+    "category": "Основи на Java",
+    "question": "Од кој метод почнува извршувањето на Java програма?",
+    "answer": "`main`",
+    "wrong": [
+      "`start`",
+      "`run`",
+      "`init`"
+    ],
+    "explanation": "Класичниот запис е `public static void main(String[] args)`.",
+    "en": {
+      "question": "Which method does a Java program start from?",
+      "answer": "`main`",
+      "wrong": [
+        "`start`",
+        "`run`",
+        "`init`"
+      ],
+      "explanation": "The classic form is `public static void main(String[] args)`."
+    }
+  },
+  {
+    "category": "Основи на Java",
+    "question": "Со што завршува наредба во Java?",
+    "answer": "Со точка-запирка",
+    "wrong": [
+      "Со точка",
+      "Со нов ред",
+      "Со запирка"
+    ],
+    "explanation": "Компајлерот не ги гледа новите редови, туку знакот `;`.",
+    "en": {
+      "question": "What ends a statement in Java?",
+      "answer": "A semicolon",
+      "wrong": [
+        "A full stop",
+        "A new line",
+        "A comma"
+      ],
+      "explanation": "The compiler looks for the `;` character, not for new lines."
+    }
+  },
+  {
+    "category": "Основи на Java",
+    "question": "Како се викаше компанијата што ја создаде Java?",
+    "answer": "Sun Microsystems",
+    "wrong": [
+      "Microsoft",
+      "IBM",
+      "Apple"
+    ],
+    "explanation": "Тимот на Џејмс Гослинг ја објавил во 1995 година; од 2010 Sun е дел од Oracle.",
+    "en": {
+      "question": "Which company created Java?",
+      "answer": "Sun Microsystems",
+      "wrong": [
+        "Microsoft",
+        "IBM",
+        "Apple"
+      ],
+      "explanation": "James Gosling's team released it in 1995; Sun has been part of Oracle since 2010."
+    }
+  },
+  {
+    "category": "Основи на Java",
+    "question": "Во што се преведува изворниот Java код?",
+    "answer": "Во бајткод (.class)",
+    "wrong": [
+      "Директно во HTML",
+      "Во Python код",
+      "Во слика"
+    ],
+    "explanation": "Бајткодот го извршува виртуелната машина JVM.",
+    "en": {
+      "question": "What is Java source code compiled into?",
+      "answer": "Bytecode (.class)",
+      "wrong": [
+        "HTML directly",
+        "Python code",
+        "An image"
+      ],
+      "explanation": "The bytecode is executed by the virtual machine, the JVM."
+    }
+  },
+  {
+    "category": "Основи на Java",
+    "question": "Што значи слоганот „напиши еднаш, извршувај насекаде“?",
+    "answer": "Ист бајткод работи на секој систем со JVM",
+    "wrong": [
+      "Кодот се пишува само еднаш годишно",
+      "Програмата работи само на интернет",
+      "Кодот се копира на сите компјутери"
+    ],
+    "explanation": "Windows, Linux и macOS имаат своја JVM што го разбира истиот бајткод.",
+    "en": {
+      "question": "What does \"write once, run anywhere\" mean?",
+      "answer": "The same bytecode runs on any system with a JVM",
+      "wrong": [
+        "Code is written only once a year",
+        "The program works only online",
+        "The code is copied to all computers"
+      ],
+      "explanation": "Windows, Linux and macOS each have a JVM that understands the same bytecode."
+    }
+  },
+  {
+    "category": "Основи на Java",
+    "question": "Како треба да се вика датотеката со јавната класа `Avtomobil`?",
+    "answer": "Avtomobil.java",
+    "wrong": [
+      "avtomobil.txt",
+      "Main.java",
+      "Avtomobil.class"
+    ],
+    "explanation": "Името на датотеката мора да се совпаѓа со името на јавната класа.",
+    "en": {
+      "question": "What should the file with the public class `Car` be called?",
+      "answer": "Car.java",
+      "wrong": [
+        "car.txt",
+        "Main.java",
+        "Car.class"
+      ],
+      "explanation": "The file name must match the name of the public class."
+    }
+  },
+  {
+    "category": "Основи на Java",
+    "question": "Кој запис е коментар во еден ред?",
+    "answer": "`// текст`",
+    "wrong": [
+      "`# текст`",
+      "`-- текст`",
+      "`<!-- текст -->`"
+    ],
+    "explanation": "Коментар на повеќе редови се пишува меѓу `/*` и `*/`.",
+    "en": {
+      "question": "Which form is a single-line comment?",
+      "answer": "`// text`",
+      "wrong": [
+        "`# text`",
+        "`-- text`",
+        "`<!-- text -->`"
+      ],
+      "explanation": "A multi-line comment goes between `/*` and `*/`."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Кој тип се користи за цели броеви?",
+    "answer": "`int`",
+    "wrong": [
+      "`double`",
+      "`String`",
+      "`boolean`"
+    ],
+    "explanation": "`int` има 32 бита, а за поголеми броеви се користи `long`.",
+    "en": {
+      "question": "Which type is used for whole numbers?",
+      "answer": "`int`",
+      "wrong": [
+        "`double`",
+        "`String`",
+        "`boolean`"
+      ],
+      "explanation": "`int` has 32 bits; `long` is used for larger numbers."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Кој тип е најсоодветен за вредноста 3.14?",
+    "answer": "`double`",
+    "wrong": [
+      "`int`",
+      "`char`",
+      "`boolean`"
+    ],
+    "explanation": "`double` е стандардниот тип за децимални броеви.",
+    "en": {
+      "question": "Which type is most suitable for the value 3.14?",
+      "answer": "`double`",
+      "wrong": [
+        "`int`",
+        "`char`",
+        "`boolean`"
+      ],
+      "explanation": "`double` is the standard type for decimal numbers."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Како правилно се декларира знак?",
+    "answer": "`char c = 'A';`",
+    "wrong": [
+      "`char c = \"A\";`",
+      "`string c = 'A';`",
+      "`char c = A;`"
+    ],
+    "explanation": "Еден знак е во единечни наводници, а текстот во двојни.",
+    "en": {
+      "question": "How is a character declared correctly?",
+      "answer": "`char c = 'A';`",
+      "wrong": [
+        "`char c = \"A\";`",
+        "`string c = 'A';`",
+        "`char c = A;`"
+      ],
+      "explanation": "A single character uses single quotes, and text uses double quotes."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Кои вредности може да ги има `boolean`?",
+    "answer": "true и false",
+    "wrong": [
+      "0 и 1",
+      "yes и no",
+      "Кој било цел број"
+    ],
+    "explanation": "За разлика од C, во Java 0 и 1 не се логички вредности.",
+    "en": {
+      "question": "Which values can a `boolean` have?",
+      "answer": "true and false",
+      "wrong": [
+        "0 and 1",
+        "yes and no",
+        "Any whole number"
+      ],
+      "explanation": "Unlike C, Java does not treat 0 and 1 as booleans."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Колку е `7 / 2` во Java?",
+    "answer": "3",
+    "wrong": [
+      "3.5",
+      "4",
+      "1"
+    ],
+    "explanation": "Делењето на два цели броја дава цел број; за 3.5 се пишува `7 / 2.0`.",
+    "en": {
+      "question": "What is `7 / 2` in Java?",
+      "answer": "3",
+      "wrong": [
+        "3.5",
+        "4",
+        "1"
+      ],
+      "explanation": "Dividing two integers gives an integer; write `7 / 2.0` for 3.5."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Што прави клучниот збор `final` кај променлива?",
+    "answer": "Вредноста не може повторно да се смени",
+    "wrong": [
+      "Променливата се брише на крајот",
+      "Променливата е последна во класата",
+      "Вредноста се печати"
+    ],
+    "explanation": "Така се прават константи, на пример `final double PI = 3.14;`.",
+    "en": {
+      "question": "What does the keyword `final` do to a variable?",
+      "answer": "Its value cannot be reassigned",
+      "wrong": [
+        "The variable is deleted at the end",
+        "The variable is the last in the class",
+        "The value is printed"
+      ],
+      "explanation": "This is how constants are made, for example `final double PI = 3.14;`."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Што ќе се испечати?\n```\nint x = 5;\nx++;\nSystem.out.println(x);\n```",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "x++"
+    ],
+    "explanation": "`x++` ја зголемува вредноста за 1.",
+    "en": {
+      "question": "What is printed?\n```\nint x = 5;\nx++;\nSystem.out.println(x);\n```",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "x++"
+      ],
+      "explanation": "`x++` increases the value by 1."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Што ќе се испечати?\n```\nint a = 3;\nint b = 4;\nSystem.out.println(\"Zbir: \" + a + b);\n```",
+    "answer": "Zbir: 34",
+    "wrong": [
+      "Zbir: 7",
+      "7",
+      "Грешка"
+    ],
+    "explanation": "Се чита одлево надесно: текст + 3 дава текст, па и 4 се допишува. Помагаат загради: `(a + b)`.",
+    "en": {
+      "question": "What is printed?\n```\nint a = 3;\nint b = 4;\nSystem.out.println(\"Sum: \" + a + b);\n```",
+      "answer": "Sum: 34",
+      "wrong": [
+        "Sum: 7",
+        "7",
+        "An error"
+      ],
+      "explanation": "It is read left to right: text + 3 gives text, so 4 is appended too. Use brackets: `(a + b)`."
+    }
+  },
+  {
+    "category": "Типови и променливи",
+    "question": "Како децимален број се претвора во цел?",
+    "answer": "`(int) 3.9`",
+    "wrong": [
+      "`int(3.9)`",
+      "`3.9.int`",
+      "`toInt 3.9`"
+    ],
+    "explanation": "Резултатот е 3: претворањето ги отсекува децималите, не заокружува.",
+    "en": {
+      "question": "How do you convert a decimal number to an integer?",
+      "answer": "`(int) 3.9`",
+      "wrong": [
+        "`int(3.9)`",
+        "`3.9.int`",
+        "`toInt 3.9`"
+      ],
+      "explanation": "The result is 3: the cast cuts off decimals, it does not round."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Како се споредува содржината на два текста?",
+    "answer": "`a.equals(b)`",
+    "wrong": [
+      "`a == b`",
+      "`a = b`",
+      "`a.same(b)`"
+    ],
+    "explanation": "`==` проверува дали е истиот објект, а не дали текстовите се исти.",
+    "en": {
+      "question": "How do you compare the contents of two strings?",
+      "answer": "`a.equals(b)`",
+      "wrong": [
+        "`a == b`",
+        "`a = b`",
+        "`a.same(b)`"
+      ],
+      "explanation": "`==` checks for the same object, not for equal text."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"Bitola\".length()`?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "0"
+    ],
+    "explanation": "`length()` го брои бројот на знаци.",
+    "en": {
+      "question": "What does `\"Bitola\".length()` return?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "0"
+      ],
+      "explanation": "`length()` counts the characters."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"java\".charAt(1)`?",
+    "answer": "'a'",
+    "wrong": [
+      "'j'",
+      "'v'",
+      "\"java\""
+    ],
+    "explanation": "Индексите почнуваат од 0, па 1 е вториот знак.",
+    "en": {
+      "question": "What does `\"java\".charAt(1)` return?",
+      "answer": "'a'",
+      "wrong": [
+        "'j'",
+        "'v'",
+        "\"java\""
+      ],
+      "explanation": "Indexes start from 0, so 1 is the second character."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"Java\".toLowerCase()`?",
+    "answer": "\"java\"",
+    "wrong": [
+      "\"j\"",
+      "\"avaj\"",
+      "4"
+    ],
+    "explanation": "Методот враќа нов текст, а оригиналот останува ист.",
+    "en": {
+      "question": "What does `\"Java\".toLowerCase()` return?",
+      "answer": "\"java\"",
+      "wrong": [
+        "\"j\"",
+        "\"avaj\"",
+        "4"
+      ],
+      "explanation": "The method returns a new string and the original stays the same."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Што враќа `\"skopje\".substring(0, 3)`?",
+    "answer": "\"sko\"",
+    "wrong": [
+      "\"skop\"",
+      "\"kop\"",
+      "\"pje\""
+    ],
+    "explanation": "Втората граница не е вклучена.",
+    "en": {
+      "question": "What does `\"skopje\".substring(0, 3)` return?",
+      "answer": "\"sko\"",
+      "wrong": [
+        "\"skop\"",
+        "\"kop\"",
+        "\"pje\""
+      ],
+      "explanation": "The second limit is excluded."
+    }
+  },
+  {
+    "category": "Текст",
+    "question": "Со која буква започнува името на типот за текст во Java?",
+    "answer": "Голема: `String`",
+    "wrong": [
+      "Мала: `string`",
+      "Сеедно",
+      "Името е `Text`"
+    ],
+    "explanation": "`String` е класа, па нејзиното име почнува со голема буква.",
+    "en": {
+      "question": "How is the name of the text type written in Java?",
+      "answer": "With a capital letter: `String`",
+      "wrong": [
+        "With a small letter: `string`",
+        "Either way",
+        "It is called `Text`"
+      ],
+      "explanation": "`String` is a class, so its name starts with a capital letter."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Што ќе се испечати?\n```\nint t = 30;\nif (t > 25) System.out.print(\"toplo\");\nelse System.out.print(\"ladno\");\n```",
+    "answer": "toplo",
+    "wrong": [
+      "ladno",
+      "toplo ladno",
+      "30"
+    ],
+    "explanation": "Условот 30 > 25 е исполнет.",
+    "en": {
+      "question": "What is printed?\n```\nint t = 30;\nif (t > 25) System.out.print(\"warm\");\nelse System.out.print(\"cold\");\n```",
+      "answer": "warm",
+      "wrong": [
+        "cold",
+        "warm cold",
+        "30"
+      ],
+      "explanation": "The condition 30 > 25 is met."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Колку пати се извршува?\n```\nfor (int i = 0; i < 5; i++) { ... } \n```",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "6",
+      "Бесконечно"
+    ],
+    "explanation": "i ги добива вредностите 0, 1, 2, 3 и 4.",
+    "en": {
+      "question": "How many times does this run?\n```\nfor (int i = 0; i < 5; i++) { ... } \n```",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "Forever"
+      ],
+      "explanation": "i takes the values 0, 1, 2, 3 and 4."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Како се пишува логичко „и“ во Java?",
+    "answer": "`&&`",
+    "wrong": [
+      "`and`",
+      "`!`",
+      "`+`"
+    ],
+    "explanation": "Логичко „или“ се пишува со две вертикални црти, а негација со `!`.",
+    "en": {
+      "question": "How is logical \"and\" written in Java?",
+      "answer": "`&&`",
+      "wrong": [
+        "`and`",
+        "`!`",
+        "`+`"
+      ],
+      "explanation": "Logical \"or\" uses two vertical bars, and negation uses `!`."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "За што служи `switch`?",
+    "answer": "За избор меѓу повеќе вредности на ист израз",
+    "wrong": [
+      "За замена на две променливи",
+      "За исклучување на програмата",
+      "За повторување на код"
+    ],
+    "explanation": "Тој е прегледна замена за долга низа `if ... else if`.",
+    "en": {
+      "question": "What is `switch` for?",
+      "answer": "Choosing among several values of the same expression",
+      "wrong": [
+        "Swapping two variables",
+        "Turning the program off",
+        "Repeating code"
+      ],
+      "explanation": "It is a tidy replacement for a long `if ... else if` chain."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Што ќе се испечати?\n```\nint i = 3;\nwhile (i > 0) {\n    System.out.print(i);\n    i--;\n} \n```",
+    "answer": "321",
+    "wrong": [
+      "123",
+      "3210",
+      "333"
+    ],
+    "explanation": "По секое печатење i се намалува за 1.",
+    "en": {
+      "question": "What is printed?\n```\nint i = 3;\nwhile (i > 0) {\n    System.out.print(i);\n    i--;\n} \n```",
+      "answer": "321",
+      "wrong": [
+        "123",
+        "3210",
+        "333"
+      ],
+      "explanation": "i decreases by 1 after each print."
+    }
+  },
+  {
+    "category": "Услови и циклуси",
+    "question": "Кој циклус најкратко ги изминува сите елементи на низата `a`?",
+    "answer": "`for (int x : a)`",
+    "wrong": [
+      "`for (x in a)`",
+      "`foreach a as x`",
+      "`loop a`"
+    ],
+    "explanation": "Ова е проширениот `for`, кој не користи индекс.",
+    "en": {
+      "question": "Which loop goes through all elements of the array `a` most concisely?",
+      "answer": "`for (int x : a)`",
+      "wrong": [
+        "`for (x in a)`",
+        "`foreach a as x`",
+        "`loop a`"
+      ],
+      "explanation": "This is the enhanced `for`, which uses no index."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Како се создава низа од 10 цели броеви?",
+    "answer": "`int[] a = new int[10];`",
+    "wrong": [
+      "`int a = 10;`",
+      "`array a(10);`",
+      "`int a[10] = new;`"
+    ],
+    "explanation": "Сите елементи почнуваат со вредност 0.",
+    "en": {
+      "question": "How do you create an array of 10 integers?",
+      "answer": "`int[] a = new int[10];`",
+      "wrong": [
+        "`int a = 10;`",
+        "`array a(10);`",
+        "`int a[10] = new;`"
+      ],
+      "explanation": "All elements start with the value 0."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Како се добива должината на низата `a`?",
+    "answer": "`a.length`",
+    "wrong": [
+      "`a.length()`",
+      "`a.size()`",
+      "`len(a)`"
+    ],
+    "explanation": "Кај низите `length` е поле, кај `String` метод, а кај листите се користи `size()`.",
+    "en": {
+      "question": "How do you get the length of the array `a`?",
+      "answer": "`a.length`",
+      "wrong": [
+        "`a.length()`",
+        "`a.size()`",
+        "`len(a)`"
+      ],
+      "explanation": "For arrays `length` is a field, for `String` a method, and lists use `size()`."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Која е предноста на `ArrayList` пред обична низа?",
+    "answer": "Големината може да се менува",
+    "wrong": [
+      "Не зафаќа меморија",
+      "Може да содржи само броеви",
+      "Секогаш е подредена"
+    ],
+    "explanation": "Со `add` и `remove` листата расте и се намалува.",
+    "en": {
+      "question": "What is the advantage of `ArrayList` over a plain array?",
+      "answer": "Its size can change",
+      "wrong": [
+        "It takes no memory",
+        "It can contain only numbers",
+        "It is always sorted"
+      ],
+      "explanation": "With `add` and `remove` the list grows and shrinks."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Што ќе се испечати?\n```\nint[] a = {4, 8, 15};\nSystem.out.println(a[2]);\n```",
+    "answer": "15",
+    "wrong": [
+      "8",
+      "4",
+      "Грешка"
+    ],
+    "explanation": "Индексот 2 е третиот елемент.",
+    "en": {
+      "question": "What is printed?\n```\nint[] a = {4, 8, 15};\nSystem.out.println(a[2]);\n```",
+      "answer": "15",
+      "wrong": [
+        "8",
+        "4",
+        "An error"
+      ],
+      "explanation": "Index 2 is the third element."
+    }
+  },
+  {
+    "category": "Низи и листи",
+    "question": "Што се случува со `a[5]` ако низата има 5 елементи?",
+    "answer": "Се фрла исклучок",
+    "wrong": [
+      "Се враќа 0",
+      "Се враќа последниот елемент",
+      "Низата се проширува"
+    ],
+    "explanation": "Важечките индекси се од 0 до 4; се јавува `ArrayIndexOutOfBoundsException`.",
+    "en": {
+      "question": "What happens with `a[5]` if the array has 5 elements?",
+      "answer": "An exception is thrown",
+      "wrong": [
+        "0 is returned",
+        "The last element is returned",
+        "The array grows"
+      ],
+      "explanation": "Valid indexes are 0 to 4; an `ArrayIndexOutOfBoundsException` occurs."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Со кој клучен збор се создава објект?",
+    "answer": "`new`",
+    "wrong": [
+      "`create`",
+      "`make`",
+      "`object`"
+    ],
+    "explanation": "На пример `Kuce k = new Kuce();`.",
+    "en": {
+      "question": "Which keyword creates an object?",
+      "answer": "`new`",
+      "wrong": [
+        "`create`",
+        "`make`",
+        "`object`"
+      ],
+      "explanation": "For example `Dog d = new Dog();`."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Што значи `void` кај метод?",
+    "answer": "Не враќа вредност",
+    "wrong": [
+      "Нема параметри",
+      "Не може да се повика",
+      "Е празен"
+    ],
+    "explanation": "Методот може да работи нешто, на пример да печати, но без резултат.",
+    "en": {
+      "question": "What does `void` mean for a method?",
+      "answer": "It returns no value",
+      "wrong": [
+        "It has no parameters",
+        "It cannot be called",
+        "It is empty"
+      ],
+      "explanation": "The method may do something, such as printing, but gives no result."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Што ќе врати `saberi(2, 3)`?\n```\nstatic int saberi(int a, int b) {\n    return a + b;\n} \n```",
+    "answer": "5",
+    "wrong": [
+      "23",
+      "6",
+      "Ништо"
+    ],
+    "explanation": "Аргументите 2 и 3 се собираат.",
+    "en": {
+      "question": "What does `add(2, 3)` return?\n```\nstatic int add(int a, int b) {\n    return a + b;\n} \n```",
+      "answer": "5",
+      "wrong": [
+        "23",
+        "6",
+        "Nothing"
+      ],
+      "explanation": "The arguments 2 and 3 are added."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Кој збор прави поле достапно само во сопствената класа?",
+    "answer": "`private`",
+    "wrong": [
+      "`public`",
+      "`static`",
+      "`void`"
+    ],
+    "explanation": "До него однадвор се пристапува преку методи како `getIme()`.",
+    "en": {
+      "question": "Which word makes a field accessible only within its own class?",
+      "answer": "`private`",
+      "wrong": [
+        "`public`",
+        "`static`",
+        "`void`"
+      ],
+      "explanation": "Outside code reaches it through methods such as `getName()`."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Како се вика конструкторот на класата `Kniga`?",
+    "answer": "`Kniga`",
+    "wrong": [
+      "`constructor`",
+      "`new`",
+      "`init`"
+    ],
+    "explanation": "Конструкторот има исто име како класата и нема тип на враќање.",
+    "en": {
+      "question": "What is the constructor of the class `Book` called?",
+      "answer": "`Book`",
+      "wrong": [
+        "`constructor`",
+        "`new`",
+        "`init`"
+      ],
+      "explanation": "A constructor has the same name as the class and no return type."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Што означува `this`?",
+    "answer": "Тековниот објект",
+    "wrong": [
+      "Надкласата",
+      "Последната променлива",
+      "Датотеката"
+    ],
+    "explanation": "Со `this.ime = ime` полето се разликува од параметарот со исто име.",
+    "en": {
+      "question": "What does `this` refer to?",
+      "answer": "The current object",
+      "wrong": [
+        "The superclass",
+        "The last variable",
+        "The file"
+      ],
+      "explanation": "`this.name = name` distinguishes the field from a parameter of the same name."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Со кој клучен збор класа наследува од друга?",
+    "answer": "`extends`",
+    "wrong": [
+      "`inherits`",
+      "`from`",
+      "`super`"
+    ],
+    "explanation": "На пример `class Kuce extends Zivotno`.",
+    "en": {
+      "question": "Which keyword makes a class inherit from another?",
+      "answer": "`extends`",
+      "wrong": [
+        "`inherits`",
+        "`from`",
+        "`super`"
+      ],
+      "explanation": "For example `class Dog extends Animal`."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "За што служи `import java.util.List;`?",
+    "answer": "За користење на List без целото име",
+    "wrong": [
+      "За преземање на Java од интернет",
+      "За создавање нова листа",
+      "За бришење на пакетот"
+    ],
+    "explanation": "Без тоа секаде би се пишувало `java.util.List`.",
+    "en": {
+      "question": "What is `import java.util.List;` for?",
+      "answer": "Using List without its full name",
+      "wrong": [
+        "Downloading Java from the internet",
+        "Creating a new list",
+        "Deleting the package"
+      ],
+      "explanation": "Without it you would have to write `java.util.List` everywhere."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Која класа се користи за читање внес од тастатура?",
+    "answer": "`Scanner`",
+    "wrong": [
+      "`Printer`",
+      "`Math`",
+      "`Keyboard`"
+    ],
+    "explanation": "На пример `new Scanner(System.in).nextInt()`.",
+    "en": {
+      "question": "Which class is used to read keyboard input?",
+      "answer": "`Scanner`",
+      "wrong": [
+        "`Printer`",
+        "`Math`",
+        "`Keyboard`"
+      ],
+      "explanation": "For example `new Scanner(System.in).nextInt()`."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Која е вообичаената конвенција за имиња на променливи во Java?",
+    "answer": "camelCase, на пример `brojNaPoeni`",
+    "wrong": [
+      "snake_case, на пример `broj_na_poeni`",
+      "СИТЕ ГОЛЕМИ, на пример `BROJPOENI`",
+      "Со цртичка, на пример `broj-poeni`"
+    ],
+    "explanation": "Класите почнуваат со голема буква, а константите се пишуваат со големи букви.",
+    "en": {
+      "question": "What is the usual naming convention for variables in Java?",
+      "answer": "camelCase, for example `numberOfPoints`",
+      "wrong": [
+        "snake_case, for example `number_of_points`",
+        "ALL CAPS, for example `NUMBERPOINTS`",
+        "With a hyphen, for example `number-points`"
+      ],
+      "explanation": "Classes start with a capital letter and constants are written in capitals."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Што враќа `Math.max(4, 9)`?",
+    "answer": "9",
+    "wrong": [
+      "4",
+      "13",
+      "5"
+    ],
+    "explanation": "`Math` содржи готови методи како `max`, `min`, `abs` и `sqrt`.",
+    "en": {
+      "question": "What does `Math.max(4, 9)` return?",
+      "answer": "9",
+      "wrong": [
+        "4",
+        "13",
+        "5"
+      ],
+      "explanation": "`Math` contains ready-made methods such as `max`, `min`, `abs` and `sqrt`."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Што е JDK?",
+    "answer": "Комплет алатки за развој на Java програми",
+    "wrong": [
+      "Уредувач на текст за Java",
+      "Само виртуелната машина",
+      "Библиотека за графика"
+    ],
+    "explanation": "Во него се компајлерот `javac`, виртуелната машина и стандардните библиотеки.",
+    "en": {
+      "question": "What is the JDK?",
+      "answer": "A toolkit for developing Java programs",
+      "wrong": [
+        "A text editor for Java",
+        "Only the virtual machine",
+        "A graphics library"
+      ],
+      "explanation": "It includes the `javac` compiler, the virtual machine and the standard libraries."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Со која наредба се преведува датотеката `Main.java`?",
+    "answer": "`javac Main.java`",
+    "wrong": [
+      "`java Main.java -c`",
+      "`compile Main.java`",
+      "`run Main`"
+    ],
+    "explanation": "Потоа програмата се извршува со `java Main`.",
+    "en": {
+      "question": "Which command compiles the file `Main.java`?",
+      "answer": "`javac Main.java`",
+      "wrong": [
+        "`java Main.java -c`",
+        "`compile Main.java`",
+        "`run Main`"
+      ],
+      "explanation": "The program is then run with `java Main`."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Што ќе се испечати?\n```\nint x = 10;\nif (x == 10) {\n    int y = x * 2;\n    System.out.println(y);\n} \n```",
+    "answer": "20",
+    "wrong": [
+      "10",
+      "0",
+      "Грешка"
+    ],
+    "explanation": "Условот важи, па y добива вредност 20.",
+    "en": {
+      "question": "What is printed?\n```\nint x = 10;\nif (x == 10) {\n    int y = x * 2;\n    System.out.println(y);\n} \n```",
+      "answer": "20",
+      "wrong": [
+        "10",
+        "0",
+        "An error"
+      ],
+      "explanation": "The condition holds, so y gets the value 20."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Која е стандардната вредност на поле од тип `int` во класа?",
+    "answer": "0",
+    "wrong": [
+      "null",
+      "1",
+      "Случаен број"
+    ],
+    "explanation": "Полињата добиваат почетна вредност, а локалните променливи мора сам да ги поставиш.",
+    "en": {
+      "question": "What is the default value of an `int` field in a class?",
+      "answer": "0",
+      "wrong": [
+        "null",
+        "1",
+        "A random number"
+      ],
+      "explanation": "Fields get an initial value, but local variables must be set by you."
+    }
+  },
+  {
+    "category": "Класи и методи",
+    "question": "Што означува `null`?",
+    "answer": "Променливата не покажува на ниеден објект",
+    "wrong": [
+      "Бројот нула",
+      "Празен текст",
+      "Неточна логичка вредност"
+    ],
+    "explanation": "Повик на метод врз `null` предизвикува `NullPointerException`.",
+    "en": {
+      "question": "What does `null` mean?",
+      "answer": "The variable does not refer to any object",
+      "wrong": [
+        "The number zero",
+        "An empty string",
+        "A false boolean value"
+      ],
+      "explanation": "Calling a method on `null` causes a `NullPointerException`."
+    }
+  }
+]

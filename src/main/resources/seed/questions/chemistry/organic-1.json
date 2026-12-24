@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Кој елемент го има во сите органски соединенија?",
+    "answer": "Јаглерод",
+    "wrong": [
+      "Железо",
+      "Азот",
+      "Хлор"
+    ],
+    "explanation": "Затоа органската хемија е хемија на јаглеродот.",
+    "en": {
+      "question": "Which element is in all organic compounds?",
+      "answer": "Carbon",
+      "wrong": [
+        "Iron",
+        "Nitrogen",
+        "Chlorine"
+      ],
+      "explanation": "So organic chemistry is the chemistry of carbon."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Од кои два елемента се составени јаглеводородите?",
+    "answer": "Јаглерод и водород",
+    "wrong": [
+      "Јаглерод и кислород",
+      "Водород и азот",
+      "Кислород и азот"
+    ],
+    "explanation": "На пример, метан CH₄.",
+    "en": {
+      "question": "Which two elements make up hydrocarbons?",
+      "answer": "Carbon and hydrogen",
+      "wrong": [
+        "Carbon and oxygen",
+        "Hydrogen and nitrogen",
+        "Oxygen and nitrogen"
+      ],
+      "explanation": "For example methane CH₄."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Колку врски има јаглеродот во органските молекули?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "5"
+    ],
+    "explanation": "Тој е четиривалентен.",
+    "en": {
+      "question": "How many bonds does carbon have in organic molecules?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "5"
+      ],
+      "explanation": "It is tetravalent."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која супстанца е органска?",
+    "answer": "Шеќер",
+    "wrong": [
+      "Кујнска сол",
+      "Вода",
+      "Железо"
+    ],
+    "explanation": "Содржи јаглерод, водород и кислород.",
+    "en": {
+      "question": "Which substance is organic?",
+      "answer": "Sugar",
+      "wrong": [
+        "Table salt",
+        "Water",
+        "Iron"
+      ],
+      "explanation": "It contains carbon, hydrogen and oxygen."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која супстанца е неорганска?",
+    "answer": "Кујнска сол",
+    "wrong": [
+      "Бутер",
+      "Алкохол",
+      "Бензин"
+    ],
+    "explanation": "NaCl не содржи јаглерод.",
+    "en": {
+      "question": "Which substance is inorganic?",
+      "answer": "Table salt",
+      "wrong": [
+        "Butter",
+        "Alcohol",
+        "Petrol"
+      ],
+      "explanation": "NaCl contains no carbon."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Зошто има толку многу органски соединенија?",
+    "answer": "Јаглеродот се врзува во долги вериги и прстени",
+    "wrong": [
+      "Јаглеродот е црн",
+      "Јаглеродот е метал",
+      "Водородот е редок"
+    ],
+    "explanation": "Познати се милиони такви.",
+    "en": {
+      "question": "Why are there so many organic compounds?",
+      "answer": "Carbon bonds into long chains and rings",
+      "wrong": [
+        "Carbon is black",
+        "Carbon is a metal",
+        "Hydrogen is rare"
+      ],
+      "explanation": "Millions are known."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што се добива при целосно согорување на јаглеводороди?",
+    "answer": "Јаглерод диоксид и вода",
+    "wrong": [
+      "Само пепел",
+      "Кислород",
+      "Сол и вода"
+    ],
+    "explanation": "Се ослободува и енергија.",
+    "en": {
+      "question": "What does complete combustion of hydrocarbons produce?",
+      "answer": "Carbon dioxide and water",
+      "wrong": [
+        "Only ash",
+        "Oxygen",
+        "Salt and water"
+      ],
+      "explanation": "Energy is released too."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Која е формулата на метанот?",
+    "answer": "CH₄",
+    "wrong": [
+      "C₂H₆",
+      "CO₂",
+      "CH₃OH"
+    ],
+    "explanation": "Најпростиот јаглеводород.",
+    "en": {
+      "question": "What is the formula of methane?",
+      "answer": "CH₄",
+      "wrong": [
+        "C₂H₆",
+        "CO₂",
+        "CH₃OH"
+      ],
+      "explanation": "The simplest hydrocarbon."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Колку јаглеродни атоми има пропанот?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "C₃H₈.",
+    "en": {
+      "question": "How many carbon atoms does propane have?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "C₃H₈."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Колку јаглеродни атоми има бутанот?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "2"
+    ],
+    "explanation": "C₄H₁₀, гас во запалките.",
+    "en": {
+      "question": "How many carbon atoms does butane have?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "2"
+      ],
+      "explanation": "C₄H₁₀, the gas in lighters."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Со која наставка завршуваат имињата на алканите?",
+    "answer": "-ан",
+    "wrong": [
+      "-ен",
+      "-ин",
+      "-ол"
+    ],
+    "explanation": "Метан, етан, пропан...",
+    "en": {
+      "question": "Which ending do alkane names have?",
+      "answer": "-ane",
+      "wrong": [
+        "-ene",
+        "-yne",
+        "-ol"
+      ],
+      "explanation": "Methane, ethane, propane..."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Со која наставка завршуваат имињата на алкените?",
+    "answer": "-ен",
+    "wrong": [
+      "-ан",
+      "-ин",
+      "-ол"
+    ],
+    "explanation": "Етен, пропен... имаат двојна врска.",
+    "en": {
+      "question": "Which ending do alkene names have?",
+      "answer": "-ene",
+      "wrong": [
+        "-ane",
+        "-yne",
+        "-ol"
+      ],
+      "explanation": "Ethene, propene... have a double bond."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Кој гас се користи во плинските боци за готвење?",
+    "answer": "Пропан-бутан",
+    "wrong": [
+      "Кислород",
+      "Хелиум",
+      "Азот"
+    ],
+    "explanation": "Под притисок е течен.",
+    "en": {
+      "question": "Which gas is in bottled cooking gas?",
+      "answer": "Propane-butane",
+      "wrong": [
+        "Oxygen",
+        "Helium",
+        "Nitrogen"
+      ],
+      "explanation": "It is liquid under pressure."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Од што се добива бензинот?",
+    "answer": "Од сурова нафта",
+    "wrong": [
+      "Од јаглен директно",
+      "Од вода",
+      "Од растителен сок"
+    ],
+    "explanation": "Со преработка во рафинерија.",
+    "en": {
+      "question": "What is petrol made from?",
+      "answer": "Crude oil",
+      "wrong": [
+        "Water",
+        "Sand",
+        "Plant sap"
+      ],
+      "explanation": "By processing in a refinery."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Како настанала нафтата?",
+    "answer": "Од остатоци на морски организми под притисок",
+    "wrong": [
+      "Од вулканска лава",
+      "Од дождовница",
+      "Од метеори"
+    ],
+    "explanation": "Во тек на милиони години.",
+    "en": {
+      "question": "How did crude oil form?",
+      "answer": "From remains of sea organisms under pressure",
+      "wrong": [
+        "From volcanic lava",
+        "From rainwater",
+        "From meteors"
+      ],
+      "explanation": "Over millions of years."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Зошто на природниот гас за домаќинства му се додава силен мирис?",
+    "answer": "За да се забележи истекување",
+    "wrong": [
+      "За подобар вкус на храната",
+      "За да гори посилно",
+      "За да е потешок"
+    ],
+    "explanation": "Метанот сам нема мирис.",
+    "en": {
+      "question": "Why is a strong smell added to household natural gas?",
+      "answer": "So that leaks are noticed",
+      "wrong": [
+        "To make food tastier",
+        "To make it burn stronger",
+        "To make it heavier"
+      ],
+      "explanation": "Methane itself is odourless."
+    }
+  },
+  {
+    "category": "Јаглеводороди",
+    "question": "Кој гас го создаваат кравите при варење и придонесува за затоплувањето?",
+    "answer": "Метан",
+    "wrong": [
+      "Хелиум",
+      "Кислород",
+      "Неон"
+    ],
+    "explanation": "Силен стакленички гас.",
+    "en": {
+      "question": "Which gas do cows produce in digestion, adding to warming?",
+      "answer": "Methane",
+      "wrong": [
+        "Helium",
+        "Oxygen",
+        "Neon"
+      ],
+      "explanation": "A strong greenhouse gas."
+    }
+  },
+  {
+    "category": "Алкохоли и киселини",
+    "question": "Кој алкохол е во средствата за дезинфекција на раце?",
+    "answer": "Етанол",
+    "wrong": [
+      "Глицерол",
+      "Метан",
+      "Холестерол"
+    ],
+    "explanation": "Обично околу 70%.",
+    "en": {
+      "question": "Which alcohol is in hand sanitiser?",
+      "answer": "Ethanol",
+      "wrong": [
+        "Glycerol",
+        "Methane",
+        "Cholesterol"
+      ],
+      "explanation": "Usually about 70%."
+    }
+  },
+  {
+    "category": "Алкохоли и киселини",
+    "question": "Кој алкохол е многу отровен и може да предизвика слепило?",
+    "answer": "Метанол",
+    "wrong": [
+      "Етанол",
+      "Глицерол",
+      "Ментол"
+    ],
+    "explanation": "Понекогаш го има во нелегални пијалаци.",
+    "en": {
+      "question": "Which alcohol is very toxic and can cause blindness?",
+      "answer": "Methanol",
+      "wrong": [
+        "Ethanol",
+        "Glycerol",
+        "Menthol"
+      ],
+      "explanation": "It sometimes occurs in illegal drinks."
+    }
+  },
+  {
+    "category": "Алкохоли и киселини",
+    "question": "Која киселина ја испуштаат мравките?",
+    "answer": "Мравја",
+    "wrong": [
+      "Оцетна",
+      "Лимонска",
+      "Сулфурна"
+    ],
+    "explanation": "Најпростата карбоксилна киселина.",
+    "en": {
+      "question": "Which acid do ants release?",
+      "answer": "Formic",
+      "wrong": [
+        "Acetic",
+        "Citric",
+        "Sulfuric"
+      ],
+      "explanation": "The simplest carboxylic acid."
+    }
+  },
+  {
+    "category": "Алкохоли и киселини",
+    "question": "Која киселина ја има во киселото млеко?",
+    "answer": "Млечна",
+    "wrong": [
+      "Јаболкова",
+      "Азотна",
+      "Борна"
+    ],
+    "explanation": "Ја создаваат бактерии.",
+    "en": {
+      "question": "Which acid is in yoghurt?",
+      "answer": "Lactic",
+      "wrong": [
+        "Malic",
+        "Nitric",
+        "Boric"
+      ],
+      "explanation": "Bacteria produce it."
+    }
+  },
+  {
+    "category": "Алкохоли и киселини",
+    "question": "Како виното станува оцет?",
+    "answer": "Бактерии го претвораат алкохолот во оцетна киселина",
+    "wrong": [
+      "Водата испарува",
+      "Се додава сол",
+      "Бојата избледува"
+    ],
+    "explanation": "Потребен е воздух.",
+    "en": {
+      "question": "How does wine become vinegar?",
+      "answer": "Bacteria turn alcohol into acetic acid",
+      "wrong": [
+        "The water evaporates",
+        "Salt is added",
+        "The colour fades"
+      ],
+      "explanation": "Air is needed."
+    }
+  },
+  {
+    "category": "Алкохоли и киселини",
+    "question": "Со која наставка завршуваат имињата на алкохолите?",
+    "answer": "-ол",
+    "wrong": [
+      "-ан",
+      "-ен",
+      "-оза"
+    ],
+    "explanation": "Метанол, етанол, пропанол...",
+    "en": {
+      "question": "Which ending do alcohol names have?",
+      "answer": "-ol",
+      "wrong": [
+        "-ane",
+        "-ene",
+        "-ose"
+      ],
+      "explanation": "Methanol, ethanol, propanol..."
+    }
+  },
+  {
+    "category": "Алкохоли и киселини",
+    "question": "Која киселина најчесто се додава во газирани сокови за освежителен вкус?",
+    "answer": "Лимонска",
+    "wrong": [
+      "Солна",
+      "Азотна",
+      "Мравја"
+    ],
+    "explanation": "Ознака E330.",
+    "en": {
+      "question": "Which acid is often added to soft drinks for a fresh taste?",
+      "answer": "Citric",
+      "wrong": [
+        "Hydrochloric",
+        "Nitric",
+        "Formic"
+      ],
+      "explanation": "Labelled E330."
+    }
+  },
+  {
+    "category": "Пластика и полимери",
+    "question": "Од што се прави поголемиот дел од пластиката?",
+    "answer": "Од нафта и гас",
+    "wrong": [
+      "Од песок",
+      "Од железна руда",
+      "Од сол"
+    ],
+    "explanation": "Затоа гори и тешко се разградува.",
+    "en": {
+      "question": "What is most plastic made from?",
+      "answer": "Oil and gas",
+      "wrong": [
+        "Sand",
+        "Iron ore",
+        "Salt"
+      ],
+      "explanation": "So it burns and decomposes slowly."
+    }
+  },
+  {
+    "category": "Пластика и полимери",
+    "question": "Што е полимер?",
+    "answer": "Долга верига од многу мали единици",
+    "wrong": [
+      "Еден атом",
+      "Вид метал",
+      "Мала топка"
+    ],
+    "explanation": "„Поли“ значи многу.",
+    "en": {
+      "question": "What is a polymer?",
+      "answer": "A long chain of many small units",
+      "wrong": [
+        "A single atom",
+        "A kind of metal",
+        "A small ball"
+      ],
+      "explanation": "\"Poly\" means many."
+    }
+  },
+  {
+    "category": "Пластика и полимери",
+    "question": "Кој материјал е природен полимер?",
+    "answer": "Памук",
+    "wrong": [
+      "Најлон",
+      "Стиропор",
+      "Тефлон"
+    ],
+    "explanation": "Составен е од целулоза.",
+    "en": {
+      "question": "Which material is a natural polymer?",
+      "answer": "Cotton",
+      "wrong": [
+        "Nylon",
+        "Styrofoam",
+        "Teflon"
+      ],
+      "explanation": "It is made of cellulose."
+    }
+  },
+  {
+    "category": "Пластика и полимери",
+    "question": "Од која пластика најчесто се шишињата за вода?",
+    "answer": "PET",
+    "wrong": [
+      "PVC",
+      "Тефлон",
+      "Гума"
+    ],
+    "explanation": "Ознака 1 за рециклирање.",
+    "en": {
+      "question": "Which plastic are water bottles usually made of?",
+      "answer": "PET",
+      "wrong": [
+        "PVC",
+        "Teflon",
+        "Rubber"
+      ],
+      "explanation": "Recycling code 1."
+    }
+  },
+  {
+    "category": "Пластика и полимери",
+    "question": "Од каде се добива природната гума?",
+    "answer": "Од сок на каучуковото дрво",
+    "wrong": [
+      "Од нафта",
+      "Од риби",
+      "Од глина"
+    ],
+    "explanation": "Латексот истекува од засекот.",
+    "en": {
+      "question": "Where does natural rubber come from?",
+      "answer": "The sap of the rubber tree",
+      "wrong": [
+        "Oil",
+        "Fish",
+        "Clay"
+      ],
+      "explanation": "Latex flows from the cut."
+    }
+  },
+  {
+    "category": "Пластика и полимери",
+    "question": "Колку време приближно ѝ треба на пластична кеса да се распадне?",
+    "answer": "Стотици години",
+    "wrong": [
+      "Еден ден",
+      "Една недела",
+      "Еден месец"
+    ],
+    "explanation": "Се распаѓа на микропластика.",
+    "en": {
+      "question": "About how long does a plastic bag take to break down?",
+      "answer": "Hundreds of years",
+      "wrong": [
+        "One day",
+        "One week",
+        "One month"
+      ],
+      "explanation": "It breaks into microplastics."
+    }
+  },
+  {
+    "category": "Пластика и полимери",
+    "question": "Која ткаенина е синтетичка?",
+    "answer": "Полиестер",
+    "wrong": [
+      "Памук",
+      "Волна",
+      "Свила"
+    ],
+    "explanation": "Се произведува од нафтени деривати.",
+    "en": {
+      "question": "Which fabric is synthetic?",
+      "answer": "Polyester",
+      "wrong": [
+        "Cotton",
+        "Wool",
+        "Silk"
+      ],
+      "explanation": "It is made from petroleum products."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Кој шеќер го користи нашето тело како главен извор на енергија?",
+    "answer": "Гликоза",
+    "wrong": [
+      "Скроб",
+      "Целулоза",
+      "Сахарин"
+    ],
+    "explanation": "Крвта ја носи до клетките.",
+    "en": {
+      "question": "Which sugar is our body's main energy source?",
+      "answer": "Glucose",
+      "wrong": [
+        "Starch",
+        "Cellulose",
+        "Saccharin"
+      ],
+      "explanation": "Blood carries it to the cells."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Од што главно се состои хартијата?",
+    "answer": "Целулоза",
+    "wrong": [
+      "Протеин",
+      "Маст",
+      "Пластика"
+    ],
+    "explanation": "Се добива од дрво.",
+    "en": {
+      "question": "What is paper mostly made of?",
+      "answer": "Cellulose",
+      "wrong": [
+        "Protein",
+        "Fat",
+        "Plastic"
+      ],
+      "explanation": "It comes from wood."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Со што се докажува скроб во компир?",
+    "answer": "Со јод, станува темносин",
+    "wrong": [
+      "Со вода, станува црвен",
+      "Со оцет, почнува да врие",
+      "Со сол, се топи"
+    ],
+    "explanation": "Сино-црна боја.",
+    "en": {
+      "question": "How is starch detected in a potato?",
+      "answer": "Iodine turns it dark blue",
+      "wrong": [
+        "Water turns it red",
+        "Vinegar makes it boil",
+        "Salt melts it"
+      ],
+      "explanation": "A blue-black colour."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Кои масти се обично течни на собна температура?",
+    "answer": "Растителните масла",
+    "wrong": [
+      "Путерот",
+      "Сланината",
+      "Лојот"
+    ],
+    "explanation": "Имаат повеќе двојни врски.",
+    "en": {
+      "question": "Which fats are usually liquid at room temperature?",
+      "answer": "Vegetable oils",
+      "wrong": [
+        "Butter",
+        "Lard",
+        "Tallow"
+      ],
+      "explanation": "They have more double bonds."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Зошто сапунот ја отстранува мастотијата?",
+    "answer": "Едниот крај сака вода, другиот маст",
+    "wrong": [
+      "Сапунот е киселина",
+      "Ја замрзнува маста",
+      "Ја гори маста"
+    ],
+    "explanation": "Се создаваат ситни капки (мицели).",
+    "en": {
+      "question": "Why does soap remove grease?",
+      "answer": "One end likes water, the other fat",
+      "wrong": [
+        "Soap is an acid",
+        "It freezes fat",
+        "It burns fat"
+      ],
+      "explanation": "Tiny droplets (micelles) form."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Што настанува кога зрее банана?",
+    "answer": "Скробот се претвора во шеќер",
+    "wrong": [
+      "Шеќерот се претвора во сол",
+      "Водата станува масло",
+      "Исчезнува јаглеродот"
+    ],
+    "explanation": "Затоа зрелата е послатка.",
+    "en": {
+      "question": "What happens as a banana ripens?",
+      "answer": "Starch turns into sugar",
+      "wrong": [
+        "Sugar turns into salt",
+        "Water becomes oil",
+        "Carbon disappears"
+      ],
+      "explanation": "So a ripe one is sweeter."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Кој гас го забрзува зреењето на овошјето?",
+    "answer": "Етен (етилен)",
+    "wrong": [
+      "Азот",
+      "Хелиум",
+      "Аргон"
+    ],
+    "explanation": "Затоа јаболко до банани го забрзува зреењето.",
+    "en": {
+      "question": "Which gas speeds up fruit ripening?",
+      "answer": "Ethene (ethylene)",
+      "wrong": [
+        "Nitrogen",
+        "Helium",
+        "Argon"
+      ],
+      "explanation": "So an apple beside bananas hastens ripening."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Што содржи кафето што нè разбудува?",
+    "answer": "Кофеин",
+    "wrong": [
+      "Никотин",
+      "Глутен",
+      "Лактоза"
+    ],
+    "explanation": "Органско соединение со азот.",
+    "en": {
+      "question": "What in coffee keeps us awake?",
+      "answer": "Caffeine",
+      "wrong": [
+        "Nicotine",
+        "Gluten",
+        "Lactose"
+      ],
+      "explanation": "An organic compound with nitrogen."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Што ја дава лутината на лутите пиперки?",
+    "answer": "Капсаицин",
+    "wrong": [
+      "Кофеин",
+      "Ванилин",
+      "Скроб"
+    ],
+    "explanation": "Се мери со скалата на Сковил.",
+    "en": {
+      "question": "What makes chilli peppers hot?",
+      "answer": "Capsaicin",
+      "wrong": [
+        "Caffeine",
+        "Vanillin",
+        "Starch"
+      ],
+      "explanation": "It is measured on the Scoville scale."
+    }
+  },
+  {
+    "category": "Храна и дом",
+    "question": "Зошто маслото и водата не се мешаат?",
+    "answer": "Маслото е неполарно, а водата поларна",
+    "wrong": [
+      "Маслото е потопло",
+      "Водата е постара",
+      "Маслото е потешко"
+    ],
+    "explanation": "Маслото плива на водата.",
+    "en": {
+      "question": "Why do oil and water not mix?",
+      "answer": "Oil is non-polar and water is polar",
+      "wrong": [
+        "Oil is warmer",
+        "Water is older",
+        "Oil is heavier"
+      ],
+      "explanation": "Oil floats on water."
+    }
+  },
+  {
+    "category": "Лекови и мириси",
+    "question": "Од кора на кое дрво потекнува идејата за аспиринот?",
+    "answer": "Врба",
+    "wrong": [
+      "Даб",
+      "Бор",
+      "Маслинка"
+    ],
+    "explanation": "Кората содржи салицин.",
+    "en": {
+      "question": "Which tree's bark inspired aspirin?",
+      "answer": "Willow",
+      "wrong": [
+        "Oak",
+        "Pine",
+        "Olive"
+      ],
+      "explanation": "It contains salicin."
+    }
+  },
+  {
+    "category": "Лекови и мириси",
+    "question": "Кое соединение го дава мирисот на ванила?",
+    "answer": "Ванилин",
+    "wrong": [
+      "Ментол",
+      "Камфор",
+      "Кофеин"
+    ],
+    "explanation": "Може да се добие и синтетички.",
+    "en": {
+      "question": "Which compound gives vanilla its smell?",
+      "answer": "Vanillin",
+      "wrong": [
+        "Menthol",
+        "Camphor",
+        "Caffeine"
+      ],
+      "explanation": "It can also be synthesised."
+    }
+  },
+  {
+    "category": "Лекови и мириси",
+    "question": "Кое соединение дава чувство на свежина во пастата за заби?",
+    "answer": "Ментол",
+    "wrong": [
+      "Капсаицин",
+      "Гликоза",
+      "Уреа"
+    ],
+    "explanation": "Потекнува од нане.",
+    "en": {
+      "question": "Which compound gives toothpaste its cool feeling?",
+      "answer": "Menthol",
+      "wrong": [
+        "Capsaicin",
+        "Glucose",
+        "Urea"
+      ],
+      "explanation": "It comes from mint."
+    }
+  },
+  {
+    "category": "Лекови и мириси",
+    "question": "Од каде доаѓаат мирисите на многу овошја?",
+    "answer": "Од естри",
+    "wrong": [
+      "Од метали",
+      "Од соли",
+      "Од кислород"
+    ],
+    "explanation": "На пример, мирис на банана и ананас.",
+    "en": {
+      "question": "Where do many fruit smells come from?",
+      "answer": "Esters",
+      "wrong": [
+        "Metals",
+        "Salts",
+        "Oxygen"
+      ],
+      "explanation": "For example banana and pineapple."
+    }
+  },
+  {
+    "category": "Лекови и мириси",
+    "question": "Кој антибиотик го открил Александар Флеминг во мувла?",
+    "answer": "Пеницилин",
+    "wrong": [
+      "Аспирин",
+      "Инсулин",
+      "Морфин"
+    ],
+    "explanation": "Во 1928 година.",
+    "en": {
+      "question": "Which antibiotic did Alexander Fleming find in mould?",
+      "answer": "Penicillin",
+      "wrong": [
+        "Aspirin",
+        "Insulin",
+        "Morphine"
+      ],
+      "explanation": "In 1928."
+    }
+  },
+  {
+    "category": "Лекови и мириси",
+    "question": "Кое соединение го има во тутунот и создава зависност?",
+    "answer": "Никотин",
+    "wrong": [
+      "Кофеин",
+      "Ментол",
+      "Лактоза"
+    ],
+    "explanation": "Растението го користи против инсекти.",
+    "en": {
+      "question": "Which compound in tobacco is addictive?",
+      "answer": "Nicotine",
+      "wrong": [
+        "Caffeine",
+        "Menthol",
+        "Lactose"
+      ],
+      "explanation": "The plant uses it against insects."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Како се гаси запалено масло во тава?",
+    "answer": "Со капак, без вода",
+    "wrong": [
+      "Со чаша вода",
+      "Со дување",
+      "Со брашно"
+    ],
+    "explanation": "Водата предизвикува прскање на пламенот.",
+    "en": {
+      "question": "How do you put out burning oil in a pan?",
+      "answer": "With a lid, never water",
+      "wrong": [
+        "With a glass of water",
+        "By blowing",
+        "With flour"
+      ],
+      "explanation": "Water makes the flames spatter."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Зошто не се чува бензин во затворена соба?",
+    "answer": "Пареата лесно се пали",
+    "wrong": [
+      "Мрзне",
+      "Станува вода",
+      "Го јаде металот"
+    ],
+    "explanation": "Пареата е потешка од воздухот и се собира ниско.",
+    "en": {
+      "question": "Why is petrol not kept in a closed room?",
+      "answer": "Its vapour ignites easily",
+      "wrong": [
+        "It freezes",
+        "It turns to water",
+        "It eats metal"
+      ],
+      "explanation": "The vapour is heavier than air and gathers low."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Кој гас без мирис настанува кога печка гори со малку воздух?",
+    "answer": "Јаглерод моноксид",
+    "wrong": [
+      "Кислород",
+      "Азот",
+      "Хелиум"
+    ],
+    "explanation": "Смртоносен е; помага детектор.",
+    "en": {
+      "question": "Which odourless gas forms when a stove burns with little air?",
+      "answer": "Carbon monoxide",
+      "wrong": [
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "explanation": "It is deadly; a detector helps."
+    }
+  }
+]

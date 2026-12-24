@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знајко</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<main class="auth-layout">
+  <aside class="auth-aside">
+    <div class="inner">
+      <span class="badge badge-glass"><span data-icon="cap" data-size="14"></span><span data-i18n="auth.badge"></span></span>
+      <h1><span data-i18n="auth.hero1"></span><br><span data-i18n="auth.hero2"></span></h1>
+      <p data-i18n="auth.heroText"></p>
+      <ul class="feature-list">
+        <li><span class="fi"><span data-icon="layers"></span></span>
+          <div><strong data-i18n="auth.feature1"></strong><span data-i18n="auth.feature1Text"></span></div></li>
+        <li><span class="fi"><span data-icon="zap"></span></span>
+          <div><strong data-i18n="auth.feature2"></strong><span data-i18n="auth.feature2Text"></span></div></li>
+        <li><span class="fi"><span data-icon="users"></span></span>
+          <div><strong data-i18n="auth.feature3"></strong><span data-i18n="auth.feature3Text"></span></div></li>
+        <li><span class="fi"><span data-icon="sparkles"></span></span>
+          <div><strong data-i18n="auth.feature4"></strong><span data-i18n="auth.feature4Text"></span></div></li>
+      </ul>
+    </div>
+  </aside>
+
+  <section class="auth-main">
+    <div class="auth-card">
+      <h2 id="auth-title"></h2>
+      <p class="text-muted" id="auth-sub"></p>
+
+      <div class="segmented" role="tablist" data-i18n-aria-label="auth.tabs">
+        <button type="button" id="tab-login" role="tab" data-i18n="auth.login"></button>
+        <button type="button" id="tab-register" role="tab" data-i18n="auth.register"></button>
+      </div>
+
+      <form id="auth-form">
+        <div class="field">
+          <label for="username" data-i18n="auth.username"></label>
+          <div class="input-wrap">
+            <span data-icon="user" data-size="18" class="lead-ic"></span>
+            <input type="text" id="username" autocomplete="username" required maxlength="20" data-i18n-placeholder="auth.usernamePlaceholder">
+          </div>
+          <div class="hint hidden" id="username-hint" data-i18n="auth.usernameHint"></div>
+        </div>
+        <div class="field">
+          <label for="password" data-i18n="auth.password"></label>
+          <div class="input-wrap">
+            <span data-icon="lock" data-size="18" class="lead-ic"></span>
+            <input type="password" id="password" class="has-trail" autocomplete="current-password" required placeholder="••••••••">
+            <span class="trail"><button type="button" class="icon-btn" id="toggle-pass"></button></span>
+          </div>
+          <div class="hint hidden" id="password-hint" data-i18n="auth.passwordHint"></div>
+        </div>
+        <div class="field hidden" id="avatar-field">
+          <div class="field-label" data-i18n="avatar.title"></div>
+        </div>
+        <div class="alert alert-error hidden" id="error" role="alert"></div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" id="submit"></button>
+      </form>
+
+      <p class="auth-switch" id="switch-text"></p>
+    </div>
+  </section>
+</main>
+
+<script src="js/icons.js"></script>
+<script src="js/i18n/mk.js"></script>
+<script src="js/i18n/en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/api.js"></script>
+<script>
+  initPage({ minimal: true });
+  let mode = param('mode') === 'register' ? 'register' : 'login';
+  const next = param('next') || 'index.html';
+  const $ = id => document.getElementById(id);
+
+  const picker = avatarPicker();
+  $('avatar-field').append(picker.el);
+
+  const passInput = $('password');
+  const toggle = $('toggle-pass');
+  function renderToggle() {
+    const shown = passInput.type === 'text';
+    toggle.replaceChildren(icon(shown ? 'eyeOff' : 'eye', { size: 18 }));
+    setAttr(toggle, 'aria-label', t(shown ? 'auth.hidePassword' : 'auth.showPassword'));
+  }
+  toggle.onclick = () => { passInput.type = passInput.type === 'password' ? 'text' : 'password'; renderToggle(); passInput.focus(); };
+  renderToggle();
+
+  function setError(message) {
+    const el = $('error');
+    el.replaceChildren();
+    if (message) el.append(icon('alert', { size: 18 }), h('span', {}, message));
+    el.classList.toggle('hidden', !message);
+  }
+
+  function setMode(m) {
+    mode = m;
+    const login = m === 'login';
+    $('tab-login').classList.toggle('active', login);
+    $('tab-register').classList.toggle('active', !login);
+    $('tab-login').setAttribute('aria-selected', String(login));
+    $('tab-register').setAttribute('aria-selected', String(!login));
+    setText($('auth-title'), t(login ? 'auth.loginTitle' : 'auth.registerTitle'));
+    setText($('auth-sub'), t(login ? 'auth.loginText' : 'auth.registerText'));
+    setText($('submit'), t(login ? 'auth.loginButton' : 'auth.registerButton'));
+    passInput.autocomplete = login ? 'current-password' : 'new-password';
+    ['username-hint', 'password-hint', 'avatar-field'].forEach(id => $(id).classList.toggle('hidden', login));
+    setPageTitle(t(login ? 'auth.login' : 'auth.register'));
+    $('switch-text').replaceChildren(
+      textNode(t(login ? 'auth.noAccount' : 'auth.haveAccount')), ' ',
+      h('button', { type: 'button', class: 'link-btn', onclick: () => setMode(login ? 'register' : 'login') },
+        t(login ? 'nav.register' : 'auth.loginButton')));
+    setError('');
+  }
+  $('tab-login').onclick = () => setMode('login');
+  $('tab-register').onclick = () => setMode('register');
+  setMode(mode);
+  $('username').focus();
+
+  $('auth-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const body = { username: $('username').value.trim(), password: passInput.value };
+    if (!body.username || !body.password) { setError(t('auth.missing')); return; }
+    if (mode === 'register') Object.assign(body, picker.body(), { language: I18n.lang, theme: Theme.choice() });
+    const btn = $('submit');
+    btn.classList.add('loading');
+    btn.disabled = true;
+    btn.replaceChildren(h('span', { class: 'spinner' }), textNode(t(mode === 'login' ? 'auth.loggingIn' : 'auth.registering')));
+    try {
+      const resp = await api('/api/auth/' + mode, { method: 'POST', body });
+      Auth.save(resp);
+      await Preferences.adopt(resp.user).catch(() => {});
+      // дозволи само пренасочување во рамки на апликацијата
+      const safe = (next.startsWith('/') && !next.startsWith('//')) || /^[\w-]+\.html/.test(next);
+      location.href = safe ? next : 'index.html';
+    } catch (err) {
+      setError(errorText(err));
+      btn.classList.remove('loading');
+      btn.disabled = false;
+      setText(btn, t(mode === 'login' ? 'auth.loginButton' : 'auth.registerButton'));
+    }
+  });
+</script>
+</body>
+</html>

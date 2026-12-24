@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Органели",
+    "question": "Мазниот ендоплазматски ретикулум главно создава:",
+    "answer": "липиди",
+    "wrong": [
+      "протеини",
+      "ДНК",
+      "целулоза"
+    ],
+    "explanation": "Рапавиот има рибозоми и создава протеини.",
+    "en": {
+      "question": "Smooth endoplasmic reticulum mainly makes:",
+      "answer": "lipids",
+      "wrong": [
+        "proteins",
+        "DNA",
+        "cellulose"
+      ],
+      "explanation": "The rough one has ribosomes and makes proteins."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Зошто рапавиот ендоплазматски ретикулум е „рапав“?",
+    "answer": "Има рибозоми на површината",
+    "wrong": [
+      "Има дупки",
+      "Покриен е со целулоза",
+      "Содржи кристали"
+    ],
+    "explanation": "Се гледаат со електронски микроскоп.",
+    "en": {
+      "question": "Why is rough endoplasmic reticulum \"rough\"?",
+      "answer": "It has ribosomes on its surface",
+      "wrong": [
+        "It has holes",
+        "It is covered in cellulose",
+        "It contains crystals"
+      ],
+      "explanation": "They are seen with an electron microscope."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Кој е патот на протеин што се излачува?",
+    "answer": "Рибозом → ЕР → Голџиев апарат → мембрана",
+    "wrong": [
+      "Голџиев апарат → јадро → мембрана → ЕР",
+      "Мембрана → ЕР → рибозом → јадро",
+      "Лизозом → јадро → ЕР → мембрана"
+    ],
+    "explanation": "Се пренесува во везикули.",
+    "en": {
+      "question": "What is the route of a secreted protein?",
+      "answer": "Ribosome → ER → Golgi → membrane",
+      "wrong": [
+        "Golgi → nucleus → membrane → ER",
+        "Membrane → ER → ribosome → nucleus",
+        "Lysosome → nucleus → ER → membrane"
+      ],
+      "explanation": "It travels in vesicles."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Во кој дел од јадрото се создаваат рибозомите?",
+    "answer": "Во јадренцето",
+    "wrong": [
+      "Во јадрената пора",
+      "Во центрозомот",
+      "Во јадрената обвивка"
+    ],
+    "explanation": "На латински нуклеолус.",
+    "en": {
+      "question": "In which part of the nucleus are ribosomes made?",
+      "answer": "The nucleolus",
+      "wrong": [
+        "The nuclear pore",
+        "The centrosome",
+        "The nuclear envelope"
+      ],
+      "explanation": "It is a dense region in the nucleus."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Која е задачата на цитоскелетот?",
+    "answer": "Дава облик и овозможува движење",
+    "wrong": [
+      "Чува ДНК",
+      "Создава енергија",
+      "Врши фотосинтеза"
+    ],
+    "explanation": "Граден е од протеински влакна.",
+    "en": {
+      "question": "What does the cytoskeleton do?",
+      "answer": "Gives shape and allows movement",
+      "wrong": [
+        "Stores DNA",
+        "Makes energy",
+        "Photosynthesises"
+      ],
+      "explanation": "It is made of protein fibres."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Зошто внатрешната мембрана на митохондријата е набрана?",
+    "answer": "За поголема површина за создавање ATP",
+    "wrong": [
+      "За да биде полесна",
+      "За да чува ДНК",
+      "За да не пропушта вода"
+    ],
+    "explanation": "Наборите се викаат кристи.",
+    "en": {
+      "question": "Why is the inner mitochondrial membrane folded?",
+      "answer": "For more surface to make ATP",
+      "wrong": [
+        "To be lighter",
+        "To store DNA",
+        "To keep water out"
+      ],
+      "explanation": "The folds are called cristae."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Кои две органели имаат сопствена ДНК?",
+    "answer": "Митохондриите и хлоропластите",
+    "wrong": [
+      "Рибозомите и лизозомите",
+      "Голџиевиот апарат и вакуолата",
+      "Лизозомите и ЕР"
+    ],
+    "explanation": "Доказ за нивното бактериско потекло.",
+    "en": {
+      "question": "Which two organelles have their own DNA?",
+      "answer": "Mitochondria and chloroplasts",
+      "wrong": [
+        "Ribosomes and lysosomes",
+        "The Golgi and the vacuole",
+        "Lysosomes and the ER"
+      ],
+      "explanation": "Evidence of their bacterial origin."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Клетка на панкреас излачува многу ензими. Што ѝ е најразвиено?",
+    "answer": "Рапавиот ЕР и Голџиевиот апарат",
+    "wrong": [
+      "Клеточниот ѕид",
+      "Хлоропластите",
+      "Вакуолата"
+    ],
+    "explanation": "Потребни се за протеини што се излачуваат.",
+    "en": {
+      "question": "A pancreatic cell secretes many enzymes. What is most developed in it?",
+      "answer": "Rough ER and the Golgi",
+      "wrong": [
+        "The cell wall",
+        "Chloroplasts",
+        "The vacuole"
+      ],
+      "explanation": "They handle secreted proteins."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Во која органела се разградува водород пероксидот?",
+    "answer": "Во пероксизомот",
+    "wrong": [
+      "Во рибозомот",
+      "Во хлоропластот",
+      "Во јадренцето"
+    ],
+    "explanation": "Со ензимот каталаза.",
+    "en": {
+      "question": "In which organelle is hydrogen peroxide broken down?",
+      "answer": "The peroxisome",
+      "wrong": [
+        "The ribosome",
+        "The chloroplast",
+        "The nucleolus"
+      ],
+      "explanation": "By the enzyme catalase."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Активниот транспорт, за разлика од дифузијата:",
+    "answer": "троши енергија",
+    "wrong": [
+      "не бара мембрана",
+      "оди само надолу по градиентот",
+      "работи само во растенија"
+    ],
+    "explanation": "Пренесува од помала кон поголема концентрација.",
+    "en": {
+      "question": "Unlike diffusion, active transport:",
+      "answer": "uses energy",
+      "wrong": [
+        "needs no membrane",
+        "goes only down the gradient",
+        "works only in plants"
+      ],
+      "explanation": "It moves from lower to higher concentration."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Што се случува со црвена крвна клетка во дестилирана вода?",
+    "answer": "Набабрува и пука",
+    "wrong": [
+      "Се собира",
+      "Не се менува",
+      "Се дели"
+    ],
+    "explanation": "Водата влегува со осмоза.",
+    "en": {
+      "question": "What happens to a red blood cell in distilled water?",
+      "answer": "It swells and bursts",
+      "wrong": [
+        "It shrinks",
+        "Nothing changes",
+        "It divides"
+      ],
+      "explanation": "Water enters by osmosis."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Клетка во многу солена вода:",
+    "answer": "се собира",
+    "wrong": [
+      "набабрува",
+      "пука",
+      "расте"
+    ],
+    "explanation": "Водата излегува од неа.",
+    "en": {
+      "question": "A cell in very salty water:",
+      "answer": "shrinks",
+      "wrong": [
+        "swells",
+        "bursts",
+        "grows"
+      ],
+      "explanation": "Water leaves it."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Зошто растителната клетка не пука во чиста вода?",
+    "answer": "Ја држи цврстиот клеточен ѕид",
+    "wrong": [
+      "Нема мембрана",
+      "Не впива вода",
+      "Водата ја загрева"
+    ],
+    "explanation": "Настанува тургорски притисок.",
+    "en": {
+      "question": "Why does a plant cell not burst in pure water?",
+      "answer": "A firm cell wall holds it",
+      "wrong": [
+        "It has no membrane",
+        "It absorbs no water",
+        "Water heats it"
+      ],
+      "explanation": "Turgor pressure builds up."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Што е фагоцитоза?",
+    "answer": "Клетката „голта“ цврста честичка",
+    "wrong": [
+      "Клетката излачува хормон",
+      "Клетката се дели",
+      "Клетката прави светлина"
+    ],
+    "explanation": "Така белите крвни клетки голтаат бактерии.",
+    "en": {
+      "question": "What is phagocytosis?",
+      "answer": "A cell \"swallows\" a solid particle",
+      "wrong": [
+        "A cell releases a hormone",
+        "A cell divides",
+        "A cell makes light"
+      ],
+      "explanation": "White cells eat bacteria this way."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Како се вика излачување материи преку везикули што се спојуваат со мембраната?",
+    "answer": "Егзоцитоза",
+    "wrong": [
+      "Ендоцитоза",
+      "Осмоза",
+      "Плазмолиза"
+    ],
+    "explanation": "Така се ослободува инсулин.",
+    "en": {
+      "question": "What is release of substances via vesicles fusing with the membrane?",
+      "answer": "Exocytosis",
+      "wrong": [
+        "Endocytosis",
+        "Osmosis",
+        "Plasmolysis"
+      ],
+      "explanation": "Insulin is released this way."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Кои молекули најлесно минуваат директно низ мембраната?",
+    "answer": "Кислород и CO₂",
+    "wrong": [
+      "Натриумови јони",
+      "Гликоза",
+      "Протеини"
+    ],
+    "explanation": "Мали се и неполарни.",
+    "en": {
+      "question": "Which molecules pass most easily straight through the membrane?",
+      "answer": "Oxygen and CO₂",
+      "wrong": [
+        "Sodium ions",
+        "Glucose",
+        "Proteins"
+      ],
+      "explanation": "They are small and non-polar."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Гликозата влегува во клетката преку протеин-носач, без енергија. Ова е:",
+    "answer": "олеснета дифузија",
+    "wrong": [
+      "активен транспорт",
+      "фагоцитоза",
+      "осмоза"
+    ],
+    "explanation": "Оди од поголема кон помала концентрација.",
+    "en": {
+      "question": "Glucose enters a cell via a carrier protein without energy. This is:",
+      "answer": "facilitated diffusion",
+      "wrong": [
+        "active transport",
+        "phagocytosis",
+        "osmosis"
+      ],
+      "explanation": "It goes from higher to lower concentration."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Што е „течно-мозаичен модел“?",
+    "answer": "Модел на градбата на мембраната",
+    "wrong": [
+      "Модел на ДНК",
+      "Начин на делба",
+      "Вид микроскоп"
+    ],
+    "explanation": "Протеини „пливаат“ меѓу липидите.",
+    "en": {
+      "question": "What is the \"fluid mosaic model\"?",
+      "answer": "A model of membrane structure",
+      "wrong": [
+        "A model of DNA",
+        "A way of dividing",
+        "A kind of microscope"
+      ],
+      "explanation": "Proteins \"float\" among lipids."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Клетките што се многу мали имаат:",
+    "answer": "голема површина во однос на волуменот",
+    "wrong": [
+      "мала површина во однос на волуменот",
+      "повеќе органели",
+      "поспора размена"
+    ],
+    "explanation": "Затоа размената е побрза.",
+    "en": {
+      "question": "Very small cells have:",
+      "answer": "a large surface relative to volume",
+      "wrong": [
+        "a small surface relative to volume",
+        "more organelles",
+        "slower exchange"
+      ],
+      "explanation": "So exchange is faster."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Коцка со раб 1 cm има однос површина : волумен 6. Колкав е за раб 2 cm?",
+    "answer": "3",
+    "wrong": [
+      "6",
+      "12",
+      "2"
+    ],
+    "explanation": "24 : 8.",
+    "en": {
+      "question": "A 1 cm cube has a surface-to-volume ratio of 6. What is it for 2 cm?",
+      "answer": "3",
+      "wrong": [
+        "6",
+        "12",
+        "2"
+      ],
+      "explanation": "24 ÷ 8."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Кој е точниот редослед на фазите на митоза?",
+    "answer": "Профаза, метафаза, анафаза, телофаза",
+    "wrong": [
+      "Анафаза, профаза, телофаза, метафаза",
+      "Метафаза, профаза, анафаза, телофаза",
+      "Телофаза, анафаза, метафаза, профаза"
+    ],
+    "explanation": "Потоа се дели цитоплазмата.",
+    "en": {
+      "question": "What is the correct order of mitosis phases?",
+      "answer": "Prophase, metaphase, anaphase, telophase",
+      "wrong": [
+        "Anaphase, prophase, telophase, metaphase",
+        "Metaphase, prophase, anaphase, telophase",
+        "Telophase, anaphase, metaphase, prophase"
+      ],
+      "explanation": "Then the cytoplasm divides."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Во која фаза хромозомите се наредени во средината на клетката?",
+    "answer": "Метафаза",
+    "wrong": [
+      "Профаза",
+      "Анафаза",
+      "Телофаза"
+    ],
+    "explanation": "Најдобра за кариотип.",
+    "en": {
+      "question": "In which phase do chromosomes line up in the middle?",
+      "answer": "Metaphase",
+      "wrong": [
+        "Prophase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "explanation": "It is the best one for a karyotype."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Што се случува во анафазата?",
+    "answer": "Хроматидите се раздвојуваат кон половите",
+    "wrong": [
+      "Се враќа јадрената обвивка",
+      "ДНК се удвојува",
+      "Хромозомите се кондензираат"
+    ],
+    "explanation": "Ги влечат нишките на вретеното.",
+    "en": {
+      "question": "What happens in anaphase?",
+      "answer": "Chromatids separate to the poles",
+      "wrong": [
+        "The nuclear envelope returns",
+        "DNA is copied",
+        "Chromosomes condense"
+      ],
+      "explanation": "Spindle fibres pull them."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Кога се удвојува ДНК?",
+    "answer": "Во S-фазата на интерфазата",
+    "wrong": [
+      "Во метафазата",
+      "Во телофазата",
+      "Во анафазата"
+    ],
+    "explanation": "„S“ е од синтеза.",
+    "en": {
+      "question": "When is DNA copied?",
+      "answer": "In S phase of interphase",
+      "wrong": [
+        "In metaphase",
+        "In telophase",
+        "In anaphase"
+      ],
+      "explanation": "\"S\" is for synthesis."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "По што се разликува мејозата од митозата?",
+    "answer": "Дава клетки со половина хромозоми",
+    "wrong": [
+      "Дава две исти клетки",
+      "Се случува во кожата",
+      "Нема делба на јадрото"
+    ],
+    "explanation": "Има две делби.",
+    "en": {
+      "question": "How does meiosis differ from mitosis?",
+      "answer": "It gives cells with half the chromosomes",
+      "wrong": [
+        "It gives two identical cells",
+        "It occurs in skin",
+        "The nucleus does not divide"
+      ],
+      "explanation": "It has two divisions."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Како се дели цитоплазмата кај растителна клетка?",
+    "answer": "Се гради нова клеточна плоча",
+    "wrong": [
+      "Се стеснува со прстен",
+      "Пука ѕидот",
+      "Не се дели"
+    ],
+    "explanation": "Кај животинските се стеснува со прстен.",
+    "en": {
+      "question": "How does the cytoplasm divide in a plant cell?",
+      "answer": "A new cell plate forms",
+      "wrong": [
+        "A ring pinches it",
+        "The wall bursts",
+        "It does not divide"
+      ],
+      "explanation": "Animal cells are pinched by a ring."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Бактерија се дели на секои 20 минути. Колку ќе има по 2 часа од една?",
+    "answer": "64",
+    "wrong": [
+      "12",
+      "32",
+      "128"
+    ],
+    "explanation": "6 делби: 2⁶.",
+    "en": {
+      "question": "A bacterium divides every 20 minutes. How many are there after 2 hours from one?",
+      "answer": "64",
+      "wrong": [
+        "12",
+        "32",
+        "128"
+      ],
+      "explanation": "6 divisions: 2⁶."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Што е апоптоза?",
+    "answer": "Програмирана смрт на клетка",
+    "wrong": [
+      "Делба на клетка",
+      "Спојување клетки",
+      "Раст на клетка"
+    ],
+    "explanation": "На пример, меѓу прстите кај ембрионот.",
+    "en": {
+      "question": "What is apoptosis?",
+      "answer": "Programmed cell death",
+      "wrong": [
+        "Cell division",
+        "Cell fusion",
+        "Cell growth"
+      ],
+      "explanation": "For example between an embryo's fingers."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кој процес дава повеќе ATP од една гликоза?",
+    "answer": "Дишењето со кислород",
+    "wrong": [
+      "Млечната ферментација",
+      "Алкохолната ферментација",
+      "Сите исто"
+    ],
+    "explanation": "Ферментацијата дава само 2.",
+    "en": {
+      "question": "Which process gives more ATP per glucose?",
+      "answer": "Respiration with oxygen",
+      "wrong": [
+        "Lactic fermentation",
+        "Alcoholic fermentation",
+        "All the same"
+      ],
+      "explanation": "Fermentation gives only 2."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Растението ноќе:",
+    "answer": "дише, но не врши фотосинтеза",
+    "wrong": [
+      "врши фотосинтеза, но не дише",
+      "не прави ништо",
+      "врши и двете"
+    ],
+    "explanation": "За фотосинтеза е потребна светлина.",
+    "en": {
+      "question": "At night a plant:",
+      "answer": "respires but does not photosynthesise",
+      "wrong": [
+        "photosynthesises but does not respire",
+        "does nothing",
+        "does both"
+      ],
+      "explanation": "Photosynthesis needs light."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Каде во хлоропластот се одвиваат светлинските реакции?",
+    "answer": "На тилакоидите",
+    "wrong": [
+      "Во стромата",
+      "Во јадрото",
+      "Во рибозомите"
+    ],
+    "explanation": "Калвиновиот циклус е во стромата.",
+    "en": {
+      "question": "Where in the chloroplast do the light reactions occur?",
+      "answer": "On thylakoids",
+      "wrong": [
+        "In the stroma",
+        "In the nucleus",
+        "In ribosomes"
+      ],
+      "explanation": "The Calvin cycle is in the stroma."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кои бои на светлина хлорофилот најмногу ги впива?",
+    "answer": "Сина и црвена",
+    "wrong": [
+      "Зелена",
+      "Жолта и зелена",
+      "Инфрацрвена"
+    ],
+    "explanation": "Зелената ја одбива.",
+    "en": {
+      "question": "Which colours does chlorophyll absorb most?",
+      "answer": "Blue and red",
+      "wrong": [
+        "Green",
+        "Yellow and green",
+        "Infrared"
+      ],
+      "explanation": "It reflects green."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Што најмногу ќе ја забрза фотосинтезата ако растението е во полумрак?",
+    "answer": "Повеќе светлина",
+    "wrong": [
+      "Повеќе CO₂",
+      "Повеќе ѓубриво",
+      "Повисока температура"
+    ],
+    "explanation": "Светлината е ограничувачкиот фактор.",
+    "en": {
+      "question": "What will speed up photosynthesis most in dim light?",
+      "answer": "More light",
+      "wrong": [
+        "More CO₂",
+        "More fertiliser",
+        "A higher temperature"
+      ],
+      "explanation": "Light is the limiting factor."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Која од овие е прокариотска клетка?",
+    "answer": "Бактерија",
+    "wrong": [
+      "Квасец",
+      "Амеба",
+      "Неврон"
+    ],
+    "explanation": "Нема јадро со мембрана.",
+    "en": {
+      "question": "Which of these is a prokaryotic cell?",
+      "answer": "A bacterium",
+      "wrong": [
+        "Yeast",
+        "An amoeba",
+        "A neuron"
+      ],
+      "explanation": "It has no membrane-bound nucleus."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Од што е клеточниот ѕид на бактериите?",
+    "answer": "Пептидогликан",
+    "wrong": [
+      "Целулоза",
+      "Хитин",
+      "Лигнин"
+    ],
+    "explanation": "Пеницилинот го попречува неговото создавање.",
+    "en": {
+      "question": "What are bacterial cell walls made of?",
+      "answer": "Peptidoglycan",
+      "wrong": [
+        "Cellulose",
+        "Chitin",
+        "Lignin"
+      ],
+      "explanation": "Penicillin blocks its formation."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Кои рибозоми се помали?",
+    "answer": "Бактериските (70S)",
+    "wrong": [
+      "Еукариотските (80S)",
+      "Исти се",
+      "Растителните"
+    ],
+    "explanation": "Затоа некои антибиотици делуваат само на бактерии.",
+    "en": {
+      "question": "Which ribosomes are smaller?",
+      "answer": "Bacterial (70S)",
+      "wrong": [
+        "Eukaryotic (80S)",
+        "They are the same",
+        "Plant ones"
+      ],
+      "explanation": "So some antibiotics hit only bacteria."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Зошто влакненцата на коренот се долги и тенки?",
+    "answer": "За поголема површина за впивање",
+    "wrong": [
+      "За заштита од зајаци",
+      "За фотосинтеза",
+      "За убавина"
+    ],
+    "explanation": "Впиваат вода и минерали.",
+    "en": {
+      "question": "Why are root hair cells long and thin?",
+      "answer": "For more absorbing surface",
+      "wrong": [
+        "For protection from rabbits",
+        "For photosynthesis",
+        "For looks"
+      ],
+      "explanation": "They absorb water and minerals."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Со што клетките во дишните патишта ја исфрлаат слузта?",
+    "answer": "Со трепки (цилии)",
+    "wrong": [
+      "Со рибозоми",
+      "Со хлоропласти",
+      "Со клеточен ѕид"
+    ],
+    "explanation": "Чадот од цигари ги оштетува.",
+    "en": {
+      "question": "What do airway cells use to sweep out mucus?",
+      "answer": "Cilia",
+      "wrong": [
+        "Ribosomes",
+        "Chloroplasts",
+        "The cell wall"
+      ],
+      "explanation": "Cigarette smoke damages them."
+    }
+  },
+  {
+    "category": "Сигнали и врски",
+    "question": "Како хормонот „знае“ на која клетка да делува?",
+    "answer": "Клетката има соодветен рецептор",
+    "wrong": [
+      "Хормонот ја гледа клетката",
+      "Делува на сите исто",
+      "По боја на клетката"
+    ],
+    "explanation": "Како клуч во брава.",
+    "en": {
+      "question": "How does a hormone \"know\" which cell to act on?",
+      "answer": "The cell has a matching receptor",
+      "wrong": [
+        "The hormone sees the cell",
+        "It acts on all equally",
+        "By the cell's colour"
+      ],
+      "explanation": "Like a key in a lock."
+    }
+  },
+  {
+    "category": "Сигнали и врски",
+    "question": "Што ги поврзува соседните растителни клетки низ ѕидот?",
+    "answer": "Плазмодезми",
+    "wrong": [
+      "Синапси",
+      "Тетиви",
+      "Стоми"
+    ],
+    "explanation": "Тенки канали за размена.",
+    "en": {
+      "question": "What connects neighbouring plant cells through the wall?",
+      "answer": "Plasmodesmata",
+      "wrong": [
+        "Synapses",
+        "Tendons",
+        "Stomata"
+      ],
+      "explanation": "Thin exchange channels."
+    }
+  },
+  {
+    "category": "Сигнали и врски",
+    "question": "Што се дезмозоми?",
+    "answer": "Врски што цврсто ги држат клетките заедно",
+    "wrong": [
+      "Видови бактерии",
+      "Делови на ДНК",
+      "Органели за енергија"
+    ],
+    "explanation": "Многу ги има во кожата.",
+    "en": {
+      "question": "What are desmosomes?",
+      "answer": "Junctions that hold cells firmly together",
+      "wrong": [
+        "Kinds of bacteria",
+        "Pieces of DNA",
+        "Energy organelles"
+      ],
+      "explanation": "Skin has many."
+    }
+  },
+  {
+    "category": "Сигнали и врски",
+    "question": "Што се случува во клетка погодена од вирус?",
+    "answer": "Почнува да создава нови вируси",
+    "wrong": [
+      "Станува растителна",
+      "Го губи обликот веднаш",
+      "Добива хлоропласти"
+    ],
+    "explanation": "Вирусот ја користи нејзината „фабрика“.",
+    "en": {
+      "question": "What happens in a virus-infected cell?",
+      "answer": "It starts making new viruses",
+      "wrong": [
+        "It becomes a plant cell",
+        "It loses its shape at once",
+        "It gains chloroplasts"
+      ],
+      "explanation": "The virus uses the cell's machinery."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Слика на клетка е 40 mm, а клетката е 0,1 mm. Колкаво е зголемувањето?",
+    "answer": "400",
+    "wrong": [
+      "40",
+      "4",
+      "4 000"
+    ],
+    "explanation": "40 : 0,1.",
+    "en": {
+      "question": "A cell image is 40 mm and the cell is 0.1 mm. What is the magnification?",
+      "answer": "400",
+      "wrong": [
+        "40",
+        "4",
+        "4,000"
+      ],
+      "explanation": "40 ÷ 0.1."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Колку микрометри има во еден милиметар?",
+    "answer": "1 000",
+    "wrong": [
+      "100",
+      "10",
+      "1 000 000"
+    ],
+    "explanation": "Клетката најчесто е 10–100 µm.",
+    "en": {
+      "question": "How many micrometres are in one millimetre?",
+      "answer": "1,000",
+      "wrong": [
+        "100",
+        "10",
+        "1,000,000"
+      ],
+      "explanation": "A cell is usually 10–100 µm."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Кој микроскоп дава тродимензионална слика на површината на клетка?",
+    "answer": "Скенирачки електронски",
+    "wrong": [
+      "Светлосен училиштен",
+      "Лупа",
+      "Стереоскоп со 10×"
+    ],
+    "explanation": "Трансмисискиот ја покажува внатрешноста.",
+    "en": {
+      "question": "Which microscope gives a 3D image of a cell's surface?",
+      "answer": "Scanning electron",
+      "wrong": [
+        "School light",
+        "A magnifying glass",
+        "A 10× stereo"
+      ],
+      "explanation": "The transmission type shows the inside."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Живи клетки во движење најдобро се гледаат со:",
+    "answer": "светлосен микроскоп",
+    "wrong": [
+      "трансмисиски електронски микроскоп",
+      "телескоп",
+      "рендген"
+    ],
+    "explanation": "Електронскиот бара мртви примероци во вакуум.",
+    "en": {
+      "question": "Living, moving cells are best viewed with:",
+      "answer": "a light microscope",
+      "wrong": [
+        "a transmission electron microscope",
+        "a telescope",
+        "an X-ray machine"
+      ],
+      "explanation": "The electron type needs dead samples in vacuum."
+    }
+  },
+  {
+    "category": "Матични клетки",
+    "question": "Каде кај возрасен човек има матични клетки што создаваат крв?",
+    "answer": "Во коскената срж",
+    "wrong": [
+      "Во ноктите",
+      "Во забната глеѓ",
+      "Во косата"
+    ],
+    "explanation": "Се користат при трансплантација.",
+    "en": {
+      "question": "Where does an adult have blood-forming stem cells?",
+      "answer": "In bone marrow",
+      "wrong": [
+        "In nails",
+        "In tooth enamel",
+        "In hair"
+      ],
+      "explanation": "They are used in transplants."
+    }
+  },
+  {
+    "category": "Матични клетки",
+    "question": "Што значи дека клетката се диференцира?",
+    "answer": "Станува специјализирана за одредена задача",
+    "wrong": [
+      "Се дели на половина",
+      "Умира",
+      "Ја губи мембраната"
+    ],
+    "explanation": "На пример, станува нервна клетка.",
+    "en": {
+      "question": "What does it mean that a cell differentiates?",
+      "answer": "It becomes specialised for a task",
+      "wrong": [
+        "It splits in half",
+        "It dies",
+        "It loses its membrane"
+      ],
+      "explanation": "For example it becomes a nerve cell."
+    }
+  },
+  {
+    "category": "Матични клетки",
+    "question": "Зошто се чува крв од папочна врвца?",
+    "answer": "Содржи матични клетки",
+    "wrong": [
+      "Има повеќе железо",
+      "Се користи за храна",
+      "Содржи хлоропласти"
+    ],
+    "explanation": "Може да помогне при леукемија.",
+    "en": {
+      "question": "Why is umbilical cord blood stored?",
+      "answer": "It contains stem cells",
+      "wrong": [
+        "It has more iron",
+        "It is used as food",
+        "It contains chloroplasts"
+      ],
+      "explanation": "It may help treat leukaemia."
+    }
+  },
+  {
+    "category": "Матични клетки",
+    "question": "Која матична клетка може да создаде цел организам?",
+    "answer": "Тотипотентната",
+    "wrong": [
+      "Мултипотентната",
+      "Унипотентната",
+      "Матичната клетка на кожата"
+    ],
+    "explanation": "На пример, зиготот.",
+    "en": {
+      "question": "Which stem cell can form a whole organism?",
+      "answer": "Totipotent",
+      "wrong": [
+        "Multipotent",
+        "Unipotent",
+        "A skin stem cell"
+      ],
+      "explanation": "For example the zygote."
+    }
+  }
+]

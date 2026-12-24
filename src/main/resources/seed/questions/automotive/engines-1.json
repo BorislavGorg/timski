@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Мотор",
+    "question": "За што служи моторот на автомобилот?",
+    "answer": "Да го движи возилото",
+    "wrong": [
+      "Да ги чисти стаклата",
+      "Да го лади патот",
+      "Да го држи појасот"
+    ],
+    "explanation": "Енергијата од гориво ја претвора во движење.",
+    "en": {
+      "question": "What is a car's engine for?",
+      "answer": "Moving the vehicle",
+      "wrong": [
+        "Cleaning the windows",
+        "Cooling the road",
+        "Holding the belt"
+      ],
+      "explanation": "It turns fuel energy into motion."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Кои две горива се најчести кај автомобилите со мотор?",
+    "answer": "Бензин и дизел",
+    "wrong": [
+      "Вода и масло",
+      "Дрво и јаглен",
+      "Млеко и шеќер"
+    ],
+    "explanation": "Има и гас, и електрични возила.",
+    "en": {
+      "question": "Which two fuels are most common in engine cars?",
+      "answer": "Petrol and diesel",
+      "wrong": [
+        "Water and oil",
+        "Wood and coal",
+        "Milk and sugar"
+      ],
+      "explanation": "There are also gas and electric cars."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Како се вика делот што се движи горе-долу во цилиндарот?",
+    "answer": "Клип",
+    "wrong": [
+      "Волан",
+      "Вентил за гума",
+      "Ремен"
+    ],
+    "explanation": "Го турка согорениот гас.",
+    "en": {
+      "question": "What moves up and down in the cylinder?",
+      "answer": "The piston",
+      "wrong": [
+        "The steering wheel",
+        "The tyre valve",
+        "The belt"
+      ],
+      "explanation": "Burning gas pushes it."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Во кој дел на моторот согорува горивото?",
+    "answer": "Во цилиндарот",
+    "wrong": [
+      "Во резервоарот",
+      "Во радијаторот",
+      "Во филтерот"
+    ],
+    "explanation": "Таму се движи клипот.",
+    "en": {
+      "question": "Where in the engine does fuel burn?",
+      "answer": "In the cylinder",
+      "wrong": [
+        "In the tank",
+        "In the radiator",
+        "In the filter"
+      ],
+      "explanation": "The piston moves there."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Колку цилиндри има најчестиот семеен автомобил?",
+    "answer": "4",
+    "wrong": [
+      "12",
+      "1",
+      "10"
+    ],
+    "explanation": "Многу мали имаат и 3.",
+    "en": {
+      "question": "How many cylinders does a typical family car have?",
+      "answer": "4",
+      "wrong": [
+        "12",
+        "1",
+        "10"
+      ],
+      "explanation": "Many small cars have 3."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Што дава искра во бензинскиот мотор?",
+    "answer": "Свеќичка",
+    "wrong": [
+      "Бришач",
+      "Филтер",
+      "Радијатор"
+    ],
+    "explanation": "Ја пали мешавината од гориво и воздух.",
+    "en": {
+      "question": "What makes the spark in a petrol engine?",
+      "answer": "The spark plug",
+      "wrong": [
+        "The wiper",
+        "The filter",
+        "The radiator"
+      ],
+      "explanation": "It lights the fuel and air."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Што му треба на горивото за да согорува?",
+    "answer": "Воздух",
+    "wrong": [
+      "Вода",
+      "Песок",
+      "Масло"
+    ],
+    "explanation": "Поточно, кислородот во него.",
+    "en": {
+      "question": "What does fuel need in order to burn?",
+      "answer": "Air",
+      "wrong": [
+        "Water",
+        "Sand",
+        "Oil"
+      ],
+      "explanation": "Its oxygen, to be exact."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Кој дел го врти моторот додека не запали?",
+    "answer": "Стартерот",
+    "wrong": [
+      "Алтернаторот",
+      "Менувачот",
+      "Амортизерот"
+    ],
+    "explanation": "Мал електромотор.",
+    "en": {
+      "question": "What turns the engine until it fires?",
+      "answer": "The starter motor",
+      "wrong": [
+        "The alternator",
+        "The gearbox",
+        "The shock absorber"
+      ],
+      "explanation": "It is a small electric motor."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Каде се чува горивото?",
+    "answer": "Во резервоар",
+    "wrong": [
+      "Во картер",
+      "Во радијатор",
+      "Во филтер"
+    ],
+    "explanation": "Обично има 40–60 литри.",
+    "en": {
+      "question": "Where is fuel stored?",
+      "answer": "In the tank",
+      "wrong": [
+        "In the oil pan",
+        "In the radiator",
+        "In the filter"
+      ],
+      "explanation": "It usually holds 40–60 litres."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Низ што излегуваат согорените гасови?",
+    "answer": "Низ издувна цевка",
+    "wrong": [
+      "Низ прозорец",
+      "Низ кровот",
+      "Низ воланот"
+    ],
+    "explanation": "Минуваат и низ катализатор.",
+    "en": {
+      "question": "How do burnt gases leave the car?",
+      "answer": "Through the exhaust pipe",
+      "wrong": [
+        "Through a window",
+        "Through the roof",
+        "Through the steering wheel"
+      ],
+      "explanation": "They also pass a catalyst."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Во која единица најчесто ја искажуваме моќноста на моторот во секојдневен говор?",
+    "answer": "Коњски сили",
+    "wrong": [
+      "Литри",
+      "Километри",
+      "Степени"
+    ],
+    "explanation": "Официјалната единица е киловат.",
+    "en": {
+      "question": "In everyday speech, engine power is given in:",
+      "answer": "horsepower",
+      "wrong": [
+        "litres",
+        "kilometres",
+        "degrees"
+      ],
+      "explanation": "The official unit is the kilowatt."
+    }
+  },
+  {
+    "category": "Мотор",
+    "question": "Што значи „мотор 1.6“?",
+    "answer": "Зафатнина од околу 1,6 литри",
+    "wrong": [
+      "1,6 тони тежина",
+      "1,6 метри должина",
+      "1,6 цилиндри"
+    ],
+    "explanation": "Збир на сите цилиндри.",
+    "en": {
+      "question": "What does a \"1.6 engine\" mean?",
+      "answer": "About 1.6 litres of displacement",
+      "wrong": [
+        "A weight of 1.6 tonnes",
+        "A length of 1.6 metres",
+        "1.6 cylinders"
+      ],
+      "explanation": "The total of all cylinders."
+    }
+  },
+  {
+    "category": "Подмачкување и ладење",
+    "question": "Што го намалува триењето меѓу деловите во моторот?",
+    "answer": "Моторното масло",
+    "wrong": [
+      "Водата за стакло",
+      "Бензинот",
+      "Воздухот"
+    ],
+    "explanation": "Без него моторот брзо се уништува.",
+    "en": {
+      "question": "What reduces friction between engine parts?",
+      "answer": "Engine oil",
+      "wrong": [
+        "Washer fluid",
+        "Petrol",
+        "Air"
+      ],
+      "explanation": "Without it an engine soon fails."
+    }
+  },
+  {
+    "category": "Подмачкување и ладење",
+    "question": "Што го лади моторот кај повеќето автомобили?",
+    "answer": "Течност и вентилатор",
+    "wrong": [
+      "Мраз",
+      "Климата во кабина",
+      "Сенката"
+    ],
+    "explanation": "Течноста минува низ радијатор.",
+    "en": {
+      "question": "What cools the engine in most cars?",
+      "answer": "Liquid and a fan",
+      "wrong": [
+        "Ice",
+        "The cabin air conditioning",
+        "Shade"
+      ],
+      "explanation": "The liquid flows through a radiator."
+    }
+  },
+  {
+    "category": "Подмачкување и ладење",
+    "question": "Каде се собира маслото под моторот?",
+    "answer": "Во картерот",
+    "wrong": [
+      "Во резервоарот за гориво",
+      "Во гумите",
+      "Во кабината"
+    ],
+    "explanation": "Оттаму го зема пумпата.",
+    "en": {
+      "question": "Where does oil collect under the engine?",
+      "answer": "In the oil pan (sump)",
+      "wrong": [
+        "In the fuel tank",
+        "In the tyres",
+        "In the cabin"
+      ],
+      "explanation": "The pump draws it from there."
+    }
+  },
+  {
+    "category": "Подмачкување и ладење",
+    "question": "Што чисти моторното масло од ситни честички?",
+    "answer": "Филтерот за масло",
+    "wrong": [
+      "Филтерот за кабина",
+      "Катализаторот",
+      "Бришачот"
+    ],
+    "explanation": "Се менува заедно со маслото.",
+    "en": {
+      "question": "What removes small particles from engine oil?",
+      "answer": "The oil filter",
+      "wrong": [
+        "The cabin filter",
+        "The catalyst",
+        "The wiper"
+      ],
+      "explanation": "It is changed together with the oil."
+    }
+  },
+  {
+    "category": "Подмачкување и ладење",
+    "question": "Што може да се случи ако моторот остане без масло?",
+    "answer": "Ќе се уништи",
+    "wrong": [
+      "Ќе оди побрзо",
+      "Ќе троши помалку",
+      "Ќе се измие"
+    ],
+    "explanation": "Деловите се тријат и прегреваат.",
+    "en": {
+      "question": "What can happen if an engine runs out of oil?",
+      "answer": "It is destroyed",
+      "wrong": [
+        "It runs faster",
+        "It uses less fuel",
+        "It gets cleaner"
+      ],
+      "explanation": "Parts rub and overheat."
+    }
+  },
+  {
+    "category": "Менувач",
+    "question": "За што служи менувачот?",
+    "answer": "Да се избере соодветен преносен однос",
+    "wrong": [
+      "Да се смени бојата",
+      "Да се наполни гориво",
+      "Да се вклучи радио"
+    ],
+    "explanation": "Мала брзина за сила, голема за брзо возење.",
+    "en": {
+      "question": "What is the gearbox for?",
+      "answer": "Choosing a suitable gear ratio",
+      "wrong": [
+        "Changing the colour",
+        "Refuelling",
+        "Switching on the radio"
+      ],
+      "explanation": "Low gears for force, high gears for speed."
+    }
+  },
+  {
+    "category": "Менувач",
+    "question": "Колку брзини нанапред имаат повеќето современи рачни менувачи?",
+    "answer": "5 или 6",
+    "wrong": [
+      "2",
+      "1",
+      "12"
+    ],
+    "explanation": "Плус една наназад.",
+    "en": {
+      "question": "How many forward gears do most modern manuals have?",
+      "answer": "5 or 6",
+      "wrong": [
+        "2",
+        "1",
+        "12"
+      ],
+      "explanation": "Plus one reverse."
+    }
+  },
+  {
+    "category": "Менувач",
+    "question": "Што прави спојката?",
+    "answer": "Го одвојува моторот од менувачот",
+    "wrong": [
+      "Ги пали светлата",
+      "Го лади моторот",
+      "Ја мери брзината"
+    ],
+    "explanation": "Се притиска при менување брзина.",
+    "en": {
+      "question": "What does the clutch do?",
+      "answer": "Disconnects the engine from the gearbox",
+      "wrong": [
+        "Turns on the lights",
+        "Cools the engine",
+        "Measures speed"
+      ],
+      "explanation": "You press it to change gear."
+    }
+  },
+  {
+    "category": "Менувач",
+    "question": "Во која брзина се вози најчесто на автопат?",
+    "answer": "Во највисоката",
+    "wrong": [
+      "Во прва",
+      "Во рикверц",
+      "Во празен од"
+    ],
+    "explanation": "Моторот тогаш прави помалку вртежи.",
+    "en": {
+      "question": "Which gear is usual on a motorway?",
+      "answer": "The highest",
+      "wrong": [
+        "First",
+        "Reverse",
+        "Neutral"
+      ],
+      "explanation": "The engine then turns more slowly."
+    }
+  },
+  {
+    "category": "Менувач",
+    "question": "Што се случува со автоматскиот менувач?",
+    "answer": "Сам ги менува брзините",
+    "wrong": [
+      "Нема брзини воопшто",
+      "Го вози автомобилот сам",
+      "Работи само ноќе"
+    ],
+    "explanation": "Возачот избира само D, R, N или P.",
+    "en": {
+      "question": "What does an automatic gearbox do?",
+      "answer": "It changes gears by itself",
+      "wrong": [
+        "It has no gears at all",
+        "It drives the car alone",
+        "It works only at night"
+      ],
+      "explanation": "The driver just picks D, R, N or P."
+    }
+  },
+  {
+    "category": "Менувач",
+    "question": "Буквата D на автоматски менувач значи:",
+    "answer": "возење напред",
+    "wrong": [
+      "дома",
+      "долго паркирање",
+      "дизел"
+    ],
+    "explanation": "Од „drive“.",
+    "en": {
+      "question": "The letter D on an automatic means:",
+      "answer": "driving forward",
+      "wrong": [
+        "door open",
+        "delay",
+        "diesel"
+      ],
+      "explanation": "From \"drive\"."
+    }
+  },
+  {
+    "category": "Погон",
+    "question": "Што значи 4 × 4?",
+    "answer": "Погон на сите четири тркала",
+    "wrong": [
+      "Четири врати и четири прозорци",
+      "Шеснаесет брзини",
+      "Четири патници"
+    ],
+    "explanation": "Корисно на снег и терен.",
+    "en": {
+      "question": "What does 4 × 4 mean?",
+      "answer": "All four wheels are driven",
+      "wrong": [
+        "Four doors and four windows",
+        "Sixteen gears",
+        "Four passengers"
+      ],
+      "explanation": "It helps on snow and rough ground."
+    }
+  },
+  {
+    "category": "Погон",
+    "question": "Преден погон значи дека моторот ги врти:",
+    "answer": "предните тркала",
+    "wrong": [
+      "задните тркала",
+      "сите тркала",
+      "само едно тркало"
+    ],
+    "explanation": "Најчест кај мали автомобили.",
+    "en": {
+      "question": "Front-wheel drive means the engine turns the:",
+      "answer": "front wheels",
+      "wrong": [
+        "rear wheels",
+        "all wheels",
+        "only one wheel"
+      ],
+      "explanation": "It is common in small cars."
+    }
+  },
+  {
+    "category": "Погон",
+    "question": "Кој погон го имаат спортски автомобили како постарите BMW M3?",
+    "answer": "Заден",
+    "wrong": [
+      "Преден",
+      "Без погон",
+      "Страничен"
+    ],
+    "explanation": "Подобро зафаќање при забрзување.",
+    "en": {
+      "question": "Which drive did sports cars such as older BMW M3s use?",
+      "answer": "Rear",
+      "wrong": [
+        "Front",
+        "None",
+        "Side"
+      ],
+      "explanation": "It gives better grip when accelerating."
+    }
+  },
+  {
+    "category": "Кочење",
+    "question": "Со што се кочат тркалата кај диск-кочници?",
+    "answer": "Плочки го стегаат дискот",
+    "wrong": [
+      "Вода го прска тркалото",
+      "Јаже го влече воланот",
+      "Магнет ја држи гумата"
+    ],
+    "explanation": "Триењето создава топлина.",
+    "en": {
+      "question": "How do disc brakes slow the wheels?",
+      "answer": "Pads squeeze the disc",
+      "wrong": [
+        "Water is sprayed on the wheel",
+        "A rope pulls the steering wheel",
+        "A magnet holds the tyre"
+      ],
+      "explanation": "Friction creates heat."
+    }
+  },
+  {
+    "category": "Кочење",
+    "question": "Во што се претвора енергијата на возилото при кочење?",
+    "answer": "Во топлина",
+    "wrong": [
+      "Во гориво",
+      "Во вода",
+      "Во светлина"
+    ],
+    "explanation": "Затоа дисковите се жешки.",
+    "en": {
+      "question": "What does a car's energy turn into when braking?",
+      "answer": "Heat",
+      "wrong": [
+        "Fuel",
+        "Water",
+        "Light"
+      ],
+      "explanation": "So the discs get hot."
+    }
+  },
+  {
+    "category": "Мотоцикли и камиони",
+    "question": "Со што се додава гас на мотоцикл?",
+    "answer": "Со вртење на десната рачка",
+    "wrong": [
+      "Со десното стапало",
+      "Со левиот ретровизор",
+      "Со седиштето"
+    ],
+    "explanation": "Со стапалата се кочи и се менува брзина.",
+    "en": {
+      "question": "How do you accelerate on a motorcycle?",
+      "answer": "By twisting the right grip",
+      "wrong": [
+        "With the right foot",
+        "With the left mirror",
+        "With the seat"
+      ],
+      "explanation": "Feet are used for braking and gears."
+    }
+  },
+  {
+    "category": "Мотоцикли и камиони",
+    "question": "Кое гориво најчесто го користат камионите?",
+    "answer": "Дизел",
+    "wrong": [
+      "Бензин",
+      "Керозин",
+      "Дрво"
+    ],
+    "explanation": "Даваат голема сила на ниски вртежи.",
+    "en": {
+      "question": "Which fuel do lorries mostly use?",
+      "answer": "Diesel",
+      "wrong": [
+        "Petrol",
+        "Kerosene",
+        "Wood"
+      ],
+      "explanation": "It gives strong pull at low revs."
+    }
+  },
+  {
+    "category": "Мотоцикли и камиони",
+    "question": "Колку цилиндри има најмалиот скутер од 50 cm³?",
+    "answer": "1",
+    "wrong": [
+      "4",
+      "6",
+      "8"
+    ],
+    "explanation": "Лесен и штедлив.",
+    "en": {
+      "question": "How many cylinders does a small 50 cc scooter have?",
+      "answer": "1",
+      "wrong": [
+        "4",
+        "6",
+        "8"
+      ],
+      "explanation": "It is light and economical."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Кој дел го претвора движењето на клиповите во вртење?",
+    "answer": "Коленестото вратило",
+    "wrong": [
+      "Филтерот",
+      "Радијаторот",
+      "Издувната цевка"
+    ],
+    "explanation": "Со него се поврзани клипњачите.",
+    "en": {
+      "question": "Which part turns the pistons' motion into rotation?",
+      "answer": "The crankshaft",
+      "wrong": [
+        "The filter",
+        "The radiator",
+        "The exhaust"
+      ],
+      "explanation": "Connecting rods join it."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Што ги отвора и затвора влезот и излезот на цилиндарот?",
+    "answer": "Вентилите",
+    "wrong": [
+      "Гумите",
+      "Плочките",
+      "Амортизерите"
+    ],
+    "explanation": "Се отвораат во точен момент.",
+    "en": {
+      "question": "What opens and closes the cylinder's inlet and outlet?",
+      "answer": "Valves",
+      "wrong": [
+        "Tyres",
+        "Brake pads",
+        "Shock absorbers"
+      ],
+      "explanation": "They open at just the right moment."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Кој дел ја ублажува неравнината на патот?",
+    "answer": "Амортизерот со пружина",
+    "wrong": [
+      "Стартерот",
+      "Свеќичката",
+      "Картерот"
+    ],
+    "explanation": "Без него би се тресело сè.",
+    "en": {
+      "question": "Which part softens bumps in the road?",
+      "answer": "The shock absorber and spring",
+      "wrong": [
+        "The starter",
+        "The spark plug",
+        "The oil pan"
+      ],
+      "explanation": "Without it everything would shake."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Каде се става нивото на масло да се провери?",
+    "answer": "На мерна шипка",
+    "wrong": [
+      "На волан",
+      "На брзиномер",
+      "На гума"
+    ],
+    "explanation": "Има ознаки за минимум и максимум.",
+    "en": {
+      "question": "Where can the oil level be read?",
+      "answer": "On the dipstick",
+      "wrong": [
+        "On the steering wheel",
+        "On the speedometer",
+        "On the tyre"
+      ],
+      "explanation": "It has minimum and maximum marks."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Што ја поврзува кутијата на менувачот со задните тркала кај заден погон?",
+    "answer": "Кардан",
+    "wrong": [
+      "Ремен за клима",
+      "Издувна цевка",
+      "Сајла за рачна"
+    ],
+    "explanation": "Долга вртлива оска.",
+    "en": {
+      "question": "What links the gearbox to the rear wheels in a rear-drive car?",
+      "answer": "The propshaft",
+      "wrong": [
+        "The air con belt",
+        "The exhaust",
+        "The handbrake cable"
+      ],
+      "explanation": "A long rotating shaft."
+    }
+  },
+  {
+    "category": "Делови",
+    "question": "Каде е моторот кај Porsche 911 и старата „бубачка“?",
+    "answer": "Позади",
+    "wrong": [
+      "Напред",
+      "На кровот",
+      "Меѓу предните седишта"
+    ],
+    "explanation": "Затоа багажникот е напред.",
+    "en": {
+      "question": "Where is the engine in a Porsche 911 and the old Beetle?",
+      "answer": "At the back",
+      "wrong": [
+        "At the front",
+        "On the roof",
+        "Between the front seats"
+      ],
+      "explanation": "So the boot is at the front."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Кој број пишува на пумпата кај бензинот, на пример 95?",
+    "answer": "Октански број",
+    "wrong": [
+      "Цена",
+      "Година",
+      "Температура"
+    ],
+    "explanation": "Поголем број значи поголема отпорност на предвремено палење.",
+    "en": {
+      "question": "What does the number 95 at a petrol pump show?",
+      "answer": "The octane number",
+      "wrong": [
+        "The price",
+        "The year",
+        "The temperature"
+      ],
+      "explanation": "A higher number resists early ignition."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Кој бензин има поголем октански број?",
+    "answer": "98",
+    "wrong": [
+      "95",
+      "91",
+      "Сите се исти"
+    ],
+    "explanation": "За некои спортски мотори.",
+    "en": {
+      "question": "Which petrol has the highest octane number?",
+      "answer": "98",
+      "wrong": [
+        "95",
+        "91",
+        "All the same"
+      ],
+      "explanation": "Some sports engines need it."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Дали дизел-моторот има свеќички што даваат искра?",
+    "answer": "Не, горивото се пали од топол збиен воздух",
+    "wrong": [
+      "Да, осум",
+      "Да, само лете",
+      "Не, се пали со кибрит"
+    ],
+    "explanation": "Има грејачи за студено палење.",
+    "en": {
+      "question": "Does a diesel engine have spark plugs?",
+      "answer": "No, hot compressed air lights the fuel",
+      "wrong": [
+        "Yes, eight",
+        "Yes, but only in summer",
+        "No, a match lights it"
+      ],
+      "explanation": "It has glow plugs for cold starts."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Како се вика гасот LPG на кој возат многу таксисти?",
+    "answer": "Течен нафтен гас (пропан-бутан)",
+    "wrong": [
+      "Азот",
+      "Кислород",
+      "Водена пареа"
+    ],
+    "explanation": "Обично поевтин е од бензинот.",
+    "en": {
+      "question": "What is the LPG that many taxis run on?",
+      "answer": "Liquefied petroleum gas (propane-butane)",
+      "wrong": [
+        "Nitrogen",
+        "Oxygen",
+        "Steam"
+      ],
+      "explanation": "It is usually cheaper than petrol."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Што се случува кога ќе снема гориво?",
+    "answer": "Моторот гасне",
+    "wrong": [
+      "Оди на вода",
+      "Забрзува",
+      "Светлата стануваат сини"
+    ],
+    "explanation": "Подобро е да се полни навреме.",
+    "en": {
+      "question": "What happens when the fuel runs out?",
+      "answer": "The engine stops",
+      "wrong": [
+        "It runs on water",
+        "It speeds up",
+        "The lights turn blue"
+      ],
+      "explanation": "Better refuel in time."
+    }
+  },
+  {
+    "category": "Звуци и знаци",
+    "question": "Зошто од издувот студено утро капе вода?",
+    "answer": "При горењето настанува водена пареа",
+    "wrong": [
+      "Резервоарот е полн со вода",
+      "Некој го миел моторот",
+      "Снегот влегол внатре"
+    ],
+    "explanation": "Се кондензира на студена цевка.",
+    "en": {
+      "question": "Why does water drip from an exhaust on a cold morning?",
+      "answer": "Burning fuel makes water vapour",
+      "wrong": [
+        "The tank is full of water",
+        "Someone washed the engine",
+        "Snow got inside"
+      ],
+      "explanation": "It condenses on the cold pipe."
+    }
+  },
+  {
+    "category": "Звуци и знаци",
+    "question": "Кој мирис укажува на протекување гориво?",
+    "answer": "Силен мирис на бензин",
+    "wrong": [
+      "Мирис на цвеќе",
+      "Мирис на леб",
+      "Мирис на море"
+    ],
+    "explanation": "Опасно е, не палете ништо.",
+    "en": {
+      "question": "Which smell suggests a fuel leak?",
+      "answer": "A strong smell of petrol",
+      "wrong": [
+        "The scent of flowers",
+        "The smell of bread",
+        "The smell of the sea"
+      ],
+      "explanation": "It is dangerous: light nothing."
+    }
+  },
+  {
+    "category": "Звуци и знаци",
+    "question": "Што да правиме кога моторот прегреал?",
+    "answer": "Да запреме и да чекаме да се олади",
+    "wrong": [
+      "Да забрзаме",
+      "Да ја отвориме веднаш жешката вода",
+      "Да ја вклучиме музиката"
+    ],
+    "explanation": "Капачето се отвора дури кога е ладно.",
+    "en": {
+      "question": "What should we do when the engine overheats?",
+      "answer": "Stop and let it cool",
+      "wrong": [
+        "Speed up",
+        "Open the hot coolant cap at once",
+        "Turn up the music"
+      ],
+      "explanation": "Open the cap only once it is cold."
+    }
+  },
+  {
+    "category": "Звуци и знаци",
+    "question": "Што значи празен од на менувачот?",
+    "answer": "Моторот не ги врти тркалата",
+    "wrong": [
+      "Нема патници",
+      "Нема гориво",
+      "Возилото оди назад"
+    ],
+    "explanation": "Се означува со N.",
+    "en": {
+      "question": "What does neutral mean?",
+      "answer": "The engine does not drive the wheels",
+      "wrong": [
+        "There are no passengers",
+        "There is no fuel",
+        "The car reverses"
+      ],
+      "explanation": "It is marked N."
+    }
+  },
+  {
+    "category": "Луѓе и историја",
+    "question": "Кој германски инженер го создал моторот што работи без искра?",
+    "answer": "Рудолф Дизел",
+    "wrong": [
+      "Карл Бенц",
+      "Николаус Ото",
+      "Феликс Ванкел"
+    ],
+    "explanation": "Моторот го носи неговото име.",
+    "en": {
+      "question": "Which German engineer created the engine that needs no spark?",
+      "answer": "Rudolf Diesel",
+      "wrong": [
+        "Karl Benz",
+        "Nikolaus Otto",
+        "Felix Wankel"
+      ],
+      "explanation": "The engine bears his name."
+    }
+  },
+  {
+    "category": "Луѓе и историја",
+    "question": "Што ги влечело возилата пред моторот?",
+    "answer": "Коњи",
+    "wrong": [
+      "Магнети",
+      "Ветерници",
+      "Батерии"
+    ],
+    "explanation": "Оттаму и „коњска сила“.",
+    "en": {
+      "question": "What pulled vehicles before engines?",
+      "answer": "Horses",
+      "wrong": [
+        "Magnets",
+        "Windmills",
+        "Batteries"
+      ],
+      "explanation": "Hence \"horsepower\"."
+    }
+  },
+  {
+    "category": "Луѓе и историја",
+    "question": "Како се палел моторот на старите автомобили?",
+    "answer": "Со рачно вртење на курбла",
+    "wrong": [
+      "Со глас",
+      "Со далечинско",
+      "Со кочница"
+    ],
+    "explanation": "Било напорно и опасно.",
+    "en": {
+      "question": "How were old car engines started?",
+      "answer": "By turning a crank by hand",
+      "wrong": [
+        "By voice",
+        "By remote control",
+        "By the brake"
+      ],
+      "explanation": "It was hard and risky."
+    }
+  },
+  {
+    "category": "Луѓе и историја",
+    "question": "Кој го поправа автомобилот?",
+    "answer": "Автомеханичар",
+    "wrong": [
+      "Електричар за куќи",
+      "Столар",
+      "Пекар"
+    ],
+    "explanation": "За лимот е задолжен автолимар.",
+    "en": {
+      "question": "Who repairs a car's engine?",
+      "answer": "A car mechanic",
+      "wrong": [
+        "A carpenter",
+        "A baker",
+        "A plumber"
+      ],
+      "explanation": "A panel beater fixes the body."
+    }
+  }
+]

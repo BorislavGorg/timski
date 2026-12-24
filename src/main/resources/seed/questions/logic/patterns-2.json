@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 2, 6, 12, 20, 30, …?",
+    "answer": "42",
+    "wrong": [
+      "40",
+      "36",
+      "44"
+    ],
+    "explanation": "n(n + 1): 6 · 7.",
+    "en": {
+      "question": "Which number comes next: 2, 6, 12, 20, 30, …?",
+      "answer": "42",
+      "wrong": [
+        "40",
+        "36",
+        "44"
+      ],
+      "explanation": "n(n + 1): 6 · 7."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 2, 3, 5, 7, 11, 13, …?",
+    "answer": "17",
+    "wrong": [
+      "15",
+      "19",
+      "14"
+    ],
+    "explanation": "Прости броеви.",
+    "en": {
+      "question": "Which number comes next: 2, 3, 5, 7, 11, 13, …?",
+      "answer": "17",
+      "wrong": [
+        "15",
+        "19",
+        "14"
+      ],
+      "explanation": "Prime numbers."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1, 8, 27, 64, …?",
+    "answer": "125",
+    "wrong": [
+      "100",
+      "81",
+      "128"
+    ],
+    "explanation": "Кубови: 5³.",
+    "en": {
+      "question": "Which number comes next: 1, 8, 27, 64, …?",
+      "answer": "125",
+      "wrong": [
+        "100",
+        "81",
+        "128"
+      ],
+      "explanation": "Cubes: 5³."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 3, 5, 9, 17, 33, …?",
+    "answer": "65",
+    "wrong": [
+      "49",
+      "66",
+      "51"
+    ],
+    "explanation": "Двојно минус 1.",
+    "en": {
+      "question": "Which number comes next: 3, 5, 9, 17, 33, …?",
+      "answer": "65",
+      "wrong": [
+        "49",
+        "66",
+        "51"
+      ],
+      "explanation": "Double and subtract 1."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1, 3, 7, 15, 31, …?",
+    "answer": "63",
+    "wrong": [
+      "47",
+      "62",
+      "61"
+    ],
+    "explanation": "Двојно плус 1.",
+    "en": {
+      "question": "Which number comes next: 1, 3, 7, 15, 31, …?",
+      "answer": "63",
+      "wrong": [
+        "47",
+        "62",
+        "61"
+      ],
+      "explanation": "Double and add 1."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 4, 7, 6, 9, 8, 11, …?",
+    "answer": "10",
+    "wrong": [
+      "14",
+      "13",
+      "9"
+    ],
+    "explanation": "+3, −1, +3, −1.",
+    "en": {
+      "question": "Which number comes next: 4, 7, 6, 9, 8, 11, …?",
+      "answer": "10",
+      "wrong": [
+        "14",
+        "13",
+        "9"
+      ],
+      "explanation": "+3, −1, +3, −1."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1, 2, 6, 24, 120, …?",
+    "answer": "720",
+    "wrong": [
+      "240",
+      "600",
+      "144"
+    ],
+    "explanation": "Факториели: · 6.",
+    "en": {
+      "question": "Which number comes next: 1, 2, 6, 24, 120, …?",
+      "answer": "720",
+      "wrong": [
+        "240",
+        "600",
+        "144"
+      ],
+      "explanation": "Factorials: · 6."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 5, 6, 10, 19, 35, …?",
+    "answer": "60",
+    "wrong": [
+      "51",
+      "54",
+      "71"
+    ],
+    "explanation": "Се додаваат 1, 4, 9, 16, 25.",
+    "en": {
+      "question": "Which number comes next: 5, 6, 10, 19, 35, …?",
+      "answer": "60",
+      "wrong": [
+        "51",
+        "54",
+        "71"
+      ],
+      "explanation": "Add 1, 4, 9, 16, 25."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 2, 1, 3, 4, 7, 11, …?",
+    "answer": "18",
+    "wrong": [
+      "15",
+      "16",
+      "22"
+    ],
+    "explanation": "Збир на претходните два (Лукасови броеви).",
+    "en": {
+      "question": "Which number comes next: 2, 1, 3, 4, 7, 11, …?",
+      "answer": "18",
+      "wrong": [
+        "15",
+        "16",
+        "22"
+      ],
+      "explanation": "Sum of the previous two (Lucas numbers)."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Две испреплетени низи: 1, 20, 3, 17, 5, 14, …?",
+    "answer": "7",
+    "wrong": [
+      "11",
+      "6",
+      "9"
+    ],
+    "explanation": "Непарните места растат за 2.",
+    "en": {
+      "question": "Two interleaved sequences: 1, 20, 3, 17, 5, 14, …?",
+      "answer": "7",
+      "wrong": [
+        "11",
+        "6",
+        "9"
+      ],
+      "explanation": "The odd places grow by 2."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број не припаѓа: 16, 25, 36, 48, 64?",
+    "answer": "48",
+    "wrong": [
+      "16",
+      "25",
+      "64"
+    ],
+    "explanation": "Другите се квадрати.",
+    "en": {
+      "question": "Which number does not belong: 16, 25, 36, 48, 64?",
+      "answer": "48",
+      "wrong": [
+        "16",
+        "25",
+        "64"
+      ],
+      "explanation": "The others are squares."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 1/2, 2/3, 3/4, 4/5, …?",
+    "answer": "5/6",
+    "wrong": [
+      "6/7",
+      "5/7",
+      "4/6"
+    ],
+    "explanation": "И броителот и именителот растат за 1.",
+    "en": {
+      "question": "Which comes next: 1/2, 2/3, 3/4, 4/5, …?",
+      "answer": "5/6",
+      "wrong": [
+        "6/7",
+        "5/7",
+        "4/6"
+      ],
+      "explanation": "Numerator and denominator both grow by 1."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број следува: 96, 48, 24, 12, …?",
+    "answer": "6",
+    "wrong": [
+      "8",
+      "4",
+      "10"
+    ],
+    "explanation": "Се дели со 2.",
+    "en": {
+      "question": "Which number comes next: 96, 48, 24, 12, …?",
+      "answer": "6",
+      "wrong": [
+        "8",
+        "4",
+        "10"
+      ],
+      "explanation": "Divide by 2."
+    }
+  },
+  {
+    "category": "Бројни низи",
+    "question": "Кој број недостига: 7, 14, 28, __, 112?",
+    "answer": "56",
+    "wrong": [
+      "42",
+      "84",
+      "64"
+    ],
+    "explanation": "Се удвојува.",
+    "en": {
+      "question": "Which number is missing: 7, 14, 28, __, 112?",
+      "answer": "56",
+      "wrong": [
+        "42",
+        "84",
+        "64"
+      ],
+      "explanation": "It doubles."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Која буква следува: B, D, G, K, …?",
+    "answer": "P",
+    "wrong": [
+      "O",
+      "N",
+      "Q"
+    ],
+    "explanation": "Чекорите се +2, +3, +4, +5.",
+    "en": {
+      "question": "Which letter comes next: B, D, G, K, …?",
+      "answer": "P",
+      "wrong": [
+        "O",
+        "N",
+        "Q"
+      ],
+      "explanation": "The steps are +2, +3, +4, +5."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Која буква следува: O, T, T, F, F, S, S, …?",
+    "answer": "E",
+    "wrong": [
+      "N",
+      "T",
+      "O"
+    ],
+    "explanation": "Почетни букви на броевите на англиски: one, two, … eight.",
+    "en": {
+      "question": "Which letter comes next: O, T, T, F, F, S, S, …?",
+      "answer": "E",
+      "wrong": [
+        "N",
+        "T",
+        "O"
+      ],
+      "explanation": "Initials of one, two, three, … eight."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Која буква следува: J, F, M, A, M, J, …?",
+    "answer": "J",
+    "wrong": [
+      "A",
+      "S",
+      "M"
+    ],
+    "explanation": "Месеците на англиски: July.",
+    "en": {
+      "question": "Which letter comes next: J, F, M, A, M, J, …?",
+      "answer": "J",
+      "wrong": [
+        "A",
+        "S",
+        "M"
+      ],
+      "explanation": "The months: July."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Кој пар следува: AZ, BY, CX, …?",
+    "answer": "DW",
+    "wrong": [
+      "DV",
+      "EW",
+      "WD"
+    ],
+    "explanation": "Едната буква оди напред, другата назад.",
+    "en": {
+      "question": "Which pair comes next: AZ, BY, CX, …?",
+      "answer": "DW",
+      "wrong": [
+        "DV",
+        "EW",
+        "WD"
+      ],
+      "explanation": "One letter moves forwards, the other backwards."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Кој член следува: A2, C4, E8, G16, …?",
+    "answer": "I32",
+    "wrong": [
+      "H32",
+      "I24",
+      "H20"
+    ],
+    "explanation": "Буквите +2, броевите · 2.",
+    "en": {
+      "question": "Which term comes next: A2, C4, E8, G16, …?",
+      "answer": "I32",
+      "wrong": [
+        "H32",
+        "I24",
+        "H20"
+      ],
+      "explanation": "Letters +2, numbers doubled."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Која група не припаѓа: ABC, FGH, MNP, XYZ?",
+    "answer": "MNP",
+    "wrong": [
+      "ABC",
+      "FGH",
+      "XYZ"
+    ],
+    "explanation": "Во MNP недостига O.",
+    "en": {
+      "question": "Which group does not belong: ABC, FGH, MNP, XYZ?",
+      "answer": "MNP",
+      "wrong": [
+        "ABC",
+        "FGH",
+        "XYZ"
+      ],
+      "explanation": "MNP skips O."
+    }
+  },
+  {
+    "category": "Букви",
+    "question": "Римски броеви: I, IV, IX, XVI, … Кој следува?",
+    "answer": "XXV",
+    "wrong": [
+      "XX",
+      "XXIV",
+      "XXXVI"
+    ],
+    "explanation": "1, 4, 9, 16, 25.",
+    "en": {
+      "question": "Roman numerals: I, IV, IX, XVI, … Which comes next?",
+      "answer": "XXV",
+      "wrong": [
+        "XX",
+        "XXIV",
+        "XXXVI"
+      ],
+      "explanation": "1, 4, 9, 16, 25."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Термометар се однесува кон температура како барометар кон:",
+    "answer": "притисок",
+    "wrong": [
+      "влажност",
+      "брзина",
+      "тежина"
+    ],
+    "explanation": "Инструмент и величина.",
+    "en": {
+      "question": "Thermometer is to temperature as barometer is to:",
+      "answer": "pressure",
+      "wrong": [
+        "humidity",
+        "speed",
+        "weight"
+      ],
+      "explanation": "Instrument and quantity."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Автор се однесува кон роман како композитор кон:",
+    "answer": "симфонија",
+    "wrong": [
+      "оркестар",
+      "диригент",
+      "ноти"
+    ],
+    "explanation": "Творец и дело.",
+    "en": {
+      "question": "Author is to novel as composer is to:",
+      "answer": "symphony",
+      "wrong": [
+        "orchestra",
+        "conductor",
+        "notes"
+      ],
+      "explanation": "Creator and work."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Глад се однесува кон јадење како умор кон:",
+    "answer": "сон",
+    "wrong": [
+      "работа",
+      "вода",
+      "болест"
+    ],
+    "explanation": "Потреба и нејзино задоволување.",
+    "en": {
+      "question": "Hunger is to food as tiredness is to:",
+      "answer": "sleep",
+      "wrong": [
+        "work",
+        "water",
+        "illness"
+      ],
+      "explanation": "A need and what satisfies it."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Буква се однесува кон збор како збор кон:",
+    "answer": "реченица",
+    "wrong": [
+      "слог",
+      "буква",
+      "азбука"
+    ],
+    "explanation": "Дел и целина.",
+    "en": {
+      "question": "Letter is to word as word is to:",
+      "answer": "sentence",
+      "wrong": [
+        "syllable",
+        "letter",
+        "alphabet"
+      ],
+      "explanation": "Part and whole."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "9 се однесува кон 3 како 49 кон:",
+    "answer": "7",
+    "wrong": [
+      "14",
+      "24",
+      "43"
+    ],
+    "explanation": "Квадратен корен.",
+    "en": {
+      "question": "9 is to 3 as 49 is to:",
+      "answer": "7",
+      "wrong": [
+        "14",
+        "24",
+        "43"
+      ],
+      "explanation": "The square root."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Клуч се однесува кон брава како лозинка кон:",
+    "answer": "сметка",
+    "wrong": [
+      "тастатура",
+      "екран",
+      "мрежа"
+    ],
+    "explanation": "Средство за пристап.",
+    "en": {
+      "question": "Key is to lock as password is to:",
+      "answer": "account",
+      "wrong": [
+        "keyboard",
+        "screen",
+        "network"
+      ],
+      "explanation": "A means of access."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Земја се однесува кон Сонце како Месечина кон:",
+    "answer": "Земја",
+    "wrong": [
+      "Марс",
+      "ѕвезда",
+      "Сонце"
+    ],
+    "explanation": "Тело и она околу што кружи.",
+    "en": {
+      "question": "Earth is to Sun as the Moon is to:",
+      "answer": "Earth",
+      "wrong": [
+        "Mars",
+        "a star",
+        "the Sun"
+      ],
+      "explanation": "A body and what it orbits."
+    }
+  },
+  {
+    "category": "Аналогии",
+    "question": "Јаболко : овошје = врапче : ?",
+    "answer": "птица",
+    "wrong": [
+      "гнездо",
+      "крило",
+      "дрво"
+    ],
+    "explanation": "Пример и поширока група.",
+    "en": {
+      "question": "Apple : fruit = sparrow : ?",
+      "answer": "bird",
+      "wrong": [
+        "nest",
+        "wing",
+        "tree"
+      ],
+      "explanation": "An example and its wider group."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Порака е шифрирана со Цезарова шифра со поместување 2. Како се чита?",
+    "answer": "Секоја буква се враќа две места назад",
+    "wrong": [
+      "Секоја буква оди две места напред",
+      "Се чита наназад",
+      "Се заменуваат соседните букви"
+    ],
+    "explanation": "Шифрирањето одело напред, па читањето оди назад.",
+    "en": {
+      "question": "A Caesar cipher with shift 2 was used. What is the way to read the message?",
+      "answer": "Move each letter two places back",
+      "wrong": [
+        "Move each letter two places forward",
+        "Read it backwards",
+        "Swap neighbouring letters"
+      ],
+      "explanation": "Encrypting went forward, so reading goes back."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Со поместување 3 зборот е FDW. Кој е оригиналот?",
+    "answer": "CAT",
+    "wrong": [
+      "DOG",
+      "CAR",
+      "IGZ"
+    ],
+    "explanation": "F→C, D→A, W→T.",
+    "en": {
+      "question": "With a shift of 3 the word is FDW. What was the original?",
+      "answer": "CAT",
+      "wrong": [
+        "DOG",
+        "CAR",
+        "IGZ"
+      ],
+      "explanation": "F→C, D→A, W→T."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Во огледална шифра (Атбаш) A↔Z, B↔Y. Како се шифрира CAB?",
+    "answer": "XZY",
+    "wrong": [
+      "ZXY",
+      "YZX",
+      "BAC"
+    ],
+    "explanation": "C→X, A→Z, B→Y.",
+    "en": {
+      "question": "In the mirror cipher Atbash A↔Z, B↔Y. How is CAB encrypted?",
+      "answer": "XZY",
+      "wrong": [
+        "ZXY",
+        "YZX",
+        "BAC"
+      ],
+      "explanation": "C→X, A→Z, B→Y."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Ако A = 1, …, Z = 26, колкав е збирот на буквите во зборот BAD?",
+    "answer": "7",
+    "wrong": [
+      "8",
+      "6",
+      "9"
+    ],
+    "explanation": "2 + 1 + 4.",
+    "en": {
+      "question": "If A = 1, …, Z = 26, what is the letter sum of BAD?",
+      "answer": "7",
+      "wrong": [
+        "8",
+        "6",
+        "9"
+      ],
+      "explanation": "2 + 1 + 4."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Која буква е најчеста во долг текст на англиски и помага за кршење шифри?",
+    "answer": "E",
+    "wrong": [
+      "A",
+      "Z",
+      "S"
+    ],
+    "explanation": "Се споредуваат честотите на буквите.",
+    "en": {
+      "question": "Which letter is most common in long English texts and helps break ciphers?",
+      "answer": "E",
+      "wrong": [
+        "A",
+        "Z",
+        "S"
+      ],
+      "explanation": "Letter frequencies are compared."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Код: 🍎 = 3, 🍌 = 🍎 + 2, 🍒 = 🍎 · 🍌. Колку е 🍒?",
+    "answer": "15",
+    "wrong": [
+      "8",
+      "10",
+      "5"
+    ],
+    "explanation": "🍌 = 5, а 3 · 5.",
+    "en": {
+      "question": "A code: 🍎 = 3, 🍌 = 🍎 + 2, 🍒 = 🍎 · 🍌. What is 🍒?",
+      "answer": "15",
+      "wrong": [
+        "8",
+        "10",
+        "5"
+      ],
+      "explanation": "🍌 = 5, and 3 · 5."
+    }
+  },
+  {
+    "category": "Шифри",
+    "question": "Бинарно 01000001 е A во ASCII. Што е 01000011?",
+    "answer": "C",
+    "wrong": [
+      "B",
+      "D",
+      "a"
+    ],
+    "explanation": "65 → A, 67 → C.",
+    "en": {
+      "question": "Binary 01000001 is A in ASCII. What is 01000011?",
+      "answer": "C",
+      "wrong": [
+        "B",
+        "D",
+        "a"
+      ],
+      "explanation": "65 → A, 67 → C."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Правило: 2 ⊙ 3 = 7, 4 ⊙ 5 = 21, 1 ⊙ 6 = 7. Колку е 3 ⊙ 4?",
+    "answer": "13",
+    "wrong": [
+      "12",
+      "7",
+      "15"
+    ],
+    "explanation": "Производ плус 1: 3 · 4 + 1.",
+    "en": {
+      "question": "A rule: 2 ⊙ 3 = 7, 4 ⊙ 5 = 21, 1 ⊙ 6 = 7. What is 3 ⊙ 4?",
+      "answer": "13",
+      "wrong": [
+        "12",
+        "7",
+        "15"
+      ],
+      "explanation": "The product plus 1: 3 · 4 + 1."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Правило: 5 ★ 2 = 73, 7 ★ 4 = 113, 8 ★ 3 = 115. Колку е 9 ★ 1?",
+    "answer": "108",
+    "wrong": [
+      "810",
+      "910",
+      "98"
+    ],
+    "explanation": "Збир, па разлика: 10 и 8.",
+    "en": {
+      "question": "A rule: 5 ★ 2 = 73, 7 ★ 4 = 113, 8 ★ 3 = 115. What is 9 ★ 1?",
+      "answer": "108",
+      "wrong": [
+        "810",
+        "910",
+        "98"
+      ],
+      "explanation": "Sum, then difference: 10 and 8."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Машина: 1 → 2, 2 → 5, 3 → 10, 4 → 17. Што дава за 6?",
+    "answer": "37",
+    "wrong": [
+      "26",
+      "36",
+      "38"
+    ],
+    "explanation": "n² + 1.",
+    "en": {
+      "question": "A machine: 1 → 2, 2 → 5, 3 → 10, 4 → 17. What does it give for 6?",
+      "answer": "37",
+      "wrong": [
+        "26",
+        "36",
+        "38"
+      ],
+      "explanation": "n² + 1."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Машина: 12 → 3, 45 → 9, 70 → 7. Што дава за 86?",
+    "answer": "14",
+    "wrong": [
+      "48",
+      "2",
+      "86"
+    ],
+    "explanation": "Збир на цифрите.",
+    "en": {
+      "question": "A machine: 12 → 3, 45 → 9, 70 → 7. What does it give for 86?",
+      "answer": "14",
+      "wrong": [
+        "48",
+        "2",
+        "86"
+      ],
+      "explanation": "The digit sum."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "1 = 3, 2 = 3, 3 = 5, 4 = 4, 5 = 4. Колку е 6 (броеви напишани на англиски)?",
+    "answer": "3",
+    "wrong": [
+      "6",
+      "4",
+      "5"
+    ],
+    "explanation": "Број букви: s-i-x.",
+    "en": {
+      "question": "1 = 3, 2 = 3, 3 = 5, 4 = 4, 5 = 4. What is 6 (numbers written in English)?",
+      "answer": "3",
+      "wrong": [
+        "6",
+        "4",
+        "5"
+      ],
+      "explanation": "The number of letters: s-i-x."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Во табелата секој ред има збир 20: 5 7 8 / 9 2 __ . Кој број недостига?",
+    "answer": "9",
+    "wrong": [
+      "11",
+      "8",
+      "10"
+    ],
+    "explanation": "20 − 9 − 2.",
+    "en": {
+      "question": "Every row of a table sums to 20: 5 7 8 / 9 2 __ . Which number is missing?",
+      "answer": "9",
+      "wrong": [
+        "11",
+        "8",
+        "10"
+      ],
+      "explanation": "20 − 9 − 2."
+    }
+  },
+  {
+    "category": "Правила",
+    "question": "Триаголник: на темињата 3, 4, 5, во средина 12; на темињата 2, 6, 7, во средина 15. Што за 8, 1, 4?",
+    "answer": "13",
+    "wrong": [
+      "32",
+      "12",
+      "14"
+    ],
+    "explanation": "Збир на темињата.",
+    "en": {
+      "question": "A triangle has 3, 4, 5 at the corners and 12 inside; another 2, 6, 7 and 15. What about 8, 1, 4?",
+      "answer": "13",
+      "wrong": [
+        "32",
+        "12",
+        "14"
+      ],
+      "explanation": "The sum of the corners."
+    }
+  },
+  {
+    "category": "Форми и бои",
+    "question": "Квадрат со точка во горниот лев агол, па горен десен, па долен десен. Каде е следната?",
+    "answer": "Долен лев",
+    "wrong": [
+      "Горен лев",
+      "Во средина",
+      "Горен десен"
+    ],
+    "explanation": "Се движи во насока на стрелките на часовникот.",
+    "en": {
+      "question": "A square has a dot in the top left, then top right, then bottom right. Where is the next?",
+      "answer": "Bottom left",
+      "wrong": [
+        "Top left",
+        "In the centre",
+        "Top right"
+      ],
+      "explanation": "It moves clockwise."
+    }
+  },
+  {
+    "category": "Форми и бои",
+    "question": "Стрелка се врти за 45° надесно: ↑, ↗, →, ↘, … Која следува?",
+    "answer": "↓",
+    "wrong": [
+      "←",
+      "↙",
+      "↑"
+    ],
+    "explanation": "Уште 45°.",
+    "en": {
+      "question": "An arrow turns 45° clockwise: ↑, ↗, →, ↘, … Which comes next?",
+      "answer": "↓",
+      "wrong": [
+        "←",
+        "↙",
+        "↑"
+      ],
+      "explanation": "Another 45°."
+    }
+  },
+  {
+    "category": "Форми и бои",
+    "question": "Од чкорчиња се редат квадрати во низа: 4, 7, 10, 13. Колку чкорчиња се потребни за 10 квадрати?",
+    "answer": "31",
+    "wrong": [
+      "40",
+      "30",
+      "34"
+    ],
+    "explanation": "3n + 1.",
+    "en": {
+      "question": "Matches form squares in a row: 4, 7, 10, 13. How many matches are needed for 10 squares?",
+      "answer": "31",
+      "wrong": [
+        "40",
+        "30",
+        "34"
+      ],
+      "explanation": "3n + 1."
+    }
+  },
+  {
+    "category": "Форми и бои",
+    "question": "Фракталот на Коха почнува со 3 страни, па 12, па 48. Колку страни има следниот?",
+    "answer": "192",
+    "wrong": [
+      "96",
+      "144",
+      "84"
+    ],
+    "explanation": "Се множи со 4.",
+    "en": {
+      "question": "The Koch snowflake starts with 3 sides, then 12, then 48. How many come next?",
+      "answer": "192",
+      "wrong": [
+        "96",
+        "144",
+        "84"
+      ],
+      "explanation": "Multiply by 4."
+    }
+  },
+  {
+    "category": "Форми и бои",
+    "question": "Плочки наизменично бели и црни на табла 5 × 5, аголот е црн. Колку се црни?",
+    "answer": "13",
+    "wrong": [
+      "12",
+      "25",
+      "10"
+    ],
+    "explanation": "Една повеќе од белите.",
+    "en": {
+      "question": "Tiles alternate black and white on a 5 × 5 board with a black corner. How many are black?",
+      "answer": "13",
+      "wrong": [
+        "12",
+        "25",
+        "10"
+      ],
+      "explanation": "One more than the white ones."
+    }
+  },
+  {
+    "category": "Форми и бои",
+    "question": "Колку нозе имаат редум: пајак, мравка, куче, човек, риба?",
+    "answer": "8, 6, 4, 2, 0",
+    "wrong": [
+      "6, 8, 4, 2, 0",
+      "8, 6, 2, 4, 0",
+      "8, 4, 6, 2, 1"
+    ],
+    "explanation": "Редоследот секогаш се намалува за 2.",
+    "en": {
+      "question": "How many legs, in order, do a spider, an ant, a dog, a human and a fish have?",
+      "answer": "8, 6, 4, 2, 0",
+      "wrong": [
+        "6, 8, 4, 2, 0",
+        "8, 6, 2, 4, 0",
+        "8, 4, 6, 2, 1"
+      ],
+      "explanation": "The sequence drops by 2 each time."
+    }
+  },
+  {
+    "category": "Форми и бои",
+    "question": "2012, 2016, 2020 и 2024 се:",
+    "answer": "престапни години",
+    "wrong": [
+      "години на светски првенства во фудбал",
+      "непарни години",
+      "прости броеви"
+    ],
+    "explanation": "Година делива со 4 обично е престапна.",
+    "en": {
+      "question": "2012, 2016, 2020, 2024 are:",
+      "answer": "leap years",
+      "wrong": [
+        "FIFA World Cup years",
+        "odd years",
+        "prime numbers"
+      ],
+      "explanation": "A year divisible by 4 is usually a leap year."
+    }
+  }
+]

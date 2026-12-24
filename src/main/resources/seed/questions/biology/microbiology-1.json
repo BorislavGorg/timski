@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Микроорганизми",
+    "question": "Што се микроорганизми?",
+    "answer": "Ситни живи суштества видливи со микроскоп",
+    "wrong": [
+      "Мали инсекти",
+      "Зрна прашина",
+      "Семиња на трева"
+    ],
+    "explanation": "Бактерии, алги, квасци и други.",
+    "en": {
+      "question": "What are microorganisms?",
+      "answer": "Tiny living things seen with a microscope",
+      "wrong": [
+        "Small insects",
+        "Dust grains",
+        "Grass seeds"
+      ],
+      "explanation": "Bacteria, algae, yeasts and others."
+    }
+  },
+  {
+    "category": "Микроорганизми",
+    "question": "Каде живеат бактериите?",
+    "answer": "Речиси насекаде",
+    "wrong": [
+      "Само во валкана вода",
+      "Само во болници",
+      "Само на топло"
+    ],
+    "explanation": "Во почва, вода, воздух и на нас.",
+    "en": {
+      "question": "Where do bacteria live?",
+      "answer": "Almost everywhere",
+      "wrong": [
+        "Only in dirty water",
+        "Only in hospitals",
+        "Only in warm places"
+      ],
+      "explanation": "In soil, water, air and on us."
+    }
+  },
+  {
+    "category": "Микроорганизми",
+    "question": "Дали сите бактерии се штетни?",
+    "answer": "Не, многу се корисни",
+    "wrong": [
+      "Да, сите",
+      "Само зелените се корисни",
+      "Да, освен во зима"
+    ],
+    "explanation": "На пример, оние во цревата и јогуртот.",
+    "en": {
+      "question": "Are all bacteria harmful?",
+      "answer": "No, many are useful",
+      "wrong": [
+        "Yes, all of them",
+        "Only green ones are useful",
+        "Yes, except in winter"
+      ],
+      "explanation": "For example those in the gut and yoghurt."
+    }
+  },
+  {
+    "category": "Микроорганизми",
+    "question": "Што е потребно за да се види бактерија?",
+    "answer": "Микроскоп",
+    "wrong": [
+      "Телескоп",
+      "Двоглед",
+      "Очила"
+    ],
+    "explanation": "Долга е околу 1–2 микрометри.",
+    "en": {
+      "question": "What do you need to see a bacterium?",
+      "answer": "A microscope",
+      "wrong": [
+        "A telescope",
+        "Binoculars",
+        "Glasses"
+      ],
+      "explanation": "It is about 1–2 micrometres long."
+    }
+  },
+  {
+    "category": "Микроорганизми",
+    "question": "Од што е колонија што расте на леб како зелен мов?",
+    "answer": "Мувла",
+    "wrong": [
+      "Алга",
+      "Вирус",
+      "Мов од шума"
+    ],
+    "explanation": "Мувлата е габа.",
+    "en": {
+      "question": "What is the green fuzz growing on old bread?",
+      "answer": "Mould",
+      "wrong": [
+        "An alga",
+        "A virus",
+        "Forest moss"
+      ],
+      "explanation": "Mould is a fungus."
+    }
+  },
+  {
+    "category": "Микроорганизми",
+    "question": "Зошто не треба да се јаде леб со мувла само на едно место?",
+    "answer": "Нишките и токсините може да се раширени низ лебот",
+    "wrong": [
+      "Лебот станува тежок",
+      "Мувлата гори",
+      "Лебот се претвора во сирење"
+    ],
+    "explanation": "Дел од мувлата не се гледа.",
+    "en": {
+      "question": "Why not eat bread that is mouldy in just one spot?",
+      "answer": "Threads and toxins may have spread through it",
+      "wrong": [
+        "The bread gets heavy",
+        "Mould burns",
+        "Bread turns into cheese"
+      ],
+      "explanation": "Part of the mould is invisible."
+    }
+  },
+  {
+    "category": "Микроорганизми",
+    "question": "Каде во домот обично има најмногу бактерии?",
+    "answer": "На сунѓерот за садови",
+    "wrong": [
+      "На чиста чинија",
+      "Во замрзнат леб",
+      "Во зовриена вода"
+    ],
+    "explanation": "Влажен е и полн со остатоци храна.",
+    "en": {
+      "question": "Where in a home are bacteria usually most numerous?",
+      "answer": "On the kitchen sponge",
+      "wrong": [
+        "On a clean plate",
+        "In frozen bread",
+        "In boiled water"
+      ],
+      "explanation": "It is damp and full of food bits."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Која болест ја предизвикува вирус?",
+    "answer": "Грип",
+    "wrong": [
+      "Туберкулоза",
+      "Скорбут",
+      "Кариес"
+    ],
+    "explanation": "Туберкулозата е бактериска.",
+    "en": {
+      "question": "Which disease is caused by a virus?",
+      "answer": "Influenza",
+      "wrong": [
+        "Tuberculosis",
+        "Scurvy",
+        "Tooth decay"
+      ],
+      "explanation": "Tuberculosis is bacterial."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Дали антибиотиците помагаат против обична настинка?",
+    "answer": "Не, настинката е вирусна",
+    "wrong": [
+      "Да, секогаш",
+      "Да, ако се топли",
+      "Само навечер"
+    ],
+    "explanation": "Антибиотиците дејствуваат на бактерии.",
+    "en": {
+      "question": "Do antibiotics help against a common cold?",
+      "answer": "No, colds are viral",
+      "wrong": [
+        "Yes, always",
+        "Yes, if warm",
+        "Only at night"
+      ],
+      "explanation": "Antibiotics act on bacteria."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Што му треба на вирусот за да се размножи?",
+    "answer": "Жива клетка",
+    "wrong": [
+      "Само вода",
+      "Сонце",
+      "Шеќер"
+    ],
+    "explanation": "Сам не може да се размножува.",
+    "en": {
+      "question": "What does a virus need to multiply?",
+      "answer": "A living cell",
+      "wrong": [
+        "Only water",
+        "Sunlight",
+        "Sugar"
+      ],
+      "explanation": "It cannot multiply on its own."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Кој вирус ја предизвика пандемијата прогласена во март 2020 година?",
+    "answer": "SARS-CoV-2",
+    "wrong": [
+      "ХИВ",
+      "Ебола",
+      "Норовирус"
+    ],
+    "explanation": "Болеста се вика COVID-19.",
+    "en": {
+      "question": "Which virus caused the pandemic declared in March 2020?",
+      "answer": "SARS-CoV-2",
+      "wrong": [
+        "HIV",
+        "Ebola",
+        "Norovirus"
+      ],
+      "explanation": "The disease is called COVID-19."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Што е поголемо?",
+    "answer": "Бактеријата",
+    "wrong": [
+      "Вирусот",
+      "Исти се",
+      "Зависи од бојата"
+    ],
+    "explanation": "Вирусите се десетици пати помали.",
+    "en": {
+      "question": "Which is larger?",
+      "answer": "A bacterium",
+      "wrong": [
+        "A virus",
+        "They are equal",
+        "It depends on colour"
+      ],
+      "explanation": "Viruses are tens of times smaller."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Која болест со црвени осипи и температура се спречува со MMR-вакцина?",
+    "answer": "Мали сипаници",
+    "wrong": [
+      "Астма",
+      "Дијабетес",
+      "Анемија"
+    ],
+    "explanation": "MMR штити и од заушки и рубеола.",
+    "en": {
+      "question": "Which disease with a red rash and fever does the MMR vaccine prevent?",
+      "answer": "Measles",
+      "wrong": [
+        "Asthma",
+        "Diabetes",
+        "Anaemia"
+      ],
+      "explanation": "MMR also protects against mumps and rubella."
+    }
+  },
+  {
+    "category": "Хигиена",
+    "question": "Колку долго се препорачува да се мијат рацете со сапун?",
+    "answer": "Околу 20 секунди",
+    "wrong": [
+      "1 секунда",
+      "10 минути",
+      "1 час"
+    ],
+    "explanation": "Колку двапати „Среќен роденден“.",
+    "en": {
+      "question": "How long should you wash your hands with soap?",
+      "answer": "About 20 seconds",
+      "wrong": [
+        "1 second",
+        "10 minutes",
+        "1 hour"
+      ],
+      "explanation": "As long as \"Happy Birthday\" sung twice."
+    }
+  },
+  {
+    "category": "Хигиена",
+    "question": "Зошто суровото пилешко се сече на посебна даска?",
+    "answer": "За да не се пренесат бактерии на друга храна",
+    "wrong": [
+      "За да биде помеко",
+      "За да не избледи даската",
+      "За поубав мирис"
+    ],
+    "explanation": "Често содржи салмонела или кампилобактер.",
+    "en": {
+      "question": "Why cut raw chicken on a separate board?",
+      "answer": "To avoid passing bacteria to other food",
+      "wrong": [
+        "To make it softer",
+        "To keep the board from fading",
+        "For a nicer smell"
+      ],
+      "explanation": "It often carries salmonella or campylobacter."
+    }
+  },
+  {
+    "category": "Хигиена",
+    "question": "Како правилно се кива ако немаме марамче?",
+    "answer": "Во свиткан лакт",
+    "wrong": [
+      "Во дланка",
+      "Во воздух",
+      "Кон пријател"
+    ],
+    "explanation": "Така капките не остануваат на рацете.",
+    "en": {
+      "question": "How should you sneeze without a tissue?",
+      "answer": "Into a bent elbow",
+      "wrong": [
+        "Into your palm",
+        "Into the air",
+        "Towards a friend"
+      ],
+      "explanation": "So droplets do not stay on your hands."
+    }
+  },
+  {
+    "category": "Хигиена",
+    "question": "Што прави вриењето на вода?",
+    "answer": "Ги убива повеќето микроби",
+    "wrong": [
+      "Ја прави посолена",
+      "Додава кислород",
+      "Создава витамини"
+    ],
+    "explanation": "Корисно кога водата е сомнителна.",
+    "en": {
+      "question": "What does boiling water do?",
+      "answer": "Kills most microbes",
+      "wrong": [
+        "Makes it saltier",
+        "Adds oxygen",
+        "Creates vitamins"
+      ],
+      "explanation": "It is useful when water is doubtful."
+    }
+  },
+  {
+    "category": "Хигиена",
+    "question": "Зошто не се дели четка за заби?",
+    "answer": "Може да се пренесат бактерии и вируси",
+    "wrong": [
+      "Четката се скратува",
+      "Пастата се троши",
+      "Забите ја менуваат бојата"
+    ],
+    "explanation": "Преку плунка и крв.",
+    "en": {
+      "question": "Why not share a toothbrush?",
+      "answer": "It can pass on bacteria and viruses",
+      "wrong": [
+        "The brush gets shorter",
+        "It uses up toothpaste",
+        "Teeth change colour"
+      ],
+      "explanation": "Through saliva and blood."
+    }
+  },
+  {
+    "category": "Корисни микроорганизми",
+    "question": "Кој производ се добива со бактерии?",
+    "answer": "Јогурт",
+    "wrong": [
+      "Мед",
+      "Путер од кикирики",
+      "Сол"
+    ],
+    "explanation": "Тие создаваат млечна киселина.",
+    "en": {
+      "question": "Which product is made using bacteria?",
+      "answer": "Yoghurt",
+      "wrong": [
+        "Honey",
+        "Peanut butter",
+        "Salt"
+      ],
+      "explanation": "They make lactic acid."
+    }
+  },
+  {
+    "category": "Корисни микроорганизми",
+    "question": "Од што тестото за леб нараснува?",
+    "answer": "Од гасот што го создава квасецот",
+    "wrong": [
+      "Од сол",
+      "Од топла вода само",
+      "Од брашно со железо"
+    ],
+    "explanation": "Гасот е јаглерод диоксид.",
+    "en": {
+      "question": "What makes bread dough rise?",
+      "answer": "Gas made by yeast",
+      "wrong": [
+        "Salt",
+        "Only warm water",
+        "Iron in flour"
+      ],
+      "explanation": "The gas is carbon dioxide."
+    }
+  },
+  {
+    "category": "Корисни микроорганизми",
+    "question": "Што прават бактериите во компостот?",
+    "answer": "Го разложуваат отпадот во хранлива почва",
+    "wrong": [
+      "Го претвораат во пластика",
+      "Го чуваат засекогаш",
+      "Прават светлина"
+    ],
+    "explanation": "Помагаат и габите и црвите.",
+    "en": {
+      "question": "What do bacteria do in compost?",
+      "answer": "Break waste into rich soil",
+      "wrong": [
+        "Turn it into plastic",
+        "Preserve it forever",
+        "Make light"
+      ],
+      "explanation": "Fungi and worms help too."
+    }
+  },
+  {
+    "category": "Корисни микроорганизми",
+    "question": "Сината боја во рокфор сирењето е од:",
+    "answer": "мувла",
+    "wrong": [
+      "боровинки",
+      "боја за храна",
+      "алги"
+    ],
+    "explanation": "Посебен вид пеницилиум.",
+    "en": {
+      "question": "The blue in Roquefort cheese comes from:",
+      "answer": "mould",
+      "wrong": [
+        "blueberries",
+        "food dye",
+        "algae"
+      ],
+      "explanation": "A special kind of Penicillium."
+    }
+  },
+  {
+    "category": "Корисни микроорганизми",
+    "question": "Каде бактериите ни помагаат во варењето?",
+    "answer": "Во дебелото црево",
+    "wrong": [
+      "Во белите дробови",
+      "Во срцето",
+      "Во окото"
+    ],
+    "explanation": "Создаваат и витамин K.",
+    "en": {
+      "question": "Where do bacteria help our digestion?",
+      "answer": "In the large intestine",
+      "wrong": [
+        "In the lungs",
+        "In the heart",
+        "In the eye"
+      ],
+      "explanation": "They also make vitamin K."
+    }
+  },
+  {
+    "category": "Корисни микроорганизми",
+    "question": "Што содржи пробиотикот?",
+    "answer": "Живи корисни бактерии",
+    "wrong": [
+      "Витамин C",
+      "Мртви вируси",
+      "Железо"
+    ],
+    "explanation": "Го има и во некои јогурти.",
+    "en": {
+      "question": "What does a probiotic contain?",
+      "answer": "Live useful bacteria",
+      "wrong": [
+        "Vitamin C",
+        "Dead viruses",
+        "Iron"
+      ],
+      "explanation": "Some yoghurts have them too."
+    }
+  },
+  {
+    "category": "Имунитет и вакцини",
+    "question": "Кој систем нè брани од микроби?",
+    "answer": "Имунолошкиот",
+    "wrong": [
+      "Дигестивниот",
+      "Скелетниот",
+      "Мускулниот"
+    ],
+    "explanation": "Главни борци се белите крвни клетки.",
+    "en": {
+      "question": "Which system defends us from microbes?",
+      "answer": "The immune system",
+      "wrong": [
+        "The digestive system",
+        "The skeletal system",
+        "The muscular system"
+      ],
+      "explanation": "White blood cells are the main fighters."
+    }
+  },
+  {
+    "category": "Имунитет и вакцини",
+    "question": "Што е првата бариера против микробите?",
+    "answer": "Кожата",
+    "wrong": [
+      "Срцето",
+      "Бубрезите",
+      "Коските"
+    ],
+    "explanation": "Затоа раните се чистат.",
+    "en": {
+      "question": "What is the first barrier against microbes?",
+      "answer": "The skin",
+      "wrong": [
+        "The heart",
+        "The kidneys",
+        "The bones"
+      ],
+      "explanation": "So wounds are cleaned."
+    }
+  },
+  {
+    "category": "Имунитет и вакцини",
+    "question": "Како вакцината нè штити?",
+    "answer": "Го „учи“ телото да препознае микроб",
+    "wrong": [
+      "Ги убива сите бактерии",
+      "Го зголемува апетитот",
+      "Ја загрева крвта"
+    ],
+    "explanation": "Создава имунолошка меморија.",
+    "en": {
+      "question": "How does a vaccine protect us?",
+      "answer": "It \"teaches\" the body to recognise a microbe",
+      "wrong": [
+        "It kills all bacteria",
+        "It increases appetite",
+        "It heats the blood"
+      ],
+      "explanation": "It creates immune memory."
+    }
+  },
+  {
+    "category": "Имунитет и вакцини",
+    "question": "Која болест е целосно искоренета со вакцинација?",
+    "answer": "Големи сипаници",
+    "wrong": [
+      "Настинка",
+      "Грип",
+      "Кариес"
+    ],
+    "explanation": "Прогласено во 1980 година.",
+    "en": {
+      "question": "Which disease was wiped out by vaccination?",
+      "answer": "Smallpox",
+      "wrong": [
+        "The common cold",
+        "Flu",
+        "Tooth decay"
+      ],
+      "explanation": "Declared in 1980."
+    }
+  },
+  {
+    "category": "Имунитет и вакцини",
+    "question": "Што прават антителата?",
+    "answer": "Се врзуваат за микробите и помагаат да се уништат",
+    "wrong": [
+      "Варат храна",
+      "Носат кислород",
+      "Градат коски"
+    ],
+    "explanation": "Ги создаваат белите крвни клетки.",
+    "en": {
+      "question": "What do antibodies do?",
+      "answer": "Attach to microbes and help destroy them",
+      "wrong": [
+        "Digest food",
+        "Carry oxygen",
+        "Build bones"
+      ],
+      "explanation": "White blood cells make them."
+    }
+  },
+  {
+    "category": "Имунитет и вакцини",
+    "question": "Зошто сипаници обично се болуваат само еднаш?",
+    "answer": "Телото ги памети",
+    "wrong": [
+      "Вирусот старее",
+      "Кожата задебелува",
+      "Крвта се менува"
+    ],
+    "explanation": "Имунолошка меморија.",
+    "en": {
+      "question": "Why do people usually get chickenpox only once?",
+      "answer": "The body remembers it",
+      "wrong": [
+        "The virus gets old",
+        "The skin thickens",
+        "The blood is replaced"
+      ],
+      "explanation": "Immune memory."
+    }
+  },
+  {
+    "category": "Имунитет и вакцини",
+    "question": "Гнојот во рана главно се состои од:",
+    "answer": "мртви бели крвни клетки и бактерии",
+    "wrong": [
+      "маст и шеќер",
+      "плунка",
+      "чиста вода"
+    ],
+    "explanation": "Знак дека телото се бори.",
+    "en": {
+      "question": "Pus in a wound is mostly:",
+      "answer": "dead white cells and bacteria",
+      "wrong": [
+        "fat and sugar",
+        "saliva",
+        "clean water"
+      ],
+      "explanation": "A sign that the body is fighting."
+    }
+  },
+  {
+    "category": "Пренос на болести",
+    "question": "Како најчесто се пренесува грипот?",
+    "answer": "Со капки при кашлање и кивање",
+    "wrong": [
+      "Со гледање",
+      "Преку телефон",
+      "Со сончање"
+    ],
+    "explanation": "Помага и миењето раце.",
+    "en": {
+      "question": "How is flu usually spread?",
+      "answer": "By droplets from coughs and sneezes",
+      "wrong": [
+        "By looking",
+        "By phone",
+        "By sunbathing"
+      ],
+      "explanation": "Hand washing helps too."
+    }
+  },
+  {
+    "category": "Пренос на болести",
+    "question": "Кој инсект ја пренесува маларијата?",
+    "answer": "Комарец",
+    "wrong": [
+      "Пчела",
+      "Мравка",
+      "Молец"
+    ],
+    "explanation": "Само женките од родот Anopheles.",
+    "en": {
+      "question": "Which insect spreads malaria?",
+      "answer": "A mosquito",
+      "wrong": [
+        "A bee",
+        "An ant",
+        "A moth"
+      ],
+      "explanation": "Only female Anopheles mosquitoes."
+    }
+  },
+  {
+    "category": "Пренос на болести",
+    "question": "Што може да се добие од каснување на крлеж?",
+    "answer": "Лајмска болест",
+    "wrong": [
+      "Скорбут",
+      "Астма",
+      "Рахитис"
+    ],
+    "explanation": "Бактеријата се вика борелија.",
+    "en": {
+      "question": "What can a tick bite cause?",
+      "answer": "Lyme disease",
+      "wrong": [
+        "Scurvy",
+        "Asthma",
+        "Rickets"
+      ],
+      "explanation": "The bacterium is called Borrelia."
+    }
+  },
+  {
+    "category": "Пренос на болести",
+    "question": "Колерата најчесто се шири преку:",
+    "answer": "загадена вода",
+    "wrong": [
+      "воздух на планина",
+      "сончева светлина",
+      "метални предмети"
+    ],
+    "explanation": "Чистата вода ја спречува.",
+    "en": {
+      "question": "Cholera mostly spreads through:",
+      "answer": "contaminated water",
+      "wrong": [
+        "mountain air",
+        "sunlight",
+        "metal objects"
+      ],
+      "explanation": "Clean water prevents it."
+    }
+  },
+  {
+    "category": "Пренос на болести",
+    "question": "Што е карантин?",
+    "answer": "Одвојување на изложени лица за да не се шири болест",
+    "wrong": [
+      "Вид лек",
+      "Болница за животни",
+      "Витамин"
+    ],
+    "explanation": "Зборот потекнува од „четириесет дена“.",
+    "en": {
+      "question": "What is quarantine?",
+      "answer": "Separating exposed people so a disease does not spread",
+      "wrong": [
+        "A kind of medicine",
+        "An animal hospital",
+        "A vitamin"
+      ],
+      "explanation": "The word comes from \"forty days\"."
+    }
+  },
+  {
+    "category": "Пренос на болести",
+    "question": "Како се вика болест раширена низ целиот свет?",
+    "answer": "Пандемија",
+    "wrong": [
+      "Локална епидемија",
+      "Алергија",
+      "Ремисија"
+    ],
+    "explanation": "Епидемијата е во помало подрачје.",
+    "en": {
+      "question": "What is a disease spread across the world called?",
+      "answer": "A pandemic",
+      "wrong": [
+        "A local outbreak",
+        "An allergy",
+        "A remission"
+      ],
+      "explanation": "An epidemic covers a smaller area."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "По кој научник е наречена пастеризацијата?",
+    "answer": "Луј Пастер",
+    "wrong": [
+      "Роберт Кох",
+      "Александар Флеминг",
+      "Едвард Џенер"
+    ],
+    "explanation": "Загревање за уништување микроби.",
+    "en": {
+      "question": "After whom is pasteurisation named?",
+      "answer": "Louis Pasteur",
+      "wrong": [
+        "Robert Koch",
+        "Alexander Fleming",
+        "Edward Jenner"
+      ],
+      "explanation": "Heating to destroy microbes."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Од што е откриен пеницилинот?",
+    "answer": "Од мувла",
+    "wrong": [
+      "Од корен на дрво",
+      "Од морска вода",
+      "Од пчелин восок"
+    ],
+    "explanation": "Случајно, на заборавена чинија.",
+    "en": {
+      "question": "What was penicillin discovered from?",
+      "answer": "Mould",
+      "wrong": [
+        "A tree root",
+        "Sea water",
+        "Beeswax"
+      ],
+      "explanation": "By accident, on a forgotten dish."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Од кое животно потекнува зборот „вакцина“?",
+    "answer": "Од крава",
+    "wrong": [
+      "Од коњ",
+      "Од пчела",
+      "Од овца"
+    ],
+    "explanation": "Латински „vacca“, според кравјите сипаници.",
+    "en": {
+      "question": "Which animal gave us the word \"vaccine\"?",
+      "answer": "The cow",
+      "wrong": [
+        "The horse",
+        "The bee",
+        "The sheep"
+      ],
+      "explanation": "Latin \"vacca\", from cowpox."
+    }
+  },
+  {
+    "category": "Познати научници",
+    "question": "Кој германски научник ја открил бактеријата на колера и методите за одгледување бактерии?",
+    "answer": "Роберт Кох",
+    "wrong": [
+      "Алберт Ајнштајн",
+      "Макс Планк",
+      "Ото Хан"
+    ],
+    "explanation": "Добитник на Нобелова награда во 1905 година.",
+    "en": {
+      "question": "Which German scientist studied the cholera bacterium and ways to grow bacteria?",
+      "answer": "Robert Koch",
+      "wrong": [
+        "Albert Einstein",
+        "Max Planck",
+        "Otto Hahn"
+      ],
+      "explanation": "He won the Nobel Prize in 1905."
+    }
+  },
+  {
+    "category": "Храна и микроби",
+    "question": "Која температура е најопасна за оставена варена храна?",
+    "answer": "Собна, околу 20–40 °C",
+    "wrong": [
+      "−18 °C",
+      "4 °C",
+      "100 °C"
+    ],
+    "explanation": "Бактериите тогаш брзо се множат.",
+    "en": {
+      "question": "Which temperature is riskiest for leftover cooked food?",
+      "answer": "Room level, about 20–40 °C",
+      "wrong": [
+        "−18 °C",
+        "4 °C",
+        "100 °C"
+      ],
+      "explanation": "Bacteria multiply fast then."
+    }
+  },
+  {
+    "category": "Храна и микроби",
+    "question": "Дали замрзнувањето ги убива сите бактерии?",
+    "answer": "Не, само ги запира да растат",
+    "wrong": [
+      "Да, веднаш",
+      "Да, по еден час",
+      "Ги претвора во вируси"
+    ],
+    "explanation": "По одмрзнување повторно се размножуваат.",
+    "en": {
+      "question": "Does freezing kill all bacteria?",
+      "answer": "No, it only stops their growth",
+      "wrong": [
+        "Yes, at once",
+        "Yes, after an hour",
+        "It turns them into viruses"
+      ],
+      "explanation": "They multiply again after thawing."
+    }
+  },
+  {
+    "category": "Храна и микроби",
+    "question": "Зошто туршијата трае долго?",
+    "answer": "Солта и киселината ги спречуваат бактериите",
+    "wrong": [
+      "Зеленчукот е мртов",
+      "Теглата е стаклена",
+      "Бојата ги плаши"
+    ],
+    "explanation": "Затоа не ѝ треба замрзнување.",
+    "en": {
+      "question": "Why do pickles last long?",
+      "answer": "Salt and acid hold bacteria back",
+      "wrong": [
+        "The vegetables are dead",
+        "The jar is glass",
+        "The colour scares them"
+      ],
+      "explanation": "So they need no freezing."
+    }
+  },
+  {
+    "category": "Храна и микроби",
+    "question": "Која бактерија често се поврзува со недопечени јајца?",
+    "answer": "Салмонела",
+    "wrong": [
+      "Лактобацил",
+      "Борелија",
+      "Хеликобактер"
+    ],
+    "explanation": "Предизвикува дијареа и температура.",
+    "en": {
+      "question": "Which bacterium is often linked with undercooked eggs?",
+      "answer": "Salmonella",
+      "wrong": [
+        "Lactobacillus",
+        "Borrelia",
+        "Helicobacter"
+      ],
+      "explanation": "It causes diarrhoea and fever."
+    }
+  },
+  {
+    "category": "Храна и микроби",
+    "question": "Зошто медот речиси не се расипува?",
+    "answer": "Има премалку вода за бактериите",
+    "wrong": [
+      "Пчелите го чуваат",
+      "Премногу е топол",
+      "Содржи алкохол"
+    ],
+    "explanation": "Шеќерот им ја одзема водата.",
+    "en": {
+      "question": "Why does honey hardly ever spoil?",
+      "answer": "It has too little water for bacteria",
+      "wrong": [
+        "Bees guard it",
+        "It is too warm",
+        "It contains alcohol"
+      ],
+      "explanation": "Sugar draws their water out."
+    }
+  },
+  {
+    "category": "Храна и микроби",
+    "question": "Кој сок од овие ќе се расипе најбрзо отворен на топло?",
+    "answer": "Свежо цеден без конзерванс",
+    "wrong": [
+      "Замрзнат",
+      "Прокуван и затворен",
+      "Сушен во прав"
+    ],
+    "explanation": "Нема што да ги запре микробите.",
+    "en": {
+      "question": "Which juice spoils fastest when left open in the heat?",
+      "answer": "Freshly squeezed without preservatives",
+      "wrong": [
+        "Frozen",
+        "Boiled and sealed",
+        "Dried powder"
+      ],
+      "explanation": "Nothing stops the microbes."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што предизвикува мирис на потта?",
+    "answer": "Бактериите на кожата",
+    "wrong": [
+      "Самата вода",
+      "Облеката",
+      "Сонцето"
+    ],
+    "explanation": "Чистата пот речиси нема мирис.",
+    "en": {
+      "question": "What makes sweat smell?",
+      "answer": "Bacteria on the skin",
+      "wrong": [
+        "The water itself",
+        "Clothes",
+        "The sun"
+      ],
+      "explanation": "Fresh sweat is almost odourless."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што ги расипува забите?",
+    "answer": "Киселина што ја создаваат бактериите од шеќер",
+    "wrong": [
+      "Студената вода",
+      "Џвакањето моркови",
+      "Четкањето"
+    ],
+    "explanation": "Се создава кариес.",
+    "en": {
+      "question": "What decays teeth?",
+      "answer": "Acid that bacteria make from sugar",
+      "wrong": [
+        "Cold water",
+        "Chewing carrots",
+        "Brushing"
+      ],
+      "explanation": "This is tooth decay."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кои микроорганизми прават некои бранови на морето ноќе да светат?",
+    "answer": "Ситни планктонски организми",
+    "wrong": [
+      "Вируси",
+      "Квасци",
+      "Мувли"
+    ],
+    "explanation": "Појавата се вика биолуминисценција.",
+    "en": {
+      "question": "Which organisms make some sea waves glow at night?",
+      "answer": "Tiny plankton",
+      "wrong": [
+        "Viruses",
+        "Yeasts",
+        "Moulds"
+      ],
+      "explanation": "This is called bioluminescence."
+    }
+  }
+]

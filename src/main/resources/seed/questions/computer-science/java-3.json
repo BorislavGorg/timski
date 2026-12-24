@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Што гарантира `synchronized` метод?",
+    "answer": "Само една нишка во даден момент го извршува врз истиот објект",
+    "wrong": [
+      "Методот се извршува побрзо",
+      "Сите нишки го извршуваат истовремено",
+      "Методот нема да фрли исклучок"
+    ],
+    "explanation": "Нишката го зема мониторот на објектот и го ослободува на излез.",
+    "en": {
+      "question": "What does a `synchronized` method guarantee?",
+      "answer": "Only one thread at a time runs it on the same object",
+      "wrong": [
+        "The method runs faster",
+        "All threads run it at once",
+        "The method will not throw an exception"
+      ],
+      "explanation": "The thread takes the object's monitor and releases it on exit."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Што обезбедува `volatile` кај поле?",
+    "answer": "Промената е видлива за другите нишки",
+    "wrong": [
+      "Операцијата `x++` станува атомска",
+      "Полето се чува на диск",
+      "Полето не може да се смени"
+    ],
+    "explanation": "За атомско зголемување е потребен `AtomicInteger` или заклучување.",
+    "en": {
+      "question": "What does `volatile` provide for a field?",
+      "answer": "A change is visible to other threads",
+      "wrong": [
+        "The operation `x++` becomes atomic",
+        "The field is stored on disk",
+        "The field cannot be changed"
+      ],
+      "explanation": "An atomic increment needs `AtomicInteger` or a lock."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Каква е разликата меѓу `t.start()` и `t.run()`?",
+    "answer": "start создава нова нишка, run се извршува во тековната",
+    "wrong": [
+      "run создава нова нишка, start не",
+      "start може да се повика повеќепати",
+      "Нема разлика"
+    ],
+    "explanation": "Повикувањето `run()` директно е честа грешка бидејќи ништо не оди паралелно.",
+    "en": {
+      "question": "What is the difference between `t.start()` and `t.run()`?",
+      "answer": "start creates a new thread, run executes in the current one",
+      "wrong": [
+        "run creates a new thread, start does not",
+        "start can be called repeatedly",
+        "There is no difference"
+      ],
+      "explanation": "Calling `run()` directly is a common mistake because nothing runs in parallel."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "За што служи `ExecutorService`?",
+    "answer": "За управување со базен од нишки",
+    "wrong": [
+      "За распоредување на датотеки",
+      "За мерење време",
+      "За преведување код"
+    ],
+    "explanation": "Нишките повторно се користат, наместо за секоја задача да се создава нова.",
+    "en": {
+      "question": "What is an `ExecutorService` for?",
+      "answer": "Managing a pool of threads",
+      "wrong": [
+        "Arranging files",
+        "Measuring time",
+        "Compiling code"
+      ],
+      "explanation": "Threads are reused instead of creating a new one for each task."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Која мапа е безбедна и ефикасна кога повеќе нишки запишуваат?",
+    "answer": "`ConcurrentHashMap`",
+    "wrong": [
+      "`HashMap`",
+      "`TreeMap`",
+      "`LinkedHashMap`"
+    ],
+    "explanation": "`HashMap` може да се расипе при истовремено запишување.",
+    "en": {
+      "question": "Which map is safe and efficient when several threads write?",
+      "answer": "`ConcurrentHashMap`",
+      "wrong": [
+        "`HashMap`",
+        "`TreeMap`",
+        "`LinkedHashMap`"
+      ],
+      "explanation": "A `HashMap` can become corrupted under concurrent writes."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Што прави `thenApply` кај `CompletableFuture`?",
+    "answer": "Го преработува резултатот кога ќе биде готов",
+    "wrong": [
+      "Го чека резултатот со блокирање",
+      "Го откажува извршувањето",
+      "Ја повторува задачата"
+    ],
+    "explanation": "За чекање служат `join()` и `get()`.",
+    "en": {
+      "question": "What does `thenApply` do on a `CompletableFuture`?",
+      "answer": "It transforms the result once it is ready",
+      "wrong": [
+        "It waits for the result by blocking",
+        "It cancels the execution",
+        "It repeats the task"
+      ],
+      "explanation": "`join()` and `get()` are used for waiting."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Што е карактеристично за виртуелните нишки од Java 21?",
+    "answer": "Многу се лесни, па може да има милиони",
+    "wrong": [
+      "Работат само во виртуелна машина во облак",
+      "Секоја зафаќа цело јадро",
+      "Не можат да чекаат на мрежа"
+    ],
+    "explanation": "Кога чекаат, тие ја ослободуваат нишката на оперативниот систем.",
+    "en": {
+      "question": "What characterises virtual threads in Java 21?",
+      "answer": "They are very light, so there can be millions",
+      "wrong": [
+        "They run only on a cloud virtual machine",
+        "Each occupies a whole core",
+        "They cannot wait on the network"
+      ],
+      "explanation": "While waiting they release the operating-system thread."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nString a = \"ab\";\nString b = \"a\" + \"b\";\nSystem.out.println(a == b);\n```",
+    "answer": "true",
+    "wrong": [
+      "false",
+      "ab",
+      "Грешка"
+    ],
+    "explanation": "Константните изрази се пресметуваат при преведување и ја делат истата копија во базенот на текстови.",
+    "en": {
+      "question": "What is printed?\n```\nString a = \"ab\";\nString b = \"a\" + \"b\";\nSystem.out.println(a == b);\n```",
+      "answer": "true",
+      "wrong": [
+        "false",
+        "ab",
+        "An error"
+      ],
+      "explanation": "Constant expressions are computed at compile time and share one copy in the string pool."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nSystem.out.println((byte) 200);\n```",
+    "answer": "−56",
+    "wrong": [
+      "200",
+      "127",
+      "Грешка"
+    ],
+    "explanation": "`byte` е од −128 до 127, па 200 − 256 = −56.",
+    "en": {
+      "question": "What is printed?\n```\nSystem.out.println((byte) 200);\n```",
+      "answer": "−56",
+      "wrong": [
+        "200",
+        "127",
+        "An error"
+      ],
+      "explanation": "`byte` ranges from −128 to 127, so 200 − 256 = −56."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nclass A { static String f() { return \"A\"; } }\nclass B extends A { static String f() { return \"B\"; } }\nA x = new B();\nSystem.out.println(x.f());\n```",
+    "answer": "A",
+    "wrong": [
+      "B",
+      "AB",
+      "Не се преведува"
+    ],
+    "explanation": "Статичките методи не се полиморфни: важи типот на променливата.",
+    "en": {
+      "question": "What is printed?\n```\nclass A { static String f() { return \"A\"; } }\nclass B extends A { static String f() { return \"B\"; } }\nA x = new B();\nSystem.out.println(x.f());\n```",
+      "answer": "A",
+      "wrong": [
+        "B",
+        "AB",
+        "It does not compile"
+      ],
+      "explanation": "Static methods are not polymorphic: the type of the variable decides."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nclass A { A() { f(); } void f() { System.out.print(\"A\"); } }\nclass B extends A { int x = 5; void f() { System.out.print(x); } }\nnew B();\n```",
+    "answer": "0",
+    "wrong": [
+      "5",
+      "A",
+      "A5"
+    ],
+    "explanation": "Конструкторот на A го повикува `f` од B пред да се постави `x`, па таму сè уште е 0.",
+    "en": {
+      "question": "What is printed?\n```\nclass A { A() { f(); } void f() { System.out.print(\"A\"); } }\nclass B extends A { int x = 5; void f() { System.out.print(x); } }\nnew B();\n```",
+      "answer": "0",
+      "wrong": [
+        "5",
+        "A",
+        "A5"
+      ],
+      "explanation": "A's constructor calls B's `f` before `x` is set, so it is still 0."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nSystem.out.println(0.1f == 0.1);\n```",
+    "answer": "false",
+    "wrong": [
+      "true",
+      "0.1",
+      "Грешка"
+    ],
+    "explanation": "`float` и `double` различно ја приближуваат вредноста 0.1.",
+    "en": {
+      "question": "What is printed?\n```\nSystem.out.println(0.1f == 0.1);\n```",
+      "answer": "false",
+      "wrong": [
+        "true",
+        "0.1",
+        "An error"
+      ],
+      "explanation": "`float` and `double` approximate the value 0.1 differently."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nint x = Integer.MAX_VALUE;\nSystem.out.println(x + 1 < x);\n```",
+    "answer": "true",
+    "wrong": [
+      "false",
+      "Исклучок",
+      "0"
+    ],
+    "explanation": "Настанува преполнување, па x + 1 станува најмалиот негативен број.",
+    "en": {
+      "question": "What is printed?\n```\nint x = Integer.MAX_VALUE;\nSystem.out.println(x + 1 < x);\n```",
+      "answer": "true",
+      "wrong": [
+        "false",
+        "An exception",
+        "0"
+      ],
+      "explanation": "It overflows, so x + 1 becomes the smallest negative number."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nstatic void f(Object o) { System.out.print(\"O\"); }\nstatic void f(String s) { System.out.print(\"S\"); }\nf(null);\n```",
+    "answer": "S",
+    "wrong": [
+      "O",
+      "OS",
+      "Не се преведува"
+    ],
+    "explanation": "Се избира најспецифичниот метод што одговара, а `String` е поспецифичен од `Object`.",
+    "en": {
+      "question": "What is printed?\n```\nstatic void f(Object o) { System.out.print(\"O\"); }\nstatic void f(String s) { System.out.print(\"S\"); }\nf(null);\n```",
+      "answer": "S",
+      "wrong": [
+        "O",
+        "OS",
+        "It does not compile"
+      ],
+      "explanation": "The most specific matching method is chosen, and `String` is more specific than `Object`."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nStream.of(\"a\", \"b\", \"c\")\n    .peek(System.out::print);\n```",
+    "answer": "Ништо",
+    "wrong": [
+      "abc",
+      "a",
+      "cba"
+    ],
+    "explanation": "Текот е мрзлив: без завршна операција, како `forEach`, ништо не се извршува.",
+    "en": {
+      "question": "What is printed?\n```\nStream.of(\"a\", \"b\", \"c\")\n    .peek(System.out::print);\n```",
+      "answer": "Nothing",
+      "wrong": [
+        "abc",
+        "a",
+        "cba"
+      ],
+      "explanation": "Streams are lazy: without a terminal operation such as `forEach`, nothing runs."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nObject o = 7;\nif (o instanceof Integer i && i > 5)\n    System.out.println(i * 2);\nelse\n    System.out.println(\"X\");\n```",
+    "answer": "14",
+    "wrong": [
+      "7",
+      "X",
+      "Не се преведува"
+    ],
+    "explanation": "Шаблонот кај `instanceof` веднаш создава променлива `i` со точниот тип.",
+    "en": {
+      "question": "What is printed?\n```\nObject o = 7;\nif (o instanceof Integer i && i > 5)\n    System.out.println(i * 2);\nelse\n    System.out.println(\"X\");\n```",
+      "answer": "14",
+      "wrong": [
+        "7",
+        "X",
+        "It does not compile"
+      ],
+      "explanation": "The `instanceof` pattern immediately creates the variable `i` with the right type."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nint[] a = {1, 2}, b = {1, 2};\nSystem.out.println(a.equals(b) + \" \" + Arrays.equals(a, b));\n```",
+    "answer": "false true",
+    "wrong": [
+      "true true",
+      "false false",
+      "true false"
+    ],
+    "explanation": "Низите не го заменуваат `equals`, па се споредуваат референци; содржината ја споредува `Arrays.equals`.",
+    "en": {
+      "question": "What is printed?\n```\nint[] a = {1, 2}, b = {1, 2};\nSystem.out.println(a.equals(b) + \" \" + Arrays.equals(a, b));\n```",
+      "answer": "false true",
+      "wrong": [
+        "true true",
+        "false false",
+        "true false"
+      ],
+      "explanation": "Arrays do not override `equals`, so references are compared; `Arrays.equals` compares contents."
+    }
+  },
+  {
+    "category": "Меморија и JVM",
+    "question": "Каде се сместуваат објектите создадени со `new`?",
+    "answer": "На купот (heap)",
+    "wrong": [
+      "На стекот",
+      "Во регистрите",
+      "Во датотеката .class"
+    ],
+    "explanation": "На стекот се локалните променливи и референците кон објектите.",
+    "en": {
+      "question": "Where are objects created with `new` placed?",
+      "answer": "On the heap",
+      "wrong": [
+        "On the stack",
+        "In registers",
+        "In the .class file"
+      ],
+      "explanation": "The stack holds local variables and references to objects."
+    }
+  },
+  {
+    "category": "Меморија и JVM",
+    "question": "Може ли програма на Java да „тече“ меморија и покрај собирачот на отпад?",
+    "answer": "Да, ако чува референци кон непотребни објекти",
+    "wrong": [
+      "Не, тоа е невозможно",
+      "Да, но само на Windows",
+      "Само ако се користат нишки"
+    ],
+    "explanation": "Честа причина е статичка колекција во која постојано се додава.",
+    "en": {
+      "question": "Can a Java program leak memory despite the garbage collector?",
+      "answer": "Yes, if it keeps references to unneeded objects",
+      "wrong": [
+        "No, that is impossible",
+        "Yes, but only on Windows",
+        "Only if threads are used"
+      ],
+      "explanation": "A common cause is a static collection that keeps growing."
+    }
+  },
+  {
+    "category": "Меморија и JVM",
+    "question": "На што се заснова генерациското собирање отпад?",
+    "answer": "Повеќето објекти живеат кратко",
+    "wrong": [
+      "Старите објекти се најголеми",
+      "Сите објекти живеат исто",
+      "Новите објекти никогаш не се бришат"
+    ],
+    "explanation": "Затоа младата генерација се чисти често и брзо.",
+    "en": {
+      "question": "What is generational garbage collection based on?",
+      "answer": "Most objects are short-lived",
+      "wrong": [
+        "Old objects are the largest",
+        "All objects live equally long",
+        "New objects are never deleted"
+      ],
+      "explanation": "That is why the young generation is cleaned often and quickly."
+    }
+  },
+  {
+    "category": "Меморија и JVM",
+    "question": "Кога се јавува `StackOverflowError`?",
+    "answer": "При предлабока рекурзија",
+    "wrong": [
+      "При преголема листа",
+      "При полн диск",
+      "При премногу класи"
+    ],
+    "explanation": "Секој повик додава рамка на стекот, а неговата големина е ограничена.",
+    "en": {
+      "question": "When does a `StackOverflowError` occur?",
+      "answer": "With recursion that is too deep",
+      "wrong": [
+        "With a list that is too large",
+        "With a full disk",
+        "With too many classes"
+      ],
+      "explanation": "Each call adds a frame to the stack, whose size is limited."
+    }
+  },
+  {
+    "category": "Меморија и JVM",
+    "question": "Што прави опцијата `-Xmx512m`?",
+    "answer": "Го ограничува купот на 512 MB",
+    "wrong": [
+      "Го ограничува стекот на 512 нишки",
+      "Користи 512 јадра",
+      "Ја компресира програмата"
+    ],
+    "explanation": "Кога купот ќе се наполни, се јавува `OutOfMemoryError`.",
+    "en": {
+      "question": "What does the option `-Xmx512m` do?",
+      "answer": "It limits the heap to 512 MB",
+      "wrong": [
+        "It limits the stack to 512 threads",
+        "It uses 512 cores",
+        "It compresses the program"
+      ],
+      "explanation": "When the heap is full an `OutOfMemoryError` occurs."
+    }
+  },
+  {
+    "category": "Меморија и JVM",
+    "question": "Што значи „бришење на типови“ (type erasure) кај генериката?",
+    "answer": "Типовите во `<>` не постојат додека програмата работи",
+    "wrong": [
+      "Типовите се бришат од изворниот код",
+      "Променливите ја губат вредноста",
+      "Генеричките класи се забранети"
+    ],
+    "explanation": "Затоа не може да се напише `new T()` или `x instanceof List<String>`.",
+    "en": {
+      "question": "What does type erasure mean for generics?",
+      "answer": "The types in `<>` do not exist at run time",
+      "wrong": [
+        "Types are deleted from the source code",
+        "Variables lose their value",
+        "Generic classes are forbidden"
+      ],
+      "explanation": "That is why you cannot write `new T()` or `x instanceof List<String>`."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Во HashMap се става објект со променливи полиња како клуч, а потоа полето се менува. Што се случува?",
+    "answer": "Вредноста најчесто повеќе не се наоѓа",
+    "wrong": [
+      "Клучот автоматски се преместува",
+      "Мапата се брише",
+      "Се фрла исклучок веднаш"
+    ],
+    "explanation": "Хешот се менува, па се бара во погрешна група; клучевите треба да се непроменливи.",
+    "en": {
+      "question": "An object with mutable fields is used as a HashMap key, and then a field changes. What happens?",
+      "answer": "The value usually can no longer be found",
+      "wrong": [
+        "The key is moved automatically",
+        "The map is cleared",
+        "An exception is thrown at once"
+      ],
+      "explanation": "The hash changes, so the wrong bucket is searched; keys should be immutable."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Зошто `if (ime.equals(\"admin\"))` може да падне, а `\"admin\".equals(ime)` не?",
+    "answer": "Ако ime е null, првиот повик фрла исклучок",
+    "wrong": [
+      "Првиот повик споредува референци",
+      "Вториот не е чувствителен на големи букви",
+      "Првиот работи само со цели броеви"
+    ],
+    "explanation": "Константата никогаш не е null, па вториот облик е побезбеден.",
+    "en": {
+      "question": "Why can `if (name.equals(\"admin\"))` crash while `\"admin\".equals(name)` cannot?",
+      "answer": "If name is null, the first call throws an exception",
+      "wrong": [
+        "The first call compares references",
+        "The second ignores letter case",
+        "The first works only with integers"
+      ],
+      "explanation": "The constant is never null, so the second form is safer."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Зошто `BigDecimal` се користи за пари?",
+    "answer": "Децималните износи се чуваат точно",
+    "wrong": [
+      "Побрз е од double",
+      "Автоматски ги претвора валутите",
+      "Зафаќа помалку меморија"
+    ],
+    "explanation": "`new BigDecimal(\"0.1\")` е точно 0.1, додека `double` дава приближна вредност.",
+    "en": {
+      "question": "Why is `BigDecimal` used for money?",
+      "answer": "Decimal amounts are stored exactly",
+      "wrong": [
+        "It is faster than double",
+        "It converts currencies automatically",
+        "It takes less memory"
+      ],
+      "explanation": "`new BigDecimal(\"0.1\")` is exactly 0.1, while `double` is approximate."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Што не е во ред?\n```\nInteger x = null;\nint y = x;\n```",
+    "answer": "При извршување се фрла NullPointerException",
+    "wrong": [
+      "y станува 0",
+      "Кодот не се преведува",
+      "y станува null"
+    ],
+    "explanation": "Автоматското отпакување повикува `x.intValue()` врз null.",
+    "en": {
+      "question": "What is wrong here?\n```\nInteger x = null;\nint y = x;\n```",
+      "answer": "A NullPointerException is thrown at run time",
+      "wrong": [
+        "y becomes 0",
+        "The code does not compile",
+        "y becomes null"
+      ],
+      "explanation": "Auto-unboxing calls `x.intValue()` on null."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Компараторот `(a, b) -> a - b` понекогаш погрешно подредува. Кога?",
+    "answer": "Кога разликата го надминува опсегот на int",
+    "wrong": [
+      "Кога броевите се еднакви",
+      "Кога листата има парен број елементи",
+      "Кога броевите се позитивни и мали"
+    ],
+    "explanation": "Безбедно е `Integer.compare(a, b)`.",
+    "en": {
+      "question": "The comparator `(a, b) -> a - b` sometimes sorts incorrectly. When?",
+      "answer": "When the difference exceeds the range of int",
+      "wrong": [
+        "When the numbers are equal",
+        "When the list has an even length",
+        "When the numbers are positive and small"
+      ],
+      "explanation": "`Integer.compare(a, b)` is safe."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Во Spring, метод со `@Transactional` се повикува од друг метод на истата класа и трансакција не почнува. Зошто?",
+    "answer": "Повикот не минува низ проксито на Spring",
+    "wrong": [
+      "Анотацијата работи само на контролери",
+      "Методот е премногу краток",
+      "Базата не поддржува трансакции"
+    ],
+    "explanation": "Анотацијата ја обработува обвивката околу објектот, а `this.metod()` ја заобиколува.",
+    "en": {
+      "question": "In Spring, a `@Transactional` method is called from another method of the same class and no transaction starts. Why?",
+      "answer": "The call does not go through the Spring proxy",
+      "wrong": [
+        "The annotation works only on controllers",
+        "The method is too short",
+        "The database does not support transactions"
+      ],
+      "explanation": "The annotation is handled by a wrapper around the object, and `this.method()` bypasses it."
+    }
+  },
+  {
+    "category": "Текови и колекции",
+    "question": "Што враќа изразот?\n```\nStream.of(\"ana\", \"bo\", \"ivan\")\n    .collect(Collectors.toMap(s -> s.length(), s -> s))\n```",
+    "answer": "{2=bo, 3=ana, 4=ivan}",
+    "wrong": [
+      "[ana, bo, ivan]",
+      "{ana=3, bo=2, ivan=4}",
+      "{3=ana}"
+    ],
+    "explanation": "Првата функција го дава клучот, а втората вредноста; при ист клуч би се фрлил исклучок.",
+    "en": {
+      "question": "What does the expression return?\n```\nStream.of(\"ana\", \"bo\", \"ivan\")\n    .collect(Collectors.toMap(s -> s.length(), s -> s))\n```",
+      "answer": "{2=bo, 3=ana, 4=ivan}",
+      "wrong": [
+        "[ana, bo, ivan]",
+        "{ana=3, bo=2, ivan=4}",
+        "{3=ana}"
+      ],
+      "explanation": "The first function gives the key and the second the value; duplicate keys would throw an exception."
+    }
+  },
+  {
+    "category": "Текови и колекции",
+    "question": "Што прави `Collectors.groupingBy(Student::getGrad)`?",
+    "answer": "Прави мапа од град до листа студенти",
+    "wrong": [
+      "Ги брои сите студенти",
+      "Ги подредува студентите по град",
+      "Ги брише студентите без град"
+    ],
+    "explanation": "Со втор аргумент, на пример `counting()`, може веднаш да се пребројат.",
+    "en": {
+      "question": "What does `Collectors.groupingBy(Student::getCity)` do?",
+      "answer": "It builds a map from city to a list of students",
+      "wrong": [
+        "It counts all students",
+        "It sorts students by city",
+        "It removes students without a city"
+      ],
+      "explanation": "With a second argument such as `counting()` you can count them right away."
+    }
+  },
+  {
+    "category": "Текови и колекции",
+    "question": "Која е разликата меѓу `map` и `flatMap`?",
+    "answer": "flatMap ги спојува добиените текови во еден",
+    "wrong": [
+      "map ги спојува добиените текови во еден",
+      "flatMap работи само со броеви",
+      "map ја менува изворната листа"
+    ],
+    "explanation": "Од листа реченици, `flatMap` дава еден тек од зборови.",
+    "en": {
+      "question": "What is the difference between `map` and `flatMap`?",
+      "answer": "flatMap joins the resulting streams into one",
+      "wrong": [
+        "map joins the resulting streams into one",
+        "flatMap works only with numbers",
+        "map changes the source list"
+      ],
+      "explanation": "From a list of sentences `flatMap` gives a single stream of words."
+    }
+  },
+  {
+    "category": "Текови и колекции",
+    "question": "Колкава е сложеноста на `get(i)` кај `LinkedList`?",
+    "answer": "O(n)",
+    "wrong": [
+      "O(1)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "explanation": "Мора да се мине јазол по јазол; кај `ArrayList` пристапот е O(1).",
+    "en": {
+      "question": "What is the complexity of `get(i)` on a `LinkedList`?",
+      "answer": "O(n)",
+      "wrong": [
+        "O(1)",
+        "O(log n)",
+        "O(n²)"
+      ],
+      "explanation": "It must walk node by node; for an `ArrayList` access is O(1)."
+    }
+  },
+  {
+    "category": "Текови и колекции",
+    "question": "Што се случува кога `HashMap` ќе го надмине факторот на полнење (0,75)?",
+    "answer": "Табелата се удвојува и елементите се прераспоредуваат",
+    "wrong": [
+      "Најстарите елементи се бришат",
+      "Се фрла исклучок",
+      "Мапата преминува во листа"
+    ],
+    "explanation": "Проширувањето чини O(n), но е ретко, па просечното додавање останува O(1).",
+    "en": {
+      "question": "What happens when a `HashMap` exceeds its load factor (0.75)?",
+      "answer": "The table doubles and entries are redistributed",
+      "wrong": [
+        "The oldest entries are deleted",
+        "An exception is thrown",
+        "The map turns into a list"
+      ],
+      "explanation": "Resizing costs O(n) but is rare, so average insertion stays O(1)."
+    }
+  },
+  {
+    "category": "Дизајн и рамки",
+    "question": "Што овозможуваат `sealed` интерфејсите?",
+    "answer": "Точно се наведува кои класи смеат да ги имплементираат",
+    "wrong": [
+      "Методите се шифрираат",
+      "Интерфејсот не може да се користи надвор од методот",
+      "Сите методи се статички"
+    ],
+    "explanation": "Тогаш `switch` може да провери дали сите случаи се покриени.",
+    "en": {
+      "question": "What do `sealed` interfaces allow?",
+      "answer": "Listing exactly which classes may implement them",
+      "wrong": [
+        "Encrypting the methods",
+        "Using the interface only inside a method",
+        "Making all methods static"
+      ],
+      "explanation": "A `switch` can then check that all cases are covered."
+    }
+  },
+  {
+    "category": "Дизајн и рамки",
+    "question": "Кој проблем настанува кога за 100 нарачки JPA праќа 101 барање до базата?",
+    "answer": "N+1",
+    "wrong": [
+      "Мртва блокада",
+      "Преполнување на стек",
+      "Фантомско читање"
+    ],
+    "explanation": "Едно барање за листата и по едно за секој поврзан запис; помага `JOIN FETCH` или вчитување во групи.",
+    "en": {
+      "question": "Which problem occurs when JPA sends 101 queries for 100 orders?",
+      "answer": "N+1",
+      "wrong": [
+        "A deadlock",
+        "A stack overflow",
+        "A phantom read"
+      ],
+      "explanation": "One query for the list and one for each related record; `JOIN FETCH` or batch loading helps."
+    }
+  },
+  {
+    "category": "Дизајн и рамки",
+    "question": "Која HTTP анотација во Spring одговара на создавање нов запис?",
+    "answer": "`@PostMapping`",
+    "wrong": [
+      "`@GetMapping`",
+      "`@DeleteMapping`",
+      "`@PathVariable`"
+    ],
+    "explanation": "GET треба само да чита, а POST создава нов ресурс.",
+    "en": {
+      "question": "Which Spring annotation matches creating a new record?",
+      "answer": "`@PostMapping`",
+      "wrong": [
+        "`@GetMapping`",
+        "`@DeleteMapping`",
+        "`@PathVariable`"
+      ],
+      "explanation": "GET should only read, while POST creates a new resource."
+    }
+  },
+  {
+    "category": "Дизајн и рамки",
+    "question": "Кој принцип го следи клиентски код што зависи од `List`, а не од `ArrayList`?",
+    "answer": "Програмирај кон интерфејс, а не кон имплементација",
+    "wrong": [
+      "Секоја класа да има еден објект",
+      "Секој метод да е статички",
+      "Кодот да се повторува што повеќе"
+    ],
+    "explanation": "Имплементацијата потоа може да се смени на едно место.",
+    "en": {
+      "question": "Which principle does code follow when it depends on `List` rather than `ArrayList`?",
+      "answer": "Program to an interface, not an implementation",
+      "wrong": [
+        "Every class should have one object",
+        "Every method should be static",
+        "Repeat code as much as possible"
+      ],
+      "explanation": "The implementation can then be changed in one place."
+    }
+  },
+  {
+    "category": "Дизајн и рамки",
+    "question": "Што враќа `reduce`?\n```\nList.of(3, 5, 2).stream()\n    .reduce(0, (a, b) -> Math.max(a, b))\n```",
+    "answer": "5",
+    "wrong": [
+      "10",
+      "0",
+      "3"
+    ],
+    "explanation": "Акумулаторот го чува најголемиот дотогашен број.",
+    "en": {
+      "question": "What does `reduce` return?\n```\nList.of(3, 5, 2).stream()\n    .reduce(0, (a, b) -> Math.max(a, b))\n```",
+      "answer": "5",
+      "wrong": [
+        "10",
+        "0",
+        "3"
+      ],
+      "explanation": "The accumulator keeps the largest number so far."
+    }
+  },
+  {
+    "category": "Дизајн и рамки",
+    "question": "Што е рефлексија во Java?",
+    "answer": "Програмата ги испитува класите и методите додека работи",
+    "wrong": [
+      "Копирање на објект во огледална низа",
+      "Превртување на листа",
+      "Прикажување на екранот"
+    ],
+    "explanation": "Ја користат рамки како Spring и JUnit за да ги најдат анотираните методи.",
+    "en": {
+      "question": "What is reflection in Java?",
+      "answer": "A program inspecting classes and methods at run time",
+      "wrong": [
+        "Copying an object into a mirrored array",
+        "Reversing a list",
+        "Rendering on the screen"
+      ],
+      "explanation": "Frameworks such as Spring and JUnit use it to find annotated methods."
+    }
+  },
+  {
+    "category": "Дизајн и рамки",
+    "question": "Кој редослед на блокови е точен за читање ред од датотека и сигурно затворање?",
+    "answer": "try-with-resources, па catch",
+    "wrong": [
+      "finally, па try",
+      "catch, па try",
+      "throw, па finally"
+    ],
+    "explanation": "Ресурсот се затвора пред да се изврши `catch`.",
+    "en": {
+      "question": "Which block order is right for reading a line from a file with guaranteed closing?",
+      "answer": "try-with-resources, then catch",
+      "wrong": [
+        "finally, then try",
+        "catch, then try",
+        "throw, then finally"
+      ],
+      "explanation": "The resource is closed before `catch` runs."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nint i = 0;\ni = i++;\nSystem.out.println(i);\n```",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "Грешка"
+    ],
+    "explanation": "Изразот `i++` ја дава старата вредност 0, која потоа повторно се запишува во i.",
+    "en": {
+      "question": "What is printed?\n```\nint i = 0;\ni = i++;\nSystem.out.println(i);\n```",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "2",
+        "An error"
+      ],
+      "explanation": "The expression `i++` yields the old value 0, which is then written back to i."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nList<Integer> a = Arrays.asList(3, 1, 2);\nList<Integer> b = a;\nCollections.sort(b);\nSystem.out.println(a);\n```",
+    "answer": "[1, 2, 3]",
+    "wrong": [
+      "[3, 1, 2]",
+      "[3, 2, 1]",
+      "Исклучок"
+    ],
+    "explanation": "a и b покажуваат на истата листа, па подредувањето се гледа и преку a.",
+    "en": {
+      "question": "What is printed?\n```\nList<Integer> a = Arrays.asList(3, 1, 2);\nList<Integer> b = a;\nCollections.sort(b);\nSystem.out.println(a);\n```",
+      "answer": "[1, 2, 3]",
+      "wrong": [
+        "[3, 1, 2]",
+        "[3, 2, 1]",
+        "An exception"
+      ],
+      "explanation": "a and b refer to the same list, so the sorting is visible through a as well."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nint x = 5 & 3 | 8;\nSystem.out.println(x);\n```",
+    "answer": "9",
+    "wrong": [
+      "8",
+      "1",
+      "15"
+    ],
+    "explanation": "Прво `5 & 3` дава 1, а потоа со битово „или“ и 8 се добива 9.",
+    "en": {
+      "question": "What is printed?\n```\nint x = 5 & 3 | 8;\nSystem.out.println(x);\n```",
+      "answer": "9",
+      "wrong": [
+        "8",
+        "1",
+        "15"
+      ],
+      "explanation": "First `5 & 3` gives 1, and bitwise \"or\" with 8 gives 9."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nlong x = 1000 * 1000 * 1000 * 10;\nSystem.out.println(x > 0 && x < 2000000000L);\n```",
+    "answer": "true",
+    "wrong": [
+      "false",
+      "Грешка",
+      "10000000000"
+    ],
+    "explanation": "Множењето е во `int` и се прелева; за точен резултат барем еден број мора да е `long`, на пример `1000L`.",
+    "en": {
+      "question": "What is printed?\n```\nlong x = 1000 * 1000 * 1000 * 10;\nSystem.out.println(x > 0 && x < 2000000000L);\n```",
+      "answer": "true",
+      "wrong": [
+        "false",
+        "An error",
+        "10000000000"
+      ],
+      "explanation": "The multiplication is done in `int` and overflows; at least one number must be `long`, for example `1000L`."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nString s = null;\nSystem.out.println(\"a\" + s);\n```",
+    "answer": "anull",
+    "wrong": [
+      "a",
+      "Исклучок",
+      "null"
+    ],
+    "explanation": "При спојување null се претвора во текстот „null“.",
+    "en": {
+      "question": "What is printed?\n```\nString s = null;\nSystem.out.println(\"a\" + s);\n```",
+      "answer": "anull",
+      "wrong": [
+        "a",
+        "An exception",
+        "null"
+      ],
+      "explanation": "When concatenated, null becomes the text \"null\"."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nvar q = new ArrayDeque<Integer>();\nq.push(1); q.push(2); q.push(3);\nSystem.out.println(q.pop() + q.peek());\n```",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "`push` и `pop` работат како стек: се вади 3, а на врвот останува 2.",
+    "en": {
+      "question": "What is printed?\n```\nvar q = new ArrayDeque<Integer>();\nq.push(1); q.push(2); q.push(3);\nSystem.out.println(q.pop() + q.peek());\n```",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "4",
+        "6"
+      ],
+      "explanation": "`push` and `pop` work as a stack: 3 is removed and 2 remains on top."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Зошто `HashMap` заштитен само при запишување, а не и при читање, не е безбеден?",
+    "answer": "Читањето може да види недовршена промена",
+    "wrong": [
+      "Читањето ја брише мапата",
+      "Читањето бара повеќе меморија",
+      "Заклучувањето важи само еднаш"
+    ],
+    "explanation": "И читањето и запишувањето мора да користат исто заклучување.",
+    "en": {
+      "question": "Why is a `HashMap` that is locked only for writes, not for reads, unsafe?",
+      "answer": "A read may see an unfinished change",
+      "wrong": [
+        "Reading clears the map",
+        "Reading needs more memory",
+        "The lock works only once"
+      ],
+      "explanation": "Both reads and writes must use the same lock."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Што прави `CountDownLatch(3)`?",
+    "answer": "Чека додека три пати не се повика `countDown()`",
+    "wrong": [
+      "Дозволува најмногу три нишки во програмата",
+      "Ја запира програмата по три секунди",
+      "Ја повторува задачата три пати"
+    ],
+    "explanation": "Се користи кога главната нишка треба да почека неколку задачи да завршат.",
+    "en": {
+      "question": "What does `CountDownLatch(3)` do?",
+      "answer": "It waits until `countDown()` has been called three times",
+      "wrong": [
+        "It allows at most three threads in the program",
+        "It stops the program after three seconds",
+        "It repeats the task three times"
+      ],
+      "explanation": "It is used when the main thread must wait for several tasks to finish."
+    }
+  },
+  {
+    "category": "Нишки и паралелизам",
+    "question": "Што прави `parallelStream()` ако ламбдата менува заеднички `ArrayList`?",
+    "answer": "Може да се изгубат елементи или да настане исклучок",
+    "wrong": [
+      "Редоследот и бројот секогаш се точни",
+      "Компајлерот го забранува тоа",
+      "Работи побавно, но секогаш точно"
+    ],
+    "explanation": "Наместо странични ефекти се користи `collect(Collectors.toList())`.",
+    "en": {
+      "question": "What can happen in a `parallelStream()` if the lambda modifies a shared `ArrayList`?",
+      "answer": "Elements may be lost or an exception may occur",
+      "wrong": [
+        "The order and count are always correct",
+        "The compiler forbids it",
+        "It runs slower but always correctly"
+      ],
+      "explanation": "Use `collect(Collectors.toList())` instead of side effects."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Безбедносни системи",
+    "question": "Со што ABS дознава дека тркало почнало да блокира?",
+    "answer": "Со сензори за брзина на секое тркало",
+    "wrong": [
+      "Со камера во кабината",
+      "Со термометар во гумата",
+      "Со GPS"
+    ],
+    "explanation": "Ги споредува брзините на тркалата.",
+    "en": {
+      "question": "How does ABS know a wheel is starting to lock?",
+      "answer": "From a speed sensor at each wheel",
+      "wrong": [
+        "From a cabin camera",
+        "From a thermometer in the tyre",
+        "From GPS"
+      ],
+      "explanation": "It compares wheel speeds."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "ESP во споредба со ABS дополнително користи:",
+    "answer": "сензор за вртење околу вертикална оска и агол на воланот",
+    "wrong": [
+      "сензор за дожд и мирис",
+      "камера за рикверц",
+      "микрофон"
+    ],
+    "explanation": "Споредува каде сакаме да одиме и каде одиме.",
+    "en": {
+      "question": "Compared with ABS, stability control also uses:",
+      "answer": "a yaw sensor and the steering angle",
+      "wrong": [
+        "a rain and smell sensor",
+        "the reversing camera",
+        "a microphone"
+      ],
+      "explanation": "It compares intended and actual paths."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Системот за контрола на тракција (TCS) спречува:",
+    "answer": "празно вртење на тркалата при забрзување",
+    "wrong": [
+      "прегревање на кочниците",
+      "мрзнење на горивото",
+      "заслепување"
+    ],
+    "explanation": "Го намалува гасот или го кочи тркалото.",
+    "en": {
+      "question": "Traction control (TCS) prevents:",
+      "answer": "wheels spinning when accelerating",
+      "wrong": [
+        "brakes overheating",
+        "fuel freezing",
+        "dazzling"
+      ],
+      "explanation": "It cuts power or brakes the wheel."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Од која година ESP е задолжителен за сите нови автомобили во ЕУ?",
+    "answer": "2014",
+    "wrong": [
+      "1995",
+      "2004",
+      "2022"
+    ],
+    "explanation": "За нови типови од 2011 година.",
+    "en": {
+      "question": "From which year has ESC been mandatory on all new cars in the EU?",
+      "answer": "2014",
+      "wrong": [
+        "1995",
+        "2004",
+        "2022"
+      ],
+      "explanation": "For new types from 2011."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Euro NCAP е организација што:",
+    "answer": "ја оценува безбедноста со ѕвезди",
+    "wrong": [
+      "произведува гуми",
+      "издава возачки дозволи",
+      "организира трки"
+    ],
+    "explanation": "Најмногу пет ѕвезди.",
+    "en": {
+      "question": "Euro NCAP is an organisation that:",
+      "answer": "rates safety with stars",
+      "wrong": [
+        "makes tyres",
+        "issues driving licences",
+        "organises races"
+      ],
+      "explanation": "Five stars is the maximum."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Со кој гас најчесто се полни воздушното перниче при активирање?",
+    "answer": "Азот",
+    "wrong": [
+      "Кислород",
+      "Водород",
+      "Метан"
+    ],
+    "explanation": "Настанува од брза хемиска реакција.",
+    "en": {
+      "question": "Which gas usually fills an airbag?",
+      "answer": "Nitrogen",
+      "wrong": [
+        "Oxygen",
+        "Hydrogen",
+        "Methane"
+      ],
+      "explanation": "A fast chemical reaction produces it."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "За колку време приближно се надувува предното перниче?",
+    "answer": "30 милисекунди",
+    "wrong": [
+      "1 секунда",
+      "5 секунди",
+      "300 милисекунди"
+    ],
+    "explanation": "Побрзо од трепкање.",
+    "en": {
+      "question": "About how long does a front airbag take to inflate?",
+      "answer": "30 milliseconds",
+      "wrong": [
+        "1 second",
+        "5 seconds",
+        "300 milliseconds"
+      ],
+      "explanation": "Faster than a blink."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "ISOFIX е:",
+    "answer": "стандард за прицврстување детски седишта",
+    "wrong": [
+      "вид кочница",
+      "марка на фарови",
+      "тест за емисии"
+    ],
+    "explanation": "Метални прстени меѓу потпирачот и седиштето.",
+    "en": {
+      "question": "ISOFIX is:",
+      "answer": "a standard for attaching child seats",
+      "wrong": [
+        "a type of brake",
+        "a headlight brand",
+        "an emissions test"
+      ],
+      "explanation": "Metal rings sit between backrest and seat."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Системот за следење на мртов агол користи најчесто:",
+    "answer": "радар во задниот браник",
+    "wrong": [
+      "сензор за дожд",
+      "термометар",
+      "сензор во воланот"
+    ],
+    "explanation": "Светка ламбичка кај огледалото.",
+    "en": {
+      "question": "Blind spot monitoring mostly uses:",
+      "answer": "radar in the rear bumper",
+      "wrong": [
+        "a rain sensor",
+        "a thermometer",
+        "a sensor in the wheel"
+      ],
+      "explanation": "A light flashes near the mirror."
+    }
+  },
+  {
+    "category": "Безбедносни системи",
+    "question": "Интелигентното ограничување на брзина (ISA) се потпира на:",
+    "answer": "камера за знаци и мапи",
+    "wrong": [
+      "боја на возилото",
+      "број на патници",
+      "тежина на багаж"
+    ],
+    "explanation": "Задолжително за нови возила во ЕУ од 2024 година.",
+    "en": {
+      "question": "Intelligent speed assistance (ISA) relies on:",
+      "answer": "a sign camera and maps",
+      "wrong": [
+        "the car's colour",
+        "the number of passengers",
+        "luggage weight"
+      ],
+      "explanation": "Required on new cars in the EU since 2024."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Кој сензор мери со ласерски зраци?",
+    "answer": "Лидар",
+    "wrong": [
+      "Радар",
+      "Ултразвучен сензор",
+      "Термистор"
+    ],
+    "explanation": "Создава 3D-слика на околината.",
+    "en": {
+      "question": "Which sensor measures with laser beams?",
+      "answer": "Lidar",
+      "wrong": [
+        "Radar",
+        "Ultrasonic sensor",
+        "Thermistor"
+      ],
+      "explanation": "It builds a 3D picture of the surroundings."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Паркинг-сензорите најчесто работат со:",
+    "answer": "ултразвук",
+    "wrong": [
+      "рендген",
+      "видлива светлина",
+      "магнет"
+    ],
+    "explanation": "Мерат време на ехо.",
+    "en": {
+      "question": "Parking sensors usually work with:",
+      "answer": "ultrasound",
+      "wrong": [
+        "X-rays",
+        "visible light",
+        "a magnet"
+      ],
+      "explanation": "They time the echo."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Предност на радарот пред камерата е дека:",
+    "answer": "работи и во магла и ноќе",
+    "wrong": [
+      "гледа бои",
+      "чита текст на знаци",
+      "е секогаш поевтин"
+    ],
+    "explanation": "Радиобрановите минуваат низ магла.",
+    "en": {
+      "question": "An advantage of radar over a camera is that it:",
+      "answer": "works in fog and at night",
+      "wrong": [
+        "sees colours",
+        "reads text on signs",
+        "is always cheaper"
+      ],
+      "explanation": "Radio waves pass through fog."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Предност на камерата пред радарот е дека:",
+    "answer": "препознава знаци и бои",
+    "wrong": [
+      "мери точно растојание во магла",
+      "не ѝ треба светлина",
+      "не ѝ пречи нечистотија"
+    ],
+    "explanation": "Затоа се комбинираат.",
+    "en": {
+      "question": "An advantage of a camera over radar is that it:",
+      "answer": "recognises signs and colours",
+      "wrong": [
+        "measures distance in fog",
+        "needs no light",
+        "is unaffected by dirt"
+      ],
+      "explanation": "That is why they are combined."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Ехото од паркинг-сензор се враќа по 6 ms (звук 340 m/s). Колку е далеку пречката?",
+    "answer": "Околу 1 m",
+    "wrong": [
+      "Околу 2 m",
+      "Околу 0,5 m",
+      "Околу 6 m"
+    ],
+    "explanation": "340 · 0,006 : 2.",
+    "en": {
+      "question": "A parking sensor's echo returns after 6 ms (sound 340 m/s). How far is the obstacle?",
+      "answer": "About 1 m",
+      "wrong": [
+        "About 2 m",
+        "About 0.5 m",
+        "About 6 m"
+      ],
+      "explanation": "340 · 0.006 ÷ 2."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Директниот TPMS го мери притисокот со:",
+    "answer": "сензор во секоја гума",
+    "wrong": [
+      "камера",
+      "радар",
+      "брзина на моторот"
+    ],
+    "explanation": "Индиректниот користи ABS-сензори.",
+    "en": {
+      "question": "Direct TPMS measures pressure with:",
+      "answer": "a sensor in each tyre",
+      "wrong": [
+        "a camera",
+        "radar",
+        "engine speed"
+      ],
+      "explanation": "The indirect type uses ABS sensors."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Индиректниот TPMS препознава мека гума бидејќи таа:",
+    "answer": "се врти малку побрзо",
+    "wrong": [
+      "се врти малку побавно",
+      "мириса",
+      "е поладна"
+    ],
+    "explanation": "Помал радиус, повеќе вртежи.",
+    "en": {
+      "question": "Indirect TPMS detects a soft tyre because it:",
+      "answer": "turns slightly faster",
+      "wrong": [
+        "turns slightly slower",
+        "smells",
+        "is colder"
+      ],
+      "explanation": "A smaller radius means more turns."
+    }
+  },
+  {
+    "category": "Сензори",
+    "question": "Акцелерометарот во возилото, меѓу другото, служи за:",
+    "answer": "активирање на воздушните перничиња",
+    "wrong": [
+      "мерење на гориво",
+      "вклучување радио",
+      "мерење на притисок во гума"
+    ],
+    "explanation": "Мери нагло забавување.",
+    "en": {
+      "question": "Among other things, the accelerometer in a car is for:",
+      "answer": "triggering the airbags",
+      "wrong": [
+        "measuring fuel",
+        "switching on the radio",
+        "measuring tyre pressure"
+      ],
+      "explanation": "It senses sudden deceleration."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "CAN-магистралата во автомобилот служи за:",
+    "answer": "комуникација меѓу електронските единици",
+    "wrong": [
+      "довод на гориво",
+      "издув на гасови",
+      "ладење"
+    ],
+    "explanation": "Развиена од Bosch во 1980-тите.",
+    "en": {
+      "question": "The CAN bus in a car is for:",
+      "answer": "communication between control units",
+      "wrong": [
+        "fuel supply",
+        "exhaust gases",
+        "cooling"
+      ],
+      "explanation": "Bosch developed it in the 1980s."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "OBD-приклучокот служи за:",
+    "answer": "читање дијагностички кодови",
+    "wrong": [
+      "полнење вода",
+      "приклучок за приколка",
+      "поврзување слушалки"
+    ],
+    "explanation": "Обично е под воланот.",
+    "en": {
+      "question": "The OBD port is for:",
+      "answer": "reading diagnostic codes",
+      "wrong": [
+        "adding water",
+        "connecting a trailer",
+        "plugging in headphones"
+      ],
+      "explanation": "It is usually under the wheel."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "„Drive-by-wire“ за гас значи дека педалот:",
+    "answer": "праќа електронски сигнал наместо да влече сајла",
+    "wrong": [
+      "е направен од жица",
+      "е на воланот",
+      "не постои"
+    ],
+    "explanation": "Компјутерот ја отвора пеперутката.",
+    "en": {
+      "question": "Drive-by-wire throttle means the pedal:",
+      "answer": "sends an electronic signal instead of pulling a cable",
+      "wrong": [
+        "is made of wire",
+        "is on the wheel",
+        "does not exist"
+      ],
+      "explanation": "A computer opens the throttle valve."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Имобилајзерот спречува:",
+    "answer": "палење без препознаен клуч",
+    "wrong": [
+      "блокирање тркала",
+      "пролизгување",
+      "кондензација"
+    ],
+    "explanation": "Чип во клучот праќа код.",
+    "en": {
+      "question": "An immobiliser prevents:",
+      "answer": "starting without a recognised key",
+      "wrong": [
+        "wheel lock",
+        "wheel spin",
+        "condensation"
+      ],
+      "explanation": "A chip in the key sends a code."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "„Реле-напад“ кај возила со старт без клуч значи дека крадците:",
+    "answer": "го засилуваат сигналот од клучот во домот",
+    "wrong": [
+      "ја кршат бравата со чекан",
+      "ги сечат гумите",
+      "го влечат возилото"
+    ],
+    "explanation": "Помага кутија што го блокира сигналот.",
+    "en": {
+      "question": "In a relay attack on keyless cars, thieves:",
+      "answer": "extend the signal of the key inside the home",
+      "wrong": [
+        "smash the lock with a hammer",
+        "cut the tyres",
+        "tow the car"
+      ],
+      "explanation": "A signal-blocking pouch helps."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Android Auto и Apple CarPlay служат за:",
+    "answer": "прикажување апликации од телефонот на екранот",
+    "wrong": [
+      "полнење на хибриди",
+      "замена на моторот",
+      "следење на емисии"
+    ],
+    "explanation": "Навигација, музика и повици.",
+    "en": {
+      "question": "Android Auto and Apple CarPlay serve to:",
+      "answer": "show phone apps on the car's screen",
+      "wrong": [
+        "charge hybrids",
+        "replace the engine",
+        "track emissions"
+      ],
+      "explanation": "Navigation, music and calls."
+    }
+  },
+  {
+    "category": "Електроника",
+    "question": "Електричното засилување на воланот во споредба со хидрауличното:",
+    "answer": "троши енергија само кога е потребно",
+    "wrong": [
+      "бара повеќе течност",
+      "е секогаш потешко",
+      "оневозможува автоматско паркирање"
+    ],
+    "explanation": "Овозможува и задржување во лента.",
+    "en": {
+      "question": "Electric power steering compared with hydraulic:",
+      "answer": "uses energy only when needed",
+      "wrong": [
+        "needs more fluid",
+        "is always heavier",
+        "rules out automatic parking"
+      ],
+      "explanation": "It also makes lane keeping possible."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Коефициентот Cd опишува:",
+    "answer": "колку обликот му се спротивставува на воздухот",
+    "wrong": [
+      "колку троши климата",
+      "тврдина на гума",
+      "сила на моторот"
+    ],
+    "explanation": "Помал Cd е подобар.",
+    "en": {
+      "question": "The Cd coefficient describes:",
+      "answer": "how much the shape resists air",
+      "wrong": [
+        "how much the air con uses",
+        "tyre hardness",
+        "engine power"
+      ],
+      "explanation": "Lower is better."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Современите лимузини имаат Cd приближно:",
+    "answer": "0,20–0,28",
+    "wrong": [
+      "0,60–0,80",
+      "1,0–1,2",
+      "0,01–0,05"
+    ],
+    "explanation": "Теренците обично се над 0,30.",
+    "en": {
+      "question": "Modern saloons have a Cd of about:",
+      "answer": "0.20–0.28",
+      "wrong": [
+        "0.60–0.80",
+        "1.0–1.2",
+        "0.01–0.05"
+      ],
+      "explanation": "SUVs are usually above 0.30."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Покрај Cd, отпорот на воздухот зависи и од:",
+    "answer": "предната површина и брзината",
+    "wrong": [
+      "бојата",
+      "бројот на врати",
+      "видот на гориво"
+    ],
+    "explanation": "Важен е производот Cd · A.",
+    "en": {
+      "question": "Besides Cd, air drag depends on:",
+      "answer": "frontal area and speed",
+      "wrong": [
+        "colour",
+        "number of doors",
+        "type of fuel"
+      ],
+      "explanation": "The product Cd · A matters."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Каде се тестира аеродинамиката на модел?",
+    "answer": "Во аеродинамичен тунел",
+    "wrong": [
+      "Во базен",
+      "Во печка",
+      "Во соба без ехо"
+    ],
+    "explanation": "Денес и со компјутерски симулации (CFD).",
+    "en": {
+      "question": "Where is a model's aerodynamics tested?",
+      "answer": "In a wind tunnel",
+      "wrong": [
+        "In a pool",
+        "In an oven",
+        "In an anechoic chamber"
+      ],
+      "explanation": "Nowadays also with computer simulation (CFD)."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Активна решетка напред се затвора за да:",
+    "answer": "го намали отпорот кога не треба ладење",
+    "wrong": [
+      "го скрие моторот",
+      "спречи кражба",
+      "ја загрее гумата"
+    ],
+    "explanation": "Се отвора кога моторот е топол.",
+    "en": {
+      "question": "An active front grille closes to:",
+      "answer": "cut drag when cooling is not needed",
+      "wrong": [
+        "hide the engine",
+        "prevent theft",
+        "warm the tyre"
+      ],
+      "explanation": "It opens when the engine is hot."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Дифузорот под задниот браник:",
+    "answer": "го забрзува воздухот под возилото и создава притисок надолу",
+    "wrong": [
+      "ги дели издувните гасови од водата",
+      "го лади багажникот",
+      "го намалува шумот на гумите"
+    ],
+    "explanation": "Чест е кај спортски возила.",
+    "en": {
+      "question": "A diffuser under the rear bumper:",
+      "answer": "speeds up air under the car and creates downforce",
+      "wrong": [
+        "separates water from exhaust",
+        "cools the boot",
+        "quietens the tyres"
+      ],
+      "explanation": "It is common on sports cars."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Кровен багажник ја зголемува потрошувачката бидејќи:",
+    "answer": "го расипува протокот на воздух",
+    "wrong": [
+      "ја лади кабината",
+      "ја менува брзината",
+      "го празни акумулаторот"
+    ],
+    "explanation": "И кога е празен.",
+    "en": {
+      "question": "A roof box raises fuel use because it:",
+      "answer": "disturbs the airflow",
+      "wrong": [
+        "cools the cabin",
+        "changes the gear",
+        "drains the battery"
+      ],
+      "explanation": "Even when empty."
+    }
+  },
+  {
+    "category": "Материјали",
+    "question": "Челикот со висока цврстина се користи за:",
+    "answer": "потенка и полесна, а сигурна кабина",
+    "wrong": [
+      "украсни лајсни",
+      "седишта",
+      "гуми"
+    ],
+    "explanation": "Столбовите мора да ја задржат формата.",
+    "en": {
+      "question": "High-strength steel is used for:",
+      "answer": "a thinner, lighter but safe cabin",
+      "wrong": [
+        "decorative trim",
+        "seats",
+        "tyres"
+      ],
+      "explanation": "The pillars must hold their shape."
+    }
+  },
+  {
+    "category": "Материјали",
+    "question": "Главна предност на алуминиумот пред челикот е:",
+    "answer": "помала маса",
+    "wrong": [
+      "поголема густина",
+      "секогаш поголема тврдост",
+      "пониска цена"
+    ],
+    "explanation": "Околу три пати помала густина.",
+    "en": {
+      "question": "The main advantage of aluminium over steel is:",
+      "answer": "lower mass",
+      "wrong": [
+        "higher density",
+        "always greater hardness",
+        "lower price"
+      ],
+      "explanation": "It is about three times less dense."
+    }
+  },
+  {
+    "category": "Материјали",
+    "question": "Главна мана на карбонот е:",
+    "answer": "висока цена и тешка поправка",
+    "wrong": [
+      "голема тежина",
+      "'рѓосување",
+      "топење на сонце"
+    ],
+    "explanation": "Затоа е редок кај евтини модели.",
+    "en": {
+      "question": "The main drawback of carbon fibre is:",
+      "answer": "high cost and difficult repair",
+      "wrong": [
+        "great weight",
+        "rusting",
+        "melting in the sun"
+      ],
+      "explanation": "So it is rare in cheap models."
+    }
+  },
+  {
+    "category": "Материјали",
+    "question": "Зошто бочните стакла се калени?",
+    "answer": "При кршење стануваат ситни тапи парчиња",
+    "wrong": [
+      "За да не пропуштаат светлина",
+      "За да се полесни за миење",
+      "За да го задржат радиосигналот"
+    ],
+    "explanation": "Предното е ламинирано.",
+    "en": {
+      "question": "Why are side windows tempered?",
+      "answer": "They break into small blunt pieces",
+      "wrong": [
+        "To keep out all light",
+        "To be easier to wash",
+        "To hold the radio signal"
+      ],
+      "explanation": "The windscreen is laminated."
+    }
+  },
+  {
+    "category": "Материјали",
+    "question": "Поцинкување на лимот служи за:",
+    "answer": "заштита од 'рѓа",
+    "wrong": [
+      "поголема брзина",
+      "погласно затворање врати",
+      "поевтино гориво"
+    ],
+    "explanation": "Цинкот се жртвува прв.",
+    "en": {
+      "question": "Galvanising the sheet metal:",
+      "answer": "protects against rust",
+      "wrong": [
+        "raises top speed",
+        "makes doors louder",
+        "cuts fuel cost"
+      ],
+      "explanation": "Zinc corrodes first."
+    }
+  },
+  {
+    "category": "Светла",
+    "question": "Матричните LED-светла можат да:",
+    "answer": "затемнат само дел од снопот пред друго возило",
+    "wrong": [
+      "сменат боја во зелена",
+      "се полнат од сонце",
+      "гледаат низ ѕид"
+    ],
+    "explanation": "Долгото светло останува вклучено.",
+    "en": {
+      "question": "Matrix LED headlights can:",
+      "answer": "dim only the part of the beam facing another car",
+      "wrong": [
+        "turn green",
+        "charge from the sun",
+        "see through walls"
+      ],
+      "explanation": "High beam stays on."
+    }
+  },
+  {
+    "category": "Светла",
+    "question": "Ксенонските светла светат поради:",
+    "answer": "електричен лак во гас",
+    "wrong": [
+      "загреана жица",
+      "хемиски стап",
+      "ласер"
+    ],
+    "explanation": "Имаат син тон.",
+    "en": {
+      "question": "Xenon headlights shine because of:",
+      "answer": "an electric arc in gas",
+      "wrong": [
+        "a heated wire",
+        "a glow stick",
+        "a laser"
+      ],
+      "explanation": "They have a bluish tone."
+    }
+  },
+  {
+    "category": "Светла",
+    "question": "Адаптивните предни светла:",
+    "answer": "се вртат во насока на кривината",
+    "wrong": [
+      "се гасат во тунел",
+      "трепкаат со музика",
+      "светат само назад"
+    ],
+    "explanation": "Го следат аголот на воланот.",
+    "en": {
+      "question": "Adaptive headlights:",
+      "answer": "turn into the bend",
+      "wrong": [
+        "go out in tunnels",
+        "flash with music",
+        "shine only backwards"
+      ],
+      "explanation": "They follow the steering angle."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Колку нивоа на автоматизација има според SAE?",
+    "answer": "6 (од 0 до 5)",
+    "wrong": [
+      "3",
+      "10",
+      "2"
+    ],
+    "explanation": "Пет е целосна автономија.",
+    "en": {
+      "question": "How many levels of automation does SAE define?",
+      "answer": "6 (0 to 5)",
+      "wrong": [
+        "3",
+        "10",
+        "2"
+      ],
+      "explanation": "Level five is full autonomy."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Адаптивен темпомат заедно со задржување во лента е ниво:",
+    "answer": "2",
+    "wrong": [
+      "0",
+      "4",
+      "5"
+    ],
+    "explanation": "Возачот мора постојано да надгледува.",
+    "en": {
+      "question": "Adaptive cruise together with lane centring is level:",
+      "answer": "2",
+      "wrong": [
+        "0",
+        "4",
+        "5"
+      ],
+      "explanation": "The driver must supervise all the time."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "На ниво 3 возачот:",
+    "answer": "може да се одмори, но мора да преземе кога ќе биде повикан",
+    "wrong": [
+      "никогаш не презема",
+      "не мора да има дозвола",
+      "седи во багажник"
+    ],
+    "explanation": "Само под одредени услови.",
+    "en": {
+      "question": "At level 3 the driver:",
+      "answer": "may look away but must take over on request",
+      "wrong": [
+        "never takes over",
+        "needs no licence",
+        "sits in the rear"
+      ],
+      "explanation": "Only under set conditions."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Роботаксито без возач во одредена градска зона е ниво:",
+    "answer": "4",
+    "wrong": [
+      "1",
+      "2",
+      "0"
+    ],
+    "explanation": "Работи само во определено подрачје.",
+    "en": {
+      "question": "A driverless robotaxi within a set city area is level:",
+      "answer": "4",
+      "wrong": [
+        "1",
+        "2",
+        "0"
+      ],
+      "explanation": "It works only in a defined area."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Што значи V2X?",
+    "answer": "Комуникација на возилото со други возила и инфраструктура",
+    "wrong": [
+      "Мотор со два цилиндри",
+      "Втора верзија на екранот",
+      "Двојна турбина"
+    ],
+    "explanation": "На пример, предупредување за судир зад кривина.",
+    "en": {
+      "question": "What does V2X mean?",
+      "answer": "A car communicating with other cars and infrastructure",
+      "wrong": [
+        "A two-cylinder engine",
+        "The screen's second version",
+        "A twin turbo"
+      ],
+      "explanation": "For example, a warning of a crash round a bend."
+    }
+  },
+  {
+    "category": "Историја на технологијата",
+    "question": "Кој систем стана масовен по Mercedes S-класа од 1978 година?",
+    "answer": "ABS",
+    "wrong": [
+      "GPS",
+      "Воздушно перниче за пешак",
+      "Head-up дисплеј"
+    ],
+    "explanation": "Развиен со Bosch.",
+    "en": {
+      "question": "Which system spread widely after the 1978 Mercedes S-Class?",
+      "answer": "ABS",
+      "wrong": [
+        "GPS",
+        "The pedestrian airbag",
+        "The head-up display"
+      ],
+      "explanation": "It was developed with Bosch."
+    }
+  },
+  {
+    "category": "Историја на технологијата",
+    "question": "Која компанија во 1902 година го воведе високонапонското палење со свеќичка?",
+    "answer": "Bosch",
+    "wrong": [
+      "Shell",
+      "Michelin",
+      "Philips"
+    ],
+    "explanation": "Инженер бил Готлоб Хонолд.",
+    "en": {
+      "question": "Which company introduced high-voltage spark ignition in 1902?",
+      "answer": "Bosch",
+      "wrong": [
+        "Shell",
+        "Michelin",
+        "Philips"
+      ],
+      "explanation": "Its engineer was Gottlob Honold."
+    }
+  },
+  {
+    "category": "Историја на технологијата",
+    "question": "Мери Андерсон во 1903 година ги патентирала:",
+    "answer": "бришачите за стакло",
+    "wrong": [
+      "мигавците",
+      "гумите",
+      "седиштата"
+    ],
+    "explanation": "Возачот ги движел со рачка.",
+    "en": {
+      "question": "In 1903 Mary Anderson patented the:",
+      "answer": "windscreen wiper",
+      "wrong": [
+        "indicator",
+        "tyre",
+        "car seat"
+      ],
+      "explanation": "The driver moved it with a lever."
+    }
+  },
+  {
+    "category": "Историја на технологијата",
+    "question": "Електричниот стартер се појавил прв кај:",
+    "answer": "Cadillac во 1912 година",
+    "wrong": [
+      "Ford во 1950 година",
+      "Fiat во 1980 година",
+      "Toyota во 1990 година"
+    ],
+    "explanation": "Го отстранил опасното палење со курбла.",
+    "en": {
+      "question": "The electric starter first appeared on:",
+      "answer": "a 1912 Cadillac",
+      "wrong": [
+        "a 1950 Ford",
+        "a 1980 Fiat",
+        "a 1990 Toyota"
+      ],
+      "explanation": "It ended risky hand cranking."
+    }
+  },
+  {
+    "category": "Историја на технологијата",
+    "question": "Која фирма ја измислила радијалната гума во 1946 година?",
+    "answer": "Michelin",
+    "wrong": [
+      "Goodyear",
+      "Pirelli",
+      "Bridgestone"
+    ],
+    "explanation": "Подолготрајна и поштедлива.",
+    "en": {
+      "question": "Which company invented the radial tyre in 1946?",
+      "answer": "Michelin",
+      "wrong": [
+        "Goodyear",
+        "Pirelli",
+        "Bridgestone"
+      ],
+      "explanation": "It lasts longer and saves fuel."
+    }
+  }
+]

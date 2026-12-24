@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Прекршување",
+    "question": "Колкав е критичниот агол за стакло со n = 2 кон воздух?",
+    "answer": "30°",
+    "wrong": [
+      "45°",
+      "60°",
+      "26,6°"
+    ],
+    "explanation": "sin α = 1/2.",
+    "en": {
+      "question": "What is the critical angle for a medium of n = 2 to air?",
+      "answer": "30°",
+      "wrong": [
+        "45°",
+        "60°",
+        "26.6°"
+      ],
+      "explanation": "sin α = 1/2."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Базен длабок 2 m (n = 4/3) гледан одозгора изгледа длабок:",
+    "answer": "1,5 m",
+    "wrong": [
+      "2,67 m",
+      "1,33 m",
+      "1 m"
+    ],
+    "explanation": "d / n.",
+    "en": {
+      "question": "A 2 m deep pool (n = 4/3) viewed from above looks:",
+      "answer": "1.5 m deep",
+      "wrong": [
+        "2.67 m deep",
+        "1.33 m deep",
+        "1 m deep"
+      ],
+      "explanation": "d / n."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Фермаовиот принцип вели дека светлината оди по пат со:",
+    "answer": "екстремно (најчесто најмало) време",
+    "wrong": [
+      "најмала должина секогаш",
+      "најмала боја",
+      "најголема маса"
+    ],
+    "explanation": "Од него следуваат законите за одбивање и прекршување.",
+    "en": {
+      "question": "Fermat's principle says light takes the path of:",
+      "answer": "extremal (usually least) time",
+      "wrong": [
+        "always the least length",
+        "the least colour",
+        "the greatest mass"
+      ],
+      "explanation": "It yields the laws of reflection and refraction."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Нуркач гледа нагоре и го гледа целиот надворешен свет во конус со полуагол од околу:",
+    "answer": "49°",
+    "wrong": [
+      "90°",
+      "30°",
+      "75°"
+    ],
+    "explanation": "Критичниот агол за вода: sin⁻¹(1/1,33).",
+    "en": {
+      "question": "A diver looking up sees the whole outside world within a cone of half-angle about:",
+      "answer": "49°",
+      "wrong": [
+        "90°",
+        "30°",
+        "75°"
+      ],
+      "explanation": "Critical angle for water: sin⁻¹(1/1.33)."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Метаматеријал со негативен индекс на прекршување го прекршува зракот:",
+    "answer": "на истата страна од нормалата",
+    "wrong": [
+      "под прав агол",
+      "воопшто не го прекршува",
+      "назад по истиот пат"
+    ],
+    "explanation": "Веселаго го предвидел во 1968 година.",
+    "en": {
+      "question": "A metamaterial with a negative index refracts a ray:",
+      "answer": "to the same side of the normal",
+      "wrong": [
+        "at right angles",
+        "not at all",
+        "back along its path"
+      ],
+      "explanation": "Veselago predicted it in the 1960s."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Зошто виножитото се јавува под агол од околу 42°?",
+    "answer": "Таму отстапувањето на црвените зраци е екстремно",
+    "wrong": [
+      "Облаците се на 42°",
+      "Сонцето е на 42°",
+      "Капките се коцки"
+    ],
+    "explanation": "Декарт прв го пресметал.",
+    "en": {
+      "question": "Why does the rainbow appear at about 42°?",
+      "answer": "The deviation of red rays is extremal there",
+      "wrong": [
+        "Clouds are at 42°",
+        "The Sun is at 42°",
+        "Drops are cubes"
+      ],
+      "explanation": "Descartes first calculated it."
+    }
+  },
+  {
+    "category": "Прекршување",
+    "question": "Кај секундарното виножито редоследот на боите е:",
+    "answer": "обратен",
+    "wrong": [
+      "ист",
+      "случаен",
+      "само црвен"
+    ],
+    "explanation": "Светлината двапати се одбива во капката.",
+    "en": {
+      "question": "In a secondary rainbow the order of colours is:",
+      "answer": "reversed",
+      "wrong": [
+        "the same",
+        "random",
+        "only red"
+      ],
+      "explanation": "Light reflects twice inside the drop."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Растојание меѓу процепите 0,5 mm, екран на 2 m, λ = 500 nm. Колкаво е растојанието меѓу пругите?",
+    "answer": "2 mm",
+    "wrong": [
+      "0,5 mm",
+      "1 mm",
+      "5 mm"
+    ],
+    "explanation": "λ · L / d.",
+    "en": {
+      "question": "Slits 0.5 mm apart, screen at 2 m, λ = 500 nm. What is the fringe spacing?",
+      "answer": "2 mm",
+      "wrong": [
+        "0.5 mm",
+        "1 mm",
+        "5 mm"
+      ],
+      "explanation": "λ · L / d."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Во Јанговиот експеримент растојанието меѓу процепите се удвојува. Пругите се:",
+    "answer": "двојно погусти",
+    "wrong": [
+      "двојно поретки",
+      "исти",
+      "4 пати поретки"
+    ],
+    "explanation": "Δy = λL/d.",
+    "en": {
+      "question": "In Young's experiment the slit separation doubles. The fringes become:",
+      "answer": "twice as close",
+      "wrong": [
+        "twice as wide",
+        "the same",
+        "4 times wider"
+      ],
+      "explanation": "Δy = λL/d."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "За која боја растојанието меѓу интерферентните пруги е најголемо?",
+    "answer": "Црвената",
+    "wrong": [
+      "Сината",
+      "Зелената",
+      "Виолетовата"
+    ],
+    "explanation": "Пропорционално е на λ.",
+    "en": {
+      "question": "For which colour is the fringe spacing the greatest?",
+      "answer": "Red",
+      "wrong": [
+        "Blue",
+        "Green",
+        "Violet"
+      ],
+      "explanation": "It is proportional to λ."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Антирефлексен слој има најмала дебелина:",
+    "answer": "λ/4 во слојот",
+    "wrong": [
+      "λ во слојот",
+      "λ/2 во слојот",
+      "2λ во слојот"
+    ],
+    "explanation": "Одбиените бранови се поништуваат.",
+    "en": {
+      "question": "An anti-reflective coating has a minimum thickness of:",
+      "answer": "λ/4 in the coating",
+      "wrong": [
+        "λ in the coating",
+        "λ/2 in the coating",
+        "2λ in the coating"
+      ],
+      "explanation": "Reflected waves cancel."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Дифракциска решетка има 500 линии на mm. Колкаво е d?",
+    "answer": "2 μm",
+    "wrong": [
+      "5 μm",
+      "0,5 μm",
+      "500 nm"
+    ],
+    "explanation": "1 mm : 500.",
+    "en": {
+      "question": "A diffraction grating has 500 lines per mm. What is d?",
+      "answer": "2 μm",
+      "wrong": [
+        "5 μm",
+        "0.5 μm",
+        "500 nm"
+      ],
+      "explanation": "1 mm ÷ 500."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "За d = 2 μm и λ = 500 nm, кој е највисокиот ред на максимум?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "8"
+    ],
+    "explanation": "m ≤ d/λ.",
+    "en": {
+      "question": "For d = 2 μm and λ = 500 nm, what is the highest order of maximum?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "8"
+      ],
+      "explanation": "m ≤ d/λ."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Поасоновата (Араговата) дамка е:",
+    "answer": "светла точка во центарот на сенка од диск",
+    "wrong": [
+      "темна точка на Сонцето",
+      "дефект на леќа",
+      "пруга во спектар"
+    ],
+    "explanation": "Го потврдила брановиот модел.",
+    "en": {
+      "question": "Poisson's (Arago's) spot is:",
+      "answer": "a bright point in the centre of a disc's shadow",
+      "wrong": [
+        "a dark spot on the Sun",
+        "a lens defect",
+        "a spectral line"
+      ],
+      "explanation": "It confirmed the wave model."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Реленовиот критериум за агловна резолуција на кружен отвор е:",
+    "answer": "θ ≈ 1,22 λ/D",
+    "wrong": [
+      "θ ≈ D/λ",
+      "θ ≈ λ · D",
+      "θ ≈ 2D"
+    ],
+    "explanation": "Поголем отвор, поситни детали.",
+    "en": {
+      "question": "Rayleigh's criterion for a circular aperture is:",
+      "answer": "θ ≈ 1.22 λ/D",
+      "wrong": [
+        "θ ≈ D/λ",
+        "θ ≈ λ · D",
+        "θ ≈ 2D"
+      ],
+      "explanation": "A larger aperture resolves finer detail."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Зошто радиотелескопите мора да се многу поголеми од оптичките за иста резолуција?",
+    "answer": "Радиобрановите имаат многу поголема λ",
+    "wrong": [
+      "Радиобрановите се побавни",
+      "Собираат звук",
+      "Огледалата се потешки"
+    ],
+    "explanation": "θ ~ λ/D.",
+    "en": {
+      "question": "Why must radio telescopes be far larger than optical ones for the same resolution?",
+      "answer": "Radio waves have a much larger λ",
+      "wrong": [
+        "Radio waves are slower",
+        "They collect sound",
+        "Mirrors are heavier"
+      ],
+      "explanation": "θ ~ λ/D."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Кристалите дифрактираат рендгенски зраци според законот на:",
+    "answer": "Браг",
+    "wrong": [
+      "Снел",
+      "Малус",
+      "Ламберт"
+    ],
+    "explanation": "2d sin θ = nλ.",
+    "en": {
+      "question": "Crystals diffract X-rays according to the law of:",
+      "answer": "Bragg",
+      "wrong": [
+        "Snell",
+        "Malus",
+        "Lambert"
+      ],
+      "explanation": "2d sin θ = nλ."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Кој интерферометар не успеал да го открие етерот?",
+    "answer": "Мајкелсон–Морли",
+    "wrong": [
+      "Фабри–Перо",
+      "LIGO",
+      "Јанг–Френел"
+    ],
+    "explanation": "Тоа помогнало за настанок на релативноста.",
+    "en": {
+      "question": "Which interferometer failed to detect the ether?",
+      "answer": "Michelson–Morley",
+      "wrong": [
+        "Fabry–Pérot",
+        "LIGO",
+        "Young–Fresnel"
+      ],
+      "explanation": "It helped lead to relativity."
+    }
+  },
+  {
+    "category": "Интерференција и дифракција",
+    "question": "Со што LIGO ги открива гравитациските бранови?",
+    "answer": "Со ласерска интерференција во долги краци",
+    "wrong": [
+      "Со вага",
+      "Со радар",
+      "Со магнет"
+    ],
+    "explanation": "Краците се долги по 4 km.",
+    "en": {
+      "question": "How does LIGO detect gravitational waves?",
+      "answer": "With laser interference in long arms",
+      "wrong": [
+        "With a balance",
+        "With radar",
+        "With a magnet"
+      ],
+      "explanation": "The arms are 4 km long."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Поларизирана светлина минува низ поларизатор под 60°. Колку минува?",
+    "answer": "25%",
+    "wrong": [
+      "50%",
+      "75%",
+      "87%"
+    ],
+    "explanation": "Малусов закон: cos² 60°.",
+    "en": {
+      "question": "Polarised light passes a polariser at 60°. What fraction passes?",
+      "answer": "25%",
+      "wrong": [
+        "50%",
+        "75%",
+        "87%"
+      ],
+      "explanation": "Malus's law: cos² 60°."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Неполаризирана светлина минува низ еден идеален поларизатор. Колку минува?",
+    "answer": "50%",
+    "wrong": [
+      "100%",
+      "25%",
+      "0%"
+    ],
+    "explanation": "Средна вредност на cos² α.",
+    "en": {
+      "question": "Unpolarised light passes one ideal polariser. What fraction passes?",
+      "answer": "50%",
+      "wrong": [
+        "100%",
+        "25%",
+        "0%"
+      ],
+      "explanation": "The mean of cos² α."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Меѓу два вкрстени поларизатора се става трет под 45°. Колку од неполаризираната светлина минува?",
+    "answer": "12,5%",
+    "wrong": [
+      "0%",
+      "25%",
+      "50%"
+    ],
+    "explanation": "1/2 · 1/2 · 1/2.",
+    "en": {
+      "question": "A third polariser at 45° is put between two crossed ones. What fraction of unpolarised light passes?",
+      "answer": "12.5%",
+      "wrong": [
+        "0%",
+        "25%",
+        "50%"
+      ],
+      "explanation": "1/2 · 1/2 · 1/2."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Кај Брустеровиот агол одбиената светлина е:",
+    "answer": "целосно поларизирана",
+    "wrong": [
+      "целосно впиена",
+      "некохерентна",
+      "инфрацрвена"
+    ],
+    "explanation": "tg θ = n₂/n₁.",
+    "en": {
+      "question": "At Brewster's angle reflected light is:",
+      "answer": "fully polarised",
+      "wrong": [
+        "fully absorbed",
+        "incoherent",
+        "infrared"
+      ],
+      "explanation": "tan θ = n₂/n₁."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Кој минерал го дели зракот на два поларизирани (двојно прекршување)?",
+    "answer": "Калцит",
+    "wrong": [
+      "Дијамант",
+      "Железна руда",
+      "Сол"
+    ],
+    "explanation": "„Исландски шпат“.",
+    "en": {
+      "question": "Which mineral splits a ray into two polarised ones (birefringence)?",
+      "answer": "Calcite",
+      "wrong": [
+        "Diamond",
+        "Iron ore",
+        "Salt"
+      ],
+      "explanation": "\"Iceland spar\"."
+    }
+  },
+  {
+    "category": "Поларизација",
+    "question": "Како се гледаат напрегања во провидна пластика?",
+    "answer": "Меѓу вкрстени поларизатори",
+    "wrong": [
+      "Со лупа",
+      "Со магнет",
+      "Во мрак"
+    ],
+    "explanation": "Метод на фотоеластичност.",
+    "en": {
+      "question": "How are stresses in clear plastic made visible?",
+      "answer": "Between crossed polarisers",
+      "wrong": [
+        "With a magnifier",
+        "With a magnet",
+        "In darkness"
+      ],
+      "explanation": "The method of photoelasticity."
+    }
+  },
+  {
+    "category": "Квантна оптика",
+    "question": "Како се вика ефектот кога светлина избива електрони од метал?",
+    "answer": "Фотоелектричен",
+    "wrong": [
+      "Доплеров",
+      "Комптонов",
+      "Раманов"
+    ],
+    "explanation": "Ајнштајн добил Нобелова награда за објаснувањето.",
+    "en": {
+      "question": "Which effect is light knocking electrons out of a metal?",
+      "answer": "Photoelectric",
+      "wrong": [
+        "Doppler",
+        "Compton",
+        "Raman"
+      ],
+      "explanation": "Einstein won the Nobel Prize for explaining it."
+    }
+  },
+  {
+    "category": "Квантна оптика",
+    "question": "Излезна работа 2 eV, фотон 3,5 eV. Колкава е максималната енергија на електронот?",
+    "answer": "1,5 eV",
+    "wrong": [
+      "5,5 eV",
+      "7 eV",
+      "1,75 eV"
+    ],
+    "explanation": "hf − A.",
+    "en": {
+      "question": "The work function is 2 eV and the photon has 3.5 eV. What is the electron's maximum energy?",
+      "answer": "1.5 eV",
+      "wrong": [
+        "5.5 eV",
+        "7 eV",
+        "1.75 eV"
+      ],
+      "explanation": "hf − W."
+    }
+  },
+  {
+    "category": "Квантна оптика",
+    "question": "Кај фотоефектот интензитетот на светлината се удвојува при иста боја. Што расте?",
+    "answer": "Бројот на електрони",
+    "wrong": [
+      "Енергијата на секој електрон",
+      "Излезната работа",
+      "Брзината на светлината"
+    ],
+    "explanation": "Енергијата зависи од фреквенцијата.",
+    "en": {
+      "question": "In the photoelectric effect the intensity doubles at the same colour. What increases?",
+      "answer": "The number of electrons",
+      "wrong": [
+        "Each electron's energy",
+        "The work function",
+        "The speed of light"
+      ],
+      "explanation": "Energy depends on frequency."
+    }
+  },
+  {
+    "category": "Квантна оптика",
+    "question": "Колкава приближно енергија има фотон од 620 nm (hc ≈ 1 240 eV·nm)?",
+    "answer": "2 eV",
+    "wrong": [
+      "0,5 eV",
+      "20 eV",
+      "620 eV"
+    ],
+    "explanation": "1240 : 620.",
+    "en": {
+      "question": "What is the approximate energy of a 620 nm photon (hc ≈ 1,240 eV·nm)?",
+      "answer": "2 eV",
+      "wrong": [
+        "0.5 eV",
+        "20 eV",
+        "620 eV"
+      ],
+      "explanation": "1240 ÷ 620."
+    }
+  },
+  {
+    "category": "Квантна оптика",
+    "question": "Кој процес е основа на ласерот?",
+    "answer": "Стимулирана емисија",
+    "wrong": [
+      "Апсорпција",
+      "Топлинско зрачење",
+      "Дифракција"
+    ],
+    "explanation": "Ајнштајн го предвидел во 1917 година.",
+    "en": {
+      "question": "Which process is the basis of the laser?",
+      "answer": "Stimulated emission",
+      "wrong": [
+        "Absorption",
+        "Thermal radiation",
+        "Diffraction"
+      ],
+      "explanation": "Einstein predicted it in 1917."
+    }
+  },
+  {
+    "category": "Квантна оптика",
+    "question": "За ласерско дејство е потребна:",
+    "answer": "инверзија на населеност",
+    "wrong": [
+      "многу ниска боја",
+      "бело тело",
+      "целосна темнина"
+    ],
+    "explanation": "Повеќе атоми во возбудена состојба.",
+    "en": {
+      "question": "Laser action requires:",
+      "answer": "a population inversion",
+      "wrong": [
+        "a very low colour",
+        "a white body",
+        "total darkness"
+      ],
+      "explanation": "More atoms in the excited state."
+    }
+  },
+  {
+    "category": "Квантна оптика",
+    "question": "Радијациското ладење со ласер ги забавува атомите бидејќи:",
+    "answer": "апсорбираат фотони спротивни на движењето",
+    "wrong": [
+      "стануваат потешки",
+      "губат електрони",
+      "воздухот ги кочи"
+    ],
+    "explanation": "Со него се достигнуваат микрокелвини.",
+    "en": {
+      "question": "Laser cooling slows atoms because they:",
+      "answer": "absorb photons opposing their motion",
+      "wrong": [
+        "become heavier",
+        "lose electrons",
+        "are slowed by air"
+      ],
+      "explanation": "It reaches microkelvins."
+    }
+  },
+  {
+    "category": "Расејување",
+    "question": "Релеевото расејување зависи од брановата должина како:",
+    "answer": "1/λ⁴",
+    "wrong": [
+      "λ",
+      "λ²",
+      "не зависи"
+    ],
+    "explanation": "Затоа сината светлина повеќе се расејува.",
+    "en": {
+      "question": "Rayleigh scattering depends on wavelength as:",
+      "answer": "1/λ⁴",
+      "wrong": [
+        "λ",
+        "λ²",
+        "not at all"
+      ],
+      "explanation": "So blue light scatters more."
+    }
+  },
+  {
+    "category": "Расејување",
+    "question": "Зошто облаците се бели?",
+    "answer": "Капките се големи и ги расејуваат сите бои слично",
+    "wrong": [
+      "Содржат мраз само",
+      "Го одразуваат снегот",
+      "Немаат боја бидејќи се гас"
+    ],
+    "explanation": "Мие-расејување.",
+    "en": {
+      "question": "Why are clouds white?",
+      "answer": "Their drops are large and scatter all colours alike",
+      "wrong": [
+        "They contain only ice",
+        "They reflect snow",
+        "They are a colourless gas"
+      ],
+      "explanation": "Mie scattering."
+    }
+  },
+  {
+    "category": "Расејување",
+    "question": "Рамановото расејување открива:",
+    "answer": "молекуларни вибрации по промената на бојата",
+    "wrong": [
+      "масата на Земјата",
+      "брзината на звукот",
+      "магнетни полови"
+    ],
+    "explanation": "Дел од фотоните ја менуваат енергијата.",
+    "en": {
+      "question": "Raman scattering reveals:",
+      "answer": "molecular vibrations from a colour shift",
+      "wrong": [
+        "Earth's mass",
+        "the speed of sound",
+        "magnetic poles"
+      ],
+      "explanation": "Some photons change energy."
+    }
+  },
+  {
+    "category": "Расејување",
+    "question": "Зајдисонцето е црвено бидејќи:",
+    "answer": "зракот минува подолг пат низ воздухот и сината се расејува",
+    "wrong": [
+      "Сонцето се лади",
+      "небото се загрева",
+      "морето е црвено"
+    ],
+    "explanation": "Преостанува главно црвената.",
+    "en": {
+      "question": "Sunsets are red because:",
+      "answer": "light crosses more air and blue is scattered out",
+      "wrong": [
+        "the Sun cools down",
+        "the sky heats up",
+        "the sea is red"
+      ],
+      "explanation": "Mostly red is left."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Темните линии во сончевиот спектар се викаат:",
+    "answer": "Фраунхоферови",
+    "wrong": [
+      "Њутнови",
+      "Френелови",
+      "Јангови"
+    ],
+    "explanation": "Покажуваат кои елементи впиваат светлина.",
+    "en": {
+      "question": "The dark lines in the solar spectrum are called:",
+      "answer": "Fraunhofer lines",
+      "wrong": [
+        "Newton lines",
+        "Fresnel lines",
+        "Young lines"
+      ],
+      "explanation": "They show which elements absorb light."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Кој елемент бил прво откриен во спектарот на Сонцето?",
+    "answer": "Хелиум",
+    "wrong": [
+      "Водород",
+      "Железо",
+      "Кислород"
+    ],
+    "explanation": "Името доаѓа од Хелиос.",
+    "en": {
+      "question": "Which element was first discovered in the Sun's spectrum?",
+      "answer": "Helium",
+      "wrong": [
+        "Hydrogen",
+        "Iron",
+        "Oxygen"
+      ],
+      "explanation": "It is named after Helios."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Галаксија се оддалечува од нас. Нејзините спектрални линии се поместени кон:",
+    "answer": "црвено",
+    "wrong": [
+      "виолетово",
+      "не се поместуваат",
+      "зелено"
+    ],
+    "explanation": "Доплеров ефект и ширење на вселената.",
+    "en": {
+      "question": "A galaxy is moving away from us. Its spectral lines shift towards:",
+      "answer": "red",
+      "wrong": [
+        "violet",
+        "they do not shift",
+        "green"
+      ],
+      "explanation": "The Doppler effect and cosmic expansion."
+    }
+  },
+  {
+    "category": "Спектри",
+    "question": "Која боја на пламенот дава натриумот?",
+    "answer": "Жолта",
+    "wrong": [
+      "Зелена",
+      "Виолетова",
+      "Сина"
+    ],
+    "explanation": "Линија на околу 589 nm.",
+    "en": {
+      "question": "What flame colour does sodium give?",
+      "answer": "Yellow",
+      "wrong": [
+        "Green",
+        "Violet",
+        "Blue"
+      ],
+      "explanation": "A line at about 589 nm."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Телескоп со дијаметар двојно поголем собира:",
+    "answer": "4 пати повеќе светлина",
+    "wrong": [
+      "2 пати повеќе",
+      "8 пати повеќе",
+      "исто"
+    ],
+    "explanation": "Површината расте со квадрат.",
+    "en": {
+      "question": "A telescope with twice the diameter gathers:",
+      "answer": "4 times more light",
+      "wrong": [
+        "2 times more",
+        "8 times more",
+        "the same"
+      ],
+      "explanation": "Area grows with the square."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Нумеричка апертура 1,4 и λ = 560 nm. Колкава е приближната граница на резолуција (Аббе)?",
+    "answer": "200 nm",
+    "wrong": [
+      "560 nm",
+      "2 μm",
+      "20 nm"
+    ],
+    "explanation": "λ / (2 · NA).",
+    "en": {
+      "question": "Numerical aperture 1.4 and λ = 560 nm. What is the approximate Abbe resolution limit?",
+      "answer": "200 nm",
+      "wrong": [
+        "560 nm",
+        "2 μm",
+        "20 nm"
+      ],
+      "explanation": "λ / (2 · NA)."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Зошто електронскиот микроскоп гледа поситни детали?",
+    "answer": "Електроните имаат многу помала бранова должина",
+    "wrong": [
+      "Електроните се посветли",
+      "Користи поголеми леќи од стакло",
+      "Работи во вода"
+    ],
+    "explanation": "Де Брољева бранова должина.",
+    "en": {
+      "question": "Why does an electron microscope see finer detail?",
+      "answer": "Electrons have a much shorter wavelength",
+      "wrong": [
+        "Electrons are brighter",
+        "It uses larger glass lenses",
+        "It works in water"
+      ],
+      "explanation": "The de Broglie wavelength."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Што запишува холограмот што обичната фотографија не го запишува?",
+    "answer": "Фазата на светлината",
+    "wrong": [
+      "Бојата на рамката",
+      "Звукот",
+      "Температурата"
+    ],
+    "explanation": "Затоа ликот е тродимензионален.",
+    "en": {
+      "question": "What does a hologram record that a photograph does not?",
+      "answer": "The phase of light",
+      "wrong": [
+        "The frame's colour",
+        "Sound",
+        "Temperature"
+      ],
+      "explanation": "So the image is three-dimensional."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Адаптивната оптика кај телескопите ги поправа:",
+    "answer": "искривувањата од атмосферата",
+    "wrong": [
+      "грешките на астрономот",
+      "боите на ѕвездите",
+      "временските зони"
+    ],
+    "explanation": "Огледалото се менува стотици пати во секунда.",
+    "en": {
+      "question": "Adaptive optics in telescopes corrects:",
+      "answer": "distortions from the atmosphere",
+      "wrong": [
+        "the astronomer's mistakes",
+        "star colours",
+        "time zones"
+      ],
+      "explanation": "The mirror changes hundreds of times a second."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Влакното за телекомуникации работи најчесто на 1 550 nm бидејќи таму:",
+    "answer": "загубите во стаклото се најмали",
+    "wrong": [
+      "светлината е видлива",
+      "ласерот е црвен",
+      "влакното е најтешко"
+    ],
+    "explanation": "Околу 0,2 dB/km.",
+    "en": {
+      "question": "Telecom fibres usually work at 1,550 nm because there:",
+      "answer": "losses in glass are lowest",
+      "wrong": [
+        "the light is visible",
+        "the laser is red",
+        "the fibre is heaviest"
+      ],
+      "explanation": "About 0.2 dB/km."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Сигнал губи 0,2 dB/km. По 50 km останува:",
+    "answer": "10% од моќноста",
+    "wrong": [
+      "50% од моќноста",
+      "90% од моќноста",
+      "1% од моќноста"
+    ],
+    "explanation": "10 dB = 10 пати.",
+    "en": {
+      "question": "A signal loses 0.2 dB/km. After 50 km there remains:",
+      "answer": "10% of the power",
+      "wrong": [
+        "50% of the power",
+        "90% of the power",
+        "1% of the power"
+      ],
+      "explanation": "10 dB = 10 times."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Леќа со n = 1,5 се става во течност со n = 1,5. Што станува?",
+    "answer": "Престанува да фокусира",
+    "wrong": [
+      "Станува посилна",
+      "Станува растурна",
+      "Се топи"
+    ],
+    "explanation": "Нема разлика во индексот.",
+    "en": {
+      "question": "A lens with n = 1.5 is placed in a liquid with n = 1.5. What happens?",
+      "answer": "It stops focusing",
+      "wrong": [
+        "It gets stronger",
+        "It becomes diverging",
+        "It melts"
+      ],
+      "explanation": "There is no index difference."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Сферната аберација се избегнува со:",
+    "answer": "асферична или параболична површина",
+    "wrong": [
+      "посилна светлина",
+      "потемно стакло",
+      "поголем отвор"
+    ],
+    "explanation": "Рабните зраци се фокусираат во иста точка.",
+    "en": {
+      "question": "Spherical aberration is avoided with:",
+      "answer": "an aspheric or parabolic surface",
+      "wrong": [
+        "brighter light",
+        "darker glass",
+        "a larger aperture"
+      ],
+      "explanation": "Edge rays focus at the same point."
+    }
+  },
+  {
+    "category": "Оптички системи",
+    "question": "Што дава Френеловата леќа кај светилник?",
+    "answer": "Голема леќа со малку стакло",
+    "wrong": [
+      "Повеќе бои",
+      "Звучен сигнал",
+      "Помала светлина"
+    ],
+    "explanation": "Составена е од концентрични степени.",
+    "en": {
+      "question": "What does a Fresnel lens give a lighthouse?",
+      "answer": "A large lens with little glass",
+      "wrong": [
+        "More colours",
+        "A sound signal",
+        "Less light"
+      ],
+      "explanation": "It is made of concentric steps."
+    }
+  }
+]

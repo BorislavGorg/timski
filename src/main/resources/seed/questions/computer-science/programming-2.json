@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Читање на код",
+    "question": "Што ќе се испечати?\n```\nx = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        x = x + i\nprint(x)\n```",
+    "answer": "6",
+    "wrong": [
+      "15",
+      "9",
+      "12"
+    ],
+    "explanation": "Се собираат само парните броеви од 1 до 5: 2 + 4 = 6.",
+    "en": {
+      "question": "What is printed?\n```\nx = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        x = x + i\nprint(x)\n```",
+      "answer": "6",
+      "wrong": [
+        "15",
+        "9",
+        "12"
+      ],
+      "explanation": "Only the even numbers from 1 to 5 are added: 2 + 4 = 6."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Колку ѕвездички се печатат вкупно?\n```\nfor (int i = 0; i < 3; i++)\n    for (int j = 0; j < 4; j++)\n        System.out.print(\"*\");\n```",
+    "answer": "12",
+    "wrong": [
+      "7",
+      "9",
+      "16"
+    ],
+    "explanation": "За секое од 3-те повторувања на надворешниот циклус, внатрешниот се извршува 4 пати.",
+    "en": {
+      "question": "How many asterisks are printed in total?\n```\nfor (int i = 0; i < 3; i++)\n    for (int j = 0; j < 4; j++)\n        System.out.print(\"*\");\n```",
+      "answer": "12",
+      "wrong": [
+        "7",
+        "9",
+        "16"
+      ],
+      "explanation": "For each of the 3 outer repetitions the inner loop runs 4 times."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Која е вредноста на `m` на крајот?\n```\na = [4, 9, 2, 7]\nm = a[0]\nfor v in a:\n    if v > m:\n        m = v\n```",
+    "answer": "9",
+    "wrong": [
+      "7",
+      "4",
+      "2"
+    ],
+    "explanation": "Кодот го наоѓа најголемиот елемент во листата.",
+    "en": {
+      "question": "What is the value of `m` at the end?\n```\na = [4, 9, 2, 7]\nm = a[0]\nfor v in a:\n    if v > m:\n        m = v\n```",
+      "answer": "9",
+      "wrong": [
+        "7",
+        "4",
+        "2"
+      ],
+      "explanation": "The code finds the largest element of the list."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Што враќа `f(5)`?\n```\nint f(int n) {\n    if (n <= 1) return 1;\n    return n * f(n - 1);\n} \n```",
+    "answer": "120",
+    "wrong": [
+      "15",
+      "25",
+      "5"
+    ],
+    "explanation": "Функцијата пресметува факториел: 5 · 4 · 3 · 2 · 1 = 120.",
+    "en": {
+      "question": "What does `f(5)` return?\n```\nint f(int n) {\n    if (n <= 1) return 1;\n    return n * f(n - 1);\n} \n```",
+      "answer": "120",
+      "wrong": [
+        "15",
+        "25",
+        "5"
+      ],
+      "explanation": "The function computes the factorial: 5 · 4 · 3 · 2 · 1 = 120."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Што ќе се испечати?\n```\nlet s = \"\";\nfor (let c of \"abc\") {\n  s = c + s;\n}\nconsole.log(s);\n```",
+    "answer": "cba",
+    "wrong": [
+      "abc",
+      "c",
+      "aabbcc"
+    ],
+    "explanation": "Секој нов знак се става на почетокот, па текстот се превртува.",
+    "en": {
+      "question": "What is printed?\n```\nlet s = \"\";\nfor (let c of \"abc\") {\n  s = c + s;\n}\nconsole.log(s);\n```",
+      "answer": "cba",
+      "wrong": [
+        "abc",
+        "c",
+        "aabbcc"
+      ],
+      "explanation": "Each new character goes to the front, so the text is reversed."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Колку пати се извршува телото на циклусот?\n```\nint i = 10;\ndo {\n    i++;\n} while (i < 5);\n```",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "5",
+      "Бесконечно"
+    ],
+    "explanation": "Кај `do-while` условот се проверува на крајот, па телото се извршува барем еднаш.",
+    "en": {
+      "question": "How many times does the loop body run?\n```\nint i = 10;\ndo {\n    i++;\n} while (i < 5);\n```",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "5",
+        "Forever"
+      ],
+      "explanation": "In `do-while` the condition is checked at the end, so the body runs at least once."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Што ќе се испечати?\n```\na = [1, 2, 3]\nb = a\nb.append(4)\nprint(len(a))\n```",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "7",
+      "Грешка"
+    ],
+    "explanation": "`b` и `a` се две имиња за иста листа, па промената се гледа преку двете.",
+    "en": {
+      "question": "What is printed?\n```\na = [1, 2, 3]\nb = a\nb.append(4)\nprint(len(a))\n```",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "7",
+        "An error"
+      ],
+      "explanation": "`b` and `a` are two names for the same list, so the change is visible through both."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Која е вредноста на `x` по извршувањето?\n```\nint x = 7;\nx += 3;\nx *= 2;\nx -= 5;\n```",
+    "answer": "15",
+    "wrong": [
+      "17",
+      "9",
+      "25"
+    ],
+    "explanation": "7 + 3 = 10, 10 · 2 = 20, 20 − 5 = 15.",
+    "en": {
+      "question": "What is the value of `x` after this runs?\n```\nint x = 7;\nx += 3;\nx *= 2;\nx -= 5;\n```",
+      "answer": "15",
+      "wrong": [
+        "17",
+        "9",
+        "25"
+      ],
+      "explanation": "7 + 3 = 10, 10 · 2 = 20, 20 − 5 = 15."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Што ќе се испечати?\n```\nint a = 5;\nint b = a++;\nSystem.out.println(a + \" \" + b);\n```",
+    "answer": "6 5",
+    "wrong": [
+      "6 6",
+      "5 6",
+      "5 5"
+    ],
+    "explanation": "`a++` прво ја дава старата вредност (5), а потоа ја зголемува `a`.",
+    "en": {
+      "question": "What is printed?\n```\nint a = 5;\nint b = a++;\nSystem.out.println(a + \" \" + b);\n```",
+      "answer": "6 5",
+      "wrong": [
+        "6 6",
+        "5 6",
+        "5 5"
+      ],
+      "explanation": "`a++` first yields the old value (5) and then increases `a`."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Што пресметува овој код?\n```\nn = 4096\nk = 0\nwhile n > 1:\n    n = n // 2\n    k = k + 1\n```",
+    "answer": "Колку пати бројот може да се преполови до 1",
+    "wrong": [
+      "Колку цифри има бројот",
+      "Збирот на делителите",
+      "Квадратниот корен"
+    ],
+    "explanation": "За 4096 резултатот е k = 12, односно логаритам со основа 2.",
+    "en": {
+      "question": "What does this code compute?\n```\nn = 4096\nk = 0\nwhile n > 1:\n    n = n // 2\n    k = k + 1\n```",
+      "answer": "How many times the number can be halved down to 1",
+      "wrong": [
+        "How many digits the number has",
+        "The sum of its divisors",
+        "Its square root"
+      ],
+      "explanation": "For 4096 the result is k = 12, that is the base-2 logarithm."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Функцијата треба да врати просек, а враќа погрешен резултат. Каде е грешката?\n```\ndouble prosek(int a, int b) {\n    return a + b / 2;\n} \n```",
+    "answer": "Недостигаат загради околу a + b",
+    "wrong": [
+      "Треба да има трет параметар",
+      "Недостига циклус",
+      "Функцијата нема име"
+    ],
+    "explanation": "Делењето се извршува прво. Точно е `(a + b) / 2.0`, за да не се изгуби децималниот дел.",
+    "en": {
+      "question": "The function should return an average but gives a wrong result. Where is the bug?\n```\ndouble average(int a, int b) {\n    return a + b / 2;\n} \n```",
+      "answer": "Parentheses are missing around a + b",
+      "wrong": [
+        "A third parameter is needed",
+        "A loop is missing",
+        "The function has no name"
+      ],
+      "explanation": "Division happens first. The correct form is `(a + b) / 2.0`, so the fraction is not lost."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Зошто овој циклус никогаш не завршува?\n```\ni = 1\nwhile i <= 5:\n    print(i)\n```",
+    "answer": "i никогаш не се зголемува",
+    "wrong": [
+      "Условот треба да е i >= 5",
+      "print не е дозволен во циклус",
+      "i почнува од погрешна вредност"
+    ],
+    "explanation": "Недостига `i = i + 1`, па условот секогаш останува точен.",
+    "en": {
+      "question": "Why does this loop never end?\n```\ni = 1\nwhile i <= 5:\n    print(i)\n```",
+      "answer": "i is never increased",
+      "wrong": [
+        "The condition should be i >= 5",
+        "print is not allowed in a loop",
+        "i starts from the wrong value"
+      ],
+      "explanation": "`i = i + 1` is missing, so the condition always stays true."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Што не е во ред?\n```\nint[] a = new int[5];\nfor (int i = 0; i <= 5; i++)\n    a[i] = i;\n```",
+    "answer": "Циклусот излегува надвор од низата",
+    "wrong": [
+      "Низата не може да содржи броеви",
+      "i мора да почне од 1",
+      "Недостига return"
+    ],
+    "explanation": "Важечките индекси се од 0 до 4; условот треба да е `i < 5`.",
+    "en": {
+      "question": "What is wrong here?\n```\nint[] a = new int[5];\nfor (int i = 0; i <= 5; i++)\n    a[i] = i;\n```",
+      "answer": "The loop runs past the end of the array",
+      "wrong": [
+        "The array cannot contain numbers",
+        "i must start from 1",
+        "A return is missing"
+      ],
+      "explanation": "Valid indexes are 0 to 4; the condition should be `i < 5`."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Што е „точка на прекин“ (breakpoint)?",
+    "answer": "Место каде дебагерот ја запира програмата за да ја разгледаш",
+    "wrong": [
+      "Место каде програмата завршува со порака за грешка",
+      "Место каде циклусот преминува на следното повторување",
+      "Коментар што означува недовршен дел од кодот"
+    ],
+    "explanation": "Кога програмата ќе запре, може да се видат вредностите на сите променливи.",
+    "en": {
+      "question": "What is a breakpoint?",
+      "answer": "A place where the debugger pauses the program for inspection",
+      "wrong": [
+        "A place where the program ends with an error message",
+        "A place where a loop moves to the next repetition",
+        "A comment that marks an unfinished part of the code"
+      ],
+      "explanation": "While the program is paused you can see the values of all variables."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Условот `if (x = 5)` во C секогаш се исполнува. Зошто?",
+    "answer": "Користено е доделување наместо споредба",
+    "wrong": [
+      "5 е непарен број",
+      "x не е декларирана",
+      "if бара две загради"
+    ],
+    "explanation": "`x = 5` ја менува x и дава 5, што се смета за точно; споредбата е `x == 5`.",
+    "en": {
+      "question": "The condition `if (x = 5)` in C is always met. Why?",
+      "answer": "Assignment is used instead of comparison",
+      "wrong": [
+        "5 is an odd number",
+        "x is not declared",
+        "if needs two brackets"
+      ],
+      "explanation": "`x = 5` changes x and yields 5, which counts as true; comparison is `x == 5`."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Програмата понекогаш паѓа со `NullPointerException`. Што значи тоа?",
+    "answer": "Се користи објект што не постои (null)",
+    "wrong": [
+      "Делено е со нула",
+      "Нема доволно меморија",
+      "Датотеката е преголема"
+    ],
+    "explanation": "Пред повикот треба да се провери дали променливата навистина покажува на објект.",
+    "en": {
+      "question": "A program sometimes crashes with a `NullPointerException`. What does it mean?",
+      "answer": "An object that does not exist (null) is used",
+      "wrong": [
+        "Something was divided by zero",
+        "There is not enough memory",
+        "A file is too large"
+      ],
+      "explanation": "Before the call you should check that the variable really refers to an object."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Кој прв чекор е најкорисен кога некој пријавува грешка?",
+    "answer": "Да се повтори грешката под исти услови",
+    "wrong": [
+      "Да се препише целиот код",
+      "Да се избришат тестовите",
+      "Да се смени програмскиот јазик"
+    ],
+    "explanation": "Грешка што може сигурно да се повтори, може и да се истражи и да се потврди поправката.",
+    "en": {
+      "question": "What is the most useful first step when someone reports a bug?",
+      "answer": "Reproducing the bug under the same conditions",
+      "wrong": [
+        "Rewriting all the code",
+        "Deleting the tests",
+        "Changing the programming language"
+      ],
+      "explanation": "A bug you can reliably reproduce can be investigated, and the fix can be confirmed."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Кодот го брои секој збор, но „Ана“ и „ана“ ги брои одделно. Која е најдобрата поправка?",
+    "answer": "Зборовите да се претворат во мали букви пред броењето",
+    "wrong": [
+      "Да се бара само „Ана“",
+      "Да се користи поголема низа",
+      "Да се подредат зборовите"
+    ],
+    "explanation": "За компјутерот големата и малата буква се различни знаци.",
+    "en": {
+      "question": "Code counts words, but \"Ana\" and \"ana\" are counted separately. What is the best fix?",
+      "answer": "Convert words to lower case before counting",
+      "wrong": [
+        "Search only for \"Ana\"",
+        "Use a larger array",
+        "Sort the words"
+      ],
+      "explanation": "For a computer, upper- and lower-case letters are different characters."
+    }
+  },
+  {
+    "category": "Функции и опсег",
+    "question": "Што ќе се испечати?\n```\nx = 10\ndef f():\n    x = 5\nf()\nprint(x)\n```",
+    "answer": "10",
+    "wrong": [
+      "5",
+      "15",
+      "Грешка"
+    ],
+    "explanation": "Во функцијата се создава нова локална `x`; надворешната не се менува.",
+    "en": {
+      "question": "What is printed?\n```\nx = 10\ndef f():\n    x = 5\nf()\nprint(x)\n```",
+      "answer": "10",
+      "wrong": [
+        "5",
+        "15",
+        "An error"
+      ],
+      "explanation": "The function creates a new local `x`; the outer one is unchanged."
+    }
+  },
+  {
+    "category": "Функции и опсег",
+    "question": "Што значи дека аргументот се предава „по вредност“?",
+    "answer": "Функцијата добива копија",
+    "wrong": [
+      "Функцијата ја менува оригиналната променлива",
+      "Аргументот мора да е број",
+      "Функцијата не може да го чита"
+    ],
+    "explanation": "Промената на копијата во функцијата не влијае на променливата надвор.",
+    "en": {
+      "question": "What does it mean that an argument is passed \"by value\"?",
+      "answer": "The function receives a copy",
+      "wrong": [
+        "The function changes the original variable",
+        "The argument must be a number",
+        "The function cannot read it"
+      ],
+      "explanation": "Changing the copy inside the function does not affect the variable outside."
+    }
+  },
+  {
+    "category": "Функции и опсег",
+    "question": "Што е рекурзија?",
+    "answer": "Функција што се повикува самата себе",
+    "wrong": [
+      "Циклус во друг циклус",
+      "Враќање на повеќе вредности",
+      "Повикување на две функции истовремено"
+    ],
+    "explanation": "Секоја рекурзија мора да има основен случај во кој запира.",
+    "en": {
+      "question": "What is recursion?",
+      "answer": "A function calling itself",
+      "wrong": [
+        "A loop inside another loop",
+        "Returning several values",
+        "Calling two functions at the same time"
+      ],
+      "explanation": "Every recursion must have a base case where it stops."
+    }
+  },
+  {
+    "category": "Функции и опсег",
+    "question": "Што се случува со рекурзија без основен случај?",
+    "answer": "Стекот се преполнува и програмата паѓа",
+    "wrong": [
+      "Враќа 0",
+      "Се извршува само еднаш",
+      "Компајлерот додава услов"
+    ],
+    "explanation": "Секој повик зафаќа место на стекот, додека не се потроши.",
+    "en": {
+      "question": "What happens to recursion without a base case?",
+      "answer": "The stack overflows and the program crashes",
+      "wrong": [
+        "It returns 0",
+        "It runs only once",
+        "The compiler adds a condition"
+      ],
+      "explanation": "Each call takes space on the stack until it runs out."
+    }
+  },
+  {
+    "category": "Функции и опсег",
+    "question": "Што враќа `g(4)`?\n```\ndef g(n):\n    if n == 0:\n        return 0\n    return n + g(n - 1)\n```",
+    "answer": "10",
+    "wrong": [
+      "4",
+      "24",
+      "0"
+    ],
+    "explanation": "4 + 3 + 2 + 1 + 0 = 10.",
+    "en": {
+      "question": "What does `g(4)` return?\n```\ndef g(n):\n    if n == 0:\n        return 0\n    return n + g(n - 1)\n```",
+      "answer": "10",
+      "wrong": [
+        "4",
+        "24",
+        "0"
+      ],
+      "explanation": "4 + 3 + 2 + 1 + 0 = 10."
+    }
+  },
+  {
+    "category": "Функции и опсег",
+    "question": "Која е добра особина на функција?",
+    "answer": "Прави една јасна работа",
+    "wrong": [
+      "Има барем десет параметри",
+      "Менува што повеќе глобални променливи",
+      "Нема име"
+    ],
+    "explanation": "Мала функција со една задача полесно се тестира и повторно се користи.",
+    "en": {
+      "question": "What is a good property of a function?",
+      "answer": "It does one clear thing",
+      "wrong": [
+        "It has at least ten parameters",
+        "It changes as many global variables as possible",
+        "It has no name"
+      ],
+      "explanation": "A small function with a single task is easier to test and reuse."
+    }
+  },
+  {
+    "category": "Функции и опсег",
+    "question": "Зошто глобалните променливи често се избегнуваат?",
+    "answer": "Секој дел од кодот може да ги смени, па грешките тешко се следат",
+    "wrong": [
+      "Тие зафаќаат многу повеќе меморија од локалните",
+      "Не можат да се користат во функции што враќаат вредност",
+      "Се бришат секогаш кога ќе заврши некоја функција"
+    ],
+    "explanation": "Кога податоците се предаваат како аргументи, јасно е кој што користи.",
+    "en": {
+      "question": "Why are global variables often avoided?",
+      "answer": "Any part of the code can change them, so bugs are hard to trace",
+      "wrong": [
+        "They take up far more memory than local ones",
+        "They cannot be used in functions that return a value",
+        "They are deleted whenever a function finishes"
+      ],
+      "explanation": "When data is passed as arguments, it is clear who uses what."
+    }
+  },
+  {
+    "category": "Објекти и класи",
+    "question": "Која е разликата меѓу класа и објект?",
+    "answer": "Класата е шаблон, а објектот е конкретен примерок",
+    "wrong": [
+      "Класата содржи само методи, а објектот само броеви",
+      "Објектот е шаблон, а класата е негов примерок",
+      "Класата се чува во датотека, а објектот на интернет"
+    ],
+    "explanation": "Од класата `Avtomobil` може да се создадат многу објекти, секој со своја боја и регистрација.",
+    "en": {
+      "question": "What is the difference between a class and an object?",
+      "answer": "A class is a template, an object is a concrete instance",
+      "wrong": [
+        "A class holds only methods, an object only numbers",
+        "An object is a template, a class is its instance",
+        "A class is stored in a file, an object on the internet"
+      ],
+      "explanation": "From a `Car` class you can create many objects, each with its own colour and plate."
+    }
+  },
+  {
+    "category": "Објекти и класи",
+    "question": "Што е конструктор?",
+    "answer": "Метод што се извршува при создавање на објект",
+    "wrong": [
+      "Метод што го брише објектот по користење",
+      "Метод што ги споредува два објекта",
+      "Променлива што ги брои сите објекти"
+    ],
+    "explanation": "Обично ги поставува почетните вредности на полињата.",
+    "en": {
+      "question": "What is a constructor?",
+      "answer": "A method that runs when an object is created",
+      "wrong": [
+        "A method that deletes an object after use",
+        "A method that compares two objects",
+        "A variable that counts all objects"
+      ],
+      "explanation": "It usually sets the initial values of the fields."
+    }
+  },
+  {
+    "category": "Објекти и класи",
+    "question": "Што значи енкапсулација?",
+    "answer": "Податоците се кријат и се менуваат само преку методи",
+    "wrong": [
+      "Класата наследува методи од повеќе други класи",
+      "Методите имаат исто име, но различни параметри",
+      "Кодот се преведува во машински јазик пред извршување"
+    ],
+    "explanation": "Така класата може да спречи неважечка состојба, на пример негативна возраст.",
+    "en": {
+      "question": "What does encapsulation mean?",
+      "answer": "Data is hidden and changed only through methods",
+      "wrong": [
+        "A class inherits methods from several other classes",
+        "Methods share a name but have different parameters",
+        "Code is translated into machine language before running"
+      ],
+      "explanation": "This lets a class prevent an invalid state, for example a negative age."
+    }
+  },
+  {
+    "category": "Објекти и класи",
+    "question": "Класата `Pes` ја наследува `Zivotno`. Што добива со тоа?",
+    "answer": "Полињата и методите на Zivotno",
+    "wrong": [
+      "Само името на Zivotno",
+      "Право да ја избрише Zivotno",
+      "Ништо додека не се рестартира"
+    ],
+    "explanation": "Подкласата може да додаде нови методи или да ги промени наследените.",
+    "en": {
+      "question": "The class `Dog` inherits from `Animal`. What does it gain?",
+      "answer": "The fields and methods of Animal",
+      "wrong": [
+        "Only the name of Animal",
+        "The right to delete Animal",
+        "Nothing until a restart"
+      ],
+      "explanation": "A subclass can add new methods or change the inherited ones."
+    }
+  },
+  {
+    "category": "Објекти и класи",
+    "question": "Што е полиморфизам?",
+    "answer": "Ист повик се извршува различно за различни објекти",
+    "wrong": [
+      "Класа со неколку конструктори со ист број параметри",
+      "Објект што содржи листа од други објекти",
+      "Променлива што може да се користи во секоја класа"
+    ],
+    "explanation": "`zivotno.glas()` кај куче дава лаење, а кај мачка мјаукање.",
+    "en": {
+      "question": "What is polymorphism?",
+      "answer": "The same call behaves differently for different objects",
+      "wrong": [
+        "A class with several constructors of equal length",
+        "An object that contains a list of other objects",
+        "A variable that can be used in every class"
+      ],
+      "explanation": "`animal.sound()` barks for a dog and meows for a cat."
+    }
+  },
+  {
+    "category": "Објекти и класи",
+    "question": "Што означува клучниот збор `static` кај поле во Java?",
+    "answer": "Полето припаѓа на класата, а не на поединечен објект",
+    "wrong": [
+      "Полето може да се чита само во конструкторот",
+      "Вредноста на полето не може да се промени",
+      "Полето се чува на диск меѓу две извршувања"
+    ],
+    "explanation": "Сите објекти го делат истото поле; за непроменлива вредност служи `final`.",
+    "en": {
+      "question": "What does the keyword `static` mean for a field in Java?",
+      "answer": "The field belongs to the class, not to an individual object",
+      "wrong": [
+        "The field can be read only in the constructor",
+        "The value of the field can never be changed",
+        "The field is kept on disk between two runs"
+      ],
+      "explanation": "All objects share the same field; an unchangeable value is marked `final`."
+    }
+  },
+  {
+    "category": "Податочни структури",
+    "question": "Кога е речник (map, dictionary) подобар избор од листа?",
+    "answer": "Кога се бара вредност според клуч, на пример име",
+    "wrong": [
+      "Кога редоследот е единствено важен",
+      "Кога има само еден елемент",
+      "Кога сите вредности се исти"
+    ],
+    "explanation": "Речникот директно ја наоѓа вредноста, без изминување на сите елементи.",
+    "en": {
+      "question": "When is a map (dictionary) a better choice than a list?",
+      "answer": "When a value is looked up by a key such as a name",
+      "wrong": [
+        "When only the order matters",
+        "When there is just one element",
+        "When all values are the same"
+      ],
+      "explanation": "A dictionary finds the value directly, without going through all elements."
+    }
+  },
+  {
+    "category": "Податочни структури",
+    "question": "Што чува множество (set)?",
+    "answer": "Различни елементи без повторување",
+    "wrong": [
+      "Елементи само во растечки редослед",
+      "Парови со исти вредности",
+      "Најмногу десет елементи"
+    ],
+    "explanation": "Додавањето елемент што веќе постои не менува ништо.",
+    "en": {
+      "question": "What does a set store?",
+      "answer": "Distinct elements without repetition",
+      "wrong": [
+        "Elements only in increasing order",
+        "Pairs with equal values",
+        "At most ten elements"
+      ],
+      "explanation": "Adding an element that already exists changes nothing."
+    }
+  },
+  {
+    "category": "Податочни структури",
+    "question": "Редот за печатење ги обработува документите по пристигнување. Која структура е тоа?",
+    "answer": "Ред (queue)",
+    "wrong": [
+      "Стек (stack)",
+      "Дрво",
+      "Множество"
+    ],
+    "explanation": "Кај редот првиот што влегол, прв и излегува (FIFO).",
+    "en": {
+      "question": "A print queue handles documents in order of arrival. Which structure is it?",
+      "answer": "A queue",
+      "wrong": [
+        "A stack",
+        "A tree",
+        "A set"
+      ],
+      "explanation": "In a queue the first in is the first out (FIFO)."
+    }
+  },
+  {
+    "category": "Податочни структури",
+    "question": "Што ќе се испечати?\n```\nd = {\"а\": 1, \"б\": 2}\nd[\"а\"] = 5\nprint(d[\"а\"] + d[\"б\"])\n```",
+    "answer": "7",
+    "wrong": [
+      "3",
+      "8",
+      "Грешка"
+    ],
+    "explanation": "Клучот веќе постои, па неговата вредност се заменува со 5; 5 + 2 = 7.",
+    "en": {
+      "question": "What is printed?\n```\nd = {\"a\": 1, \"b\": 2}\nd[\"a\"] = 5\nprint(d[\"a\"] + d[\"b\"])\n```",
+      "answer": "7",
+      "wrong": [
+        "3",
+        "8",
+        "An error"
+      ],
+      "explanation": "The key already exists, so its value is replaced by 5; 5 + 2 = 7."
+    }
+  },
+  {
+    "category": "Податочни структури",
+    "question": "Матрица е дефинирана како `m = [[1, 2], [3, 4]]`. Колку е `m[1][0]`?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "4"
+    ],
+    "explanation": "Првиот индекс го избира вториот ред `[3, 4]`, а вториот неговиот прв елемент.",
+    "en": {
+      "question": "A matrix is defined as `m = [[1, 2], [3, 4]]`. What is `m[1][0]`?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "4"
+      ],
+      "explanation": "The first index selects the second row `[3, 4]`, and the second its first element."
+    }
+  },
+  {
+    "category": "Исклучоци и тестирање",
+    "question": "За што служи блокот `try ... catch`?",
+    "answer": "За справување со грешки за време на извршување",
+    "wrong": [
+      "За побрзо извршување",
+      "За повторување на код",
+      "За пишување тестови"
+    ],
+    "explanation": "Ако во `try` настане исклучок, контролата преминува во `catch` и програмата не паѓа.",
+    "en": {
+      "question": "What is a `try ... catch` block for?",
+      "answer": "Handling errors at run time",
+      "wrong": [
+        "Running faster",
+        "Repeating code",
+        "Writing tests"
+      ],
+      "explanation": "If an exception occurs in `try`, control passes to `catch` and the program does not crash."
+    }
+  },
+  {
+    "category": "Исклучоци и тестирање",
+    "question": "Кога се извршува блокот `finally`?",
+    "answer": "Секогаш, со или без исклучок",
+    "wrong": [
+      "Само ако има исклучок",
+      "Само ако нема исклучок",
+      "Пред блокот try"
+    ],
+    "explanation": "Затоа во него се затвораат датотеки и врски.",
+    "en": {
+      "question": "When does the `finally` block run?",
+      "answer": "Always, with or without an exception",
+      "wrong": [
+        "Only if there is an exception",
+        "Only if there is no exception",
+        "Before the try block"
+      ],
+      "explanation": "That is why files and connections are closed in it."
+    }
+  },
+  {
+    "category": "Исклучоци и тестирање",
+    "question": "Што е единечен тест (unit test)?",
+    "answer": "Автоматска проверка на мал дел од кодот",
+    "wrong": [
+      "Проверка на целиот систем од корисник",
+      "Испит за програмери",
+      "Тест на брзината на дискот"
+    ],
+    "explanation": "Обично се проверува една функција со познат влез и очекуван излез.",
+    "en": {
+      "question": "What is a unit test?",
+      "answer": "An automatic check of a small piece of code",
+      "wrong": [
+        "A check of the whole system by a user",
+        "An exam for programmers",
+        "A disk speed test"
+      ],
+      "explanation": "It usually checks one function with a known input and expected output."
+    }
+  },
+  {
+    "category": "Исклучоци и тестирање",
+    "question": "Зошто е лоша практика празен `catch` блок?",
+    "answer": "Грешката се крие и никој не дознава за неа",
+    "wrong": [
+      "Програмата не може да се преведе",
+      "Кодот станува побавен",
+      "Исклучокот се фрла двапати"
+    ],
+    "explanation": "Најмалку што треба е грешката да се запише во дневник.",
+    "en": {
+      "question": "Why is an empty `catch` block bad practice?",
+      "answer": "The error is hidden and nobody finds out about it",
+      "wrong": [
+        "The program cannot be compiled",
+        "The code becomes slower",
+        "The exception is thrown twice"
+      ],
+      "explanation": "At the very least the error should be logged."
+    }
+  },
+  {
+    "category": "Парадигми и алатки",
+    "question": "Кој од овие јазици се користи за барања во бази на податоци?",
+    "answer": "SQL",
+    "wrong": [
+      "CSS",
+      "Swift",
+      "Kotlin"
+    ],
+    "explanation": "SQL е декларативен: се опишува што се бара, а не како да се најде.",
+    "en": {
+      "question": "Which of these languages is used for querying databases?",
+      "answer": "SQL",
+      "wrong": [
+        "CSS",
+        "Swift",
+        "Kotlin"
+      ],
+      "explanation": "SQL is declarative: you describe what you want, not how to find it."
+    }
+  },
+  {
+    "category": "Парадигми и алатки",
+    "question": "Што значи дека јазикот е статички типизиран?",
+    "answer": "Типовите се проверуваат пред извршувањето",
+    "wrong": [
+      "Вредностите на променливите не можат да се менуваат",
+      "Типот на променливата може да се менува додека работи",
+      "Програмата се извршува без преведување"
+    ],
+    "explanation": "Во Java `int x = \"a\"` не се преведува, а во Python типот се проверува додека програмата работи.",
+    "en": {
+      "question": "What does it mean that a language is statically typed?",
+      "answer": "Types are checked before the program runs",
+      "wrong": [
+        "The values of variables cannot be changed",
+        "A variable's type can change while the program runs",
+        "The program runs without being compiled"
+      ],
+      "explanation": "In Java `int x = \"a\"` does not compile, while in Python types are checked at run time."
+    }
+  },
+  {
+    "category": "Парадигми и алатки",
+    "question": "Во што е разликата меѓу `git commit` и `git push`?",
+    "answer": "commit ја зачувува промената локално, push ја праќа на серверот",
+    "wrong": [
+      "commit ја праќа промената на серверот, push ја зачувува локално",
+      "commit ги брише старите верзии, push ги враќа назад",
+      "commit работи само за текст, push само за слики"
+    ],
+    "explanation": "Без push колегите не ги гледаат твоите промени.",
+    "en": {
+      "question": "What is the difference between `git commit` and `git push`?",
+      "answer": "commit saves the change locally, push sends it to the server",
+      "wrong": [
+        "commit sends the change to the server, push saves it locally",
+        "commit deletes old versions, push brings them back",
+        "commit works only for text, push only for images"
+      ],
+      "explanation": "Without a push your colleagues do not see your changes."
+    }
+  },
+  {
+    "category": "Парадигми и алатки",
+    "question": "Што е рефакторирање?",
+    "answer": "Подобрување на структурата на кодот без промена на однесувањето",
+    "wrong": [
+      "Додавање нови функции според барањата на корисниците",
+      "Преведување на кодот од еден програмски јазик на друг",
+      "Мерење на брзината на кодот под големо оптоварување"
+    ],
+    "explanation": "Тестовите пред и потоа покажуваат дека ништо не е расипано.",
+    "en": {
+      "question": "What is refactoring?",
+      "answer": "Improving the structure of code without changing its behaviour",
+      "wrong": [
+        "Adding new features requested by users",
+        "Translating code from one programming language to another",
+        "Measuring how fast the code is under heavy load"
+      ],
+      "explanation": "Tests before and after show that nothing was broken."
+    }
+  },
+  {
+    "category": "Парадигми и алатки",
+    "question": "Кој принцип се крши кога истата формула е копирана на пет места?",
+    "answer": "DRY (не повторувај се)",
+    "wrong": [
+      "FIFO",
+      "MVC",
+      "ACID"
+    ],
+    "explanation": "Кога формулата ќе се смени, лесно се заборава некое од петте места.",
+    "en": {
+      "question": "Which principle is broken when the same formula is copied to five places?",
+      "answer": "DRY (don't repeat yourself)",
+      "wrong": [
+        "FIFO",
+        "MVC",
+        "ACID"
+      ],
+      "explanation": "When the formula changes, it is easy to forget one of the five places."
+    }
+  },
+  {
+    "category": "Парадигми и алатки",
+    "question": "Што прави „линтер“?",
+    "answer": "Го анализира кодот и предупредува на можни грешки и лош стил",
+    "wrong": [
+      "Го скратува кодот за страницата побрзо да се вчита",
+      "Ги извршува тестовите и ја мери нивната покриеност",
+      "Автоматски ги спојува промените од повеќе програмери"
+    ],
+    "explanation": "Го чита кодот без да го изврши, на пример ESLint за JavaScript.",
+    "en": {
+      "question": "What does a linter do?",
+      "answer": "It analyses code and warns about possible errors and bad style",
+      "wrong": [
+        "It shortens the code so that a page loads faster",
+        "It runs the tests and measures their coverage",
+        "It automatically merges changes from several programmers"
+      ],
+      "explanation": "It reads code without running it, for example ESLint for JavaScript."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Што ќе се испечати?\n```\nfor i in range(1, 6):\n    if i == 3:\n        continue\n    print(i, end=\" \")\n```",
+    "answer": "1 2 4 5",
+    "wrong": [
+      "1 2",
+      "1 2 3 4 5",
+      "3"
+    ],
+    "explanation": "`continue` го прескокнува само повторувањето за i = 3.",
+    "en": {
+      "question": "What is printed?\n```\nfor i in range(1, 6):\n    if i == 3:\n        continue\n    print(i, end=\" \")\n```",
+      "answer": "1 2 4 5",
+      "wrong": [
+        "1 2",
+        "1 2 3 4 5",
+        "3"
+      ],
+      "explanation": "`continue` skips only the repetition for i = 3."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Што ќе се испечати за n = 17?\n```\nprost = true\nfor (i = 2; i * i <= n; i++)\n    if (n % i == 0) prost = false;\nprint(prost)\n```",
+    "answer": "true",
+    "wrong": [
+      "false",
+      "17",
+      "1"
+    ],
+    "explanation": "Кодот проверува дали бројот е прост; 17 нема делители меѓу 2 и 4.",
+    "en": {
+      "question": "What is printed for n = 17?\n```\nprime = true\nfor (i = 2; i * i <= n; i++)\n    if (n % i == 0) prime = false;\nprint(prime)\n```",
+      "answer": "true",
+      "wrong": [
+        "false",
+        "17",
+        "1"
+      ],
+      "explanation": "The code checks whether a number is prime; 17 has no divisors between 2 and 4."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Колкав е резултатот на `\"програма\"[3]` во јазик во кој индексите почнуваат од 0?",
+    "answer": "\"г\"",
+    "wrong": [
+      "\"о\"",
+      "\"р\"",
+      "\"а\""
+    ],
+    "explanation": "п = 0, р = 1, о = 2, г = 3.",
+    "en": {
+      "question": "What is `\"program\"[3]` in a language where indexes start from 0?",
+      "answer": "\"g\"",
+      "wrong": [
+        "\"o\"",
+        "\"r\"",
+        "\"a\""
+      ],
+      "explanation": "p = 0, r = 1, o = 2, g = 3."
+    }
+  },
+  {
+    "category": "Читање на код",
+    "question": "Колку пати се повикува `f` вкупно за `f(3)`?\n```\ndef f(n):\n    if n == 0:\n        return\n    f(n - 1)\n    f(n - 1)\n```",
+    "answer": "15",
+    "wrong": [
+      "8",
+      "7",
+      "6"
+    ],
+    "explanation": "Има 1 + 2 + 4 + 8 = 15 повици: секое ниво има двојно повеќе повици од претходното.",
+    "en": {
+      "question": "How many times is `f` called in total for `f(3)`?\n```\ndef f(n):\n    if n == 0:\n        return\n    f(n - 1)\n    f(n - 1)\n```",
+      "answer": "15",
+      "wrong": [
+        "8",
+        "7",
+        "6"
+      ],
+      "explanation": "There are 1 + 2 + 4 + 8 = 15 calls: each level has twice as many calls as the previous one."
+    }
+  }
+]

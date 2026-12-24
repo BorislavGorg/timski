@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Клетка",
+    "question": "Кој научник прв ги нарекол „клетки“ гледајќи плута под микроскоп?",
+    "answer": "Роберт Хук",
+    "wrong": [
+      "Луј Пастер",
+      "Чарлс Дарвин",
+      "Галилео Галилеј"
+    ],
+    "explanation": "Во 1665 година.",
+    "en": {
+      "question": "Who first named \"cells\" while viewing cork under a microscope?",
+      "answer": "Robert Hooke",
+      "wrong": [
+        "Louis Pasteur",
+        "Charles Darwin",
+        "Galileo Galilei"
+      ],
+      "explanation": "In 1665."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Кој организам е составен само од една клетка?",
+    "answer": "Амеба",
+    "wrong": [
+      "Мравка",
+      "Печурка шампињон",
+      "Папрат"
+    ],
+    "explanation": "Едноклеточен организам.",
+    "en": {
+      "question": "Which organism consists of just one cell?",
+      "answer": "Amoeba",
+      "wrong": [
+        "Ant",
+        "Button mushroom",
+        "Fern"
+      ],
+      "explanation": "It is a single-celled organism."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Од каде настануваат новите клетки?",
+    "answer": "Од други клетки со делба",
+    "wrong": [
+      "Од воздухот",
+      "Од камења",
+      "Од вода и сол"
+    ],
+    "explanation": "Едно од правилата на клеточната теорија.",
+    "en": {
+      "question": "Where do new cells come from?",
+      "answer": "From other cells by division",
+      "wrong": [
+        "From air",
+        "From stones",
+        "From water and salt"
+      ],
+      "explanation": "One rule of cell theory."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Која е најголемата човечка клетка?",
+    "answer": "Јајце-клетката",
+    "wrong": [
+      "Црвената крвна клетка",
+      "Клетката на кожата",
+      "Сперматозоидот"
+    ],
+    "explanation": "Едвај видлива со голо око.",
+    "en": {
+      "question": "What is the largest human cell?",
+      "answer": "The egg cell",
+      "wrong": [
+        "The red blood cell",
+        "A skin cell",
+        "The sperm cell"
+      ],
+      "explanation": "It is just visible to the naked eye."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Приближно колку клетки има човечкото тело?",
+    "answer": "Десетици билиони",
+    "wrong": [
+      "Илјада",
+      "Еден милион",
+      "Сто"
+    ],
+    "explanation": "Проценка: околу 30–40 билиони (10¹²).",
+    "en": {
+      "question": "About how many cells does the human body have?",
+      "answer": "Tens of trillions",
+      "wrong": [
+        "A thousand",
+        "A million",
+        "A hundred"
+      ],
+      "explanation": "Estimates say about 30–40 trillion."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Што содржи клетката во најголема количина?",
+    "answer": "Вода",
+    "wrong": [
+      "Протеини",
+      "Маст",
+      "ДНК"
+    ],
+    "explanation": "Околу 70%.",
+    "en": {
+      "question": "What does a cell contain most of?",
+      "answer": "Water",
+      "wrong": [
+        "Proteins",
+        "Fat",
+        "DNA"
+      ],
+      "explanation": "About 70%."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Група слични клетки со иста задача се вика:",
+    "answer": "ткиво",
+    "wrong": [
+      "орган",
+      "организам",
+      "молекула"
+    ],
+    "explanation": "На пример, мускулно ткиво.",
+    "en": {
+      "question": "A group of similar cells with the same job is called:",
+      "answer": "a tissue",
+      "wrong": [
+        "an organ",
+        "an organism",
+        "a molecule"
+      ],
+      "explanation": "For example muscle tissue."
+    }
+  },
+  {
+    "category": "Клетка",
+    "question": "Кој редослед од помало кон поголемо е точен?",
+    "answer": "Клетка, ткиво, орган, организам",
+    "wrong": [
+      "Орган, клетка, ткиво, организам",
+      "Ткиво, клетка, организам, орган",
+      "Организам, орган, клетка, ткиво"
+    ],
+    "explanation": "Повеќе органи градат систем.",
+    "en": {
+      "question": "Which order from small to large is correct?",
+      "answer": "Cell, tissue, organ, organism",
+      "wrong": [
+        "Organ, cell, tissue, organism",
+        "Tissue, cell, organism, organ",
+        "Organism, organ, cell, tissue"
+      ],
+      "explanation": "Several organs make a system."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Што е јадрото на клетката?",
+    "answer": "Центар што управува и ја чува ДНК",
+    "wrong": [
+      "Место за варење",
+      "Надворешен ѕид",
+      "Резерва на вода"
+    ],
+    "explanation": "Обвиено е со мембрана.",
+    "en": {
+      "question": "What is the cell nucleus?",
+      "answer": "The control centre that stores DNA",
+      "wrong": [
+        "A place for digestion",
+        "The outer wall",
+        "A water reserve"
+      ],
+      "explanation": "It is surrounded by a membrane."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Што прават митохондриите?",
+    "answer": "Произведуваат енергија",
+    "wrong": [
+      "Чуваат вода",
+      "Прават светлина",
+      "Ја штитат клетката однадвор"
+    ],
+    "explanation": "Во процесот на клеточно дишење.",
+    "en": {
+      "question": "What do mitochondria do?",
+      "answer": "Produce energy",
+      "wrong": [
+        "Store water",
+        "Make light",
+        "Protect the cell from outside"
+      ],
+      "explanation": "In cellular respiration."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Каде во растителната клетка се наоѓа хлорофилот?",
+    "answer": "Во хлоропластите",
+    "wrong": [
+      "Во јадрото",
+      "Во клеточниот ѕид",
+      "Во вакуолата"
+    ],
+    "explanation": "Таму се врши фотосинтеза.",
+    "en": {
+      "question": "Where is chlorophyll in a plant cell?",
+      "answer": "In chloroplasts",
+      "wrong": [
+        "In the nucleus",
+        "In the cell wall",
+        "In the vacuole"
+      ],
+      "explanation": "Photosynthesis happens there."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Што чува големата вакуола во растителната клетка?",
+    "answer": "Вода и растворени материи",
+    "wrong": [
+      "ДНК",
+      "Воздух",
+      "Рибозоми"
+    ],
+    "explanation": "Кога е полна, растението е исправено.",
+    "en": {
+      "question": "What does a plant cell's large vacuole store?",
+      "answer": "Water and dissolved substances",
+      "wrong": [
+        "DNA",
+        "Air",
+        "Ribosomes"
+      ],
+      "explanation": "When full, it keeps the plant upright."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Кој дел ја обвива секоја клетка?",
+    "answer": "Клеточната мембрана",
+    "wrong": [
+      "Клеточниот ѕид",
+      "Хлоропластот",
+      "Јадрото"
+    ],
+    "explanation": "Ѕидот го имаат само некои клетки.",
+    "en": {
+      "question": "Which part surrounds every cell?",
+      "answer": "The cell membrane",
+      "wrong": [
+        "The cell wall",
+        "The chloroplast",
+        "The nucleus"
+      ],
+      "explanation": "Only some cells have a wall."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Како се вика полутечната содржина во клетката?",
+    "answer": "Цитоплазма",
+    "wrong": [
+      "Плазмид",
+      "Лимфа",
+      "Серум"
+    ],
+    "explanation": "Во неа се органелите.",
+    "en": {
+      "question": "What is the semi-fluid content of a cell called?",
+      "answer": "Cytoplasm",
+      "wrong": [
+        "Plasmid",
+        "Lymph",
+        "Serum"
+      ],
+      "explanation": "Organelles lie in it."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Која органела наликува на „фабрика за протеини“?",
+    "answer": "Рибозомот",
+    "wrong": [
+      "Вакуолата",
+      "Лизозомот",
+      "Центриолата"
+    ],
+    "explanation": "Ги има илјадници во клетката.",
+    "en": {
+      "question": "Which organelle is like a \"protein factory\"?",
+      "answer": "The ribosome",
+      "wrong": [
+        "The vacuole",
+        "The lysosome",
+        "The centriole"
+      ],
+      "explanation": "Cells have thousands."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Која органела наликува на „пошта“ што пакува и праќа материи?",
+    "answer": "Голџиевиот апарат",
+    "wrong": [
+      "Јадрото",
+      "Митохондријата",
+      "Рибозомот"
+    ],
+    "explanation": "Праќа меурчиња со содржина.",
+    "en": {
+      "question": "Which organelle is like a \"post office\" that packs and sends things?",
+      "answer": "The Golgi apparatus",
+      "wrong": [
+        "The nucleus",
+        "The mitochondrion",
+        "The ribosome"
+      ],
+      "explanation": "It sends out filled vesicles."
+    }
+  },
+  {
+    "category": "Органели",
+    "question": "Која органела наликува на „станица за рециклирање“?",
+    "answer": "Лизозомот",
+    "wrong": [
+      "Хлоропластот",
+      "Јадрото",
+      "Вакуолата на листот"
+    ],
+    "explanation": "Содржи ензими за разградување.",
+    "en": {
+      "question": "Which organelle is like a \"recycling station\"?",
+      "answer": "The lysosome",
+      "wrong": [
+        "The chloroplast",
+        "The nucleus",
+        "The cell wall"
+      ],
+      "explanation": "It contains digestive enzymes."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Кои клетки пренесуваат електрични сигнали?",
+    "answer": "Нервните",
+    "wrong": [
+      "Коскените",
+      "Масните",
+      "Клетките на косата"
+    ],
+    "explanation": "Може да бидат долги и над еден метар.",
+    "en": {
+      "question": "Which cells carry electrical signals?",
+      "answer": "Nerve cells",
+      "wrong": [
+        "Bone cells",
+        "Fat cells",
+        "Hair cells"
+      ],
+      "explanation": "They can be over a metre long."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Каков облик има црвената крвна клетка?",
+    "answer": "Вдлабнат диск",
+    "wrong": [
+      "Ѕвезда",
+      "Коцка",
+      "Долга нишка"
+    ],
+    "explanation": "Така лесно минува низ капилари.",
+    "en": {
+      "question": "What shape is a red blood cell?",
+      "answer": "A dented disc",
+      "wrong": [
+        "A star",
+        "A cube",
+        "A long thread"
+      ],
+      "explanation": "It slips easily through capillaries."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Која човечка клетка има опашка за пливање?",
+    "answer": "Сперматозоидот",
+    "wrong": [
+      "Јајце-клетката",
+      "Невронот",
+      "Мускулната клетка"
+    ],
+    "explanation": "Опашката се вика флагелум.",
+    "en": {
+      "question": "Which human cell has a tail for swimming?",
+      "answer": "The sperm cell",
+      "wrong": [
+        "The egg cell",
+        "A neuron",
+        "A muscle cell"
+      ],
+      "explanation": "The tail is called a flagellum."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Која зрела човечка клетка нема јадро?",
+    "answer": "Црвената крвна клетка",
+    "wrong": [
+      "Невронот",
+      "Клетката на црниот дроб",
+      "Белата крвна клетка"
+    ],
+    "explanation": "Има повеќе место за хемоглобин.",
+    "en": {
+      "question": "Which mature human cell has no nucleus?",
+      "answer": "The red blood cell",
+      "wrong": [
+        "The neuron",
+        "The liver cell",
+        "The white blood cell"
+      ],
+      "explanation": "This leaves more room for haemoglobin."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Што се матичните клетки?",
+    "answer": "Клетки што може да станат различни видови клетки",
+    "wrong": [
+      "Најстарите клетки",
+      "Клетки само на мајката",
+      "Мртви клетки на кожата"
+    ],
+    "explanation": "Ги има, на пример, во коскената срж.",
+    "en": {
+      "question": "What are stem cells?",
+      "answer": "Cells that can become different cell types",
+      "wrong": [
+        "The oldest cells",
+        "Cells found only in mothers",
+        "Dead skin cells"
+      ],
+      "explanation": "They are found, for example, in bone marrow."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "По што бактериската клетка се разликува од животинската?",
+    "answer": "Нема јадро",
+    "wrong": [
+      "Нема ДНК",
+      "Поголема е",
+      "Нема мембрана"
+    ],
+    "explanation": "ДНК слободно се наоѓа во цитоплазмата.",
+    "en": {
+      "question": "How does a bacterial cell differ from an animal cell?",
+      "answer": "It has no nucleus",
+      "wrong": [
+        "It has no DNA",
+        "It is larger",
+        "It has no membrane"
+      ],
+      "explanation": "Its DNA lies free in the cytoplasm."
+    }
+  },
+  {
+    "category": "Видови клетки",
+    "question": "Кој пар има клеточен ѕид?",
+    "answer": "Растенија и габи",
+    "wrong": [
+      "Човек и куче",
+      "Риби и птици",
+      "Инсекти и жаби"
+    ],
+    "explanation": "Животинските клетки немаат ѕид.",
+    "en": {
+      "question": "Which pair has cell walls?",
+      "answer": "Plants and fungi",
+      "wrong": [
+        "Humans and dogs",
+        "Fish and birds",
+        "Insects and frogs"
+      ],
+      "explanation": "Animal cells have no wall."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "За што му служи на телото делбата на клетките?",
+    "answer": "За раст и обновување",
+    "wrong": [
+      "За дишење",
+      "За гледање",
+      "За варење"
+    ],
+    "explanation": "Така заздравува и раната.",
+    "en": {
+      "question": "What does the body use cell division for?",
+      "answer": "Growth and repair",
+      "wrong": [
+        "Breathing",
+        "Seeing",
+        "Digestion"
+      ],
+      "explanation": "This is how wounds heal."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Една клетка се дели на две, па секоја пак на две. Колку има по 3 делби?",
+    "answer": "8",
+    "wrong": [
+      "6",
+      "3",
+      "16"
+    ],
+    "explanation": "2 · 2 · 2.",
+    "en": {
+      "question": "One cell splits into two, and each again into two. How many after 3 divisions?",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "3",
+        "16"
+      ],
+      "explanation": "2 · 2 · 2."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Што мора да се удвои пред клетката да се подели?",
+    "answer": "ДНК",
+    "wrong": [
+      "Водата",
+      "Мембраната",
+      "Кислородот"
+    ],
+    "explanation": "За секоја нова клетка да има целосни упатства.",
+    "en": {
+      "question": "What must be copied before a cell divides?",
+      "answer": "DNA",
+      "wrong": [
+        "Water",
+        "The membrane",
+        "Oxygen"
+      ],
+      "explanation": "So that each new cell has full instructions."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Како се вика болест во која клетките се делат без контрола?",
+    "answer": "Рак",
+    "wrong": [
+      "Грип",
+      "Астма",
+      "Анемија"
+    ],
+    "explanation": "Настанува поради оштетени гени.",
+    "en": {
+      "question": "What is a disease in which cells divide without control?",
+      "answer": "Cancer",
+      "wrong": [
+        "Flu",
+        "Asthma",
+        "Anaemia"
+      ],
+      "explanation": "It results from damaged genes."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Што мора да се направи со лук за подобро да се видат неговите клетки?",
+    "answer": "Да се обои тенок слој, на пример со јод",
+    "wrong": [
+      "Да се свари цел",
+      "Да се замрзне",
+      "Да се исуши на сонце"
+    ],
+    "explanation": "Бојата го истакнува јадрото.",
+    "en": {
+      "question": "What helps you see onion cells better?",
+      "answer": "Staining a thin layer, for example with iodine",
+      "wrong": [
+        "Boiling it whole",
+        "Freezing it",
+        "Drying it in the sun"
+      ],
+      "explanation": "The dye highlights the nucleus."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Окуларот зголемува 10 пати, објективот 40 пати. Колкаво е вкупното зголемување?",
+    "answer": "400",
+    "wrong": [
+      "50",
+      "30",
+      "4 000"
+    ],
+    "explanation": "10 · 40.",
+    "en": {
+      "question": "The eyepiece magnifies 10×, the objective 40×. What is the total magnification?",
+      "answer": "400",
+      "wrong": [
+        "50",
+        "30",
+        "4,000"
+      ],
+      "explanation": "10 · 40."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Кој Холанѓанец прв видел „живи животинчиња“ во капка вода?",
+    "answer": "Антони ван Левенхук",
+    "wrong": [
+      "Винсент ван Гог",
+      "Кристијан Хајгенс",
+      "Рембрант"
+    ],
+    "explanation": "Сам изработувал леќи.",
+    "en": {
+      "question": "Which Dutchman first saw \"little animals\" in a drop of water?",
+      "answer": "Antonie van Leeuwenhoek",
+      "wrong": [
+        "Vincent van Gogh",
+        "Christiaan Huygens",
+        "Rembrandt"
+      ],
+      "explanation": "He made his own lenses."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Со која единица се мери големината на клетка?",
+    "answer": "Микрометар",
+    "wrong": [
+      "Километар",
+      "Литар",
+      "Килограм"
+    ],
+    "explanation": "Илјадити дел од милиметар.",
+    "en": {
+      "question": "Which unit measures cell size?",
+      "answer": "Micrometre",
+      "wrong": [
+        "Kilometre",
+        "Litre",
+        "Kilogram"
+      ],
+      "explanation": "A thousandth of a millimetre."
+    }
+  },
+  {
+    "category": "Микроскоп",
+    "question": "Кој микроскоп покажува и вируси?",
+    "answer": "Електронскиот",
+    "wrong": [
+      "Лупата",
+      "Училишниот светлосен",
+      "Телескопот"
+    ],
+    "explanation": "Користи електрони наместо светлина.",
+    "en": {
+      "question": "Which microscope can show viruses?",
+      "answer": "An electron microscope",
+      "wrong": [
+        "A magnifying glass",
+        "A school light microscope",
+        "A telescope"
+      ],
+      "explanation": "It uses electrons instead of light."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Парфем од еден агол се чувствува во цела соба. Како се вика тоа?",
+    "answer": "Дифузија",
+    "wrong": [
+      "Осмоза",
+      "Делба",
+      "Фотосинтеза"
+    ],
+    "explanation": "Честичките одат од поголема кон помала концентрација.",
+    "en": {
+      "question": "Perfume from one corner is smelled across the room. What is this called?",
+      "answer": "Diffusion",
+      "wrong": [
+        "Osmosis",
+        "Division",
+        "Photosynthesis"
+      ],
+      "explanation": "Particles move from higher to lower concentration."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Зошто салатата овенува кога ќе се посоли?",
+    "answer": "Водата излегува од клетките",
+    "wrong": [
+      "Солта ја загрева",
+      "Клетките се делат",
+      "Внатре влегува воздух"
+    ],
+    "explanation": "Водата оди кон поголема концентрација на сол.",
+    "en": {
+      "question": "Why does salad wilt when salted?",
+      "answer": "Water leaves the cells",
+      "wrong": [
+        "Salt heats it",
+        "The cells divide",
+        "Air gets inside"
+      ],
+      "explanation": "Water moves towards more salt."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Зошто сувото грозје набабрува во вода?",
+    "answer": "Водата влегува во клетките",
+    "wrong": [
+      "Се создава шеќер",
+      "Клетките се раѓаат",
+      "Се загрева"
+    ],
+    "explanation": "Осмоза.",
+    "en": {
+      "question": "Why do raisins swell in water?",
+      "answer": "Water enters the cells",
+      "wrong": [
+        "Sugar is made",
+        "New cells are born",
+        "They warm up"
+      ],
+      "explanation": "Osmosis."
+    }
+  },
+  {
+    "category": "Транспорт",
+    "question": "Клеточната мембрана е полупропустлива. Што значи тоа?",
+    "answer": "Пропушта само некои материи",
+    "wrong": [
+      "Пропушта сè",
+      "Не пропушта ништо",
+      "Пропушта само преку ден"
+    ],
+    "explanation": "Така клетката ја контролира размената.",
+    "en": {
+      "question": "The cell membrane is semi-permeable. What does that mean?",
+      "answer": "It lets only some substances through",
+      "wrong": [
+        "It lets everything through",
+        "It lets nothing through",
+        "It works only by day"
+      ],
+      "explanation": "So the cell controls exchange."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Што им треба на клетките за да добијат многу енергија од гликоза?",
+    "answer": "Кислород",
+    "wrong": [
+      "Азот",
+      "Хелиум",
+      "Песок"
+    ],
+    "explanation": "Затоа дишеме.",
+    "en": {
+      "question": "What do cells need to get plenty of energy from glucose?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Nitrogen",
+        "Helium",
+        "Sand"
+      ],
+      "explanation": "That is why we breathe."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кои клетки имаат најмногу митохондрии?",
+    "answer": "Мускулните клетки на срцето",
+    "wrong": [
+      "Клетките на ноктите",
+      "Црвените крвни клетки",
+      "Клетките на косата"
+    ],
+    "explanation": "Им треба многу енергија.",
+    "en": {
+      "question": "Which cells have the most mitochondria?",
+      "answer": "Heart muscle cells",
+      "wrong": [
+        "Nail cells",
+        "Red blood cells",
+        "Hair cells"
+      ],
+      "explanation": "They need a lot of energy."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кои клетки сами си создаваат храна од светлина?",
+    "answer": "Клетките на зелениот лист",
+    "wrong": [
+      "Клетките на коренот",
+      "Човечките клетки",
+      "Клетките на печурката"
+    ],
+    "explanation": "Имаат хлоропласти.",
+    "en": {
+      "question": "Which cells make their own food from light?",
+      "answer": "Green leaf cells",
+      "wrong": [
+        "Root cells",
+        "Human cells",
+        "Mushroom cells"
+      ],
+      "explanation": "They have chloroplasts."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Каде растението исфрла кислород и прима јаглерод диоксид?",
+    "answer": "Низ малите отвори на листот",
+    "wrong": [
+      "Низ семето",
+      "Низ кората",
+      "Низ цветот"
+    ],
+    "explanation": "Отворите се викаат стоми.",
+    "en": {
+      "question": "Where does a plant release oxygen and take in carbon dioxide?",
+      "answer": "Through tiny leaf openings",
+      "wrong": [
+        "Through the seed",
+        "Through the bark",
+        "Through the flower"
+      ],
+      "explanation": "The openings are called stomata."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Што има и растителната и животинската клетка?",
+    "answer": "Јадро и митохондрии",
+    "wrong": [
+      "Хлоропласти",
+      "Клеточен ѕид",
+      "Голема централна вакуола"
+    ],
+    "explanation": "Другите три ги има само растителната.",
+    "en": {
+      "question": "What do both plant and animal cells have?",
+      "answer": "A nucleus and mitochondria",
+      "wrong": [
+        "Chloroplasts",
+        "A cell wall",
+        "A large central vacuole"
+      ],
+      "explanation": "Only plant cells have the other three."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Клетка под микроскоп има ѕид и зелени зрнца. Од што е најверојатно?",
+    "answer": "Од лист",
+    "wrong": [
+      "Од човечка кожа",
+      "Од крв",
+      "Од мускул"
+    ],
+    "explanation": "Зелените зрнца се хлоропласти.",
+    "en": {
+      "question": "A cell under a microscope has a wall and green grains. What is it most likely from?",
+      "answer": "A leaf",
+      "wrong": [
+        "Human skin",
+        "Blood",
+        "Muscle"
+      ],
+      "explanation": "The green grains are chloroplasts."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Клетката често се споредува со град. Што би била електраната?",
+    "answer": "Митохондријата",
+    "wrong": [
+      "Јадрото",
+      "Мембраната",
+      "Вакуолата"
+    ],
+    "explanation": "Јадрото би било градското собрание.",
+    "en": {
+      "question": "A cell is often compared to a city. What would be the power station?",
+      "answer": "The mitochondrion",
+      "wrong": [
+        "The nucleus",
+        "The membrane",
+        "The vacuole"
+      ],
+      "explanation": "The nucleus would be the town hall."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Ако клетката е град, што би биле границата и контролните пунктови?",
+    "answer": "Клеточната мембрана",
+    "wrong": [
+      "Рибозомите",
+      "Хлоропластите",
+      "Лизозомите"
+    ],
+    "explanation": "Одлучува што влегува и излегува.",
+    "en": {
+      "question": "If a cell is a city, what are its border and checkpoints?",
+      "answer": "The cell membrane",
+      "wrong": [
+        "The ribosomes",
+        "The chloroplasts",
+        "The lysosomes"
+      ],
+      "explanation": "It decides what enters and leaves."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "По што слонот е поголем од глувчето?",
+    "answer": "Има повеќе клетки",
+    "wrong": [
+      "Има огромни клетки",
+      "Има потешка ДНК",
+      "Нема мали клетки"
+    ],
+    "explanation": "Клетките им се слични по големина.",
+    "en": {
+      "question": "Why is an elephant larger than a mouse?",
+      "answer": "It has more cells",
+      "wrong": [
+        "It has giant cells",
+        "Its DNA is heavier",
+        "It has no small cells"
+      ],
+      "explanation": "Their cells are similar in size."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Жолчката на јајце од ној е пример за:",
+    "answer": "многу голема единечна клетка",
+    "wrong": [
+      "колонија бактерии",
+      "орган",
+      "вирус"
+    ],
+    "explanation": "Додека јајцето не е оплодено.",
+    "en": {
+      "question": "The yolk of an ostrich egg is an example of:",
+      "answer": "a very large single cell",
+      "wrong": [
+        "a colony of bacteria",
+        "an organ",
+        "a virus"
+      ],
+      "explanation": "As long as the egg is unfertilised."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што, меѓу другото, содржи домашната прашина?",
+    "answer": "Мртви клетки од кожата",
+    "wrong": [
+      "Живи клетки од срцето",
+      "Рибозоми од риби",
+      "Коскена срж"
+    ],
+    "explanation": "Кожата постојано ги отфрла старите клетки.",
+    "en": {
+      "question": "What does household dust contain, among other things?",
+      "answer": "Dead skin cells",
+      "wrong": [
+        "Living heart cells",
+        "Fish ribosomes",
+        "Bone marrow"
+      ],
+      "explanation": "Skin constantly sheds old cells."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кои клетки во телото се меѓу најдолговечните?",
+    "answer": "Невроните во мозокот",
+    "wrong": [
+      "Клетките во цревата",
+      "Клетките на кожата",
+      "Црвените крвни клетки"
+    ],
+    "explanation": "Многу од нив живеат колку и човекот.",
+    "en": {
+      "question": "Which body cells are among the longest-lived?",
+      "answer": "Brain neurons",
+      "wrong": [
+        "Gut lining cells",
+        "Skin cells",
+        "Red blood cells"
+      ],
+      "explanation": "Many live as long as the person."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кои клетки се обновуваат најбрзо, за неколку дена?",
+    "answer": "Клетките во цревата",
+    "wrong": [
+      "Невроните",
+      "Клетките на очната леќа",
+      "Мускулните клетки на срцето"
+    ],
+    "explanation": "Изложени се на киселини и триење.",
+    "en": {
+      "question": "Which cells are replaced fastest, within days?",
+      "answer": "Gut lining cells",
+      "wrong": [
+        "Neurons",
+        "Eye lens cells",
+        "Heart muscle cells"
+      ],
+      "explanation": "They face acid and friction."
+    }
+  }
+]

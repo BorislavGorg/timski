@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Вкрстување",
+    "question": "Се вкрстуваат Aa и Aa. Колкав дел од потомците очекувано се aa?",
+    "answer": "1/4",
+    "wrong": [
+      "1/2",
+      "3/4",
+      "0"
+    ],
+    "explanation": "AA : Aa : aa = 1 : 2 : 1.",
+    "en": {
+      "question": "Aa is crossed with Aa. What share of offspring is expected to be aa?",
+      "answer": "1/4",
+      "wrong": [
+        "1/2",
+        "3/4",
+        "0"
+      ],
+      "explanation": "AA : Aa : aa = 1 : 2 : 1."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Се вкрстуваат Aa и Aa. Колкав дел ја покажува доминантната особина?",
+    "answer": "75%",
+    "wrong": [
+      "25%",
+      "50%",
+      "100%"
+    ],
+    "explanation": "AA и Aa заедно.",
+    "en": {
+      "question": "Aa is crossed with Aa. What share shows the dominant trait?",
+      "answer": "75%",
+      "wrong": [
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "explanation": "AA and Aa together."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Се вкрстуваат AA и aa. Какви се сите потомци?",
+    "answer": "Aa",
+    "wrong": [
+      "AA",
+      "aa",
+      "Половина AA, половина aa"
+    ],
+    "explanation": "Секој добива по еден алел.",
+    "en": {
+      "question": "AA is crossed with aa. What are all the offspring?",
+      "answer": "Aa",
+      "wrong": [
+        "AA",
+        "aa",
+        "Half AA, half aa"
+      ],
+      "explanation": "Each gets one allele from each parent."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Се вкрстуваат Aa и aa. Колкав дел очекувано има рецесивна особина?",
+    "answer": "50%",
+    "wrong": [
+      "25%",
+      "75%",
+      "100%"
+    ],
+    "explanation": "Aa : aa = 1 : 1.",
+    "en": {
+      "question": "Aa is crossed with aa. What share is expected to show the recessive trait?",
+      "answer": "50%",
+      "wrong": [
+        "25%",
+        "75%",
+        "100%"
+      ],
+      "explanation": "Aa : aa = 1 : 1."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Кај грашокот жолтото (Y) е доминантно над зеленото (y). Од Yy × Yy има 80 семиња. Колку очекувано се зелени?",
+    "answer": "20",
+    "wrong": [
+      "40",
+      "60",
+      "80"
+    ],
+    "explanation": "Една четвртина.",
+    "en": {
+      "question": "In peas yellow (Y) is dominant over green (y). Yy × Yy gives 80 seeds. How many are expected to be green?",
+      "answer": "20",
+      "wrong": [
+        "40",
+        "60",
+        "80"
+      ],
+      "explanation": "One quarter."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Што прикажува Панетовиот квадрат?",
+    "answer": "Можни генотипови на потомците",
+    "wrong": [
+      "Редослед на бази",
+      "Возраст на родителите",
+      "Број на клетки"
+    ],
+    "explanation": "Удобен начин да се пресметаат веројатности.",
+    "en": {
+      "question": "What does a Punnett square show?",
+      "answer": "Possible genotypes of offspring",
+      "wrong": [
+        "The order of bases",
+        "The parents' age",
+        "The number of cells"
+      ],
+      "explanation": "A handy way to work out probabilities."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Црвен цвет (RR) и бел (WW) даваат розов (RW). Што е ова?",
+    "answer": "Непотполна доминација",
+    "wrong": [
+      "Кодоминација",
+      "Мутација",
+      "Врзано за пол"
+    ],
+    "explanation": "Особината е меѓу двете.",
+    "en": {
+      "question": "A red flower (RR) and a white one (WW) give pink (RW). What is this?",
+      "answer": "Incomplete dominance",
+      "wrong": [
+        "Codominance",
+        "Mutation",
+        "Sex linkage"
+      ],
+      "explanation": "The trait is in between."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Од два розови цвета RW × RW, колкав дел се розови?",
+    "answer": "1/2",
+    "wrong": [
+      "1/4",
+      "3/4",
+      "Сите"
+    ],
+    "explanation": "RR : RW : WW = 1 : 2 : 1.",
+    "en": {
+      "question": "From two pink flowers RW × RW, what share is pink?",
+      "answer": "1/2",
+      "wrong": [
+        "1/4",
+        "3/4",
+        "All"
+      ],
+      "explanation": "RR : RW : WW = 1 : 2 : 1."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Веројатноста трето дете да биде девојче, ако првите две се момчиња, приближно е:",
+    "answer": "1/2",
+    "wrong": [
+      "1/8",
+      "7/8",
+      "1/3"
+    ],
+    "explanation": "Секое раѓање е независно.",
+    "en": {
+      "question": "If the first two children are boys, the chance that the third is a girl is about:",
+      "answer": "1/2",
+      "wrong": [
+        "1/8",
+        "7/8",
+        "1/3"
+      ],
+      "explanation": "Each birth is independent."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Двајца здрави родители имаат дете со рецесивна болест. Какви се родителите?",
+    "answer": "Двајцата се носители (Aa)",
+    "wrong": [
+      "Двајцата се AA",
+      "Едниот е AA",
+      "Двајцата се aa"
+    ],
+    "explanation": "Секој дал по еден алел a.",
+    "en": {
+      "question": "Two healthy parents have a child with a recessive disease. What are the parents?",
+      "answer": "Both are carriers (Aa)",
+      "wrong": [
+        "Both are AA",
+        "One is AA",
+        "Both are aa"
+      ],
+      "explanation": "Each gave one a allele."
+    }
+  },
+  {
+    "category": "Крвни групи",
+    "question": "Крвните групи AB0 се пример за:",
+    "answer": "повеќе алели и кодоминација",
+    "wrong": [
+      "врзаност за пол",
+      "стекната особина",
+      "полигенско наследување"
+    ],
+    "explanation": "Алели IA, IB и i.",
+    "en": {
+      "question": "ABO blood groups are an example of:",
+      "answer": "multiple alleles and codominance",
+      "wrong": [
+        "sex linkage",
+        "an acquired trait",
+        "polygenic inheritance"
+      ],
+      "explanation": "The alleles are IA, IB and i."
+    }
+  },
+  {
+    "category": "Крвни групи",
+    "question": "Кој генотип има лице со крвна група 0?",
+    "answer": "ii",
+    "wrong": [
+      "IAi",
+      "IAIB",
+      "IBIB"
+    ],
+    "explanation": "Алелот i е рецесивен.",
+    "en": {
+      "question": "What is the genotype of a person with blood group O?",
+      "answer": "ii",
+      "wrong": [
+        "IAi",
+        "IAIB",
+        "IBIB"
+      ],
+      "explanation": "The i allele is recessive."
+    }
+  },
+  {
+    "category": "Крвни групи",
+    "question": "Родителите се AB и 0. Кои крвни групи се можни кај децата?",
+    "answer": "A или B",
+    "wrong": [
+      "AB или 0",
+      "Само AB",
+      "Само 0"
+    ],
+    "explanation": "Секое дете добива i од едниот родител.",
+    "en": {
+      "question": "The parents are AB and O. Which blood groups are possible in the children?",
+      "answer": "A or B",
+      "wrong": [
+        "AB or O",
+        "Only AB",
+        "Only O"
+      ],
+      "explanation": "Every child gets i from one parent."
+    }
+  },
+  {
+    "category": "Крвни групи",
+    "question": "Родителите се IAi и IBi. Кои крвни групи се можни?",
+    "answer": "A, B, AB и 0",
+    "wrong": [
+      "Само AB",
+      "A и B",
+      "Само 0"
+    ],
+    "explanation": "Секоја со веројатност 1/4.",
+    "en": {
+      "question": "The parents are IAi and IBi. Which blood groups are possible?",
+      "answer": "A, B, AB and O",
+      "wrong": [
+        "Only AB",
+        "A and B",
+        "Only O"
+      ],
+      "explanation": "Each with probability 1/4."
+    }
+  },
+  {
+    "category": "Врзано за пол",
+    "question": "Мајка е носител на далтонизам, а таткото гледа нормално. Колкава е веројатноста синот да е далтонист?",
+    "answer": "50%",
+    "wrong": [
+      "0%",
+      "25%",
+      "100%"
+    ],
+    "explanation": "Синот го добива X од мајката.",
+    "en": {
+      "question": "A mother carries colour blindness and the father sees normally. What is the chance a son is colour-blind?",
+      "answer": "50%",
+      "wrong": [
+        "0%",
+        "25%",
+        "100%"
+      ],
+      "explanation": "A son gets his X from the mother."
+    }
+  },
+  {
+    "category": "Врзано за пол",
+    "question": "Далтонист и жена без тој алел имаат ќерка. Таа е:",
+    "answer": "носител",
+    "wrong": [
+      "далтонист",
+      "без алелот",
+      "неплодна"
+    ],
+    "explanation": "Од таткото секогаш го добива неговиот X.",
+    "en": {
+      "question": "A colour-blind man and a woman without the allele have a daughter. She is:",
+      "answer": "a carrier",
+      "wrong": [
+        "colour-blind",
+        "free of the allele",
+        "sterile"
+      ],
+      "explanation": "She always gets her father's X."
+    }
+  },
+  {
+    "category": "Врзано за пол",
+    "question": "Може ли таткото да му пренесе на синот особина врзана за X-хромозомот?",
+    "answer": "Не, му го дава Y",
+    "wrong": [
+      "Да, секогаш",
+      "Да, во 50%",
+      "Само ако е постар"
+    ],
+    "explanation": "Синот го добива X од мајката.",
+    "en": {
+      "question": "Can a father pass an X-linked trait to his son?",
+      "answer": "No, he gives him Y",
+      "wrong": [
+        "Yes, always",
+        "Yes, in 50%",
+        "Only if older"
+      ],
+      "explanation": "A son gets his X from his mother."
+    }
+  },
+  {
+    "category": "Врзано за пол",
+    "question": "Хемофилија се вика и „кралска болест“ бидејќи се ширела преку потомците на:",
+    "answer": "кралицата Викторија",
+    "wrong": [
+      "Наполеон",
+      "царот Јустинијан",
+      "Петар Велики"
+    ],
+    "explanation": "Таа била носител.",
+    "en": {
+      "question": "Haemophilia is called the \"royal disease\" because it spread through descendants of:",
+      "answer": "Queen Victoria",
+      "wrong": [
+        "Napoleon",
+        "Emperor Justinian",
+        "Peter the Great"
+      ],
+      "explanation": "She was a carrier."
+    }
+  },
+  {
+    "category": "Од ген до протеин",
+    "question": "Каде во клетката се одвива транслацијата?",
+    "answer": "На рибозомите",
+    "wrong": [
+      "Во јадрото",
+      "Во мембраната",
+      "Во вакуолата"
+    ],
+    "explanation": "Транскрипцијата е во јадрото.",
+    "en": {
+      "question": "Where in the cell does translation take place?",
+      "answer": "On ribosomes",
+      "wrong": [
+        "In the nucleus",
+        "In the membrane",
+        "In the vacuole"
+      ],
+      "explanation": "Transcription is in the nucleus."
+    }
+  },
+  {
+    "category": "Од ген до протеин",
+    "question": "Која РНК носи аминокиселини до рибозомот?",
+    "answer": "tRNA",
+    "wrong": [
+      "mRNA",
+      "rRNA",
+      "ДНК"
+    ],
+    "explanation": "„t“ значи транспортна.",
+    "en": {
+      "question": "Which RNA carries amino acids to the ribosome?",
+      "answer": "tRNA",
+      "wrong": [
+        "mRNA",
+        "rRNA",
+        "DNA"
+      ],
+      "explanation": "The \"t\" stands for transfer."
+    }
+  },
+  {
+    "category": "Од ген до протеин",
+    "question": "Кодонот во mRNA е AUG. Кој е антикодонот?",
+    "answer": "UAC",
+    "wrong": [
+      "AUG",
+      "TAC",
+      "GUA"
+    ],
+    "explanation": "A–U, U–A, G–C.",
+    "en": {
+      "question": "The mRNA codon is AUG. What is the anticodon?",
+      "answer": "UAC",
+      "wrong": [
+        "AUG",
+        "TAC",
+        "GUA"
+      ],
+      "explanation": "A–U, U–A, G–C."
+    }
+  },
+  {
+    "category": "Од ген до протеин",
+    "question": "ДНК-шаблонот е TAC. Кој кодон во mRNA настанува?",
+    "answer": "AUG",
+    "wrong": [
+      "UAC",
+      "ATG",
+      "GUA"
+    ],
+    "explanation": "T→A, A→U, C→G.",
+    "en": {
+      "question": "The DNA template is TAC. Which mRNA codon forms?",
+      "answer": "AUG",
+      "wrong": [
+        "UAC",
+        "ATG",
+        "GUA"
+      ],
+      "explanation": "T→A, A→U, C→G."
+    }
+  },
+  {
+    "category": "Од ген до протеин",
+    "question": "Колку различни кодони се можни од 4 бази по 3?",
+    "answer": "64",
+    "wrong": [
+      "12",
+      "20",
+      "81"
+    ],
+    "explanation": "4 · 4 · 4.",
+    "en": {
+      "question": "How many different codons are possible from 4 bases taken 3 at a time?",
+      "answer": "64",
+      "wrong": [
+        "12",
+        "20",
+        "81"
+      ],
+      "explanation": "4 · 4 · 4."
+    }
+  },
+  {
+    "category": "Од ген до протеин",
+    "question": "Клетка на кожата и нерв имаат иста ДНК. Зошто се различни?",
+    "answer": "Вклучени се различни гени",
+    "wrong": [
+      "Имаат различен број хромозоми",
+      "Едната нема ДНК",
+      "Имаат различна возраст"
+    ],
+    "explanation": "Регулација на гените.",
+    "en": {
+      "question": "A skin cell and a nerve cell have the same DNA. Why do they differ?",
+      "answer": "Different genes are switched on",
+      "wrong": [
+        "They have different chromosome numbers",
+        "One has no DNA",
+        "They differ in age"
+      ],
+      "explanation": "This is gene regulation."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Што се добива по мејоза на една клетка?",
+    "answer": "4 клетки со половина хромозоми",
+    "wrong": [
+      "2 исти клетки",
+      "4 исти клетки со цел број хромозоми",
+      "1 поголема клетка"
+    ],
+    "explanation": "Така настануваат половите клетки.",
+    "en": {
+      "question": "What does meiosis of one cell produce?",
+      "answer": "4 cells with half the chromosomes",
+      "wrong": [
+        "2 identical cells",
+        "4 identical cells with full chromosomes",
+        "1 larger cell"
+      ],
+      "explanation": "This is how sex cells form."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Клетка со 20 хромозоми се дели со митоза. Колку има секоја нова?",
+    "answer": "20",
+    "wrong": [
+      "10",
+      "40",
+      "5"
+    ],
+    "explanation": "ДНК прво се удвојува.",
+    "en": {
+      "question": "A cell with 20 chromosomes divides by mitosis. How many does each new one have?",
+      "answer": "20",
+      "wrong": [
+        "10",
+        "40",
+        "5"
+      ],
+      "explanation": "DNA is copied first."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Кучето има 78 хромозоми. Колку има во неговиот сперматозоид?",
+    "answer": "39",
+    "wrong": [
+      "78",
+      "156",
+      "23"
+    ],
+    "explanation": "Половина од телесната клетка.",
+    "en": {
+      "question": "A dog has 78 chromosomes. How many are in its sperm cell?",
+      "answer": "39",
+      "wrong": [
+        "78",
+        "156",
+        "23"
+      ],
+      "explanation": "Half of a body cell."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Што е кросинг-овер?",
+    "answer": "Размена на делови меѓу хомологни хромозоми",
+    "wrong": [
+      "Спојување две клетки",
+      "Губење хромозом",
+      "Делба на рибозом"
+    ],
+    "explanation": "Создава нови комбинации на гени.",
+    "en": {
+      "question": "What is crossing over?",
+      "answer": "Exchange of parts between homologous chromosomes",
+      "wrong": [
+        "Fusion of two cells",
+        "Loss of a chromosome",
+        "Division of a ribosome"
+      ],
+      "explanation": "It creates new gene combinations."
+    }
+  },
+  {
+    "category": "Делба на клетки",
+    "question": "Кога ДНК се удвојува пред делба, секоја нова молекула има:",
+    "answer": "една стара и една нова верига",
+    "wrong": [
+      "две нови вериги",
+      "две стари вериги",
+      "случајни парчиња"
+    ],
+    "explanation": "Полуконзервативна репликација.",
+    "en": {
+      "question": "When DNA is copied, each new molecule has:",
+      "answer": "one old and one new strand",
+      "wrong": [
+        "two new strands",
+        "two old strands",
+        "random pieces"
+      ],
+      "explanation": "Semiconservative replication."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Која мутација ја поместува рамката на читање?",
+    "answer": "Вметнување на една база",
+    "wrong": [
+      "Замена на една база",
+      "Тивка мутација",
+      "Вметнување на три бази"
+    ],
+    "explanation": "Сите следни кодони се менуваат.",
+    "en": {
+      "question": "Which mutation shifts the reading frame?",
+      "answer": "Inserting one base",
+      "wrong": [
+        "Replacing one base",
+        "A silent mutation",
+        "Inserting three bases"
+      ],
+      "explanation": "All following codons change."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Што е нонсенс-мутација?",
+    "answer": "Создава предвремен стоп-кодон",
+    "wrong": [
+      "Не менува ништо",
+      "Додава хромозом",
+      "Го удвојува генот"
+    ],
+    "explanation": "Протеинот е прекинат.",
+    "en": {
+      "question": "What is a nonsense mutation?",
+      "answer": "It creates an early stop codon",
+      "wrong": [
+        "It changes nothing",
+        "It adds a chromosome",
+        "It doubles the gene"
+      ],
+      "explanation": "The protein is cut short."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Турнеров синдром значи:",
+    "answer": "еден X-хромозом (X0)",
+    "wrong": [
+      "XXY",
+      "XYY",
+      "три 21-ви хромозоми"
+    ],
+    "explanation": "Се јавува само кај жени.",
+    "en": {
+      "question": "Turner syndrome means:",
+      "answer": "a single X chromosome (X0)",
+      "wrong": [
+        "XXY",
+        "XYY",
+        "three copies of 21"
+      ],
+      "explanation": "It occurs only in females."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Лице со кариотип XXY има:",
+    "answer": "Клинефелтеров синдром",
+    "wrong": [
+      "Турнеров синдром",
+      "Даунов синдром",
+      "далтонизам"
+    ],
+    "explanation": "Машко лице со еден X повеќе.",
+    "en": {
+      "question": "A person with karyotype XXY has:",
+      "answer": "Klinefelter syndrome",
+      "wrong": [
+        "Turner syndrome",
+        "Down syndrome",
+        "colour blindness"
+      ],
+      "explanation": "A male with an extra X."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Што прикажува кариотипот?",
+    "answer": "Подредени хромозоми од клетка",
+    "wrong": [
+      "Крвен притисок",
+      "Редослед на аминокиселини",
+      "Отпечаток од прст"
+    ],
+    "explanation": "Открива вишок или недостиг на хромозоми.",
+    "en": {
+      "question": "What does a karyotype show?",
+      "answer": "The ordered chromosomes of a cell",
+      "wrong": [
+        "Blood pressure",
+        "The order of amino acids",
+        "A fingerprint"
+      ],
+      "explanation": "It reveals extra or missing chromosomes."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Цистичната фиброза е болест што се наследува:",
+    "answer": "автосомно рецесивно",
+    "wrong": [
+      "врзано за Y",
+      "автосомно доминантно",
+      "само од мајката"
+    ],
+    "explanation": "Генот CFTR е на хромозом 7.",
+    "en": {
+      "question": "Cystic fibrosis is inherited as:",
+      "answer": "autosomal recessive",
+      "wrong": [
+        "Y-linked",
+        "autosomal dominant",
+        "only from the mother"
+      ],
+      "explanation": "The CFTR gene is on chromosome 7."
+    }
+  },
+  {
+    "category": "Мутации",
+    "question": "Хантинтоновата болест е доминантна. Едниот родител е Aa, другиот aa. Ризикот за детето е:",
+    "answer": "50%",
+    "wrong": [
+      "25%",
+      "100%",
+      "0%"
+    ],
+    "explanation": "Половина од децата добиваат A.",
+    "en": {
+      "question": "Huntington's disease is dominant. One parent is Aa, the other aa. The child's risk is:",
+      "answer": "50%",
+      "wrong": [
+        "25%",
+        "100%",
+        "0%"
+      ],
+      "explanation": "Half the children get A."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Како денес се произведува инсулин за дијабетичари?",
+    "answer": "Со бактерии или квасец со човечки ген",
+    "wrong": [
+      "Од морска вода",
+      "Од растителен сок",
+      "Од коски на риби"
+    ],
+    "explanation": "Прв таков лек бил одобрен во 1982 година.",
+    "en": {
+      "question": "How is insulin for diabetics made today?",
+      "answer": "By bacteria or yeast carrying a human gene",
+      "wrong": [
+        "From sea water",
+        "From plant sap",
+        "From fish bones"
+      ],
+      "explanation": "The first was approved in 1982."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Со што се „сече“ ДНК на точно одредено место?",
+    "answer": "Рестриктивни ензими",
+    "wrong": [
+      "Амилаза",
+      "Скалпел",
+      "Топла вода"
+    ],
+    "explanation": "Препознаваат кратка низа бази.",
+    "en": {
+      "question": "What \"cuts\" DNA at a specific site?",
+      "answer": "Restriction enzymes",
+      "wrong": [
+        "Amylase",
+        "A scalpel",
+        "Hot water"
+      ],
+      "explanation": "They recognise a short base sequence."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Со кој ензим се „лепат“ две парчиња ДНК?",
+    "answer": "Лигаза",
+    "wrong": [
+      "Липаза",
+      "Каталаза",
+      "Пепсин"
+    ],
+    "explanation": "Се користи при создавање рекомбинантна ДНК.",
+    "en": {
+      "question": "Which enzyme \"glues\" two DNA pieces?",
+      "answer": "Ligase",
+      "wrong": [
+        "Lipase",
+        "Catalase",
+        "Pepsin"
+      ],
+      "explanation": "It is used to make recombinant DNA."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Што е плазмид?",
+    "answer": "Мала кружна ДНК во бактерија",
+    "wrong": [
+      "Дел од јадрото",
+      "Вид вирус",
+      "Крвна клетка"
+    ],
+    "explanation": "Служи за внесување гени.",
+    "en": {
+      "question": "What is a plasmid?",
+      "answer": "A small DNA ring in a bacterium",
+      "wrong": [
+        "A part of the nucleus",
+        "A kind of virus",
+        "A blood cell"
+      ],
+      "explanation": "It is used to insert genes."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Што содржи „златниот ориз“?",
+    "answer": "Бета-каротен за витамин A",
+    "wrong": [
+      "Вистинско злато",
+      "Повеќе шеќер",
+      "Кофеин"
+    ],
+    "explanation": "Создаден против недостиг на витамин A.",
+    "en": {
+      "question": "What does \"golden rice\" contain?",
+      "answer": "Beta-carotene for vitamin A",
+      "wrong": [
+        "Real gold",
+        "More sugar",
+        "Caffeine"
+      ],
+      "explanation": "It was created against vitamin A deficiency."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Од каква клетка била клонирана овцата Доли?",
+    "answer": "Од клетка на млечна жлезда",
+    "wrong": [
+      "Од јајце-клетка со сперматозоид",
+      "Од коса",
+      "Од бактерија"
+    ],
+    "explanation": "Јадрото било внесено во празна јајце-клетка.",
+    "en": {
+      "question": "What cell was Dolly the sheep cloned from?",
+      "answer": "A mammary gland cell",
+      "wrong": [
+        "An egg with sperm",
+        "A hair",
+        "A bacterium"
+      ],
+      "explanation": "Its nucleus was put into an emptied egg cell."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Што е генска терапија?",
+    "answer": "Внесување исправен ген за лекување болест",
+    "wrong": [
+      "Исхрана без шеќер",
+      "Вежбање по план",
+      "Земање витамини"
+    ],
+    "explanation": "Се користи кај некои ретки болести.",
+    "en": {
+      "question": "What is gene therapy?",
+      "answer": "Adding a working gene to treat a disease",
+      "wrong": [
+        "A sugar-free diet",
+        "Planned exercise",
+        "Taking vitamins"
+      ],
+      "explanation": "It is used for some rare diseases."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Зошто растенијата се размножуваат со резници ако сакаме исти особини?",
+    "answer": "Новите растенија се клонови",
+    "wrong": [
+      "Резниците добиваат мутации",
+      "Побрзо цветаат на месечина",
+      "Немаат корен"
+    ],
+    "explanation": "Ист генотип како матичното растение.",
+    "en": {
+      "question": "Why propagate plants by cuttings if we want the same traits?",
+      "answer": "The new plants are clones",
+      "wrong": [
+        "Cuttings gain mutations",
+        "They bloom by moonlight",
+        "They have no roots"
+      ],
+      "explanation": "The same genotype as the parent plant."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Која особина е полигенска, односно зависи од многу гени?",
+    "answer": "Висината",
+    "wrong": [
+      "Крвната група Rh",
+      "Цистичната фиброза",
+      "Далтонизмот"
+    ],
+    "explanation": "Затоа има многу преодни вредности.",
+    "en": {
+      "question": "Which trait is polygenic, depending on many genes?",
+      "answer": "Height",
+      "wrong": [
+        "Rh blood group",
+        "Cystic fibrosis",
+        "Colour blindness"
+      ],
+      "explanation": "So there are many intermediate values."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Хималајскиот зајак има темни уши и шепи бидејќи ензимот за пигмент:",
+    "answer": "работи само на пониска температура",
+    "wrong": [
+      "работи само на светлина",
+      "го нема во телото",
+      "зависи од храната"
+    ],
+    "explanation": "Средината влијае врз изразувањето на генот.",
+    "en": {
+      "question": "A Himalayan rabbit has dark ears and paws because its pigment enzyme:",
+      "answer": "works only at lower temperature",
+      "wrong": [
+        "works only in light",
+        "is missing from the body",
+        "depends on food"
+      ],
+      "explanation": "The environment affects gene expression."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Еднојајчни близнаци пораснале одделно и имаат различна тежина. Што покажува тоа?",
+    "answer": "Влијание на средината",
+    "wrong": [
+      "Имаат различни гени",
+      "Грешка во мерењето",
+      "Едниот е клон"
+    ],
+    "explanation": "Генотипот е ист.",
+    "en": {
+      "question": "Identical twins raised apart have different weights. What does this show?",
+      "answer": "The influence of environment",
+      "wrong": [
+        "They have different genes",
+        "A measuring error",
+        "One is a clone"
+      ],
+      "explanation": "The genotype is the same."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Во родословно стебло квадратот означува:",
+    "answer": "машко лице",
+    "wrong": [
+      "женско лице",
+      "болно лице",
+      "близнаци"
+    ],
+    "explanation": "Кругот означува женско.",
+    "en": {
+      "question": "In a pedigree chart a square stands for:",
+      "answer": "a male",
+      "wrong": [
+        "a female",
+        "an affected person",
+        "twins"
+      ],
+      "explanation": "A circle stands for a female."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Во родословно стебло болеста се јавува во секоја генерација и кај двата пола. Најверојатно е:",
+    "answer": "доминантна",
+    "wrong": [
+      "рецесивна",
+      "врзана за Y",
+      "стекната"
+    ],
+    "explanation": "Рецесивните често прескокнуваат генерации.",
+    "en": {
+      "question": "In a pedigree a disease appears in every generation and both sexes. It is most likely:",
+      "answer": "dominant",
+      "wrong": [
+        "recessive",
+        "Y-linked",
+        "acquired"
+      ],
+      "explanation": "Recessive ones often skip generations."
+    }
+  },
+  {
+    "category": "Наследување",
+    "question": "Кој Менделов закон вели дека алелите од парот се раздвојуваат во гаметите?",
+    "answer": "Законот за раздвојување",
+    "wrong": [
+      "Законот за независно комбинирање",
+      "Законот за доминација",
+      "Законот за инерција"
+    ],
+    "explanation": "Секоја гамета добива само еден алел.",
+    "en": {
+      "question": "Which Mendelian law says paired alleles separate into gametes?",
+      "answer": "The law of segregation",
+      "wrong": [
+        "The law of independent assortment",
+        "The law of dominance",
+        "The law of inertia"
+      ],
+      "explanation": "Each gamete gets only one allele."
+    }
+  }
+]

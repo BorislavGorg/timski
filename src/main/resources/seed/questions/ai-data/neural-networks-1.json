@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Биолошка инспирација",
+    "question": "Која клетка ги инспирирала вештачките невронски мрежи?",
+    "answer": "Нервната клетка",
+    "wrong": [
+      "Крвната клетка",
+      "Мускулната клетка",
+      "Кожната клетка"
+    ],
+    "explanation": "Невронот прима сигнали и ги праќа понатаму.",
+    "en": {
+      "question": "Which cell inspired artificial neural networks?",
+      "answer": "The nerve cell",
+      "wrong": [
+        "The blood cell",
+        "The muscle cell",
+        "The skin cell"
+      ],
+      "explanation": "A neuron receives signals and passes them on."
+    }
+  },
+  {
+    "category": "Биолошка инспирација",
+    "question": "Приближно колку неврони има човечкиот мозок?",
+    "answer": "86 милијарди",
+    "wrong": [
+      "86 илјади",
+      "86 милиони",
+      "860"
+    ],
+    "explanation": "Секој неврон е поврзан со илјадници други.",
+    "en": {
+      "question": "Roughly how many neurons does the human brain have?",
+      "answer": "86 billion",
+      "wrong": [
+        "86 thousand",
+        "86 million",
+        "860"
+      ],
+      "explanation": "Each neuron is connected to thousands of others."
+    }
+  },
+  {
+    "category": "Биолошка инспирација",
+    "question": "Како се вика врската меѓу два неврона во мозокот?",
+    "answer": "Синапса",
+    "wrong": [
+      "Хромозом",
+      "Вена",
+      "Пиксел"
+    ],
+    "explanation": "Во вештачката мрежа неа ја претставува тежина.",
+    "en": {
+      "question": "What is the connection between two brain neurons called?",
+      "answer": "A synapse",
+      "wrong": [
+        "A chromosome",
+        "A vein",
+        "A pixel"
+      ],
+      "explanation": "In an artificial network it is represented by a weight."
+    }
+  },
+  {
+    "category": "Биолошка инспирација",
+    "question": "Дали вештачката невронска мрежа е точна копија на мозокот?",
+    "answer": "Не, само е инспирирана од него",
+    "wrong": [
+      "Да, работи сосема исто",
+      "Да, но помала",
+      "Не, нема никаква врска со него"
+    ],
+    "explanation": "Таа е математички модел со многу поедноставни „неврони“.",
+    "en": {
+      "question": "Is an artificial neural network an exact copy of the brain?",
+      "answer": "No, it is only inspired by it",
+      "wrong": [
+        "Yes, it works exactly the same",
+        "Yes, only smaller",
+        "No, it has nothing to do with it"
+      ],
+      "explanation": "It is a mathematical model with much simpler \"neurons\"."
+    }
+  },
+  {
+    "category": "Биолошка инспирација",
+    "question": "Што се менува во вештачката мрежа додека учи?",
+    "answer": "Тежините на врските",
+    "wrong": [
+      "Бојата на екранот",
+      "Името на програмата",
+      "Бројот на корисници"
+    ],
+    "explanation": "Слично на тоа, во мозокот врските јакнат или слабеат.",
+    "en": {
+      "question": "What changes in an artificial network as it learns?",
+      "answer": "The weights of the connections",
+      "wrong": [
+        "The colour of the screen",
+        "The program's name",
+        "The number of users"
+      ],
+      "explanation": "Similarly, connections in the brain grow stronger or weaker."
+    }
+  },
+  {
+    "category": "Вештачки неврон",
+    "question": "Што прави вештачкиот неврон со влезовите?",
+    "answer": "Ги множи со тежини и ги собира",
+    "wrong": [
+      "Ги подредува по големина",
+      "Ги претвора во букви",
+      "Го избира само најголемиот"
+    ],
+    "explanation": "Потоа додава поместување и применува активациска функција.",
+    "en": {
+      "question": "What does an artificial neuron do with its inputs?",
+      "answer": "Multiplies them by weights and adds them",
+      "wrong": [
+        "Sorts them by size",
+        "Turns them into letters",
+        "Picks only the largest"
+      ],
+      "explanation": "It then adds a bias and applies an activation function."
+    }
+  },
+  {
+    "category": "Вештачки неврон",
+    "question": "Што покажува тежината на една врска?",
+    "answer": "Колку е важен тој влез",
+    "wrong": [
+      "Колку килограми има уредот",
+      "Колку време трае обуката",
+      "Колку слоеви има мрежата"
+    ],
+    "explanation": "Поголема апсолутна вредност значи поголемо влијание.",
+    "en": {
+      "question": "What does the weight of a connection show?",
+      "answer": "How important that input is",
+      "wrong": [
+        "How many kilograms the device weighs",
+        "How long training lasts",
+        "How many layers the network has"
+      ],
+      "explanation": "A larger absolute value means a stronger influence."
+    }
+  },
+  {
+    "category": "Вештачки неврон",
+    "question": "Влезови 2 и 3, тежини 1 и 2. Колкав е збирот?",
+    "answer": "8",
+    "wrong": [
+      "5",
+      "6",
+      "7"
+    ],
+    "explanation": "2 · 1 + 3 · 2 = 8.",
+    "en": {
+      "question": "Inputs 2 and 3, weights 1 and 2. What is the weighted sum?",
+      "answer": "8",
+      "wrong": [
+        "5",
+        "6",
+        "7"
+      ],
+      "explanation": "2 · 1 + 3 · 2 = 8."
+    }
+  },
+  {
+    "category": "Вештачки неврон",
+    "question": "Истиот неврон со збир 8 има поместување (bias) −3. Колкав е резултатот пред активацијата?",
+    "answer": "5",
+    "wrong": [
+      "11",
+      "8",
+      "−24"
+    ],
+    "explanation": "8 + (−3) = 5.",
+    "en": {
+      "question": "The same neuron with sum 8 has a bias of −3. What is the result before activation?",
+      "answer": "5",
+      "wrong": [
+        "11",
+        "8",
+        "−24"
+      ],
+      "explanation": "8 + (−3) = 5."
+    }
+  },
+  {
+    "category": "Вештачки неврон",
+    "question": "Тежината на еден влез е 0. Какво влијание има тој влез?",
+    "answer": "Нема никакво влијание",
+    "wrong": [
+      "Има најголемо влијание",
+      "Го удвојува резултатот",
+      "Ја запира мрежата"
+    ],
+    "explanation": "Што и да се помножи со 0 е 0.",
+    "en": {
+      "question": "The weight of an input is 0. What influence does it have?",
+      "answer": "None at all",
+      "wrong": [
+        "The greatest influence",
+        "It doubles the result",
+        "It stops the network"
+      ],
+      "explanation": "Anything multiplied by 0 is 0."
+    }
+  },
+  {
+    "category": "Вештачки неврон",
+    "question": "Што значи негативна тежина?",
+    "answer": "Поголем влез го намалува резултатот",
+    "wrong": [
+      "Влезот е погрешно внесен",
+      "Невронот е исклучен",
+      "Мрежата е расипана"
+    ],
+    "explanation": "На пример, повеќе облаци ја намалува шансата за сонце.",
+    "en": {
+      "question": "What does a negative weight mean?",
+      "answer": "A larger input lowers the result",
+      "wrong": [
+        "The input was entered wrongly",
+        "The neuron is switched off",
+        "The network is broken"
+      ],
+      "explanation": "For example, more clouds reduce the chance of sun."
+    }
+  },
+  {
+    "category": "Вештачки неврон",
+    "question": "Неврон се активира ако збирот е поголем од 0. Збирот е −2. Што се случува?",
+    "answer": "Не се активира",
+    "wrong": [
+      "Се активира двапати",
+      "Се активира делумно",
+      "Го менува прагот"
+    ],
+    "explanation": "−2 не е поголемо од 0.",
+    "en": {
+      "question": "A neuron fires if the sum is greater than 0. The sum is −2. What happens?",
+      "answer": "It does not fire",
+      "wrong": [
+        "It fires twice",
+        "It fires partially",
+        "It changes the threshold"
+      ],
+      "explanation": "−2 is not greater than 0."
+    }
+  },
+  {
+    "category": "Слоеви",
+    "question": "Кои три вида слоеви има обична мрежа?",
+    "answer": "Влезен, скриени и излезен",
+    "wrong": [
+      "Горен, среден и долен",
+      "Брз, бавен и среден",
+      "Црвен, зелен и син"
+    ],
+    "explanation": "Податоците минуваат од влезниот кон излезниот слој.",
+    "en": {
+      "question": "Which three kinds of layers does an ordinary network have?",
+      "answer": "Input, hidden and output",
+      "wrong": [
+        "Upper, middle and lower",
+        "Fast, slow and medium",
+        "Red, green and blue"
+      ],
+      "explanation": "Data passes from the input to the output layer."
+    }
+  },
+  {
+    "category": "Слоеви",
+    "question": "Каде податоците влегуваат во мрежата?",
+    "answer": "Во влезниот слој",
+    "wrong": [
+      "Во излезниот слој",
+      "Во последниот скриен слој",
+      "Во активациската функција"
+    ],
+    "explanation": "Секој влезен неврон добива по една вредност.",
+    "en": {
+      "question": "Where does data enter the network?",
+      "answer": "In the input layer",
+      "wrong": [
+        "In the output layer",
+        "In the last hidden layer",
+        "In the activation function"
+      ],
+      "explanation": "Each input neuron receives one value."
+    }
+  },
+  {
+    "category": "Слоеви",
+    "question": "Зошто средните слоеви се викаат „скриени“?",
+    "answer": "Нивните вредности не се ни влез ни излез",
+    "wrong": [
+      "Никој не знае колку ги има",
+      "Заштитени се со лозинка",
+      "Се вклучуваат само ноќе"
+    ],
+    "explanation": "Корисникот ги гледа само влезот и конечниот резултат.",
+    "en": {
+      "question": "Why are the middle layers called \"hidden\"?",
+      "answer": "Their values are neither input nor output",
+      "wrong": [
+        "Nobody knows how many there are",
+        "They are protected by a password",
+        "They turn on only at night"
+      ],
+      "explanation": "The user sees only the input and the final result."
+    }
+  },
+  {
+    "category": "Слоеви",
+    "question": "Мрежа препознава цифри од 0 до 9. Колку излезни неврони обично има?",
+    "answer": "10",
+    "wrong": [
+      "9",
+      "1",
+      "100"
+    ],
+    "explanation": "По еден за секоја цифра.",
+    "en": {
+      "question": "A network recognises digits from 0 to 9. How many output neurons does it usually have?",
+      "answer": "10",
+      "wrong": [
+        "9",
+        "1",
+        "100"
+      ],
+      "explanation": "One for each digit."
+    }
+  },
+  {
+    "category": "Слоеви",
+    "question": "Сива слика од 28 × 28 точки. Колку влезни вредности добива мрежата?",
+    "answer": "784",
+    "wrong": [
+      "56",
+      "28",
+      "280"
+    ],
+    "explanation": "28 · 28 = 784.",
+    "en": {
+      "question": "A grey image of 28 × 28 pixels. How many input values does the network get?",
+      "answer": "784",
+      "wrong": [
+        "56",
+        "28",
+        "280"
+      ],
+      "explanation": "28 · 28 = 784."
+    }
+  },
+  {
+    "category": "Слоеви",
+    "question": "Слој со 3 неврони е целосно поврзан со слој од 4. Колку врски има?",
+    "answer": "12",
+    "wrong": [
+      "7",
+      "4",
+      "24"
+    ],
+    "explanation": "3 · 4 = 12.",
+    "en": {
+      "question": "A layer of 3 neurons is fully connected to a layer of 4. How many connections are there?",
+      "answer": "12",
+      "wrong": [
+        "7",
+        "4",
+        "24"
+      ],
+      "explanation": "3 · 4 = 12."
+    }
+  },
+  {
+    "category": "Слоеви",
+    "question": "Кога мрежата се вика „длабока“?",
+    "answer": "Кога има повеќе скриени слоеви",
+    "wrong": [
+      "Кога е напишана во длабок фолдер",
+      "Кога учи под вода",
+      "Кога има само еден неврон"
+    ],
+    "explanation": "Оттука доаѓа изразот „длабоко учење“.",
+    "en": {
+      "question": "When is a network called \"deep\"?",
+      "answer": "When it has several hidden layers",
+      "wrong": [
+        "When it is stored in a deep folder",
+        "When it learns under water",
+        "When it has only one neuron"
+      ],
+      "explanation": "This is where \"deep learning\" comes from."
+    }
+  },
+  {
+    "category": "Слоеви",
+    "question": "Излезот за „мачка“ е 0,9, а за „куче“ 0,1. Што одговара мрежата?",
+    "answer": "Мачка",
+    "wrong": [
+      "Куче",
+      "И двете",
+      "Ниту едно"
+    ],
+    "explanation": "Се избира класата со најголема вредност.",
+    "en": {
+      "question": "The output for \"cat\" is 0.9 and for \"dog\" 0.1. What does the network answer?",
+      "answer": "Cat",
+      "wrong": [
+        "Dog",
+        "Both",
+        "Neither"
+      ],
+      "explanation": "The class with the largest value is chosen."
+    }
+  },
+  {
+    "category": "Активациски функции",
+    "question": "Што прави функцијата ReLU со негативен број?",
+    "answer": "Го претвора во 0",
+    "wrong": [
+      "Го претвора во позитивен",
+      "Го остава ист",
+      "Го удвојува"
+    ],
+    "explanation": "ReLU(x) = max(0, x).",
+    "en": {
+      "question": "What does the ReLU function do with a negative number?",
+      "answer": "It turns it into 0",
+      "wrong": [
+        "It makes it positive",
+        "It leaves it unchanged",
+        "It doubles it"
+      ],
+      "explanation": "ReLU(x) = max(0, x)."
+    }
+  },
+  {
+    "category": "Активациски функции",
+    "question": "Колку е ReLU(5)?",
+    "answer": "5",
+    "wrong": [
+      "0",
+      "1",
+      "−5"
+    ],
+    "explanation": "Позитивните броеви остануваат исти.",
+    "en": {
+      "question": "What is ReLU(5)?",
+      "answer": "5",
+      "wrong": [
+        "0",
+        "1",
+        "−5"
+      ],
+      "explanation": "Positive numbers stay the same."
+    }
+  },
+  {
+    "category": "Активациски функции",
+    "question": "Меѓу кои вредности е излезот на сигмоидната функција?",
+    "answer": "Меѓу 0 и 1",
+    "wrong": [
+      "Меѓу −100 и 100",
+      "Меѓу 1 и 10",
+      "Меѓу 5 и 50"
+    ],
+    "explanation": "Затоа може да се чита како веројатност.",
+    "en": {
+      "question": "Between which values is the output of the sigmoid function?",
+      "answer": "Between 0 and 1",
+      "wrong": [
+        "Between −100 and 100",
+        "Between 1 and 10",
+        "Between 5 and 50"
+      ],
+      "explanation": "It can therefore be read as a probability."
+    }
+  },
+  {
+    "category": "Активациски функции",
+    "question": "Колку е сигмоидната функција за влез 0?",
+    "answer": "0,5",
+    "wrong": [
+      "0",
+      "1",
+      "−1"
+    ],
+    "explanation": "Влезот 0 е точно на средината.",
+    "en": {
+      "question": "What is the sigmoid function for input 0?",
+      "answer": "0.5",
+      "wrong": [
+        "0",
+        "1",
+        "−1"
+      ],
+      "explanation": "The input 0 lies exactly in the middle."
+    }
+  },
+  {
+    "category": "Активациски функции",
+    "question": "Функцијата softmax дава три вредности: 0,2, 0,5 и една непозната. Колкава е непознатата?",
+    "answer": "0,3",
+    "wrong": [
+      "0,7",
+      "0,1",
+      "1"
+    ],
+    "explanation": "Излезите на softmax даваат збир 1.",
+    "en": {
+      "question": "Softmax gives three values: 0.2, 0.5 and an unknown one. What is the unknown one?",
+      "answer": "0.3",
+      "wrong": [
+        "0.7",
+        "0.1",
+        "1"
+      ],
+      "explanation": "Softmax outputs add up to 1."
+    }
+  },
+  {
+    "category": "Активациски функции",
+    "question": "Зошто на мрежата ѝ треба активациска функција?",
+    "answer": "За да може да научи и врски што не се прави линии",
+    "wrong": [
+      "За да се вклучи компјутерот",
+      "За да се зачува мрежата на диск",
+      "За да има помалку неврони"
+    ],
+    "explanation": "Без неа и длабока мрежа би била само линеарна функција.",
+    "en": {
+      "question": "Why does a network need an activation function?",
+      "answer": "To learn relations that are not straight lines",
+      "wrong": [
+        "To switch on the computer",
+        "To save the network to disk",
+        "To have fewer neurons"
+      ],
+      "explanation": "Without it even a deep network would be just a linear function."
+    }
+  },
+  {
+    "category": "Како учи мрежата",
+    "question": "Кој е редоследот на учењето?",
+    "answer": "Предвидување, мерење грешка, менување тежини",
+    "wrong": [
+      "Менување тежини, бришење податоци, крај",
+      "Мерење грешка, печатење, предвидување",
+      "Предвидување, предвидување, предвидување"
+    ],
+    "explanation": "Овие чекори се повторуваат многупати.",
+    "en": {
+      "question": "What is the order of learning?",
+      "answer": "Predict, measure the error, adjust weights",
+      "wrong": [
+        "Adjust weights, delete data, end",
+        "Measure the error, print, predict",
+        "Predict, predict, predict"
+      ],
+      "explanation": "These steps are repeated many times."
+    }
+  },
+  {
+    "category": "Како учи мрежата",
+    "question": "Што е „епоха“ во обуката?",
+    "answer": "Еден премин низ сите примери за обука",
+    "wrong": [
+      "Еден век во историјата",
+      "Еден слој во мрежата",
+      "Една грешка во податоците"
+    ],
+    "explanation": "Обуката обично трае повеќе епохи.",
+    "en": {
+      "question": "What is an \"epoch\" in training?",
+      "answer": "One pass through all training examples",
+      "wrong": [
+        "One century in history",
+        "One layer in the network",
+        "One error in the data"
+      ],
+      "explanation": "Training usually lasts several epochs."
+    }
+  },
+  {
+    "category": "Како учи мрежата",
+    "question": "Мрежата виде 1000 примери во 5 епохи. Колку пати го видела секој пример?",
+    "answer": "5",
+    "wrong": [
+      "1000",
+      "200",
+      "1"
+    ],
+    "explanation": "Во секоја епоха секој пример се користи еднаш.",
+    "en": {
+      "question": "A network saw 1000 examples over 5 epochs. How many times did it see each example?",
+      "answer": "5",
+      "wrong": [
+        "1000",
+        "200",
+        "1"
+      ],
+      "explanation": "Each example is used once per epoch."
+    }
+  },
+  {
+    "category": "Како учи мрежата",
+    "question": "Загубата по епохи е 2,0; 1,2; 0,7; 0,4. Што покажува?",
+    "answer": "Мрежата учи",
+    "wrong": [
+      "Мрежата заборава",
+      "Мрежата е исклучена",
+      "Податоците се изгубени"
+    ],
+    "explanation": "Предвидувањата стануваат сè поточни.",
+    "en": {
+      "question": "The loss over epochs is 2.0, 1.2, 0.7, 0.4. What does this show?",
+      "answer": "The network is learning",
+      "wrong": [
+        "The network is forgetting",
+        "The network is off",
+        "The data was lost"
+      ],
+      "explanation": "Predictions become more and more accurate."
+    }
+  },
+  {
+    "category": "Како учи мрежата",
+    "question": "Што одредува стапката на учење?",
+    "answer": "Колку се менуваат тежините во еден чекор",
+    "wrong": [
+      "Колку часови учи ученикот",
+      "Колку неврони има излезот",
+      "Колку слики се избришани"
+    ],
+    "explanation": "Преголем чекор може да ја промаши најдобрата вредност.",
+    "en": {
+      "question": "What does the learning rate determine?",
+      "answer": "How much the weights change in one step",
+      "wrong": [
+        "How many hours a pupil studies",
+        "How many output neurons there are",
+        "How many images are deleted"
+      ],
+      "explanation": "Too large a step can miss the best value."
+    }
+  },
+  {
+    "category": "Како учи мрежата",
+    "question": "Какви обично се тежините на почетокот на обуката?",
+    "answer": "Мали случајни броеви",
+    "wrong": [
+      "Сите точно 1000",
+      "Веќе совршени",
+      "Избришани"
+    ],
+    "explanation": "Затоа првите предвидувања се речиси погодување.",
+    "en": {
+      "question": "What are the weights usually like at the start of training?",
+      "answer": "Small random numbers",
+      "wrong": [
+        "All exactly 1000",
+        "Already perfect",
+        "Deleted"
+      ],
+      "explanation": "That is why the first predictions are almost guesses."
+    }
+  },
+  {
+    "category": "Како учи мрежата",
+    "question": "Кој алгоритам ја враќа грешката од излезот кон влезот за да се поправат тежините?",
+    "answer": "Повратно ширење (backpropagation)",
+    "wrong": [
+      "Бинарно пребарување",
+      "Меурчесто сортирање",
+      "Компресија"
+    ],
+    "explanation": "Покажува колку секоја тежина придонела за грешката.",
+    "en": {
+      "question": "Which algorithm sends the error from output back to input to correct the weights?",
+      "answer": "Backpropagation",
+      "wrong": [
+        "Binary search",
+        "Bubble sort",
+        "Compression"
+      ],
+      "explanation": "It shows how much each weight contributed to the error."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "За која задача невронските мрежи се посебно добри?",
+    "answer": "Препознавање предмети на слики",
+    "wrong": [
+      "Собирање на два броја",
+      "Чување датотеки",
+      "Полнење на батерија"
+    ],
+    "explanation": "Во 2012 година мрежа постигна голем скок токму во оваа задача.",
+    "en": {
+      "question": "At which task are neural networks especially good?",
+      "answer": "Recognising objects in images",
+      "wrong": [
+        "Adding two numbers",
+        "Storing files",
+        "Charging a battery"
+      ],
+      "explanation": "In 2012 a network made a big leap in exactly this task."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Зошто графичките процесори (GPU) се користат за обука на мрежи?",
+    "answer": "Извршуваат многу пресметки одеднаш",
+    "wrong": [
+      "Имаат поубави бои",
+      "Работат без струја",
+      "Ги чуваат сликите засекогаш"
+    ],
+    "explanation": "Обуката се состои од огромен број множења и собирања.",
+    "en": {
+      "question": "Why are graphics processors (GPUs) used to train networks?",
+      "answer": "They do many calculations at once",
+      "wrong": [
+        "They have nicer colours",
+        "They work without electricity",
+        "They store pictures forever"
+      ],
+      "explanation": "Training consists of a huge number of multiplications and additions."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Која од овие библиотеки служи за невронски мрежи?",
+    "answer": "PyTorch",
+    "wrong": [
+      "Bootstrap",
+      "jQuery",
+      "Hibernate"
+    ],
+    "explanation": "Друга позната библиотека е TensorFlow.",
+    "en": {
+      "question": "Which of these libraries is for neural networks?",
+      "answer": "PyTorch",
+      "wrong": [
+        "Bootstrap",
+        "jQuery",
+        "Hibernate"
+      ],
+      "explanation": "Another well-known library is TensorFlow."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Мрежа одлично препознава мачки, но за слика од јаболко вели „мачка“. Зошто?",
+    "answer": "Учена е само за животни што ги видела",
+    "wrong": [
+      "Јаболкото личи на мачка",
+      "Мрежата е лута",
+      "Сликата е премногу мала"
+    ],
+    "explanation": "Мрежата мора да избере една од научените класи.",
+    "en": {
+      "question": "A network recognises cats well but calls an apple a \"cat\". Why?",
+      "answer": "It was trained only on the animals it saw",
+      "wrong": [
+        "An apple looks like a cat",
+        "The network is angry",
+        "The picture is too small"
+      ],
+      "explanation": "The network must choose one of the classes it learned."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Мрежата греши кај слики свртени наопаку. Што помага?",
+    "answer": "Во обуката да се додадат и свртени слики",
+    "wrong": [
+      "Да се купи поголем екран",
+      "Да се избришат исправните слики",
+      "Да се намали бројот на епохи на 0"
+    ],
+    "explanation": "Ова се вика збогатување на податоците.",
+    "en": {
+      "question": "The network fails on upside-down pictures. What helps?",
+      "answer": "Adding rotated pictures to the training set",
+      "wrong": [
+        "Buying a bigger screen",
+        "Deleting the upright pictures",
+        "Reducing the number of epochs to 0"
+      ],
+      "explanation": "This is called data augmentation."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Преведувач, препознавање говор и чатбот. Што им е заедничко денес?",
+    "answer": "Користат невронски мрежи",
+    "wrong": [
+      "Работат само на радио",
+      "Користат само рачни правила",
+      "Не бараат никакви податоци"
+    ],
+    "explanation": "Мрежите ги заменија многу постари методи во овие области.",
+    "en": {
+      "question": "A translator, speech recognition and a chatbot. What do they share today?",
+      "answer": "They use neural networks",
+      "wrong": [
+        "They work only on radio",
+        "They use only hand-written rules",
+        "They need no data"
+      ],
+      "explanation": "Networks replaced many older methods in these areas."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Како се викала раната мрежа на Френк Розенблат од 1958 година?",
+    "answer": "Перцептрон",
+    "wrong": [
+      "Транзистор",
+      "Компилатор",
+      "Модем"
+    ],
+    "explanation": "Можела да научи да разликува едноставни облици.",
+    "en": {
+      "question": "What was Frank Rosenblatt's early network from 1958 called?",
+      "answer": "The perceptron",
+      "wrong": [
+        "The transistor",
+        "The compiler",
+        "The modem"
+      ],
+      "explanation": "It could learn to tell simple shapes apart."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој од овие научници ја доби Нобеловата награда за физика во 2024 за придонес кон невронски мрежи?",
+    "answer": "Џефри Хинтон",
+    "wrong": [
+      "Стивен Хокинг",
+      "Марија Кири",
+      "Исак Њутн"
+    ],
+    "explanation": "Ја подели со Џон Хопфилд.",
+    "en": {
+      "question": "Which of these scientists won the 2024 Nobel Prize in Physics for contributions to neural networks?",
+      "answer": "Geoffrey Hinton",
+      "wrong": [
+        "Stephen Hawking",
+        "Marie Curie",
+        "Isaac Newton"
+      ],
+      "explanation": "He shared it with John Hopfield."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Зошто невронските мрежи станаа популарни дури по 2010, иако идејата е стара?",
+    "answer": "Дотогаш немало доволно податоци и моќни компјутери",
+    "wrong": [
+      "Идејата дотогаш била тајна",
+      "Претходно било забрането со закон",
+      "Немало интернет пребарувачи"
+    ],
+    "explanation": "Дури тогаш се споиле големи збирки податоци и брзи графички процесори.",
+    "en": {
+      "question": "Why did neural networks become popular only after 2010 although the idea is old?",
+      "answer": "There was not enough data or computing power before",
+      "wrong": [
+        "The idea had been secret",
+        "It was previously forbidden by law",
+        "There were no search engines"
+      ],
+      "explanation": "Large datasets and fast graphics processors came together."
+    }
+  },
+  {
+    "category": "Едноставни пресметки",
+    "question": "Неврон со влез 4, тежина 0,5 и без поместување. Колкав е збирот?",
+    "answer": "2",
+    "wrong": [
+      "4,5",
+      "8",
+      "0,5"
+    ],
+    "explanation": "4 · 0,5 = 2.",
+    "en": {
+      "question": "A neuron with input 4, weight 0.5 and no bias. What is the sum?",
+      "answer": "2",
+      "wrong": [
+        "4.5",
+        "8",
+        "0.5"
+      ],
+      "explanation": "4 · 0.5 = 2."
+    }
+  },
+  {
+    "category": "Едноставни пресметки",
+    "question": "Влезови 1, 1, 1 со тежини 2, 3, −5. Колкав е збирот?",
+    "answer": "0",
+    "wrong": [
+      "10",
+      "5",
+      "−10"
+    ],
+    "explanation": "2 + 3 − 5 = 0.",
+    "en": {
+      "question": "Inputs 1, 1, 1 with weights 2, 3, −5. What is the sum?",
+      "answer": "0",
+      "wrong": [
+        "10",
+        "5",
+        "−10"
+      ],
+      "explanation": "2 + 3 − 5 = 0."
+    }
+  },
+  {
+    "category": "Едноставни пресметки",
+    "question": "Мрежа има слоеви со 5, 8 и 2 неврони. Колку неврони има во скриениот слој?",
+    "answer": "8",
+    "wrong": [
+      "5",
+      "2",
+      "15"
+    ],
+    "explanation": "Средниот слој е скриен, а првиот и последниот се влез и излез.",
+    "en": {
+      "question": "A network has layers of 5, 8 and 2 neurons. How many neurons are in the hidden layer?",
+      "answer": "8",
+      "wrong": [
+        "5",
+        "2",
+        "15"
+      ],
+      "explanation": "The middle layer is hidden; the first and last are input and output."
+    }
+  },
+  {
+    "category": "Едноставни пресметки",
+    "question": "Слика во боја 10 × 10 има три вредности за секоја точка. Колку влезни вредности има?",
+    "answer": "300",
+    "wrong": [
+      "100",
+      "30",
+      "103"
+    ],
+    "explanation": "10 · 10 · 3 = 300, за црвена, зелена и сина.",
+    "en": {
+      "question": "A 10 × 10 colour image has three values per pixel. How many input values are there?",
+      "answer": "300",
+      "wrong": [
+        "100",
+        "30",
+        "103"
+      ],
+      "explanation": "10 · 10 · 3 = 300, for red, green and blue."
+    }
+  },
+  {
+    "category": "Едноставни пресметки",
+    "question": "Мрежа што предвидува една температура треба да има колку излезни неврони?",
+    "answer": "1",
+    "wrong": [
+      "10",
+      "24",
+      "365"
+    ],
+    "explanation": "Бараме само еден број.",
+    "en": {
+      "question": "A network predicting a single temperature needs how many output neurons?",
+      "answer": "1",
+      "wrong": [
+        "10",
+        "24",
+        "365"
+      ],
+      "explanation": "We want only one number."
+    }
+  },
+  {
+    "category": "Едноставни пресметки",
+    "question": "Неврон одлучува дали да излезеш: сонце (тежина 3), работа (тежина −5). Има и сонце и работа. Каков е збирот?",
+    "answer": "−2",
+    "wrong": [
+      "8",
+      "2",
+      "−8"
+    ],
+    "explanation": "3 + (−5) = −2, па невронот вели „не“.",
+    "en": {
+      "question": "A neuron decides whether you go out: sun (weight 3), work (weight −5). There is both sun and work. What is the sum?",
+      "answer": "−2",
+      "wrong": [
+        "8",
+        "2",
+        "−8"
+      ],
+      "explanation": "3 + (−5) = −2, so the neuron says \"no\"."
+    }
+  },
+  {
+    "category": "Поими од практиката",
+    "question": "Што се зачувува откако мрежата ќе се обучи?",
+    "answer": "Научените тежини",
+    "wrong": [
+      "Само бројот на епохи",
+      "Сликата на екранот",
+      "Лозинката на корисникот"
+    ],
+    "explanation": "Со нив мрежата може да се користи без повторна обука.",
+    "en": {
+      "question": "What is saved after a network is trained?",
+      "answer": "The learned weights",
+      "wrong": [
+        "Only the number of epochs",
+        "The picture on the screen",
+        "The user's password"
+      ],
+      "explanation": "With them the network can be used without retraining."
+    }
+  },
+  {
+    "category": "Поими од практиката",
+    "question": "Што значи кога велат дека модел има „7 милијарди параметри“?",
+    "answer": "Има толку тежини и поместувања што се учат",
+    "wrong": [
+      "Има толку корисници што го употребуваат секој ден",
+      "Користи толку компјутери во еден центар",
+      "Знае толку зборови на секој јазик"
+    ],
+    "explanation": "Повеќе параметри бараат повеќе меморија и пресметки.",
+    "en": {
+      "question": "What does it mean that a model has \"7 billion parameters\"?",
+      "answer": "It has that many learned weights and biases",
+      "wrong": [
+        "It has that many users working with it every day",
+        "It uses that many computers in one centre",
+        "It knows that many words in each language"
+      ],
+      "explanation": "More parameters need more memory and computation."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Лозинки и најава",
+    "question": "Која лозинка е најсилна?",
+    "answer": "Kafe!Reka7-Oblak_Voz",
+    "wrong": [
+      "12345678",
+      "marija2005",
+      "qwerty"
+    ],
+    "explanation": "Должината е најважна: повеќе случајни зборови тешко се погодуваат.",
+    "en": {
+      "question": "Which password is the strongest?",
+      "answer": "Coffee!River7-Cloud_Train",
+      "wrong": [
+        "12345678",
+        "maria2005",
+        "qwerty"
+      ],
+      "explanation": "Length matters most: several random words are hard to guess."
+    }
+  },
+  {
+    "category": "Лозинки и најава",
+    "question": "Зошто не треба иста лозинка на повеќе сајтови?",
+    "answer": "Ако протече од еден, напаѓачот ќе ја проба на другите",
+    "wrong": [
+      "Прелистувачот не може да зачува две исти лозинки",
+      "Лозинката станува послаба со секоја најава",
+      "Сајтовите автоматски ги споредуваат лозинките"
+    ],
+    "explanation": "Ваквиот напад се вика „полнење акредитиви“ (credential stuffing).",
+    "en": {
+      "question": "Why should you not use the same password on several sites?",
+      "answer": "If one leaks it, attackers will try it on the others",
+      "wrong": [
+        "The browser cannot save two identical passwords",
+        "A password gets weaker with every login",
+        "Sites automatically compare passwords with each other"
+      ],
+      "explanation": "This attack is called credential stuffing."
+    }
+  },
+  {
+    "category": "Лозинки и најава",
+    "question": "Што е двофакторска автентикација?",
+    "answer": "Најава со лозинка и уште еден доказ, на пример код од телефон",
+    "wrong": [
+      "Најава во која лозинката мора да се внесе двапати по ред",
+      "Лозинка составена од најмалку два различни збора",
+      "Најава со иста сметка од два различни уреда"
+    ],
+    "explanation": "И ако некој ја дознае лозинката, му недостига вториот доказ.",
+    "en": {
+      "question": "What is two-factor authentication?",
+      "answer": "Logging in with a password plus another proof, such as a phone code",
+      "wrong": [
+        "Logging in by typing the password twice in a row",
+        "A password made of at least two different words",
+        "Using the same account on two different devices"
+      ],
+      "explanation": "Even if someone learns the password, they lack the second proof."
+    }
+  },
+  {
+    "category": "Лозинки и најава",
+    "question": "За што служи менаџер на лозинки?",
+    "answer": "Чува и создава силни различни лозинки",
+    "wrong": [
+      "Ги погодува туѓите лозинки",
+      "Ги прикажува лозинките на сите корисници",
+      "Ја менува лозинката на Wi-Fi секој ден"
+    ],
+    "explanation": "Треба да се памети само една главна лозинка.",
+    "en": {
+      "question": "What is a password manager for?",
+      "answer": "It stores and creates strong, different passwords",
+      "wrong": [
+        "It guesses other people's passwords",
+        "It shows the passwords of all users",
+        "It changes the Wi-Fi password daily"
+      ],
+      "explanation": "You need to remember only one master password."
+    }
+  },
+  {
+    "category": "Лозинки и најава",
+    "question": "„Поддршка“ ти се јавува и го бара кодот што штотуку стигна на телефон. Што правиш?",
+    "answer": "Не го кажувам и ја прекинувам врската",
+    "wrong": [
+      "Го кажувам, бидејќи се од поддршка",
+      "Кажувам само половина од кодот",
+      "Го праќам со СМС"
+    ],
+    "explanation": "Вистинска поддршка никогаш не бара код за најава.",
+    "en": {
+      "question": "\"Support\" calls and asks for the code that just arrived on your phone. What do you do?",
+      "answer": "Do not tell it and hang up",
+      "wrong": [
+        "Tell it, because they are support",
+        "Tell only half of the code",
+        "Send it by text message"
+      ],
+      "explanation": "Real support never asks for a login code."
+    }
+  },
+  {
+    "category": "Лозинки и најава",
+    "question": "Кој пример е биометриска најава?",
+    "answer": "Отпечаток од прст",
+    "wrong": [
+      "ПИН-код",
+      "Прашање за име на милениче",
+      "Картичка"
+    ],
+    "explanation": "Биометриски се и препознавање на лице и шара на око.",
+    "en": {
+      "question": "Which is an example of biometric login?",
+      "answer": "A fingerprint",
+      "wrong": [
+        "A PIN code",
+        "A question about a pet's name",
+        "A card"
+      ],
+      "explanation": "Face and iris recognition are also biometric."
+    }
+  },
+  {
+    "category": "Лозинки и најава",
+    "question": "Каде НЕ треба да се чува лозинка?",
+    "answer": "На ливче залепено на мониторот",
+    "wrong": [
+      "Во менаџер на лозинки",
+      "Во сопствената глава",
+      "Во заклучен сеф"
+    ],
+    "explanation": "Секој што минува може да ја прочита.",
+    "en": {
+      "question": "Where should a password NOT be kept?",
+      "answer": "On a note stuck to the monitor",
+      "wrong": [
+        "In a password manager",
+        "In your own head",
+        "In a locked safe"
+      ],
+      "explanation": "Anyone passing by can read it."
+    }
+  },
+  {
+    "category": "Лозинки и најава",
+    "question": "Што е напад со груба сила (brute force)?",
+    "answer": "Пробање на многу лозинки една по друга",
+    "wrong": [
+      "Кршење на врата од канцеларија",
+      "Праќање тешки датотеки",
+      "Викање на корисникот"
+    ],
+    "explanation": "Затоа сајтовите ја заклучуваат сметката по неколку неуспешни обиди.",
+    "en": {
+      "question": "What is a brute-force attack?",
+      "answer": "Trying many passwords one after another",
+      "wrong": [
+        "Breaking an office door",
+        "Sending heavy files",
+        "Shouting at the user"
+      ],
+      "explanation": "That is why sites lock an account after several failed attempts."
+    }
+  },
+  {
+    "category": "Измами",
+    "question": "Што е фишинг?",
+    "answer": "Лажна порака што сака да извлече лозинка или податоци",
+    "wrong": [
+      "Програма што ја забавува интернет-врската на жртвата",
+      "Собирање јавни податоци од социјалните мрежи",
+      "Реклама што сама се отвора во нов прозорец"
+    ],
+    "explanation": "Пораките често личат на банка, пошта или познат сајт.",
+    "en": {
+      "question": "What is phishing?",
+      "answer": "A fake message trying to extract a password or data",
+      "wrong": [
+        "A program that slows down the victim's connection",
+        "Collecting public data from social networks",
+        "An advert that opens itself in a new window"
+      ],
+      "explanation": "The messages often look like a bank, the post office or a well-known site."
+    }
+  },
+  {
+    "category": "Измами",
+    "question": "Кој знак најмногу укажува на фишинг?",
+    "answer": "Итно барање да кликнеш и да внесеш лозинка",
+    "wrong": [
+      "Порака со твоето име и презиме од позната адреса",
+      "Порака без слики",
+      "Порака пристигната наутро"
+    ],
+    "explanation": "Страв и брзање се чести трикови за да не размислуваш.",
+    "en": {
+      "question": "Which sign points most to phishing?",
+      "answer": "An urgent demand to click and enter a password",
+      "wrong": [
+        "A message with your name from a known address",
+        "A message without pictures",
+        "A message received in the morning"
+      ],
+      "explanation": "Fear and haste are common tricks to stop you thinking."
+    }
+  },
+  {
+    "category": "Измами",
+    "question": "Која адреса најверојатно е лажна за банката „Пример банка“ (primerbanka.mk)?",
+    "answer": "primerbanka.mk.najava-info.com",
+    "wrong": [
+      "www.primerbanka.mk",
+      "primerbanka.mk/najava",
+      "e.primerbanka.mk"
+    ],
+    "explanation": "Вистинскиот домен е последниот дел пред првата коса црта, тука najava-info.com.",
+    "en": {
+      "question": "Which address is most likely fake for the bank at examplebank.com?",
+      "answer": "examplebank.com.login-info.net",
+      "wrong": [
+        "www.examplebank.com",
+        "examplebank.com/login",
+        "my.examplebank.com"
+      ],
+      "explanation": "The real domain is the last part before the first slash, here login-info.net."
+    }
+  },
+  {
+    "category": "Измами",
+    "question": "Пријател на мрежа ти праќа „Ти ли си на ова видео?“ со чудна врска. Што е најразумно?",
+    "answer": "Да го прашам на друг начин дали тој ја пратил",
+    "wrong": [
+      "Да кликнам, бидејќи е пријател",
+      "Да ја препратам на други",
+      "Да внесам лозинка за да видам"
+    ],
+    "explanation": "Неговата сметка може да е украдена.",
+    "en": {
+      "question": "A friend online sends \"Is this you in the video?\" with a strange link. What is most sensible?",
+      "answer": "Ask them another way whether they sent it",
+      "wrong": [
+        "Click, because it is a friend",
+        "Forward it to others",
+        "Enter my password to see it"
+      ],
+      "explanation": "Their account may have been stolen."
+    }
+  },
+  {
+    "category": "Измами",
+    "question": "Порака вели дека си добил телефон на игра во која не си учествувал. Што е тоа?",
+    "answer": "Измама",
+    "wrong": [
+      "Среќен случај",
+      "Грешка на операторот",
+      "Рекламна попустливост"
+    ],
+    "explanation": "Обично бараат „мала такса за достава“ и број на картичка.",
+    "en": {
+      "question": "A message says you won a phone in a contest you never entered. What is it?",
+      "answer": "A scam",
+      "wrong": [
+        "A lucky chance",
+        "The operator's mistake",
+        "A discount advert"
+      ],
+      "explanation": "They usually ask for a \"small delivery fee\" and a card number."
+    }
+  },
+  {
+    "category": "Измами",
+    "question": "Што е социјален инженеринг?",
+    "answer": "Манипулирање со луѓе за да откријат податоци",
+    "wrong": [
+      "Дизајнирање апликации за социјални мрежи",
+      "Анализа на врските меѓу корисници на мрежа",
+      "Обука на вработените за тимска работа"
+    ],
+    "explanation": "Напаѓачот ја користи довербата, а не техничка дупка.",
+    "en": {
+      "question": "What is social engineering?",
+      "answer": "Manipulating people into revealing information",
+      "wrong": [
+        "Designing apps for social networks",
+        "Analysing links between users of a network",
+        "Training employees in teamwork"
+      ],
+      "explanation": "The attacker exploits trust rather than a technical hole."
+    }
+  },
+  {
+    "category": "Измами",
+    "question": "Наоѓаш USB пред зградата на фирмата. Што е најбезбедно?",
+    "answer": "Да го предадам на ИТ-службата без да го вклучам",
+    "wrong": [
+      "Да го вклучам за да најдам чиј е",
+      "Да го форматирам дома",
+      "Да му го дадам на колега да провери"
+    ],
+    "explanation": "Напаѓачи намерно оставаат USB со злонамерна програма.",
+    "en": {
+      "question": "You find a USB stick in front of the company building. What is safest?",
+      "answer": "Hand it to IT without plugging it in",
+      "wrong": [
+        "Plug it in to find the owner",
+        "Format it at home",
+        "Give it to a colleague to check"
+      ],
+      "explanation": "Attackers deliberately leave USB sticks with malware."
+    }
+  },
+  {
+    "category": "Злонамерен софтвер",
+    "question": "Што е злонамерен софтвер (malware)?",
+    "answer": "Програма направена да нанесе штета или да краде",
+    "wrong": [
+      "Програма што содржи случајни грешки во кодот",
+      "Стара програма за која нема повеќе надградби",
+      "Програма инсталирана без администраторски права"
+    ],
+    "explanation": "Опфаќа вируси, црви, тројанци и уценувачки софтвер.",
+    "en": {
+      "question": "What is malware?",
+      "answer": "Software made to cause harm or steal",
+      "wrong": [
+        "A program with accidental bugs in its code",
+        "An old program that no longer gets updates",
+        "A program installed without administrator rights"
+      ],
+      "explanation": "It includes viruses, worms, trojans and ransomware."
+    }
+  },
+  {
+    "category": "Злонамерен софтвер",
+    "question": "Што прави уценувачкиот софтвер (ransomware)?",
+    "answer": "Ги шифрира датотеките и бара пари",
+    "wrong": [
+      "Прикажува забавни пораки",
+      "Го забрзува компјутерот",
+      "Ги чисти старите датотеки"
+    ],
+    "explanation": "Најдобра заштита е резервна копија што не е постојано поврзана.",
+    "en": {
+      "question": "What does ransomware do?",
+      "answer": "It encrypts files and demands money",
+      "wrong": [
+        "It shows funny messages",
+        "It speeds up the computer",
+        "It cleans old files"
+      ],
+      "explanation": "The best protection is a backup that is not always connected."
+    }
+  },
+  {
+    "category": "Злонамерен софтвер",
+    "question": "Зошто тројанецот го добил тоа име?",
+    "answer": "Се крие како корисна програма, како коњот во легендата",
+    "wrong": [
+      "Првпат бил откриен во древната Троја во Турција",
+      "Секогаш напаѓа три компјутери истовремено",
+      "Се состои од три одделни датотеки со исто име"
+    ],
+    "explanation": "Корисникот самиот го инсталира, мислејќи дека е нешто друго.",
+    "en": {
+      "question": "How did the trojan get its name?",
+      "answer": "It hides as a useful program, like the horse in the legend",
+      "wrong": [
+        "It was first discovered near ancient Troy in Turkey",
+        "It always attacks three computers at once",
+        "It consists of three separate files with one name"
+      ],
+      "explanation": "The user installs it themselves, thinking it is something else."
+    }
+  },
+  {
+    "category": "Злонамерен софтвер",
+    "question": "Што прави антивирусот?",
+    "answer": "Открива и отстранува познати закани",
+    "wrong": [
+      "Го спречува прегревањето на компјутерот",
+      "Ги враќа избришаните фотографии",
+      "Ја зголемува меморијата"
+    ],
+    "explanation": "Мора редовно да се надградува за да препознава нови закани.",
+    "en": {
+      "question": "What does an antivirus do?",
+      "answer": "It detects and removes known threats",
+      "wrong": [
+        "It prevents the computer from overheating",
+        "It restores deleted photos",
+        "It increases memory"
+      ],
+      "explanation": "It must be updated regularly to recognise new threats."
+    }
+  },
+  {
+    "category": "Злонамерен софтвер",
+    "question": "Што прави програма од типот keylogger?",
+    "answer": "Запишува што се пишува на тастатурата",
+    "wrong": [
+      "Ги чува лозинките во шифрирана датотека",
+      "Ги менува местата на копчињата на тастатурата",
+      "Го заклучува компјутерот по неколку грешки"
+    ],
+    "explanation": "Така се крадат лозинки и броеви на картички.",
+    "en": {
+      "question": "What does a keylogger do?",
+      "answer": "It records what is typed on the keyboard",
+      "wrong": [
+        "It keeps passwords in an encrypted file",
+        "It swaps the positions of keyboard keys",
+        "It locks the computer after several mistakes"
+      ],
+      "explanation": "Passwords and card numbers are stolen this way."
+    }
+  },
+  {
+    "category": "Злонамерен софтвер",
+    "question": "По што црвот се разликува од вирусот?",
+    "answer": "Сам се шири низ мрежата",
+    "wrong": [
+      "Напаѓа само телефони",
+      "Не прави никаква штета",
+      "Работи само со USB"
+    ],
+    "explanation": "Вирусот обично чека корисникот да отвори заразена датотека.",
+    "en": {
+      "question": "How does a worm differ from a virus?",
+      "answer": "It spreads through the network by itself",
+      "wrong": [
+        "It attacks only phones",
+        "It does no harm at all",
+        "It works only through USB"
+      ],
+      "explanation": "A virus usually waits for the user to open an infected file."
+    }
+  },
+  {
+    "category": "Злонамерен софтвер",
+    "question": "Бесплатна „пробиена“ верзија на скапа програма бара да се исклучи антивирусот. Зошто е тоа лош знак?",
+    "answer": "Веројатно содржи злонамерен код",
+    "wrong": [
+      "Програмата ќе работи побавно",
+      "Антивирусот ќе се избрише",
+      "Ќе се потроши интернетот"
+    ],
+    "explanation": "Барањето да се исклучи заштитата е типично за тројанци.",
+    "en": {
+      "question": "A free \"cracked\" version of an expensive program asks you to turn off the antivirus. Why is this a bad sign?",
+      "answer": "It probably contains malicious code",
+      "wrong": [
+        "The program will run slower",
+        "The antivirus will be deleted",
+        "It will use up the internet"
+      ],
+      "explanation": "Asking to disable protection is typical of trojans."
+    }
+  },
+  {
+    "category": "Приватност",
+    "question": "Што од ова е најризично да се објави јавно?",
+    "answer": "Слика од лична карта",
+    "wrong": [
+      "Омилена песна",
+      "Слика од планина",
+      "Рецепт за торта"
+    ],
+    "explanation": "Со податоците од неа некој може да се претстави како тебе.",
+    "en": {
+      "question": "Which of these is riskiest to post publicly?",
+      "answer": "A photo of your ID card",
+      "wrong": [
+        "A favourite song",
+        "A picture of a mountain",
+        "A cake recipe"
+      ],
+      "explanation": "Someone could use the data to impersonate you."
+    }
+  },
+  {
+    "category": "Приватност",
+    "question": "Зошто е ризично да објавиш „Две недели сум на одмор“ со адресата на домот?",
+    "answer": "Крадците дознаваат дека станот е празен",
+    "wrong": [
+      "Хотелот ќе ја откаже резервацијата",
+      "Интернетот ќе се забави",
+      "Пријателите ќе се налутат"
+    ],
+    "explanation": "Фотографиите од одмор побезбедно е да се објават по враќањето.",
+    "en": {
+      "question": "Why is it risky to post \"On holiday for two weeks\" together with your home address?",
+      "answer": "Burglars learn that the flat is empty",
+      "wrong": [
+        "The hotel will cancel the booking",
+        "The internet will slow down",
+        "Friends will get angry"
+      ],
+      "explanation": "It is safer to post holiday photos after returning."
+    }
+  },
+  {
+    "category": "Приватност",
+    "question": "Апликација за батериска ламба бара пристап до контакти и пораки. Што покажува тоа?",
+    "answer": "Бара повеќе дозволи отколку што ѝ требаат",
+    "wrong": [
+      "Апликацијата ќе работи и без интернет",
+      "Вообичаено е секоја апликација да ги бара",
+      "Телефонот има застарен оперативен систем"
+    ],
+    "explanation": "Треба да се одбие или да се избере друга апликација.",
+    "en": {
+      "question": "A flashlight app asks for access to contacts and messages. What does this show?",
+      "answer": "It asks for more permissions than it needs",
+      "wrong": [
+        "The app will also work offline",
+        "It is normal for every app to ask for them",
+        "The phone has an outdated operating system"
+      ],
+      "explanation": "Refuse, or choose another app."
+    }
+  },
+  {
+    "category": "Приватност",
+    "question": "Што останува од тебе кога користиш интернет?",
+    "answer": "Дигитален отпечаток",
+    "wrong": [
+      "Дигитален потпис",
+      "Дигитален сертификат",
+      "Дигитален клуч"
+    ],
+    "explanation": "Тоа се објави, пребарувања и податоци што сајтовите ги чуваат.",
+    "en": {
+      "question": "What do you leave behind when using the internet?",
+      "answer": "A digital footprint",
+      "wrong": [
+        "A digital signature",
+        "A digital certificate",
+        "A digital key"
+      ],
+      "explanation": "It consists of posts, searches and data that sites keep."
+    }
+  },
+  {
+    "category": "Приватност",
+    "question": "Што прави приватниот (инкогнито) режим на прелистувачот?",
+    "answer": "Не ја чува историјата на тој компјутер",
+    "wrong": [
+      "Те прави невидлив за сите сајтови",
+      "Ја шифрира целата врска",
+      "Ги блокира сите вируси"
+    ],
+    "explanation": "Сајтовите и операторот сè уште може да ја видат посетата.",
+    "en": {
+      "question": "What does a browser's private (incognito) mode do?",
+      "answer": "It does not keep history on that computer",
+      "wrong": [
+        "It makes you invisible to all sites",
+        "It encrypts the entire connection",
+        "It blocks all viruses"
+      ],
+      "explanation": "Sites and the provider can still see the visit."
+    }
+  },
+  {
+    "category": "Приватност",
+    "question": "Како се вика законот на ЕУ за заштита на лични податоци?",
+    "answer": "GDPR",
+    "wrong": [
+      "HTTPS",
+      "NATO",
+      "ISO"
+    ],
+    "explanation": "Важи од мај 2018 година и им дава на граѓаните право на увид и бришење.",
+    "en": {
+      "question": "What is the EU law on personal data protection called?",
+      "answer": "GDPR",
+      "wrong": [
+        "HTTPS",
+        "NATO",
+        "ISO"
+      ],
+      "explanation": "It has applied since May 2018 and gives citizens the right of access and erasure."
+    }
+  },
+  {
+    "category": "Заштита на уреди",
+    "question": "Го изгуби телефонот. Што најмногу го штити она што е во него?",
+    "answer": "Заклучување со ПИН или отпечаток",
+    "wrong": [
+      "Исклучен Bluetooth и ниска осветленост",
+      "Инсталиран антивирус без лозинка",
+      "Скриени икони на главниот екран"
+    ],
+    "explanation": "Без заклучување секој може да ги отвори пораките и банката.",
+    "en": {
+      "question": "You lost your phone. What protects its contents most?",
+      "answer": "A PIN or fingerprint lock",
+      "wrong": [
+        "Bluetooth off and low brightness",
+        "An installed antivirus without a password",
+        "Hidden icons on the home screen"
+      ],
+      "explanation": "Without a lock anyone can open your messages and bank."
+    }
+  },
+  {
+    "category": "Заштита на уреди",
+    "question": "Што значи резервна копија по правилото 3-2-1?",
+    "answer": "Три копии, на два вида медиум, едната на друго место",
+    "wrong": [
+      "Три диска, два компјутера, еден корисник",
+      "Копија на три, два и еден ден",
+      "Три лозинки за две сметки"
+    ],
+    "explanation": "Така и при пожар или кражба останува барем една копија.",
+    "en": {
+      "question": "What does the 3-2-1 backup rule mean?",
+      "answer": "Three copies, on two media, one in another place",
+      "wrong": [
+        "Three disks, two computers, one user",
+        "A copy every three, two and one days",
+        "Three passwords for two accounts"
+      ],
+      "explanation": "Even after a fire or theft at least one copy remains."
+    }
+  },
+  {
+    "category": "Заштита на уреди",
+    "question": "Зошто не треба да се одложуваат безбедносните надградби?",
+    "answer": "Напаѓачите брзо ги користат објавените пропусти",
+    "wrong": [
+      "По една недела надградбата се брише",
+      "Надградбата станува поскапа",
+      "Екранот останува заклучен"
+    ],
+    "explanation": "По објавата пропустот е јавно познат, па непоправените уреди се лесна цел.",
+    "en": {
+      "question": "Why should security updates not be postponed?",
+      "answer": "Attackers quickly exploit published flaws",
+      "wrong": [
+        "After a week the update is deleted",
+        "The update becomes more expensive",
+        "The screen stays locked"
+      ],
+      "explanation": "Once published, a flaw is public knowledge, so unpatched devices are easy targets."
+    }
+  },
+  {
+    "category": "Заштита на уреди",
+    "question": "Што прво правиш со нов рутер?",
+    "answer": "Ја менувам фабричката администраторска лозинка",
+    "wrong": [
+      "Го исклучувам шифрирањето за побрз интернет",
+      "Го менувам само името на мрежата",
+      "Ја оставам фабричката лозинка за да не ја заборавам"
+    ],
+    "explanation": "Фабричките лозинки се јавно познати за секој модел.",
+    "en": {
+      "question": "What do you do first with a new router?",
+      "answer": "Change the factory administrator password",
+      "wrong": [
+        "Turn off encryption for faster internet",
+        "Change only the name of the network",
+        "Keep the factory password so I do not forget it"
+      ],
+      "explanation": "Factory passwords are publicly known for every model."
+    }
+  },
+  {
+    "category": "Заштита на уреди",
+    "question": "Што значи катанчето во прелистувачот?",
+    "answer": "Врската со сајтот е шифрирана",
+    "wrong": [
+      "Сајтот е проверен од полиција",
+      "На сајтот нема измама",
+      "Сајтот е затворен"
+    ],
+    "explanation": "И измамнички сајт може да има катанче, па се проверува и адресата.",
+    "en": {
+      "question": "What does the padlock in the browser mean?",
+      "answer": "The connection to the site is encrypted",
+      "wrong": [
+        "The site has been checked by the police",
+        "There is no scam on the site",
+        "The site is closed"
+      ],
+      "explanation": "A scam site can also have a padlock, so check the address too."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кои се трите основни цели на безбедноста?",
+    "answer": "Доверливост, интегритет и достапност",
+    "wrong": [
+      "Брзина, цена и изглед",
+      "Лозинка, ПИН и картичка",
+      "Хардвер, софтвер и мрежа"
+    ],
+    "explanation": "На англиски се означуваат со кратенката CIA.",
+    "en": {
+      "question": "What are the three basic goals of security?",
+      "answer": "Confidentiality, integrity and availability",
+      "wrong": [
+        "Speed, price and appearance",
+        "Password, PIN and card",
+        "Hardware, software and network"
+      ],
+      "explanation": "They are known by the abbreviation CIA."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Серверот на училиштето е преплавен со барања и никој не може да го отвори. Која цел е прекршена?",
+    "answer": "Достапност",
+    "wrong": [
+      "Доверливост",
+      "Интегритет",
+      "Приватност"
+    ],
+    "explanation": "Податоците не се украдени ни сменети, но не може да се пристапи до нив.",
+    "en": {
+      "question": "A school server is flooded with requests and nobody can open it. Which goal is violated?",
+      "answer": "Availability",
+      "wrong": [
+        "Confidentiality",
+        "Integrity",
+        "Privacy"
+      ],
+      "explanation": "Data was neither stolen nor changed, but it cannot be reached."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Ученик ја сменил својата оценка во системот. Која цел е прекршена?",
+    "answer": "Интегритет",
+    "wrong": [
+      "Достапност",
+      "Доверливост",
+      "Анонимност"
+    ],
+    "explanation": "Интегритет значи дека податоците се точни и не се неовластено менувани.",
+    "en": {
+      "question": "A student changed their own grade in the system. Which goal is violated?",
+      "answer": "Integrity",
+      "wrong": [
+        "Availability",
+        "Confidentiality",
+        "Anonymity"
+      ],
+      "explanation": "Integrity means data is correct and not changed without permission."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што прави етички хакер?",
+    "answer": "Со дозвола бара пропусти за да се поправат",
+    "wrong": [
+      "Краде податоци, но не ги продава на никого",
+      "Напаѓа само компании што лошо се однесуваат",
+      "Ги објавува пропустите без да ја извести фирмата"
+    ],
+    "explanation": "Без дозвола истото дејство е кривично дело.",
+    "en": {
+      "question": "What does an ethical hacker do?",
+      "answer": "Looks for flaws with permission so they can be fixed",
+      "wrong": [
+        "Steals data but does not sell it to anyone",
+        "Attacks only companies that behave badly",
+        "Publishes flaws without informing the company"
+      ],
+      "explanation": "Without permission the same act is a crime."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што прави шифрирањето?",
+    "answer": "Ја претвора пораката во облик нечитлив без клуч",
+    "wrong": [
+      "Ја скратува пораката за да зафаќа помалку место",
+      "Ја дели пораката на повеќе делови за праќање",
+      "Ја брише пораката откако ќе биде прочитана"
+    ],
+    "explanation": "Само оној што го има клучот може да ја прочита.",
+    "en": {
+      "question": "What does encryption do?",
+      "answer": "It turns a message into a form unreadable without a key",
+      "wrong": [
+        "It shortens a message so it takes less space",
+        "It splits a message into several parts for sending",
+        "It deletes a message once it has been read"
+      ],
+      "explanation": "Only someone with the key can read it."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Во Цезаровата шифра со поместување 3 (латиница), што станува „A“?",
+    "answer": "D",
+    "wrong": [
+      "C",
+      "B",
+      "X"
+    ],
+    "explanation": "A → B → C → D: се оди три букви напред.",
+    "en": {
+      "question": "In a Caesar cipher with a shift of 3, what does \"A\" become?",
+      "answer": "D",
+      "wrong": [
+        "C",
+        "B",
+        "X"
+      ],
+      "explanation": "A → B → C → D: three letters forward."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кому во компанијата прво треба да пријавиш сомнителна порака?",
+    "answer": "На ИТ-службата или одделот за безбедност",
+    "wrong": [
+      "На сите колеги со препраќање",
+      "На испраќачот на пораката",
+      "На никого, доволно е да се избрише"
+    ],
+    "explanation": "Препраќањето може да ја прошири заканата.",
+    "en": {
+      "question": "Whom in a company should you tell first about a suspicious message?",
+      "answer": "The IT service or security team",
+      "wrong": [
+        "All colleagues, by forwarding it",
+        "The sender of the message",
+        "Nobody, deleting it is enough"
+      ],
+      "explanation": "Forwarding could spread the threat."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој од овие е пример за вишинг (vishing)?",
+    "answer": "Лажен телефонски повик „од банката“",
+    "wrong": [
+      "Лажна веб-продавница",
+      "Заразен USB",
+      "Украден лаптоп"
+    ],
+    "explanation": "Името доаѓа од „voice phishing“, односно фишинг со глас.",
+    "en": {
+      "question": "Which of these is an example of vishing?",
+      "answer": "A fake phone call \"from the bank\"",
+      "wrong": [
+        "A fake online shop",
+        "An infected USB stick",
+        "A stolen laptop"
+      ],
+      "explanation": "The name comes from \"voice phishing\"."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Продавач на оглас бара уплата однапред и одбива преземање во живо. Што е ова?",
+    "answer": "Чест знак за измама",
+    "wrong": [
+      "Вообичаена постапка",
+      "Доказ дека стоката е добра",
+      "Законска обврска"
+    ],
+    "explanation": "Побезбедно е плаќање при преземање или преку платформа со заштита.",
+    "en": {
+      "question": "A seller in an advert demands payment upfront and refuses to meet in person. What is this?",
+      "answer": "A common sign of a scam",
+      "wrong": [
+        "The usual procedure",
+        "Proof that the goods are good",
+        "A legal requirement"
+      ],
+      "explanation": "Paying on collection or through a protected platform is safer."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што треба прво да направиш ако си ја внел лозинката на лажен сајт?",
+    "answer": "Веднаш да ја смениш лозинката на вистинскиот сајт",
+    "wrong": [
+      "Да почекаш да видиш дали ќе се случи нешто сомнително",
+      "Да го избришеш прелистувачот и да го инсталираш повторно",
+      "Да ја избришеш пораката и да не кажеш никому"
+    ],
+    "explanation": "Потоа провери ги најавените уреди и вклучи двофакторска заштита.",
+    "en": {
+      "question": "What should you do first if you entered your password on a fake site?",
+      "answer": "Change the password on the real site at once",
+      "wrong": [
+        "Wait to see whether anything suspicious happens",
+        "Delete the browser and install it again",
+        "Delete the message and tell nobody"
+      ],
+      "explanation": "Then check logged-in devices and turn on two-factor protection."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е ажурна, а сепак неупотреблива резервна копија?",
+    "answer": "Копија што никогаш не е пробана за враќање",
+    "wrong": [
+      "Копија на надворешен диск",
+      "Копија во облак",
+      "Копија направена вчера"
+    ],
+    "explanation": "Повремено треба да се провери дали податоците навистина може да се вратат.",
+    "en": {
+      "question": "Which backup may turn out useless even though it is recent?",
+      "answer": "One whose restore has never been tested",
+      "wrong": [
+        "One on an external disk",
+        "One in the cloud",
+        "One made yesterday"
+      ],
+      "explanation": "Check from time to time that the data can really be restored."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој софтвер најчесто се користи за да се прикажуваат непосакувани реклами?",
+    "answer": "Adware",
+    "wrong": [
+      "Firmware",
+      "Hardware",
+      "Shareware"
+    ],
+    "explanation": "Често се инсталира заедно со бесплатни програми.",
+    "en": {
+      "question": "What kind of software displays unwanted adverts?",
+      "answer": "Adware",
+      "wrong": [
+        "Firmware",
+        "Hardware",
+        "Shareware"
+      ],
+      "explanation": "It is often installed together with free programs."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "QR-код е залепен врз оригиналниот на паркинг-автомат. Зошто е тоа сомнително?",
+    "answer": "Може да води кон лажна страница за плаќање",
+    "wrong": [
+      "QR-кодовите работат само во продавници",
+      "Кодот ќе го расипе телефонот",
+      "Паркингот тогаш е бесплатен"
+    ],
+    "explanation": "Пред плаќање провери ја адресата што се отвора.",
+    "en": {
+      "question": "A QR code is stuck over the original one on a parking machine. Why is this suspicious?",
+      "answer": "It may lead to a fake payment page",
+      "wrong": [
+        "QR codes work only in shops",
+        "The code will break the phone",
+        "Parking is then free"
+      ],
+      "explanation": "Check the address that opens before paying."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е сајбер-малтретирање?",
+    "answer": "Навредување и заплашување преку интернет",
+    "wrong": [
+      "Пробивање во туѓ компјутер преку мрежа",
+      "Праќање рекламни пораки до многу луѓе",
+      "Предолго користење на социјалните мрежи"
+    ],
+    "explanation": "Важно е да се зачуваат доказите и да се побара помош од возрасен.",
+    "en": {
+      "question": "What is cyberbullying?",
+      "answer": "Insulting and intimidating someone online",
+      "wrong": [
+        "Breaking into someone's computer over a network",
+        "Sending advertising messages to many people",
+        "Using social networks for too long"
+      ],
+      "explanation": "It is important to keep evidence and ask a trusted adult for help."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Зошто е подобро апликации да се преземаат од официјалната продавница?",
+    "answer": "Апликациите таму се проверуваат",
+    "wrong": [
+      "Таму сите се бесплатни",
+      "Таму се побрзи",
+      "Таму немаат реклами"
+    ],
+    "explanation": "Проверката не е совршена, но ризикот е многу помал.",
+    "en": {
+      "question": "Why is it better to download apps from the official store?",
+      "answer": "Apps there are checked",
+      "wrong": [
+        "All of them are free there",
+        "They are faster there",
+        "They have no adverts there"
+      ],
+      "explanation": "The check is not perfect, but the risk is much smaller."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Колегата гледа преку рамо додека ја внесуваш лозинката. Како се вика тоа?",
+    "answer": "Shoulder surfing",
+    "wrong": [
+      "Spam",
+      "Phishing",
+      "Backup"
+    ],
+    "explanation": "Екранот и тастатурата треба да се заштитат од погледи на јавно место.",
+    "en": {
+      "question": "A colleague looks over your shoulder while you type a password. What is this called?",
+      "answer": "Shoulder surfing",
+      "wrong": [
+        "Spam",
+        "Phishing",
+        "Backup"
+      ],
+      "explanation": "Shield your screen and keyboard from view in public places."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е спам?",
+    "answer": "Масовни непосакувани пораки",
+    "wrong": [
+      "Порака што може да се прочита само еднаш",
+      "Порака заклучена со лозинка",
+      "Автоматски одговор од сервер"
+    ],
+    "explanation": "Дел од нив содржат измами или опасни врски.",
+    "en": {
+      "question": "What is spam?",
+      "answer": "Unwanted bulk messages",
+      "wrong": [
+        "A message that can be read only once",
+        "A message locked with a password",
+        "An automatic reply from a server"
+      ],
+      "explanation": "Some of them contain scams or dangerous links."
+    }
+  }
+]

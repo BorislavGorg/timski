@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Модерна физика",
+    "question": "За кое откритие Алберт Ајнштајн ја добил Нобеловата награда за физика за 1921 година?",
+    "answer": "За објаснувањето на фотоелектричниот ефект",
+    "wrong": [
+      "За специјалната теорија на релативноста",
+      "За општата теорија на релативноста",
+      "За формулата E = m · c²"
+    ],
+    "explanation": "Наградата не е дадена за релативноста, која тогаш сè уште била предмет на расправа.",
+    "en": {
+      "question": "For which discovery did Albert Einstein receive the Nobel Prize in Physics for 1921?",
+      "answer": "For explaining the photoelectric effect",
+      "wrong": [
+        "For the special theory of relativity",
+        "For the general theory of relativity",
+        "For the formula E = m · c²"
+      ],
+      "explanation": "The prize was not given for relativity, which was still being debated at the time."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Која константа се означува со h и ја поврзува енергијата на фотонот со неговата фреквенција?",
+    "answer": "Планковата константа",
+    "wrong": [
+      "Болцмановата константа",
+      "Гравитационата константа",
+      "Ридберговата константа"
+    ],
+    "explanation": "E = h · f, а h изнесува околу 6,626 · 10⁻³⁴ J·s.",
+    "en": {
+      "question": "Which constant is written as h and links the energy of a photon to its frequency?",
+      "answer": "Planck's constant",
+      "wrong": [
+        "Boltzmann's constant",
+        "The gravitational constant",
+        "Rydberg's constant"
+      ],
+      "explanation": "E = h · f, and h is about 6.626 · 10⁻³⁴ J·s."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Кој принцип вели дека не можат истовремено точно да се знаат положбата и импулсот на честичката?",
+    "answer": "Принципот на неопределеност",
+    "wrong": [
+      "Паулиевиот принцип на исклучување",
+      "Принципот на еквивалентност",
+      "Принципот на суперпозиција"
+    ],
+    "explanation": "Принципот е една од основите на квантната механика.",
+    "en": {
+      "question": "Which principle states that the position and momentum of a particle cannot both be known exactly at the same time?",
+      "answer": "The uncertainty principle",
+      "wrong": [
+        "The Pauli exclusion principle",
+        "The equivalence principle",
+        "The superposition principle"
+      ],
+      "explanation": "The principle is one of the foundations of quantum mechanics."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Кој физичар го формулирал принципот на неопределеност во 1927 година?",
+    "answer": "Вернер Хајзенберг",
+    "wrong": [
+      "Ервин Шредингер",
+      "Нилс Бор",
+      "Макс Планк"
+    ],
+    "explanation": "Хајзенберг ја добил Нобеловата награда за физика за 1932 година.",
+    "en": {
+      "question": "Which physicist formulated the uncertainty principle in 1927?",
+      "answer": "Werner Heisenberg",
+      "wrong": [
+        "Erwin Schrödinger",
+        "Niels Bohr",
+        "Max Planck"
+      ],
+      "explanation": "Heisenberg received the Nobel Prize in Physics for 1932."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Кој физичар во 1913 година предложил модел на атомот со електрони на определени дозволени орбити?",
+    "answer": "Нилс Бор",
+    "wrong": [
+      "Ернест Радерфорд",
+      "Џозеф Џон Томсон",
+      "Џејмс Чедвик"
+    ],
+    "explanation": "Боровиот модел ги објаснил спектралните линии на водородот.",
+    "en": {
+      "question": "Which physicist proposed in 1913 a model of the atom with electrons in certain allowed orbits?",
+      "answer": "Niels Bohr",
+      "wrong": [
+        "Ernest Rutherford",
+        "Joseph John Thomson",
+        "James Chadwick"
+      ],
+      "explanation": "Bohr's model explained the spectral lines of hydrogen."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Кој опит покажал дека атомот има мало, густо и позитивно наелектризирано јадро?",
+    "answer": "Радерфордовиот опит со златна фолија",
+    "wrong": [
+      "Миликеновиот опит со капки масло",
+      "Мајкелсон–Морлиевиот опит",
+      "Опитот со двоен процеп"
+    ],
+    "explanation": "Повеќето алфа-честички минале низ фолијата, но мал дел се одбиле назад, што е можно само ако масата е собрана во мало јадро.",
+    "en": {
+      "question": "Which experiment showed that the atom has a small, dense and positively charged nucleus?",
+      "answer": "Rutherford's gold foil experiment",
+      "wrong": [
+        "Millikan's oil drop experiment",
+        "The Michelson–Morley experiment",
+        "The double-slit experiment"
+      ],
+      "explanation": "Most alpha particles passed through the foil, but a small number bounced back, which is possible only if the mass is concentrated in a small nucleus."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Кој физичар го открил неутронот во 1932 година?",
+    "answer": "Џејмс Чедвик",
+    "wrong": [
+      "Ернест Радерфорд",
+      "Енрико Ферми",
+      "Нилс Бор"
+    ],
+    "explanation": "Чедвик ја добил Нобеловата награда за физика за 1935 година.",
+    "en": {
+      "question": "Which physicist discovered the neutron in 1932?",
+      "answer": "James Chadwick",
+      "wrong": [
+        "Ernest Rutherford",
+        "Enrico Fermi",
+        "Niels Bohr"
+      ],
+      "explanation": "Chadwick received the Nobel Prize in Physics for 1935."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Кој е единствениот човек што добил Нобелова награда во две различни природни науки?",
+    "answer": "Марија Кири",
+    "wrong": [
+      "Лајнус Полинг",
+      "Џон Бардин",
+      "Фредерик Сенгер"
+    ],
+    "explanation": "Марија Кири ја добила наградата за физика (1903) и за хемија (1911); останатите добиле по две награди, но не во две различни природни науки.",
+    "en": {
+      "question": "Who is the only person to have received Nobel Prizes in two different natural sciences?",
+      "answer": "Marie Curie",
+      "wrong": [
+        "Linus Pauling",
+        "John Bardeen",
+        "Frederick Sanger"
+      ],
+      "explanation": "Marie Curie received the prizes in Physics (1903) and Chemistry (1911); the others also received two prizes each, but not in two different natural sciences."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Како се вика процесот во кој јадрото на тежок елемент се дели на две полесни јадра?",
+    "answer": "Нуклеарна фисија",
+    "wrong": [
+      "Нуклеарна фузија",
+      "Алфа-распад",
+      "Јонизација"
+    ],
+    "explanation": "Фисијата на ураниум-235 се користи во нуклеарните централи.",
+    "en": {
+      "question": "What is the process called in which the nucleus of a heavy element splits into two lighter nuclei?",
+      "answer": "Nuclear fission",
+      "wrong": [
+        "Nuclear fusion",
+        "Alpha decay",
+        "Ionisation"
+      ],
+      "explanation": "The fission of uranium-235 is used in nuclear power plants."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Кој процес ја произведува енергијата во јадрото на Сонцето?",
+    "answer": "Нуклеарна фузија на водород во хелиум",
+    "wrong": [
+      "Нуклеарна фисија на ураниум",
+      "Согорување на водород со кислород",
+      "Радиоактивен распад на радиум"
+    ],
+    "explanation": "Во јадрото на Сонцето температурата е околу 15 милиони °C.",
+    "en": {
+      "question": "Which process produces the energy in the core of the Sun?",
+      "answer": "Nuclear fusion of hydrogen into helium",
+      "wrong": [
+        "Nuclear fission of uranium",
+        "Burning of hydrogen with oxygen",
+        "Radioactive decay of radium"
+      ],
+      "explanation": "The temperature in the core of the Sun is about 15 million °C."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Колкав е полуживотот на јаглерод-14, кој се користи за датирање на археолошки наоди?",
+    "answer": "Околу 5.730 години",
+    "wrong": [
+      "Околу 57 години",
+      "Околу 1,3 милијарди години",
+      "Околу 24.000 години"
+    ],
+    "explanation": "Околу 24.000 години е полуживотот на плутониум-239, а 1,3 милијарди години на калиум-40.",
+    "en": {
+      "question": "What is the half-life of carbon-14, which is used to date archaeological finds?",
+      "answer": "About 5,730 years",
+      "wrong": [
+        "About 57 years",
+        "About 1.3 billion years",
+        "About 24,000 years"
+      ],
+      "explanation": "About 24,000 years is the half-life of plutonium-239, and 1.3 billion years that of potassium-40."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Кој вид радиоактивно зрачење се запира дури и со лист хартија?",
+    "answer": "Алфа-зрачење",
+    "wrong": [
+      "Бета-зрачење",
+      "Гама-зрачење",
+      "Неутронско зрачење"
+    ],
+    "explanation": "Алфа-честичките се јадра на хелиум и имаат многу мал дострел.",
+    "en": {
+      "question": "Which type of radioactive radiation is stopped even by a sheet of paper?",
+      "answer": "Alpha radiation",
+      "wrong": [
+        "Beta radiation",
+        "Gamma radiation",
+        "Neutron radiation"
+      ],
+      "explanation": "Alpha particles are helium nuclei and have a very short range."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Која честичка е откриена во CERN во 2012 година и го објаснува потеклото на масата на елементарните честички?",
+    "answer": "Хигсовиот бозон",
+    "wrong": [
+      "Кваркот top",
+      "Неутриното",
+      "Позитронот"
+    ],
+    "explanation": "Откритието е објавено на 4 јули 2012 година, со детекторите ATLAS и CMS.",
+    "en": {
+      "question": "Which particle was discovered at CERN in 2012 and explains the origin of the mass of elementary particles?",
+      "answer": "The Higgs boson",
+      "wrong": [
+        "The top quark",
+        "The neutrino",
+        "The positron"
+      ],
+      "explanation": "The discovery was announced on 4 July 2012, made with the ATLAS and CMS detectors."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Покрај кој град се наоѓа CERN, со Големиот хадронски судирач?",
+    "answer": "Женева",
+    "wrong": [
+      "Цирих",
+      "Лион",
+      "Минхен"
+    ],
+    "explanation": "Тунелот на судирачот е долг околу 27 km и минува под швајцарско-француската граница.",
+    "en": {
+      "question": "Near which city is CERN, home of the Large Hadron Collider?",
+      "answer": "Geneva",
+      "wrong": [
+        "Zurich",
+        "Lyon",
+        "Munich"
+      ],
+      "explanation": "The collider's tunnel is about 27 km long and passes under the Swiss–French border."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Од колку кварки е составен протонот?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "6"
+    ],
+    "explanation": "Протонот има два горни (up) и еден долен (down) кварк.",
+    "en": {
+      "question": "How many quarks make up a proton?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "6"
+      ],
+      "explanation": "A proton has two up quarks and one down quark."
+    }
+  },
+  {
+    "category": "Модерна физика",
+    "question": "Која е античестичката на електронот?",
+    "answer": "Позитрон",
+    "wrong": [
+      "Протон",
+      "Неутрино",
+      "Мион"
+    ],
+    "explanation": "Позитронот има иста маса како електронот, но позитивен полнеж.",
+    "en": {
+      "question": "What is the antiparticle of the electron?",
+      "answer": "Positron",
+      "wrong": [
+        "Proton",
+        "Neutrino",
+        "Muon"
+      ],
+      "explanation": "The positron has the same mass as the electron but a positive charge."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Што е основната претпоставка на специјалната теорија на релативноста?",
+    "answer": "Брзината на светлината во вакуум е иста за сите набљудувачи",
+    "wrong": [
+      "Времето тече исто за сите набљудувачи",
+      "Масата на телото не зависи од движењето",
+      "Гравитацијата делува моментално на секое растојание"
+    ],
+    "explanation": "Од оваа претпоставка следуваат забавувањето на времето и скратувањето на должините.",
+    "en": {
+      "question": "What is the basic assumption of the special theory of relativity?",
+      "answer": "The speed of light in a vacuum is the same for all observers",
+      "wrong": [
+        "Time passes equally for all observers",
+        "An object's mass does not depend on its motion",
+        "Gravity acts instantly at any distance"
+      ],
+      "explanation": "Time dilation and length contraction follow from this assumption."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Што се случува со времето на тело што се движи со брзина блиска до брзината на светлината, гледано од мирен набљудувач?",
+    "answer": "Тече побавно",
+    "wrong": [
+      "Тече побрзо",
+      "Целосно запира",
+      "Тече наназад"
+    ],
+    "explanation": "Оваа појава се вика дилатација на времето и е потврдена со прецизни атомски часовници.",
+    "en": {
+      "question": "What happens to time for an object moving at close to the speed of light, as seen by an observer at rest?",
+      "answer": "It passes more slowly",
+      "wrong": [
+        "It passes faster",
+        "It stops completely",
+        "It runs backwards"
+      ],
+      "explanation": "This is called time dilation and has been confirmed with precise atomic clocks."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Што е гравитацијата според општата теорија на релативноста?",
+    "answer": "Закривување на просторот-време предизвикано од масата и енергијата",
+    "wrong": [
+      "Сила што се пренесува со магнетни полиња",
+      "Притисок на светлината",
+      "Последица од вртењето на галаксиите"
+    ],
+    "explanation": "Ајнштајн ја претставил општата теорија на релативноста во 1915 година.",
+    "en": {
+      "question": "What is gravity according to the general theory of relativity?",
+      "answer": "A curvature of space-time caused by mass and energy",
+      "wrong": [
+        "A force transmitted by magnetic fields",
+        "The pressure of light",
+        "A result of the rotation of galaxies"
+      ],
+      "explanation": "Einstein presented the general theory of relativity in 1915."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Која појава, предвидена од Ајнштајн, е директно забележана за прв пат во 2015 година со детекторите LIGO?",
+    "answer": "Гравитациони бранови",
+    "wrong": [
+      "Хигсовиот бозон",
+      "Темната материја",
+      "Космичкото позадинско зрачење"
+    ],
+    "explanation": "Брановите настанале при спојување на две црни дупки, околу 1,3 милијарди години пред да стигнат до Земјата.",
+    "en": {
+      "question": "Which phenomenon predicted by Einstein was directly detected for the first time in 2015 by the LIGO detectors?",
+      "answer": "Gravitational waves",
+      "wrong": [
+        "The Higgs boson",
+        "Dark matter",
+        "Cosmic background radiation"
+      ],
+      "explanation": "The waves were created when two black holes merged, about 1.3 billion years before they reached the Earth."
+    }
+  },
+  {
+    "category": "Термодинамика",
+    "question": "Што вели вториот закон на термодинамиката?",
+    "answer": "Ентропијата на изолиран систем не се намалува",
+    "wrong": [
+      "Енергијата на изолиран систем се запазува",
+      "На апсолутна нула ентропијата на кристалот е нула",
+      "Притисокот и волуменот на гасот се обратно пропорционални"
+    ],
+    "explanation": "Затоа топлината спонтано тече само од потопло кон поладно тело.",
+    "en": {
+      "question": "What does the second law of thermodynamics state?",
+      "answer": "The entropy of an isolated system does not decrease",
+      "wrong": [
+        "The energy of an isolated system is conserved",
+        "At absolute zero the entropy of a crystal is zero",
+        "The pressure and volume of a gas are inversely proportional"
+      ],
+      "explanation": "That is why heat flows spontaneously only from a warmer to a colder object."
+    }
+  },
+  {
+    "category": "Термодинамика",
+    "question": "Кој закон вели дека при константна температура производот од притисокот и волуменот на гасот е постојан?",
+    "answer": "Бојл–Мариотовиот закон",
+    "wrong": [
+      "Шарловиот закон",
+      "Геј-Лисаковиот закон",
+      "Авогадровиот закон"
+    ],
+    "explanation": "p · V = const при T = const.",
+    "en": {
+      "question": "Which law states that at a constant temperature the product of the pressure and volume of a gas is constant?",
+      "answer": "Boyle's law",
+      "wrong": [
+        "Charles's law",
+        "Gay-Lussac's law",
+        "Avogadro's law"
+      ],
+      "explanation": "p · V = const at T = const."
+    }
+  },
+  {
+    "category": "Термодинамика",
+    "question": "Како се вика количината топлина потребна за 1 kg супстанција да се загрее за 1 K?",
+    "answer": "Специфичен топлински капацитет",
+    "wrong": [
+      "Латентна топлина",
+      "Топлинска спроводливост",
+      "Ентропија"
+    ],
+    "explanation": "Водата има многу голем специфичен топлински капацитет, околу 4.186 J/(kg·K).",
+    "en": {
+      "question": "What is the amount of heat needed to warm 1 kg of a substance by 1 K called?",
+      "answer": "Specific heat capacity",
+      "wrong": [
+        "Latent heat",
+        "Thermal conductivity",
+        "Entropy"
+      ],
+      "explanation": "Water has a very high specific heat capacity, about 4,186 J/(kg·K)."
+    }
+  },
+  {
+    "category": "Термодинамика",
+    "question": "Кој научник ја измерил механичката еквивалентност на топлината со опит во кој лопатки вртеле вода?",
+    "answer": "Џејмс Прескот Џул",
+    "wrong": [
+      "Сади Карно",
+      "Лорд Келвин",
+      "Рудолф Клаузиус"
+    ],
+    "explanation": "Опитот покажал дека механичката работа може да се претвори во точно определена количина топлина.",
+    "en": {
+      "question": "Which scientist measured the mechanical equivalent of heat in an experiment in which paddles stirred water?",
+      "answer": "James Prescott Joule",
+      "wrong": [
+        "Sadi Carnot",
+        "Lord Kelvin",
+        "Rudolf Clausius"
+      ],
+      "explanation": "The experiment showed that mechanical work can be converted into an exact amount of heat."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Кој физичар ги обединил електрицитетот, магнетизмот и светлината во четири равенки?",
+    "answer": "Џејмс Клерк Максвел",
+    "wrong": [
+      "Мајкл Фарадеј",
+      "Хајнрих Херц",
+      "Никола Тесла"
+    ],
+    "explanation": "Максвеловите равенки покажале дека светлината е електромагнетен бран.",
+    "en": {
+      "question": "Which physicist united electricity, magnetism and light in four equations?",
+      "answer": "James Clerk Maxwell",
+      "wrong": [
+        "Michael Faraday",
+        "Heinrich Hertz",
+        "Nikola Tesla"
+      ],
+      "explanation": "Maxwell's equations showed that light is an electromagnetic wave."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Кој физичар прв експериментално ги произвел и детектирал радиобрановите?",
+    "answer": "Хајнрих Херц",
+    "wrong": [
+      "Гуљелмо Маркони",
+      "Никола Тесла",
+      "Џејмс Клерк Максвел"
+    ],
+    "explanation": "Херц ги потврдил предвидувањата на Максвел кон крајот на 1880-тите.",
+    "en": {
+      "question": "Which physicist was the first to produce and detect radio waves experimentally?",
+      "answer": "Heinrich Hertz",
+      "wrong": [
+        "Guglielmo Marconi",
+        "Nikola Tesla",
+        "James Clerk Maxwell"
+      ],
+      "explanation": "Hertz confirmed Maxwell's predictions in the late 1880s."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Кој закон ја опишува силата меѓу два мирни електрични полнежи?",
+    "answer": "Кулоновиот закон",
+    "wrong": [
+      "Омовиот закон",
+      "Ленцовото правило",
+      "Био–Саваровиот закон"
+    ],
+    "explanation": "Силата е пропорционална на производот на полнежите, а обратно пропорционална на квадратот на растојанието.",
+    "en": {
+      "question": "Which law describes the force between two electric charges at rest?",
+      "answer": "Coulomb's law",
+      "wrong": [
+        "Ohm's law",
+        "Lenz's law",
+        "The Biot–Savart law"
+      ],
+      "explanation": "The force is proportional to the product of the charges and inversely proportional to the square of the distance."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Како се вика појавата кога некои материјали на многу ниска температура немаат никаков електричен отпор?",
+    "answer": "Суперспроводливост",
+    "wrong": [
+      "Суперфлуидност",
+      "Пиезоелектричност",
+      "Фероелектричност"
+    ],
+    "explanation": "Суперспроводниците се користат во силните магнети на апаратите за магнетна резонанца.",
+    "en": {
+      "question": "What is it called when some materials have no electrical resistance at all at very low temperatures?",
+      "answer": "Superconductivity",
+      "wrong": [
+        "Superfluidity",
+        "Piezoelectricity",
+        "Ferroelectricity"
+      ],
+      "explanation": "Superconductors are used in the powerful magnets of magnetic resonance imaging machines."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Кое правило вели дека индуцираната струја се спротивставува на промената што ја предизвикала?",
+    "answer": "Ленцовото правило",
+    "wrong": [
+      "Правилото на десната рака",
+      "Кирхофовото правило",
+      "Флеминговото правило на левата рака"
+    ],
+    "explanation": "Правилото е последица од законот за запазување на енергијата.",
+    "en": {
+      "question": "Which rule states that an induced current opposes the change that caused it?",
+      "answer": "Lenz's law",
+      "wrong": [
+        "The right-hand rule",
+        "Kirchhoff's law",
+        "Fleming's left-hand rule"
+      ],
+      "explanation": "The rule follows from the law of conservation of energy."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Колкав е полнежот на електронот, по апсолутна вредност?",
+    "answer": "Околу 1,6 · 10⁻¹⁹ C",
+    "wrong": [
+      "Околу 9,1 · 10⁻³¹ C",
+      "Околу 6,02 · 10²³ C",
+      "Околу 3 · 10⁸ C"
+    ],
+    "explanation": "9,1 · 10⁻³¹ е масата на електронот во килограми, а не неговиот полнеж.",
+    "en": {
+      "question": "What is the charge of the electron, in absolute value?",
+      "answer": "About 1.6 · 10⁻¹⁹ C",
+      "wrong": [
+        "About 9.1 · 10⁻³¹ C",
+        "About 6.02 · 10²³ C",
+        "About 3 · 10⁸ C"
+      ],
+      "explanation": "9.1 · 10⁻³¹ is the mass of the electron in kilograms, not its charge."
+    }
+  },
+  {
+    "category": "Електромагнетизам",
+    "question": "Кој американски физичар го измерил полнежот на електронот со опит со капки масло?",
+    "answer": "Роберт Миликен",
+    "wrong": [
+      "Ричард Фајнман",
+      "Ернест Лоренс",
+      "Артур Комптон"
+    ],
+    "explanation": "Миликен ја добил Нобеловата награда за физика за 1923 година.",
+    "en": {
+      "question": "Which American physicist measured the charge of the electron in an experiment with oil drops?",
+      "answer": "Robert Millikan",
+      "wrong": [
+        "Richard Feynman",
+        "Ernest Lawrence",
+        "Arthur Compton"
+      ],
+      "explanation": "Millikan received the Nobel Prize in Physics for 1923."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Кој опит покажува дека светлината се однесува како бран, со светли и темни пруги на интерференција?",
+    "answer": "Јанговиот опит со двоен процеп",
+    "wrong": [
+      "Радерфордовиот опит",
+      "Опитот на Франк и Херц",
+      "Комптоновиот опит"
+    ],
+    "explanation": "Томас Јанг го извел опитот на почетокот на XIX век.",
+    "en": {
+      "question": "Which experiment shows that light behaves as a wave, with bright and dark interference bands?",
+      "answer": "Young's double-slit experiment",
+      "wrong": [
+        "Rutherford's experiment",
+        "The Franck–Hertz experiment",
+        "Compton's experiment"
+      ],
+      "explanation": "Thomas Young carried out the experiment at the beginning of the 19th century."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Колку изнесува индексот на прекршување на водата, приближно?",
+    "answer": "1,33",
+    "wrong": [
+      "1,00",
+      "2,42",
+      "1,50"
+    ],
+    "explanation": "2,42 е индексот на дијамантот, а околу 1,5 на обичното стакло.",
+    "en": {
+      "question": "What is the approximate refractive index of water?",
+      "answer": "1.33",
+      "wrong": [
+        "1.00",
+        "2.42",
+        "1.50"
+      ],
+      "explanation": "2.42 is the refractive index of diamond, and about 1.5 that of ordinary glass."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Како се вика уредот што дава моќен, тесен и кохерентен сноп светлина со една бранова должина?",
+    "answer": "Ласер",
+    "wrong": [
+      "Мазер",
+      "Спектрометар",
+      "Фотомултипликатор"
+    ],
+    "explanation": "Мазерот работи на истиот принцип, но со микробранови наместо со светлина.",
+    "en": {
+      "question": "What is the device that produces a powerful, narrow and coherent beam of light of a single wavelength called?",
+      "answer": "Laser",
+      "wrong": [
+        "Maser",
+        "Spectrometer",
+        "Photomultiplier"
+      ],
+      "explanation": "A maser works on the same principle, but with microwaves instead of light."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Која појава објаснува зошто сирената на возило што се приближува звучи повисоко, а кога се оддалечува пониско?",
+    "answer": "Доплеровиот ефект",
+    "wrong": [
+      "Комптоновиот ефект",
+      "Фотоелектричниот ефект",
+      "Холовиот ефект"
+    ],
+    "explanation": "Ефектот го опишал австрискиот физичар Кристијан Доплер во 1842 година.",
+    "en": {
+      "question": "Which effect explains why the siren of an approaching vehicle sounds higher and that of a departing one lower?",
+      "answer": "The Doppler effect",
+      "wrong": [
+        "The Compton effect",
+        "The photoelectric effect",
+        "The Hall effect"
+      ],
+      "explanation": "The effect was described by the Austrian physicist Christian Doppler in 1842."
+    }
+  },
+  {
+    "category": "Светлина",
+    "question": "Што покажува „црвеното поместување“ во спектрите на далечните галаксии?",
+    "answer": "Дека галаксиите се оддалечуваат од нас",
+    "wrong": [
+      "Дека галаксиите се приближуваат кон нас",
+      "Дека се многу потопли од Сонцето",
+      "Дека содржат многу железо"
+    ],
+    "explanation": "Брановите должини се „растегнуваат“ кога изворот се оддалечува.",
+    "en": {
+      "question": "What does the \"redshift\" in the spectra of distant galaxies show?",
+      "answer": "That the galaxies are moving away from us",
+      "wrong": [
+        "That the galaxies are moving towards us",
+        "That they are much hotter than the Sun",
+        "That they contain a lot of iron"
+      ],
+      "explanation": "Wavelengths are \"stretched\" when the source is moving away."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кој астроном во 1929 година покажал дека вселената се шири?",
+    "answer": "Едвин Хабл",
+    "wrong": [
+      "Карл Саган",
+      "Стивен Хокинг",
+      "Харлоу Шепли"
+    ],
+    "explanation": "Хабл покажал дека подалечните галаксии се оддалечуваат побрзо.",
+    "en": {
+      "question": "Which astronomer showed in 1929 that the universe is expanding?",
+      "answer": "Edwin Hubble",
+      "wrong": [
+        "Carl Sagan",
+        "Stephen Hawking",
+        "Harlow Shapley"
+      ],
+      "explanation": "Hubble showed that more distant galaxies are moving away faster."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Колку е стара вселената, според денешните мерења?",
+    "answer": "Околу 13,8 милијарди години",
+    "wrong": [
+      "Околу 4,6 милијарди години",
+      "Околу 1 милијарда години",
+      "Околу 100 милијарди години"
+    ],
+    "explanation": "4,6 милијарди години е староста на Сончевиот систем.",
+    "en": {
+      "question": "How old is the universe, according to today's measurements?",
+      "answer": "About 13.8 billion years",
+      "wrong": [
+        "About 4.6 billion years",
+        "About 1 billion years",
+        "About 100 billion years"
+      ],
+      "explanation": "4.6 billion years is the age of the Solar System."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кој физичар е познат по теоријата дека црните дупки испуштаат зрачење?",
+    "answer": "Стивен Хокинг",
+    "wrong": [
+      "Роџер Пенроуз",
+      "Кип Торн",
+      "Карл Шварцшилд"
+    ],
+    "explanation": "Ова зрачење е наречено Хокингово зрачење.",
+    "en": {
+      "question": "Which physicist is known for the theory that black holes emit radiation?",
+      "answer": "Stephen Hawking",
+      "wrong": [
+        "Roger Penrose",
+        "Kip Thorne",
+        "Karl Schwarzschild"
+      ],
+      "explanation": "This radiation is called Hawking radiation."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која планета се врти „на страна“, со оска наведната околу 98°?",
+    "answer": "Уран",
+    "wrong": [
+      "Нептун",
+      "Сатурн",
+      "Венера"
+    ],
+    "explanation": "Се смета дека наклонот го предизвикал судир со големо тело во далечното минато.",
+    "en": {
+      "question": "Which planet spins \"on its side\", with its axis tilted by about 98°?",
+      "answer": "Uranus",
+      "wrong": [
+        "Neptune",
+        "Saturn",
+        "Venus"
+      ],
+      "explanation": "The tilt is thought to have been caused by a collision with a large body in the distant past."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која планета се врти околу својата оска во спротивна насока од Земјата, па Сонцето на неа изгрева на запад?",
+    "answer": "Венера",
+    "wrong": [
+      "Марс",
+      "Јупитер",
+      "Меркур"
+    ],
+    "explanation": "Еден ден на Венера трае подолго од нејзината година.",
+    "en": {
+      "question": "Which planet spins in the opposite direction to the Earth, so that the Sun rises there in the west?",
+      "answer": "Venus",
+      "wrong": [
+        "Mars",
+        "Jupiter",
+        "Mercury"
+      ],
+      "explanation": "One day on Venus lasts longer than its year."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Како се вика најголемиот познат вулкан во Сончевиот систем, кој се наоѓа на Марс?",
+    "answer": "Олимп (Olympus Mons)",
+    "wrong": [
+      "Мауна Кеа",
+      "Елизиум (Elysium Mons)",
+      "Павонис (Pavonis Mons)"
+    ],
+    "explanation": "Олимп е висок околу 22 km, речиси три пати повеќе од Монт Еверест.",
+    "en": {
+      "question": "What is the largest known volcano in the Solar System, located on Mars, called?",
+      "answer": "Olympus Mons",
+      "wrong": [
+        "Mauna Kea",
+        "Elysium Mons",
+        "Pavonis Mons"
+      ],
+      "explanation": "Olympus Mons is about 22 km high, almost three times higher than Mount Everest."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која вселенска сонда е најдалечниот предмет што го направил човекот?",
+    "answer": "Војаџер 1",
+    "wrong": [
+      "Пионер 10",
+      "Њу Хорајзонс",
+      "Касини"
+    ],
+    "explanation": "Војаџер 1 е лансиран во 1977 година, а во 2012 година влезе во меѓуѕвездениот простор.",
+    "en": {
+      "question": "Which space probe is the most distant object made by humans?",
+      "answer": "Voyager 1",
+      "wrong": [
+        "Pioneer 10",
+        "New Horizons",
+        "Cassini"
+      ],
+      "explanation": "Voyager 1 was launched in 1977 and entered interstellar space in 2012."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Како се вика границата околу црна дупка од која ништо не може да се врати?",
+    "answer": "Хоризонт на настани",
+    "wrong": [
+      "Сингуларност",
+      "Акрециски диск",
+      "Рошова граница"
+    ],
+    "explanation": "Радиусот на оваа граница го пресметал Карл Шварцшилд во 1916 година.",
+    "en": {
+      "question": "What is the boundary around a black hole from which nothing can return called?",
+      "answer": "Event horizon",
+      "wrong": [
+        "Singularity",
+        "Accretion disc",
+        "Roche limit"
+      ],
+      "explanation": "The radius of this boundary was calculated by Karl Schwarzschild in 1916."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Колкава е втората космичка брзина, потребна тело да се ослободи од гравитацијата на Земјата?",
+    "answer": "Околу 11,2 km/s",
+    "wrong": [
+      "Околу 7,9 km/s",
+      "Околу 16,7 km/s",
+      "Околу 3 km/s"
+    ],
+    "explanation": "7,9 km/s е првата космичка брзина, потребна за кружна орбита близу до Земјата.",
+    "en": {
+      "question": "What is the escape velocity an object needs to break free from the Earth's gravity?",
+      "answer": "About 11.2 km/s",
+      "wrong": [
+        "About 7.9 km/s",
+        "About 16.7 km/s",
+        "About 3 km/s"
+      ],
+      "explanation": "7.9 km/s is the first cosmic velocity, needed for a circular orbit close to the Earth."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Што вели третиот Кеплеров закон?",
+    "answer": "Квадратот на периодот на обиколката е пропорционален на кубот на големата полуоска",
+    "wrong": [
+      "Планетите се движат по совршени кружници",
+      "Сите планети имаат ист период на обиколка",
+      "Брзината на планетата по орбитата е постојана"
+    ],
+    "explanation": "Кеплер ги објавил своите закони за движењето на планетите во почетокот на XVII век.",
+    "en": {
+      "question": "What does Kepler's third law state?",
+      "answer": "The square of the orbital period is proportional to the cube of the semi-major axis",
+      "wrong": [
+        "The planets move in perfect circles",
+        "All planets have the same orbital period",
+        "A planet's speed along its orbit is constant"
+      ],
+      "explanation": "Kepler published his laws of planetary motion at the beginning of the 17th century."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Каква е патеката на планетите околу Сонцето според првиот Кеплеров закон?",
+    "answer": "Елипса, со Сонцето во едниот фокус",
+    "wrong": [
+      "Совршена кружница со Сонцето во центарот",
+      "Парабола",
+      "Спирала"
+    ],
+    "explanation": "Кеплер ги извел законите од прецизните набљудувања на Тихо Брахе.",
+    "en": {
+      "question": "What is the path of the planets around the Sun according to Kepler's first law?",
+      "answer": "An ellipse with the Sun at one focus",
+      "wrong": [
+        "A perfect circle with the Sun at the centre",
+        "A parabola",
+        "A spiral"
+      ],
+      "explanation": "Kepler derived his laws from the precise observations of Tycho Brahe."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Колку основни единици има Меѓународниот систем на единици (SI)?",
+    "answer": "7",
+    "wrong": [
+      "5",
+      "9",
+      "12"
+    ],
+    "explanation": "Метар, килограм, секунда, ампер, келвин, мол и кандела.",
+    "en": {
+      "question": "How many base units does the International System of Units (SI) have?",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "9",
+        "12"
+      ],
+      "explanation": "Metre, kilogram, second, ampere, kelvin, mole and candela."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Која основна SI-единица се однесува на јачината на светлината?",
+    "answer": "Кандела",
+    "wrong": [
+      "Лумен",
+      "Лукс",
+      "Ват"
+    ],
+    "explanation": "Луменот и луксот се изведени единици.",
+    "en": {
+      "question": "Which SI base unit refers to luminous intensity?",
+      "answer": "Candela",
+      "wrong": [
+        "Lumen",
+        "Lux",
+        "Watt"
+      ],
+      "explanation": "The lumen and the lux are derived units."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Кој научник во 1798 година ја измерил гравитационата константа со торзиона вага?",
+    "answer": "Хенри Кевендиш",
+    "wrong": [
+      "Исак Њутн",
+      "Шарл Кулон",
+      "Џон Мичел"
+    ],
+    "explanation": "Мичел го осмислил апаратот, а Кевендиш со опитот ја пресметал и густината на Земјата.",
+    "en": {
+      "question": "Which scientist measured the gravitational constant in 1798 with a torsion balance?",
+      "answer": "Henry Cavendish",
+      "wrong": [
+        "Isaac Newton",
+        "Charles Coulomb",
+        "John Michell"
+      ],
+      "explanation": "Michell designed the apparatus, and with the experiment Cavendish also calculated the density of the Earth."
+    }
+  }
+]

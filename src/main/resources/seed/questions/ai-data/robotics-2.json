@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Кинематика",
+    "question": "Колку степени на слобода има тело што слободно се движи во просторот?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "4",
+      "9"
+    ],
+    "explanation": "Три поместувања и три вртења.",
+    "en": {
+      "question": "How many degrees of freedom does a body moving freely in space have?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "4",
+        "9"
+      ],
+      "explanation": "Three translations and three rotations."
+    }
+  },
+  {
+    "category": "Кинематика",
+    "question": "Колку степени на слобода има возило што се движи по рамен под?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "6",
+      "1"
+    ],
+    "explanation": "Положба x, y и насока.",
+    "en": {
+      "question": "How many degrees of freedom describe a vehicle's pose on a flat floor?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "6",
+        "1"
+      ],
+      "explanation": "The position x, y and the heading."
+    }
+  },
+  {
+    "category": "Кинематика",
+    "question": "Што пресметува директната кинематика?",
+    "answer": "Положба на врвот од познати агли на зглобовите",
+    "wrong": [
+      "Агли на зглобовите од позната положба",
+      "Сила потребна за движење",
+      "Траење на батеријата"
+    ],
+    "explanation": "Обратната задача е инверзна кинематика.",
+    "en": {
+      "question": "What does forward kinematics compute?",
+      "answer": "The tip's position from known joint angles",
+      "wrong": [
+        "Joint angles from a known position",
+        "The force needed for motion",
+        "Battery life"
+      ],
+      "explanation": "The opposite task is inverse kinematics."
+    }
+  },
+  {
+    "category": "Кинематика",
+    "question": "Што пресметува инверзната кинематика?",
+    "answer": "Агли на зглобовите за сакана положба",
+    "wrong": [
+      "Положба од познати агли",
+      "Маса на раката",
+      "Брзина на процесорот"
+    ],
+    "explanation": "Може да има повеќе решенија или ниту едно.",
+    "en": {
+      "question": "What does inverse kinematics compute?",
+      "answer": "Joint angles for a desired position",
+      "wrong": [
+        "The position from known angles",
+        "The arm's mass",
+        "The processor's speed"
+      ],
+      "explanation": "It may have several solutions or none."
+    }
+  },
+  {
+    "category": "Кинематика",
+    "question": "Рака со еден зглоб и должина 2 m стои под агол 0°. Каде е врвот?",
+    "answer": "(2, 0)",
+    "wrong": [
+      "(0, 2)",
+      "(2, 2)",
+      "(0, 0)"
+    ],
+    "explanation": "x = 2·cos 0° = 2, y = 2·sin 0° = 0.",
+    "en": {
+      "question": "A single-joint arm of length 2 m is at 0°. Where is its tip?",
+      "answer": "(2, 0)",
+      "wrong": [
+        "(0, 2)",
+        "(2, 2)",
+        "(0, 0)"
+      ],
+      "explanation": "x = 2·cos 0° = 2, y = 2·sin 0° = 0."
+    }
+  },
+  {
+    "category": "Кинематика",
+    "question": "Рака со два дела од 1 m, првиот на 90°, вториот продолжува во иста насока. Каде е врвот?",
+    "answer": "(0, 2)",
+    "wrong": [
+      "(2, 0)",
+      "(1, 1)",
+      "(0, 1)"
+    ],
+    "explanation": "Двата дела се насочени нагоре.",
+    "en": {
+      "question": "An arm has two 1 m links, the first at 90° and the second continuing in the same direction. Where is the tip?",
+      "answer": "(0, 2)",
+      "wrong": [
+        "(2, 0)",
+        "(1, 1)",
+        "(0, 1)"
+      ],
+      "explanation": "Both links point upwards."
+    }
+  },
+  {
+    "category": "Кинематика",
+    "question": "Двата дела се 3 m и 2 m. До кое најголемо растојание може да стигне раката?",
+    "answer": "5 m",
+    "wrong": [
+      "1 m",
+      "6 m",
+      "3,6 m"
+    ],
+    "explanation": "Кога двата дела се во права линија.",
+    "en": {
+      "question": "The two links are 3 m and 2 m. What is the arm's maximum reach?",
+      "answer": "5 m",
+      "wrong": [
+        "1 m",
+        "6 m",
+        "3.6 m"
+      ],
+      "explanation": "When both links are in a straight line."
+    }
+  },
+  {
+    "category": "Кинематика",
+    "question": "Што е работен простор на роботска рака?",
+    "answer": "Сите точки до кои може да стигне врвот",
+    "wrong": [
+      "Просторијата во која е фабриката",
+      "Меморијата за програмата",
+      "Површината на контролерот"
+    ],
+    "explanation": "Зависи од должините и границите на зглобовите.",
+    "en": {
+      "question": "What is a robot arm's workspace?",
+      "answer": "All points the tip can reach",
+      "wrong": [
+        "The room the factory is in",
+        "The memory for the program",
+        "The surface of the controller"
+      ],
+      "explanation": "It depends on link lengths and joint limits."
+    }
+  },
+  {
+    "category": "Кинематика",
+    "question": "Што е крајниот ефектор?",
+    "answer": "Алатката на врвот на раката",
+    "wrong": [
+      "Последниот ред од програмата",
+      "Најтешкиот зглоб",
+      "Кабелот за напојување"
+    ],
+    "explanation": "На пример, фаќач, заварувач или четка.",
+    "en": {
+      "question": "What is an end effector?",
+      "answer": "The tool at the tip of the arm",
+      "wrong": [
+        "The last line of the program",
+        "The heaviest joint",
+        "The power cable"
+      ],
+      "explanation": "For example a gripper, welder or brush."
+    }
+  },
+  {
+    "category": "Мобилни роботи",
+    "question": "Тркало со радиус 0,1 m направило еден целосен вртеж. Колку се поместил роботот?",
+    "answer": "Околу 0,63 m",
+    "wrong": [
+      "0,1 m",
+      "0,2 m",
+      "Околу 0,31 m"
+    ],
+    "explanation": "2π · 0,1 ≈ 0,628.",
+    "en": {
+      "question": "A wheel of radius 0.1 m makes one full turn. How far does the robot move?",
+      "answer": "About 0.63 m",
+      "wrong": [
+        "0.1 m",
+        "0.2 m",
+        "About 0.31 m"
+      ],
+      "explanation": "2π · 0.1 ≈ 0.628."
+    }
+  },
+  {
+    "category": "Мобилни роботи",
+    "question": "Диференцијален погон: левото тркало −0,2 m/s, десното +0,2 m/s. Што прави роботот?",
+    "answer": "Се врти во место налево",
+    "wrong": [
+      "Оди право напред",
+      "Оди право назад",
+      "Свртува надесно во голем лак"
+    ],
+    "explanation": "Просечната брзина е 0, а десната страна оди напред.",
+    "en": {
+      "question": "Differential drive: left wheel −0.2 m/s, right +0.2 m/s. What does the robot do?",
+      "answer": "Spins in place to the left",
+      "wrong": [
+        "Goes straight ahead",
+        "Goes straight back",
+        "Turns right in a wide arc"
+      ],
+      "explanation": "The mean speed is 0 and the right side moves forward."
+    }
+  },
+  {
+    "category": "Мобилни роботи",
+    "question": "Лево 0,4 m/s, десно 0,6 m/s. Колкава е брзината на средината?",
+    "answer": "0,5 m/s",
+    "wrong": [
+      "1,0 m/s",
+      "0,2 m/s",
+      "0,24 m/s"
+    ],
+    "explanation": "(0,4 + 0,6) / 2.",
+    "en": {
+      "question": "Left 0.4 m/s, right 0.6 m/s. What is the speed of the centre?",
+      "answer": "0.5 m/s",
+      "wrong": [
+        "1.0 m/s",
+        "0.2 m/s",
+        "0.24 m/s"
+      ],
+      "explanation": "(0.4 + 0.6) / 2."
+    }
+  },
+  {
+    "category": "Мобилни роботи",
+    "question": "Што е одометрија?",
+    "answer": "Проценка на положбата од вртењето на тркалата",
+    "wrong": [
+      "Мерење на миризба во просторијата",
+      "Препознавање на гласот на сопственикот",
+      "Читање карта од сателит"
+    ],
+    "explanation": "Грешката се натрупува, на пример поради лизгање.",
+    "en": {
+      "question": "What is odometry?",
+      "answer": "Estimating position from wheel rotation",
+      "wrong": [
+        "Measuring odour in a room",
+        "Recognising the owner's voice",
+        "Reading a satellite map"
+      ],
+      "explanation": "The error accumulates, for example from slipping."
+    }
+  },
+  {
+    "category": "Мобилни роботи",
+    "question": "Зошто одометријата по долго време станува неточна?",
+    "answer": "Малите грешки се собираат",
+    "wrong": [
+      "Батеријата ги брише мерењата",
+      "Тркалата растат",
+      "GPS ја исклучува"
+    ],
+    "explanation": "Затоа повремено се користи надворешна референца.",
+    "en": {
+      "question": "Why does odometry become inaccurate over time?",
+      "answer": "Small errors add up",
+      "wrong": [
+        "The battery erases the readings",
+        "The wheels grow",
+        "GPS switches it off"
+      ],
+      "explanation": "An external reference is therefore used from time to time."
+    }
+  },
+  {
+    "category": "Мобилни роботи",
+    "question": "Која особина ја имаат меканум-тркалата?",
+    "answer": "Дозволуваат движење странично",
+    "wrong": [
+      "Работат без мотор",
+      "Секогаш се движат наназад",
+      "Лебдат над подот"
+    ],
+    "explanation": "Имаат коси валјаци по обемот.",
+    "en": {
+      "question": "What can mecanum wheels do?",
+      "answer": "Allow sideways motion",
+      "wrong": [
+        "Work without a motor",
+        "Always move backwards",
+        "Hover above the floor"
+      ],
+      "explanation": "They have angled rollers around the rim."
+    }
+  },
+  {
+    "category": "Мобилни роботи",
+    "question": "Енкодер дава 360 импулси по вртеж. Колку вртежи се 1800 импулси?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "1440",
+      "0,2"
+    ],
+    "explanation": "1800 / 360 = 5.",
+    "en": {
+      "question": "An encoder gives 360 pulses per turn. How many turns are 1800 pulses?",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "1440",
+        "0.2"
+      ],
+      "explanation": "1800 / 360 = 5."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Што е повратна врска?",
+    "answer": "Мерење на резултатот и поправка на командата",
+    "wrong": [
+      "Враќање на роботот на продавачот",
+      "Повторување на иста команда без мерење",
+      "Кабел што оди назад во ѕидот"
+    ],
+    "explanation": "Термостатот е едноставен пример.",
+    "en": {
+      "question": "What is feedback control?",
+      "answer": "Measuring the result and correcting the command",
+      "wrong": [
+        "Returning the robot to the seller",
+        "Repeating the same command without measuring",
+        "A cable running back into the wall"
+      ],
+      "explanation": "A thermostat is a simple example."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Што значат буквите во PID?",
+    "answer": "Пропорционален, интегрален, диференцијален",
+    "wrong": [
+      "Процесор, интерфејс, драјвер",
+      "Позиција, импулс, далечина",
+      "Програма, инструкција, дијаграм"
+    ],
+    "explanation": "Најчест регулатор во индустријата.",
+    "en": {
+      "question": "What do the letters in PID stand for?",
+      "answer": "Proportional, integral, derivative",
+      "wrong": [
+        "Processor, interface, driver",
+        "Position, impulse, distance",
+        "Program, instruction, diagram"
+      ],
+      "explanation": "It is the most common controller in industry."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Целта е 100, мерењето 80, Kp = 0,5. Колкав е пропорционалниот излез?",
+    "answer": "10",
+    "wrong": [
+      "20",
+      "40",
+      "50"
+    ],
+    "explanation": "0,5 · (100 − 80) = 10.",
+    "en": {
+      "question": "The target is 100, the reading 80, Kp = 0.5. What is the proportional output?",
+      "answer": "10",
+      "wrong": [
+        "20",
+        "40",
+        "50"
+      ],
+      "explanation": "0.5 · (100 − 80) = 10."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Со чист P-регулатор роботот секогаш застанува малку пред целта. Кој член го решава тоа?",
+    "answer": "Интегралниот",
+    "wrong": [
+      "Диференцијалниот",
+      "Поголем филтер",
+      "Ниту еден"
+    ],
+    "explanation": "Ја собира преостанатата грешка низ времето.",
+    "en": {
+      "question": "With a pure P controller the robot always stops slightly short. Which term fixes it?",
+      "answer": "The integral term",
+      "wrong": [
+        "The derivative term",
+        "A bigger filter",
+        "None of them"
+      ],
+      "explanation": "It accumulates the remaining error over time."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Роботот осцилира околу целта. Што обично помага?",
+    "answer": "Помало Kp или поголем D-член",
+    "wrong": [
+      "Поголемо Kp",
+      "Исклучување на сензорот",
+      "Поголем I-член"
+    ],
+    "explanation": "D-членот реагира на брзината на промена и ја смирува.",
+    "en": {
+      "question": "A robot oscillates around the target. What usually helps?",
+      "answer": "A smaller Kp or a larger D term",
+      "wrong": [
+        "A larger Kp",
+        "Switching off the sensor",
+        "A larger I term"
+      ],
+      "explanation": "The D term reacts to the rate of change and damps it."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Што е управување со отворен круг?",
+    "answer": "Команда без проверка на резултатот",
+    "wrong": [
+      "Команда со постојано мерење",
+      "Управување преку интернет",
+      "Управување од двајца луѓе"
+    ],
+    "explanation": "Тостер со тајмер не проверува колку е печен лебот.",
+    "en": {
+      "question": "What is open-loop control?",
+      "answer": "A command without checking the result",
+      "wrong": [
+        "A command with constant measuring",
+        "Control over the internet",
+        "Control by two people"
+      ],
+      "explanation": "A toaster with a timer does not check how brown the bread is."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Со што се менува брзината на DC-мотор од микроконтролер?",
+    "answer": "Со PWM",
+    "wrong": [
+      "Со GPS",
+      "Со HTTP",
+      "Со JPEG"
+    ],
+    "explanation": "Се менува делот од времето кога напонот е вклучен.",
+    "en": {
+      "question": "How does a microcontroller vary a DC motor's speed?",
+      "answer": "With PWM",
+      "wrong": [
+        "With GPS",
+        "With HTTP",
+        "With JPEG"
+      ],
+      "explanation": "The share of time the voltage is on is changed."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "PWM со 25% активно време на 12 V. Колкав е просечниот напон?",
+    "answer": "3 V",
+    "wrong": [
+      "12 V",
+      "9 V",
+      "6 V"
+    ],
+    "explanation": "0,25 · 12 = 3.",
+    "en": {
+      "question": "PWM with a 25% duty cycle at 12 V. What is the average voltage?",
+      "answer": "3 V",
+      "wrong": [
+        "12 V",
+        "9 V",
+        "6 V"
+      ],
+      "explanation": "0.25 · 12 = 3."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Зошто моторот не се поврзува директно на пин од Arduino?",
+    "answer": "Му треба повеќе струја отколку што дава пинот",
+    "wrong": [
+      "Моторот би го избришал кодот",
+      "Пинот дава само звук",
+      "Arduino работи само со светилки"
+    ],
+    "explanation": "Се користи драјвер за мотор, на пример H-мост.",
+    "en": {
+      "question": "Why is a motor not connected directly to an Arduino pin?",
+      "answer": "It needs more current than the pin can give",
+      "wrong": [
+        "The motor would erase the code",
+        "The pin outputs only sound",
+        "Arduino works only with lamps"
+      ],
+      "explanation": "A motor driver such as an H-bridge is used."
+    }
+  },
+  {
+    "category": "Управување",
+    "question": "Што овозможува H-мостот?",
+    "answer": "Вртење на моторот во двете насоки",
+    "wrong": [
+      "Премин на роботот преку вода",
+      "Поврзување на две батерии по радио",
+      "Мерење на висина"
+    ],
+    "explanation": "Го менува поларитетот на напонот.",
+    "en": {
+      "question": "What does an H-bridge allow?",
+      "answer": "Running a motor in both directions",
+      "wrong": [
+        "A robot crossing water",
+        "Linking two batteries by radio",
+        "Measuring height"
+      ],
+      "explanation": "It reverses the polarity of the voltage."
+    }
+  },
+  {
+    "category": "Сензори и мерење",
+    "question": "Ултразвучен сензор мери ехо по 0,01 s. Колку е далеку предметот (звук 340 m/s)?",
+    "answer": "1,7 m",
+    "wrong": [
+      "3,4 m",
+      "34 m",
+      "0,17 m"
+    ],
+    "explanation": "340 · 0,01 / 2, бидејќи звукот оди и се враќа.",
+    "en": {
+      "question": "An ultrasonic sensor hears the echo after 0.01 s. How far is the object (sound 340 m/s)?",
+      "answer": "1.7 m",
+      "wrong": [
+        "3.4 m",
+        "34 m",
+        "0.17 m"
+      ],
+      "explanation": "340 · 0.01 / 2, since the sound travels there and back."
+    }
+  },
+  {
+    "category": "Сензори и мерење",
+    "question": "Што користи LiDAR за мерење растојание?",
+    "answer": "Ласерска светлина",
+    "wrong": [
+      "Звук",
+      "Топлина од телото",
+      "Магнет"
+    ],
+    "explanation": "Создава прецизна карта од точки.",
+    "en": {
+      "question": "What does LiDAR use to measure distance?",
+      "answer": "Laser light",
+      "wrong": [
+        "Sound",
+        "Body heat",
+        "A magnet"
+      ],
+      "explanation": "It creates a precise map of points."
+    }
+  },
+  {
+    "category": "Сензори и мерење",
+    "question": "Кои сензори обично има во IMU?",
+    "answer": "Акцелерометар и жироскоп",
+    "wrong": [
+      "Камера и микрофон",
+      "Термометар и барометар",
+      "GPS и звучник"
+    ],
+    "explanation": "Често има и магнетометар.",
+    "en": {
+      "question": "Which sensors does an IMU usually contain?",
+      "answer": "An accelerometer and a gyroscope",
+      "wrong": [
+        "A camera and a microphone",
+        "A thermometer and a barometer",
+        "GPS and a speaker"
+      ],
+      "explanation": "It often includes a magnetometer too."
+    }
+  },
+  {
+    "category": "Сензори и мерење",
+    "question": "Мерења на растојание: 50, 51, 49, 120, 50 cm. Кој метод најдобро ја отстранува грешката?",
+    "answer": "Медијана",
+    "wrong": [
+      "Просек",
+      "Максимум",
+      "Последна вредност"
+    ],
+    "explanation": "Медијаната е 50, а просекот 64.",
+    "en": {
+      "question": "Distance readings: 50, 51, 49, 120, 50 cm. Which method best removes the error?",
+      "answer": "Median",
+      "wrong": [
+        "Mean",
+        "Maximum",
+        "Last value"
+      ],
+      "explanation": "The median is 50 while the mean is 64."
+    }
+  },
+  {
+    "category": "Сензори и мерење",
+    "question": "Зошто стакло е проблем за LiDAR?",
+    "answer": "Зракот минува низ него или се одбива на страна",
+    "wrong": [
+      "Стаклото го гаси роботот",
+      "Стаклото е премногу топло",
+      "Стаклото испушта звук"
+    ],
+    "explanation": "Затоа се додава и ултразвучен сензор.",
+    "en": {
+      "question": "Why is glass a problem for LiDAR?",
+      "answer": "The beam passes through or reflects away",
+      "wrong": [
+        "Glass switches off the robot",
+        "Glass is too hot",
+        "Glass emits sound"
+      ],
+      "explanation": "An ultrasonic sensor is therefore added."
+    }
+  },
+  {
+    "category": "Сензори и мерење",
+    "question": "Две камери на растојание една од друга овозможуваат:",
+    "answer": "проценка на длабочина",
+    "wrong": [
+      "двојно побрзо движење",
+      "гледање низ ѕид",
+      "мерење тежина"
+    ],
+    "explanation": "Поблиските предмети повеќе се разликуваат во двете слики.",
+    "en": {
+      "question": "Two cameras placed apart allow:",
+      "answer": "depth estimation",
+      "wrong": [
+        "twice the speed",
+        "seeing through walls",
+        "weighing objects"
+      ],
+      "explanation": "Nearer objects differ more between the two images."
+    }
+  },
+  {
+    "category": "Навигација",
+    "question": "Што значи SLAM?",
+    "answer": "Истовремено градење карта и одредување на положбата",
+    "wrong": [
+      "Брзо спуштање на робот по скали",
+      "Затворање врата со голема сила",
+      "Програма за цртање на роботи"
+    ],
+    "explanation": "Роботот го решава проблемот во непозната средина.",
+    "en": {
+      "question": "What does SLAM mean?",
+      "answer": "Building a map and locating oneself simultaneously",
+      "wrong": [
+        "A robot quickly descending stairs",
+        "Shutting a door with great force",
+        "A program for drawing robots"
+      ],
+      "explanation": "A robot uses it in an unknown environment."
+    }
+  },
+  {
+    "category": "Навигација",
+    "question": "Кој алгоритам често се користи за наоѓање пат на мрежа од полиња?",
+    "answer": "A*",
+    "wrong": [
+      "Меурчесто сортирање",
+      "Бинарно пребарување",
+      "RSA"
+    ],
+    "explanation": "Комбинира поминато растојание и проценка до целта.",
+    "en": {
+      "question": "Which algorithm is often used for finding a path on a grid?",
+      "answer": "A*",
+      "wrong": [
+        "Bubble sort",
+        "Binary search",
+        "RSA"
+      ],
+      "explanation": "It combines distance travelled with an estimate to the goal."
+    }
+  },
+  {
+    "category": "Навигација",
+    "question": "Зошто пречките на картата се „прошируваат“ за радиусот на роботот?",
+    "answer": "За роботот да може да се смета за точка",
+    "wrong": [
+      "За картата да биде поубава",
+      "За роботот да оди побрзо",
+      "За да се скријат пречките"
+    ],
+    "explanation": "Така патот секогаш остава доволно место.",
+    "en": {
+      "question": "Why are obstacles on the map inflated by the robot's radius?",
+      "answer": "So that the robot can be treated as a point",
+      "wrong": [
+        "To make the map prettier",
+        "So that the robot goes faster",
+        "To hide the obstacles"
+      ],
+      "explanation": "The path then always leaves enough room."
+    }
+  },
+  {
+    "category": "Навигација",
+    "question": "Човек излегува пред роботот. Кој дел од системот реагира?",
+    "answer": "Локалниот планер, кој брзо ја менува патеката",
+    "wrong": [
+      "Глобалната карта направена минатата недела",
+      "Системот за полнење",
+      "Програмата за именување соби"
+    ],
+    "explanation": "Глобалниот планер ја дава општата патека.",
+    "en": {
+      "question": "A person steps in front of the robot. Which part of the system reacts?",
+      "answer": "The local planner, which quickly changes the path",
+      "wrong": [
+        "The global map made last week",
+        "The charging system",
+        "The room-naming program"
+      ],
+      "explanation": "The global planner gives the overall route."
+    }
+  },
+  {
+    "category": "Механика и погон",
+    "question": "Мотор со 3000 вртежи во минута и редуктор 30:1. Колку вртежи има излезот?",
+    "answer": "100 во минута",
+    "wrong": [
+      "90 000 во минута",
+      "30 во минута",
+      "1000 во минута"
+    ],
+    "explanation": "3000 / 30 = 100.",
+    "en": {
+      "question": "A motor at 3000 rpm with a 30:1 gearbox. What is the output speed?",
+      "answer": "100 rpm",
+      "wrong": [
+        "90,000 rpm",
+        "30 rpm",
+        "1000 rpm"
+      ],
+      "explanation": "3000 / 30 = 100."
+    }
+  },
+  {
+    "category": "Механика и погон",
+    "question": "Истиот редуктор 30:1, а моторот дава 0,1 Nm. Колкав е излезниот момент без загуби?",
+    "answer": "3 Nm",
+    "wrong": [
+      "0,003 Nm",
+      "30 Nm",
+      "0,3 Nm"
+    ],
+    "explanation": "Моментот се зголемува онолку пати колку што се намалува брзината.",
+    "en": {
+      "question": "The same 30:1 gearbox with a motor giving 0.1 Nm. What is the ideal output torque?",
+      "answer": "3 Nm",
+      "wrong": [
+        "0.003 Nm",
+        "30 Nm",
+        "0.3 Nm"
+      ],
+      "explanation": "Torque rises by the same factor by which speed falls."
+    }
+  },
+  {
+    "category": "Механика и погон",
+    "question": "Рака држи 2 kg на растојание 0,5 m (g = 10 m/s²). Колкав момент е потребен?",
+    "answer": "10 Nm",
+    "wrong": [
+      "1 Nm",
+      "20 Nm",
+      "40 Nm"
+    ],
+    "explanation": "2 · 10 · 0,5 = 10.",
+    "en": {
+      "question": "An arm holds 2 kg at a distance of 0.5 m (g = 10 m/s²). What torque is needed?",
+      "answer": "10 Nm",
+      "wrong": [
+        "1 Nm",
+        "20 Nm",
+        "40 Nm"
+      ],
+      "explanation": "2 · 10 · 0.5 = 10."
+    }
+  },
+  {
+    "category": "Механика и погон",
+    "question": "Чекорен мотор има 1,8° по чекор. Колку чекори има еден целосен вртеж?",
+    "answer": "200",
+    "wrong": [
+      "180",
+      "360",
+      "648"
+    ],
+    "explanation": "360 / 1,8 = 200.",
+    "en": {
+      "question": "A stepper motor has 1.8° per step. How many steps make one full turn?",
+      "answer": "200",
+      "wrong": [
+        "180",
+        "360",
+        "648"
+      ],
+      "explanation": "360 / 1.8 = 200."
+    }
+  },
+  {
+    "category": "Механика и погон",
+    "question": "Кога се избира хидрауличен погон?",
+    "answer": "Кога е потребна многу голема сила",
+    "wrong": [
+      "Кога роботот мора да е многу лесен",
+      "Кога нема простор за ниту една течност",
+      "Кога е потребна тивка играчка"
+    ],
+    "explanation": "Пример се багери и големи индустриски машини.",
+    "en": {
+      "question": "When is a hydraulic drive chosen?",
+      "answer": "When very large force is needed",
+      "wrong": [
+        "When the robot must be very light",
+        "When there is no room for any liquid",
+        "When a quiet toy is needed"
+      ],
+      "explanation": "Examples are excavators and heavy industrial machines."
+    }
+  },
+  {
+    "category": "Механика и погон",
+    "question": "Со што работат пневматските фаќачи?",
+    "answer": "Со компримиран воздух",
+    "wrong": [
+      "Со бензин",
+      "Со масло под притисок",
+      "Со пара од вода"
+    ],
+    "explanation": "Брзи се и едноставни за „отворено — затворено“.",
+    "en": {
+      "question": "What do pneumatic grippers run on?",
+      "answer": "Compressed air",
+      "wrong": [
+        "Petrol",
+        "Pressurised oil",
+        "Water steam"
+      ],
+      "explanation": "They are fast and simple for open–close motion."
+    }
+  },
+  {
+    "category": "Механика и погон",
+    "question": "Кој робот има три паралелни раце и е многу брз при сортирање?",
+    "answer": "Делта-робот",
+    "wrong": [
+      "Робот на шини",
+      "Хуманоид",
+      "SCARA со едно тркало"
+    ],
+    "explanation": "Моторите стојат горе, па подвижниот дел е многу лесен.",
+    "en": {
+      "question": "Which robot has three parallel arms and is very fast at sorting?",
+      "answer": "The delta robot",
+      "wrong": [
+        "The rail robot",
+        "The humanoid",
+        "A one-wheeled SCARA"
+      ],
+      "explanation": "The motors sit on top, so the moving part is very light."
+    }
+  },
+  {
+    "category": "Механика и погон",
+    "question": "Кој фаќач е најсоодветен за рамно стакло?",
+    "answer": "Вакуумски",
+    "wrong": [
+      "Метални канџи",
+      "Јадица",
+      "Магнет"
+    ],
+    "explanation": "Стаклото не е магнетно, а канџите може да го изгребат.",
+    "en": {
+      "question": "Which gripper is most suitable for flat glass?",
+      "answer": "A suction cup",
+      "wrong": [
+        "Metal claws",
+        "A hook",
+        "A magnet"
+      ],
+      "explanation": "Glass is not magnetic and claws could scratch it."
+    }
+  },
+  {
+    "category": "Софтвер и безбедност",
+    "question": "Што е ROS?",
+    "answer": "Збир алатки и библиотеки за роботски софтвер",
+    "wrong": [
+      "Вид на електричен мотор",
+      "Марка на индустриска рака",
+      "Протокол за полнење батерии"
+    ],
+    "explanation": "Програмите (јазли) разменуваат пораки преку теми.",
+    "en": {
+      "question": "What is ROS?",
+      "answer": "A set of tools and libraries for robot software",
+      "wrong": [
+        "A type of electric motor",
+        "A brand of industrial arm",
+        "A battery-charging protocol"
+      ],
+      "explanation": "Programs (nodes) exchange messages over topics."
+    }
+  },
+  {
+    "category": "Софтвер и безбедност",
+    "question": "Во ROS камерата испраќа слики, а повеќе програми ги примаат. Кој модел е тоа?",
+    "answer": "Објави и претплати се (publish/subscribe)",
+    "wrong": [
+      "Прашање и лозинка",
+      "Стек со еден елемент",
+      "Рачно копирање на датотеки"
+    ],
+    "explanation": "Испраќачот не мора да знае кој слуша.",
+    "en": {
+      "question": "In ROS a camera sends images and several programs receive them. Which model is it?",
+      "answer": "Publish/subscribe",
+      "wrong": [
+        "Question and password",
+        "A one-element stack",
+        "Copying files by hand"
+      ],
+      "explanation": "The sender need not know who is listening."
+    }
+  },
+  {
+    "category": "Софтвер и безбедност",
+    "question": "Зошто новите програми прво се пробуваат во симулатор?",
+    "answer": "Грешката не оштетува вистински робот",
+    "wrong": [
+      "Симулаторот е секогаш потежок од стварноста",
+      "Роботот не може да се програмира поинаку",
+      "Симулаторот произведува делови"
+    ],
+    "explanation": "Gazebo е пример за симулатор.",
+    "en": {
+      "question": "Why are new programs first tried in a simulator?",
+      "answer": "A mistake does not damage a real robot",
+      "wrong": [
+        "A simulator is always harder than reality",
+        "A robot cannot be programmed otherwise",
+        "The simulator produces parts"
+      ],
+      "explanation": "Gazebo is an example of a simulator."
+    }
+  },
+  {
+    "category": "Софтвер и безбедност",
+    "question": "Што прави „watchdog“ тајмерот?",
+    "answer": "Го ресетира или запира роботот ако програмата заглави",
+    "wrong": [
+      "Го чува роботот од кражба ноќе",
+      "Лае кога батеријата е слаба",
+      "Го мери времето на полнење"
+    ],
+    "explanation": "Програмата мора редовно да му се „јавува“.",
+    "en": {
+      "question": "What does a watchdog timer do?",
+      "answer": "Resets or stops the robot if the program hangs",
+      "wrong": [
+        "Guards the robot from theft at night",
+        "Barks when the battery is low",
+        "Measures charging time"
+      ],
+      "explanation": "The program must report to it regularly."
+    }
+  },
+  {
+    "category": "Софтвер и безбедност",
+    "question": "Кој код запира пред пречка?\n```\nwhile distance() > 20:\n    forward()\nstop()\n```",
+    "answer": "Роботот оди додека растојанието е над 20",
+    "wrong": [
+      "Роботот оди само 20 секунди",
+      "Роботот прво застанува, па оди",
+      "Роботот никогаш не тргнува"
+    ],
+    "explanation": "Кога условот ќе стане неточен, се извршува `stop()`.",
+    "en": {
+      "question": "What does this code do?\n```\nwhile distance() > 20:\n    forward()\nstop()\n```",
+      "answer": "The robot moves while the distance is above 20",
+      "wrong": [
+        "The robot moves for only 20 seconds",
+        "The robot stops first and then moves",
+        "The robot never starts"
+      ],
+      "explanation": "When the condition becomes false, `stop()` runs."
+    }
+  },
+  {
+    "category": "Софтвер и безбедност",
+    "question": "Роботот чита сензор на секои 2 секунди и се движи со 1 m/s. Кој е ризикот?",
+    "answer": "Ќе помине 2 m пред да забележи пречка",
+    "wrong": [
+      "Батеријата ќе се наполни премногу",
+      "Сензорот ќе се стопи",
+      "Роботот ќе оди наназад"
+    ],
+    "explanation": "Читањето мора да е доволно често за брзината.",
+    "en": {
+      "question": "A robot reads its sensor every 2 seconds and moves at 1 m/s. What is the risk?",
+      "answer": "It travels 2 m before noticing an obstacle",
+      "wrong": [
+        "The battery will overcharge",
+        "The sensor will melt",
+        "The robot will go backwards"
+      ],
+      "explanation": "Readings must be frequent enough for the speed."
+    }
+  }
+]

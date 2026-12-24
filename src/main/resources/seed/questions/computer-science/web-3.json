@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nfor (var i = 0; i < 3; i++)\n  setTimeout(() => console.log(i), 0);\n```",
+    "answer": "3 3 3",
+    "wrong": [
+      "0 1 2",
+      "2 2 2",
+      "0 0 0"
+    ],
+    "explanation": "`var` дава една заедничка променлива, која по циклусот е 3; со `let` би се добило 0 1 2.",
+    "en": {
+      "question": "What is printed?\n```\nfor (var i = 0; i < 3; i++)\n  setTimeout(() => console.log(i), 0);\n```",
+      "answer": "3 3 3",
+      "wrong": [
+        "0 1 2",
+        "2 2 2",
+        "0 0 0"
+      ],
+      "explanation": "`var` gives one shared variable, which is 3 after the loop; `let` would give 0 1 2."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nconsole.log(a);\nvar a = 5;\n```",
+    "answer": "undefined",
+    "wrong": [
+      "5",
+      "ReferenceError",
+      "null"
+    ],
+    "explanation": "Декларацијата со `var` се подига на почетокот, но доделувањето останува на место.",
+    "en": {
+      "question": "What is printed?\n```\nconsole.log(a);\nvar a = 5;\n```",
+      "answer": "undefined",
+      "wrong": [
+        "5",
+        "ReferenceError",
+        "null"
+      ],
+      "explanation": "A `var` declaration is hoisted, but the assignment stays in place."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nconst o = {\n  x: 1,\n  f() { return this.x; }\n};\nconst g = o.f;\nconsole.log(typeof g);\n```",
+    "answer": "function",
+    "wrong": [
+      "number",
+      "undefined",
+      "object"
+    ],
+    "explanation": "`g` е самата функција; ако се повика `g()`, `this` веќе не е објектот `o`.",
+    "en": {
+      "question": "What is printed?\n```\nconst o = {\n  x: 1,\n  f() { return this.x; }\n};\nconst g = o.f;\nconsole.log(typeof g);\n```",
+      "answer": "function",
+      "wrong": [
+        "number",
+        "undefined",
+        "object"
+      ],
+      "explanation": "`g` is the function itself; if called as `g()`, `this` is no longer the object `o`."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nasync function f() { return 1; }\nconsole.log(f() instanceof Promise);\n```",
+    "answer": "true",
+    "wrong": [
+      "false",
+      "1",
+      "Грешка"
+    ],
+    "explanation": "Асинхрона функција секогаш враќа Promise, дури и кога враќа обична вредност.",
+    "en": {
+      "question": "What is printed?\n```\nasync function f() { return 1; }\nconsole.log(f() instanceof Promise);\n```",
+      "answer": "true",
+      "wrong": [
+        "false",
+        "1",
+        "An error"
+      ],
+      "explanation": "An async function always returns a Promise, even for a plain value."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Кој редослед се печати?\n```\nconsole.log(1);\n(async () => {\n  console.log(2);\n  await null;\n  console.log(3);\n})();\nconsole.log(4);\n```",
+    "answer": "1 2 4 3",
+    "wrong": [
+      "1 2 3 4",
+      "1 4 2 3",
+      "1 3 2 4"
+    ],
+    "explanation": "До првиот `await` кодот е синхрон; остатокот се закажува како микрозадача.",
+    "en": {
+      "question": "What order is printed?\n```\nconsole.log(1);\n(async () => {\n  console.log(2);\n  await null;\n  console.log(3);\n})();\nconsole.log(4);\n```",
+      "answer": "1 2 4 3",
+      "wrong": [
+        "1 2 3 4",
+        "1 4 2 3",
+        "1 3 2 4"
+      ],
+      "explanation": "Up to the first `await` the code is synchronous; the rest is scheduled as a microtask."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nconsole.log([...\"аба\"].reverse().join(\"\") === \"аба\");\n```",
+    "answer": "true",
+    "wrong": [
+      "false",
+      "\"аба\"",
+      "undefined"
+    ],
+    "explanation": "Текстот е палиндром, па превртениот е ист.",
+    "en": {
+      "question": "What is printed?\n```\nconsole.log([...\"aba\"].reverse().join(\"\") === \"aba\");\n```",
+      "answer": "true",
+      "wrong": [
+        "false",
+        "\"aba\"",
+        "undefined"
+      ],
+      "explanation": "The text is a palindrome, so its reverse is the same."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nconst a = [1, 2, 3];\na.length = 1;\na[3] = 9;\nconsole.log(a.length);\n```",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "1"
+    ],
+    "explanation": "Должината е за еден поголема од најголемиот индекс (3).",
+    "en": {
+      "question": "What is printed?\n```\nconst a = [1, 2, 3];\na.length = 1;\na[3] = 9;\nconsole.log(a.length);\n```",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "1"
+      ],
+      "explanation": "The length is one more than the highest index (3)."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што враќа `[] + {}` во JavaScript?",
+    "answer": "\"[object Object]\"",
+    "wrong": [
+      "{}",
+      "NaN",
+      "undefined"
+    ],
+    "explanation": "Двата операнди се претвораат во текст: празен текст и „[object Object]“.",
+    "en": {
+      "question": "What does `[] + {}` return in JavaScript?",
+      "answer": "\"[object Object]\"",
+      "wrong": [
+        "{}",
+        "NaN",
+        "undefined"
+      ],
+      "explanation": "Both operands become strings: an empty string and \"[object Object]\"."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Кога се користи `Promise.allSettled` наместо `Promise.all`?",
+    "answer": "Кога се потребни сите резултати и ако некои не успеат",
+    "wrong": [
+      "Кога е потребен само најбрзиот резултат",
+      "Кога барањата мора да одат едно по едно",
+      "Кога нема ниедно барање"
+    ],
+    "explanation": "`Promise.all` веднаш се прекинува при првата грешка.",
+    "en": {
+      "question": "When is `Promise.allSettled` used instead of `Promise.all`?",
+      "answer": "When all results are needed even if some fail",
+      "wrong": [
+        "When only the fastest result is needed",
+        "When requests must run one by one",
+        "When there are no requests"
+      ],
+      "explanation": "`Promise.all` rejects immediately on the first error."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Која техника ограничува функција да се повика само откако корисникот ќе престане да пишува 300 ms?",
+    "answer": "debounce",
+    "wrong": [
+      "throttle",
+      "memoize",
+      "polling"
+    ],
+    "explanation": "`throttle` пак дозволува најмногу еден повик во зададен интервал.",
+    "en": {
+      "question": "Which technique calls a function only after the user has stopped typing for 300 ms?",
+      "answer": "debounce",
+      "wrong": [
+        "throttle",
+        "memoize",
+        "polling"
+      ],
+      "explanation": "`throttle` instead allows at most one call per interval."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што враќа `Object.freeze(o)` ако `o = {a: {b: 1}}`, па се изврши `o.a.b = 2`?",
+    "answer": "b станува 2, бидејќи заштитата е плитка",
+    "wrong": [
+      "Се фрла исклучок во секој режим",
+      "b останува 1",
+      "Полето a се брише"
+    ],
+    "explanation": "`freeze` ги штити само полињата на првото ниво.",
+    "en": {
+      "question": "After `Object.freeze(o)` with `o = {a: {b: 1}}`, what does `o.a.b = 2` do?",
+      "answer": "b becomes 2, because freezing is shallow",
+      "wrong": [
+        "An exception is thrown in every mode",
+        "b stays 1",
+        "The field a is deleted"
+      ],
+      "explanation": "`freeze` protects only first-level fields."
+    }
+  },
+  {
+    "category": "Прикажување и DOM",
+    "question": "Зошто 1000 одделни додавања во DOM со читање `offsetHeight` меѓу нив се бавни?",
+    "answer": "Секое читање присилува нов распоред на страницата",
+    "wrong": [
+      "DOM дозволува само 100 елементи",
+      "Елементите се чуваат на серверот",
+      "JavaScript работи само еднаш во секунда"
+    ],
+    "explanation": "Подобро е промените да се групираат, па мерењата да се направат одеднаш.",
+    "en": {
+      "question": "Why are 1000 separate DOM insertions with `offsetHeight` reads in between slow?",
+      "answer": "Each read forces a new page layout",
+      "wrong": [
+        "The DOM allows only 100 elements",
+        "Elements are stored on the server",
+        "JavaScript runs only once a second"
+      ],
+      "explanation": "It is better to group the changes and do the measurements together."
+    }
+  },
+  {
+    "category": "Прикажување и DOM",
+    "question": "Кои две својства најевтино се анимираат?",
+    "answer": "`transform` и `opacity`",
+    "wrong": [
+      "`width` и `height`",
+      "`top` и `left`",
+      "`margin` и `padding`"
+    ],
+    "explanation": "Тие не бараат нов распоред, па можат да се обработат на графичкиот процесор.",
+    "en": {
+      "question": "Which two properties are cheapest to animate?",
+      "answer": "`transform` and `opacity`",
+      "wrong": [
+        "`width` and `height`",
+        "`top` and `left`",
+        "`margin` and `padding`"
+      ],
+      "explanation": "They need no new layout, so they can be handled by the graphics processor."
+    }
+  },
+  {
+    "category": "Прикажување и DOM",
+    "question": "Листа има 500 ставки и на секоја треба да се реагира на клик. Кое решение е најефикасно?",
+    "answer": "Еден слушател на родителот (делегирање)",
+    "wrong": [
+      "По еден слушател на секоја ставка",
+      "Проверка на секоја секунда",
+      "По една страница за секоја ставка"
+    ],
+    "explanation": "Кликот „се качува“ до родителот, а `event.target` кажува која ставка е избрана.",
+    "en": {
+      "question": "A list has 500 items and each must react to a click. Which solution is most efficient?",
+      "answer": "One listener on the parent (delegation)",
+      "wrong": [
+        "One listener on every item",
+        "Checking every second",
+        "A separate page for every item"
+      ],
+      "explanation": "The click bubbles up to the parent and `event.target` tells which item was chosen."
+    }
+  },
+  {
+    "category": "Прикажување и DOM",
+    "question": "Што е виртуелниот DOM, како во React?",
+    "answer": "Опис на интерфејсот во меморија што се споредува за да се најдат промените",
+    "wrong": [
+      "Копија на страницата на серверот",
+      "Страница за виртуелна реалност",
+      "Алатка за тестирање на прелистувачи"
+    ],
+    "explanation": "Во вистинскиот DOM потоа се менува само она што е различно.",
+    "en": {
+      "question": "What is a virtual DOM, as in React?",
+      "answer": "An in-memory description of the interface compared to find changes",
+      "wrong": [
+        "A copy of the page on the server",
+        "A page for virtual reality",
+        "A browser testing tool"
+      ],
+      "explanation": "Only what differs is then changed in the real DOM."
+    }
+  },
+  {
+    "category": "Прикажување и DOM",
+    "question": "Зошто во React секоја ставка во листа треба да има стабилен `key`?",
+    "answer": "За да се препознае истата ставка по промена на редоследот",
+    "wrong": [
+      "За да се шифрира ставката",
+      "За подобра позиција на Google",
+      "За да се избегне CSS"
+    ],
+    "explanation": "Индексот како клуч создава грешки кога ставки се додаваат или бришат.",
+    "en": {
+      "question": "Why should each list item in React have a stable `key`?",
+      "answer": "To recognise the same item after reordering",
+      "wrong": [
+        "To encrypt the item",
+        "For a better Google ranking",
+        "To avoid CSS"
+      ],
+      "explanation": "Using the index as a key causes bugs when items are added or removed."
+    }
+  },
+  {
+    "category": "Прикажување и DOM",
+    "question": "Што е „хидратација“ кај сајт со прикажување на серверот?",
+    "answer": "Поврзување на JavaScript со готовиот HTML од серверот",
+    "wrong": [
+      "Бришење на стариот кеш",
+      "Ладење на серверот",
+      "Преземање на фонтовите"
+    ],
+    "explanation": "До тогаш страницата се гледа, но копчињата можеби не реагираат.",
+    "en": {
+      "question": "What is hydration on a server-rendered site?",
+      "answer": "Attaching JavaScript to the ready HTML from the server",
+      "wrong": [
+        "Clearing the old cache",
+        "Cooling the server",
+        "Downloading the fonts"
+      ],
+      "explanation": "Until then the page is visible, but buttons may not respond."
+    }
+  },
+  {
+    "category": "CSS во длабочина",
+    "question": "Која е специфичноста на селекторот `#nav .item a:hover` како (id, класи, елементи)?",
+    "answer": "(1, 2, 1)",
+    "wrong": [
+      "(1, 1, 1)",
+      "(1, 1, 2)",
+      "(2, 1, 1)"
+    ],
+    "explanation": "Еден id, класа и псевдокласа (2) и еден елемент.",
+    "en": {
+      "question": "What is the specificity of `#nav .item a:hover` as (ids, classes, elements)?",
+      "answer": "(1, 2, 1)",
+      "wrong": [
+        "(1, 1, 1)",
+        "(1, 1, 2)",
+        "(2, 1, 1)"
+      ],
+      "explanation": "One id, one class plus one pseudo-class (2), and one element."
+    }
+  },
+  {
+    "category": "CSS во длабочина",
+    "question": "Елемент има `z-index: 9999`, а сепак е под друг со `z-index: 2`. Која е најчестата причина?",
+    "answer": "Неговиот родител создава сопствен контекст на редење",
+    "wrong": [
+      "Вредноста е поголема од дозволената",
+      "z-index работи само на слики",
+      "Елементот е премногу широк"
+    ],
+    "explanation": "Вредностите се споредуваат само во ист контекст; него го создаваат и `transform` и `opacity`.",
+    "en": {
+      "question": "An element has `z-index: 9999` but is still below one with `z-index: 2`. What is the most common reason?",
+      "answer": "Its parent creates its own stacking context",
+      "wrong": [
+        "The value is above the allowed limit",
+        "z-index works only on images",
+        "The element is too wide"
+      ],
+      "explanation": "Values are compared only within the same context, which `transform` and `opacity` also create."
+    }
+  },
+  {
+    "category": "CSS во длабочина",
+    "question": "Што прави `clamp(1rem, 2vw + 0.5rem, 2rem)`?",
+    "answer": "Дава вредност што расте со екранот, но останува меѓу 1rem и 2rem",
+    "wrong": [
+      "Секогаш дава 2rem",
+      "Ги собира трите вредности",
+      "Избира случајна вредност"
+    ],
+    "explanation": "Така големината на текстот се приспособува без медиумски правила.",
+    "en": {
+      "question": "What does `clamp(1rem, 2vw + 0.5rem, 2rem)` do?",
+      "answer": "It gives a value that grows with the screen but stays between 1rem and 2rem",
+      "wrong": [
+        "It always gives 2rem",
+        "It adds the three values",
+        "It picks a random value"
+      ],
+      "explanation": "Text size can then adapt without media queries."
+    }
+  },
+  {
+    "category": "CSS во длабочина",
+    "question": "Што овозможуваат контејнерските прашања (`@container`)?",
+    "answer": "Стил според големината на родителот, а не на прозорецот",
+    "wrong": [
+      "Стил според времето на денот",
+      "Вчитување на стилови од база",
+      "Стил само за печатење"
+    ],
+    "explanation": "Истата картичка може да изгледа различно во тесна и во широка колона.",
+    "en": {
+      "question": "What do container queries (`@container`) allow?",
+      "answer": "Styling based on the parent's size, not the window's",
+      "wrong": [
+        "Styling based on the time of day",
+        "Loading styles from a database",
+        "Styling only for printing"
+      ],
+      "explanation": "The same card can look different in a narrow and a wide column."
+    }
+  },
+  {
+    "category": "CSS во длабочина",
+    "question": "Зошто flex-елемент со долг текст понекогаш излегува од контејнерот?",
+    "answer": "Неговата стандардна вредност `min-width: auto` не дозволува да се смали",
+    "wrong": [
+      "Flexbox не поддржува текст",
+      "Текстот секогаш е во еден ред",
+      "Контејнерот нема боја"
+    ],
+    "explanation": "Помага `min-width: 0` на елементот.",
+    "en": {
+      "question": "Why does a flex item with long text sometimes overflow its container?",
+      "answer": "Its default `min-width: auto` does not let it shrink",
+      "wrong": [
+        "Flexbox does not support text",
+        "Text is always on one line",
+        "The container has no colour"
+      ],
+      "explanation": "Setting `min-width: 0` on the item helps."
+    }
+  },
+  {
+    "category": "CSS во длабочина",
+    "question": "Што точно избира `.karta:has(img)`?",
+    "answer": "Картички што содржат слика",
+    "wrong": [
+      "Слики во картички",
+      "Картички без слика",
+      "Првата слика на страницата"
+    ],
+    "explanation": "`:has` избира родител според неговата содржина.",
+    "en": {
+      "question": "What exactly does `.card:has(img)` select?",
+      "answer": "Cards that contain an image",
+      "wrong": [
+        "Images inside cards",
+        "Cards without an image",
+        "The first image on the page"
+      ],
+      "explanation": "`:has` selects a parent based on its contents."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Како работи нападот CSRF?",
+    "answer": "Туѓ сајт го наведува прелистувачот да испрати барање со твојата најава",
+    "wrong": [
+      "Напаѓачот ја погодува лозинката со проби",
+      "Серверот се преоптоварува со барања",
+      "Во базата се внесува SQL код"
+    ],
+    "explanation": "Помагаат `SameSite` колачиња и тајни токени во формуларите.",
+    "en": {
+      "question": "How does a CSRF attack work?",
+      "answer": "A foreign site makes the browser send a request with your login",
+      "wrong": [
+        "The attacker guesses the password by trial",
+        "The server is flooded with requests",
+        "SQL code is injected into the database"
+      ],
+      "explanation": "`SameSite` cookies and secret form tokens help."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Што ограничува политиката за безбедност на содржината (CSP)?",
+    "answer": "Од кои извори страницата смее да вчитува скрипти и други ресурси",
+    "wrong": [
+      "Колку корисници може да се најават",
+      "Колку долго важи лозинката",
+      "Кои земји го гледаат сајтот"
+    ],
+    "explanation": "Добра CSP ја намалува штетата од XSS.",
+    "en": {
+      "question": "What does a Content Security Policy (CSP) restrict?",
+      "answer": "The sources a page may load scripts and other resources from",
+      "wrong": [
+        "How many users can log in",
+        "How long a password is valid",
+        "Which countries see the site"
+      ],
+      "explanation": "A good CSP reduces the damage from XSS."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Од што се состои JWT?",
+    "answer": "Заглавие, податоци и потпис",
+    "wrong": [
+      "Лозинка, сол и хеш",
+      "Домен, порта и патека",
+      "Клуч, вредност и рок"
+    ],
+    "explanation": "Податоците не се шифрирани, само потпишани, па таму не смее да има тајни.",
+    "en": {
+      "question": "What does a JWT consist of?",
+      "answer": "A header, a payload and a signature",
+      "wrong": [
+        "A password, a salt and a hash",
+        "A domain, a port and a path",
+        "A key, a value and an expiry"
+      ],
+      "explanation": "The payload is only signed, not encrypted, so it must not contain secrets."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Адресата `/faktura/1042` ја покажува твојата фактура, а `/faktura/1043` туѓа. Која грешка е тоа?",
+    "answer": "Недостига проверка на пристап до објектот (IDOR)",
+    "wrong": [
+      "SQL-инјекција",
+      "Погрешен статусен код",
+      "Премал број на фактурата"
+    ],
+    "explanation": "Серверот мора да провери дали фактурата му припаѓа на најавениот корисник.",
+    "en": {
+      "question": "`/invoice/1042` shows your invoice and `/invoice/1043` someone else's. What flaw is this?",
+      "answer": "A missing access check on the object (IDOR)",
+      "wrong": [
+        "SQL injection",
+        "A wrong status code",
+        "An invoice number that is too small"
+      ],
+      "explanation": "The server must check that the invoice belongs to the logged-in user."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Зошто лозинките се чуваат со bcrypt или Argon2, а не со SHA-256?",
+    "answer": "Намерно се бавни, па масовното погодување е скапо",
+    "wrong": [
+      "Даваат пократок запис",
+      "Можат да се дешифрираат",
+      "Не им треба сол"
+    ],
+    "explanation": "Брзите хеш-функции дозволуваат милијарди обиди во секунда на графичка картичка.",
+    "en": {
+      "question": "Why are passwords stored with bcrypt or Argon2 rather than SHA-256?",
+      "answer": "They are deliberately slow, so mass guessing is expensive",
+      "wrong": [
+        "They produce a shorter record",
+        "They can be decrypted",
+        "They need no salt"
+      ],
+      "explanation": "Fast hash functions allow billions of guesses per second on a graphics card."
+    }
+  },
+  {
+    "category": "HTTP и перформанси",
+    "question": "Која е главната новина на HTTP/2 во однос на HTTP/1.1?",
+    "answer": "Повеќе барања истовремено преку една врска",
+    "wrong": [
+      "Укинување на заглавијата",
+      "Задолжителна употреба на JSON",
+      "Пренос само на слики"
+    ],
+    "explanation": "Мултиплексирањето го отстранува чекањето барањата да завршат едно по едно.",
+    "en": {
+      "question": "What is the main novelty of HTTP/2 over HTTP/1.1?",
+      "answer": "Many simultaneous requests over one connection",
+      "wrong": [
+        "Removing headers",
+        "Mandatory use of JSON",
+        "Transferring only images"
+      ],
+      "explanation": "Multiplexing removes the need for requests to finish one after another."
+    }
+  },
+  {
+    "category": "HTTP и перформанси",
+    "question": "На кој транспортен протокол се заснова HTTP/3?",
+    "answer": "QUIC преку UDP",
+    "wrong": [
+      "TCP",
+      "ICMP",
+      "FTP"
+    ],
+    "explanation": "Изгубен пакет во еден тек не ги запира другите текови.",
+    "en": {
+      "question": "Which transport protocol is HTTP/3 based on?",
+      "answer": "QUIC over UDP",
+      "wrong": [
+        "TCP",
+        "ICMP",
+        "FTP"
+      ],
+      "explanation": "A lost packet in one stream does not block the others."
+    }
+  },
+  {
+    "category": "HTTP и перформанси",
+    "question": "Прелистувачот праќа `If-None-Match` и добива 304. Што значи тоа?",
+    "answer": "Зачуваната копија сè уште важи",
+    "wrong": [
+      "Страницата не постои",
+      "Барањето е забрането",
+      "Копијата е избришана"
+    ],
+    "explanation": "Телото не се праќа повторно, па се штеди сообраќај.",
+    "en": {
+      "question": "A browser sends `If-None-Match` and gets 304. What does it mean?",
+      "answer": "The stored copy is still valid",
+      "wrong": [
+        "The page does not exist",
+        "The request is forbidden",
+        "The copy was deleted"
+      ],
+      "explanation": "The body is not sent again, which saves traffic."
+    }
+  },
+  {
+    "category": "HTTP и перформанси",
+    "question": "Кои три показатели се Core Web Vitals (од 2024)?",
+    "answer": "LCP, INP и CLS",
+    "wrong": [
+      "HTML, CSS и JS",
+      "GET, POST и PUT",
+      "DNS, TCP и TLS"
+    ],
+    "explanation": "Мерат брзина на вчитување, одзивност и стабилност на распоредот.",
+    "en": {
+      "question": "Which three metrics are the Core Web Vitals (since 2024)?",
+      "answer": "LCP, INP and CLS",
+      "wrong": [
+        "HTML, CSS and JS",
+        "GET, POST and PUT",
+        "DNS, TCP and TLS"
+      ],
+      "explanation": "They measure loading speed, responsiveness and layout stability."
+    }
+  },
+  {
+    "category": "HTTP и перформанси",
+    "question": "Содржината „скока“ кога ќе се вчитаат сликите. Која поправка е најдобра?",
+    "answer": "Да се зададат `width` и `height` на сликите",
+    "wrong": [
+      "Да се намали фонтот",
+      "Да се користи повеќе JavaScript",
+      "Да се отстрани `alt`"
+    ],
+    "explanation": "Прелистувачот тогаш однапред го резервира просторот.",
+    "en": {
+      "question": "Content jumps when images load. What is the best fix?",
+      "answer": "Set `width` and `height` on the images",
+      "wrong": [
+        "Reduce the font size",
+        "Use more JavaScript",
+        "Remove `alt`"
+      ],
+      "explanation": "The browser then reserves the space in advance."
+    }
+  },
+  {
+    "category": "HTTP и перформанси",
+    "question": "Зошто датотеките често се викаат `app.3f9a1c.js`?",
+    "answer": "Името се менува со содржината, па кешот може да трае долго",
+    "wrong": [
+      "Така се крие кодот",
+      "Серверот не прима кратки имиња",
+      "Бројот е датум на истекување"
+    ],
+    "explanation": "Нова верзија има ново име, па корисникот никогаш не добива стара датотека.",
+    "en": {
+      "question": "Why are files often named `app.3f9a1c.js`?",
+      "answer": "The name changes with the content, so caching can last long",
+      "wrong": [
+        "It hides the code",
+        "The server rejects short names",
+        "The number is an expiry date"
+      ],
+      "explanation": "A new version has a new name, so users never get an old file."
+    }
+  },
+  {
+    "category": "HTTP и перформанси",
+    "question": "Што е tree shaking?",
+    "answer": "Отстранување на неискористен код при градење",
+    "wrong": [
+      "Случајно подредување на DOM",
+      "Тестирање на мрежата",
+      "Бришење на колачиња"
+    ],
+    "explanation": "Работи добро со ES-модули, бидејќи увозите се познати однапред.",
+    "en": {
+      "question": "What is tree shaking?",
+      "answer": "Removing unused code during the build",
+      "wrong": [
+        "Randomly reordering the DOM",
+        "Testing the network",
+        "Deleting cookies"
+      ],
+      "explanation": "It works well with ES modules because imports are known in advance."
+    }
+  },
+  {
+    "category": "Архитектура",
+    "question": "Зошто операцијата „плати“ во API често бара клуч за идемпотентност?",
+    "answer": "При повторено барање да не се наплати двапати",
+    "wrong": [
+      "За да биде побрза",
+      "За да се шифрира износот",
+      "За да се избегне база на податоци"
+    ],
+    "explanation": "Ако одговорот се изгуби, клиентот може безбедно да проба повторно.",
+    "en": {
+      "question": "Why does a \"pay\" operation in an API often require an idempotency key?",
+      "answer": "So a repeated request does not charge twice",
+      "wrong": [
+        "To make it faster",
+        "To encrypt the amount",
+        "To avoid a database"
+      ],
+      "explanation": "If the response is lost, the client can safely retry."
+    }
+  },
+  {
+    "category": "Архитектура",
+    "question": "Која е главната предност на GraphQL пред класичен REST?",
+    "answer": "Клиентот бара точно онолку полиња колку што му требаат",
+    "wrong": [
+      "Не му треба сервер",
+      "Секогаш е побрз",
+      "Работи само со слики"
+    ],
+    "explanation": "Цената е посложен сервер и потешко кеширање.",
+    "en": {
+      "question": "What is the main advantage of GraphQL over classic REST?",
+      "answer": "The client asks for exactly the fields it needs",
+      "wrong": [
+        "It needs no server",
+        "It is always faster",
+        "It works only with images"
+      ],
+      "explanation": "The price is a more complex server and harder caching."
+    }
+  },
+  {
+    "category": "Архитектура",
+    "question": "За што служи service worker?",
+    "answer": "За работа без интернет и пресретнување на барањата",
+    "wrong": [
+      "За шифрирање на базата",
+      "За пишување CSS",
+      "За управување со домени"
+    ],
+    "explanation": "Работи во позадина, одделно од страницата, и може да враќа одговори од кеш.",
+    "en": {
+      "question": "What is a service worker for?",
+      "answer": "Working offline and intercepting requests",
+      "wrong": [
+        "Encrypting the database",
+        "Writing CSS",
+        "Managing domains"
+      ],
+      "explanation": "It runs in the background, separate from the page, and can return cached responses."
+    }
+  },
+  {
+    "category": "Архитектура",
+    "question": "Листа со милион записи се прикажува по страници. Зошто `OFFSET 900000` е бавно?",
+    "answer": "Базата мора да ги помине сите претходни записи",
+    "wrong": [
+      "Бројот е преголем за SQL",
+      "Страницата нема CSS",
+      "OFFSET работи само до 1000"
+    ],
+    "explanation": "Побрзо е со курсор: „следните 20 по id = X“.",
+    "en": {
+      "question": "A list of a million records is shown by pages. Why is `OFFSET 900000` slow?",
+      "answer": "The database must pass over all earlier records",
+      "wrong": [
+        "The number is too large for SQL",
+        "The page has no CSS",
+        "OFFSET works only up to 1000"
+      ],
+      "explanation": "A cursor is faster: \"the next 20 after id = X\"."
+    }
+  },
+  {
+    "category": "Архитектура",
+    "question": "Кој пристап најдобро се справува со сервис што повремено не одговара?",
+    "answer": "Повторување со растечки паузи и ограничен број обиди",
+    "wrong": [
+      "Бесконечно повторување без пауза",
+      "Игнорирање на грешката",
+      "Прикажување празна страница"
+    ],
+    "explanation": "Паузите спречуваат преоптоварување на сервисот што се опоравува.",
+    "en": {
+      "question": "Which approach best handles a service that occasionally fails?",
+      "answer": "Retrying with growing pauses and a limit",
+      "wrong": [
+        "Retrying forever without a pause",
+        "Ignoring the error",
+        "Showing an empty page"
+      ],
+      "explanation": "The pauses avoid overloading a service that is recovering."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nconst m = new Map([[{}, 1]]);\nconsole.log(m.get({}));\n```",
+    "answer": "undefined",
+    "wrong": [
+      "1",
+      "{}",
+      "Грешка"
+    ],
+    "explanation": "Двата објекта се различни референци, па клучот не се наоѓа.",
+    "en": {
+      "question": "What is printed?\n```\nconst m = new Map([[{}, 1]]);\nconsole.log(m.get({}));\n```",
+      "answer": "undefined",
+      "wrong": [
+        "1",
+        "{}",
+        "An error"
+      ],
+      "explanation": "The two objects are different references, so the key is not found."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nfunction A() { this.x = 1; }\nA.prototype.x = 5;\nconst a = new A();\ndelete a.x;\nconsole.log(a.x);\n```",
+    "answer": "5",
+    "wrong": [
+      "1",
+      "undefined",
+      "null"
+    ],
+    "explanation": "По бришењето на сопственото поле, вредноста се наоѓа во прототипот.",
+    "en": {
+      "question": "What is printed?\n```\nfunction A() { this.x = 1; }\nA.prototype.x = 5;\nconst a = new A();\ndelete a.x;\nconsole.log(a.x);\n```",
+      "answer": "5",
+      "wrong": [
+        "1",
+        "undefined",
+        "null"
+      ],
+      "explanation": "After the own field is deleted, the value is found on the prototype."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што ќе се испечати?\n```\nconst [a = 10, b = 20] = [undefined, null];\nconsole.log(a, b);\n```",
+    "answer": "10 null",
+    "wrong": [
+      "10 20",
+      "undefined null",
+      "undefined 20"
+    ],
+    "explanation": "Стандардната вредност важи само за `undefined`, не и за `null`.",
+    "en": {
+      "question": "What is printed?\n```\nconst [a = 10, b = 20] = [undefined, null];\nconsole.log(a, b);\n```",
+      "answer": "10 null",
+      "wrong": [
+        "10 20",
+        "undefined null",
+        "undefined 20"
+      ],
+      "explanation": "Defaults apply only to `undefined`, not to `null`."
+    }
+  },
+  {
+    "category": "JavaScript во длабочина",
+    "question": "Што дава `0 ?? 5` и по што се разликува од `0 || 5`?",
+    "answer": "0, бидејќи ?? реагира само на null и undefined",
+    "wrong": [
+      "5, бидејќи 0 е неточна вредност",
+      "0, бидејќи ?? собира",
+      "Грешка, бидејќи ?? бара текст"
+    ],
+    "explanation": "`0 || 5` дава 5, што често е грешка кога нулата е важечка вредност.",
+    "en": {
+      "question": "What does `0 ?? 5` give, and how does it differ from `0 || 5`?",
+      "answer": "0, because ?? reacts only to null and undefined",
+      "wrong": [
+        "5, because 0 is a falsy value",
+        "0, because ?? adds",
+        "An error, because ?? needs a string"
+      ],
+      "explanation": "`0 || 5` gives 5, which is often a bug when zero is a valid value."
+    }
+  },
+  {
+    "category": "Прикажување и DOM",
+    "question": "За што служи `IntersectionObserver`?",
+    "answer": "Јавува кога елемент ќе влезе во видливиот дел",
+    "wrong": [
+      "Ги брои кликовите на страницата",
+      "Ги споредува две слики",
+      "Ја следи батеријата на уредот"
+    ],
+    "explanation": "Се користи за одложено вчитување и бесконечно листање, без слушање на секое поместување.",
+    "en": {
+      "question": "What is `IntersectionObserver` for?",
+      "answer": "It reports when an element enters the visible area",
+      "wrong": [
+        "It counts clicks on the page",
+        "It compares two images",
+        "It monitors the device's battery"
+      ],
+      "explanation": "It is used for lazy loading and infinite scrolling without listening to every scroll event."
+    }
+  },
+  {
+    "category": "Прикажување и DOM",
+    "question": "Скрипта пресметува 3 секунди и страницата е замрзната. Што помага?",
+    "answer": "Пресметката да се премести во Web Worker",
+    "wrong": [
+      "Да се додаде `async` пред функцијата",
+      "Да се стави скриптата во `<head>`",
+      "Да се користи `var`"
+    ],
+    "explanation": "`async` не ја дели пресметката; само друга нишка ја ослободува главната.",
+    "en": {
+      "question": "A script computes for 3 seconds and the page freezes. What helps?",
+      "answer": "Moving the computation to a Web Worker",
+      "wrong": [
+        "Adding `async` before the function",
+        "Putting the script in the `<head>`",
+        "Using `var`"
+      ],
+      "explanation": "`async` does not split the computation; only another thread frees the main one."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Зошто `element.innerHTML = komentar` е ризично?",
+    "answer": "Текстот се толкува како HTML и може да изврши код",
+    "wrong": [
+      "Работи само во стари прелистувачи",
+      "Го брише стилот на страницата",
+      "Секогаш додава празен ред"
+    ],
+    "explanation": "За обичен текст се користи `textContent`.",
+    "en": {
+      "question": "Why is `element.innerHTML = comment` risky?",
+      "answer": "The text is parsed as HTML and may run code",
+      "wrong": [
+        "It works only in old browsers",
+        "It deletes the page's styles",
+        "It always adds an empty line"
+      ],
+      "explanation": "Use `textContent` for plain text."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Што прави заглавието `Strict-Transport-Security`?",
+    "answer": "Прелистувачот потоа користи само HTTPS за сајтот",
+    "wrong": [
+      "Сајтот дозволува само силни лозинки",
+      "Серверот прима само една врска",
+      "Сликите се шифрираат посебно"
+    ],
+    "explanation": "Со тоа се спречува напаѓач да ја врати врската на нешифриран HTTP.",
+    "en": {
+      "question": "What does the `Strict-Transport-Security` header do?",
+      "answer": "The browser then uses only HTTPS for the site",
+      "wrong": [
+        "The site accepts only strong passwords",
+        "The server accepts only one connection",
+        "Images are encrypted separately"
+      ],
+      "explanation": "It prevents an attacker from downgrading the connection to plain HTTP."
+    }
+  },
+  {
+    "category": "Архитектура",
+    "question": "Две копии на серверот чуваат сесии во својата меморија. Каков проблем настанува зад балансер?",
+    "answer": "Корисникот изгледа одјавен кога барањето ќе оди кај другиот сервер",
+    "wrong": [
+      "Базата се удвојува",
+      "Адресата на сајтот се менува",
+      "HTTPS престанува да работи"
+    ],
+    "explanation": "Решение е заедничко складиште за сесии, на пример Redis, или токени.",
+    "en": {
+      "question": "Two server copies keep sessions in their own memory. What problem appears behind a load balancer?",
+      "answer": "A user seems logged out when a request goes to the other server",
+      "wrong": [
+        "The database doubles",
+        "The site's address changes",
+        "HTTPS stops working"
+      ],
+      "explanation": "The solution is shared session storage such as Redis, or tokens."
+    }
+  },
+  {
+    "category": "Архитектура",
+    "question": "Кој начин на испраќање пораки од сервер кон прелистувач е еднонасочен и оди преку обичен HTTP?",
+    "answer": "Server-Sent Events",
+    "wrong": [
+      "WebSocket",
+      "WebRTC",
+      "FTP"
+    ],
+    "explanation": "Доволен е за известувања и резултати во живо; WebSocket е двонасочен.",
+    "en": {
+      "question": "Which way of sending messages from server to browser is one-way and runs over plain HTTP?",
+      "answer": "Server-Sent Events",
+      "wrong": [
+        "WebSocket",
+        "WebRTC",
+        "FTP"
+      ],
+      "explanation": "It is enough for notifications and live scores; WebSocket is two-way."
+    }
+  }
+]

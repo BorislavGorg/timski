@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Мрежни модели",
+    "question": "Колку слоеви има OSI-моделот?",
+    "answer": "7",
+    "wrong": [
+      "4",
+      "5",
+      "8"
+    ],
+    "explanation": "Физички, податочен, мрежен, транспортен, сесиски, презентациски и апликациски.",
+    "en": {
+      "question": "How many layers does the OSI model have?",
+      "answer": "7",
+      "wrong": [
+        "4",
+        "5",
+        "8"
+      ],
+      "explanation": "Physical, data link, network, transport, session, presentation and application."
+    }
+  },
+  {
+    "category": "Мрежни модели",
+    "question": "На кој OSI-слој работи IP?",
+    "answer": "Мрежен (3)",
+    "wrong": [
+      "Транспортен (4)",
+      "Податочен (2)",
+      "Апликациски (7)"
+    ],
+    "explanation": "Мрежниот слој се грижи за адресирање и насочување.",
+    "en": {
+      "question": "At which OSI layer does IP work?",
+      "answer": "Network (3)",
+      "wrong": [
+        "Transport (4)",
+        "Data link (2)",
+        "Application (7)"
+      ],
+      "explanation": "The network layer handles addressing and routing."
+    }
+  },
+  {
+    "category": "Мрежни модели",
+    "question": "На кој OSI-слој работи обичен свич?",
+    "answer": "Податочен (2)",
+    "wrong": [
+      "Мрежен (3)",
+      "Физички (1)",
+      "Транспортен (4)"
+    ],
+    "explanation": "Ги препраќа рамките според MAC-адреси.",
+    "en": {
+      "question": "At which OSI layer does an ordinary switch work?",
+      "answer": "Data link (2)",
+      "wrong": [
+        "Network (3)",
+        "Physical (1)",
+        "Transport (4)"
+      ],
+      "explanation": "It forwards frames by MAC address."
+    }
+  },
+  {
+    "category": "Мрежни модели",
+    "question": "Кои протоколи се на транспортниот слој?",
+    "answer": "TCP и UDP",
+    "wrong": [
+      "IP и ICMP",
+      "HTTP и DNS",
+      "Ethernet и Wi-Fi"
+    ],
+    "explanation": "Тие додаваат броеви на порти.",
+    "en": {
+      "question": "Which protocols are at the transport layer?",
+      "answer": "TCP and UDP",
+      "wrong": [
+        "IP and ICMP",
+        "HTTP and DNS",
+        "Ethernet and Wi-Fi"
+      ],
+      "explanation": "They add port numbers."
+    }
+  },
+  {
+    "category": "Мрежни модели",
+    "question": "Што е енкапсулација?",
+    "answer": "Секој слој додава свое заглавие на податоците",
+    "wrong": [
+      "Секој слој ги брише податоците на претходниот",
+      "Податоците се шифрираат на секој уред",
+      "Пакетите се чуваат во база"
+    ],
+    "explanation": "На приемната страна заглавијата се отстрануваат по обратен редослед.",
+    "en": {
+      "question": "What is encapsulation?",
+      "answer": "Each layer adds its own header to the data",
+      "wrong": [
+        "Each layer deletes the previous layer's data",
+        "Data is encrypted on every device",
+        "Packets are kept in a database"
+      ],
+      "explanation": "At the receiver the headers are removed in reverse order."
+    }
+  },
+  {
+    "category": "Мрежни модели",
+    "question": "Како се вика единицата податоци на податочниот слој?",
+    "answer": "Рамка",
+    "wrong": [
+      "Пакет",
+      "Сегмент",
+      "Бит"
+    ],
+    "explanation": "На мрежниот слој е пакет, а кај TCP сегмент.",
+    "en": {
+      "question": "What is the data unit at the data link layer called?",
+      "answer": "A frame",
+      "wrong": [
+        "A packet",
+        "A segment",
+        "A bit"
+      ],
+      "explanation": "It is a packet at the network layer and a segment in TCP."
+    }
+  },
+  {
+    "category": "TCP и UDP",
+    "question": "Која е главната разлика меѓу TCP и UDP?",
+    "answer": "TCP гарантира испорака и редослед, UDP не",
+    "wrong": [
+      "UDP гарантира испорака и редослед, TCP не",
+      "TCP е само за веб, UDP само за пошта",
+      "UDP е шифриран, TCP не"
+    ],
+    "explanation": "UDP е поедноставен и има помало доцнење.",
+    "en": {
+      "question": "What is the main difference between TCP and UDP?",
+      "answer": "TCP guarantees delivery and order, UDP does not",
+      "wrong": [
+        "UDP guarantees delivery and order, TCP does not",
+        "TCP is only for the web, UDP only for mail",
+        "UDP is encrypted, TCP is not"
+      ],
+      "explanation": "UDP is simpler and has lower delay."
+    }
+  },
+  {
+    "category": "TCP и UDP",
+    "question": "Зошто видеоповиците обично користат UDP?",
+    "answer": "Задоцнет дел од звукот е поштетен од изгубен",
+    "wrong": [
+      "UDP има подобар квалитет на слика",
+      "TCP не може да пренесува звук",
+      "UDP не троши интернет"
+    ],
+    "explanation": "Нема смисла да се чека повторно праќање на дел што веќе требало да се слушне.",
+    "en": {
+      "question": "Why do video calls usually use UDP?",
+      "answer": "A late piece of audio is worse than a lost one",
+      "wrong": [
+        "UDP has better picture quality",
+        "TCP cannot carry sound",
+        "UDP uses no data"
+      ],
+      "explanation": "It makes no sense to wait for a resend of something that should already have been heard."
+    }
+  },
+  {
+    "category": "TCP и UDP",
+    "question": "Кој е редоследот при отворање TCP-врска?",
+    "answer": "SYN, SYN-ACK, ACK",
+    "wrong": [
+      "ACK, SYN, FIN",
+      "SYN, ACK, SYN-ACK",
+      "GET, OK, ACK"
+    ],
+    "explanation": "Ова е познатото „тројно ракување“.",
+    "en": {
+      "question": "What is the sequence for opening a TCP connection?",
+      "answer": "SYN, SYN-ACK, ACK",
+      "wrong": [
+        "ACK, SYN, FIN",
+        "SYN, ACK, SYN-ACK",
+        "GET, OK, ACK"
+      ],
+      "explanation": "This is the well-known three-way handshake."
+    }
+  },
+  {
+    "category": "TCP и UDP",
+    "question": "Што прави TCP кога не добива потврда за сегмент?",
+    "answer": "Го праќа повторно",
+    "wrong": [
+      "Ја прекинува врската веднаш",
+      "Го прескокнува",
+      "Преминува на UDP"
+    ],
+    "explanation": "Чека одредено време, а потоа ги повторува податоците.",
+    "en": {
+      "question": "What does TCP do when it gets no acknowledgement for a segment?",
+      "answer": "It sends it again",
+      "wrong": [
+        "It closes the connection at once",
+        "It skips it",
+        "It switches to UDP"
+      ],
+      "explanation": "It waits for a certain time and then resends the data."
+    }
+  },
+  {
+    "category": "TCP и UDP",
+    "question": "За што служи бројот на порта?",
+    "answer": "За да се знае на која програма ѝ се наменети податоците",
+    "wrong": [
+      "За да се знае во која држава е серверот",
+      "За да се избере кабел",
+      "За да се шифрира пораката"
+    ],
+    "explanation": "На еден компјутер истовремено може да работат веб-сервер и пошта.",
+    "en": {
+      "question": "What is a port number for?",
+      "answer": "Knowing which program the data is meant for",
+      "wrong": [
+        "Knowing which country the server is in",
+        "Choosing a cable",
+        "Encrypting the message"
+      ],
+      "explanation": "One computer can run a web server and mail at the same time."
+    }
+  },
+  {
+    "category": "TCP и UDP",
+    "question": "Која е стандардната порта за HTTPS?",
+    "answer": "443",
+    "wrong": [
+      "80",
+      "22",
+      "25"
+    ],
+    "explanation": "80 е за HTTP, 22 за SSH, а 25 за SMTP.",
+    "en": {
+      "question": "What is the standard port for HTTPS?",
+      "answer": "443",
+      "wrong": [
+        "80",
+        "22",
+        "25"
+      ],
+      "explanation": "80 is for HTTP, 22 for SSH and 25 for SMTP."
+    }
+  },
+  {
+    "category": "TCP и UDP",
+    "question": "Која порта ја користи SSH?",
+    "answer": "22",
+    "wrong": [
+      "21",
+      "53",
+      "3306"
+    ],
+    "explanation": "21 е за FTP, 53 за DNS, а 3306 за MySQL.",
+    "en": {
+      "question": "Which port does SSH use?",
+      "answer": "22",
+      "wrong": [
+        "21",
+        "53",
+        "3306"
+      ],
+      "explanation": "21 is for FTP, 53 for DNS and 3306 for MySQL."
+    }
+  },
+  {
+    "category": "TCP и UDP",
+    "question": "Што се случува при контрола на проток кај TCP?",
+    "answer": "Примачот кажува колку податоци може да прими",
+    "wrong": [
+      "Рутерот ја намалува брзината",
+      "Операторот го ограничува сообраќајот",
+      "Се бришат старите пакети"
+    ],
+    "explanation": "Така брз испраќач не преплавува бавен примач.",
+    "en": {
+      "question": "What happens in TCP flow control?",
+      "answer": "The receiver says how much data it can accept",
+      "wrong": [
+        "The router lowers the speed",
+        "The provider limits traffic",
+        "Old packets are deleted"
+      ],
+      "explanation": "This way a fast sender does not flood a slow receiver."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Колку бита има IPv4-адресата?",
+    "answer": "32",
+    "wrong": [
+      "64",
+      "128",
+      "48"
+    ],
+    "explanation": "Затоа има само околу 4,3 милијарди адреси.",
+    "en": {
+      "question": "How many bits does an IPv4 address have?",
+      "answer": "32",
+      "wrong": [
+        "64",
+        "128",
+        "48"
+      ],
+      "explanation": "That is why there are only about 4.3 billion addresses."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Колку бита има IPv6-адресата?",
+    "answer": "128",
+    "wrong": [
+      "64",
+      "32",
+      "256"
+    ],
+    "explanation": "Се запишува со групи хексадецимални цифри, одделени со две точки.",
+    "en": {
+      "question": "How many bits does an IPv6 address have?",
+      "answer": "128",
+      "wrong": [
+        "64",
+        "32",
+        "256"
+      ],
+      "explanation": "It is written as groups of hexadecimal digits separated by colons."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Која адреса е приватна?",
+    "answer": "10.0.0.5",
+    "wrong": [
+      "8.8.8.8",
+      "1.1.1.1",
+      "100.200.1.1"
+    ],
+    "explanation": "Приватни опсези се 10.x.x.x, 172.16–31.x.x и 192.168.x.x.",
+    "en": {
+      "question": "Which address is private?",
+      "answer": "10.0.0.5",
+      "wrong": [
+        "8.8.8.8",
+        "1.1.1.1",
+        "100.200.1.1"
+      ],
+      "explanation": "The private ranges are 10.x.x.x, 172.16–31.x.x and 192.168.x.x."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Што прави NAT во домашниот рутер?",
+    "answer": "Повеќе уреди излегуваат на интернет со една јавна адреса",
+    "wrong": [
+      "Го блокира целиот сообраќај однадвор и однатре",
+      "Ги забрзува преземањата",
+      "Дава имиња на сајтовите"
+    ],
+    "explanation": "Рутерот памети кој уред ја започнал секоја врска.",
+    "en": {
+      "question": "What does NAT do in a home router?",
+      "answer": "Several devices reach the internet through one public address",
+      "wrong": [
+        "It blocks all traffic in and out",
+        "It speeds up downloads",
+        "It gives names to sites"
+      ],
+      "explanation": "The router remembers which device started each connection."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Колку уреди може да имаат адреса во мрежа /24?",
+    "answer": "254",
+    "wrong": [
+      "256",
+      "24",
+      "128"
+    ],
+    "explanation": "2⁸ = 256, минус адресата на мрежата и broadcast-адресата.",
+    "en": {
+      "question": "How many devices can have an address in a /24 network?",
+      "answer": "254",
+      "wrong": [
+        "256",
+        "24",
+        "128"
+      ],
+      "explanation": "2⁸ = 256, minus the network address and the broadcast address."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Која маска одговара на /24?",
+    "answer": "255.255.255.0",
+    "wrong": [
+      "255.255.0.0",
+      "255.0.0.0",
+      "255.255.255.255"
+    ],
+    "explanation": "Првите 24 бита се единици, односно три целосни октети.",
+    "en": {
+      "question": "Which mask corresponds to /24?",
+      "answer": "255.255.255.0",
+      "wrong": [
+        "255.255.0.0",
+        "255.0.0.0",
+        "255.255.255.255"
+      ],
+      "explanation": "The first 24 bits are ones, that is, three full octets."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Дали 192.168.1.20 и 192.168.2.20 се во иста мрежа со маска /24?",
+    "answer": "Не, третиот број е различен",
+    "wrong": [
+      "Да, последниот број е ист",
+      "Да, двете се приватни",
+      "Не, приватни адреси немаат мрежа"
+    ],
+    "explanation": "За комуникација меѓу нив е потребен рутер.",
+    "en": {
+      "question": "Are 192.168.1.20 and 192.168.2.20 in the same network with a /24 mask?",
+      "answer": "No, the third number differs",
+      "wrong": [
+        "Yes, the last number is the same",
+        "Yes, both are private",
+        "No, private addresses have no network"
+      ],
+      "explanation": "A router is needed for them to communicate."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Што е стандарден излез (default gateway)?",
+    "answer": "Уредот преку кој се излегува од локалната мрежа",
+    "wrong": [
+      "Првиот отворен сајт",
+      "Резервен DNS-сервер",
+      "Најбрзиот компјутер во мрежата"
+    ],
+    "explanation": "Дома тоа е рутерот, на пример 192.168.1.1.",
+    "en": {
+      "question": "What is a default gateway?",
+      "answer": "The device through which traffic leaves the local network",
+      "wrong": [
+        "The first site opened",
+        "A backup DNS server",
+        "The fastest computer in the network"
+      ],
+      "explanation": "At home it is the router, for example 192.168.1.1."
+    }
+  },
+  {
+    "category": "IP-адресирање",
+    "question": "Компјутер добил адреса 169.254.10.7. Што веројатно се случило?",
+    "answer": "Не успеал да добие адреса од DHCP",
+    "wrong": [
+      "Поврзан е на 5G",
+      "Има вирус",
+      "Користи јавна адреса"
+    ],
+    "explanation": "Уредот сам си доделува адреса од опсегот 169.254.x.x кога нема одговор.",
+    "en": {
+      "question": "A computer got the address 169.254.10.7. What probably happened?",
+      "answer": "It failed to get an address from DHCP",
+      "wrong": [
+        "It is connected to 5G",
+        "It has a virus",
+        "It uses a public address"
+      ],
+      "explanation": "A device assigns itself an address from 169.254.x.x when there is no answer."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "Што прави ARP?",
+    "answer": "Наоѓа MAC-адреса за позната IP-адреса",
+    "wrong": [
+      "Наоѓа име за IP-адреса",
+      "Ги шифрира рамките",
+      "Доделува IP-адреси"
+    ],
+    "explanation": "Прашањето се праќа до сите уреди во локалната мрежа.",
+    "en": {
+      "question": "What does ARP do?",
+      "answer": "It finds the MAC address for a known IP address",
+      "wrong": [
+        "It finds a name for an IP address",
+        "It encrypts frames",
+        "It assigns IP addresses"
+      ],
+      "explanation": "The question is sent to all devices in the local network."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "Кој DNS-запис содржи IPv4-адреса?",
+    "answer": "A",
+    "wrong": [
+      "MX",
+      "CNAME",
+      "TXT"
+    ],
+    "explanation": "AAAA е за IPv6, а MX за сервер за е-пошта.",
+    "en": {
+      "question": "Which DNS record contains an IPv4 address?",
+      "answer": "A",
+      "wrong": [
+        "MX",
+        "CNAME",
+        "TXT"
+      ],
+      "explanation": "AAAA is for IPv6 and MX is for a mail server."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "Што содржи MX-записот?",
+    "answer": "Серверот што прима е-пошта за доменот",
+    "wrong": [
+      "Адресата на веб-серверот",
+      "Датумот на регистрација",
+      "Лозинката на доменот"
+    ],
+    "explanation": "Без него другите не знаат каде да ги испорачаат пораките.",
+    "en": {
+      "question": "What does an MX record contain?",
+      "answer": "The server that receives mail for the domain",
+      "wrong": [
+        "The web server's address",
+        "The registration date",
+        "The domain's password"
+      ],
+      "explanation": "Without it others do not know where to deliver messages."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "Го смени DNS-записот, но некои корисници сè уште одат на стариот сервер. Зошто?",
+    "answer": "Стариот одговор е зачуван во кеш до истекот на TTL",
+    "wrong": [
+      "Промената важи само за нови компјутери",
+      "DNS се менува еднаш годишно",
+      "Корисниците мора да ја сменат лозинката"
+    ],
+    "explanation": "TTL кажува колку секунди смее да се памети записот.",
+    "en": {
+      "question": "You changed a DNS record, but some users still reach the old server. Why?",
+      "answer": "The old answer is cached until its TTL expires",
+      "wrong": [
+        "The change applies only to new computers",
+        "DNS is updated once a year",
+        "Users must change their password"
+      ],
+      "explanation": "The TTL says for how many seconds a record may be remembered."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "Кој протокол праќа е-пошта?",
+    "answer": "SMTP",
+    "wrong": [
+      "IMAP",
+      "POP3",
+      "SNMP"
+    ],
+    "explanation": "IMAP и POP3 служат за читање на пораките.",
+    "en": {
+      "question": "Which protocol sends email?",
+      "answer": "SMTP",
+      "wrong": [
+        "IMAP",
+        "POP3",
+        "SNMP"
+      ],
+      "explanation": "IMAP and POP3 are for reading messages."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "Зошто SSH го заменил Telnet?",
+    "answer": "SSH ја шифрира врската, а Telnet праќа сè отворено",
+    "wrong": [
+      "SSH работи само на Windows",
+      "Telnet бил премногу брз",
+      "SSH не бара сервер"
+    ],
+    "explanation": "Кај Telnet дури и лозинката се гледа во мрежата.",
+    "en": {
+      "question": "Why did SSH replace Telnet?",
+      "answer": "SSH encrypts the connection, Telnet sends everything openly",
+      "wrong": [
+        "SSH works only on Windows",
+        "Telnet was too fast",
+        "SSH needs no server"
+      ],
+      "explanation": "With Telnet even the password is visible on the network."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "Која наредба го покажува патот на пакетите низ рутерите?",
+    "answer": "traceroute",
+    "wrong": [
+      "ping",
+      "ipconfig",
+      "netstat"
+    ],
+    "explanation": "На Windows се вика `tracert`.",
+    "en": {
+      "question": "Which command shows the path of packets through routers?",
+      "answer": "traceroute",
+      "wrong": [
+        "ping",
+        "ipconfig",
+        "netstat"
+      ],
+      "explanation": "On Windows it is called `tracert`."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "Ping до 8.8.8.8 работи, но ping до google.com не. Што е најверојатно?",
+    "answer": "Проблем со DNS",
+    "wrong": [
+      "Скинат кабел",
+      "Погрешна маска",
+      "Исклучен рутер"
+    ],
+    "explanation": "Врската работи, но името не се претвора во адреса.",
+    "en": {
+      "question": "Ping to 8.8.8.8 works, but ping to google.com does not. What is most likely?",
+      "answer": "A DNS problem",
+      "wrong": [
+        "A broken cable",
+        "A wrong mask",
+        "A switched-off router"
+      ],
+      "explanation": "The connection works, but the name is not turned into an address."
+    }
+  },
+  {
+    "category": "Протоколи и услуги",
+    "question": "За што служи NTP?",
+    "answer": "За усогласување на времето меѓу уредите",
+    "wrong": [
+      "За пренос на датотеки",
+      "За печатење",
+      "За доделување адреси"
+    ],
+    "explanation": "Точното време е важно за сертификати и за записи од настани.",
+    "en": {
+      "question": "What is NTP for?",
+      "answer": "Synchronising time between devices",
+      "wrong": [
+        "Transferring files",
+        "Printing",
+        "Assigning addresses"
+      ],
+      "explanation": "Accurate time matters for certificates and event logs."
+    }
+  },
+  {
+    "category": "Безжични и локални мрежи",
+    "question": "По што се разликува Wi-Fi на 5 GHz од 2,4 GHz?",
+    "answer": "Побрз е, но има помал дострел",
+    "wrong": [
+      "Побавен е, но има поголем дострел",
+      "Не може да мине низ воздух",
+      "Работи само со кабел"
+    ],
+    "explanation": "2,4 GHz подобро минува низ ѕидови, но има повеќе пречки.",
+    "en": {
+      "question": "How does 5 GHz Wi-Fi differ from 2.4 GHz?",
+      "answer": "It is faster but has a shorter range",
+      "wrong": [
+        "It is slower but has a longer range",
+        "It cannot travel through air",
+        "It works only with a cable"
+      ],
+      "explanation": "2.4 GHz passes through walls better but suffers more interference."
+    }
+  },
+  {
+    "category": "Безжични и локални мрежи",
+    "question": "Кои канали на 2,4 GHz не се преклопуваат?",
+    "answer": "1, 6 и 11",
+    "wrong": [
+      "1, 2 и 3",
+      "5, 6 и 7",
+      "3, 4 и 10"
+    ],
+    "explanation": "Каналите се широки, па соседните си пречат.",
+    "en": {
+      "question": "Which 2.4 GHz channels do not overlap?",
+      "answer": "1, 6 and 11",
+      "wrong": [
+        "1, 2 and 3",
+        "5, 6 and 7",
+        "3, 4 and 10"
+      ],
+      "explanation": "Channels are wide, so neighbouring ones interfere."
+    }
+  },
+  {
+    "category": "Безжични и локални мрежи",
+    "question": "Која заштита на Wi-Fi е застарена и лесно се пробива?",
+    "answer": "WEP",
+    "wrong": [
+      "WPA2",
+      "WPA3",
+      "WPA2-Enterprise"
+    ],
+    "explanation": "WEP може да се пробие за неколку минути.",
+    "en": {
+      "question": "Which Wi-Fi protection is obsolete and easily broken?",
+      "answer": "WEP",
+      "wrong": [
+        "WPA2",
+        "WPA3",
+        "WPA2-Enterprise"
+      ],
+      "explanation": "WEP can be broken in a few minutes."
+    }
+  },
+  {
+    "category": "Безжични и локални мрежи",
+    "question": "Што овозможува VLAN?",
+    "answer": "Еден свич да се подели на повеќе одделни мрежи",
+    "wrong": [
+      "Поврзување без кабел на 100 километри",
+      "Два рутера да имаат иста адреса",
+      "Поголем напон на портите"
+    ],
+    "explanation": "На пример, гостите и вработените да се одделени.",
+    "en": {
+      "question": "What does a VLAN allow?",
+      "answer": "Splitting one switch into several separate networks",
+      "wrong": [
+        "A cable-free link over 100 kilometres",
+        "Two routers sharing one address",
+        "A higher voltage on the ports"
+      ],
+      "explanation": "For example, keeping guests and staff separate."
+    }
+  },
+  {
+    "category": "Безжични и локални мрежи",
+    "question": "Како свичот дознава на која порта е некој уред?",
+    "answer": "Од изворната MAC-адреса на пристигнатите рамки",
+    "wrong": [
+      "Го прашува DNS-серверот",
+      "Администраторот ја внесува секоја адреса",
+      "Од бојата на кабелот"
+    ],
+    "explanation": "Ако адресата е непозната, рамката ја праќа на сите порти.",
+    "en": {
+      "question": "How does a switch learn which port a device is on?",
+      "answer": "From the source MAC address of incoming frames",
+      "wrong": [
+        "It asks the DNS server",
+        "The administrator enters every address",
+        "From the colour of the cable"
+      ],
+      "explanation": "If an address is unknown, it sends the frame to all ports."
+    }
+  },
+  {
+    "category": "Безжични и локални мрежи",
+    "question": "Што е PoE?",
+    "answer": "Напојување на уред преку мрежниот кабел",
+    "wrong": [
+      "Протокол за е-пошта",
+      "Заштита од пренапон",
+      "Вид оптички кабел"
+    ],
+    "explanation": "Така камерите и точките за пристап не бараат посебен штекер.",
+    "en": {
+      "question": "What is PoE?",
+      "answer": "Powering a device through the network cable",
+      "wrong": [
+        "An email protocol",
+        "Surge protection",
+        "A type of fibre cable"
+      ],
+      "explanation": "Cameras and access points then need no separate power socket."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Која е разликата меѓу пропусен опсег и доцнење?",
+    "answer": "Опсегот е колку податоци во секунда, доцнењето е колку време патува податокот",
+    "wrong": [
+      "Опсегот е време, доцнењето е количина",
+      "Двата поима значат исто",
+      "Доцнењето важи само за Wi-Fi"
+    ],
+    "explanation": "Сателитска врска може да има голем опсег, но и големо доцнење.",
+    "en": {
+      "question": "What is the difference between bandwidth and latency?",
+      "answer": "Bandwidth is data per second, latency is how long data travels",
+      "wrong": [
+        "Bandwidth is time, latency is amount",
+        "Both terms mean the same",
+        "Latency applies only to Wi-Fi"
+      ],
+      "explanation": "A satellite link can have high bandwidth but also high latency."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Колку трае праќање на 100 MB преку врска од 40 Mb/s?",
+    "answer": "20 секунди",
+    "wrong": [
+      "2,5 секунди",
+      "40 секунди",
+      "4 секунди"
+    ],
+    "explanation": "100 MB = 800 Mb, а 800 / 40 = 20.",
+    "en": {
+      "question": "How long does it take to send 100 MB over a 40 Mb/s link?",
+      "answer": "20 seconds",
+      "wrong": [
+        "2.5 seconds",
+        "40 seconds",
+        "4 seconds"
+      ],
+      "explanation": "100 MB = 800 Mb, and 800 / 40 = 20."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Податоците минуваат низ врски од 100, 20 и 50 Mb/s. Колку е најголемата брзина од крај до крај?",
+    "answer": "20 Mb/s",
+    "wrong": [
+      "50 Mb/s",
+      "100 Mb/s",
+      "170 Mb/s"
+    ],
+    "explanation": "Најбавната врска го одредува протокот.",
+    "en": {
+      "question": "Data passes through links of 100, 20 and 50 Mb/s. What is the maximum end-to-end speed?",
+      "answer": "20 Mb/s",
+      "wrong": [
+        "50 Mb/s",
+        "100 Mb/s",
+        "170 Mb/s"
+      ],
+      "explanation": "The slowest link determines the throughput."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Што е џитер (jitter)?",
+    "answer": "Нееднакво доцнење на пакетите",
+    "wrong": [
+      "Губење на сигнал при дожд",
+      "Целосен прекин на врската",
+      "Број на рутери по патот"
+    ],
+    "explanation": "При говор предизвикува испрекинат звук, па се користи мал бафер.",
+    "en": {
+      "question": "What is jitter?",
+      "answer": "Uneven delay between packets",
+      "wrong": [
+        "Signal loss in rain",
+        "A complete outage",
+        "The number of routers on the path"
+      ],
+      "explanation": "In voice calls it causes choppy sound, so a small buffer is used."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Зошто сателитот на 36 000 km височина дава големо доцнење?",
+    "answer": "Сигналот мора да помине многу долг пат",
+    "wrong": [
+      "Сателитот работи само дење",
+      "Има слаб процесор",
+      "Користи стара верзија на IP"
+    ],
+    "explanation": "До горе и назад се околу 72 000 km, односно приближно 240 милисекунди.",
+    "en": {
+      "question": "Why does a satellite at 36,000 km give a high delay?",
+      "answer": "The signal must travel a very long way",
+      "wrong": [
+        "The satellite works only by day",
+        "It has a weak processor",
+        "It uses an old version of IP"
+      ],
+      "explanation": "Up and back down is about 72,000 km, or roughly 240 milliseconds."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "За што служи QoS на рутерот?",
+    "answer": "Да даде предност на важен сообраќај, како повици",
+    "wrong": [
+      "Да го скрие името на мрежата",
+      "Да ги брои корисниците",
+      "Да направи резервна копија"
+    ],
+    "explanation": "Преземањето во позадина тогаш не го расипува видеоповикот.",
+    "en": {
+      "question": "What is QoS on a router for?",
+      "answer": "Giving priority to important traffic such as calls",
+      "wrong": [
+        "Hiding the network's name",
+        "Counting users",
+        "Making a backup"
+      ],
+      "explanation": "A background download then does not ruin a video call."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Компјутерот има адреса, но не ги гледа другите мрежи. Што прво се проверува?",
+    "answer": "Дали е точен стандардниот излез",
+    "wrong": [
+      "Дали екранот е вклучен",
+      "Дали има доволно меморија",
+      "Дали е инсталиран прелистувач"
+    ],
+    "explanation": "Без исправен излез пакетите не ја напуштаат локалната мрежа.",
+    "en": {
+      "question": "A computer has an address but cannot reach other networks. What do you check first?",
+      "answer": "Whether the default gateway is correct",
+      "wrong": [
+        "Whether the screen is on",
+        "Whether there is enough memory",
+        "Whether a browser is installed"
+      ],
+      "explanation": "Without a correct gateway packets never leave the local network."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Што прави посредник (proxy)?",
+    "answer": "Праќа барања во име на клиентот",
+    "wrong": [
+      "Доделува MAC-адреси",
+      "Го засилува безжичниот сигнал",
+      "Ги печати страниците"
+    ],
+    "explanation": "Може да чува копии и да ограничува пристап до сајтови.",
+    "en": {
+      "question": "What does a proxy do?",
+      "answer": "It sends requests on behalf of the client",
+      "wrong": [
+        "It assigns MAC addresses",
+        "It amplifies the wireless signal",
+        "It prints pages"
+      ],
+      "explanation": "It can keep copies and restrict access to sites."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Што е broadcast?",
+    "answer": "Порака до сите уреди во локалната мрежа",
+    "wrong": [
+      "Порака до еден избран уред",
+      "Порака до сите сајтови",
+      "Порака што се брише"
+    ],
+    "explanation": "Рутерите обично не ја препраќаат во други мрежи.",
+    "en": {
+      "question": "What is a broadcast?",
+      "answer": "A message to all devices in the local network",
+      "wrong": [
+        "A message to one chosen device",
+        "A message to all websites",
+        "A message that is deleted"
+      ],
+      "explanation": "Routers normally do not forward it to other networks."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Што значи полн дуплекс (full duplex)?",
+    "answer": "Двете страни може истовремено да праќаат и примаат",
+    "wrong": [
+      "Само едната страна може да праќа",
+      "Податоците се праќаат двапати",
+      "Кабелот има два краја"
+    ],
+    "explanation": "Кај радиостаниците „воки-токи“ се зборува наизменично, тоа е полудуплекс.",
+    "en": {
+      "question": "What does full duplex mean?",
+      "answer": "Both sides can send and receive at the same time",
+      "wrong": [
+        "Only one side can send",
+        "Data is sent twice",
+        "The cable has two ends"
+      ],
+      "explanation": "On walkie-talkies people take turns speaking, which is half duplex."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "За што служи TTL во IP-пакетот?",
+    "answer": "Пакетот да не кружи бесконечно",
+    "wrong": [
+      "Да се знае времето на праќање",
+      "Да се шифрира содржината",
+      "Да се избере порта"
+    ],
+    "explanation": "Секој рутер го намалува за еден, а на нула пакетот се отфрла.",
+    "en": {
+      "question": "What is the TTL in an IP packet for?",
+      "answer": "To stop the packet circulating forever",
+      "wrong": [
+        "To know the sending time",
+        "To encrypt the contents",
+        "To choose a port"
+      ],
+      "explanation": "Each router decreases it by one, and at zero the packet is dropped."
+    }
+  },
+  {
+    "category": "Перформанси и пресметки",
+    "question": "Што праќа ping?",
+    "answer": "ICMP-порака што бара одговор",
+    "wrong": [
+      "TCP-врска на порта 80",
+      "DNS-барање",
+      "HTTP GET"
+    ],
+    "explanation": "Некои сервери намерно не одговараат, па „нема одговор“ не значи дека серверот не работи.",
+    "en": {
+      "question": "What does ping send?",
+      "answer": "An ICMP message asking for a reply",
+      "wrong": [
+        "A TCP connection to port 80",
+        "A DNS query",
+        "An HTTP GET"
+      ],
+      "explanation": "Some servers deliberately do not reply, so \"no answer\" does not prove a server is down."
+    }
+  }
+]

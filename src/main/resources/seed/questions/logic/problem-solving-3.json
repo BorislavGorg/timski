@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Оптимизација",
+    "question": "Шипки од 6 m се сечат на 2,5 и 1,5 m. Потребни се 4 од по 2,5 m и 4 од по 1,5 m. Колку шипки најмалку?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "5"
+    ],
+    "explanation": "Вкупно 16 m; 2 · (2,5 + 2,5) и 4 · 1,5.",
+    "en": {
+      "question": "Rods of 6 m are cut into 2.5 m and 1.5 m pieces. You need four of each. What is the least number of rods?",
+      "answer": "3",
+      "wrong": [
+        "4",
+        "2",
+        "5"
+      ],
+      "explanation": "16 m in total; 2 · (2.5 + 2.5) and 4 · 1.5."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Максимизирај 3x + 2y ако x + y ≤ 4, x ≤ 3, x, y ≥ 0. Колкав е максимумот?",
+    "answer": "11",
+    "wrong": [
+      "12",
+      "9",
+      "8"
+    ],
+    "explanation": "Во темето (3, 1).",
+    "en": {
+      "question": "Maximise 3x + 2y subject to x + y ≤ 4, x ≤ 3, x, y ≥ 0. What is the maximum?",
+      "answer": "11",
+      "wrong": [
+        "12",
+        "9",
+        "8"
+      ],
+      "explanation": "At the vertex (3, 1)."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Каде се наоѓа оптимумот на линеарна програма (ако постои)?",
+    "answer": "Во теме на дозволената област",
+    "wrong": [
+      "Во нејзиниот центар",
+      "Секогаш во (0, 0)",
+      "Надвор од областа"
+    ],
+    "explanation": "На тоа се базира симплекс-методот.",
+    "en": {
+      "question": "Where does a linear program attain its optimum (if one exists)?",
+      "answer": "At a vertex of the feasible region",
+      "wrong": [
+        "At its centre",
+        "Always at (0, 0)",
+        "Outside the region"
+      ],
+      "explanation": "The simplex method relies on this."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Економична нарачка: годишно 1 000 парчиња, нарачка 20, чување 4 по парче. Колку по нарачка?",
+    "answer": "100",
+    "wrong": [
+      "50",
+      "200",
+      "1 000"
+    ],
+    "explanation": "√(2 · 1000 · 20 / 4).",
+    "en": {
+      "question": "Economic order quantity: 1,000 pieces a year, 20 per order, 4 per piece holding cost. How many per order?",
+      "answer": "100",
+      "wrong": [
+        "50",
+        "200",
+        "1,000"
+      ],
+      "explanation": "√(2 · 1000 · 20 / 4)."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Тројца работници и три работи: А(1, 4, 5), Б(2, 3, 6), В(4, 5, 2). Колкав е најмалиот вкупен трошок?",
+    "answer": "6",
+    "wrong": [
+      "7",
+      "9",
+      "5"
+    ],
+    "explanation": "1 + 3 + 2 по дијагонала.",
+    "en": {
+      "question": "Three workers and three jobs cost A(1, 4, 5), B(2, 3, 6), C(4, 5, 2). What is the least total cost?",
+      "answer": "6",
+      "wrong": [
+        "7",
+        "9",
+        "5"
+      ],
+      "explanation": "1 + 3 + 2 on the diagonal."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Парето-оптимална состојба е онаа во која:",
+    "answer": "никој не може да добие без друг да загуби",
+    "wrong": [
+      "сите имаат еднакво",
+      "најсилниот има сè",
+      "трошокот е нула"
+    ],
+    "explanation": "Не мора да е праведна.",
+    "en": {
+      "question": "A Pareto-optimal state is one in which:",
+      "answer": "nobody can gain without another losing",
+      "wrong": [
+        "everyone has the same",
+        "the strongest has everything",
+        "the cost is zero"
+      ],
+      "explanation": "It need not be fair."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Стапче од 4 m: цени за 1, 2, 3 и 4 m се 1, 5, 8 и 9. Колкава е најголемата заработка?",
+    "answer": "10",
+    "wrong": [
+      "9",
+      "8",
+      "4"
+    ],
+    "explanation": "Два дела по 2 m: 5 + 5.",
+    "en": {
+      "question": "A 4 m rod: prices for 1, 2, 3 and 4 m are 1, 5, 8 and 9. What is the greatest income?",
+      "answer": "10",
+      "wrong": [
+        "9",
+        "8",
+        "4"
+      ],
+      "explanation": "Two 2 m pieces: 5 + 5."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Крадец: куќи со 2, 7, 9, 3, 1, а не смее две соседни. Колку најмногу собира?",
+    "answer": "12",
+    "wrong": [
+      "11",
+      "10",
+      "22"
+    ],
+    "explanation": "2 + 9 + 1.",
+    "en": {
+      "question": "A robber may not take two adjacent houses: 2, 7, 9, 3, 1. What is the most he can take?",
+      "answer": "12",
+      "wrong": [
+        "11",
+        "10",
+        "22"
+      ],
+      "explanation": "2 + 9 + 1."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Кое својство мора да го има проблемот за динамичко програмирање?",
+    "answer": "Оптимална потструктура и преклопени потпроблеми",
+    "wrong": [
+      "Точно една променлива и еден единствен чекор",
+      "Случајни податоци со непознат редослед",
+      "Решение што може да се погоди однапред"
+    ],
+    "explanation": "Решенијата на малите случаи се паметат.",
+    "en": {
+      "question": "Which property does a problem need for dynamic programming?",
+      "answer": "Optimal substructure and overlapping subproblems",
+      "wrong": [
+        "Exactly one variable and one single step",
+        "Random data in an unknown order",
+        "A solution that can be guessed in advance"
+      ],
+      "explanation": "Solutions of small cases are stored."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Мрежа 3 × 3 полиња со блокирано средно поле. Колку патишта има од горе лево до долу десно (само десно и долу)?",
+    "answer": "2",
+    "wrong": [
+      "6",
+      "4",
+      "3"
+    ],
+    "explanation": "Само по рабовите.",
+    "en": {
+      "question": "A 3 × 3 grid of cells has its centre blocked. How many right/down paths go from top left to bottom right?",
+      "answer": "2",
+      "wrong": [
+        "6",
+        "4",
+        "3"
+      ],
+      "explanation": "Only along the border."
+    }
+  },
+  {
+    "category": "Инваријанти",
+    "question": "На табла се броевите 1–10. Два броја се заменуваат со нивната разлика. Каков е последниот број?",
+    "answer": "Непарен",
+    "wrong": [
+      "Парен",
+      "Секогаш 1",
+      "Секогаш 0"
+    ],
+    "explanation": "Парноста на збирот (55) не се менува.",
+    "en": {
+      "question": "The numbers 1–10 are on a board; two are replaced by their difference repeatedly. The last number is:",
+      "answer": "odd",
+      "wrong": [
+        "even",
+        "always 1",
+        "always 0"
+      ],
+      "explanation": "The parity of the sum (55) never changes."
+    }
+  },
+  {
+    "category": "Инваријанти",
+    "question": "На табла се 1, 2, …, 10. Два броја a и b се заменуваат со a + b − 1. Кој е последниот број?",
+    "answer": "46",
+    "wrong": [
+      "55",
+      "45",
+      "54"
+    ],
+    "explanation": "По 9 чекори: 55 − 9.",
+    "en": {
+      "question": "The board has 1, 2, …, 10; a and b are replaced by a + b − 1. What is the last number?",
+      "answer": "46",
+      "wrong": [
+        "55",
+        "45",
+        "54"
+      ],
+      "explanation": "After 9 steps: 55 − 9."
+    }
+  },
+  {
+    "category": "Инваријанти",
+    "question": "7 чаши свртени надолу, одеднаш се вртат точно 4. Дали може сите да се свртат нагоре?",
+    "answer": "Не, парноста се чува",
+    "wrong": [
+      "Да, во 7 потези",
+      "Да, во 2 потези",
+      "Само ако се 6"
+    ],
+    "explanation": "Бројот на свртени нагоре секогаш е парен.",
+    "en": {
+      "question": "Seven cups are upside down; exactly 4 are turned at a time. Can all end up upright?",
+      "answer": "No, parity is preserved",
+      "wrong": [
+        "Yes, in 7 moves",
+        "Yes, in 2 moves",
+        "Only with 6 cups"
+      ],
+      "explanation": "The number of upright cups is always even."
+    }
+  },
+  {
+    "category": "Инваријанти",
+    "question": "Чоколадо 4 × 6 се крши по линии, секогаш едно парче. Колку кршења до 24 квадратчиња?",
+    "answer": "23",
+    "wrong": [
+      "24",
+      "10",
+      "12"
+    ],
+    "explanation": "Секое кршење додава едно парче.",
+    "en": {
+      "question": "A 4 × 6 chocolate bar is broken along lines, one piece at a time. How many breaks give 24 squares?",
+      "answer": "23",
+      "wrong": [
+        "24",
+        "10",
+        "12"
+      ],
+      "explanation": "Each break adds one piece."
+    }
+  },
+  {
+    "category": "Инваријанти",
+    "question": "Шаховски коњ тргнува од a1. По колку потези може да се врати?",
+    "answer": "Само по парен број",
+    "wrong": [
+      "Само по непарен број",
+      "По кој било број",
+      "Никогаш"
+    ],
+    "explanation": "Секој потег ја менува бојата на полето.",
+    "en": {
+      "question": "A chess knight starts at a1. After how many moves can it return?",
+      "answer": "Only an even number",
+      "wrong": [
+        "Only an odd number",
+        "Any number",
+        "Never"
+      ],
+      "explanation": "Each move changes the colour of the square."
+    }
+  },
+  {
+    "category": "Инваријанти",
+    "question": "Што е инваријанта?",
+    "answer": "Својство што не се менува при дозволените чекори",
+    "wrong": [
+      "Променлива што расте",
+      "Грешка во решението",
+      "Случаен чекор"
+    ],
+    "explanation": "Се користи за докажување дека нешто е невозможно.",
+    "en": {
+      "question": "What is an invariant?",
+      "answer": "A property unchanged by the allowed steps",
+      "wrong": [
+        "A variable that grows",
+        "An error in the solution",
+        "A random step"
+      ],
+      "explanation": "It is used to prove that something is impossible."
+    }
+  },
+  {
+    "category": "Сложеност",
+    "question": "Исцрпно пробување на 20 прекинувачи со 2 состојби бара приближно:",
+    "answer": "милион обиди",
+    "wrong": [
+      "40 обиди",
+      "400 обиди",
+      "20 обиди"
+    ],
+    "explanation": "2²⁰ = 1 048 576.",
+    "en": {
+      "question": "Trying every setting of 20 two-state switches takes about:",
+      "answer": "a million tries",
+      "wrong": [
+        "40 tries",
+        "400 tries",
+        "20 tries"
+      ],
+      "explanation": "2²⁰ = 1,048,576."
+    }
+  },
+  {
+    "category": "Сложеност",
+    "question": "Патувачки трговец со 15 града, фиксен почеток. Зошто не се проверуваат сите тури рачно?",
+    "answer": "Има околу 87 милијарди редоследи",
+    "wrong": [
+      "Има само 15",
+      "Градовите се далеку",
+      "Нема решение"
+    ],
+    "explanation": "14! ≈ 8,7 · 10¹⁰.",
+    "en": {
+      "question": "A travelling salesman with 15 cities and a fixed start. Why not check every tour by hand?",
+      "answer": "There are about 87 billion orders",
+      "wrong": [
+        "There are only 15",
+        "The cities are far away",
+        "No solution exists"
+      ],
+      "explanation": "14! ≈ 8.7 · 10¹⁰."
+    }
+  },
+  {
+    "category": "Сложеност",
+    "question": "Метод „гранки и граници“ заштедува време бидејќи:",
+    "answer": "отфрла гранки што не може да бидат подобри",
+    "wrong": [
+      "ги повторува истите случаи",
+      "почнува случајно",
+      "прифаќа секое решение"
+    ],
+    "explanation": "Се споредува граница со најдоброто досега.",
+    "en": {
+      "question": "Branch and bound saves time because it:",
+      "answer": "discards branches that cannot be better",
+      "wrong": [
+        "repeats the same cases",
+        "starts at random",
+        "accepts any solution"
+      ],
+      "explanation": "A bound is compared with the best so far."
+    }
+  },
+  {
+    "category": "Сложеност",
+    "question": "A* алгоритмот е подобар од слепо пребарување бидејќи користи:",
+    "answer": "проценка на преостанатото растојание",
+    "wrong": [
+      "случајни чекори",
+      "поголема меморија",
+      "повеќе бои"
+    ],
+    "explanation": "Ако проценката не прецени, најдениот пат е најкраток.",
+    "en": {
+      "question": "A* beats blind search because it uses:",
+      "answer": "an estimate of the remaining distance",
+      "wrong": [
+        "random steps",
+        "more memory",
+        "more colours"
+      ],
+      "explanation": "If it never overestimates, the path found is shortest."
+    }
+  },
+  {
+    "category": "Системи и редици",
+    "question": "Литлов закон: влегуваат 10 клиенти на час, а секој останува 0,5 ч. Колку има просечно внатре?",
+    "answer": "5",
+    "wrong": [
+      "20",
+      "10",
+      "2"
+    ],
+    "explanation": "L = λ · W.",
+    "en": {
+      "question": "Little's law: 10 customers arrive an hour and each stays 0.5 h. How many are inside on average?",
+      "answer": "5",
+      "wrong": [
+        "20",
+        "10",
+        "2"
+      ],
+      "explanation": "L = λ · W."
+    }
+  },
+  {
+    "category": "Системи и редици",
+    "question": "Процес: чекори со капацитет 50, 30 и 40 парчиња на час. Колку излегуваат?",
+    "answer": "30",
+    "wrong": [
+      "40",
+      "50",
+      "120"
+    ],
+    "explanation": "Тесното грло го определува протокот.",
+    "en": {
+      "question": "A process has steps with capacity 50, 30 and 40 pieces an hour. What is the output?",
+      "answer": "30",
+      "wrong": [
+        "40",
+        "50",
+        "120"
+      ],
+      "explanation": "The bottleneck sets the flow."
+    }
+  },
+  {
+    "category": "Системи и редици",
+    "question": "Кај истиот процес (50, 30, 40) првиот чекор се забрзува на 80. Колку излегуваат?",
+    "answer": "30",
+    "wrong": [
+      "80",
+      "40",
+      "60"
+    ],
+    "explanation": "Тесното грло не е сменето.",
+    "en": {
+      "question": "In the same process (50, 30, 40) the first step is sped up to 80. What is the output?",
+      "answer": "30",
+      "wrong": [
+        "80",
+        "40",
+        "60"
+      ],
+      "explanation": "The bottleneck has not changed."
+    }
+  },
+  {
+    "category": "Системи и редици",
+    "question": "Додавање нов пат понекогаш го забавува сообраќајот. Како се вика ова?",
+    "answer": "Браесов парадокс",
+    "wrong": [
+      "Симпсонов парадокс",
+      "Парадокс на Зенон",
+      "Муров закон"
+    ],
+    "explanation": "Секој го избира патот најдобар за себе.",
+    "en": {
+      "question": "Adding a new road sometimes slows traffic. What is this called?",
+      "answer": "Braess's paradox",
+      "wrong": [
+        "Simpson's paradox",
+        "Zeno's paradox",
+        "Moore's law"
+      ],
+      "explanation": "Everyone picks the route best for themselves."
+    }
+  },
+  {
+    "category": "Системи и редици",
+    "question": "Повратна врска што го смирува отстапувањето (како термостат) е:",
+    "answer": "негативна",
+    "wrong": [
+      "позитивна",
+      "случајна",
+      "бесконечна"
+    ],
+    "explanation": "Позитивната го засилува отстапувањето.",
+    "en": {
+      "question": "Feedback that reduces a deviation (like a thermostat) is:",
+      "answer": "negative",
+      "wrong": [
+        "positive",
+        "random",
+        "infinite"
+      ],
+      "explanation": "Positive feedback amplifies it."
+    }
+  },
+  {
+    "category": "Системи и редици",
+    "question": "Веројатноста да откаже еден сервер е 1%. Колкава е за двата независни истовремено?",
+    "answer": "0,01%",
+    "wrong": [
+      "2%",
+      "1%",
+      "0,5%"
+    ],
+    "explanation": "0,01 · 0,01 = 0,0001.",
+    "en": {
+      "question": "One server fails with probability 1%. What is the chance both of two independent ones fail?",
+      "answer": "0.01%",
+      "wrong": [
+        "2%",
+        "1%",
+        "0.5%"
+      ],
+      "explanation": "0.01 · 0.01 = 0.0001."
+    }
+  },
+  {
+    "category": "Анализа на проблем",
+    "question": "Ишикава дијаграм („рибина коска“) прикажува:",
+    "answer": "можни причини за проблем",
+    "wrong": [
+      "тек на пари",
+      "хиерархија на вработени",
+      "распоред по денови"
+    ],
+    "explanation": "Групирани по категории како луѓе, машини, материјал.",
+    "en": {
+      "question": "An Ishikawa (\"fishbone\") diagram shows:",
+      "answer": "possible causes of a problem",
+      "wrong": [
+        "cash flow",
+        "a staff hierarchy",
+        "a daily schedule"
+      ],
+      "explanation": "Grouped by categories such as people, machines, material."
+    }
+  },
+  {
+    "category": "Анализа на проблем",
+    "question": "Швајцарско сирење модел за несреќи тврди дека:",
+    "answer": "несреќа настанува кога се поклопат повеќе слабости",
+    "wrong": [
+      "за секоја несреќа постои точно еден виновник",
+      "несреќите се судбина и не се спречуваат",
+      "една добра заштита секогаш е доволна"
+    ],
+    "explanation": "Секој слој има „дупки“.",
+    "en": {
+      "question": "The Swiss cheese model of accidents says that:",
+      "answer": "accidents occur when several weaknesses line up",
+      "wrong": [
+        "there is exactly one culprit for each accident",
+        "accidents are fate and cannot be prevented",
+        "one good safeguard is always enough"
+      ],
+      "explanation": "Every layer has \"holes\"."
+    }
+  },
+  {
+    "category": "Анализа на проблем",
+    "question": "„Кобра-ефект“: наградата за убиени кобри довела до нивно одгледување. Која е поуката?",
+    "answer": "Поттикот може да го влоши проблемот",
+    "wrong": [
+      "Наградите секогаш помагаат",
+      "Кобрите се корисни",
+      "Проблемот не постоел"
+    ],
+    "explanation": "Луѓето се приспособуваат на мерката.",
+    "en": {
+      "question": "The \"cobra effect\": a bounty on cobras led people to breed them. What is the lesson?",
+      "answer": "An incentive can worsen the problem",
+      "wrong": [
+        "Rewards always help",
+        "Cobras are useful",
+        "There was no problem"
+      ],
+      "explanation": "People adapt to the measure."
+    }
+  },
+  {
+    "category": "Анализа на проблем",
+    "question": "Кај „лош“ (wicked) проблем, како климатските промени, типично е дека:",
+    "answer": "нема конечно и единствено решение",
+    "wrong": [
+      "се решава со формула",
+      "нема засегнати страни",
+      "решението веќе е познато"
+    ],
+    "explanation": "Секој обид ја менува состојбата.",
+    "en": {
+      "question": "A \"wicked\" problem such as climate policy typically:",
+      "answer": "has no single final solution",
+      "wrong": [
+        "is solved by a formula",
+        "has no stakeholders",
+        "has a known answer"
+      ],
+      "explanation": "Every attempt changes the situation."
+    }
+  },
+  {
+    "category": "Анализа на проблем",
+    "question": "Честертоновата ограда советува:",
+    "answer": "дознај зошто нешто постои пред да го тргнеш",
+    "wrong": [
+      "урни сè што е старо и почни од почеток",
+      "гради што повисоки огради околу имотот",
+      "не менувај ништо, без разлика на причината"
+    ],
+    "explanation": "Можеби има причина што не ја гледаш.",
+    "en": {
+      "question": "Chesterton's fence advises:",
+      "answer": "learn why something exists before removing it",
+      "wrong": [
+        "tear down whatever is old and start again",
+        "build the highest fences you can",
+        "never change anything, whatever the reason"
+      ],
+      "explanation": "There may be a reason you do not see."
+    }
+  },
+  {
+    "category": "Анализа на проблем",
+    "question": "Мислење од први принципи (first principles) значи:",
+    "answer": "проблемот да се сведе на основни факти",
+    "wrong": [
+      "да се копираат другите",
+      "да се следи првата идеја",
+      "да се побара мнозинство"
+    ],
+    "explanation": "Потоа решението се гради од почеток.",
+    "en": {
+      "question": "First-principles thinking means:",
+      "answer": "reducing a problem to basic facts",
+      "wrong": [
+        "copying others",
+        "following the first idea",
+        "seeking a majority"
+      ],
+      "explanation": "The solution is then built up afresh."
+    }
+  },
+  {
+    "category": "Анализа на проблем",
+    "question": "Проблемот на Дункер: свеќа, кутија шпенадли и чкорчиња, свеќата треба на ѕид. Што е решението?",
+    "answer": "Кутијата да послужи како полица",
+    "wrong": [
+      "Свеќата да се залепи со восок",
+      "Свеќата да се прободе",
+      "Да се држи в рака"
+    ],
+    "explanation": "Функционална фиксација: кутијата се гледа само како сад.",
+    "en": {
+      "question": "Duncker's problem: a candle, a box of tacks and matches; fix the candle to the wall. What is the solution?",
+      "answer": "Use the box as a shelf",
+      "wrong": [
+        "Glue the candle with wax",
+        "Pierce the candle",
+        "Hold it by hand"
+      ],
+      "explanation": "Functional fixedness: the box is seen only as a container."
+    }
+  },
+  {
+    "category": "Стратешки игри",
+    "question": "Во повторувана затвореничка дилема успешна е стратегијата „мило за драго“. Како почнува?",
+    "answer": "Со соработка",
+    "wrong": [
+      "Со предавство",
+      "Случајно",
+      "Со чекање"
+    ],
+    "explanation": "Потоа го повторува последниот потег на другиот.",
+    "en": {
+      "question": "In the repeated prisoner's dilemma \"tit for tat\" does well. How does it begin?",
+      "answer": "By cooperating",
+      "wrong": [
+        "By defecting",
+        "At random",
+        "By waiting"
+      ],
+      "explanation": "It then repeats the other's last move."
+    }
+  },
+  {
+    "category": "Стратешки игри",
+    "question": "Аукција со затворени понуди каде што победникот ја плаќа втората највисока цена (Викри). Што е најдобро да се понуди?",
+    "answer": "Вистинската вредност за тебе",
+    "wrong": [
+      "Половина од неа",
+      "Двојно повеќе",
+      "Најмалата можна"
+    ],
+    "explanation": "Понудата влијае само на тоа дали добиваш.",
+    "en": {
+      "question": "In a sealed second-price (Vickrey) auction, what is best to bid?",
+      "answer": "Your true value",
+      "wrong": [
+        "Half of it",
+        "Twice as much",
+        "The minimum"
+      ],
+      "explanation": "Your bid affects only whether you win."
+    }
+  },
+  {
+    "category": "Стратешки игри",
+    "question": "„Победничко проклетство“ на аукција настанува бидејќи победникот:",
+    "answer": "најмногу ја преценил вредноста",
+    "wrong": [
+      "има најмалку пари",
+      "закаснил",
+      "не знаел да брои"
+    ],
+    "explanation": "Затоа понудата треба да се намали.",
+    "en": {
+      "question": "The \"winner's curse\" at an auction arises because the winner:",
+      "answer": "overestimated the value the most",
+      "wrong": [
+        "has the least money",
+        "was late",
+        "could not count"
+      ],
+      "explanation": "So bids should be shaded."
+    }
+  },
+  {
+    "category": "Стратешки игри",
+    "question": "Делење торта на тројца без завист е потешко отколку на двајца. За двајца методот е:",
+    "answer": "едниот сече, другиот избира",
+    "wrong": [
+      "жрепка",
+      "мерење со линијар",
+      "трет човек одлучува"
+    ],
+    "explanation": "За тројца постои постапка на Селфриџ–Конвеј.",
+    "en": {
+      "question": "Envy-free cake cutting is harder for three than for two. For two the method is:",
+      "answer": "one cuts, the other chooses",
+      "wrong": [
+        "drawing lots",
+        "measuring with a ruler",
+        "a third person decides"
+      ],
+      "explanation": "For three there is the Selfridge–Conway procedure."
+    }
+  },
+  {
+    "category": "Стратешки игри",
+    "question": "Двајца продавачи на сладолед на плажа од 1 km се поместуваат за повеќе купувачи (Хотелинг). Каде завршуваат?",
+    "answer": "Двајцата во средината",
+    "wrong": [
+      "На двата краја",
+      "На четвртините",
+      "Во море"
+    ],
+    "explanation": "Иако за купувачите се подобри четвртините.",
+    "en": {
+      "question": "Two ice cream sellers on a 1 km beach keep moving to gain customers (Hotelling). Where do they end up?",
+      "answer": "Both in the middle",
+      "wrong": [
+        "At the two ends",
+        "At the quarter points",
+        "In the sea"
+      ],
+      "explanation": "Though the quarter points suit customers better."
+    }
+  },
+  {
+    "category": "Стратешки игри",
+    "question": "Конзерва со зададен волумен троши најмалку лим кога:",
+    "answer": "висината е еднаква на дијаметарот",
+    "wrong": [
+      "висината е двојно поголема од дијаметарот",
+      "дијаметарот е двојно поголем од висината",
+      "има облик на конус"
+    ],
+    "explanation": "Од изводот на површината: h = 2r.",
+    "en": {
+      "question": "A can of given volume uses the least metal when:",
+      "answer": "its height equals its diameter",
+      "wrong": [
+        "its height is twice its diameter",
+        "its diameter is twice its height",
+        "it is a cone"
+      ],
+      "explanation": "From the derivative of the surface: h = 2r."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Уредувачко растојание (Левенштајн): колку промени од КОТ до КОСА се потребни најмалку?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Замена Т→С и додавање А.",
+    "en": {
+      "question": "Edit distance (Levenshtein): what is the fewest changes from CAT to CARD?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "Replace T with R and add D."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Фибоначи со обична рекурзија е бавен. Што го забрзува најмногу?",
+    "answer": "Паметење на веќе пресметаните вредности",
+    "wrong": [
+      "Повеќе рекурзивни повици",
+      "Поголеми броеви",
+      "Печатење на секој чекор"
+    ],
+    "explanation": "Мемоизација: од експоненцијално до линеарно време.",
+    "en": {
+      "question": "Plain recursive Fibonacci is slow. What speeds it up most?",
+      "answer": "Storing values already computed",
+      "wrong": [
+        "More recursive calls",
+        "Larger numbers",
+        "Printing each step"
+      ],
+      "explanation": "Memoisation: from exponential to linear time."
+    }
+  },
+  {
+    "category": "Динамичко програмирање",
+    "question": "Најдолга растечка подниза во 3, 1, 4, 1, 5, 9, 2, 6 има должина:",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ],
+    "explanation": "На пр. 3, 4, 5, 9.",
+    "en": {
+      "question": "The longest increasing subsequence of 3, 1, 4, 1, 5, 9, 2, 6 has length:",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "explanation": "For example 3, 4, 5, 9."
+    }
+  },
+  {
+    "category": "Проценка на ризик",
+    "question": "Ризик = веројатност · штета. Кој е најголем: 10% · 1 000, 1% · 20 000 или 50% · 300?",
+    "answer": "1% · 20 000",
+    "wrong": [
+      "10% · 1 000",
+      "50% · 300",
+      "Сите се исти"
+    ],
+    "explanation": "200 наспроти 100 и 150.",
+    "en": {
+      "question": "Risk = probability · damage. Which is greatest: 10% · 1,000, 1% · 20,000 or 50% · 300?",
+      "answer": "1% · 20,000",
+      "wrong": [
+        "10% · 1,000",
+        "50% · 300",
+        "All are equal"
+      ],
+      "explanation": "200 against 100 and 150."
+    }
+  },
+  {
+    "category": "Проценка на ризик",
+    "question": "Задача има оптимистичка проценка 2, најверојатна 5 и песимистичка 14 дена. Колку е PERT-проценката?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "8"
+    ],
+    "explanation": "(2 + 4 · 5 + 14) : 6.",
+    "en": {
+      "question": "A task has an optimistic estimate of 2, likely 5 and pessimistic 14 days. What is the PERT estimate?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "8"
+      ],
+      "explanation": "(2 + 4 · 5 + 14) ÷ 6."
+    }
+  },
+  {
+    "category": "Проценка на ризик",
+    "question": "Три дела се врзани редно, секој сигурен 90%. Колкава е сигурноста на системот?",
+    "answer": "Околу 73%",
+    "wrong": [
+      "90%",
+      "270%",
+      "Околу 97%"
+    ],
+    "explanation": "0,9³ = 0,729.",
+    "en": {
+      "question": "Three parts are in series, each 90% reliable. How reliable is the system?",
+      "answer": "About 73%",
+      "wrong": [
+        "90%",
+        "270%",
+        "About 97%"
+      ],
+      "explanation": "0.9³ = 0.729."
+    }
+  },
+  {
+    "category": "Проценка на ризик",
+    "question": "Принципот „безбеден при откажување“ (fail-safe) значи дека при дефект:",
+    "answer": "системот преминува во безбедна состојба",
+    "wrong": [
+      "системот работи побрзо",
+      "дефектот се крие",
+      "се вклучува аларм следниот ден"
+    ],
+    "explanation": "Возот кочи кога ќе се изгуби притисокот.",
+    "en": {
+      "question": "\"Fail-safe\" means that when something breaks:",
+      "answer": "the system goes into a safe state",
+      "wrong": [
+        "the system runs faster",
+        "the fault is hidden",
+        "an alarm sounds next day"
+      ],
+      "explanation": "Train brakes engage when pressure is lost."
+    }
+  },
+  {
+    "category": "Системи и редици",
+    "question": "Каса услужува 12 купувачи на час, а доаѓаат 12 на час случајно. Што се случува со редот?",
+    "answer": "Долгорочно расте без граница",
+    "wrong": [
+      "Останува празен",
+      "Е секогаш по еден",
+      "Се намалува"
+    ],
+    "explanation": "При полна искористеност случајноста создава натрупување.",
+    "en": {
+      "question": "A till serves 12 customers an hour and 12 an hour arrive at random. What happens to the queue?",
+      "answer": "It grows without limit over time",
+      "wrong": [
+        "It stays empty",
+        "It is always one long",
+        "It shrinks"
+      ],
+      "explanation": "At full use, randomness causes build-up."
+    }
+  },
+  {
+    "category": "Системи и редици",
+    "question": "Еден заеднички ред за три каси наместо три одделни реда:",
+    "answer": "го намалува просечното чекање",
+    "wrong": [
+      "го зголемува чекањето трипати",
+      "нема никаков ефект",
+      "бара повеќе каси"
+    ],
+    "explanation": "Ниту една каса не стои додека некој чека.",
+    "en": {
+      "question": "One shared queue for three tills instead of three separate queues:",
+      "answer": "reduces the average wait",
+      "wrong": [
+        "triples the wait",
+        "has no effect at all",
+        "needs more tills"
+      ],
+      "explanation": "No till is idle while someone waits."
+    }
+  },
+  {
+    "category": "Инваријанти",
+    "question": "Во кутија се 20 бели и 13 црни топчиња. Вадиш две: исти → враќаш бело, различни → враќаш црно. Какво е последното?",
+    "answer": "Црно",
+    "wrong": [
+      "Бело",
+      "Кое било",
+      "Не останува ниту едно"
+    ],
+    "explanation": "Бројот на црни секогаш останува непарен.",
+    "en": {
+      "question": "A box has 20 white and 13 black balls. Draw two: same → return a white, different → return a black. What is the last ball?",
+      "answer": "Black",
+      "wrong": [
+        "White",
+        "Either",
+        "None remains"
+      ],
+      "explanation": "The number of black balls always stays odd."
+    }
+  },
+  {
+    "category": "Инваријанти",
+    "question": "Прво се обработуваат задачите со најголем однос вредност/време. А 8/2, Б 9/3, В 10/5. Кој е редоследот?",
+    "answer": "А, Б, В",
+    "wrong": [
+      "В, Б, А",
+      "Б, А, В",
+      "А, В, Б"
+    ],
+    "explanation": "Односите се 4, 3 и 2.",
+    "en": {
+      "question": "Tasks are ordered by value per unit of time: A 8/2, B 9/3, C 10/5. What is the order?",
+      "answer": "A, B, C",
+      "wrong": [
+        "C, B, A",
+        "B, A, C",
+        "A, C, B"
+      ],
+      "explanation": "The ratios are 4, 3 and 2."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Комбинаторика",
+    "question": "Колку е C(6, 2)?",
+    "answer": "15",
+    "wrong": [
+      "30",
+      "12",
+      "36"
+    ],
+    "explanation": "6 · 5 : 2.",
+    "en": {
+      "question": "What is C(6, 2)?",
+      "answer": "15",
+      "wrong": [
+        "30",
+        "12",
+        "36"
+      ],
+      "explanation": "6 · 5 ÷ 2."
+    }
+  },
+  {
+    "category": "Комбинаторика",
+    "question": "На колку начини од 8 тркачи може да се доделат злато, сребро и бронза?",
+    "answer": "336",
+    "wrong": [
+      "56",
+      "24",
+      "512"
+    ],
+    "explanation": "8 · 7 · 6; редоследот е важен.",
+    "en": {
+      "question": "In how many ways can gold, silver and bronze go to 8 runners?",
+      "answer": "336",
+      "wrong": [
+        "56",
+        "24",
+        "512"
+      ],
+      "explanation": "8 · 7 · 6; order matters."
+    }
+  },
+  {
+    "category": "Комбинаторика",
+    "question": "На колку начини може да се избере тим од 3 од 7 луѓе?",
+    "answer": "35",
+    "wrong": [
+      "210",
+      "21",
+      "343"
+    ],
+    "explanation": "7 · 6 · 5 : 6.",
+    "en": {
+      "question": "In how many ways can a team of 3 be chosen from 7 people?",
+      "answer": "35",
+      "wrong": [
+        "210",
+        "21",
+        "343"
+      ],
+      "explanation": "7 · 6 · 5 ÷ 6."
+    }
+  },
+  {
+    "category": "Комбинаторика",
+    "question": "Колку различни „зборови“ се добиваат со преместување на буквите во МАМА?",
+    "answer": "6",
+    "wrong": [
+      "24",
+      "12",
+      "4"
+    ],
+    "explanation": "4! / (2! · 2!).",
+    "en": {
+      "question": "How many distinct \"words\" come from rearranging the letters of NOON?",
+      "answer": "6",
+      "wrong": [
+        "24",
+        "12",
+        "4"
+      ],
+      "explanation": "4! / (2! · 2!)."
+    }
+  },
+  {
+    "category": "Комбинаторика",
+    "question": "Лозинка: 3 букви од 26 со повторување. Колку има?",
+    "answer": "17 576",
+    "wrong": [
+      "15 600",
+      "78",
+      "2 600"
+    ],
+    "explanation": "26³.",
+    "en": {
+      "question": "A password: 3 letters of 26 with repetition. How many are there?",
+      "answer": "17,576",
+      "wrong": [
+        "15,600",
+        "78",
+        "2,600"
+      ],
+      "explanation": "26³."
+    }
+  },
+  {
+    "category": "Комбинаторика",
+    "question": "На колку начини 5 луѓе седнуваат околу тркалезна маса?",
+    "answer": "24",
+    "wrong": [
+      "120",
+      "5",
+      "25"
+    ],
+    "explanation": "(5 − 1)!; ротациите се сметаат за исти.",
+    "en": {
+      "question": "In how many ways can 5 people sit around a round table?",
+      "answer": "24",
+      "wrong": [
+        "120",
+        "5",
+        "25"
+      ],
+      "explanation": "(5 − 1)!; rotations count as the same."
+    }
+  },
+  {
+    "category": "Комбинаторика",
+    "question": "Комисија: 2 жени од 5 и 1 маж од 4. Колку има?",
+    "answer": "40",
+    "wrong": [
+      "14",
+      "20",
+      "84"
+    ],
+    "explanation": "C(5, 2) · 4 = 10 · 4.",
+    "en": {
+      "question": "A committee: 2 of 5 women and 1 of 4 men. How many are possible?",
+      "answer": "40",
+      "wrong": [
+        "14",
+        "20",
+        "84"
+      ],
+      "explanation": "C(5, 2) · 4 = 10 · 4."
+    }
+  },
+  {
+    "category": "Комбинаторика",
+    "question": "Во лига од 10 тимови секој игра со секого дома и во гости. Колку натпревари има?",
+    "answer": "90",
+    "wrong": [
+      "45",
+      "100",
+      "20"
+    ],
+    "explanation": "10 · 9.",
+    "en": {
+      "question": "In a league of 10 teams each plays every other home and away. How many matches are there?",
+      "answer": "90",
+      "wrong": [
+        "45",
+        "100",
+        "20"
+      ],
+      "explanation": "10 · 9."
+    }
+  },
+  {
+    "category": "Комбинаторика",
+    "question": "Пица се нуди со 5 додатоци што може да се земат или не. Колку различни пици има?",
+    "answer": "32",
+    "wrong": [
+      "25",
+      "10",
+      "120"
+    ],
+    "explanation": "За секој додаток има 2 избора: 2⁵.",
+    "en": {
+      "question": "A pizza has 5 optional toppings, each taken or not. How many different pizzas are there?",
+      "answer": "32",
+      "wrong": [
+        "25",
+        "10",
+        "120"
+      ],
+      "explanation": "Each topping gives 2 choices: 2⁵."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Колкава е веројатноста барем еднаш да падне писмо при 3 фрлања?",
+    "answer": "7/8",
+    "wrong": [
+      "1/8",
+      "3/8",
+      "1/2"
+    ],
+    "explanation": "1 − (1/2)³.",
+    "en": {
+      "question": "What is the probability of at least one head in 3 tosses?",
+      "answer": "7/8",
+      "wrong": [
+        "1/8",
+        "3/8",
+        "1/2"
+      ],
+      "explanation": "1 − (1/2)³."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Кутија: 3 бели и 2 црни. Се влечат две без враќање. Колкава е веројатноста двете да се бели?",
+    "answer": "3/10",
+    "wrong": [
+      "9/25",
+      "3/5",
+      "6/25"
+    ],
+    "explanation": "3/5 · 2/4.",
+    "en": {
+      "question": "A box has 3 white and 2 black balls. Two are drawn without replacement. What is the chance both are white?",
+      "answer": "3/10",
+      "wrong": [
+        "9/25",
+        "3/5",
+        "6/25"
+      ],
+      "explanation": "3/5 · 2/4."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Истата кутија (3 бели, 2 црни), но со враќање. Колкава е веројатноста двете да се бели?",
+    "answer": "9/25",
+    "wrong": [
+      "3/10",
+      "6/10",
+      "3/25"
+    ],
+    "explanation": "3/5 · 3/5.",
+    "en": {
+      "question": "The same box (3 white, 2 black), with replacement. What is the chance both are white?",
+      "answer": "9/25",
+      "wrong": [
+        "3/10",
+        "6/10",
+        "3/25"
+      ],
+      "explanation": "3/5 · 3/5."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "P(A) = 0,5, P(B) = 0,4, P(A и B) = 0,2. Колку е P(A или B)?",
+    "answer": "0,7",
+    "wrong": [
+      "0,9",
+      "0,2",
+      "1,1"
+    ],
+    "explanation": "0,5 + 0,4 − 0,2.",
+    "en": {
+      "question": "P(A) = 0.5, P(B) = 0.4, P(A and B) = 0.2. What is P(A or B)?",
+      "answer": "0.7",
+      "wrong": [
+        "0.9",
+        "0.2",
+        "1.1"
+      ],
+      "explanation": "0.5 + 0.4 − 0.2."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Во истиот пример (0,5; 0,4; пресек 0,2), дали A и B се независни?",
+    "answer": "Да, бидејќи 0,5 · 0,4 = 0,2",
+    "wrong": [
+      "Не, бидејќи имаат пресек",
+      "Да, бидејќи 0,5 > 0,4",
+      "Не, бидејќи збирот е 0,9"
+    ],
+    "explanation": "Независност: P(A и B) = P(A) · P(B).",
+    "en": {
+      "question": "In the same example (0.5, 0.4, intersection 0.2), are A and B independent?",
+      "answer": "Yes, since 0.5 · 0.4 = 0.2",
+      "wrong": [
+        "No, since they overlap",
+        "Yes, since 0.5 > 0.4",
+        "No, since the sum is 0.9"
+      ],
+      "explanation": "Independence: P(A and B) = P(A) · P(B)."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Две коцки: колкава е веројатноста за збир 10 или повеќе?",
+    "answer": "1/6",
+    "wrong": [
+      "1/12",
+      "1/4",
+      "5/36"
+    ],
+    "explanation": "(4,6), (5,5), (6,4), (5,6), (6,5), (6,6).",
+    "en": {
+      "question": "Two dice: what is the probability of a sum of 10 or more?",
+      "answer": "1/6",
+      "wrong": [
+        "1/12",
+        "1/4",
+        "5/36"
+      ],
+      "explanation": "(4,6), (5,5), (6,4), (5,6), (6,5), (6,6)."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Познато е дека на коцка паднал парен број. Колкава е веројатноста да е 6?",
+    "answer": "1/3",
+    "wrong": [
+      "1/6",
+      "1/2",
+      "2/3"
+    ],
+    "explanation": "Остануваат 2, 4 и 6.",
+    "en": {
+      "question": "A die is known to show an even number. What is the probability that it is 6?",
+      "answer": "1/3",
+      "wrong": [
+        "1/6",
+        "1/2",
+        "2/3"
+      ],
+      "explanation": "2, 4 and 6 remain."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Стрелец погодува со 0,8. Колкава е веројатноста да погоди двапати по ред?",
+    "answer": "0,64",
+    "wrong": [
+      "1,6",
+      "0,8",
+      "0,4"
+    ],
+    "explanation": "0,8 · 0,8.",
+    "en": {
+      "question": "An archer hits with probability 0.8. What is the chance of two hits in a row?",
+      "answer": "0.64",
+      "wrong": [
+        "1.6",
+        "0.8",
+        "0.4"
+      ],
+      "explanation": "0.8 · 0.8."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Истиот стрелец (0,8) гаѓа двапати. Колкава е веројатноста да погоди точно еднаш?",
+    "answer": "0,32",
+    "wrong": [
+      "0,16",
+      "0,64",
+      "0,2"
+    ],
+    "explanation": "2 · 0,8 · 0,2.",
+    "en": {
+      "question": "The same archer (0.8) shoots twice. What is the chance of exactly one hit?",
+      "answer": "0.32",
+      "wrong": [
+        "0.16",
+        "0.64",
+        "0.2"
+      ],
+      "explanation": "2 · 0.8 · 0.2."
+    }
+  },
+  {
+    "category": "Сложени настани",
+    "question": "Зошто во играта „Монти Хол“ со 3 врати треба да ја смениш вратата?",
+    "answer": "Шансата расте од 1/3 на 2/3",
+    "wrong": [
+      "Шансата останува 1/2",
+      "Водителот секогаш лаже",
+      "Шансата расте од 1/2 на 1"
+    ],
+    "explanation": "Водителот отвора врата без награда, па информацијата не е случајна.",
+    "en": {
+      "question": "Why should you switch doors in the 3-door Monty Hall game?",
+      "answer": "The chance rises from 1/3 to 2/3",
+      "wrong": [
+        "The chance stays 1/2",
+        "The host always lies",
+        "The chance rises from 1/2 to 1"
+      ],
+      "explanation": "The host opens a door without a prize, so the information is not random."
+    }
+  },
+  {
+    "category": "Очекувана вредност",
+    "question": "Колкава е очекуваната вредност на фрлање праведна коцка?",
+    "answer": "3,5",
+    "wrong": [
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "(1 + 2 + … + 6) : 6.",
+    "en": {
+      "question": "What is the expected value of a fair die roll?",
+      "answer": "3.5",
+      "wrong": [
+        "3",
+        "4",
+        "6"
+      ],
+      "explanation": "(1 + 2 + … + 6) ÷ 6."
+    }
+  },
+  {
+    "category": "Очекувана вредност",
+    "question": "Билет чини 100 денари, а со 1% шанса носи 5 000. Колкава е очекуваната добивка?",
+    "answer": "−50 денари",
+    "wrong": [
+      "50 денари",
+      "4 900 денари",
+      "0"
+    ],
+    "explanation": "0,01 · 5000 − 100.",
+    "en": {
+      "question": "A ticket costs 100 denars and wins 5,000 with 1% chance. What is the expected gain?",
+      "answer": "−50 denars",
+      "wrong": [
+        "50 denars",
+        "4,900 denars",
+        "0"
+      ],
+      "explanation": "0.01 · 5000 − 100."
+    }
+  },
+  {
+    "category": "Очекувана вредност",
+    "question": "Се фрла паричка: писмо носи 10, глава одзема 6. Колкава е очекуваната добивка по игра?",
+    "answer": "2",
+    "wrong": [
+      "4",
+      "8",
+      "−2"
+    ],
+    "explanation": "0,5 · 10 − 0,5 · 6.",
+    "en": {
+      "question": "A coin toss: heads wins 10, tails loses 6. What is the expected gain per game?",
+      "answer": "2",
+      "wrong": [
+        "4",
+        "8",
+        "−2"
+      ],
+      "explanation": "0.5 · 10 − 0.5 · 6."
+    }
+  },
+  {
+    "category": "Очекувана вредност",
+    "question": "Тест има 20 прашања со 4 одговори. Колку точни очекуваш со случајно погодување?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "10",
+      "2,5"
+    ],
+    "explanation": "20 · 1/4.",
+    "en": {
+      "question": "A test has 20 questions with 4 options. How many correct do you expect by guessing?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "10",
+        "2.5"
+      ],
+      "explanation": "20 · 1/4."
+    }
+  },
+  {
+    "category": "Очекувана вредност",
+    "question": "Во казино рулетот има 18 црвени од 37 полиња. Влог 1 на црвено: очекувана добивка?",
+    "answer": "−1/37",
+    "wrong": [
+      "0",
+      "1/37",
+      "−1/2"
+    ],
+    "explanation": "18/37 − 19/37.",
+    "en": {
+      "question": "A roulette wheel has 18 red pockets of 37. What is the expected gain of a bet of 1 on red?",
+      "answer": "−1/37",
+      "wrong": [
+        "0",
+        "1/37",
+        "−1/2"
+      ],
+      "explanation": "18/37 − 19/37."
+    }
+  },
+  {
+    "category": "Мерки на растурање",
+    "question": "Колкава е варијансата на 1, 3, 5 (за цела популација)?",
+    "answer": "8/3",
+    "wrong": [
+      "4",
+      "2",
+      "3"
+    ],
+    "explanation": "Просек 3; (4 + 0 + 4) : 3.",
+    "en": {
+      "question": "What is the variance of 1, 3, 5 (as a whole population)?",
+      "answer": "8/3",
+      "wrong": [
+        "4",
+        "2",
+        "3"
+      ],
+      "explanation": "Mean 3; (4 + 0 + 4) ÷ 3."
+    }
+  },
+  {
+    "category": "Мерки на растурање",
+    "question": "Која збирка има најголема стандардна девијација?",
+    "answer": "0, 50, 100",
+    "wrong": [
+      "49, 50, 51",
+      "50, 50, 50",
+      "40, 50, 60"
+    ],
+    "explanation": "Вредностите се најдалеку од просекот.",
+    "en": {
+      "question": "Which set has the largest standard deviation?",
+      "answer": "0, 50, 100",
+      "wrong": [
+        "49, 50, 51",
+        "50, 50, 50",
+        "40, 50, 60"
+      ],
+      "explanation": "Its values are farthest from the mean."
+    }
+  },
+  {
+    "category": "Мерки на растурање",
+    "question": "Кога стандардната девијација е 0?",
+    "answer": "Кога сите вредности се исти",
+    "wrong": [
+      "Кога просекот е 0",
+      "Кога има парен број податоци",
+      "Никогаш"
+    ],
+    "explanation": "Нема отстапување од просекот.",
+    "en": {
+      "question": "When is the standard deviation 0?",
+      "answer": "When all values are equal",
+      "wrong": [
+        "When the mean is 0",
+        "When there is an even number of values",
+        "Never"
+      ],
+      "explanation": "There is no deviation from the mean."
+    }
+  },
+  {
+    "category": "Мерки на растурање",
+    "question": "Резултат 85, просек 70, стандардна девијација 10. Колку е z-вредноста?",
+    "answer": "1,5",
+    "wrong": [
+      "15",
+      "0,15",
+      "8,5"
+    ],
+    "explanation": "(85 − 70) : 10.",
+    "en": {
+      "question": "A score of 85, mean 70, standard deviation 10. What is the z-score?",
+      "answer": "1.5",
+      "wrong": [
+        "15",
+        "0.15",
+        "8.5"
+      ],
+      "explanation": "(85 − 70) ÷ 10."
+    }
+  },
+  {
+    "category": "Мерки на растурање",
+    "question": "Висините се нормално распределени со просек 175 и σ = 7 cm. Меѓу кои вредности се околу 95%?",
+    "answer": "161 и 189",
+    "wrong": [
+      "168 и 182",
+      "154 и 196",
+      "170 и 180"
+    ],
+    "explanation": "Две стандардни девијации од секоја страна.",
+    "en": {
+      "question": "Heights are normal with mean 175 and σ = 7 cm. Between which values are about 95%?",
+      "answer": "161 and 189",
+      "wrong": [
+        "168 and 182",
+        "154 and 196",
+        "170 and 180"
+      ],
+      "explanation": "Two standard deviations each side."
+    }
+  },
+  {
+    "category": "Мерки на растурање",
+    "question": "Во истата распределба (175; 7), колкав дел е повисок од 182 cm?",
+    "answer": "Околу 16%",
+    "wrong": [
+      "Околу 32%",
+      "Околу 5%",
+      "Околу 50%"
+    ],
+    "explanation": "32% се надвор од ±σ, а половина од нив горе.",
+    "en": {
+      "question": "In the same distribution (175, 7), what share is taller than 182 cm?",
+      "answer": "About 16%",
+      "wrong": [
+        "About 32%",
+        "About 5%",
+        "About 50%"
+      ],
+      "explanation": "32% lie outside ±σ, half of them above."
+    }
+  },
+  {
+    "category": "Биномна распределба",
+    "question": "Колкава е веројатноста за точно 2 писма при 4 фрлања?",
+    "answer": "3/8",
+    "wrong": [
+      "1/2",
+      "1/4",
+      "1/16"
+    ],
+    "explanation": "C(4, 2) / 16.",
+    "en": {
+      "question": "What is the probability of exactly 2 heads in 4 tosses?",
+      "answer": "3/8",
+      "wrong": [
+        "1/2",
+        "1/4",
+        "1/16"
+      ],
+      "explanation": "C(4, 2) / 16."
+    }
+  },
+  {
+    "category": "Биномна распределба",
+    "question": "n = 100, p = 0,2. Колкав е очекуваниот број успеси?",
+    "answer": "20",
+    "wrong": [
+      "50",
+      "2",
+      "80"
+    ],
+    "explanation": "n · p.",
+    "en": {
+      "question": "n = 100, p = 0.2. What is the expected number of successes?",
+      "answer": "20",
+      "wrong": [
+        "50",
+        "2",
+        "80"
+      ],
+      "explanation": "n · p."
+    }
+  },
+  {
+    "category": "Биномна распределба",
+    "question": "n = 100, p = 0,2. Колкава е стандардната девијација?",
+    "answer": "4",
+    "wrong": [
+      "16",
+      "20",
+      "0,4"
+    ],
+    "explanation": "√(100 · 0,2 · 0,8).",
+    "en": {
+      "question": "n = 100, p = 0.2. What is the standard deviation?",
+      "answer": "4",
+      "wrong": [
+        "16",
+        "20",
+        "0.4"
+      ],
+      "explanation": "√(100 · 0.2 · 0.8)."
+    }
+  },
+  {
+    "category": "Биномна распределба",
+    "question": "Семејство со 3 деца (машко и женско подеднакво). Колкава е веројатноста сите да се ист пол?",
+    "answer": "1/4",
+    "wrong": [
+      "1/8",
+      "1/2",
+      "3/8"
+    ],
+    "explanation": "2 · (1/2)³.",
+    "en": {
+      "question": "A family has 3 children (boys and girls equally likely). What is the chance all are the same sex?",
+      "answer": "1/4",
+      "wrong": [
+        "1/8",
+        "1/2",
+        "3/8"
+      ],
+      "explanation": "2 · (1/2)³."
+    }
+  },
+  {
+    "category": "Условна веројатност",
+    "question": "Од 30 ученици 18 спортуваат, а од нив 6 свират. Избран е спортист. Колкава е веројатноста да свири?",
+    "answer": "1/3",
+    "wrong": [
+      "1/5",
+      "3/5",
+      "6/30"
+    ],
+    "explanation": "6 / 18.",
+    "en": {
+      "question": "Of 30 pupils 18 do sport and 6 of those play an instrument. A sporty pupil is chosen. What is the chance they play?",
+      "answer": "1/3",
+      "wrong": [
+        "1/5",
+        "3/5",
+        "6/30"
+      ],
+      "explanation": "6 / 18."
+    }
+  },
+  {
+    "category": "Условна веројатност",
+    "question": "Болест има 1% од луѓето. Тестот открива 90%, а лажно тревожи 9%. Колкава е веројатноста за болест при позитивен тест?",
+    "answer": "Околу 9%",
+    "wrong": [
+      "90%",
+      "Околу 50%",
+      "1%"
+    ],
+    "explanation": "0,009 / (0,009 + 0,0891) ≈ 0,092.",
+    "en": {
+      "question": "A disease affects 1% of people. The test detects 90% and gives 9% false alarms. What is the chance of disease after a positive test?",
+      "answer": "About 9%",
+      "wrong": [
+        "90%",
+        "About 50%",
+        "1%"
+      ],
+      "explanation": "0.009 / (0.009 + 0.0891) ≈ 0.092."
+    }
+  },
+  {
+    "category": "Условна веројатност",
+    "question": "Две деца, познато е дека барем едното е девојче. Колкава е веројатноста двете да се девојчиња?",
+    "answer": "1/3",
+    "wrong": [
+      "1/2",
+      "1/4",
+      "2/3"
+    ],
+    "explanation": "Остануваат ДД, ДМ и МД.",
+    "en": {
+      "question": "Two children, at least one is a girl. What is the probability that both are girls?",
+      "answer": "1/3",
+      "wrong": [
+        "1/2",
+        "1/4",
+        "2/3"
+      ],
+      "explanation": "GG, GB and BG remain."
+    }
+  },
+  {
+    "category": "Условна веројатност",
+    "question": "`P(A | B) = 0,5` и P(B) = 0,6. Колку е P(A и B)?",
+    "answer": "0,3",
+    "wrong": [
+      "1,1",
+      "0,83",
+      "0,1"
+    ],
+    "explanation": "0,5 · 0,6.",
+    "en": {
+      "question": "`P(A | B) = 0.5` and P(B) = 0.6. What is P(A and B)?",
+      "answer": "0.3",
+      "wrong": [
+        "1.1",
+        "0.83",
+        "0.1"
+      ],
+      "explanation": "0.5 · 0.6."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Анкета меѓу посетители на теретана: „колку често вежбаш?“ Што е проблемот?",
+    "answer": "Примерокот не е репрезентативен",
+    "wrong": [
+      "Прашањето е премногу јасно",
+      "Посетителите се премногу млади за анкета",
+      "Нема проблем"
+    ],
+    "explanation": "Луѓето што не вежбаат се речиси исклучени.",
+    "en": {
+      "question": "A poll of gym visitors asks \"how often do you exercise?\" What is the problem?",
+      "answer": "The sample is not representative",
+      "wrong": [
+        "The question is too clear",
+        "The visitors are too young for a poll",
+        "There is no problem"
+      ],
+      "explanation": "People who do not exercise are almost excluded."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Продажбата на сладолед и бројот на давења растат заедно. Што е објаснувањето?",
+    "answer": "Топлото време влијае врз двете",
+    "wrong": [
+      "Сладоледот предизвикува давење",
+      "Давењето ја зголемува продажбата",
+      "Случајна грешка во броењето"
+    ],
+    "explanation": "Корелација не значи причина.",
+    "en": {
+      "question": "Ice cream sales and drownings rise together. What is the explanation?",
+      "answer": "Hot weather affects both",
+      "wrong": [
+        "Ice cream causes drowning",
+        "Drowning raises sales",
+        "A counting error"
+      ],
+      "explanation": "Correlation is not causation."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Закон за големи броеви: што се случува со повеќе фрлања на паричка?",
+    "answer": "Процентот писма се приближува кон 50%",
+    "wrong": [
+      "Бројот на писма секогаш е еднаков на бројот на глави",
+      "После многу глави доаѓа писмо",
+      "Веројатноста се менува"
+    ],
+    "explanation": "Разликата во броеви може и да расте, но процентот се стабилизира.",
+    "en": {
+      "question": "Law of large numbers: what happens with more coin tosses?",
+      "answer": "The percentage of heads approaches 50%",
+      "wrong": [
+        "Heads always equal tails in number",
+        "After many tails a head is due",
+        "The probability changes"
+      ],
+      "explanation": "The difference in counts may even grow, but the percentage stabilises."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Просекот на 20 ученици е 3,5, а на други 30 е 4. Колкав е просекот на сите 50?",
+    "answer": "3,8",
+    "wrong": [
+      "3,75",
+      "3,7",
+      "3,9"
+    ],
+    "explanation": "(70 + 120) : 50.",
+    "en": {
+      "question": "The mean of 20 pupils is 3.5 and of another 30 is 4. What is the mean of all 50?",
+      "answer": "3.8",
+      "wrong": [
+        "3.75",
+        "3.7",
+        "3.9"
+      ],
+      "explanation": "(70 + 120) ÷ 50."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Во распределба со долга десна опашка, што е обично најголемо?",
+    "answer": "Просекот",
+    "wrong": [
+      "Медијаната",
+      "Модата",
+      "Сите се еднакви"
+    ],
+    "explanation": "Екстремно големите вредности го влечат просекот.",
+    "en": {
+      "question": "In a distribution with a long right tail, which is usually largest?",
+      "answer": "The mean",
+      "wrong": [
+        "The median",
+        "The mode",
+        "All are equal"
+      ],
+      "explanation": "Extremely large values pull the mean."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Вредност на 90-ти перцентил на тест значи:",
+    "answer": "90% имаат понизок резултат",
+    "wrong": [
+      "Точни се 90% од одговорите",
+      "90 луѓе се подобри",
+      "Резултатот е 90 поени"
+    ],
+    "explanation": "Перцентилот е место во подредената група.",
+    "en": {
+      "question": "Being at the 90th percentile on a test means:",
+      "answer": "90% scored lower",
+      "wrong": [
+        "90% of answers were correct",
+        "90 people did better",
+        "The score is 90 points"
+      ],
+      "explanation": "A percentile is a position within the ordered group."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Во соба има 23 лица. Колкава е веројатноста двајца да имаат ист роденден?",
+    "answer": "Околу 50%",
+    "wrong": [
+      "Околу 6%",
+      "Околу 23%",
+      "Околу 90%"
+    ],
+    "explanation": "Има 253 пара, па совпаѓањето е почесто отколку што мислиме.",
+    "en": {
+      "question": "There are 23 people in a room. What is the chance that two share a birthday?",
+      "answer": "About 50%",
+      "wrong": [
+        "About 6%",
+        "About 23%",
+        "About 90%"
+      ],
+      "explanation": "There are 253 pairs, so a match is likelier than we think."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "На 5 полици треба да се распоредат 5 различни книги, по една на полица. Колку начини има?",
+    "answer": "120",
+    "wrong": [
+      "25",
+      "3 125",
+      "60"
+    ],
+    "explanation": "5! = 120.",
+    "en": {
+      "question": "Five different books go on 5 shelves, one per shelf. How many ways are there?",
+      "answer": "120",
+      "wrong": [
+        "25",
+        "3,125",
+        "60"
+      ],
+      "explanation": "5! = 120."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Праведна паричка се фрла додека не падне писмо. Колкава е веројатноста тоа да биде точно при третото фрлање?",
+    "answer": "1/8",
+    "wrong": [
+      "1/3",
+      "3/8",
+      "1/2"
+    ],
+    "explanation": "Глава, глава, писмо: (1/2)³.",
+    "en": {
+      "question": "A fair coin is tossed until heads. What is the chance this happens exactly on the third toss?",
+      "answer": "1/8",
+      "wrong": [
+        "1/3",
+        "3/8",
+        "1/2"
+      ],
+      "explanation": "Tails, tails, heads: (1/2)³."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Колку очекувани фрлања на коцка се потребни до првата шестка?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "3,5",
+      "36"
+    ],
+    "explanation": "Геометриска распределба: 1/p.",
+    "en": {
+      "question": "How many die rolls are expected until the first six?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "3.5",
+        "36"
+      ],
+      "explanation": "A geometric distribution: 1/p."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Систем работи ако работат двата дела, со веројатности 0,9 и 0,8. Колкава е веројатноста да работи?",
+    "answer": "0,72",
+    "wrong": [
+      "0,85",
+      "0,98",
+      "1,7"
+    ],
+    "explanation": "0,9 · 0,8.",
+    "en": {
+      "question": "A system works if both parts work, with probabilities 0.9 and 0.8. What is the chance it works?",
+      "answer": "0.72",
+      "wrong": [
+        "0.85",
+        "0.98",
+        "1.7"
+      ],
+      "explanation": "0.9 · 0.8."
+    }
+  },
+  {
+    "category": "Статистички заклучоци",
+    "question": "Истите делови (0,9 и 0,8), но доволно е да работи барем еден. Колкава е веројатноста?",
+    "answer": "0,98",
+    "wrong": [
+      "0,72",
+      "0,85",
+      "1"
+    ],
+    "explanation": "1 − 0,1 · 0,2.",
+    "en": {
+      "question": "The same parts (0.9 and 0.8), but one working is enough. What is the chance?",
+      "answer": "0.98",
+      "wrong": [
+        "0.72",
+        "0.85",
+        "1"
+      ],
+      "explanation": "1 − 0.1 · 0.2."
+    }
+  }
+]

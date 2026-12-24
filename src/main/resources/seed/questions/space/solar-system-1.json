@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Сонце",
+    "question": "Што е Сонцето?",
+    "answer": "Ѕвезда",
+    "wrong": [
+      "Планета",
+      "Месечина",
+      "Комета"
+    ],
+    "explanation": "Тоа е средна по големина жолта ѕвезда.",
+    "en": {
+      "question": "What is the Sun?",
+      "answer": "A star",
+      "wrong": [
+        "A planet",
+        "A moon",
+        "A comet"
+      ],
+      "explanation": "It is a medium-sized yellow star."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Од што главно е составено Сонцето?",
+    "answer": "Водород и хелиум",
+    "wrong": [
+      "Железо и камен",
+      "Вода и мраз",
+      "Кислород и азот"
+    ],
+    "explanation": "Околу три четвртини е водород.",
+    "en": {
+      "question": "What is the Sun mainly made of?",
+      "answer": "Hydrogen and helium",
+      "wrong": [
+        "Iron and rock",
+        "Water and ice",
+        "Oxygen and nitrogen"
+      ],
+      "explanation": "About three quarters is hydrogen."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Колкава е приближно температурата на површината на Сонцето?",
+    "answer": "5 500 °C",
+    "wrong": [
+      "100 °C",
+      "1 000 000 °C",
+      "500 °C"
+    ],
+    "explanation": "Внатре е околу 15 милиони степени.",
+    "en": {
+      "question": "About how hot is the Sun's surface?",
+      "answer": "5,500 °C",
+      "wrong": [
+        "100 °C",
+        "1,000,000 °C",
+        "500 °C"
+      ],
+      "explanation": "The core is about 15 million degrees."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Приближно колку Земји по волумен би се собрале во Сонцето?",
+    "answer": "Над милион",
+    "wrong": [
+      "10",
+      "100",
+      "1 000"
+    ],
+    "explanation": "Околу 1,3 милиони.",
+    "en": {
+      "question": "About how many Earths would fit inside the Sun by volume?",
+      "answer": "Over a million",
+      "wrong": [
+        "10",
+        "100",
+        "1,000"
+      ],
+      "explanation": "About 1.3 million."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Што ги држи планетите околу Сонцето?",
+    "answer": "Гравитацијата",
+    "wrong": [
+      "Магнет на Земјата",
+      "Воздухот",
+      "Светлината"
+    ],
+    "explanation": "Сонцето има 99,8% од масата на системот.",
+    "en": {
+      "question": "What keeps planets around the Sun?",
+      "answer": "Gravity",
+      "wrong": [
+        "Earth's magnet",
+        "Air",
+        "Light"
+      ],
+      "explanation": "The Sun has 99.8% of the system's mass."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Темните места на површината на Сонцето се викаат:",
+    "answer": "Сончеви дамки",
+    "wrong": [
+      "кратери",
+      "мориња",
+      "вулкани"
+    ],
+    "explanation": "Поладни се од околината.",
+    "en": {
+      "question": "Dark spots on the Sun's surface are called:",
+      "answer": "sunspots",
+      "wrong": [
+        "craters",
+        "seas",
+        "volcanoes"
+      ],
+      "explanation": "They are cooler than their surroundings."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Кој е точниот редослед на првите четири планети од Сонцето?",
+    "answer": "Меркур, Венера, Земја, Марс",
+    "wrong": [
+      "Венера, Меркур, Марс, Земја",
+      "Марс, Земја, Венера, Меркур",
+      "Меркур, Земја, Венера, Марс"
+    ],
+    "explanation": "Сите се карпести.",
+    "en": {
+      "question": "What is the right order of the first four planets from the Sun?",
+      "answer": "Mercury, Venus, Earth, Mars",
+      "wrong": [
+        "Venus, Mercury, Mars, Earth",
+        "Mars, Earth, Venus, Mercury",
+        "Mercury, Earth, Venus, Mars"
+      ],
+      "explanation": "All are rocky."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Која планета е трета по ред од Сонцето?",
+    "answer": "Земјата",
+    "wrong": [
+      "Марс",
+      "Венера",
+      "Јупитер"
+    ],
+    "explanation": "На околу 150 милиони километри.",
+    "en": {
+      "question": "Which planet is third from the Sun?",
+      "answer": "Earth",
+      "wrong": [
+        "Mars",
+        "Venus",
+        "Jupiter"
+      ],
+      "explanation": "About 150 million kilometres away."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Која е најмалата планета во Сончевиот систем?",
+    "answer": "Меркур",
+    "wrong": [
+      "Марс",
+      "Венера",
+      "Уран"
+    ],
+    "explanation": "Малку е поголем од Месечината.",
+    "en": {
+      "question": "Which is the smallest planet in the Solar System?",
+      "answer": "Mercury",
+      "wrong": [
+        "Mars",
+        "Venus",
+        "Uranus"
+      ],
+      "explanation": "It is a little larger than the Moon."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Која планета е најдалеку од Сонцето?",
+    "answer": "Нептун",
+    "wrong": [
+      "Уран",
+      "Сатурн",
+      "Јупитер"
+    ],
+    "explanation": "Плутон веќе не е планета.",
+    "en": {
+      "question": "Which planet is farthest from the Sun?",
+      "answer": "Neptune",
+      "wrong": [
+        "Uranus",
+        "Saturn",
+        "Jupiter"
+      ],
+      "explanation": "Pluto is no longer a planet."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Која е единствената позната планета со живот?",
+    "answer": "Земјата",
+    "wrong": [
+      "Марс",
+      "Венера",
+      "Сатурн"
+    ],
+    "explanation": "Има течна вода и кислород.",
+    "en": {
+      "question": "Which is the only planet known to have life?",
+      "answer": "Earth",
+      "wrong": [
+        "Mars",
+        "Venus",
+        "Saturn"
+      ],
+      "explanation": "It has liquid water and oxygen."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Која планета ја викаат „сестра на Земјата“ поради сличната големина?",
+    "answer": "Венера",
+    "wrong": [
+      "Марс",
+      "Нептун",
+      "Меркур"
+    ],
+    "explanation": "Но на површината е околу 460 °C.",
+    "en": {
+      "question": "Which planet is called Earth's \"sister\" because of its similar size?",
+      "answer": "Venus",
+      "wrong": [
+        "Mars",
+        "Neptune",
+        "Mercury"
+      ],
+      "explanation": "But its surface is about 460 °C."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Зошто Марс е црвен?",
+    "answer": "Има 'рѓа (железен оксид) во почвата",
+    "wrong": [
+      "Гори",
+      "Покриен е со црвени растенија",
+      "Сонцето го бои"
+    ],
+    "explanation": "Прашината содржи железен оксид.",
+    "en": {
+      "question": "Why is Mars red?",
+      "answer": "Its soil contains rust (iron oxide)",
+      "wrong": [
+        "It is burning",
+        "Red plants cover it",
+        "The Sun paints it"
+      ],
+      "explanation": "The dust holds iron oxide."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Кои планети се гасовити џинови?",
+    "answer": "Јупитер и Сатурн",
+    "wrong": [
+      "Земја и Марс",
+      "Меркур и Венера",
+      "Марс и Меркур"
+    ],
+    "explanation": "Уран и Нептун се ледени џинови.",
+    "en": {
+      "question": "Which planets are gas giants?",
+      "answer": "Jupiter and Saturn",
+      "wrong": [
+        "Earth and Mars",
+        "Mercury and Venus",
+        "Mars and Mercury"
+      ],
+      "explanation": "Uranus and Neptune are ice giants."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Што е Големата црвена дамка на Јупитер?",
+    "answer": "Огромна бура",
+    "wrong": [
+      "Море",
+      "Вулкан",
+      "Планина"
+    ],
+    "explanation": "Поголема е од Земјата.",
+    "en": {
+      "question": "What is Jupiter's Great Red Spot?",
+      "answer": "A giant storm",
+      "wrong": [
+        "A sea",
+        "A volcano",
+        "A mountain"
+      ],
+      "explanation": "It is larger than Earth."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Од што се прстените на Сатурн?",
+    "answer": "Парчиња мраз и карпи",
+    "wrong": [
+      "Гас и оган",
+      "Цврст метал",
+      "Облаци"
+    ],
+    "explanation": "Од зрнца до парчиња колку куќа.",
+    "en": {
+      "question": "What are Saturn's rings made of?",
+      "answer": "Pieces of ice and rock",
+      "wrong": [
+        "Gas and fire",
+        "Solid metal",
+        "Clouds"
+      ],
+      "explanation": "From grains to house-sized chunks."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Каква боја има Нептун?",
+    "answer": "Сина",
+    "wrong": [
+      "Црвена",
+      "Жолта",
+      "Зелена како трева"
+    ],
+    "explanation": "Поради метанот во атмосферата.",
+    "en": {
+      "question": "What colour is Neptune?",
+      "answer": "Blue",
+      "wrong": [
+        "Red",
+        "Yellow",
+        "Grass green"
+      ],
+      "explanation": "Because of methane in its atmosphere."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "По кого се наречени повеќето планети?",
+    "answer": "По римски богови",
+    "wrong": [
+      "По кралеви",
+      "По градови",
+      "По научници"
+    ],
+    "explanation": "На пример, Марс е бог на војната.",
+    "en": {
+      "question": "After whom are most planets named?",
+      "answer": "Roman gods",
+      "wrong": [
+        "Kings",
+        "Cities",
+        "Scientists"
+      ],
+      "explanation": "Mars, for example, is the god of war."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Која планета би пловела на вода ако има доволно голем океан?",
+    "answer": "Сатурн",
+    "wrong": [
+      "Земјата",
+      "Марс",
+      "Меркур"
+    ],
+    "explanation": "Просечната густина му е помала од водата.",
+    "en": {
+      "question": "Which planet would float on water given a big enough ocean?",
+      "answer": "Saturn",
+      "wrong": [
+        "Earth",
+        "Mars",
+        "Mercury"
+      ],
+      "explanation": "Its average density is lower than water's."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "На која планета еден ден трае само околу 10 часа?",
+    "answer": "Јупитер",
+    "wrong": [
+      "Венера",
+      "Земја",
+      "Марс"
+    ],
+    "explanation": "Најбрзо се врти од сите.",
+    "en": {
+      "question": "On which planet does a day last only about 10 hours?",
+      "answer": "Jupiter",
+      "wrong": [
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "explanation": "It spins the fastest of all."
+    }
+  },
+  {
+    "category": "Џуџести планети",
+    "question": "Кое небесно тело во 2006 година престана да се смета за планета?",
+    "answer": "Плутон",
+    "wrong": [
+      "Нептун",
+      "Меркур",
+      "Церера"
+    ],
+    "explanation": "Сега е џуџеста планета.",
+    "en": {
+      "question": "Which body stopped being considered a planet in 2006?",
+      "answer": "Pluto",
+      "wrong": [
+        "Neptune",
+        "Mercury",
+        "Ceres"
+      ],
+      "explanation": "It is now a dwarf planet."
+    }
+  },
+  {
+    "category": "Џуџести планети",
+    "question": "Каде приближно се наоѓа Плутон?",
+    "answer": "Зад орбитата на Нептун",
+    "wrong": [
+      "Меѓу Земјата и Марс",
+      "До Сонцето",
+      "Околу Сатурн"
+    ],
+    "explanation": "Во Кајперовиот појас.",
+    "en": {
+      "question": "Where is Pluto roughly located?",
+      "answer": "Beyond Neptune's orbit",
+      "wrong": [
+        "Between Earth and Mars",
+        "Next to the Sun",
+        "Around Saturn"
+      ],
+      "explanation": "In the Kuiper belt."
+    }
+  },
+  {
+    "category": "Џуџести планети",
+    "question": "Што има на површината на Плутон во облик на срце?",
+    "answer": "Ледена рамнина",
+    "wrong": [
+      "Океан од вода",
+      "Град",
+      "Шума"
+    ],
+    "explanation": "Снимена од „Њу Хорајзонс“ во 2015 година.",
+    "en": {
+      "question": "What heart-shaped feature does Pluto have?",
+      "answer": "An icy plain",
+      "wrong": [
+        "An ocean of water",
+        "A city",
+        "A forest"
+      ],
+      "explanation": "New Horizons photographed it in 2015."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Меѓу кои планети е главниот астероиден појас?",
+    "answer": "Марс и Јупитер",
+    "wrong": [
+      "Земја и Венера",
+      "Сатурн и Уран",
+      "Меркур и Венера"
+    ],
+    "explanation": "Таму има милиони карпи.",
+    "en": {
+      "question": "Between which planets is the main asteroid belt?",
+      "answer": "Mars and Jupiter",
+      "wrong": [
+        "Earth and Venus",
+        "Saturn and Uranus",
+        "Mercury and Venus"
+      ],
+      "explanation": "It holds millions of rocks."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Што е астероид?",
+    "answer": "Карпесто тело што кружи околу Сонцето",
+    "wrong": [
+      "Мала ѕвезда",
+      "Вештачки сателит",
+      "Облак од гас"
+    ],
+    "explanation": "Помало е од планета.",
+    "en": {
+      "question": "What is an asteroid?",
+      "answer": "A rocky body orbiting the Sun",
+      "wrong": [
+        "A small star",
+        "An artificial satellite",
+        "A gas cloud"
+      ],
+      "explanation": "It is smaller than a planet."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Кометата често се опишува како:",
+    "answer": "„валкана снежна топка“",
+    "wrong": [
+      "„златен град“",
+      "„огнена планета“",
+      "„стаклена ѕвезда“"
+    ],
+    "explanation": "Од мраз, прашина и карпи.",
+    "en": {
+      "question": "A comet is often described as:",
+      "answer": "a \"dirty snowball\"",
+      "wrong": [
+        "a \"golden city\"",
+        "a \"fiery planet\"",
+        "a \"glass star\""
+      ],
+      "explanation": "Of ice, dust and rock."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Опашката на кометата е свртена:",
+    "answer": "спротивно од Сонцето",
+    "wrong": [
+      "кон Сонцето",
+      "кон Земјата",
+      "надолу"
+    ],
+    "explanation": "Ја турка Сончевиот ветер и светлината.",
+    "en": {
+      "question": "A comet's tail always points:",
+      "answer": "away from the Sun",
+      "wrong": [
+        "towards the Sun",
+        "towards Earth",
+        "downwards"
+      ],
+      "explanation": "Solar wind and light push it."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Која комета може да се види од Земјата на околу 76 години?",
+    "answer": "Халеевата комета",
+    "wrong": [
+      "Андромеда",
+      "Сириус",
+      "Церера"
+    ],
+    "explanation": "Следно враќање е во 2061 година.",
+    "en": {
+      "question": "Which comet is visible from Earth about every 76 years?",
+      "answer": "Halley's Comet",
+      "wrong": [
+        "Andromeda",
+        "Sirius",
+        "Ceres"
+      ],
+      "explanation": "It next returns in 2061."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Од што има многу кратери на Месечината?",
+    "answer": "Од удари на метеорити",
+    "wrong": [
+      "Од дожд",
+      "Од ископување",
+      "Од реки"
+    ],
+    "explanation": "Нема воздух да ги избрише.",
+    "en": {
+      "question": "Why does the Moon have so many craters?",
+      "answer": "Meteorite impacts",
+      "wrong": [
+        "Rain",
+        "People digging",
+        "Rivers"
+      ],
+      "explanation": "There is no air to erase them."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Колку природни месечини има Земјата?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "10"
+    ],
+    "explanation": "Марс има две.",
+    "en": {
+      "question": "How many natural moons does Earth have?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "0",
+        "10"
+      ],
+      "explanation": "Mars has two."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Кои две планети немаат месечини?",
+    "answer": "Меркур и Венера",
+    "wrong": [
+      "Марс и Земја",
+      "Јупитер и Сатурн",
+      "Уран и Нептун"
+    ],
+    "explanation": "Премногу се блиску до Сонцето.",
+    "en": {
+      "question": "Which two planets have no moons?",
+      "answer": "Mercury and Venus",
+      "wrong": [
+        "Mars and Earth",
+        "Jupiter and Saturn",
+        "Uranus and Neptune"
+      ],
+      "explanation": "They are too close to the Sun."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Околу која планета кружи Титан?",
+    "answer": "Сатурн",
+    "wrong": [
+      "Марс",
+      "Земја",
+      "Нептун"
+    ],
+    "explanation": "Има густа атмосфера.",
+    "en": {
+      "question": "Which planet does Titan orbit?",
+      "answer": "Saturn",
+      "wrong": [
+        "Mars",
+        "Earth",
+        "Neptune"
+      ],
+      "explanation": "It has a thick atmosphere."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Како се викаат месечините на Марс?",
+    "answer": "Фобос и Деимос",
+    "wrong": [
+      "Титан и Реа",
+      "Ио и Европа",
+      "Мимас и Енцелад"
+    ],
+    "explanation": "Имињата значат „страв“ и „ужас“.",
+    "en": {
+      "question": "What are the moons of Mars called?",
+      "answer": "Phobos and Deimos",
+      "wrong": [
+        "Titan and Rhea",
+        "Io and Europa",
+        "Mimas and Enceladus"
+      ],
+      "explanation": "The names mean \"fear\" and \"dread\"."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Зошто на Месечината се скока повисоко?",
+    "answer": "Гравитацијата е помала",
+    "wrong": [
+      "Нема прашина",
+      "Воздухот нè крева",
+      "Почвата е еластична"
+    ],
+    "explanation": "Околу шест пати помала од Земјината.",
+    "en": {
+      "question": "Why can you jump higher on the Moon?",
+      "answer": "Gravity is weaker",
+      "wrong": [
+        "There is no dust",
+        "The air lifts you",
+        "The ground is springy"
+      ],
+      "explanation": "About six times weaker than Earth's."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Вага на Земјата покажува 60 kg за некој предмет. На Месечината би покажала околу:",
+    "answer": "10 kg",
+    "wrong": [
+      "60 kg",
+      "360 kg",
+      "0 kg"
+    ],
+    "explanation": "Масата останува иста, тежината е шестина.",
+    "en": {
+      "question": "An object of 60 kg on Earth would read about ______ on scales on the Moon.",
+      "answer": "10 kg",
+      "wrong": [
+        "60 kg",
+        "360 kg",
+        "0 kg"
+      ],
+      "explanation": "Mass stays the same, weight is one sixth."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "На која планета годината е најкратка?",
+    "answer": "Меркур",
+    "wrong": [
+      "Венера",
+      "Земја",
+      "Нептун"
+    ],
+    "explanation": "Само 88 земјини дена.",
+    "en": {
+      "question": "On which planet is the year shortest?",
+      "answer": "Mercury",
+      "wrong": [
+        "Venus",
+        "Earth",
+        "Neptune"
+      ],
+      "explanation": "Only 88 Earth days."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Која планета има најдолга година?",
+    "answer": "Нептун",
+    "wrong": [
+      "Јупитер",
+      "Земја",
+      "Сатурн"
+    ],
+    "explanation": "Околу 165 земјини години.",
+    "en": {
+      "question": "Which planet has the longest year?",
+      "answer": "Neptune",
+      "wrong": [
+        "Jupiter",
+        "Earth",
+        "Saturn"
+      ],
+      "explanation": "About 165 Earth years."
+    }
+  },
+  {
+    "category": "Споредување",
+    "question": "Зошто не можеме да дишеме на Марс?",
+    "answer": "Воздухот е редок и главно јаглерод диоксид",
+    "wrong": [
+      "Има премногу кислород",
+      "Премногу е топло",
+      "Воздухот е од вода"
+    ],
+    "explanation": "Потребен е скафандер.",
+    "en": {
+      "question": "Why can we not breathe on Mars?",
+      "answer": "The air is thin and mostly carbon dioxide",
+      "wrong": [
+        "It has too much oxygen",
+        "It is too hot",
+        "The air is water"
+      ],
+      "explanation": "A spacesuit is needed."
+    }
+  },
+  {
+    "category": "Земја",
+    "question": "Колкав дел од површината на Земјата е под вода, приближно во дропка?",
+    "answer": "Три четвртини",
+    "wrong": [
+      "Една четвртина",
+      "Половина",
+      "Една десетина"
+    ],
+    "explanation": "Затоа ја викаат „сината планета“.",
+    "en": {
+      "question": "About what fraction of Earth's surface is water?",
+      "answer": "Three quarters",
+      "wrong": [
+        "One quarter",
+        "Half",
+        "One tenth"
+      ],
+      "explanation": "So it is called the \"blue planet\"."
+    }
+  },
+  {
+    "category": "Земја",
+    "question": "Што нè штити од голем дел од штетните Сончеви зраци?",
+    "answer": "Озонската обвивка",
+    "wrong": [
+      "Месечината",
+      "Виножитото",
+      "Океаните"
+    ],
+    "explanation": "Ги впива УВ-зраците.",
+    "en": {
+      "question": "What shields us from much of the Sun's harmful rays?",
+      "answer": "The ozone layer",
+      "wrong": [
+        "The Moon",
+        "Rainbows",
+        "The oceans"
+      ],
+      "explanation": "It absorbs UV rays."
+    }
+  },
+  {
+    "category": "Земја",
+    "question": "Зошто астронаутите ја гледаат Земјата како сина топка?",
+    "answer": "Поради океаните и атмосферата",
+    "wrong": [
+      "Поради сини шуми",
+      "Поради сини облаци",
+      "Поради боја на стаклото"
+    ],
+    "explanation": "Снимката „Сината џамлија“ е од 1972 година.",
+    "en": {
+      "question": "Why do astronauts see Earth as a blue ball?",
+      "answer": "Because of oceans and atmosphere",
+      "wrong": [
+        "Because of blue forests",
+        "Because of blue clouds",
+        "Because of tinted glass"
+      ],
+      "explanation": "The \"Blue Marble\" photo is from 1972."
+    }
+  },
+  {
+    "category": "Земја",
+    "question": "Во која зона околу ѕвезда водата може да биде течна?",
+    "answer": "Во населивата зона",
+    "wrong": [
+      "Во ледената зона",
+      "Во сенката",
+      "Во опашката"
+    ],
+    "explanation": "Земјата е токму таму.",
+    "en": {
+      "question": "In which zone around a star can water be liquid?",
+      "answer": "The habitable zone",
+      "wrong": [
+        "The icy zone",
+        "The shadow",
+        "The tail"
+      ],
+      "explanation": "Earth is right in it."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Околу која планета паѓа „дожд“ од сулфурна киселина?",
+    "answer": "Венера",
+    "wrong": [
+      "Марс",
+      "Меркур",
+      "Земја"
+    ],
+    "explanation": "Капките испаруваат пред да паднат на тлото.",
+    "en": {
+      "question": "On which planet does sulfuric acid \"rain\" fall?",
+      "answer": "Venus",
+      "wrong": [
+        "Mars",
+        "Mercury",
+        "Earth"
+      ],
+      "explanation": "The drops evaporate before reaching the ground."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Каков звук ќе слушнеш на Месечината ако удриш чекан?",
+    "answer": "Никаков, нема воздух",
+    "wrong": [
+      "Погласен",
+      "Ист како дома",
+      "Потивок ноќе"
+    ],
+    "explanation": "Звукот бара средина.",
+    "en": {
+      "question": "What would you hear on the Moon if you struck a hammer?",
+      "answer": "Nothing, there is no air",
+      "wrong": [
+        "A louder sound",
+        "The same as at home",
+        "A quieter one at night"
+      ],
+      "explanation": "Sound needs a medium."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Зошто трагите на астронаутите се уште се на Месечината?",
+    "answer": "Нема ветер и дожд",
+    "wrong": [
+      "Почвата е бетон",
+      "Ги чуваат роботи",
+      "Месечината е леплива"
+    ],
+    "explanation": "Може да траат милиони години.",
+    "en": {
+      "question": "Why are astronauts' footprints still on the Moon?",
+      "answer": "There is no wind or rain",
+      "wrong": [
+        "The ground is concrete",
+        "Robots guard them",
+        "The Moon is sticky"
+      ],
+      "explanation": "They may last millions of years."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Каква боја има небото на Марс во текот на денот?",
+    "answer": "Розово-кафеава",
+    "wrong": [
+      "Длабоко сина",
+      "Зелена",
+      "Бела"
+    ],
+    "explanation": "Поради ситната прашина.",
+    "en": {
+      "question": "What colour is the daytime sky on Mars?",
+      "answer": "Pinkish-brown",
+      "wrong": [
+        "Deep blue",
+        "Green",
+        "White"
+      ],
+      "explanation": "Because of fine dust."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој ден во неделата на англиски е наречен по Сатурн?",
+    "answer": "Сабота",
+    "wrong": [
+      "Недела",
+      "Понеделник",
+      "Петок"
+    ],
+    "explanation": "Saturday.",
+    "en": {
+      "question": "Which English day is named after Saturn?",
+      "answer": "Saturday",
+      "wrong": [
+        "Sunday",
+        "Monday",
+        "Friday"
+      ],
+      "explanation": "Saturn's day."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој ден во неделата на англиски го носи името на Месечината?",
+    "answer": "Понеделник",
+    "wrong": [
+      "Среда",
+      "Сабота",
+      "Вторник"
+    ],
+    "explanation": "Monday доаѓа од Moon.",
+    "en": {
+      "question": "Which English day is named after the Moon?",
+      "answer": "Monday",
+      "wrong": [
+        "Wednesday",
+        "Saturday",
+        "Tuesday"
+      ],
+      "explanation": "Moon's day."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што значи зборот „солар“ во „соларен систем“?",
+    "answer": "Сончев",
+    "wrong": [
+      "Осамен",
+      "Голем",
+      "Студен"
+    ],
+    "explanation": "Од латинското sol.",
+    "en": {
+      "question": "What does \"solar\" in \"solar system\" mean?",
+      "answer": "Of the Sun",
+      "wrong": [
+        "Lonely",
+        "Large",
+        "Cold"
+      ],
+      "explanation": "From the Latin sol."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Ако Сонцето е голема кошаркарска топка, Земјата би била како:",
+    "answer": "глава на игла",
+    "wrong": [
+      "тениско топче",
+      "фудбалска топка",
+      "куќа"
+    ],
+    "explanation": "Сонцето е 109 пати пошироко.",
+    "en": {
+      "question": "If the Sun were a basketball, Earth would be like:",
+      "answer": "a pinhead",
+      "wrong": [
+        "a tennis ball",
+        "a football",
+        "a house"
+      ],
+      "explanation": "The Sun is 109 times wider."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Градба",
+    "question": "Кој дел го држи растението исправено и ги носи листовите?",
+    "answer": "Стеблото",
+    "wrong": [
+      "Коренот",
+      "Цветот",
+      "Семето"
+    ],
+    "explanation": "Низ него тече и вода.",
+    "en": {
+      "question": "Which part holds a plant upright and carries the leaves?",
+      "answer": "The stem",
+      "wrong": [
+        "The root",
+        "The flower",
+        "The seed"
+      ],
+      "explanation": "Water also flows through it."
+    }
+  },
+  {
+    "category": "Градба",
+    "question": "Кој дел од растението најчесто е под земја?",
+    "answer": "Коренот",
+    "wrong": [
+      "Листот",
+      "Цветот",
+      "Плодот"
+    ],
+    "explanation": "Го прицврстува растението.",
+    "en": {
+      "question": "Which part of a plant is usually underground?",
+      "answer": "The root",
+      "wrong": [
+        "The leaf",
+        "The flower",
+        "The fruit"
+      ],
+      "explanation": "It anchors the plant."
+    }
+  },
+  {
+    "category": "Градба",
+    "question": "Како се вика дебелото стебло на дрвото?",
+    "answer": "Дебло",
+    "wrong": [
+      "Гранка",
+      "Лист",
+      "Пупка"
+    ],
+    "explanation": "Со него пораснува и круната.",
+    "en": {
+      "question": "What is the thick main stem of a tree called?",
+      "answer": "The trunk",
+      "wrong": [
+        "The branch",
+        "The leaf",
+        "The bud"
+      ],
+      "explanation": "It supports the crown."
+    }
+  },
+  {
+    "category": "Градба",
+    "question": "Што ја штити однадвор стеблото на дрвото?",
+    "answer": "Кората",
+    "wrong": [
+      "Листот",
+      "Цветот",
+      "Плодот"
+    ],
+    "explanation": "Штити од суша и инсекти.",
+    "en": {
+      "question": "What protects a tree trunk on the outside?",
+      "answer": "Bark",
+      "wrong": [
+        "Leaves",
+        "Flowers",
+        "Fruit"
+      ],
+      "explanation": "It guards against drought and insects."
+    }
+  },
+  {
+    "category": "Градба",
+    "question": "Од што се развива плодот?",
+    "answer": "Од цветот",
+    "wrong": [
+      "Од коренот",
+      "Од кората",
+      "Од листот"
+    ],
+    "explanation": "По опрашување и оплодување.",
+    "en": {
+      "question": "What does a fruit develop from?",
+      "answer": "The flower",
+      "wrong": [
+        "The root",
+        "The bark",
+        "The leaf"
+      ],
+      "explanation": "After pollination and fertilisation."
+    }
+  },
+  {
+    "category": "Градба",
+    "question": "Каде најчесто се наоѓа семето?",
+    "answer": "Во плодот",
+    "wrong": [
+      "Во коренот",
+      "Во кората",
+      "На листот"
+    ],
+    "explanation": "Од него расте ново растение.",
+    "en": {
+      "question": "Where are seeds usually found?",
+      "answer": "In the fruit",
+      "wrong": [
+        "In the root",
+        "In the bark",
+        "On the leaf"
+      ],
+      "explanation": "A new plant grows from them."
+    }
+  },
+  {
+    "category": "Градба",
+    "question": "Што е пупка?",
+    "answer": "Почеток на нов лист, цвет или гранка",
+    "wrong": [
+      "Болест на дрвото",
+      "Дел од коренот",
+      "Сува кора"
+    ],
+    "explanation": "Се отвора напролет.",
+    "en": {
+      "question": "What is a bud?",
+      "answer": "The start of a new leaf, flower or branch",
+      "wrong": [
+        "A tree disease",
+        "A part of the root",
+        "Dry bark"
+      ],
+      "explanation": "It opens in spring."
+    }
+  },
+  {
+    "category": "Дрвја",
+    "question": "Кое дрво дава желади?",
+    "answer": "Даб",
+    "wrong": [
+      "Бор",
+      "Врба",
+      "Јаболкница"
+    ],
+    "explanation": "Желадите ги сакаат верверици и диви свињи.",
+    "en": {
+      "question": "Which tree produces acorns?",
+      "answer": "The oak",
+      "wrong": [
+        "The pine",
+        "The willow",
+        "The apple tree"
+      ],
+      "explanation": "Squirrels and boar love acorns."
+    }
+  },
+  {
+    "category": "Дрвја",
+    "question": "Кое дрво останува зелено цела година?",
+    "answer": "Бор",
+    "wrong": [
+      "Бука",
+      "Даб",
+      "Јавор"
+    ],
+    "explanation": "Има иглички наместо широки листови.",
+    "en": {
+      "question": "Which tree stays green all year?",
+      "answer": "The pine",
+      "wrong": [
+        "The beech",
+        "The oak",
+        "The maple"
+      ],
+      "explanation": "It has needles instead of broad leaves."
+    }
+  },
+  {
+    "category": "Дрвја",
+    "question": "Чии јадливи плодови се во боцкава обвивка?",
+    "answer": "Костен",
+    "wrong": [
+      "Топола",
+      "Бреза",
+      "Врба"
+    ],
+    "explanation": "Обвивката се отвора наесен.",
+    "en": {
+      "question": "Edible nuts in a prickly case come from the:",
+      "answer": "chestnut",
+      "wrong": [
+        "poplar",
+        "birch",
+        "willow"
+      ],
+      "explanation": "The case opens in autumn."
+    }
+  },
+  {
+    "category": "Дрвја",
+    "question": "Кое дрво има бела кора?",
+    "answer": "Бреза",
+    "wrong": [
+      "Даб",
+      "Бор",
+      "Цреша"
+    ],
+    "explanation": "Кората се лупи во тенки слоеви.",
+    "en": {
+      "question": "Which tree has white bark?",
+      "answer": "The birch",
+      "wrong": [
+        "The oak",
+        "The pine",
+        "The cherry"
+      ],
+      "explanation": "Its bark peels in thin layers."
+    }
+  },
+  {
+    "category": "Дрвја",
+    "question": "Чиј лист е на знамето на Канада?",
+    "answer": "Јавор",
+    "wrong": [
+      "Даб",
+      "Липа",
+      "Топола"
+    ],
+    "explanation": "Од јавор се прави и сируп.",
+    "en": {
+      "question": "Whose leaf is on Canada's flag?",
+      "answer": "The maple",
+      "wrong": [
+        "The oak",
+        "The linden",
+        "The poplar"
+      ],
+      "explanation": "Maple also gives syrup."
+    }
+  },
+  {
+    "category": "Дрвја",
+    "question": "Што се случува со листопадните дрвја наесен?",
+    "answer": "Им паѓаат листовите",
+    "wrong": [
+      "Цветаат",
+      "Растат побрзо",
+      "Стануваат иглолисни"
+    ],
+    "explanation": "Така заштедуваат вода во зима.",
+    "en": {
+      "question": "What happens to deciduous trees in autumn?",
+      "answer": "They lose their leaves",
+      "wrong": [
+        "They bloom",
+        "They grow faster",
+        "They grow needles"
+      ],
+      "explanation": "This saves water in winter."
+    }
+  },
+  {
+    "category": "Дрвја",
+    "question": "Од цветот на кое дрво се прави познат чај?",
+    "answer": "Липа",
+    "wrong": [
+      "Бука",
+      "Топола",
+      "Смрека"
+    ],
+    "explanation": "Чајот се пие при настинка.",
+    "en": {
+      "question": "Whose blossoms make a well-known tea?",
+      "answer": "The linden",
+      "wrong": [
+        "The beech",
+        "The poplar",
+        "The spruce"
+      ],
+      "explanation": "People drink it for colds."
+    }
+  },
+  {
+    "category": "Дрвја",
+    "question": "Кое дрво има гранки што висат над вода?",
+    "answer": "Жална врба",
+    "wrong": [
+      "Бор",
+      "Даб",
+      "Смрека"
+    ],
+    "explanation": "Расте покрај реки и езера.",
+    "en": {
+      "question": "Which tree has branches drooping over water?",
+      "answer": "The weeping willow",
+      "wrong": [
+        "The pine",
+        "The oak",
+        "The spruce"
+      ],
+      "explanation": "It grows by rivers and lakes."
+    }
+  },
+  {
+    "category": "Цвеќиња",
+    "question": "Кој цвет се врти кон Сонцето кога е млад и дава семки?",
+    "answer": "Сончоглед",
+    "wrong": [
+      "Лале",
+      "Роза",
+      "Нарцис"
+    ],
+    "explanation": "Од семките се прави масло.",
+    "en": {
+      "question": "Which flower turns to the Sun when young and gives seeds?",
+      "answer": "The sunflower",
+      "wrong": [
+        "The tulip",
+        "The rose",
+        "The daffodil"
+      ],
+      "explanation": "Oil is made from its seeds."
+    }
+  },
+  {
+    "category": "Цвеќиња",
+    "question": "Кој цвет има трња и симболизира љубов?",
+    "answer": "Роза",
+    "wrong": [
+      "Лале",
+      "Камилица",
+      "Маргаритка"
+    ],
+    "explanation": "Црвената се подарува за Свети Валентин.",
+    "en": {
+      "question": "Which flower has thorns and stands for love?",
+      "answer": "The rose",
+      "wrong": [
+        "The tulip",
+        "Chamomile",
+        "The daisy"
+      ],
+      "explanation": "Red ones are given on Valentine's Day."
+    }
+  },
+  {
+    "category": "Цвеќиња",
+    "question": "Која земја е позната по лалиња и ветерници?",
+    "answer": "Холандија",
+    "wrong": [
+      "Бразил",
+      "Египет",
+      "Индија"
+    ],
+    "explanation": "Лалињата дошле од Османлиското Царство.",
+    "en": {
+      "question": "Which country is famous for tulips and windmills?",
+      "answer": "The Netherlands",
+      "wrong": [
+        "Brazil",
+        "Egypt",
+        "India"
+      ],
+      "explanation": "Tulips came from the Ottoman Empire."
+    }
+  },
+  {
+    "category": "Цвеќиња",
+    "question": "Кое бело цвеќенце прво цвета кон крајот на зимата?",
+    "answer": "Кокиче",
+    "wrong": [
+      "Сончоглед",
+      "Божур",
+      "Хризантема"
+    ],
+    "explanation": "Се појавува и низ снег.",
+    "en": {
+      "question": "Which small white flower blooms first at the end of winter?",
+      "answer": "The snowdrop",
+      "wrong": [
+        "The sunflower",
+        "The peony",
+        "The chrysanthemum"
+      ],
+      "explanation": "It may push through snow."
+    }
+  },
+  {
+    "category": "Цвеќиња",
+    "question": "Од кој цвет се прави чај со жолто срце и бели ливчиња?",
+    "answer": "Камилица",
+    "wrong": [
+      "Лале",
+      "Роза",
+      "Каранфил"
+    ],
+    "explanation": "Смирува стомак.",
+    "en": {
+      "question": "Which flower with a yellow centre and white petals makes tea?",
+      "answer": "Chamomile",
+      "wrong": [
+        "Tulip",
+        "Rose",
+        "Carnation"
+      ],
+      "explanation": "It soothes the stomach."
+    }
+  },
+  {
+    "category": "Цвеќиња",
+    "question": "Зошто цветовите често се шарени и мирисаат?",
+    "answer": "За да ги привлечат инсектите",
+    "wrong": [
+      "За да ги исплашат",
+      "За да впијат вода",
+      "За да останат топли"
+    ],
+    "explanation": "Инсектите го пренесуваат поленот.",
+    "en": {
+      "question": "Why are flowers often colourful and scented?",
+      "answer": "To attract insects",
+      "wrong": [
+        "To scare them",
+        "To absorb water",
+        "To stay warm"
+      ],
+      "explanation": "Insects carry the pollen."
+    }
+  },
+  {
+    "category": "Цвеќиња",
+    "question": "Кое црвено цвеќе расте во житните полиња?",
+    "answer": "Булка",
+    "wrong": [
+      "Лилјан",
+      "Зумбул",
+      "Темјанушка"
+    ],
+    "explanation": "Ливчињата ѝ се тенки како хартија.",
+    "en": {
+      "question": "Which red flower grows in wheat fields?",
+      "answer": "The poppy",
+      "wrong": [
+        "The lily",
+        "The hyacinth",
+        "The violet"
+      ],
+      "explanation": "Its petals are thin as paper."
+    }
+  },
+  {
+    "category": "Овошје и зеленчук",
+    "question": "Кое овошје е жолто, долго и расте во гроздови?",
+    "answer": "Банана",
+    "wrong": [
+      "Лимон",
+      "Круша",
+      "Кајсија"
+    ],
+    "explanation": "Расте на растение без вистинско дрвено стебло.",
+    "en": {
+      "question": "Which fruit is yellow, long and grows in bunches?",
+      "answer": "The banana",
+      "wrong": [
+        "The lemon",
+        "The pear",
+        "The apricot"
+      ],
+      "explanation": "Its plant has no true woody trunk."
+    }
+  },
+  {
+    "category": "Овошје и зеленчук",
+    "question": "Од кое овошје се прави вино?",
+    "answer": "Од грозје",
+    "wrong": [
+      "Од лубеница",
+      "Од банана",
+      "Од смокви"
+    ],
+    "explanation": "Тиквешијата е позната по него.",
+    "en": {
+      "question": "Which fruit is wine made from?",
+      "answer": "Grapes",
+      "wrong": [
+        "Watermelon",
+        "Bananas",
+        "Figs"
+      ],
+      "explanation": "The Tikveš region is famous for it."
+    }
+  },
+  {
+    "category": "Овошје и зеленчук",
+    "question": "Кој зеленчук расте под земја и е портокалов?",
+    "answer": "Морков",
+    "wrong": [
+      "Пиперка",
+      "Краставица",
+      "Домат"
+    ],
+    "explanation": "Го јадеме коренот.",
+    "en": {
+      "question": "Which orange vegetable grows underground?",
+      "answer": "The carrot",
+      "wrong": [
+        "The pepper",
+        "The cucumber",
+        "The tomato"
+      ],
+      "explanation": "We eat its root."
+    }
+  },
+  {
+    "category": "Овошје и зеленчук",
+    "question": "Од што се прави ајварот?",
+    "answer": "Од црвени пиперки",
+    "wrong": [
+      "Од морков",
+      "Од компир",
+      "Од праз"
+    ],
+    "explanation": "Омилена зимница.",
+    "en": {
+      "question": "What is ajvar made from?",
+      "answer": "Red peppers",
+      "wrong": [
+        "Carrots",
+        "Potatoes",
+        "Leeks"
+      ],
+      "explanation": "A favourite winter preserve."
+    }
+  },
+  {
+    "category": "Овошје и зеленчук",
+    "question": "Од кој плод се прави најпознатото средоземно масло?",
+    "answer": "Маслинка",
+    "wrong": [
+      "Јаболко",
+      "Орев",
+      "Лимон"
+    ],
+    "explanation": "Најмногу го има околу Средоземјето.",
+    "en": {
+      "question": "Which fruit gives the best-known Mediterranean oil?",
+      "answer": "The olive",
+      "wrong": [
+        "The apple",
+        "The walnut",
+        "The lemon"
+      ],
+      "explanation": "It is common around the Mediterranean."
+    }
+  },
+  {
+    "category": "Овошје и зеленчук",
+    "question": "Што од компирот го јадеме?",
+    "answer": "Задебелено подземно стебло",
+    "wrong": [
+      "Цветот",
+      "Листот",
+      "Семето"
+    ],
+    "explanation": "Се вика кртола.",
+    "en": {
+      "question": "Which part of the potato do we eat?",
+      "answer": "A swollen underground stem",
+      "wrong": [
+        "The flower",
+        "The leaf",
+        "The seed"
+      ],
+      "explanation": "It is called a tuber."
+    }
+  },
+  {
+    "category": "Овошје и зеленчук",
+    "question": "Од што се прави лебот најчесто?",
+    "answer": "Од пченица",
+    "wrong": [
+      "Од ориз",
+      "Од пченка",
+      "Од леќа"
+    ],
+    "explanation": "Пченицата прво се меле во брашно.",
+    "en": {
+      "question": "What is bread most often made from?",
+      "answer": "Wheat",
+      "wrong": [
+        "Rice",
+        "Maize",
+        "Lentils"
+      ],
+      "explanation": "Wheat is first ground into flour."
+    }
+  },
+  {
+    "category": "Раст и нега",
+    "question": "Што му треба на растението за да расте?",
+    "answer": "Вода, светлина и воздух",
+    "wrong": [
+      "Само песок",
+      "Само темница",
+      "Млеко и леб"
+    ],
+    "explanation": "И минерали од почвата.",
+    "en": {
+      "question": "What does a plant need to grow?",
+      "answer": "Water, light and air",
+      "wrong": [
+        "Only sand",
+        "Only darkness",
+        "Milk and bread"
+      ],
+      "explanation": "And minerals from the soil."
+    }
+  },
+  {
+    "category": "Раст и нега",
+    "question": "Што ќе се случи ако собното растение не се наводнува?",
+    "answer": "Ќе овене",
+    "wrong": [
+      "Ќе процвета",
+      "Ќе порасне двојно",
+      "Ќе стане дрво"
+    ],
+    "explanation": "Без вода клетките омекнуваат.",
+    "en": {
+      "question": "What happens if a houseplant is not watered?",
+      "answer": "It wilts",
+      "wrong": [
+        "It blooms",
+        "It doubles in size",
+        "It becomes a tree"
+      ],
+      "explanation": "Without water its cells go soft."
+    }
+  },
+  {
+    "category": "Раст и нега",
+    "question": "Во кое годишно време најчесто се сее во градина?",
+    "answer": "Напролет",
+    "wrong": [
+      "Во зима",
+      "На Нова година",
+      "Во доцна есен"
+    ],
+    "explanation": "Почвата се загрева.",
+    "en": {
+      "question": "When do we usually sow a garden?",
+      "answer": "In spring",
+      "wrong": [
+        "In winter",
+        "On New Year's Day",
+        "In late autumn"
+      ],
+      "explanation": "The soil warms up."
+    }
+  },
+  {
+    "category": "Раст и нега",
+    "question": "Кон што се навалува растение на прозорец?",
+    "answer": "Кон светлината",
+    "wrong": [
+      "Кон ѕидот",
+      "Кон подот",
+      "Кон звукот"
+    ],
+    "explanation": "Затоа треба да се врти саксијата.",
+    "en": {
+      "question": "Towards what does a window plant lean?",
+      "answer": "The light",
+      "wrong": [
+        "The wall",
+        "The floor",
+        "The sound"
+      ],
+      "explanation": "That is why we turn the pot."
+    }
+  },
+  {
+    "category": "Раст и нега",
+    "question": "Што додаваме во почвата за растенијата подобро да растат?",
+    "answer": "Ѓубриво",
+    "wrong": [
+      "Шеќер",
+      "Сапун",
+      "Масло"
+    ],
+    "explanation": "Содржи азот, фосфор и калиум.",
+    "en": {
+      "question": "What do we add to soil so plants grow better?",
+      "answer": "Fertiliser",
+      "wrong": [
+        "Sugar",
+        "Soap",
+        "Oil"
+      ],
+      "explanation": "It has nitrogen, phosphorus and potassium."
+    }
+  },
+  {
+    "category": "Раст и нега",
+    "question": "Како се вика стаклена зграда за одгледување растенија?",
+    "answer": "Стакленик",
+    "wrong": [
+      "Амбар",
+      "Силос",
+      "Штала"
+    ],
+    "explanation": "Внатре е топло и во зима.",
+    "en": {
+      "question": "What is a glass building for growing plants called?",
+      "answer": "A greenhouse",
+      "wrong": [
+        "A barn",
+        "A silo",
+        "A stable"
+      ],
+      "explanation": "It stays warm even in winter."
+    }
+  },
+  {
+    "category": "Употреба",
+    "question": "Од што се прави хартијата најчесто?",
+    "answer": "Од дрво",
+    "wrong": [
+      "Од песок",
+      "Од железо",
+      "Од камен"
+    ],
+    "explanation": "Од дрвени влакна.",
+    "en": {
+      "question": "What is paper usually made from?",
+      "answer": "Wood",
+      "wrong": [
+        "Sand",
+        "Iron",
+        "Stone"
+      ],
+      "explanation": "From wood fibres."
+    }
+  },
+  {
+    "category": "Употреба",
+    "question": "Од кое растение се прават повеќето летни маици?",
+    "answer": "Од памук",
+    "wrong": [
+      "Од коприва",
+      "Од лозје",
+      "Од бор"
+    ],
+    "explanation": "Влакната се околу семето.",
+    "en": {
+      "question": "What plant are most summer T-shirts made from?",
+      "answer": "Cotton",
+      "wrong": [
+        "Nettles",
+        "Vines",
+        "Pine"
+      ],
+      "explanation": "The fibres surround the seeds."
+    }
+  },
+  {
+    "category": "Употреба",
+    "question": "Од што се добива чоколадото?",
+    "answer": "Од зрна какао",
+    "wrong": [
+      "Од кафе",
+      "Од лешници",
+      "Од црн леб"
+    ],
+    "explanation": "Какаото расте во тропски краишта.",
+    "en": {
+      "question": "What is chocolate made from?",
+      "answer": "Cocoa beans",
+      "wrong": [
+        "Coffee",
+        "Hazelnuts",
+        "Black bread"
+      ],
+      "explanation": "Cocoa grows in the tropics."
+    }
+  },
+  {
+    "category": "Употреба",
+    "question": "Кој зачин се става на пица и мириса убаво?",
+    "answer": "Босилек",
+    "wrong": [
+      "Шеќер",
+      "Ванила",
+      "Цимет"
+    ],
+    "explanation": "Од фамилијата на нането.",
+    "en": {
+      "question": "Which fragrant herb is put on pizza?",
+      "answer": "Basil",
+      "wrong": [
+        "Sugar",
+        "Vanilla",
+        "Cinnamon"
+      ],
+      "explanation": "It belongs to the mint family."
+    }
+  },
+  {
+    "category": "Употреба",
+    "question": "Кое растение пече кога ќе го допреш, а се јаде варено?",
+    "answer": "Коприва",
+    "wrong": [
+      "Детелина",
+      "Спанаќ",
+      "Магдонос"
+    ],
+    "explanation": "Има ситни влакненца со киселина.",
+    "en": {
+      "question": "Which plant stings when touched but is eaten cooked?",
+      "answer": "The nettle",
+      "wrong": [
+        "Clover",
+        "Spinach",
+        "Parsley"
+      ],
+      "explanation": "It has tiny acid hairs."
+    }
+  },
+  {
+    "category": "Употреба",
+    "question": "Која билка ја користат мачките како „играчка“, бидејќи ги возбудува мирисот?",
+    "answer": "Мачкина трева",
+    "wrong": [
+      "Спанаќ",
+      "Лаванда",
+      "Кромид"
+    ],
+    "explanation": "Од фамилијата на нането е.",
+    "en": {
+      "question": "Which herb excites cats with its scent?",
+      "answer": "Catnip",
+      "wrong": [
+        "Spinach",
+        "Lavender",
+        "Onion"
+      ],
+      "explanation": "It is a member of the mint family."
+    }
+  },
+  {
+    "category": "Употреба",
+    "question": "Кое виолетово цвеќе се става во ќесички за убав мирис меѓу облеката?",
+    "answer": "Лаванда",
+    "wrong": [
+      "Глуварче",
+      "Детелина",
+      "Кокиче"
+    ],
+    "explanation": "Ги одбива и молците.",
+    "en": {
+      "question": "Which purple flower is put in sachets among clothes?",
+      "answer": "Lavender",
+      "wrong": [
+        "Dandelion",
+        "Clover",
+        "Snowdrop"
+      ],
+      "explanation": "It also repels moths."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Колку листа има детелината што носи среќа според верувањето?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "7"
+    ],
+    "explanation": "Обичната има три.",
+    "en": {
+      "question": "How many leaves does a lucky clover have?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "7"
+      ],
+      "explanation": "An ordinary one has three."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој цвет, кога ќе прецвети, станува бело пуфче што се дува?",
+    "answer": "Глуварче",
+    "wrong": [
+      "Роза",
+      "Лале",
+      "Сончоглед"
+    ],
+    "explanation": "Секое „падобранче“ носи семе.",
+    "en": {
+      "question": "Which flower turns into a white puff that you can blow?",
+      "answer": "The dandelion",
+      "wrong": [
+        "The rose",
+        "The tulip",
+        "The sunflower"
+      ],
+      "explanation": "Each \"parachute\" carries a seed."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кое дрво го украсуваме за Нова година?",
+    "answer": "Елка",
+    "wrong": [
+      "Даб",
+      "Палма",
+      "Врба"
+    ],
+    "explanation": "Останува зелена и во зима.",
+    "en": {
+      "question": "Which tree do we decorate for the New Year?",
+      "answer": "The fir",
+      "wrong": [
+        "The oak",
+        "The palm",
+        "The willow"
+      ],
+      "explanation": "It stays green in winter."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Може ли дрвото да живее подолго од човек?",
+    "answer": "Да, некои живеат и илјадници години",
+    "wrong": [
+      "Не, најмногу 10 години",
+      "Не, исто колку куче",
+      "Само во саксија"
+    ],
+    "explanation": "На пример, боровите во Калифорнија.",
+    "en": {
+      "question": "Can a tree live longer than a person?",
+      "answer": "Yes, some live thousands of years",
+      "wrong": [
+        "No, 10 years at most",
+        "No, about as long as a dog",
+        "Only in a pot"
+      ],
+      "explanation": "For example some pines in California."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што јаде венерината мухоловка?",
+    "answer": "Инсекти",
+    "wrong": [
+      "Птици",
+      "Трева",
+      "Риби"
+    ],
+    "explanation": "Листовите ѝ се затвораат како замка.",
+    "en": {
+      "question": "What does a Venus flytrap eat?",
+      "answer": "Insects",
+      "wrong": [
+        "Birds",
+        "Grass",
+        "Fish"
+      ],
+      "explanation": "Its leaves snap shut like a trap."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Каде расте кокосовиот орев?",
+    "answer": "На палма",
+    "wrong": [
+      "Под земја",
+      "На грмушка",
+      "Во вода"
+    ],
+    "explanation": "Може да плови по море до друг остров.",
+    "en": {
+      "question": "Where does a coconut grow?",
+      "answer": "On a palm tree",
+      "wrong": [
+        "Under the ground",
+        "On a bush",
+        "In water"
+      ],
+      "explanation": "It can float to another island."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кои растенија растат на карпи и дрвја како зелен мек килим?",
+    "answer": "Мовови",
+    "wrong": [
+      "Кактуси",
+      "Трски",
+      "Палми"
+    ],
+    "explanation": "Немаат вистински корен.",
+    "en": {
+      "question": "Which plants grow on rocks and trees like a soft green carpet?",
+      "answer": "Mosses",
+      "wrong": [
+        "Cacti",
+        "Reeds",
+        "Palms"
+      ],
+      "explanation": "They have no true roots."
+    }
+  },
+  {
+    "category": "Семиња",
+    "question": "Како ветерот му помага на јаворот?",
+    "answer": "Ги разнесува семињата со „крилца“",
+    "wrong": [
+      "Го полева",
+      "Го грее коренот",
+      "Му ги бои листовите"
+    ],
+    "explanation": "Се вртат како хеликоптер.",
+    "en": {
+      "question": "How does the wind help a maple?",
+      "answer": "It spreads its winged seeds",
+      "wrong": [
+        "It waters it",
+        "It warms the roots",
+        "It paints the leaves"
+      ],
+      "explanation": "They spin like helicopters."
+    }
+  }
+]

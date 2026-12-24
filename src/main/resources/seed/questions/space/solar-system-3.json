@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Сонце",
+    "question": "Колку маса приближно губи Сонцето во секунда преку зрачење?",
+    "answer": "4 милиони тони",
+    "wrong": [
+      "4 тони",
+      "4 килограми",
+      "4 милијарди тони"
+    ],
+    "explanation": "E = mc².",
+    "en": {
+      "question": "About how much mass does the Sun lose per second by radiation?",
+      "answer": "4 million tonnes",
+      "wrong": [
+        "4 tonnes",
+        "4 kilograms",
+        "4 billion tonnes"
+      ],
+      "explanation": "E = mc²."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Зошто короната (над милион степени) е загатка?",
+    "answer": "Е многу потопла од површината под неа",
+    "wrong": [
+      "Е постудена од празен простор",
+      "Нема светлина",
+      "Се движи назад"
+    ],
+    "explanation": "Веројатно ја загреваат магнетни процеси.",
+    "en": {
+      "question": "Why is the corona (over a million degrees) a puzzle?",
+      "answer": "It is far hotter than the surface below",
+      "wrong": [
+        "It is colder than empty space",
+        "It has no light",
+        "It moves backwards"
+      ],
+      "explanation": "Magnetic processes probably heat it."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Колку време приближно ѝ треба на енергијата од јадрото да стигне до површината на Сонцето?",
+    "answer": "Од десетици илјади до над сто илјади години",
+    "wrong": [
+      "8 минути",
+      "1 секунда",
+      "1 година"
+    ],
+    "explanation": "Фотоните постојано се расејуваат.",
+    "en": {
+      "question": "About how long does energy take to get from the Sun's core to its surface?",
+      "answer": "Tens of thousands to over 100,000 years",
+      "wrong": [
+        "8 minutes",
+        "1 second",
+        "1 year"
+      ],
+      "explanation": "Photons scatter constantly."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Како преку неутрина знаеме што се случува во Сонцето сега?",
+    "answer": "Излегуваат речиси без пречки",
+    "wrong": [
+      "Се гледаат со око",
+      "Траат 100 000 години",
+      "Ги создава короната"
+    ],
+    "explanation": "Поминуваат низ материјата.",
+    "en": {
+      "question": "How do neutrinos tell us what the Sun's core is doing now?",
+      "answer": "They escape almost unhindered",
+      "wrong": [
+        "They are visible to the eye",
+        "They take 100,000 years",
+        "The corona makes them"
+      ],
+      "explanation": "They pass through matter."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Сонцето на екваторот се врти за околу 25 дена, а кај половите за 35. Тоа е:",
+    "answer": "диференцијална ротација",
+    "wrong": [
+      "синхрона ротација",
+      "прецесија",
+      "нутација"
+    ],
+    "explanation": "Можно е бидејќи не е цврсто.",
+    "en": {
+      "question": "The Sun turns in about 25 days at the equator and 35 near the poles. This is:",
+      "answer": "differential rotation",
+      "wrong": [
+        "synchronous rotation",
+        "precession",
+        "nutation"
+      ],
+      "explanation": "It is possible because it is not solid."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Главниот фузиски процес во Сонцето е:",
+    "answer": "протон–протонскиот синџир",
+    "wrong": [
+      "CNO-циклусот",
+      "троен алфа-процес",
+      "s-процес"
+    ],
+    "explanation": "CNO дава околу 1%.",
+    "en": {
+      "question": "The Sun's main fusion process is:",
+      "answer": "the proton–proton chain",
+      "wrong": [
+        "the CNO cycle",
+        "the triple-alpha process",
+        "the s-process"
+      ],
+      "explanation": "CNO gives about 1%."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Каде завршува влијанието на Сончевиот ветер?",
+    "answer": "Во хелиопаузата",
+    "wrong": [
+      "Кај Марс",
+      "Во Ортовиот облак",
+      "Кај Јупитер"
+    ],
+    "explanation": "„Војаџер 1“ ја мина во 2012 година.",
+    "en": {
+      "question": "Where does the solar wind's influence end?",
+      "answer": "At the heliopause",
+      "wrong": [
+        "At Mars",
+        "In the Oort cloud",
+        "At Jupiter"
+      ],
+      "explanation": "Voyager 1 crossed it in 2012."
+    }
+  },
+  {
+    "category": "Сонце",
+    "question": "Колкава енергија прима 1 m² над Земјината атмосфера (Сончева константа)?",
+    "answer": "Околу 1 360 W",
+    "wrong": [
+      "Околу 100 W",
+      "Околу 13 600 W",
+      "Околу 60 W"
+    ],
+    "explanation": "На растојание од 1 AU.",
+    "en": {
+      "question": "How much power does 1 m² receive above Earth's atmosphere (solar constant)?",
+      "answer": "About 1,360 W",
+      "wrong": [
+        "About 100 W",
+        "About 13,600 W",
+        "About 60 W"
+      ],
+      "explanation": "At 1 AU."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Колкава е Сончевата „константа“ кај Јупитер (5,2 AU), приближно?",
+    "answer": "50 W/m²",
+    "wrong": [
+      "260 W/m²",
+      "1 360 W/m²",
+      "5 W/m²"
+    ],
+    "explanation": "1 360 : 27.",
+    "en": {
+      "question": "What is the solar constant at Jupiter (5.2 AU), approximately?",
+      "answer": "50 W/m²",
+      "wrong": [
+        "260 W/m²",
+        "1,360 W/m²",
+        "5 W/m²"
+      ],
+      "explanation": "1,360 ÷ 27."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Во која резонанца се ротацијата и орбитата на Меркур?",
+    "answer": "3 : 2",
+    "wrong": [
+      "1 : 1",
+      "2 : 1",
+      "5 : 2"
+    ],
+    "explanation": "Три вртења за две обиколки.",
+    "en": {
+      "question": "In what resonance are Mercury's spin and orbit?",
+      "answer": "3 : 2",
+      "wrong": [
+        "1 : 1",
+        "2 : 1",
+        "5 : 2"
+      ],
+      "explanation": "Three spins for two orbits."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Кај која планета аномалијата на перихелот ја објасни општата релативност?",
+    "answer": "Меркур",
+    "wrong": [
+      "Венера",
+      "Уран",
+      "Марс"
+    ],
+    "explanation": "43 аголни секунди на век.",
+    "en": {
+      "question": "Which planet's perihelion anomaly did general relativity explain?",
+      "answer": "Mercury",
+      "wrong": [
+        "Venus",
+        "Uranus",
+        "Mars"
+      ],
+      "explanation": "43 arcseconds per century."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Меркур има необично големо:",
+    "answer": "железно јадро",
+    "wrong": [
+      "количество вода",
+      "магнетно поле како Јупитер",
+      "број месечини"
+    ],
+    "explanation": "Околу 85% од радиусот.",
+    "en": {
+      "question": "Mercury has an unusually large:",
+      "answer": "iron core",
+      "wrong": [
+        "amount of water",
+        "field like Jupiter's",
+        "number of moons"
+      ],
+      "explanation": "About 85% of its radius."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Атмосферскиот притисок на површината на Венера е колку пати поголем од Земјиниот?",
+    "answer": "Околу 92",
+    "wrong": [
+      "Околу 2",
+      "Околу 10",
+      "Околу 1 000"
+    ],
+    "explanation": "Како на 900 m под море.",
+    "en": {
+      "question": "How many times Earth's is the surface pressure on Venus?",
+      "answer": "About 92",
+      "wrong": [
+        "About 2",
+        "About 10",
+        "About 1,000"
+      ],
+      "explanation": "Like 900 m under the sea."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Зошто Јупитер зрачи повеќе топлина отколку што прима од Сонцето?",
+    "answer": "Полека се собира и ослободува енергија",
+    "wrong": [
+      "Во него има фузија",
+      "Има вулкани",
+      "Близу е до Сонцето"
+    ],
+    "explanation": "Келвин–Хелмхолцов механизам.",
+    "en": {
+      "question": "Why does Jupiter emit more heat than it gets from the Sun?",
+      "answer": "It slowly contracts, releasing energy",
+      "wrong": [
+        "It has fusion inside",
+        "It has volcanoes",
+        "It is near the Sun"
+      ],
+      "explanation": "The Kelvin–Helmholtz mechanism."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Длабоко во Јупитер водородот станува:",
+    "answer": "метален",
+    "wrong": [
+      "каменит",
+      "радиоактивен",
+      "вода"
+    ],
+    "explanation": "Спроведува струја и го создава магнетното поле.",
+    "en": {
+      "question": "Deep inside Jupiter hydrogen becomes:",
+      "answer": "metallic",
+      "wrong": [
+        "rocky",
+        "radioactive",
+        "water"
+      ],
+      "explanation": "It conducts and creates the magnetic field."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Шестаголната бура е на северниот пол на:",
+    "answer": "Сатурн",
+    "wrong": [
+      "Јупитер",
+      "Нептун",
+      "Уран"
+    ],
+    "explanation": "Секоја страна е подолга од пречникот на Земјата.",
+    "en": {
+      "question": "A hexagonal storm sits at the north pole of:",
+      "answer": "Saturn",
+      "wrong": [
+        "Jupiter",
+        "Neptune",
+        "Uranus"
+      ],
+      "explanation": "Each side is longer than Earth's diameter."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Кој гас им ја дава сината боја на Уран и Нептун?",
+    "answer": "Метанот што ја впива црвената светлина",
+    "wrong": [
+      "Кислородот",
+      "Водената пареа",
+      "Озонот"
+    ],
+    "explanation": "Нептун е само малку посин.",
+    "en": {
+      "question": "Which gas gives Uranus and Neptune their blue tint?",
+      "answer": "Methane, which absorbs red light",
+      "wrong": [
+        "Oxygen",
+        "Water vapour",
+        "Ozone"
+      ],
+      "explanation": "Neptune is only slightly bluer."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Најверојатното објаснување за големиот наклон на Уран е:",
+    "answer": "огромен судир",
+    "wrong": [
+      "магнетна бура",
+      "притисок од светлина",
+      "губење месечина"
+    ],
+    "explanation": "Во раниот Сончев систем.",
+    "en": {
+      "question": "The most likely cause of Uranus's great tilt is:",
+      "answer": "a giant impact",
+      "wrong": [
+        "a magnetic storm",
+        "light pressure",
+        "losing a moon"
+      ],
+      "explanation": "In the early Solar System."
+    }
+  },
+  {
+    "category": "Планети",
+    "question": "Која единствена сонда ги посетила Уран и Нептун?",
+    "answer": "„Војаџер 2“",
+    "wrong": [
+      "„Војаџер 1“",
+      "„Касини“",
+      "„Галилео“"
+    ],
+    "explanation": "Во 1986 и 1989 година.",
+    "en": {
+      "question": "Which is the only probe to have visited Uranus and Neptune?",
+      "answer": "Voyager 2",
+      "wrong": [
+        "Voyager 1",
+        "Cassini",
+        "Galileo"
+      ],
+      "explanation": "In 1986 and 1989."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Зошто во астероидниот појас не настанала планета?",
+    "answer": "Ја спречила гравитацијата на Јупитер",
+    "wrong": [
+      "Немало карпи",
+      "Сонцето ги стопило",
+      "Земјата ги собрала"
+    ],
+    "explanation": "Вкупната маса е само околу 3% од Месечината.",
+    "en": {
+      "question": "Why did no planet form in the asteroid belt?",
+      "answer": "Jupiter's gravity prevented it",
+      "wrong": [
+        "There were no rocks",
+        "The Sun melted them",
+        "Earth gathered them"
+      ],
+      "explanation": "The total mass is only about 3% of the Moon's."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Кирквудовите празнини во појасот настануваат од:",
+    "answer": "резонанци со Јупитер",
+    "wrong": [
+      "магнетно поле",
+      "вселенски бродови",
+      "Сончеви дамки"
+    ],
+    "explanation": "На пример, односот 3 : 1.",
+    "en": {
+      "question": "Kirkwood gaps in the belt arise from:",
+      "answer": "resonances with Jupiter",
+      "wrong": [
+        "a magnetic field",
+        "spacecraft",
+        "sunspots"
+      ],
+      "explanation": "For example the 3 : 1 ratio."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Тројанците на Јупитер се астероиди кај:",
+    "answer": "точките L4 и L5",
+    "wrong": [
+      "прстените",
+      "половите",
+      "месечината Ио"
+    ],
+    "explanation": "60° пред и зад планетата.",
+    "en": {
+      "question": "Jupiter's Trojans are asteroids at:",
+      "answer": "the L4 and L5 points",
+      "wrong": [
+        "its rings",
+        "its poles",
+        "the moon Io"
+      ],
+      "explanation": "60° ahead of and behind the planet."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Мисијата OSIRIS-REx во 2023 година донесе примерок од астероидот:",
+    "answer": "Бену",
+    "wrong": [
+      "Рјугу",
+      "Веста",
+      "Ерос"
+    ],
+    "explanation": "Рјугу беше цел на јапонската „Хајабуса 2“.",
+    "en": {
+      "question": "In 2023 OSIRIS-REx returned a sample from the asteroid:",
+      "answer": "Bennu",
+      "wrong": [
+        "Ryugu",
+        "Vesta",
+        "Eros"
+      ],
+      "explanation": "Ryugu was the target of Japan's Hayabusa2."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Сондата „Розета“ во 2014 година го спушти модулот „Филе“ на:",
+    "answer": "комета 67P",
+    "wrong": [
+      "астероид Церера",
+      "Титан",
+      "Марс"
+    ],
+    "explanation": "Првпат меко слетување на комета.",
+    "en": {
+      "question": "In 2014 Rosetta dropped the Philae lander on:",
+      "answer": "comet 67P",
+      "wrong": [
+        "asteroid Ceres",
+        "Titan",
+        "Mars"
+      ],
+      "explanation": "The first soft landing on a comet."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Во 1994 година кометата Шумејкер–Леви 9:",
+    "answer": "удри во Јупитер",
+    "wrong": [
+      "удри во Земјата",
+      "стана месечина",
+      "ја мина Месечината"
+    ],
+    "explanation": "Првиот набљудуван судир со планета.",
+    "en": {
+      "question": "In 1994 comet Shoemaker–Levy 9:",
+      "answer": "struck Jupiter",
+      "wrong": [
+        "struck Earth",
+        "became a moon",
+        "skimmed the Moon"
+      ],
+      "explanation": "The first observed planetary collision."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "„Оумуамуа“ од 2017 година е првиот откриен:",
+    "answer": "меѓуѕвезден објект во Сончевиот систем",
+    "wrong": [
+      "астероид од појасот",
+      "сателит на Венера",
+      "вселенски брод"
+    ],
+    "explanation": "Имал хиперболична патека.",
+    "en": {
+      "question": "'Oumuamua, found in 2017, was the first known:",
+      "answer": "interstellar object in the Solar System",
+      "wrong": [
+        "belt asteroid",
+        "moon of Venus",
+        "spaceship"
+      ],
+      "explanation": "Its path was hyperbolic."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Орбита со ексцентрицитет поголем од 1 значи дека телото:",
+    "answer": "нема да се врати",
+    "wrong": [
+      "кружи во кружница",
+      "е месечина",
+      "паѓа на Сонцето секогаш"
+    ],
+    "explanation": "Хиперболична патека.",
+    "en": {
+      "question": "An orbit with eccentricity above 1 means the body:",
+      "answer": "will not return",
+      "wrong": [
+        "moves in a circle",
+        "is a moon",
+        "always hits the Sun"
+      ],
+      "explanation": "A hyperbolic path."
+    }
+  },
+  {
+    "category": "Астероиди и комети",
+    "question": "Настанот во Тунгуска во 1908 година соборил дрвја на околу:",
+    "answer": "2 000 km²",
+    "wrong": [
+      "2 km²",
+      "20 km²",
+      "200 000 km²"
+    ],
+    "explanation": "Експлозија на тело во воздух.",
+    "en": {
+      "question": "The 1908 Tunguska event felled trees over about:",
+      "answer": "2,000 km²",
+      "wrong": [
+        "2 km²",
+        "20 km²",
+        "200,000 km²"
+      ],
+      "explanation": "A body exploded in the air."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Ио, Европа и Ганимед се во резонанца:",
+    "answer": "1 : 2 : 4",
+    "wrong": [
+      "1 : 3 : 9",
+      "2 : 3 : 5",
+      "1 : 1 : 1"
+    ],
+    "explanation": "Лапласова резонанца.",
+    "en": {
+      "question": "Io, Europa and Ganymede are in the resonance:",
+      "answer": "1 : 2 : 4",
+      "wrong": [
+        "1 : 3 : 9",
+        "2 : 3 : 5",
+        "1 : 1 : 1"
+      ],
+      "explanation": "The Laplace resonance."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Која месечина има сопствено магнетно поле?",
+    "answer": "Ганимед",
+    "wrong": [
+      "Европа",
+      "Титан",
+      "Калисто"
+    ],
+    "explanation": "Единствена позната меѓу месечините.",
+    "en": {
+      "question": "Which moon has its own magnetic field?",
+      "answer": "Ganymede",
+      "wrong": [
+        "Europa",
+        "Titan",
+        "Callisto"
+      ],
+      "explanation": "The only one known among moons."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Тритон кружи околу Нептун наопаку. Тоа укажува дека е:",
+    "answer": "фатено тело од Кајперовиот појас",
+    "wrong": [
+      "создаден од судир со Земјата",
+      "вештачки сателит",
+      "најмлада месечина"
+    ],
+    "explanation": "Ретроградна орбита.",
+    "en": {
+      "question": "Triton orbits Neptune backwards. This suggests it is:",
+      "answer": "a captured Kuiper belt body",
+      "wrong": [
+        "made by a collision with Earth",
+        "an artificial satellite",
+        "the youngest moon"
+      ],
+      "explanation": "A retrograde orbit."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Гејзерите на Енцелад исфрлаат:",
+    "answer": "водена пареа и мраз",
+    "wrong": [
+      "лава",
+      "метан само",
+      "песок"
+    ],
+    "explanation": "Го хранат прстенот Е на Сатурн.",
+    "en": {
+      "question": "The geysers of Enceladus eject:",
+      "answer": "water vapour and ice",
+      "wrong": [
+        "lava",
+        "only methane",
+        "sand"
+      ],
+      "explanation": "They feed Saturn's E ring."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Езерата на Титан се од:",
+    "answer": "течен метан и етан",
+    "wrong": [
+      "вода",
+      "сулфурна киселина",
+      "лава"
+    ],
+    "explanation": "На околу −179 °C.",
+    "en": {
+      "question": "The lakes of Titan are made of:",
+      "answer": "liquid methane and ethane",
+      "wrong": [
+        "water",
+        "sulfuric acid",
+        "lava"
+      ],
+      "explanation": "At about −179 °C."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Месечината се оддалечува од Земјата годишно за околу:",
+    "answer": "3,8 cm",
+    "wrong": [
+      "3,8 m",
+      "38 m",
+      "3,8 km"
+    ],
+    "explanation": "Поради плимното триење.",
+    "en": {
+      "question": "Each year the Moon moves away from Earth by about:",
+      "answer": "3.8 cm",
+      "wrong": [
+        "3.8 m",
+        "38 m",
+        "3.8 km"
+      ],
+      "explanation": "Because of tidal friction."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Како толку точно се мери растојанието до Месечината?",
+    "answer": "Со ласер кон огледала оставени од „Аполо“",
+    "wrong": [
+      "Со радар од авион",
+      "Со сенка",
+      "Со температура"
+    ],
+    "explanation": "Огледалата и денес работат.",
+    "en": {
+      "question": "How is the Moon's distance measured so precisely?",
+      "answer": "By laser to mirrors left by Apollo",
+      "wrong": [
+        "By radar from planes",
+        "By its shadow",
+        "By temperature"
+      ],
+      "explanation": "The mirrors still work."
+    }
+  },
+  {
+    "category": "Месечини",
+    "question": "Во границата на Рош месечина би се:",
+    "answer": "распаднала поради плимни сили",
+    "wrong": [
+      "стопила од светлина",
+      "претворила во ѕвезда",
+      "забрзала до c"
+    ],
+    "explanation": "Можно потекло на прстените.",
+    "en": {
+      "question": "Inside the Roche limit a moon would:",
+      "answer": "be torn apart by tides",
+      "wrong": [
+        "melt from light",
+        "become a star",
+        "speed up to c"
+      ],
+      "explanation": "A possible origin of rings."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Планета има иста маса како Земјата, а двојно поголем радиус. Колкаво е g на неа?",
+    "answer": "g/4",
+    "wrong": [
+      "g/2",
+      "2g",
+      "4g"
+    ],
+    "explanation": "g = GM/r².",
+    "en": {
+      "question": "A planet has Earth's mass but twice the radius. What is its surface gravity?",
+      "answer": "g/4",
+      "wrong": [
+        "g/2",
+        "2g",
+        "4g"
+      ],
+      "explanation": "g = GM/r²."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Планета со 8 пати поголема маса и 2 пати поголем радиус од Земјата има густина:",
+    "answer": "иста",
+    "wrong": [
+      "двојна",
+      "4 пати поголема",
+      "половина"
+    ],
+    "explanation": "Волуменот е 8 пати поголем.",
+    "en": {
+      "question": "A planet with 8 times Earth's mass and twice its radius has a density:",
+      "answer": "the same",
+      "wrong": [
+        "double",
+        "4 times larger",
+        "half"
+      ],
+      "explanation": "Its volume is 8 times larger."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Сатурн е на 9,5 AU. Колку време приближно патува светлината од Сонцето до него?",
+    "answer": "80 минути",
+    "wrong": [
+      "8 минути",
+      "9,5 часа",
+      "20 минути"
+    ],
+    "explanation": "9,5 · 8,3.",
+    "en": {
+      "question": "Saturn is at 9.5 AU. About how long does sunlight take to reach it?",
+      "answer": "80 minutes",
+      "wrong": [
+        "8 minutes",
+        "9.5 hours",
+        "20 minutes"
+      ],
+      "explanation": "9.5 · 8.3."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Комета има период од 1 000 години. Колкава е големата полуоска?",
+    "answer": "100 AU",
+    "wrong": [
+      "1 000 AU",
+      "10 AU",
+      "31,6 AU"
+    ],
+    "explanation": "a³ = 10⁶.",
+    "en": {
+      "question": "A comet has a period of 1,000 years. What is its semi-major axis?",
+      "answer": "100 AU",
+      "wrong": [
+        "1,000 AU",
+        "10 AU",
+        "31.6 AU"
+      ],
+      "explanation": "a³ = 10⁶."
+    }
+  },
+  {
+    "category": "Настанок",
+    "question": "„Линијата на мраз“ во младиот Сончев систем е местото каде:",
+    "answer": "водата можела да замрзне",
+    "wrong": [
+      "почнувал Сончевиот ветер",
+      "завршувала гравитацијата",
+      "настанала Земјата"
+    ],
+    "explanation": "Меѓу Марс и Јупитер, затоа џиновите се подалеку.",
+    "en": {
+      "question": "The \"frost line\" in the young Solar System is where:",
+      "answer": "water could freeze",
+      "wrong": [
+        "the solar wind began",
+        "gravity ended",
+        "Earth formed"
+      ],
+      "explanation": "Between Mars and Jupiter, so giants lie beyond."
+    }
+  },
+  {
+    "category": "Настанок",
+    "question": "Моделот од Ница предлага дека:",
+    "answer": "џиновските планети ја менувале орбитата",
+    "wrong": [
+      "планетите дошле од Андромеда",
+      "Сонцето било планета",
+      "Земјата била џин"
+    ],
+    "explanation": "Можно објаснение за бомбардирањето со карпи.",
+    "en": {
+      "question": "The Nice model proposes that:",
+      "answer": "the giant planets migrated",
+      "wrong": [
+        "planets came from Andromeda",
+        "the Sun was a planet",
+        "Earth was a giant"
+      ],
+      "explanation": "It may explain a heavy bombardment."
+    }
+  },
+  {
+    "category": "Настанок",
+    "question": "Возраста на Сончевиот систем најточно е одредена од:",
+    "answer": "најстарите зрна во метеорити",
+    "wrong": [
+      "дрвја",
+      "пишани записи",
+      "боја на планетите"
+    ],
+    "explanation": "4,567 милијарди години.",
+    "en": {
+      "question": "The age of the Solar System is best measured from:",
+      "answer": "the oldest grains in meteorites",
+      "wrong": [
+        "trees",
+        "written records",
+        "the planets' colours"
+      ],
+      "explanation": "4.567 billion years."
+    }
+  },
+  {
+    "category": "Настанок",
+    "question": "Хипотетичката „Деветта планета“ би објаснила:",
+    "answer": "групирани орбити на далечни тела",
+    "wrong": [
+      "Сончевите дамки",
+      "плимата на Земјата",
+      "прстените на Сатурн"
+    ],
+    "explanation": "Засега не е откриена.",
+    "en": {
+      "question": "The hypothetical \"Planet Nine\" would explain:",
+      "answer": "clustered orbits of distant bodies",
+      "wrong": [
+        "sunspots",
+        "Earth's tides",
+        "Saturn's rings"
+      ],
+      "explanation": "It has not been found so far."
+    }
+  },
+  {
+    "category": "Марс",
+    "question": "Зошто течната вода не опстојува на површината на Марс?",
+    "answer": "Притисокот е околу 0,6% од Земјиниот",
+    "wrong": [
+      "Премногу е топло",
+      "Почвата ја впива",
+      "Сонцето ја осветлува"
+    ],
+    "explanation": "Мразот главно директно испарува.",
+    "en": {
+      "question": "Why can liquid water not persist on Mars's surface?",
+      "answer": "Its pressure is about 0.6% of Earth's",
+      "wrong": [
+        "It is too hot",
+        "The soil absorbs it",
+        "The Sun lights it"
+      ],
+      "explanation": "Ice mostly turns straight to vapour."
+    }
+  },
+  {
+    "category": "Марс",
+    "question": "Олимп Монс е толку висок бидејќи на Марс:",
+    "answer": "нема движење на тектонски плочи",
+    "wrong": [
+      "има повеќе дожд",
+      "гравитацијата е поголема",
+      "има ветер од Јупитер"
+    ],
+    "explanation": "Магмата излегувала на исто место милиони години.",
+    "en": {
+      "question": "Olympus Mons is so tall because Mars has:",
+      "answer": "no moving tectonic plates",
+      "wrong": [
+        "more rain",
+        "stronger gravity",
+        "wind from Jupiter"
+      ],
+      "explanation": "Magma came up in one spot for millions of years."
+    }
+  },
+  {
+    "category": "Марс",
+    "question": "Фобос полека се приближува до Марс и за десетици милиони години веројатно:",
+    "answer": "ќе се распадне или ќе падне",
+    "wrong": [
+      "ќе стане планета",
+      "ќе оди на Земјата",
+      "ќе се стопи"
+    ],
+    "explanation": "Кружи под синхроната орбита.",
+    "en": {
+      "question": "Phobos slowly nears Mars and in tens of millions of years will probably:",
+      "answer": "break up or crash",
+      "wrong": [
+        "become a planet",
+        "travel to Earth",
+        "melt"
+      ],
+      "explanation": "It orbits below synchronous height."
+    }
+  },
+  {
+    "category": "Марс",
+    "question": "Уредот MOXIE на роверот „Персивиранс“ докажа дека на Марс може да се добие:",
+    "answer": "кислород од CO₂",
+    "wrong": [
+      "злато",
+      "бензин",
+      "дожд"
+    ],
+    "explanation": "Важно за идни мисии со луѓе.",
+    "en": {
+      "question": "MOXIE on the Perseverance rover showed that Mars can yield:",
+      "answer": "oxygen from CO₂",
+      "wrong": [
+        "gold",
+        "petrol",
+        "rain"
+      ],
+      "explanation": "Important for future crewed missions."
+    }
+  },
+  {
+    "category": "Џуџести планети",
+    "question": "Светлите дамки во кратерот Окатор на Церера се од:",
+    "answer": "соли",
+    "wrong": [
+      "мраз од метан",
+      "метал",
+      "живи алги"
+    ],
+    "explanation": "Натриум карбонат од солена вода одоздола.",
+    "en": {
+      "question": "The bright spots in Occator crater on Ceres are:",
+      "answer": "salts",
+      "wrong": [
+        "methane ice",
+        "metal",
+        "living algae"
+      ],
+      "explanation": "Sodium carbonate from brine below."
+    }
+  },
+  {
+    "category": "Џуџести планети",
+    "question": "Хаумеја е необична џуџеста планета бидејќи:",
+    "answer": "е издолжена поради брзо вртење",
+    "wrong": [
+      "е најголема од сите",
+      "нема орбита",
+      "гори"
+    ],
+    "explanation": "Се врти за околу 4 часа и има прстен.",
+    "en": {
+      "question": "Haumea is an unusual dwarf planet because it:",
+      "answer": "is elongated by fast spinning",
+      "wrong": [
+        "is the largest of all",
+        "has no orbit",
+        "is on fire"
+      ],
+      "explanation": "It spins in about 4 hours and has a ring."
+    }
+  }
+]

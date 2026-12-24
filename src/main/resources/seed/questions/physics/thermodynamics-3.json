@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Топлински машини",
+    "question": "Карноов мотор работи меѓу 600 K и 300 K. Колкава е најголемата корисност?",
+    "answer": "50%",
+    "wrong": [
+      "100%",
+      "33%",
+      "67%"
+    ],
+    "explanation": "1 − T₂/T₁.",
+    "en": {
+      "question": "A Carnot engine runs between 600 K and 300 K. What is its maximum efficiency?",
+      "answer": "50%",
+      "wrong": [
+        "100%",
+        "33%",
+        "67%"
+      ],
+      "explanation": "1 − T₂/T₁."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Пронаоѓач тврди корисност 60% меѓу 500 K и 300 K. Дали е можно?",
+    "answer": "Не, границата е 40%",
+    "wrong": [
+      "Да, границата е 60%",
+      "Да, границата е 80%",
+      "Не може да се процени"
+    ],
+    "explanation": "1 − 300/500.",
+    "en": {
+      "question": "An inventor claims 60% efficiency between 500 K and 300 K. Is it possible?",
+      "answer": "No, the limit is 40%",
+      "wrong": [
+        "Yes, the limit is 60%",
+        "Yes, the limit is 80%",
+        "It cannot be judged"
+      ],
+      "explanation": "1 − 300/500."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Идеален фрижидер меѓу 250 K и 300 K. Колкав е најголемиот коефициент на ладење?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "1,2",
+      "0,83"
+    ],
+    "explanation": "T₂ / (T₁ − T₂) = 250/50.",
+    "en": {
+      "question": "An ideal fridge works between 250 K and 300 K. What is the greatest cooling coefficient?",
+      "answer": "5",
+      "wrong": [
+        "6",
+        "1.2",
+        "0.83"
+      ],
+      "explanation": "T₂ / (T₁ − T₂) = 250/50."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Идеална топлинска пумпа меѓу 280 K надвор и 300 K внатре има COP:",
+    "answer": "15",
+    "wrong": [
+      "14",
+      "1,07",
+      "20"
+    ],
+    "explanation": "T₁ / (T₁ − T₂) = 300/20.",
+    "en": {
+      "question": "An ideal heat pump between 280 K outside and 300 K inside has a COP of:",
+      "answer": "15",
+      "wrong": [
+        "14",
+        "1.07",
+        "20"
+      ],
+      "explanation": "T₁ / (T₁ − T₂) = 300/20."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Од кои процеси се состои Карноовиот циклус?",
+    "answer": "Две изотерми и две адијабати",
+    "wrong": [
+      "Две изобари и две изохори",
+      "Четири изотерми",
+      "Две изохори и две адијабати"
+    ],
+    "explanation": "Последното е Отоов циклус.",
+    "en": {
+      "question": "Which processes form the Carnot cycle?",
+      "answer": "Two isotherms and two adiabats",
+      "wrong": [
+        "Two isobars and two isochors",
+        "Four isotherms",
+        "Two isochors and two adiabats"
+      ],
+      "explanation": "The last is the Otto cycle."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Кој циклус идеално го опишува бензинскиот мотор?",
+    "answer": "Отоов",
+    "wrong": [
+      "Ренкинов",
+      "Брајтонов",
+      "Стирлингов"
+    ],
+    "explanation": "Ренкин е за парни централи, Брајтон за гасни турбини.",
+    "en": {
+      "question": "Which cycle ideally describes a petrol engine?",
+      "answer": "Otto",
+      "wrong": [
+        "Rankine",
+        "Brayton",
+        "Stirling"
+      ],
+      "explanation": "Rankine is for steam plants, Brayton for gas turbines."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Што претставува плоштината на затворен циклус во pV-дијаграм?",
+    "answer": "Нето извршената работа",
+    "wrong": [
+      "Вкупната топлина",
+      "Промената на температурата",
+      "Ентропијата"
+    ],
+    "explanation": "Во TS-дијаграм е нето топлината.",
+    "en": {
+      "question": "What does the area of a closed cycle on a pV diagram represent?",
+      "answer": "The net work done",
+      "wrong": [
+        "The total heat",
+        "The temperature change",
+        "The entropy"
+      ],
+      "explanation": "On a TS diagram it is the net heat."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Како Карноовата корисност најефикасно се зголемува (промена за ист број келвини)?",
+    "answer": "Со снижување на ладната температура",
+    "wrong": [
+      "Со кревање на топлата",
+      "Исто е",
+      "Со поголем притисок"
+    ],
+    "explanation": "Изводот по T₂ е поголем бидејќи T₁ > T₂.",
+    "en": {
+      "question": "For an equal change in kelvins, how is Carnot efficiency raised most?",
+      "answer": "By lowering the cold temperature",
+      "wrong": [
+        "By raising the hot one",
+        "It is the same",
+        "By higher pressure"
+      ],
+      "explanation": "The derivative in T₂ is larger because T₁ > T₂."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "Во резервоар на 300 K влегува реверзибилно топлина 600 J. Колку расте ентропијата?",
+    "answer": "2 J/K",
+    "wrong": [
+      "0,5 J/K",
+      "180 kJ/K",
+      "300 J/K"
+    ],
+    "explanation": "Q / T.",
+    "en": {
+      "question": "A reservoir at 300 K reversibly absorbs 600 J. How much does its entropy rise?",
+      "answer": "2 J/K",
+      "wrong": [
+        "0.5 J/K",
+        "180 kJ/K",
+        "300 J/K"
+      ],
+      "explanation": "Q / T."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "1 200 J преминуваат од 400 K на 300 K. Колку расте вкупната ентропија?",
+    "answer": "1 J/K",
+    "wrong": [
+      "0 J/K",
+      "7 J/K",
+      "12 J/K"
+    ],
+    "explanation": "1200/300 − 1200/400 = 4 − 3.",
+    "en": {
+      "question": "1,200 J pass from 400 K to 300 K. How much does total entropy rise?",
+      "answer": "1 J/K",
+      "wrong": [
+        "0 J/K",
+        "7 J/K",
+        "12 J/K"
+      ],
+      "explanation": "1200/300 − 1200/400 = 4 − 3."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "Што важи за ентропијата на изолиран систем при неповратен процес?",
+    "answer": "Расте",
+    "wrong": [
+      "Опаѓа",
+      "Останува иста",
+      "Станува нула"
+    ],
+    "explanation": "Вториот закон на термодинамиката.",
+    "en": {
+      "question": "What is true of an isolated system's entropy in an irreversible process?",
+      "answer": "It rises",
+      "wrong": [
+        "It falls",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "explanation": "The second law of thermodynamics."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "Која формула е врежана на гробот на Болцман?",
+    "answer": "S = k · log W",
+    "wrong": [
+      "E = m · c²",
+      "pV = nRT",
+      "F = m · a"
+    ],
+    "explanation": "W е број на микросостојби.",
+    "en": {
+      "question": "Which formula is carved on Boltzmann's grave?",
+      "answer": "S = k · log W",
+      "wrong": [
+        "E = m · c²",
+        "pV = nRT",
+        "F = m · a"
+      ],
+      "explanation": "W is the number of microstates."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "Кристалот на вода има помала ентропија од течноста. Зошто водата сепак мрзне на −10 °C?",
+    "answer": "Ентропијата на околината расте повеќе",
+    "wrong": [
+      "Законот не важи за мраз",
+      "Енергијата исчезнува",
+      "Ентропијата на водата расте"
+    ],
+    "explanation": "Се ослободува топлина во околината.",
+    "en": {
+      "question": "Ice has lower entropy than liquid water. Why does water still freeze at −10 °C?",
+      "answer": "The surroundings' entropy rises more",
+      "wrong": [
+        "The law does not hold for ice",
+        "Energy vanishes",
+        "The water's entropy rises"
+      ],
+      "explanation": "Heat is released to the surroundings."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "Кој замислен „демон“ би ги сортирал брзите и бавните молекули?",
+    "answer": "Максвеловиот",
+    "wrong": [
+      "Лапласовиот",
+      "Болцмановиот",
+      "Карноовиот"
+    ],
+    "explanation": "Решението: бришењето информација има енергетска цена.",
+    "en": {
+      "question": "Which imagined \"demon\" would sort fast and slow molecules?",
+      "answer": "Maxwell's",
+      "wrong": [
+        "Laplace's",
+        "Boltzmann's",
+        "Carnot's"
+      ],
+      "explanation": "The resolution: erasing information costs energy."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "Третиот закон вели дека ентропијата на совршен кристал кај 0 K е:",
+    "answer": "нула",
+    "wrong": [
+      "бесконечна",
+      "еднаква на R",
+      "негативна"
+    ],
+    "explanation": "Апсолутната нула не може да се достигне во конечен број чекори.",
+    "en": {
+      "question": "The third law says a perfect crystal's entropy at 0 K is:",
+      "answer": "zero",
+      "wrong": [
+        "infinite",
+        "equal to R",
+        "negative"
+      ],
+      "explanation": "Absolute zero cannot be reached in finitely many steps."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "Гас слободно се шири во вакуум (идеален, изолиран). Што останува исто?",
+    "answer": "Температурата",
+    "wrong": [
+      "Волуменот",
+      "Притисокот",
+      "Ентропијата"
+    ],
+    "explanation": "Q = 0 и W = 0, па ΔU = 0.",
+    "en": {
+      "question": "An ideal isolated gas expands freely into a vacuum. What stays the same?",
+      "answer": "Temperature",
+      "wrong": [
+        "Volume",
+        "Pressure",
+        "Entropy"
+      ],
+      "explanation": "Q = 0 and W = 0, so ΔU = 0."
+    }
+  },
+  {
+    "category": "Ентропија",
+    "question": "Идеален гас изотермно го удвојува волуменот. За еден мол промената на ентропијата е:",
+    "answer": "R · ln 2",
+    "wrong": [
+      "2R",
+      "R/2",
+      "нула"
+    ],
+    "explanation": "ΔS = nR ln(V₂/V₁).",
+    "en": {
+      "question": "An ideal gas doubles its volume isothermally. Per mole the entropy change is:",
+      "answer": "R · ln 2",
+      "wrong": [
+        "2R",
+        "R/2",
+        "zero"
+      ],
+      "explanation": "ΔS = nR ln(V₂/V₁)."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Средната кинетичка енергија на молекула од идеален гас зависи само од:",
+    "answer": "температурата",
+    "wrong": [
+      "притисокот",
+      "видот на гасот",
+      "волуменот"
+    ],
+    "explanation": "3/2 · k · T.",
+    "en": {
+      "question": "The mean kinetic energy of an ideal gas molecule depends only on:",
+      "answer": "temperature",
+      "wrong": [
+        "pressure",
+        "the kind of gas",
+        "volume"
+      ],
+      "explanation": "3/2 · k · T."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Апсолутната температура расте 4 пати. Средната квадратна брзина:",
+    "answer": "се удвојува",
+    "wrong": [
+      "расте 4 пати",
+      "расте 16 пати",
+      "не се менува"
+    ],
+    "explanation": "v ~ √T.",
+    "en": {
+      "question": "Absolute temperature grows 4 times. The root-mean-square speed:",
+      "answer": "doubles",
+      "wrong": [
+        "grows 4 times",
+        "grows 16 times",
+        "stays the same"
+      ],
+      "explanation": "v ~ √T."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Водород (M = 2) и кислород (M = 32) се на иста температура. Колку пати побрзи се молекулите на водородот?",
+    "answer": "4",
+    "wrong": [
+      "16",
+      "2",
+      "8"
+    ],
+    "explanation": "√(32/2).",
+    "en": {
+      "question": "Hydrogen (M = 2) and oxygen (M = 32) are at the same temperature. How many times faster are hydrogen molecules?",
+      "answer": "4",
+      "wrong": [
+        "16",
+        "2",
+        "8"
+      ],
+      "explanation": "√(32/2)."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Зошто Земјината атмосфера има многу малку водород?",
+    "answer": "Лесните молекули побрзо бегаат од гравитацијата",
+    "wrong": [
+      "Водородот е потежок",
+      "Месечината го зема",
+      "Водородот не постои во вселената"
+    ],
+    "explanation": "Дел од молекулите ја надминуваат втората космичка брзина.",
+    "en": {
+      "question": "Why does Earth's atmosphere have little hydrogen?",
+      "answer": "Light molecules escape gravity more easily",
+      "wrong": [
+        "Hydrogen is heavier",
+        "The Moon takes it",
+        "Hydrogen does not exist in space"
+      ],
+      "explanation": "Some molecules exceed escape velocity."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Распределбата на брзините на молекулите во гас се вика:",
+    "answer": "Максвел–Болцманова",
+    "wrong": [
+      "Гаус–Лапласова",
+      "Ферми–Диракова",
+      "Поасонова"
+    ],
+    "explanation": "Со загревање станува поширока.",
+    "en": {
+      "question": "The distribution of molecular speeds in a gas is called:",
+      "answer": "Maxwell–Boltzmann",
+      "wrong": [
+        "Gauss–Laplace",
+        "Fermi–Dirac",
+        "Poisson"
+      ],
+      "explanation": "It broadens on heating."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Брауновото движење помогнало да се докаже постоење на:",
+    "answer": "атоми и молекули",
+    "wrong": [
+      "електрони",
+      "гравитација",
+      "магнетни полиња"
+    ],
+    "explanation": "Ајнштајн го објаснил во 1905 година.",
+    "en": {
+      "question": "Brownian motion helped to prove the existence of:",
+      "answer": "atoms and molecules",
+      "wrong": [
+        "electrons",
+        "gravity",
+        "magnetic fields"
+      ],
+      "explanation": "Einstein explained it in 1905."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Колкав е моларниот топлински капацитет Cᵥ на едноатомен идеален гас?",
+    "answer": "3R/2",
+    "wrong": [
+      "5R/2",
+      "7R/2",
+      "R"
+    ],
+    "explanation": "Три степени на слобода.",
+    "en": {
+      "question": "What is the molar heat capacity Cᵥ of a monatomic ideal gas?",
+      "answer": "3R/2",
+      "wrong": [
+        "5R/2",
+        "7R/2",
+        "R"
+      ],
+      "explanation": "Three degrees of freedom."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Колку изнесува разликата Cₚ − Cᵥ за идеален гас (по мол)?",
+    "answer": "R",
+    "wrong": [
+      "2R",
+      "R/2",
+      "0"
+    ],
+    "explanation": "Мајерова релација.",
+    "en": {
+      "question": "What is Cₚ − Cᵥ for an ideal gas (per mole)?",
+      "answer": "R",
+      "wrong": [
+        "2R",
+        "R/2",
+        "0"
+      ],
+      "explanation": "Mayer's relation."
+    }
+  },
+  {
+    "category": "Кинетичка теорија",
+    "question": "Дилонг–Птиовиот закон дава моларен капацитет на цврсти тела од околу:",
+    "answer": "3R",
+    "wrong": [
+      "R",
+      "3R/2",
+      "5R"
+    ],
+    "explanation": "На ниски температури опаѓа, што бара квантно објаснување.",
+    "en": {
+      "question": "The Dulong–Petit law gives solids a molar heat capacity of about:",
+      "answer": "3R",
+      "wrong": [
+        "R",
+        "3R/2",
+        "5R"
+      ],
+      "explanation": "It falls at low temperatures, which needs quantum theory."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Гас: p = 1 bar, V = 2 L, T = 300 K. Станува V = 1 L, T = 450 K. Колкав е притисокот?",
+    "answer": "3 bar",
+    "wrong": [
+      "1,5 bar",
+      "2 bar",
+      "0,75 bar"
+    ],
+    "explanation": "pV/T = const.",
+    "en": {
+      "question": "A gas has p = 1 bar, V = 2 L, T = 300 K, then V = 1 L, T = 450 K. What is the pressure?",
+      "answer": "3 bar",
+      "wrong": [
+        "1.5 bar",
+        "2 bar",
+        "0.75 bar"
+      ],
+      "explanation": "pV/T = const."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Колкав волумен зафаќа 1 mol идеален гас на 0 °C и 101 kPa?",
+    "answer": "22,4 L",
+    "wrong": [
+      "24,8 L",
+      "1 L",
+      "8,31 L"
+    ],
+    "explanation": "Моларен волумен.",
+    "en": {
+      "question": "What volume does 1 mol of ideal gas occupy at 0 °C and 101 kPa?",
+      "answer": "22.4 L",
+      "wrong": [
+        "24.8 L",
+        "1 L",
+        "8.31 L"
+      ],
+      "explanation": "The molar volume."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Кој член во Ван дер Валсовата равенка го зема предвид привлекувањето на молекулите?",
+    "answer": "a/V²",
+    "wrong": [
+      "b",
+      "nRT",
+      "R"
+    ],
+    "explanation": "b е волуменот на самите молекули.",
+    "en": {
+      "question": "Which term in the van der Waals equation accounts for molecular attraction?",
+      "answer": "a/V²",
+      "wrong": [
+        "b",
+        "nRT",
+        "R"
+      ],
+      "explanation": "b is the volume of the molecules themselves."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Адијабатски за идеален гас важи pV^γ = const. Колку е γ за воздух?",
+    "answer": "1,4",
+    "wrong": [
+      "1",
+      "1,67",
+      "2"
+    ],
+    "explanation": "Двоатомен гас: 7/5.",
+    "en": {
+      "question": "For an adiabatic ideal gas pV^γ = const. What is γ for air?",
+      "answer": "1.4",
+      "wrong": [
+        "1",
+        "1.67",
+        "2"
+      ],
+      "explanation": "A diatomic gas: 7/5."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Во дизел-моторот горивото се пали без свеќичка поради:",
+    "answer": "адијабатското загревање на збиениот воздух",
+    "wrong": [
+      "електрична искра",
+      "хемиски запалувач",
+      "топлината на радијаторот"
+    ],
+    "explanation": "Степенот на збивање е околу 15–20.",
+    "en": {
+      "question": "In a diesel engine fuel ignites without a spark because of:",
+      "answer": "adiabatic heating of the compressed air",
+      "wrong": [
+        "an electric spark",
+        "a chemical igniter",
+        "heat from the radiator"
+      ],
+      "explanation": "The compression ratio is about 15–20."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Влажен воздух во споредба со сув на иста температура и притисок е:",
+    "answer": "поредок",
+    "wrong": [
+      "погуст",
+      "исто густ",
+      "двојно погуст"
+    ],
+    "explanation": "Водата (18) е полесна од азотот (28) и кислородот (32).",
+    "en": {
+      "question": "Compared with dry air at the same temperature and pressure, humid air is:",
+      "answer": "less dense",
+      "wrong": [
+        "denser",
+        "equally dense",
+        "twice as dense"
+      ],
+      "explanation": "Water (18) is lighter than nitrogen (28) and oxygen (32)."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Идеален гас изотермно се шири и прима 800 J топлина. Колкава работа врши?",
+    "answer": "800 J",
+    "wrong": [
+      "0 J",
+      "400 J",
+      "1 600 J"
+    ],
+    "explanation": "ΔU = 0.",
+    "en": {
+      "question": "An ideal gas expands isothermally absorbing 800 J. How much work does it do?",
+      "answer": "800 J",
+      "wrong": [
+        "0 J",
+        "400 J",
+        "1,600 J"
+      ],
+      "explanation": "ΔU = 0."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Гас се шири при 200 kPa за 3 L. Колкава работа врши?",
+    "answer": "600 J",
+    "wrong": [
+      "67 J",
+      "6 000 J",
+      "60 J"
+    ],
+    "explanation": "p · ΔV = 200 000 · 0,003.",
+    "en": {
+      "question": "A gas expands by 3 L at 200 kPa. How much work does it do?",
+      "answer": "600 J",
+      "wrong": [
+        "67 J",
+        "6,000 J",
+        "60 J"
+      ],
+      "explanation": "p · ΔV = 200,000 · 0.003."
+    }
+  },
+  {
+    "category": "Зрачење",
+    "question": "Апсолутната температура на црно тело се удвојува. Израчената моќност расте:",
+    "answer": "16 пати",
+    "wrong": [
+      "2 пати",
+      "4 пати",
+      "8 пати"
+    ],
+    "explanation": "Штефан–Болцман: T⁴.",
+    "en": {
+      "question": "A black body's absolute temperature doubles. Its radiated power grows:",
+      "answer": "16 times",
+      "wrong": [
+        "2 times",
+        "4 times",
+        "8 times"
+      ],
+      "explanation": "Stefan–Boltzmann: T⁴."
+    }
+  },
+  {
+    "category": "Зрачење",
+    "question": "Според Виновиот закон, потопла ѕвезда изгледа:",
+    "answer": "посина",
+    "wrong": [
+      "поцрвена",
+      "потемна",
+      "исто"
+    ],
+    "explanation": "λ · T = const.",
+    "en": {
+      "question": "By Wien's law a hotter star looks:",
+      "answer": "bluer",
+      "wrong": [
+        "redder",
+        "darker",
+        "the same"
+      ],
+      "explanation": "λ · T = const."
+    }
+  },
+  {
+    "category": "Зрачење",
+    "question": "Површината на Сонцето (≈ 5 800 K) зрачи најмногу околу:",
+    "answer": "500 nm",
+    "wrong": [
+      "5 000 nm",
+      "50 nm",
+      "10 μm"
+    ],
+    "explanation": "2 900 μm·K : 5 800 K.",
+    "en": {
+      "question": "The Sun's surface (≈ 5,800 K) radiates most at about:",
+      "answer": "500 nm",
+      "wrong": [
+        "5,000 nm",
+        "50 nm",
+        "10 μm"
+      ],
+      "explanation": "2,900 μm·K ÷ 5,800 K."
+    }
+  },
+  {
+    "category": "Зрачење",
+    "question": "Која „катастрофа“ ја решил Планк со кванти?",
+    "answer": "Ултравиолетовата",
+    "wrong": [
+      "Инфрацрвената",
+      "Гравитациската",
+      "Топлинската смрт"
+    ],
+    "explanation": "Класичната теорија предвидувала бесконечна енергија.",
+    "en": {
+      "question": "Which \"catastrophe\" did Planck solve with quanta?",
+      "answer": "The ultraviolet",
+      "wrong": [
+        "The infrared",
+        "The gravitational",
+        "Heat death"
+      ],
+      "explanation": "Classical theory predicted infinite energy."
+    }
+  },
+  {
+    "category": "Зрачење",
+    "question": "Добар апсорбер на зрачење е и добар:",
+    "answer": "емитер",
+    "wrong": [
+      "рефлектор",
+      "изолатор на звук",
+      "магнет"
+    ],
+    "explanation": "Кирхофов закон за топлинско зрачење.",
+    "en": {
+      "question": "A good absorber of radiation is also a good:",
+      "answer": "emitter",
+      "wrong": [
+        "reflector",
+        "sound insulator",
+        "magnet"
+      ],
+      "explanation": "Kirchhoff's law of thermal radiation."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Дебелината на изолацијата се удвојува. Топлинскиот тек низ неа:",
+    "answer": "се преполовува",
+    "wrong": [
+      "се удвојува",
+      "не се менува",
+      "се намалува 4 пати"
+    ],
+    "explanation": "Фуриеов закон: q = λ · ΔT / d.",
+    "en": {
+      "question": "Insulation thickness doubles. The heat flow through it:",
+      "answer": "halves",
+      "wrong": [
+        "doubles",
+        "stays the same",
+        "falls 4 times"
+      ],
+      "explanation": "Fourier's law: q = λ · ΔT / d."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Ѕид 20 m², U = 0,5 W/m²K, разлика 20 K. Колкав е губитокот?",
+    "answer": "200 W",
+    "wrong": [
+      "20 W",
+      "400 W",
+      "800 W"
+    ],
+    "explanation": "U · S · ΔT.",
+    "en": {
+      "question": "A 20 m² wall has U = 0.5 W/m²K and a 20 K difference. What is the heat loss?",
+      "answer": "200 W",
+      "wrong": [
+        "20 W",
+        "400 W",
+        "800 W"
+      ],
+      "explanation": "U · A · ΔT."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Њутнов закон за ладење: брзината на ладење е пропорционална на:",
+    "answer": "температурната разлика со околината",
+    "wrong": [
+      "масата на воздухот",
+      "бојата на садот",
+      "времето"
+    ],
+    "explanation": "Затоа многу топло кафе се лади брзо на почеток.",
+    "en": {
+      "question": "Newton's law of cooling: the cooling rate is proportional to:",
+      "answer": "the temperature difference with the surroundings",
+      "wrong": [
+        "the mass of the air",
+        "the colour of the vessel",
+        "time"
+      ],
+      "explanation": "So very hot coffee cools fast at first."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Лајденфростов ефект: капка вода на многу жешка тава:",
+    "answer": "лебди на слој пареа и трае подолго",
+    "wrong": [
+      "испарува во миг",
+      "мрзне",
+      "се залепува"
+    ],
+    "explanation": "Пареата изолира.",
+    "en": {
+      "question": "Leidenfrost effect: a drop of water on a very hot pan:",
+      "answer": "floats on vapour and lasts longer",
+      "wrong": [
+        "evaporates instantly",
+        "freezes",
+        "sticks"
+      ],
+      "explanation": "The vapour insulates it."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Зошто вселенските летала имаат сјајни фолии?",
+    "answer": "За да одбиваат топлинско зрачење",
+    "wrong": [
+      "За полесно радио",
+      "За да привлекуваат сончев ветер",
+      "За поголема маса"
+    ],
+    "explanation": "Во вакуум топлината се разменува само со зрачење.",
+    "en": {
+      "question": "Why do spacecraft have shiny foils?",
+      "answer": "To reflect thermal radiation",
+      "wrong": [
+        "For easier radio",
+        "To attract the solar wind",
+        "To add mass"
+      ],
+      "explanation": "In vacuum heat is exchanged only by radiation."
+    }
+  },
+  {
+    "category": "Ниски температури",
+    "question": "На колку приближно степени врие течниот азот?",
+    "answer": "−196 °C",
+    "wrong": [
+      "−78 °C",
+      "−269 °C",
+      "−100 °C"
+    ],
+    "explanation": "Хелиумот врие на −269 °C.",
+    "en": {
+      "question": "At roughly what temperature does liquid nitrogen boil?",
+      "answer": "−196 °C",
+      "wrong": [
+        "−78 °C",
+        "−269 °C",
+        "−100 °C"
+      ],
+      "explanation": "Helium boils at −269 °C."
+    }
+  },
+  {
+    "category": "Ниски температури",
+    "question": "Течност што тече без вискозност (хелиум под 2,17 K) се вика:",
+    "answer": "суперфлуид",
+    "wrong": [
+      "плазма",
+      "колоид",
+      "гел"
+    ],
+    "explanation": "Може да ползи и преку ѕидот на садот.",
+    "en": {
+      "question": "A liquid flowing without viscosity (helium below 2.17 K) is called:",
+      "answer": "a superfluid",
+      "wrong": [
+        "a plasma",
+        "a colloid",
+        "a gel"
+      ],
+      "explanation": "It can even creep over a vessel's wall."
+    }
+  },
+  {
+    "category": "Ниски температури",
+    "question": "Бозе–Ајнштајновиот кондензат настанува кога:",
+    "answer": "атомите заземаат иста најниска квантна состојба",
+    "wrong": [
+      "гасот се јонизира",
+      "течноста врие",
+      "атомите се делат"
+    ],
+    "explanation": "Прв пат добиен во 1995 година.",
+    "en": {
+      "question": "A Bose–Einstein condensate forms when:",
+      "answer": "atoms occupy the same lowest quantum state",
+      "wrong": [
+        "a gas ionises",
+        "a liquid boils",
+        "atoms split"
+      ],
+      "explanation": "First produced in 1995."
+    }
+  },
+  {
+    "category": "Ниски температури",
+    "question": "Кој ефект го лади реалниот гас кога поминува низ вентил без размена на топлина?",
+    "answer": "Џул–Томсонов",
+    "wrong": [
+      "Доплеров",
+      "Холов",
+      "Комптонов"
+    ],
+    "explanation": "Се користи за втечнување на воздухот.",
+    "en": {
+      "question": "Which effect cools a real gas passing through a valve without heat exchange?",
+      "answer": "Joule–Thomson",
+      "wrong": [
+        "Doppler",
+        "Hall",
+        "Compton"
+      ],
+      "explanation": "It is used to liquefy air."
+    }
+  },
+  {
+    "category": "Ниски температури",
+    "question": "Над критичната температура супстанцата:",
+    "answer": "не може да се втечни само со притисок",
+    "wrong": [
+      "секогаш е цврста",
+      "не се загрева",
+      "губи маса"
+    ],
+    "explanation": "За CO₂ таа е околу 31 °C.",
+    "en": {
+      "question": "Above its critical temperature a substance:",
+      "answer": "cannot be liquefied by pressure alone",
+      "wrong": [
+        "is always solid",
+        "cannot be heated",
+        "loses mass"
+      ],
+      "explanation": "For CO₂ it is about 31 °C."
+    }
+  },
+  {
+    "category": "Ниски температури",
+    "question": "Зошто е тешко да се достигнат температури блиску до 0 K?",
+    "answer": "Секој чекор на ладење отстранува сè помалку топлина",
+    "wrong": [
+      "Термометрите мрзнат",
+      "Гасовите експлодираат",
+      "Нема доволно мраз"
+    ],
+    "explanation": "Последица од третиот закон.",
+    "en": {
+      "question": "Why is it hard to reach temperatures near 0 K?",
+      "answer": "Each cooling step removes ever less heat",
+      "wrong": [
+        "Thermometers freeze",
+        "Gases explode",
+        "There is not enough ice"
+      ],
+      "explanation": "A consequence of the third law."
+    }
+  }
+]

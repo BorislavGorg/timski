@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Клетка и биохемија",
+    "question": "Која молекула е главниот носител на енергија во клетките?",
+    "answer": "АТП (аденозин трифосфат)",
+    "wrong": [
+      "ДНК",
+      "Гликоген",
+      "Хемоглобин"
+    ],
+    "explanation": "При раскинување на фосфатната врска во АТП се ослободува енергија за клеточните процеси.",
+    "en": {
+      "question": "Which molecule is the main carrier of energy in cells?",
+      "answer": "ATP (adenosine triphosphate)",
+      "wrong": [
+        "DNA",
+        "Glycogen",
+        "Haemoglobin"
+      ],
+      "explanation": "When the phosphate bond in ATP is broken, energy is released for the processes of the cell."
+    }
+  },
+  {
+    "category": "Клетка и биохемија",
+    "question": "Која органела ги дообработува, пакува и испраќа протеините?",
+    "answer": "Голџиевиот апарат",
+    "wrong": [
+      "Митохондријата",
+      "Лизозомот",
+      "Центриолата"
+    ],
+    "explanation": "Органелата е наречена по италијанскиот научник Камило Голџи.",
+    "en": {
+      "question": "Which organelle modifies, packages and ships proteins?",
+      "answer": "The Golgi apparatus",
+      "wrong": [
+        "The mitochondrion",
+        "The lysosome",
+        "The centriole"
+      ],
+      "explanation": "The organelle is named after the Italian scientist Camillo Golgi."
+    }
+  },
+  {
+    "category": "Клетка и биохемија",
+    "question": "Која органела содржи ензими што ги разградуваат истрошените делови на клетката?",
+    "answer": "Лизозомот",
+    "wrong": [
+      "Рибозомот",
+      "Хлоропластот",
+      "Ендоплазматичниот ретикулум"
+    ],
+    "explanation": "Лизозомите се „системот за рециклирање“ на клетката.",
+    "en": {
+      "question": "Which organelle contains enzymes that break down worn-out parts of the cell?",
+      "answer": "The lysosome",
+      "wrong": [
+        "The ribosome",
+        "The chloroplast",
+        "The endoplasmic reticulum"
+      ],
+      "explanation": "Lysosomes are the \"recycling system\" of the cell."
+    }
+  },
+  {
+    "category": "Клетка и биохемија",
+    "question": "Која теорија вели дека митохондриите и хлоропластите потекнуваат од бактерии што живееле во други клетки?",
+    "answer": "Ендосимбиотската теорија",
+    "wrong": [
+      "Клеточната теорија",
+      "Теоријата за спонтано создавање",
+      "Хромозомската теорија"
+    ],
+    "explanation": "Двете органели имаат сопствена ДНК и двојна мембрана.",
+    "en": {
+      "question": "Which theory states that mitochondria and chloroplasts come from bacteria that lived inside other cells?",
+      "answer": "The endosymbiotic theory",
+      "wrong": [
+        "The cell theory",
+        "The theory of spontaneous generation",
+        "The chromosome theory"
+      ],
+      "explanation": "Both organelles have their own DNA and a double membrane."
+    }
+  },
+  {
+    "category": "Клетка и биохемија",
+    "question": "Која научничка ја развила теоријата за ендосимбиоза во 1960-тите?",
+    "answer": "Лин Маргулис",
+    "wrong": [
+      "Барбара Мекклинток",
+      "Розалинд Френклин",
+      "Рејчел Карсон"
+    ],
+    "explanation": "Маргулис долго наидувала на отпор, но нејзината теорија денес е општо прифатена.",
+    "en": {
+      "question": "Which scientist developed the theory of endosymbiosis in the 1960s?",
+      "answer": "Lynn Margulis",
+      "wrong": [
+        "Barbara McClintock",
+        "Rosalind Franklin",
+        "Rachel Carson"
+      ],
+      "explanation": "Margulis met resistance for a long time, but her theory is generally accepted today."
+    }
+  },
+  {
+    "category": "Клетка и биохемија",
+    "question": "Колку молекули АТП, приближно, дава целосното разградување на една молекула глукоза во клеточното дишење?",
+    "answer": "Околу 30–38",
+    "wrong": [
+      "2",
+      "Околу 100",
+      "6"
+    ],
+    "explanation": "Само гликолизата, без кислород, дава 2 молекули АТП.",
+    "en": {
+      "question": "Roughly how many ATP molecules does the complete breakdown of one glucose molecule in cellular respiration give?",
+      "answer": "About 30–38",
+      "wrong": [
+        "2",
+        "About 100",
+        "6"
+      ],
+      "explanation": "Glycolysis alone, without oxygen, gives 2 ATP molecules."
+    }
+  },
+  {
+    "category": "Клетка и биохемија",
+    "question": "Во кој дел од клетката се одвива гликолизата?",
+    "answer": "Во цитоплазмата",
+    "wrong": [
+      "Во митохондријата",
+      "Во јадрото",
+      "Во хлоропластот"
+    ],
+    "explanation": "Гликолизата е првата фаза од разградувањето на глукозата и не бара кислород.",
+    "en": {
+      "question": "In which part of the cell does glycolysis take place?",
+      "answer": "In the cytoplasm",
+      "wrong": [
+        "In the mitochondrion",
+        "In the nucleus",
+        "In the chloroplast"
+      ],
+      "explanation": "Glycolysis is the first stage in the breakdown of glucose and does not need oxygen."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Кои се четирите бази во ДНК?",
+    "answer": "Аденин, тимин, гванин и цитозин",
+    "wrong": [
+      "Аденин, урацил, гванин и цитозин",
+      "Аланин, тирозин, глицин и цистеин",
+      "Аденин, тимин, глукоза и цитозин"
+    ],
+    "explanation": "Во РНК наместо тимин се наоѓа урацил.",
+    "en": {
+      "question": "What are the four bases in DNA?",
+      "answer": "Adenine, thymine, guanine and cytosine",
+      "wrong": [
+        "Adenine, uracil, guanine and cytosine",
+        "Alanine, tyrosine, glycine and cysteine",
+        "Adenine, thymine, glucose and cytosine"
+      ],
+      "explanation": "In RNA there is uracil instead of thymine."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Со која база секогаш се спарува аденинот во ДНК?",
+    "answer": "Тимин",
+    "wrong": [
+      "Гванин",
+      "Цитозин",
+      "Урацил"
+    ],
+    "explanation": "Гванинот, пак, се спарува со цитозинот.",
+    "en": {
+      "question": "With which base does adenine always pair in DNA?",
+      "answer": "Thymine",
+      "wrong": [
+        "Guanine",
+        "Cytosine",
+        "Uracil"
+      ],
+      "explanation": "Guanine, on the other hand, pairs with cytosine."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Која британска научничка со рентгенски снимки („Фотографија 51“) придонела за откривањето на структурата на ДНК?",
+    "answer": "Розалинд Френклин",
+    "wrong": [
+      "Дороти Хоџкин",
+      "Марија Кири",
+      "Џејн Гудол"
+    ],
+    "explanation": "Вотсон, Крик и Вилкинс ја добија Нобеловата награда во 1962 година, по смртта на Френклин.",
+    "en": {
+      "question": "Which British scientist contributed to the discovery of the structure of DNA with X-ray images (\"Photo 51\")?",
+      "answer": "Rosalind Franklin",
+      "wrong": [
+        "Dorothy Hodgkin",
+        "Marie Curie",
+        "Jane Goodall"
+      ],
+      "explanation": "Watson, Crick and Wilkins received the Nobel Prize in 1962, after Franklin's death."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Колку базни парови има приближно во човечкиот геном?",
+    "answer": "Околу 3 милијарди",
+    "wrong": [
+      "Околу 3 милиони",
+      "Околу 30.000",
+      "Околу 300 милијарди"
+    ],
+    "explanation": "Проектот за човечкиот геном е завршен во 2003 година.",
+    "en": {
+      "question": "Roughly how many base pairs are there in the human genome?",
+      "answer": "About 3 billion",
+      "wrong": [
+        "About 3 million",
+        "About 30,000",
+        "About 300 billion"
+      ],
+      "explanation": "The Human Genome Project was completed in 2003."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Како се вика процесот во кој генот од ДНК се препишува во РНК?",
+    "answer": "Транскрипција",
+    "wrong": [
+      "Транслација",
+      "Репликација",
+      "Рекомбинација"
+    ],
+    "explanation": "Потоа, при транслацијата, РНК на рибозомите се преведува во протеин.",
+    "en": {
+      "question": "What is the process in which a gene is copied from DNA into RNA called?",
+      "answer": "Transcription",
+      "wrong": [
+        "Translation",
+        "Replication",
+        "Recombination"
+      ],
+      "explanation": "Then, during translation, the RNA is translated into a protein on the ribosomes."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Колку нуклеотиди сочинуваат еден кодон од генетскиот код?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "Постојат 64 кодони, кои кодираат 20 аминокиселини и сигнали за крај.",
+    "en": {
+      "question": "How many nucleotides make up one codon of the genetic code?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "1"
+      ],
+      "explanation": "There are 64 codons, which code for 20 amino acids and stop signals."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Кој метод за уредување гени им донесе на Емануел Шарпентие и Џенифер Дудна Нобелова награда за хемија во 2020 година?",
+    "answer": "CRISPR-Cas9",
+    "wrong": [
+      "PCR",
+      "Секвенционирање по Сангер",
+      "Гел-електрофореза"
+    ],
+    "explanation": "Методот овозможува прецизно „сечење“ на ДНК на точно одредено место.",
+    "en": {
+      "question": "Which gene-editing method brought Emmanuelle Charpentier and Jennifer Doudna the Nobel Prize in Chemistry in 2020?",
+      "answer": "CRISPR-Cas9",
+      "wrong": [
+        "PCR",
+        "Sanger sequencing",
+        "Gel electrophoresis"
+      ],
+      "explanation": "The method makes it possible to \"cut\" DNA precisely at an exact place."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Кој метод, измислен од Кери Мулис, овозможува брзо умножување на мал дел од ДНК?",
+    "answer": "PCR (полимеразна верижна реакција)",
+    "wrong": [
+      "CRISPR",
+      "Гел-електрофореза",
+      "Клонирање"
+    ],
+    "explanation": "Мулис ја добил Нобеловата награда за хемија за 1993 година.",
+    "en": {
+      "question": "Which method, invented by Kary Mullis, allows a small piece of DNA to be copied quickly?",
+      "answer": "PCR (polymerase chain reaction)",
+      "wrong": [
+        "CRISPR",
+        "Gel electrophoresis",
+        "Cloning"
+      ],
+      "explanation": "Mullis received the Nobel Prize in Chemistry for 1993."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Кое генетско нарушување е предизвикано од трет примерок на хромозомот 21?",
+    "answer": "Даунов синдром",
+    "wrong": [
+      "Тарнеров синдром",
+      "Хемофилија",
+      "Далтонизам"
+    ],
+    "explanation": "Нарушувањето се вика и тризомија 21.",
+    "en": {
+      "question": "Which genetic disorder is caused by a third copy of chromosome 21?",
+      "answer": "Down syndrome",
+      "wrong": [
+        "Turner syndrome",
+        "Haemophilia",
+        "Colour blindness"
+      ],
+      "explanation": "The disorder is also called trisomy 21."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Зошто далтонизмот и хемофилијата се почести кај мажите?",
+    "answer": "Генот е на X-хромозомот, а мажите имаат само еден X-хромозом",
+    "wrong": [
+      "Генот е на Y-хромозомот",
+      "Мажите имаат повеќе хромозоми",
+      "Се пренесуваат само од таткото"
+    ],
+    "explanation": "Кај жените вториот X-хромозом често има здрава копија од генот.",
+    "en": {
+      "question": "Why are colour blindness and haemophilia more common in men?",
+      "answer": "The gene is on the X chromosome, and men have only one X chromosome",
+      "wrong": [
+        "The gene is on the Y chromosome",
+        "Men have more chromosomes",
+        "They are passed on only by the father"
+      ],
+      "explanation": "In women the second X chromosome often has a healthy copy of the gene."
+    }
+  },
+  {
+    "category": "Генетика",
+    "question": "Како се вика особината што се изразува само кога организмот има две исти копии од генот?",
+    "answer": "Рецесивна",
+    "wrong": [
+      "Доминантна",
+      "Кодоминантна",
+      "Полигенска"
+    ],
+    "explanation": "Доминантната особина се изразува и кога има само една копија од генот.",
+    "en": {
+      "question": "What is a trait that is expressed only when the organism has two identical copies of the gene called?",
+      "answer": "Recessive",
+      "wrong": [
+        "Dominant",
+        "Codominant",
+        "Polygenic"
+      ],
+      "explanation": "A dominant trait is expressed even when there is only one copy of the gene."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "На кои острови Дарвин ги проучувал зебите со различни клунови?",
+    "answer": "На Галапагоските Острови",
+    "wrong": [
+      "На Хавајските Острови",
+      "На Канарските Острови",
+      "На Мадагаскар"
+    ],
+    "explanation": "Дарвин ги посетил островите во 1835 година со бродот „Бигл“.",
+    "en": {
+      "question": "On which islands did Darwin study finches with different beaks?",
+      "answer": "The Galápagos Islands",
+      "wrong": [
+        "The Hawaiian Islands",
+        "The Canary Islands",
+        "Madagascar"
+      ],
+      "explanation": "Darwin visited the islands in 1835 on the ship \"Beagle\"."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Кој научник, независно од Дарвин, дошол до идејата за природен избор?",
+    "answer": "Алфред Расел Валас",
+    "wrong": [
+      "Жан-Батист Ламарк",
+      "Грегор Мендел",
+      "Томас Хаксли"
+    ],
+    "explanation": "Дарвин и Валас ги претставиле своите идеи заедно во 1858 година.",
+    "en": {
+      "question": "Which scientist arrived at the idea of natural selection independently of Darwin?",
+      "answer": "Alfred Russel Wallace",
+      "wrong": [
+        "Jean-Baptiste Lamarck",
+        "Gregor Mendel",
+        "Thomas Huxley"
+      ],
+      "explanation": "Darwin and Wallace presented their ideas together in 1858."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Кој научник тврдел дека особините стекнати во текот на животот се пренесуваат на потомството?",
+    "answer": "Жан-Батист Ламарк",
+    "wrong": [
+      "Чарлс Дарвин",
+      "Грегор Мендел",
+      "Карл Лине"
+    ],
+    "explanation": "Познат е неговиот пример за жирафата што со генерации го истегнувала вратот.",
+    "en": {
+      "question": "Which scientist claimed that traits acquired during life are passed on to offspring?",
+      "answer": "Jean-Baptiste Lamarck",
+      "wrong": [
+        "Charles Darwin",
+        "Gregor Mendel",
+        "Carl Linnaeus"
+      ],
+      "explanation": "His example of the giraffe stretching its neck over generations is well known."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "На кој вид припаѓа фосилот „Луси“, откриен во Етиопија во 1974 година?",
+    "answer": "Australopithecus afarensis",
+    "wrong": [
+      "Homo erectus",
+      "Homo neanderthalensis",
+      "Homo habilis"
+    ],
+    "explanation": "Луси живеела пред околу 3,2 милиони години.",
+    "en": {
+      "question": "To which species does the fossil \"Lucy\", discovered in Ethiopia in 1974, belong?",
+      "answer": "Australopithecus afarensis",
+      "wrong": [
+        "Homo erectus",
+        "Homo neanderthalensis",
+        "Homo habilis"
+      ],
+      "explanation": "Lucy lived about 3.2 million years ago."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Кој научник го вовел двојното латинско именување на видовите (род и вид)?",
+    "answer": "Карл Лине",
+    "wrong": [
+      "Чарлс Дарвин",
+      "Жорж Кивје",
+      "Аристотел"
+    ],
+    "explanation": "Неговото дело „Систем на природата“ (Systema Naturae) првпат е објавено во 1735 година.",
+    "en": {
+      "question": "Which scientist introduced the two-part Latin naming of species (genus and species)?",
+      "answer": "Carl Linnaeus",
+      "wrong": [
+        "Charles Darwin",
+        "Georges Cuvier",
+        "Aristotle"
+      ],
+      "explanation": "His work \"The System of Nature\" (Systema Naturae) was first published in 1735."
+    }
+  },
+  {
+    "category": "Еволуција",
+    "question": "Кога приближно исчезнале диносаурусите (освен предците на птиците)?",
+    "answer": "Пред околу 66 милиони години",
+    "wrong": [
+      "Пред околу 6.000 години",
+      "Пред околу 650.000 години",
+      "Пред околу 660 милиони години"
+    ],
+    "explanation": "Се смета дека главна причина бил ударот на астероид кај денешен Чиксулуб во Мексико.",
+    "en": {
+      "question": "Roughly when did the dinosaurs die out (apart from the ancestors of birds)?",
+      "answer": "About 66 million years ago",
+      "wrong": [
+        "About 6,000 years ago",
+        "About 650,000 years ago",
+        "About 660 million years ago"
+      ],
+      "explanation": "The main cause is thought to have been the impact of an asteroid at today's Chicxulub in Mexico."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој дел од мозокот главно управува со рамнотежата и координацијата на движењата?",
+    "answer": "Малиот мозок",
+    "wrong": [
+      "Продолжениот мозок",
+      "Таламусот",
+      "Хипокампусот"
+    ],
+    "explanation": "Малиот мозок се наоѓа во задниот долен дел од главата.",
+    "en": {
+      "question": "Which part of the brain mainly controls balance and the coordination of movement?",
+      "answer": "The cerebellum",
+      "wrong": [
+        "The medulla oblongata",
+        "The thalamus",
+        "The hippocampus"
+      ],
+      "explanation": "The cerebellum is in the lower back part of the head."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој дел од мозокот е клучен за создавање нови сеќавања?",
+    "answer": "Хипокампусот",
+    "wrong": [
+      "Малиот мозок",
+      "Хипофизата",
+      "Продолжениот мозок"
+    ],
+    "explanation": "Името доаѓа од грчкиот збор за морско коњче, на кое личи по облик.",
+    "en": {
+      "question": "Which part of the brain is key to forming new memories?",
+      "answer": "The hippocampus",
+      "wrong": [
+        "The cerebellum",
+        "The pituitary gland",
+        "The medulla oblongata"
+      ],
+      "explanation": "The name comes from the Greek word for seahorse, which it resembles in shape."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Која жлезда се нарекува „главна жлезда“ затоа што управува со другите жлезди?",
+    "answer": "Хипофизата",
+    "wrong": [
+      "Штитната жлезда",
+      "Епифизата",
+      "Тимусот"
+    ],
+    "explanation": "Хипофизата го лачи и хормонот за раст.",
+    "en": {
+      "question": "Which gland is called the \"master gland\" because it controls the other glands?",
+      "answer": "The pituitary gland",
+      "wrong": [
+        "The thyroid gland",
+        "The pineal gland",
+        "The thymus"
+      ],
+      "explanation": "The pituitary gland also releases growth hormone."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој хормон го регулира ритамот на спиењето и будењето?",
+    "answer": "Мелатонин",
+    "wrong": [
+      "Кортизол",
+      "Тироксин",
+      "Инсулин"
+    ],
+    "explanation": "Мелатонинот го лачи епифизата, главно ноќе.",
+    "en": {
+      "question": "Which hormone regulates the rhythm of sleeping and waking?",
+      "answer": "Melatonin",
+      "wrong": [
+        "Cortisol",
+        "Thyroxine",
+        "Insulin"
+      ],
+      "explanation": "Melatonin is released by the pineal gland, mainly at night."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Во кои клетки се создава инсулинот?",
+    "answer": "Во бета-клетките на Лангерхансовите острови во панкреасот",
+    "wrong": [
+      "Во алфа-клетките на панкреасот",
+      "Во клетките на црниот дроб",
+      "Во клетките на надбубрежните жлезди"
+    ],
+    "explanation": "Алфа-клетките го лачат глукагонот, хормонот што го зголемува шеќерот во крвта.",
+    "en": {
+      "question": "In which cells is insulin made?",
+      "answer": "In the beta cells of the islets of Langerhans in the pancreas",
+      "wrong": [
+        "In the alpha cells of the pancreas",
+        "In the cells of the liver",
+        "In the cells of the adrenal glands"
+      ],
+      "explanation": "Alpha cells release glucagon, the hormone that raises blood sugar."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Како се вика основната функционална единица на бубрегот?",
+    "answer": "Нефрон",
+    "wrong": [
+      "Неврон",
+      "Алвеола",
+      "Миофибрила"
+    ],
+    "explanation": "Секој бубрег има околу еден милион нефрони.",
+    "en": {
+      "question": "What is the basic functional unit of the kidney called?",
+      "answer": "Nephron",
+      "wrong": [
+        "Neuron",
+        "Alveolus",
+        "Myofibril"
+      ],
+      "explanation": "Each kidney has about one million nephrons."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Колку е долго тенкото црево кај возрасен човек, приближно?",
+    "answer": "Околу 6–7 m",
+    "wrong": [
+      "Околу 1 m",
+      "Околу 20 m",
+      "Околу 50 cm"
+    ],
+    "explanation": "Во тенкото црево се апсорбира најголемиот дел од хранливите материи.",
+    "en": {
+      "question": "Roughly how long is an adult's small intestine?",
+      "answer": "About 6–7 m",
+      "wrong": [
+        "About 1 m",
+        "About 20 m",
+        "About 50 cm"
+      ],
+      "explanation": "Most nutrients are absorbed in the small intestine."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кои клетки на имунолошкиот систем создаваат антитела?",
+    "answer": "B-лимфоцитите",
+    "wrong": [
+      "T-лимфоцитите",
+      "Еритроцитите",
+      "Тромбоцитите"
+    ],
+    "explanation": "Активираните B-лимфоцити се претвораат во плазма-клетки што лачат антитела.",
+    "en": {
+      "question": "Which cells of the immune system produce antibodies?",
+      "answer": "B lymphocytes",
+      "wrong": [
+        "T lymphocytes",
+        "Erythrocytes",
+        "Thrombocytes"
+      ],
+      "explanation": "Activated B lymphocytes turn into plasma cells that release antibodies."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој хирург ја извел првата трансплантација на срце од човек на човек, во 1967 година?",
+    "answer": "Кристијан Барнард",
+    "wrong": [
+      "Мајкл Дебејки",
+      "Џозеф Листер",
+      "Норман Шамвеј"
+    ],
+    "explanation": "Операцијата е изведена во Кејптаун, во Јужна Африка.",
+    "en": {
+      "question": "Which surgeon performed the first human-to-human heart transplant, in 1967?",
+      "answer": "Christiaan Barnard",
+      "wrong": [
+        "Michael DeBakey",
+        "Joseph Lister",
+        "Norman Shumway"
+      ],
+      "explanation": "The operation was performed in Cape Town, South Africa."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој англиски лекар во 1628 година го опишал кружењето на крвта низ телото?",
+    "answer": "Вилијам Харви",
+    "wrong": [
+      "Едвард Џенер",
+      "Андреас Везалиус",
+      "Гален"
+    ],
+    "explanation": "Харви покажал дека срцето ја пумпа крвта во затворен круг.",
+    "en": {
+      "question": "Which English physician described the circulation of the blood through the body in 1628?",
+      "answer": "William Harvey",
+      "wrong": [
+        "Edward Jenner",
+        "Andreas Vesalius",
+        "Galen"
+      ],
+      "explanation": "Harvey showed that the heart pumps blood in a closed circuit."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој лекар ја создал првата вакцина, против големите сипаници, со материјал од кравји сипаници?",
+    "answer": "Едвард Џенер",
+    "wrong": [
+      "Луј Пастер",
+      "Роберт Кох",
+      "Џонас Салк"
+    ],
+    "explanation": "Зборот вакцина доаѓа од латинскиот збор vacca, што значи крава.",
+    "en": {
+      "question": "Which physician created the first vaccine, against smallpox, using material from cowpox?",
+      "answer": "Edward Jenner",
+      "wrong": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Jonas Salk"
+      ],
+      "explanation": "The word vaccine comes from the Latin word vacca, meaning cow."
+    }
+  },
+  {
+    "category": "Човечко тело",
+    "question": "Кој германски лекар во 1882 година ја открил бактеријата што предизвикува туберкулоза?",
+    "answer": "Роберт Кох",
+    "wrong": [
+      "Луј Пастер",
+      "Паул Ерлих",
+      "Рудолф Вирхов"
+    ],
+    "explanation": "Кох ја добил Нобеловата награда за физиологија или медицина за 1905 година.",
+    "en": {
+      "question": "Which German physician discovered the bacterium that causes tuberculosis in 1882?",
+      "answer": "Robert Koch",
+      "wrong": [
+        "Louis Pasteur",
+        "Paul Ehrlich",
+        "Rudolf Virchow"
+      ],
+      "explanation": "Koch received the Nobel Prize in Physiology or Medicine for 1905."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Во кој дел од фотосинтезата јаглерод диоксидот се врзува во шеќер?",
+    "answer": "Во Калвиновиот циклус",
+    "wrong": [
+      "Во гликолизата",
+      "Во Кребсовиот циклус",
+      "Во фотолизата на водата"
+    ],
+    "explanation": "Калвиновиот циклус се одвива во стромата на хлоропластот.",
+    "en": {
+      "question": "In which part of photosynthesis is carbon dioxide fixed into sugar?",
+      "answer": "In the Calvin cycle",
+      "wrong": [
+        "In glycolysis",
+        "In the Krebs cycle",
+        "In the photolysis of water"
+      ],
+      "explanation": "The Calvin cycle takes place in the stroma of the chloroplast."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Од која молекула потекнува кислородот што се ослободува при фотосинтезата?",
+    "answer": "Од водата",
+    "wrong": [
+      "Од јаглерод диоксидот",
+      "Од глукозата",
+      "Од хлорофилот"
+    ],
+    "explanation": "Тоа е докажано во 1940-тите со опити со изотопот кислород-18.",
+    "en": {
+      "question": "From which molecule does the oxygen released in photosynthesis come?",
+      "answer": "Water",
+      "wrong": [
+        "Carbon dioxide",
+        "Glucose",
+        "Chlorophyll"
+      ],
+      "explanation": "This was proven in the 1940s in experiments with the isotope oxygen-18."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кој растителен хормон го поттикнува зреењето на плодовите?",
+    "answer": "Етилен",
+    "wrong": [
+      "Ауксин",
+      "Гиберелин",
+      "Цитокинин"
+    ],
+    "explanation": "Затоа зрелите банани го забрзуваат зреењето на другото овошје во близина.",
+    "en": {
+      "question": "Which plant hormone stimulates the ripening of fruit?",
+      "answer": "Ethylene",
+      "wrong": [
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin"
+      ],
+      "explanation": "That is why ripe bananas speed up the ripening of other fruit nearby."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кое растение има најголем поединечен цвет на светот?",
+    "answer": "Рафлезија (Rafflesia arnoldii)",
+    "wrong": [
+      "Титан арум",
+      "Лотос",
+      "Сончоглед"
+    ],
+    "explanation": "Цветот може да има пречник од околу 1 m и мириса на расипано месо; титан арумот има најголемо соцветие.",
+    "en": {
+      "question": "Which plant has the largest single flower in the world?",
+      "answer": "Rafflesia (Rafflesia arnoldii)",
+      "wrong": [
+        "Titan arum",
+        "Lotus",
+        "Sunflower"
+      ],
+      "explanation": "The flower can have a diameter of about 1 m and smells of rotten meat; the titan arum has the largest unbranched inflorescence."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Како се викаат микроскопските отвори на листовите низ кои растението разменува гасови?",
+    "answer": "Стоми",
+    "wrong": [
+      "Лентицели",
+      "Ксилем",
+      "Флоем"
+    ],
+    "explanation": "Стомите се отвораат и се затвораат со помош на две клетки-чуварки.",
+    "en": {
+      "question": "What are the microscopic openings on leaves through which a plant exchanges gases called?",
+      "answer": "Stomata",
+      "wrong": [
+        "Lenticels",
+        "Xylem",
+        "Phloem"
+      ],
+      "explanation": "Stomata open and close with the help of two guard cells."
+    }
+  },
+  {
+    "category": "Растенија",
+    "question": "Кое спроводно ткиво ја пренесува водата од корените кон листовите?",
+    "answer": "Ксилем",
+    "wrong": [
+      "Флоем",
+      "Епидермис",
+      "Камбиум"
+    ],
+    "explanation": "Флоемот, пак, ги пренесува шеќерите од листовите кон другите делови.",
+    "en": {
+      "question": "Which conducting tissue carries water from the roots to the leaves?",
+      "answer": "Xylem",
+      "wrong": [
+        "Phloem",
+        "Epidermis",
+        "Cambium"
+      ],
+      "explanation": "Phloem, on the other hand, carries sugars from the leaves to the other parts."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое животно може да се врати во млада фаза од својот живот, па го нарекуваат „бесмртно“?",
+    "answer": "Медузата Turritopsis dohrnii",
+    "wrong": [
+      "Морската ѕвезда",
+      "Тардиградот",
+      "Аксолотлот"
+    ],
+    "explanation": "По стрес или старост оваа медуза може повторно да се претвори во полип.",
+    "en": {
+      "question": "Which animal can return to an earlier stage of its life and is therefore called \"immortal\"?",
+      "answer": "The jellyfish Turritopsis dohrnii",
+      "wrong": [
+        "The starfish",
+        "The tardigrade",
+        "The axolotl"
+      ],
+      "explanation": "After stress or in old age, this jellyfish can turn back into a polyp."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кои микроскопски животни преживеале директна изложеност на вакуумот и зрачењето во вселената?",
+    "answer": "Тардиградите (водните мечиња)",
+    "wrong": [
+      "Амебите",
+      "Мравките",
+      "Комарците"
+    ],
+    "explanation": "Тардиградите преживеале изложеност во вселената на мисијата FOTON-M3 во 2007 година.",
+    "en": {
+      "question": "Which microscopic animals have survived direct exposure to the vacuum and radiation of space?",
+      "answer": "Tardigrades (water bears)",
+      "wrong": [
+        "Amoebas",
+        "Ants",
+        "Mosquitoes"
+      ],
+      "explanation": "Tardigrades survived exposure in space on the FOTON-M3 mission in 2007."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Која риба, сметана за изумрена милиони години, е пронајдена жива кај Јужна Африка во 1938 година?",
+    "answer": "Целакант",
+    "wrong": [
+      "Ајкула-чекан",
+      "Есетра",
+      "Пирана"
+    ],
+    "explanation": "Целакантот се нарекува „жив фосил“.",
+    "en": {
+      "question": "Which fish, thought to have been extinct for millions of years, was found alive off South Africa in 1938?",
+      "answer": "Coelacanth",
+      "wrong": [
+        "Hammerhead shark",
+        "Sturgeon",
+        "Piranha"
+      ],
+      "explanation": "The coelacanth is called a \"living fossil\"."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кој цицач има најголем мозок?",
+    "answer": "Кашалотот",
+    "wrong": [
+      "Синиот кит",
+      "Африканскиот слон",
+      "Човекот"
+    ],
+    "explanation": "Мозокот на кашалотот тежи околу 7–8 kg.",
+    "en": {
+      "question": "Which mammal has the largest brain?",
+      "answer": "The sperm whale",
+      "wrong": [
+        "The blue whale",
+        "The African elephant",
+        "The human"
+      ],
+      "explanation": "The brain of a sperm whale weighs about 7–8 kg."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кој 'рбетник е најдолговечен според денешните сознанија?",
+    "answer": "Гренландската ајкула",
+    "wrong": [
+      "Галапагоската желка",
+      "Гренландскиот кит",
+      "Африканскиот слон"
+    ],
+    "explanation": "Студија од 2016 година процени дека некои гренландски ајкули се стари и околу 400 години.",
+    "en": {
+      "question": "Which vertebrate lives the longest according to current knowledge?",
+      "answer": "The Greenland shark",
+      "wrong": [
+        "The Galápagos tortoise",
+        "The bowhead whale",
+        "The African elephant"
+      ],
+      "explanation": "A 2016 study estimated that some Greenland sharks are about 400 years old."
+    }
+  },
+  {
+    "category": "Животни",
+    "question": "Кое животно има најголеми очи?",
+    "answer": "Колосалната лигња",
+    "wrong": [
+      "Синиот кит",
+      "Бувот",
+      "Нојот"
+    ],
+    "explanation": "Окото на колосалната лигња може да има пречник од околу 27 cm.",
+    "en": {
+      "question": "Which animal has the largest eyes?",
+      "answer": "The colossal squid",
+      "wrong": [
+        "The blue whale",
+        "The owl",
+        "The ostrich"
+      ],
+      "explanation": "The eye of the colossal squid can have a diameter of about 27 cm."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Која научничка со книгата „Тивка пролет“ (1962) предупреди за штетноста на пестицидот DDT?",
+    "answer": "Рејчел Карсон",
+    "wrong": [
+      "Џејн Гудол",
+      "Дајан Фоси",
+      "Лин Маргулис"
+    ],
+    "explanation": "Книгата се смета за почеток на модерното еколошко движење.",
+    "en": {
+      "question": "Which scientist warned of the harm caused by the pesticide DDT in the book \"Silent Spring\" (1962)?",
+      "answer": "Rachel Carson",
+      "wrong": [
+        "Jane Goodall",
+        "Dian Fossey",
+        "Lynn Margulis"
+      ],
+      "explanation": "The book is considered the beginning of the modern environmental movement."
+    }
+  },
+  {
+    "category": "Екологија",
+    "question": "Која приматологинка со децении ги проучувала шимпанзата во Гомбе, Танзанија?",
+    "answer": "Џејн Гудол",
+    "wrong": [
+      "Дајан Фоси",
+      "Бируте Галдикас",
+      "Рејчел Карсон"
+    ],
+    "explanation": "Гудол открила дека шимпанзата прават и користат алатки; Фоси ги проучувала горилите, а Галдикас орангутаните.",
+    "en": {
+      "question": "Which primatologist studied the chimpanzees of Gombe, Tanzania, for decades?",
+      "answer": "Jane Goodall",
+      "wrong": [
+        "Dian Fossey",
+        "Biruté Galdikas",
+        "Rachel Carson"
+      ],
+      "explanation": "Goodall discovered that chimpanzees make and use tools; Fossey studied gorillas, and Galdikas orangutans."
+    }
+  }
+]

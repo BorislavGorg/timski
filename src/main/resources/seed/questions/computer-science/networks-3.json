@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Подмрежување",
+    "question": "Колку употребливи адреси има мрежа /26?",
+    "answer": "62",
+    "wrong": [
+      "64",
+      "30",
+      "126"
+    ],
+    "explanation": "Остануваат 6 бита: 2⁶ − 2 = 62.",
+    "en": {
+      "question": "How many usable addresses does a /26 network have?",
+      "answer": "62",
+      "wrong": [
+        "64",
+        "30",
+        "126"
+      ],
+      "explanation": "6 bits remain: 2⁶ − 2 = 62."
+    }
+  },
+  {
+    "category": "Подмрежување",
+    "question": "Која е мрежната адреса за 192.168.10.77/27?",
+    "answer": "192.168.10.64",
+    "wrong": [
+      "192.168.10.72",
+      "192.168.10.0",
+      "192.168.10.96"
+    ],
+    "explanation": "Блоковите се по 32 адреси: 0, 32, 64, 96; 77 паѓа во блокот што почнува со 64.",
+    "en": {
+      "question": "What is the network address for 192.168.10.77/27?",
+      "answer": "192.168.10.64",
+      "wrong": [
+        "192.168.10.72",
+        "192.168.10.0",
+        "192.168.10.96"
+      ],
+      "explanation": "Blocks have 32 addresses: 0, 32, 64, 96; 77 falls in the block starting at 64."
+    }
+  },
+  {
+    "category": "Подмрежување",
+    "question": "Која е broadcast-адресата на 10.0.0.128/25?",
+    "answer": "10.0.0.255",
+    "wrong": [
+      "10.0.0.127",
+      "10.0.0.129",
+      "10.0.1.255"
+    ],
+    "explanation": "Блокот опфаќа 128 адреси, од 128 до 255.",
+    "en": {
+      "question": "What is the broadcast address of 10.0.0.128/25?",
+      "answer": "10.0.0.255",
+      "wrong": [
+        "10.0.0.127",
+        "10.0.0.129",
+        "10.0.1.255"
+      ],
+      "explanation": "The block covers 128 addresses, from 128 to 255."
+    }
+  },
+  {
+    "category": "Подмрежување",
+    "question": "Потребна е мрежа за 50 уреди со најмало трошење адреси. Кој префикс се избира?",
+    "answer": "/26",
+    "wrong": [
+      "/27",
+      "/25",
+      "/24"
+    ],
+    "explanation": "/27 дава само 30 адреси, а /26 дава 62.",
+    "en": {
+      "question": "You need a network for 50 devices with the least waste. Which prefix do you choose?",
+      "answer": "/26",
+      "wrong": [
+        "/27",
+        "/25",
+        "/24"
+      ],
+      "explanation": "/27 gives only 30 addresses, while /26 gives 62."
+    }
+  },
+  {
+    "category": "Подмрежување",
+    "question": "На колку мрежи /28 може да се подели една мрежа /24?",
+    "answer": "16",
+    "wrong": [
+      "4",
+      "8",
+      "28"
+    ],
+    "explanation": "Се позајмуваат 4 бита: 2⁴ = 16.",
+    "en": {
+      "question": "Into how many /28 networks can one /24 be split?",
+      "answer": "16",
+      "wrong": [
+        "4",
+        "8",
+        "28"
+      ],
+      "explanation": "4 bits are borrowed: 2⁴ = 16."
+    }
+  },
+  {
+    "category": "Подмрежување",
+    "question": "Која маска одговара на /20?",
+    "answer": "255.255.240.0",
+    "wrong": [
+      "255.255.255.240",
+      "255.255.0.0",
+      "255.255.248.0"
+    ],
+    "explanation": "Третиот октет има 4 единици: 11110000 = 240.",
+    "en": {
+      "question": "Which mask corresponds to /20?",
+      "answer": "255.255.240.0",
+      "wrong": [
+        "255.255.255.240",
+        "255.255.0.0",
+        "255.255.248.0"
+      ],
+      "explanation": "The third octet has 4 ones: 11110000 = 240."
+    }
+  },
+  {
+    "category": "Подмрежување",
+    "question": "Табелата има правци 10.0.0.0/8 и 10.1.0.0/16. Каде оди пакет за 10.1.2.3?",
+    "answer": "По /16, бидејќи префиксот е подолг",
+    "wrong": [
+      "По /8, бидејќи опфаќа повеќе адреси",
+      "По двата правци одеднаш",
+      "Се отфрла поради судир"
+    ],
+    "explanation": "Рутерите го избираат најконкретниот (најдолгиот) префикс.",
+    "en": {
+      "question": "A table has routes 10.0.0.0/8 and 10.1.0.0/16. Where does a packet for 10.1.2.3 go?",
+      "answer": "Along the /16, because the prefix is longer",
+      "wrong": [
+        "Along the /8, because it covers more addresses",
+        "Along both routes at once",
+        "It is dropped because of a conflict"
+      ],
+      "explanation": "Routers choose the most specific (longest) prefix."
+    }
+  },
+  {
+    "category": "Подмрежување",
+    "question": "Кој правец ги обединува 192.168.0.0/24, 192.168.1.0/24, 192.168.2.0/24 и 192.168.3.0/24?",
+    "answer": "192.168.0.0/22",
+    "wrong": [
+      "192.168.0.0/23",
+      "192.168.0.0/21",
+      "192.168.0.0/16"
+    ],
+    "explanation": "Четири мрежи значат два бита помалку: 24 − 2 = 22.",
+    "en": {
+      "question": "Which route summarises 192.168.0.0/24, 192.168.1.0/24, 192.168.2.0/24 and 192.168.3.0/24?",
+      "answer": "192.168.0.0/22",
+      "wrong": [
+        "192.168.0.0/23",
+        "192.168.0.0/21",
+        "192.168.0.0/16"
+      ],
+      "explanation": "Four networks mean two bits fewer: 24 − 2 = 22."
+    }
+  },
+  {
+    "category": "Подмрежување",
+    "question": "Како се скратува 2001:0db8:0000:0000:0000:0000:0000:0001?",
+    "answer": "2001:db8::1",
+    "wrong": [
+      "2001:db8:1",
+      "2001::db8::1",
+      "2001:db8:0:1"
+    ],
+    "explanation": "Со „::“ се заменува една низа нули, и тоа само еднаш во адресата.",
+    "en": {
+      "question": "How is 2001:0db8:0000:0000:0000:0000:0000:0001 shortened?",
+      "answer": "2001:db8::1",
+      "wrong": [
+        "2001:db8:1",
+        "2001::db8::1",
+        "2001:db8:0:1"
+      ],
+      "explanation": "\"::\" replaces one run of zeros and may appear only once in an address."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Кој протокол го насочува сообраќајот меѓу интернет-операторите?",
+    "answer": "BGP",
+    "wrong": [
+      "OSPF",
+      "RIP",
+      "DHCP"
+    ],
+    "explanation": "Со погрешно објавени правци веќе се случиле големи прекини на познати услуги.",
+    "en": {
+      "question": "Which protocol handles routing between internet providers?",
+      "answer": "BGP",
+      "wrong": [
+        "OSPF",
+        "RIP",
+        "DHCP"
+      ],
+      "explanation": "Wrongly announced routes have already caused major outages of well-known services."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Каков алгоритам користи OSPF за најкратки патишта?",
+    "answer": "Дијкстра",
+    "wrong": [
+      "Белман-Форд",
+      "Крускал",
+      "Бинарно пребарување"
+    ],
+    "explanation": "OSPF е протокол со состојба на врски: секој рутер ја знае целата мапа.",
+    "en": {
+      "question": "Which algorithm does OSPF use for shortest paths?",
+      "answer": "Dijkstra",
+      "wrong": [
+        "Bellman–Ford",
+        "Kruskal",
+        "Binary search"
+      ],
+      "explanation": "OSPF is a link-state protocol: each router knows the whole map."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Што е најголем број скокови кај RIP?",
+    "answer": "15",
+    "wrong": [
+      "30",
+      "64",
+      "255"
+    ],
+    "explanation": "16 значи „недостапно“, па RIP не е за големи мрежи.",
+    "en": {
+      "question": "What is the maximum number of hops in RIP?",
+      "answer": "15",
+      "wrong": [
+        "30",
+        "64",
+        "255"
+      ],
+      "explanation": "16 means \"unreachable\", so RIP is not for large networks."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Кој проблем се јавува кај протоколите со вектор на растојание по прекин на врска?",
+    "answer": "Броење до бесконечност",
+    "wrong": [
+      "Тројно ракување",
+      "Фрагментација",
+      "Скриен јазол"
+    ],
+    "explanation": "Рутерите меѓусебно си кажуваат застарени правци; помага „split horizon“.",
+    "en": {
+      "question": "Which problem affects distance-vector protocols after a link fails?",
+      "answer": "Counting to infinity",
+      "wrong": [
+        "Three-way handshake",
+        "Fragmentation",
+        "The hidden node"
+      ],
+      "explanation": "Routers tell each other outdated routes; \"split horizon\" helps."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Што е автономен систем?",
+    "answer": "Група мрежи под заедничка управа со еден број (ASN)",
+    "wrong": [
+      "Рутер што работи без струја",
+      "Мрежа без ниту еден корисник",
+      "Програма за резервна копија"
+    ],
+    "explanation": "Операторите и големите компании имаат свои ASN.",
+    "en": {
+      "question": "What is an autonomous system?",
+      "answer": "A group of networks under one administration with a number (ASN)",
+      "wrong": [
+        "A router that works without power",
+        "A network with no users",
+        "A backup program"
+      ],
+      "explanation": "Providers and large companies have their own ASNs."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Што овозможува anycast?",
+    "answer": "Иста адреса на повеќе места, а корисникот оди кај најблиското",
+    "wrong": [
+      "Порака до сите уреди на светот",
+      "Една врска со два кабла",
+      "Испраќање без адреса"
+    ],
+    "explanation": "Така работат главните DNS-сервери и мрежите за испорака на содржини.",
+    "en": {
+      "question": "What does anycast allow?",
+      "answer": "One address in many places, with users reaching the nearest",
+      "wrong": [
+        "A message to every device in the world",
+        "One connection over two cables",
+        "Sending without an address"
+      ],
+      "explanation": "Root DNS servers and content delivery networks work this way."
+    }
+  },
+  {
+    "category": "TCP во длабочина",
+    "question": "Во „бавен почеток“ (slow start), како расте прозорецот за метеж?",
+    "answer": "Се удвојува по секој RTT",
+    "wrong": [
+      "За еден сегмент по секој RTT",
+      "Останува ист",
+      "Се намалува за половина"
+    ],
+    "explanation": "По прагот расте линеарно; почетокот е бавен само по вредност, а растот е експоненцијален.",
+    "en": {
+      "question": "In slow start, how does the congestion window grow?",
+      "answer": "It doubles every RTT",
+      "wrong": [
+        "By one segment every RTT",
+        "It stays the same",
+        "It halves"
+      ],
+      "explanation": "After the threshold it grows linearly; the start is slow only in value, the growth is exponential."
+    }
+  },
+  {
+    "category": "TCP во длабочина",
+    "question": "Прозорецот е 64 KB, а RTT е 100 ms. Колкав е најголемиот проток?",
+    "answer": "Околу 5 Mb/s",
+    "wrong": [
+      "Околу 64 Mb/s",
+      "Околу 100 Mb/s",
+      "Околу 0,6 Mb/s"
+    ],
+    "explanation": "64 KB · 8 / 0,1 s е околу 5,2 Mb/s, без оглед на капацитетот на врската.",
+    "en": {
+      "question": "The window is 64 KB and the RTT is 100 ms. What is the maximum throughput?",
+      "answer": "About 5 Mb/s",
+      "wrong": [
+        "About 64 Mb/s",
+        "About 100 Mb/s",
+        "About 0.6 Mb/s"
+      ],
+      "explanation": "64 KB · 8 / 0.1 s is about 5.2 Mb/s, whatever the link's capacity."
+    }
+  },
+  {
+    "category": "TCP во длабочина",
+    "question": "Зошто TCP реагира на три исти потврди (duplicate ACK)?",
+    "answer": "Тие значат дека сегмент веројатно е изгубен",
+    "wrong": [
+      "Тие ја затвораат врската",
+      "Тие бараат нова порта",
+      "Тие значат дека примачот е исклучен"
+    ],
+    "explanation": "Сегментот веднаш се праќа повторно, без чекање да истече времето.",
+    "en": {
+      "question": "Why does TCP react to three duplicate ACKs?",
+      "answer": "They suggest that a segment was lost",
+      "wrong": [
+        "They close the connection",
+        "They request a new port",
+        "They mean the receiver is off"
+      ],
+      "explanation": "The segment is resent at once, without waiting for the timeout."
+    }
+  },
+  {
+    "category": "TCP во длабочина",
+    "question": "Што е состојбата TIME_WAIT?",
+    "answer": "Чекање по затворање за да исчезнат задоцнети сегменти",
+    "wrong": [
+      "Чекање на корисникот да внесе лозинка",
+      "Пауза меѓу два пакета",
+      "Чекање на DNS-одговор"
+    ],
+    "explanation": "На сервер со многу кратки врски може да се потрошат портите.",
+    "en": {
+      "question": "What is the TIME_WAIT state?",
+      "answer": "Waiting after closing so that late segments disappear",
+      "wrong": [
+        "Waiting for the user to enter a password",
+        "A pause between two packets",
+        "Waiting for a DNS answer"
+      ],
+      "explanation": "A server with many short connections may run out of ports."
+    }
+  },
+  {
+    "category": "TCP во длабочина",
+    "question": "Кој напад испраќа многу SYN-пораки без да го заврши ракувањето?",
+    "answer": "SYN flood",
+    "wrong": [
+      "ARP spoofing",
+      "SQL-инјекција",
+      "Фишинг"
+    ],
+    "explanation": "Серверот чува полуотворени врски додека не му снема место; помагаат SYN-колачиња.",
+    "en": {
+      "question": "Which attack sends many SYN messages without completing the handshake?",
+      "answer": "SYN flood",
+      "wrong": [
+        "ARP spoofing",
+        "SQL injection",
+        "Phishing"
+      ],
+      "explanation": "The server keeps half-open connections until it runs out of room; SYN cookies help."
+    }
+  },
+  {
+    "category": "TCP во длабочина",
+    "question": "Што ја разликува една TCP-врска од друга на ист сервер?",
+    "answer": "Четворката: двете IP-адреси и двете порти",
+    "wrong": [
+      "Само портата на серверот",
+      "Само IP-адресата на клиентот",
+      "MAC-адресата на рутерот"
+    ],
+    "explanation": "Затоа илјадници клиенти може истовремено да ја користат портата 443.",
+    "en": {
+      "question": "What distinguishes one TCP connection from another on the same server?",
+      "answer": "The four-tuple: both IP addresses and both ports",
+      "wrong": [
+        "Only the server's port",
+        "Only the client's IP address",
+        "The router's MAC address"
+      ],
+      "explanation": "That is why thousands of clients can use port 443 at the same time."
+    }
+  },
+  {
+    "category": "TCP во длабочина",
+    "question": "Зошто Nagle-овиот алгоритам може да ја забави онлајн игра?",
+    "answer": "Чека да собере повеќе мали податоци пред да прати",
+    "wrong": [
+      "Ги шифрира сите движења",
+      "Ја намалува резолуцијата",
+      "Ги праќа пакетите двапати"
+    ],
+    "explanation": "Со опцијата TCP_NODELAY малите пакети се праќаат веднаш.",
+    "en": {
+      "question": "Why can Nagle's algorithm slow down an online game?",
+      "answer": "It waits to gather more small data before sending",
+      "wrong": [
+        "It encrypts every move",
+        "It lowers the resolution",
+        "It sends packets twice"
+      ],
+      "explanation": "The TCP_NODELAY option sends small packets at once."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Канал од 3 kHz со однос сигнал-шум 1000. Колкав е капацитетот според Шенон?",
+    "answer": "Околу 30 kb/s",
+    "wrong": [
+      "3 kb/s",
+      "3 Mb/s",
+      "6 kb/s"
+    ],
+    "explanation": "C = B · log₂(1 + S/N) = 3000 · log₂ 1001, приближно 30 000 b/s.",
+    "en": {
+      "question": "A 3 kHz channel has a signal-to-noise ratio of 1000. What is its Shannon capacity?",
+      "answer": "About 30 kb/s",
+      "wrong": [
+        "3 kb/s",
+        "3 Mb/s",
+        "6 kb/s"
+      ],
+      "explanation": "C = B · log₂(1 + S/N) = 3000 · log₂ 1001, about 30,000 b/s."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Однос сигнал-шум од 30 dB е колку пати?",
+    "answer": "1000",
+    "wrong": [
+      "30",
+      "300",
+      "100"
+    ],
+    "explanation": "10 · log₁₀(1000) = 30.",
+    "en": {
+      "question": "A signal-to-noise ratio of 30 dB is how many times?",
+      "answer": "1000",
+      "wrong": [
+        "30",
+        "300",
+        "100"
+      ],
+      "explanation": "10 · log₁₀(1000) = 30."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Пакет од 1500 бајти се праќа на 10 Mb/s. Колку трае испраќањето?",
+    "answer": "1,2 ms",
+    "wrong": [
+      "0,15 ms",
+      "12 ms",
+      "150 ms"
+    ],
+    "explanation": "12 000 бита / 10 000 000 b/s = 0,0012 s.",
+    "en": {
+      "question": "A 1500-byte packet is sent at 10 Mb/s. How long does transmission take?",
+      "answer": "1.2 ms",
+      "wrong": [
+        "0.15 ms",
+        "12 ms",
+        "150 ms"
+      ],
+      "explanation": "12,000 bits / 10,000,000 b/s = 0.0012 s."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Во оптичко влакно светлината патува околу 200 000 km/s. Колку трае еднонасочно патување од 6000 km?",
+    "answer": "30 ms",
+    "wrong": [
+      "3 ms",
+      "300 ms",
+      "60 ms"
+    ],
+    "explanation": "6000 / 200 000 = 0,03 s. Ова не може да се намали со поголема брзина на врската.",
+    "en": {
+      "question": "Light travels at about 200,000 km/s in fibre. How long does a one-way trip of 6000 km take?",
+      "answer": "30 ms",
+      "wrong": [
+        "3 ms",
+        "300 ms",
+        "60 ms"
+      ],
+      "explanation": "6000 / 200,000 = 0.03 s. A faster link cannot reduce this."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Колкаво е минималното Хамингово растојание за откривање на сите грешки во 2 бита?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "За откривање на d грешки потребно е d + 1, а за поправање 2d + 1.",
+    "en": {
+      "question": "What minimum Hamming distance is needed to detect all 2-bit errors?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "Detecting d errors requires d + 1, correcting them 2d + 1."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "За што се користи CRC во рамката?",
+    "answer": "За откривање на оштетени податоци",
+    "wrong": [
+      "За шифрирање",
+      "За одредување на патот",
+      "За компресија"
+    ],
+    "explanation": "Ако пресметката не се совпаѓа, рамката се отфрла.",
+    "en": {
+      "question": "What is the CRC in a frame used for?",
+      "answer": "Detecting damaged data",
+      "wrong": [
+        "Encryption",
+        "Choosing the route",
+        "Compression"
+      ],
+      "explanation": "If the calculation does not match, the frame is discarded."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Колку бита пренесува еден симбол кај 64-QAM?",
+    "answer": "6",
+    "wrong": [
+      "64",
+      "8",
+      "4"
+    ],
+    "explanation": "log₂ 64 = 6.",
+    "en": {
+      "question": "How many bits does one 64-QAM symbol carry?",
+      "answer": "6",
+      "wrong": [
+        "64",
+        "8",
+        "4"
+      ],
+      "explanation": "log₂ 64 = 6."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Што разменуваат клиентот и серверот со Дифи-Хелман?",
+    "answer": "Јавни вредности од кои двајцата го пресметуваат истиот таен клуч",
+    "wrong": [
+      "Самиот таен клуч во отворен облик",
+      "Лозинката на корисникот",
+      "Сертификатите на сите сајтови"
+    ],
+    "explanation": "Прислушувачот ги гледа јавните вредности, но не може лесно да го добие клучот.",
+    "en": {
+      "question": "What do client and server exchange in Diffie–Hellman?",
+      "answer": "Public values from which both compute the same secret key",
+      "wrong": [
+        "The secret key itself in the open",
+        "The user's password",
+        "The certificates of all sites"
+      ],
+      "explanation": "An eavesdropper sees the public values but cannot easily derive the key."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Зошто TLS користи асиметрично шифрирање само на почетокот?",
+    "answer": "Симетричното е многу побрзо за голем број податоци",
+    "wrong": [
+      "Асиметричното работи само еднаш дневно",
+      "Симетричното не бара клуч",
+      "Законот го бара тоа"
+    ],
+    "explanation": "Асиметричното служи за идентитет и договор за клуч.",
+    "en": {
+      "question": "Why does TLS use asymmetric encryption only at the start?",
+      "answer": "Symmetric encryption is much faster for large data",
+      "wrong": [
+        "Asymmetric works only once a day",
+        "Symmetric needs no key",
+        "The law requires it"
+      ],
+      "explanation": "Asymmetric encryption is used for identity and key agreement."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Како напаѓач со ARP spoofing го пресретнува сообраќајот?",
+    "answer": "Се претставува како рутерот со лажни ARP-одговори",
+    "wrong": [
+      "Го сече мрежниот кабел",
+      "Праќа е-пошта од банката",
+      "Ја погодува Wi-Fi лозинката со речник"
+    ],
+    "explanation": "Уредите тогаш ги праќаат рамките до неговата MAC-адреса.",
+    "en": {
+      "question": "How does an ARP spoofing attacker intercept traffic?",
+      "answer": "They pose as the router with fake ARP replies",
+      "wrong": [
+        "They cut the network cable",
+        "They send an email from the bank",
+        "They guess the Wi-Fi password with a dictionary"
+      ],
+      "explanation": "Devices then send their frames to the attacker's MAC address."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Што додава DNSSEC?",
+    "answer": "Дигитален потпис на DNS-записите",
+    "wrong": [
+      "Шифрирање на DNS-прашањата",
+      "Побрзо пребарување",
+      "Бесплатни домени"
+    ],
+    "explanation": "Проверува дали одговорот е вистински; за тајност служат DoH и DoT.",
+    "en": {
+      "question": "What does DNSSEC add?",
+      "answer": "A digital signature on DNS records",
+      "wrong": [
+        "Encryption of DNS queries",
+        "Faster lookups",
+        "Free domains"
+      ],
+      "explanation": "It verifies the answer is genuine; DoH and DoT provide privacy."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Кој тип на огнен ѕид памети дека врската ја почнал внатрешен корисник?",
+    "answer": "Со следење на состојба (stateful)",
+    "wrong": [
+      "Без состојба (stateless)",
+      "Само по MAC-адреса",
+      "Само по име на домен"
+    ],
+    "explanation": "Одговорот од интернет се пропушта автоматски, без посебно правило.",
+    "en": {
+      "question": "Which kind of firewall remembers that an internal user started a connection?",
+      "answer": "Stateful",
+      "wrong": [
+        "Stateless",
+        "MAC-only",
+        "Domain-only"
+      ],
+      "explanation": "The reply from the internet is then allowed automatically, without a separate rule."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Што го одделува SDN во мрежата?",
+    "answer": "Управувањето од препраќањето на пакетите",
+    "wrong": [
+      "Кабелот од приклучокот",
+      "Клиентот од серверот",
+      "Дневниот од ноќниот сообраќај"
+    ],
+    "explanation": "Централен контролер ги програмира правилата на свичовите.",
+    "en": {
+      "question": "What does SDN separate in a network?",
+      "answer": "Control from packet forwarding",
+      "wrong": [
+        "The cable from the connector",
+        "The client from the server",
+        "Daytime from night-time traffic"
+      ],
+      "explanation": "A central controller programs the switches' rules."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Како CSMA/CA кај Wi-Fi се разликува од CSMA/CD кај стариот Ethernet?",
+    "answer": "Се обидува да избегне судир, наместо да го открие",
+    "wrong": [
+      "Открива судир додека праќа",
+      "Дозволува само еден уред во мрежата",
+      "Работи без слушање на каналот"
+    ],
+    "explanation": "Безжичен уред тешко може да слуша додека самиот праќа.",
+    "en": {
+      "question": "How does Wi-Fi's CSMA/CA differ from old Ethernet's CSMA/CD?",
+      "answer": "It tries to avoid collisions rather than detect them",
+      "wrong": [
+        "It detects a collision while sending",
+        "It allows only one device in the network",
+        "It works without listening to the channel"
+      ],
+      "explanation": "A wireless device can hardly listen while it is transmitting."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Два лаптопа ја слушаат точката за пристап, но не се слушаат меѓусебно. Како се вика проблемот?",
+    "answer": "Скриен јазол",
+    "wrong": [
+      "Мртва блокада",
+      "Кружна врска",
+      "Двојна адреса"
+    ],
+    "explanation": "Помага размена на RTS/CTS пред праќањето.",
+    "en": {
+      "question": "Two laptops hear the access point but not each other. What is the problem called?",
+      "answer": "The hidden node",
+      "wrong": [
+        "A deadlock",
+        "A loop",
+        "A duplicate address"
+      ],
+      "explanation": "An RTS/CTS exchange before sending helps."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Што спречува Spanning Tree Protocol (STP)?",
+    "answer": "Бесконечно кружење на рамки во мрежа со резервни врски",
+    "wrong": [
+      "Преоптоварување на веб-серверот",
+      "Прислушување на Wi-Fi",
+      "Двојни DNS-записи"
+    ],
+    "explanation": "Некои порти се блокираат, а се вклучуваат ако откаже главната врска.",
+    "en": {
+      "question": "What does the Spanning Tree Protocol (STP) prevent?",
+      "answer": "Frames looping forever in a network with backup links",
+      "wrong": [
+        "Web server overload",
+        "Wi-Fi eavesdropping",
+        "Duplicate DNS records"
+      ],
+      "explanation": "Some ports are blocked and activated if the main link fails."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Која техника овозможува IPv6-пакети да минат низ IPv4-мрежа?",
+    "answer": "Тунелирање",
+    "wrong": [
+      "Подмрежување",
+      "Мултиплексирање",
+      "Кеширање"
+    ],
+    "explanation": "IPv6-пакетот се става како содржина во IPv4-пакет.",
+    "en": {
+      "question": "Which technique lets IPv6 packets cross an IPv4 network?",
+      "answer": "Tunnelling",
+      "wrong": [
+        "Subnetting",
+        "Multiplexing",
+        "Caching"
+      ],
+      "explanation": "The IPv6 packet is placed as the payload of an IPv4 packet."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Зошто VPN често го намалува MTU?",
+    "answer": "Дополнителните заглавија зафаќаат дел од пакетот",
+    "wrong": [
+      "Шифрирањето ги брише податоците",
+      "Рутерот не дозволува големи броеви",
+      "Сателитот има мала антена"
+    ],
+    "explanation": "Ако тоа не се земе предвид, големите пакети се фрагментираат или се губат.",
+    "en": {
+      "question": "Why does a VPN often lower the MTU?",
+      "answer": "Extra headers take up part of the packet",
+      "wrong": [
+        "Encryption deletes data",
+        "The router does not allow large numbers",
+        "The satellite has a small antenna"
+      ],
+      "explanation": "If this is ignored, large packets get fragmented or lost."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Мали страници се отвораат преку VPN, но големи преземања застануваат. На што укажува тоа?",
+    "answer": "На проблем со MTU",
+    "wrong": [
+      "На погрешна лозинка",
+      "На истечен домен",
+      "На погрешно време"
+    ],
+    "explanation": "Големите пакети не минуваат, а ICMP-пораката за тоа веројатно е блокирана.",
+    "en": {
+      "question": "Small pages open over a VPN, but large downloads hang. What does this suggest?",
+      "answer": "An MTU problem",
+      "wrong": [
+        "A wrong password",
+        "An expired domain",
+        "A wrong clock"
+      ],
+      "explanation": "Large packets do not get through, and the ICMP message about it is probably blocked."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Како QUIC избегнува чекање на сите текови кога се губи еден пакет?",
+    "answer": "Секој тек има сопствен редослед над UDP",
+    "wrong": [
+      "Не праќа ништо повторно",
+      "Користи посебен кабел",
+      "Праќа сè трипати"
+    ],
+    "explanation": "Кај TCP изгубен пакет го запира целиот тек на бајти.",
+    "en": {
+      "question": "How does QUIC avoid stalling all streams when one packet is lost?",
+      "answer": "Each stream has its own ordering on top of UDP",
+      "wrong": [
+        "It never resends anything",
+        "It uses a separate cable",
+        "It sends everything three times"
+      ],
+      "explanation": "In TCP a lost packet stops the whole byte stream."
+    }
+  },
+  {
+    "category": "Современи мрежи",
+    "question": "Што прави балансер на слој 7, а не може балансер на слој 4?",
+    "answer": "Насочува според URL-адресата или колачето",
+    "wrong": [
+      "Дели врски меѓу повеќе сервери",
+      "Проверува дали портата е отворена",
+      "Работи со TCP-врски"
+    ],
+    "explanation": "Слојот 4 ги гледа само адресите и портите, а не содржината на барањето.",
+    "en": {
+      "question": "What can a layer 7 load balancer do that a layer 4 one cannot?",
+      "answer": "Route by URL or cookie",
+      "wrong": [
+        "Split connections across several servers",
+        "Check whether a port is open",
+        "Work with TCP connections"
+      ],
+      "explanation": "Layer 4 sees only addresses and ports, not the content of the request."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Колкава е ефикасноста на „застани и чекај“ (stop-and-wait) ако праќањето трае 1 ms, а RTT е 9 ms?",
+    "answer": "10%",
+    "wrong": [
+      "90%",
+      "11%",
+      "50%"
+    ],
+    "explanation": "1 / (1 + 9) = 0,1. Лизгачки прозорец го решава проблемот.",
+    "en": {
+      "question": "What is the efficiency of stop-and-wait if sending takes 1 ms and the RTT is 9 ms?",
+      "answer": "10%",
+      "wrong": [
+        "90%",
+        "11%",
+        "50%"
+      ],
+      "explanation": "1 / (1 + 9) = 0.1. A sliding window solves the problem."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Датотека од 1 GB се праќа по врска од 1 Gb/s со корисен дел 80%. Колку приближно трае?",
+    "answer": "10 секунди",
+    "wrong": [
+      "8 секунди",
+      "1 секунда",
+      "80 секунди"
+    ],
+    "explanation": "8 Gb / 0,8 Gb/s = 10 s.",
+    "en": {
+      "question": "A 1 GB file is sent over a 1 Gb/s link with 80% useful throughput. About how long does it take?",
+      "answer": "10 seconds",
+      "wrong": [
+        "8 seconds",
+        "1 second",
+        "80 seconds"
+      ],
+      "explanation": "8 Gb / 0.8 Gb/s = 10 s."
+    }
+  },
+  {
+    "category": "Канал и пресметки",
+    "question": "Пакет има 40 бајти заглавија и 160 бајти говор. Колкав дел од преносот се заглавија?",
+    "answer": "20%",
+    "wrong": [
+      "25%",
+      "40%",
+      "16%"
+    ],
+    "explanation": "40 / 200 = 0,2. Кај говорот малите пакети имаат голем вишок.",
+    "en": {
+      "question": "A packet has 40 bytes of headers and 160 bytes of voice. What share of the transfer is headers?",
+      "answer": "20%",
+      "wrong": [
+        "25%",
+        "40%",
+        "16%"
+      ],
+      "explanation": "40 / 200 = 0.2. With voice, small packets carry a large overhead."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Што се случува со IPv4-пакет поголем од MTU ако е поставено знамето „не дели“ (DF)?",
+    "answer": "Рутерот го отфрла и праќа ICMP-порака",
+    "wrong": [
+      "Рутерот го дели и покрај тоа",
+      "Пакетот чека поголема врска",
+      "Пакетот се праќа двапати"
+    ],
+    "explanation": "Така испраќачот дознава колкав е најголемиот пакет по патот.",
+    "en": {
+      "question": "What happens to an IPv4 packet larger than the MTU if the \"don't fragment\" (DF) flag is set?",
+      "answer": "The router drops it and sends an ICMP message",
+      "wrong": [
+        "The router fragments it anyway",
+        "The packet waits for a bigger link",
+        "The packet is sent twice"
+      ],
+      "explanation": "This is how the sender learns the largest packet size along the path."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Traceroute покажува * * * на третиот скок, но следните скокови се гледаат. Што значи тоа?",
+    "answer": "Тој рутер не одговара, но го препраќа сообраќајот",
+    "wrong": [
+      "Врската е прекината кај третиот рутер",
+      "Целта не постои",
+      "Локалниот кабел е неисправен"
+    ],
+    "explanation": "Ако врската беше прекината, немаше да има одговори ни од подалечните рутери.",
+    "en": {
+      "question": "Traceroute shows * * * at the third hop, but later hops are visible. What does it mean?",
+      "answer": "That router does not reply but forwards traffic",
+      "wrong": [
+        "The connection is broken at the third router",
+        "The destination does not exist",
+        "The local cable is faulty"
+      ],
+      "explanation": "If the link were broken, more distant routers would not reply either."
+    }
+  },
+  {
+    "category": "Насочување",
+    "question": "Рутер има правец 0.0.0.0/0. Кога се користи?",
+    "answer": "Кога ниеден поконкретен правец не одговара",
+    "wrong": [
+      "Секогаш прв, пред другите",
+      "Само за локални адреси",
+      "Кога адресата е 0.0.0.0"
+    ],
+    "explanation": "Ова е стандардниот правец; префиксот со должина 0 е најопшт.",
+    "en": {
+      "question": "A router has the route 0.0.0.0/0. When is it used?",
+      "answer": "When no more specific route matches",
+      "wrong": [
+        "Always first, before the others",
+        "Only for local addresses",
+        "When the address is 0.0.0.0"
+      ],
+      "explanation": "This is the default route; a prefix of length 0 is the most general."
+    }
+  },
+  {
+    "category": "Безбедност",
+    "question": "Што е DDoS-напад со засилување преку DNS?",
+    "answer": "Мали барања со лажна адреса предизвикуваат големи одговори кон жртвата",
+    "wrong": [
+      "Напаѓачот го менува името на сајтот",
+      "Серверот се прегрева од врелина",
+      "Корисниците масовно го посетуваат сајтот поради реклама"
+    ],
+    "explanation": "Жртвата прима многу поголем сообраќај отколку што напаѓачот испраќа.",
+    "en": {
+      "question": "What is a DNS amplification DDoS attack?",
+      "answer": "Small requests with a forged address cause large replies to the victim",
+      "wrong": [
+        "The attacker changes the site's name",
+        "The server overheats from hot weather",
+        "Users flood the site because of an advert"
+      ],
+      "explanation": "The victim receives far more traffic than the attacker sends."
+    }
+  }
+]

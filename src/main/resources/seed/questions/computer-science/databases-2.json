@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Спојувања",
+    "question": "Што враќа LEFT JOIN за купувач без нарачки?",
+    "answer": "Купувачот со NULL во колоните на нарачката",
+    "wrong": [
+      "Ништо, купувачот се изоставува",
+      "Грешка поради празна вредност",
+      "Сите нарачки на другите купувачи"
+    ],
+    "explanation": "INNER JOIN би го изоставил таквиот купувач.",
+    "en": {
+      "question": "What does a LEFT JOIN return for a customer with no orders?",
+      "answer": "The customer with NULL in the order columns",
+      "wrong": [
+        "Nothing, the customer is left out",
+        "An error because of the empty value",
+        "All orders of other customers"
+      ],
+      "explanation": "An INNER JOIN would leave such a customer out."
+    }
+  },
+  {
+    "category": "Спојувања",
+    "question": "Кое барање ги наоѓа купувачите без ниедна нарачка?",
+    "answer": "LEFT JOIN со услов `n.id IS NULL`",
+    "wrong": [
+      "INNER JOIN без услов",
+      "LEFT JOIN со услов `n.id = 0`",
+      "CROSS JOIN со DISTINCT"
+    ],
+    "explanation": "По левото спојување токму тие редови имаат NULL од десната страна.",
+    "en": {
+      "question": "Which query finds customers without a single order?",
+      "answer": "LEFT JOIN with the condition `o.id IS NULL`",
+      "wrong": [
+        "INNER JOIN without a condition",
+        "LEFT JOIN with the condition `o.id = 0`",
+        "CROSS JOIN with DISTINCT"
+      ],
+      "explanation": "After the left join exactly those rows have NULL on the right side."
+    }
+  },
+  {
+    "category": "Спојувања",
+    "question": "Табела A има 5 реда, а B 4 реда. Колку редови дава `A CROSS JOIN B`?",
+    "answer": "20",
+    "wrong": [
+      "9",
+      "5",
+      "4"
+    ],
+    "explanation": "Секој ред од A се комбинира со секој ред од B.",
+    "en": {
+      "question": "Table A has 5 rows and B has 4. How many rows does `A CROSS JOIN B` give?",
+      "answer": "20",
+      "wrong": [
+        "9",
+        "5",
+        "4"
+      ],
+      "explanation": "Every row of A is combined with every row of B."
+    }
+  },
+  {
+    "category": "Спојувања",
+    "question": "Кога е потребно self join?",
+    "answer": "Кога редови од иста табела се поврзуваат меѓусебно",
+    "wrong": [
+      "Кога двете табели имаат исто име на колона",
+      "Кога табелата нема примарен клуч",
+      "Кога резултатот мора да биде еден ред"
+    ],
+    "explanation": "На пример, вработен и неговиот раководител од истата табела „вработени“.",
+    "en": {
+      "question": "When is a self join needed?",
+      "answer": "When rows of the same table relate to each other",
+      "wrong": [
+        "When two tables share a column name",
+        "When a table has no primary key",
+        "When the result must be a single row"
+      ],
+      "explanation": "For example, an employee and their manager from the same \"employees\" table."
+    }
+  },
+  {
+    "category": "Спојувања",
+    "question": "Барањето со JOIN враќа повеќе редови отколку што има купувачи. Зошто?",
+    "answer": "Купувач со повеќе нарачки се појавува повеќепати",
+    "wrong": [
+      "JOIN секогаш ги удвојува редовите",
+      "Купувачите се зачувани двапати",
+      "Базата враќа и избришани редови"
+    ],
+    "explanation": "По еден ред се добива за секоја комбинација купувач и нарачка.",
+    "en": {
+      "question": "A JOIN query returns more rows than there are customers. Why?",
+      "answer": "A customer with several orders appears several times",
+      "wrong": [
+        "JOIN always doubles the rows",
+        "Customers are stored twice",
+        "The database also returns deleted rows"
+      ],
+      "explanation": "One row appears for each customer–order combination."
+    }
+  },
+  {
+    "category": "Спојувања",
+    "question": "Колку редови враќа FULL OUTER JOIN за A = {1, 2} и B = {2, 3}, споени по вредност?",
+    "answer": "3",
+    "wrong": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "Парот за 2, плус 1 без партнер и 3 без партнер.",
+    "en": {
+      "question": "How many rows does a FULL OUTER JOIN return for A = {1, 2} and B = {2, 3}, joined by value?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "4"
+      ],
+      "explanation": "The pair for 2, plus 1 without a partner and 3 without a partner."
+    }
+  },
+  {
+    "category": "Спојувања",
+    "question": "Која табела е потребна за врската многу кон многу меѓу филмови и актери?",
+    "answer": "Поврзувачка табела со film_id и akter_id",
+    "wrong": [
+      "Копија од табелата филмови за секој актер",
+      "Колона со сите актери одделени со запирка",
+      "Табела со само една колона"
+    ],
+    "explanation": "Парот од двата надворешни клуча може да биде примарен клуч.",
+    "en": {
+      "question": "Which table is needed for a many-to-many relationship between films and actors?",
+      "answer": "A linking table with film_id and actor_id",
+      "wrong": [
+        "A copy of the films table for each actor",
+        "A column with all actors separated by commas",
+        "A table with only one column"
+      ],
+      "explanation": "The pair of foreign keys can serve as the primary key."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "Која е разликата меѓу WHERE и HAVING?",
+    "answer": "WHERE филтрира редови пред групирање, HAVING филтрира групи",
+    "wrong": [
+      "HAVING филтрира редови пред групирање, WHERE филтрира групи",
+      "WHERE е за броеви, HAVING е за текст",
+      "HAVING е постара верзија на WHERE"
+    ],
+    "explanation": "Затоа `COUNT(*) > 5` се пишува во HAVING.",
+    "en": {
+      "question": "What is the difference between WHERE and HAVING?",
+      "answer": "WHERE filters rows before grouping, HAVING filters groups",
+      "wrong": [
+        "HAVING filters rows before grouping, WHERE filters groups",
+        "WHERE is for numbers, HAVING is for text",
+        "HAVING is an older version of WHERE"
+      ],
+      "explanation": "That is why `COUNT(*) > 5` goes in HAVING."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "Што враќа барањето?\n```\nSELECT grad, COUNT(*)\nFROM korisnici\nGROUP BY grad;\n```",
+    "answer": "Бројот на корисници по град",
+    "wrong": [
+      "Вкупниот број на корисници",
+      "Имињата на корисниците по град",
+      "Бројот на градови"
+    ],
+    "explanation": "За секој град се добива еден ред.",
+    "en": {
+      "question": "What does the query return?\n```\nSELECT city, COUNT(*)\nFROM users\nGROUP BY city;\n```",
+      "answer": "The number of users per city",
+      "wrong": [
+        "The total number of users",
+        "The names of users per city",
+        "The number of cities"
+      ],
+      "explanation": "There is one row for each city."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "Во колоната `popust` има вредности 10, NULL и 20. Колку е `AVG(popust)`?",
+    "answer": "15",
+    "wrong": [
+      "10",
+      "NULL",
+      "20"
+    ],
+    "explanation": "Агрегатните функции ги прескокнуваат NULL вредностите: (10 + 20) / 2.",
+    "en": {
+      "question": "The column `discount` has the values 10, NULL and 20. What is `AVG(discount)`?",
+      "answer": "15",
+      "wrong": [
+        "10",
+        "NULL",
+        "20"
+      ],
+      "explanation": "Aggregate functions skip NULL values: (10 + 20) / 2."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "По што се разликуваат `COUNT(*)` и `COUNT(telefon)`?",
+    "answer": "Вториот не ги брои редовите со NULL во telefon",
+    "wrong": [
+      "Првиот не ги брои редовите со NULL",
+      "Вториот брои само различни телефони",
+      "Нема никаква разлика"
+    ],
+    "explanation": "За различни вредности се користи `COUNT(DISTINCT telefon)`.",
+    "en": {
+      "question": "How do `COUNT(*)` and `COUNT(phone)` differ?",
+      "answer": "The second does not count rows where phone is NULL",
+      "wrong": [
+        "The first does not count rows with NULL",
+        "The second counts only distinct phones",
+        "There is no difference"
+      ],
+      "explanation": "Use `COUNT(DISTINCT phone)` for distinct values."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "Кое барање ги дава градовите со повеќе од 100 корисници?",
+    "answer": "`GROUP BY grad HAVING COUNT(*) > 100`",
+    "wrong": [
+      "`GROUP BY grad WHERE COUNT(*) > 100`",
+      "`WHERE COUNT(grad) > 100`",
+      "`ORDER BY COUNT(*) > 100`"
+    ],
+    "explanation": "Условот е за цела група, па оди во HAVING.",
+    "en": {
+      "question": "Which clause gives cities with more than 100 users?",
+      "answer": "`GROUP BY city HAVING COUNT(*) > 100`",
+      "wrong": [
+        "`GROUP BY city WHERE COUNT(*) > 100`",
+        "`WHERE COUNT(city) > 100`",
+        "`ORDER BY COUNT(*) > 100`"
+      ],
+      "explanation": "The condition concerns a whole group, so it goes in HAVING."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "Зошто `SELECT ime, MAX(plata) FROM vraboteni` е погрешно без GROUP BY?",
+    "answer": "Не е јасно на кој вработен му припаѓа името",
+    "wrong": [
+      "MAX не работи со плати",
+      "Името мора да е број",
+      "Недостига LIMIT"
+    ],
+    "explanation": "Повеќето бази јавуваат грешка; името се добива со подбарање или подредување.",
+    "en": {
+      "question": "Why is `SELECT name, MAX(salary) FROM employees` wrong without GROUP BY?",
+      "answer": "It is unclear which employee the name belongs to",
+      "wrong": [
+        "MAX does not work with salaries",
+        "The name must be a number",
+        "LIMIT is missing"
+      ],
+      "explanation": "Most databases report an error; get the name with a subquery or sorting."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "Табелата има износи 50, 70 и 30. Што враќа `SELECT SUM(iznos) - MAX(iznos)`?",
+    "answer": "80",
+    "wrong": [
+      "150",
+      "70",
+      "20"
+    ],
+    "explanation": "Збирот е 150, а најголемиот износ 70.",
+    "en": {
+      "question": "A table has the amounts 50, 70 and 30. What does `SELECT SUM(amount) - MAX(amount)` return?",
+      "answer": "80",
+      "wrong": [
+        "150",
+        "70",
+        "20"
+      ],
+      "explanation": "The sum is 150 and the largest amount is 70."
+    }
+  },
+  {
+    "category": "Подбарања и изрази",
+    "question": "Што враќа барањето?\n```\nSELECT ime FROM vraboteni\nWHERE plata > (SELECT AVG(plata) FROM vraboteni);\n```",
+    "answer": "Вработените со плата над просекот",
+    "wrong": [
+      "Вработените со најголема плата",
+      "Просечната плата",
+      "Вработените со плата под просекот"
+    ],
+    "explanation": "Внатрешното барање прво го пресметува просекот.",
+    "en": {
+      "question": "What does the query return?\n```\nSELECT name FROM employees\nWHERE salary > (SELECT AVG(salary) FROM employees);\n```",
+      "answer": "Employees paid above the average",
+      "wrong": [
+        "Employees with the highest salary",
+        "The average salary",
+        "Employees paid below the average"
+      ],
+      "explanation": "The inner query computes the average first."
+    }
+  },
+  {
+    "category": "Подбарања и изрази",
+    "question": "Што прави `COALESCE(telefon, 'нема')`?",
+    "answer": "Ја враќа првата вредност што не е NULL",
+    "wrong": [
+      "Ги спојува двата текста",
+      "Го брише телефонот",
+      "Проверува дали се исти"
+    ],
+    "explanation": "Ако телефонот е NULL, резултатот е „нема“.",
+    "en": {
+      "question": "What does `COALESCE(phone, 'none')` do?",
+      "answer": "It returns the first value that is not NULL",
+      "wrong": [
+        "It joins the two texts",
+        "It deletes the phone",
+        "It checks whether they are equal"
+      ],
+      "explanation": "If the phone is NULL, the result is \"none\"."
+    }
+  },
+  {
+    "category": "Подбарања и изрази",
+    "question": "За што служи CASE WHEN?",
+    "answer": "За условна вредност во резултатот",
+    "wrong": [
+      "За повторување на барањето",
+      "За создавање табела",
+      "За заклучување на ред"
+    ],
+    "explanation": "На пример: `CASE WHEN poeni >= 50 THEN 'положил' ELSE 'паднал' END`.",
+    "en": {
+      "question": "What is CASE WHEN for?",
+      "answer": "A conditional value in the result",
+      "wrong": [
+        "Repeating a query",
+        "Creating a table",
+        "Locking a row"
+      ],
+      "explanation": "For example: `CASE WHEN points >= 50 THEN 'pass' ELSE 'fail' END`."
+    }
+  },
+  {
+    "category": "Подбарања и изрази",
+    "question": "Колку е `NULL = NULL` во SQL?",
+    "answer": "NULL (непознато)",
+    "wrong": [
+      "TRUE",
+      "FALSE",
+      "0"
+    ],
+    "explanation": "Две непознати вредности не може да се споредат, па се користи `IS NULL`.",
+    "en": {
+      "question": "What is `NULL = NULL` in SQL?",
+      "answer": "NULL (unknown)",
+      "wrong": [
+        "TRUE",
+        "FALSE",
+        "0"
+      ],
+      "explanation": "Two unknown values cannot be compared, so `IS NULL` is used."
+    }
+  },
+  {
+    "category": "Подбарања и изрази",
+    "question": "Која е разликата меѓу UNION и UNION ALL?",
+    "answer": "UNION ги отстранува дупликатите, UNION ALL не",
+    "wrong": [
+      "UNION ALL ги отстранува дупликатите, UNION не",
+      "UNION спојува колони, UNION ALL редови",
+      "UNION работи само со две табели"
+    ],
+    "explanation": "UNION ALL е побрзо бидејќи не мора да споредува.",
+    "en": {
+      "question": "What is the difference between UNION and UNION ALL?",
+      "answer": "UNION removes duplicates, UNION ALL does not",
+      "wrong": [
+        "UNION ALL removes duplicates, UNION does not",
+        "UNION joins columns, UNION ALL rows",
+        "UNION works with only two tables"
+      ],
+      "explanation": "UNION ALL is faster because it need not compare."
+    }
+  },
+  {
+    "category": "Подбарања и изрази",
+    "question": "Што наоѓа `WHERE ime LIKE '_а%'`?",
+    "answer": "Имиња чија втора буква е „а“",
+    "wrong": [
+      "Имиња што почнуваат на „а“",
+      "Имиња со точно две букви",
+      "Имиња што содржат долна црта"
+    ],
+    "explanation": "Долната црта заменува точно еден знак.",
+    "en": {
+      "question": "What does `WHERE name LIKE '_a%'` find?",
+      "answer": "Names whose second letter is \"a\"",
+      "wrong": [
+        "Names starting with \"a\"",
+        "Names of exactly two letters",
+        "Names containing an underscore"
+      ],
+      "explanation": "The underscore stands for exactly one character."
+    }
+  },
+  {
+    "category": "Подбарања и изрази",
+    "question": "Кога `EXISTS (подбарање)` е точно?",
+    "answer": "Кога подбарањето враќа барем еден ред",
+    "wrong": [
+      "Кога подбарањето враќа точно еден ред",
+      "Кога подбарањето е празно",
+      "Кога сите редови се исти"
+    ],
+    "explanation": "Базата може да запре веднаш штом ќе најде еден ред.",
+    "en": {
+      "question": "When is `EXISTS (subquery)` true?",
+      "answer": "When the subquery returns at least one row",
+      "wrong": [
+        "When the subquery returns exactly one row",
+        "When the subquery is empty",
+        "When all rows are equal"
+      ],
+      "explanation": "The database can stop as soon as it finds one row."
+    }
+  },
+  {
+    "category": "Подбарања и изрази",
+    "question": "Како се добива вториот по големина износ?",
+    "answer": "`ORDER BY iznos DESC LIMIT 1 OFFSET 1`",
+    "wrong": [
+      "`ORDER BY iznos LIMIT 2`",
+      "`MAX(iznos) - 1`",
+      "`WHERE iznos = 2`"
+    ],
+    "explanation": "Се прескокнува најголемиот, а се зема следниот.",
+    "en": {
+      "question": "How do you get the second largest amount?",
+      "answer": "`ORDER BY amount DESC LIMIT 1 OFFSET 1`",
+      "wrong": [
+        "`ORDER BY amount LIMIT 2`",
+        "`MAX(amount) - 1`",
+        "`WHERE amount = 2`"
+      ],
+      "explanation": "The largest is skipped and the next one taken."
+    }
+  },
+  {
+    "category": "Нормализација и дизајн",
+    "question": "Во колоната `telefoni` стои „070111222, 071333444“. Која нормална форма е прекршена?",
+    "answer": "Прва",
+    "wrong": [
+      "Втора",
+      "Трета",
+      "Бојс-Кодова"
+    ],
+    "explanation": "Првата нормална форма бара една вредност во секое поле.",
+    "en": {
+      "question": "The column `phones` contains \"070111222, 071333444\". Which normal form is violated?",
+      "answer": "First",
+      "wrong": [
+        "Second",
+        "Third",
+        "Boyce–Codd"
+      ],
+      "explanation": "First normal form requires a single value in each field."
+    }
+  },
+  {
+    "category": "Нормализација и дизајн",
+    "question": "Табелата нарачки ги содржи и `kupuvac_id` и `kupuvac_grad`. Зошто тоа е проблем?",
+    "answer": "Градот зависи од купувачот, а не од нарачката",
+    "wrong": [
+      "Имињата на колоните се предолги",
+      "Градот мора да е број",
+      "Нарачката не смее да има купувач"
+    ],
+    "explanation": "Ова ја крши третата нормална форма: ако купувачот се пресели, мора да се менуваат многу редови.",
+    "en": {
+      "question": "An orders table contains both `customer_id` and `customer_city`. Why is this a problem?",
+      "answer": "The city depends on the customer, not on the order",
+      "wrong": [
+        "The column names are too long",
+        "The city must be a number",
+        "An order must not have a customer"
+      ],
+      "explanation": "This violates third normal form: if the customer moves, many rows must change."
+    }
+  },
+  {
+    "category": "Нормализација и дизајн",
+    "question": "Што е аномалија при ажурирање?",
+    "answer": "Истиот податок се менува на едно место, а на друго останува стар",
+    "wrong": [
+      "Базата се ажурира премногу бавно",
+      "Два корисника имаат иста лозинка",
+      "Табелата има премногу индекси"
+    ],
+    "explanation": "Настанува кога податоците се повторуваат во повеќе редови.",
+    "en": {
+      "question": "What is an update anomaly?",
+      "answer": "The same data changes in one place but stays old in another",
+      "wrong": [
+        "The database updates too slowly",
+        "Two users have the same password",
+        "A table has too many indexes"
+      ],
+      "explanation": "It occurs when data is repeated in several rows."
+    }
+  },
+  {
+    "category": "Нормализација и дизајн",
+    "question": "Кога денормализацијата може да биде оправдана?",
+    "answer": "Кога читањето мора да биде многу брзо, а промените се ретки",
+    "wrong": [
+      "Кога податоците се менуваат постојано",
+      "Кога базата нема клучеви",
+      "Кога има само една табела со два реда"
+    ],
+    "explanation": "Цената е ризик копиите да не се совпаѓаат.",
+    "en": {
+      "question": "When can denormalisation be justified?",
+      "answer": "When reads must be very fast and changes are rare",
+      "wrong": [
+        "When data changes constantly",
+        "When the database has no keys",
+        "When there is only one two-row table"
+      ],
+      "explanation": "The price is the risk that copies disagree."
+    }
+  },
+  {
+    "category": "Нормализација и дизајн",
+    "question": "Што е вештачки (сурогат) клуч?",
+    "answer": "Генериран id без значење надвор од базата",
+    "wrong": [
+      "ЕМБГ на корисникот",
+      "Комбинација од име и презиме",
+      "Клуч на друга табела"
+    ],
+    "explanation": "Не се менува и кога податоците за корисникот ќе се сменат.",
+    "en": {
+      "question": "What is a surrogate key?",
+      "answer": "A generated id with no meaning outside the database",
+      "wrong": [
+        "The user's national ID number",
+        "A combination of first and last name",
+        "A key of another table"
+      ],
+      "explanation": "It does not change even when the user's details do."
+    }
+  },
+  {
+    "category": "Нормализација и дизајн",
+    "question": "Кој тип е најсигурен за парични износи?",
+    "answer": "DECIMAL(10, 2)",
+    "wrong": [
+      "FLOAT",
+      "VARCHAR",
+      "REAL"
+    ],
+    "explanation": "FLOAT и REAL се приближни, па при собирање се појавуваат грешки.",
+    "en": {
+      "question": "Which type is safest for money amounts?",
+      "answer": "DECIMAL(10, 2)",
+      "wrong": [
+        "FLOAT",
+        "VARCHAR",
+        "REAL"
+      ],
+      "explanation": "FLOAT and REAL are approximate, so sums accumulate errors."
+    }
+  },
+  {
+    "category": "Трансакции и индекси",
+    "question": "Што гарантира атомичноста на трансакцијата?",
+    "answer": "Или се извршуваат сите чекори или ниеден",
+    "wrong": [
+      "Секој чекор трае еднакво",
+      "Само еден корисник е најавен",
+      "Податоците се шифрирани"
+    ],
+    "explanation": "Кај пренос на пари не смее да се одземе од едната, а да не се додаде на другата сметка.",
+    "en": {
+      "question": "What does transaction atomicity guarantee?",
+      "answer": "Either all steps take effect or none",
+      "wrong": [
+        "Each step takes equal time",
+        "Only one user is logged in",
+        "The data is encrypted"
+      ],
+      "explanation": "In a money transfer you must not debit one account without crediting the other."
+    }
+  },
+  {
+    "category": "Трансакции и индекси",
+    "question": "Која наредба ги поништува промените од тековната трансакција?",
+    "answer": "ROLLBACK",
+    "wrong": [
+      "COMMIT",
+      "UNDO",
+      "REVERT"
+    ],
+    "explanation": "COMMIT ги потврдува промените трајно.",
+    "en": {
+      "question": "Which statement undoes the changes of the current transaction?",
+      "answer": "ROLLBACK",
+      "wrong": [
+        "COMMIT",
+        "UNDO",
+        "REVERT"
+      ],
+      "explanation": "COMMIT makes the changes permanent."
+    }
+  },
+  {
+    "category": "Трансакции и индекси",
+    "question": "Што значи буквата D во ACID?",
+    "answer": "Durability: потврдените промени остануваат и по пад",
+    "wrong": [
+      "Distribution: податоците се на повеќе сервери",
+      "Deletion: старите записи се бришат",
+      "Dependency: табелите се поврзани"
+    ],
+    "explanation": "Другите букви се атомичност, конзистентност и изолација.",
+    "en": {
+      "question": "What does the letter D in ACID stand for?",
+      "answer": "Durability: committed changes survive a crash",
+      "wrong": [
+        "Distribution: data is on several servers",
+        "Deletion: old records are deleted",
+        "Dependency: tables are linked"
+      ],
+      "explanation": "The other letters are atomicity, consistency and isolation."
+    }
+  },
+  {
+    "category": "Трансакции и индекси",
+    "question": "Зошто не се става индекс на секоја колона?",
+    "answer": "Секој индекс го забавува запишувањето и зафаќа простор",
+    "wrong": [
+      "Базата дозволува најмногу еден индекс",
+      "Индексите ги бришат податоците",
+      "Индексот работи само за броеви"
+    ],
+    "explanation": "При секој INSERT и UPDATE мора да се освежат и индексите.",
+    "en": {
+      "question": "Why not put an index on every column?",
+      "answer": "Each index slows down writes and takes space",
+      "wrong": [
+        "A database allows at most one index",
+        "Indexes delete data",
+        "An index works only for numbers"
+      ],
+      "explanation": "Every INSERT and UPDATE must also refresh the indexes."
+    }
+  },
+  {
+    "category": "Трансакции и индекси",
+    "question": "За кое барање индексот на `prezime` најмногу помага?",
+    "answer": "`WHERE prezime = 'Јованов'`",
+    "wrong": [
+      "`WHERE prezime LIKE '%ов'`",
+      "`SELECT COUNT(*)`",
+      "`WHERE ime = 'Марко'`"
+    ],
+    "explanation": "Кога шаблонот почнува со `%`, почетокот е непознат, па индексот не помага.",
+    "en": {
+      "question": "Which query does an index on `surname` help most?",
+      "answer": "`WHERE surname = 'Jovanov'`",
+      "wrong": [
+        "`WHERE surname LIKE '%ov'`",
+        "`SELECT COUNT(*)`",
+        "`WHERE name = 'Marko'`"
+      ],
+      "explanation": "When a pattern starts with `%` the beginning is unknown, so the index does not help."
+    }
+  },
+  {
+    "category": "Трансакции и индекси",
+    "question": "Што прикажува EXPLAIN?",
+    "answer": "Планот според кој базата ќе го изврши барањето",
+    "wrong": [
+      "Описот на колоните на македонски",
+      "Историјата на промените",
+      "Грешките во податоците"
+    ],
+    "explanation": "Таму се гледа дали се користи индекс или се чита целата табела.",
+    "en": {
+      "question": "What does EXPLAIN show?",
+      "answer": "The plan the database will use to run the query",
+      "wrong": [
+        "A description of the columns in words",
+        "The history of changes",
+        "Errors in the data"
+      ],
+      "explanation": "It shows whether an index is used or the whole table is read."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Што е поглед (VIEW)?",
+    "answer": "Зачувано барање што се користи како табела",
+    "wrong": [
+      "Копија од базата на друг сервер",
+      "Слика од екранот",
+      "Дозвола за читање"
+    ],
+    "explanation": "Податоците и понатаму се во оригиналните табели.",
+    "en": {
+      "question": "What is a VIEW?",
+      "answer": "A stored query that is used like a table",
+      "wrong": [
+        "A copy of the database on another server",
+        "A screenshot",
+        "A read permission"
+      ],
+      "explanation": "The data still lives in the original tables."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Која е најдобрата заштита од SQL-инјекција?",
+    "answer": "Параметризирани барања",
+    "wrong": [
+      "Подолги имиња на табели",
+      "Скривање на пораките за грешка",
+      "Почести резервни копии"
+    ],
+    "explanation": "Внесениот текст тогаш е само вредност и не може да стане дел од наредбата.",
+    "en": {
+      "question": "What is the best protection against SQL injection?",
+      "answer": "Parameterised queries",
+      "wrong": [
+        "Longer table names",
+        "Hiding error messages",
+        "More frequent backups"
+      ],
+      "explanation": "The entered text is then only a value and cannot become part of the command."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Што прави ON DELETE CASCADE?",
+    "answer": "Со бришење на родителот се бришат и поврзаните редови",
+    "wrong": [
+      "Бришењето бара потврда од администратор",
+      "Се бришат само празните редови",
+      "Поврзаните редови добиваат NULL"
+    ],
+    "explanation": "Корисно е, но опасно ако се избрише погрешен запис.",
+    "en": {
+      "question": "What does ON DELETE CASCADE do?",
+      "answer": "Deleting the parent also deletes related rows",
+      "wrong": [
+        "Deletion requires an administrator's approval",
+        "Only empty rows are deleted",
+        "Related rows get NULL"
+      ],
+      "explanation": "It is useful but dangerous if the wrong record is deleted."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "За што е најпогодна документна база како MongoDB?",
+    "answer": "За записи со различна и вгнездена структура",
+    "wrong": [
+      "За строго табеларни сметководствени податоци",
+      "За цртање графици",
+      "За чување само на броеви"
+    ],
+    "explanation": "Секој документ е сличен на JSON и може да има свои полиња.",
+    "en": {
+      "question": "What is a document database such as MongoDB best suited for?",
+      "answer": "Records with varied, nested structure",
+      "wrong": [
+        "Strictly tabular accounting data",
+        "Drawing charts",
+        "Storing only numbers"
+      ],
+      "explanation": "Each document resembles JSON and may have its own fields."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Апликацијата треба само да чита извештаи. Кои дозволи треба да ги има?",
+    "answer": "Само SELECT на потребните табели",
+    "wrong": [
+      "Сите дозволи, за секој случај",
+      "SELECT и DROP",
+      "Администраторска сметка"
+    ],
+    "explanation": "Принцип на најмали права: помалку дозволи, помала штета при напад.",
+    "en": {
+      "question": "An application only needs to read reports. Which permissions should it have?",
+      "answer": "Only SELECT on the needed tables",
+      "wrong": [
+        "All permissions, just in case",
+        "SELECT and DROP",
+        "An administrator account"
+      ],
+      "explanation": "Principle of least privilege: fewer permissions, less damage in an attack."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Што е ORM, како Hibernate?",
+    "answer": "Алатка што објектите ги поврзува со табели",
+    "wrong": [
+      "База на податоци во облак",
+      "Програма за резервни копии",
+      "Јазик за извештаи"
+    ],
+    "explanation": "Програмерот работи со објекти, а ORM ги пишува SQL барањата.",
+    "en": {
+      "question": "What is an ORM such as Hibernate?",
+      "answer": "A tool that maps objects to tables",
+      "wrong": [
+        "A cloud database",
+        "A backup program",
+        "A reporting language"
+      ],
+      "explanation": "The programmer works with objects and the ORM writes the SQL."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Табелата `prodazba` има дневни износи. Кое барање дава месечен збир?",
+    "answer": "GROUP BY месецот од датумот со SUM(iznos)",
+    "wrong": [
+      "ORDER BY датумот со LIMIT 12",
+      "WHERE месец = 12 без функција",
+      "COUNT(DISTINCT datum)"
+    ],
+    "explanation": "Прво се извлекува месецот, на пример `EXTRACT(MONTH FROM datum)`, па се групира.",
+    "en": {
+      "question": "The table `sales` has daily amounts. Which query gives monthly totals?",
+      "answer": "GROUP BY the month of the date with SUM(amount)",
+      "wrong": [
+        "ORDER BY the date with LIMIT 12",
+        "WHERE month = 12 without a function",
+        "COUNT(DISTINCT date)"
+      ],
+      "explanation": "First extract the month, for example `EXTRACT(MONTH FROM date)`, then group."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Како се внесуваат три реда со една наредба?",
+    "answer": "`INSERT INTO t (a) VALUES (1), (2), (3)`",
+    "wrong": [
+      "`INSERT INTO t (a) VALUES (1, 2, 3)`",
+      "`INSERT 3 INTO t VALUES (a)`",
+      "`INSERT INTO t (1), (2), (3)`"
+    ],
+    "explanation": "Вредностите `(1, 2, 3)` би значеле еден ред со три колони.",
+    "en": {
+      "question": "How do you insert three rows with one statement?",
+      "answer": "`INSERT INTO t (a) VALUES (1), (2), (3)`",
+      "wrong": [
+        "`INSERT INTO t (a) VALUES (1, 2, 3)`",
+        "`INSERT 3 INTO t VALUES (a)`",
+        "`INSERT INTO t (1), (2), (3)`"
+      ],
+      "explanation": "The values `(1, 2, 3)` would mean one row with three columns."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Што прави CHECK (vozrast >= 18)?",
+    "answer": "Базата одбива ред со возраст под 18",
+    "wrong": [
+      "Базата ги брише корисниците под 18",
+      "Возраста се поставува на 18",
+      "Се прикажуваат само полнолетни"
+    ],
+    "explanation": "Правилото важи за секој внес, без оглед на апликацијата.",
+    "en": {
+      "question": "What does CHECK (age >= 18) do?",
+      "answer": "The database rejects a row with an age below 18",
+      "wrong": [
+        "The database deletes users under 18",
+        "The age is set to 18",
+        "Only adults are displayed"
+      ],
+      "explanation": "The rule applies to every insert, whatever the application."
+    }
+  },
+  {
+    "category": "Практична употреба",
+    "question": "Која е разликата меѓу DELETE и TRUNCATE?",
+    "answer": "TRUNCATE ја празни целата табела одеднаш, без WHERE",
+    "wrong": [
+      "DELETE ја брише и структурата, TRUNCATE не",
+      "TRUNCATE брише само еден ред",
+      "DELETE работи само со индекс"
+    ],
+    "explanation": "TRUNCATE е побрзо, но не може да се ограничи на дел од редовите.",
+    "en": {
+      "question": "What is the difference between DELETE and TRUNCATE?",
+      "answer": "TRUNCATE empties the whole table at once, without WHERE",
+      "wrong": [
+        "DELETE also removes the structure, TRUNCATE does not",
+        "TRUNCATE deletes only one row",
+        "DELETE works only with an index"
+      ],
+      "explanation": "TRUNCATE is faster but cannot be limited to some of the rows."
+    }
+  },
+  {
+    "category": "Спојувања",
+    "question": "Табелите се `avtori(id, ime)` и `knigi(id, naslov, avtor_id)`. Кој услов е точен за спојување?",
+    "answer": "`knigi.avtor_id = avtori.id`",
+    "wrong": [
+      "`knigi.id = avtori.id`",
+      "`knigi.naslov = avtori.ime`",
+      "`knigi.avtor_id = avtori.ime`"
+    ],
+    "explanation": "Надворешниот клуч во книги се споредува со примарниот клуч на авторите.",
+    "en": {
+      "question": "The tables are `authors(id, name)` and `books(id, title, author_id)`. Which join condition is correct?",
+      "answer": "`books.author_id = authors.id`",
+      "wrong": [
+        "`books.id = authors.id`",
+        "`books.title = authors.name`",
+        "`books.author_id = authors.name`"
+      ],
+      "explanation": "The foreign key in books is compared with the primary key of authors."
+    }
+  },
+  {
+    "category": "Спојувања",
+    "question": "Зошто во барање со две табели се пишува `k.ime`, а не само `ime`?",
+    "answer": "Двете табели може да имаат колона со исто име",
+    "wrong": [
+      "Точката го забрзува барањето",
+      "Така се бира базата",
+      "Инаку резултатот е празен"
+    ],
+    "explanation": "`k` е кратко име (алијас) на табелата, на пример `FROM korisnici k`.",
+    "en": {
+      "question": "Why write `u.name` rather than just `name` in a two-table query?",
+      "answer": "Both tables may have a column with that name",
+      "wrong": [
+        "The dot speeds up the query",
+        "It selects the database",
+        "Otherwise the result is empty"
+      ],
+      "explanation": "`u` is a short name (alias) for the table, for example `FROM users u`."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "Во кој редослед логички се обработуваат деловите?",
+    "answer": "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY",
+    "wrong": [
+      "SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY",
+      "FROM, SELECT, WHERE, ORDER BY, GROUP BY, HAVING",
+      "WHERE, FROM, GROUP BY, SELECT, HAVING, ORDER BY"
+    ],
+    "explanation": "Затоа алијас од SELECT обично не може да се користи во WHERE.",
+    "en": {
+      "question": "In what order are the clauses logically processed?",
+      "answer": "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY",
+      "wrong": [
+        "SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY",
+        "FROM, SELECT, WHERE, ORDER BY, GROUP BY, HAVING",
+        "WHERE, FROM, GROUP BY, SELECT, HAVING, ORDER BY"
+      ],
+      "explanation": "That is why an alias from SELECT usually cannot be used in WHERE."
+    }
+  },
+  {
+    "category": "Групирање и агрегати",
+    "question": "Колку редови враќа `SELECT COUNT(*) FROM t WHERE 1 = 0`?",
+    "answer": "Еден ред со вредност 0",
+    "wrong": [
+      "Ниеден ред",
+      "Сите редови од табелата",
+      "Грешка"
+    ],
+    "explanation": "Агрегат без GROUP BY секогаш дава еден ред, дури и за празна табела.",
+    "en": {
+      "question": "How many rows does `SELECT COUNT(*) FROM t WHERE 1 = 0` return?",
+      "answer": "One row with the value 0",
+      "wrong": [
+        "No rows",
+        "All rows of the table",
+        "An error"
+      ],
+      "explanation": "An aggregate without GROUP BY always gives one row, even for an empty set."
+    }
+  },
+  {
+    "category": "Трансакции и индекси",
+    "question": "Што е композитен индекс на `(grad, prezime)`?",
+    "answer": "Индекс подреден прво по град, а потоа по презиме",
+    "wrong": [
+      "Два одделни индекси",
+      "Индекс само за презиме",
+      "Индекс на две различни табели"
+    ],
+    "explanation": "Помага при барање по град, но не и при барање само по презиме.",
+    "en": {
+      "question": "What is a composite index on `(city, surname)`?",
+      "answer": "An index ordered first by city, then by surname",
+      "wrong": [
+        "Two separate indexes",
+        "An index on surname only",
+        "An index on two different tables"
+      ],
+      "explanation": "It helps searches by city, but not searches by surname alone."
+    }
+  },
+  {
+    "category": "Трансакции и индекси",
+    "question": "Две лица истовремено го купуваат последниот билет. Што го спречува двојното продавање?",
+    "answer": "Трансакција со заклучување на редот",
+    "wrong": [
+      "Поглед (VIEW)",
+      "Подолг назив на колоната",
+      "Барање со LIKE"
+    ],
+    "explanation": "Втората трансакција чека, па гледа дека билетот е веќе продаден.",
+    "en": {
+      "question": "Two people buy the last ticket at the same time. What prevents a double sale?",
+      "answer": "A transaction that locks the row",
+      "wrong": [
+        "A VIEW",
+        "A longer column name",
+        "A LIKE query"
+      ],
+      "explanation": "The second transaction waits and then sees that the ticket is already sold."
+    }
+  }
+]

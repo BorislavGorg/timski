@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Искази",
+    "question": "Што е исказ во логиката?",
+    "answer": "Реченица што е или точна или неточна",
+    "wrong": [
+      "Секоја реченица со прашалник",
+      "Наредба за некого",
+      "Збор без значење"
+    ],
+    "explanation": "„Скопје е град“ е исказ.",
+    "en": {
+      "question": "What is a statement in logic?",
+      "answer": "A sentence that is either true or false",
+      "wrong": [
+        "Any sentence with a question mark",
+        "An order to someone",
+        "A word without meaning"
+      ],
+      "explanation": "\"Skopje is a city\" is a statement."
+    }
+  },
+  {
+    "category": "Искази",
+    "question": "Која од овие реченици е исказ?",
+    "answer": "5 е непарен број.",
+    "wrong": [
+      "Затвори ја вратата!",
+      "Колку е часот?",
+      "Каков убав ден!"
+    ],
+    "explanation": "Може да се провери дали е точна.",
+    "en": {
+      "question": "Which of these sentences is a statement?",
+      "answer": "5 is an odd number.",
+      "wrong": [
+        "Close the door!",
+        "What time is it?",
+        "What a lovely day!"
+      ],
+      "explanation": "It can be checked for truth."
+    }
+  },
+  {
+    "category": "Искази",
+    "question": "Зошто „x > 3“ сам по себе не е исказ?",
+    "answer": "Точноста зависи од x",
+    "wrong": [
+      "Нема глагол",
+      "Содржи буква",
+      "Секогаш е точен"
+    ],
+    "explanation": "За x = 5 е точно, а за x = 1 неточно.",
+    "en": {
+      "question": "Why is \"x > 3\" alone not a statement?",
+      "answer": "Its truth depends on x",
+      "wrong": [
+        "It has no verb",
+        "It contains a letter",
+        "It is always true"
+      ],
+      "explanation": "For x = 5 it is true, for x = 1 false."
+    }
+  },
+  {
+    "category": "Искази",
+    "question": "Каква вистинитосна вредност има „7 + 5 = 11“?",
+    "answer": "Неточно",
+    "wrong": [
+      "Точно",
+      "Нема вредност",
+      "Зависи од редоследот"
+    ],
+    "explanation": "7 + 5 = 12.",
+    "en": {
+      "question": "What is the truth value of \"7 + 5 = 11\"?",
+      "answer": "False",
+      "wrong": [
+        "True",
+        "It has none",
+        "It depends on the order"
+      ],
+      "explanation": "7 + 5 = 12."
+    }
+  },
+  {
+    "category": "Искази",
+    "question": "Која е негацијата на „Денес врне“?",
+    "answer": "Денес не врне",
+    "wrong": [
+      "Утре ќе врне",
+      "Денес е сончево",
+      "Вчера врнело"
+    ],
+    "explanation": "Негацијата само тврди дека исказот не е точен.",
+    "en": {
+      "question": "What is the negation of \"It is raining today\"?",
+      "answer": "It is not raining today",
+      "wrong": [
+        "It will rain tomorrow",
+        "It is sunny today",
+        "It rained yesterday"
+      ],
+      "explanation": "A negation only says that the statement is not true."
+    }
+  },
+  {
+    "category": "Искази",
+    "question": "Колку пати треба да се негира точен исказ за пак да биде точен?",
+    "answer": "Двапати",
+    "wrong": [
+      "Еднаш",
+      "Трипати",
+      "Не може"
+    ],
+    "explanation": "Двојна негација го враќа почетниот исказ.",
+    "en": {
+      "question": "How many times must a true statement be negated to be true again?",
+      "answer": "Twice",
+      "wrong": [
+        "Once",
+        "Three times",
+        "It cannot"
+      ],
+      "explanation": "A double negation restores the original."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "Кога е точен исказот „A и B“?",
+    "answer": "Само кога се точни двата",
+    "wrong": [
+      "Кога е точен барем еден",
+      "Кога се неточни двата",
+      "Секогаш"
+    ],
+    "explanation": "Оваа операција се вика конјункција.",
+    "en": {
+      "question": "When is \"A and B\" true?",
+      "answer": "Only when both are true",
+      "wrong": [
+        "When at least one is true",
+        "When both are false",
+        "Always"
+      ],
+      "explanation": "This operation is called conjunction."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "Кога е НЕточен исказот „A или B“?",
+    "answer": "Само кога двата се неточни",
+    "wrong": [
+      "Кога двата се точни",
+      "Кога е точен само A",
+      "Никогаш"
+    ],
+    "explanation": "Оваа операција се вика дисјункција.",
+    "en": {
+      "question": "When is \"A or B\" false?",
+      "answer": "Only when both are false",
+      "wrong": [
+        "When both are true",
+        "When only A is true",
+        "Never"
+      ],
+      "explanation": "This operation is called disjunction."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "A е точно, B е неточно. Што е „A и B“?",
+    "answer": "Неточно",
+    "wrong": [
+      "Точно",
+      "Не може да се одреди",
+      "Исто како A"
+    ],
+    "explanation": "Потребни се двата точни.",
+    "en": {
+      "question": "A is true, B is false. What is \"A and B\"?",
+      "answer": "False",
+      "wrong": [
+        "True",
+        "It cannot be determined",
+        "The same as A"
+      ],
+      "explanation": "Both need to be true."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "A е точно, B е неточно. Што е „A или B“?",
+    "answer": "Точно",
+    "wrong": [
+      "Неточно",
+      "Не може да се одреди",
+      "Исто како B"
+    ],
+    "explanation": "Доволен е еден точен.",
+    "en": {
+      "question": "A is true, B is false. What is \"A or B\"?",
+      "answer": "True",
+      "wrong": [
+        "False",
+        "It cannot be determined",
+        "The same as B"
+      ],
+      "explanation": "One true is enough."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "Каков е исказот „2 + 2 = 4 и 3 > 5“?",
+    "answer": "Неточен",
+    "wrong": [
+      "Точен",
+      "Непотполн",
+      "Не е исказ"
+    ],
+    "explanation": "Вториот дел не е точен.",
+    "en": {
+      "question": "What about \"2 + 2 = 4 and 3 > 5\"?",
+      "answer": "It is false",
+      "wrong": [
+        "It is true",
+        "It is incomplete",
+        "It is not a statement"
+      ],
+      "explanation": "The second part is not true."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "Каков е исказот „Сонцето е ѕвезда или 1 = 2“?",
+    "answer": "Точен",
+    "wrong": [
+      "Неточен",
+      "Непотполн",
+      "Не е исказ"
+    ],
+    "explanation": "Првиот дел е точен.",
+    "en": {
+      "question": "What about \"The Sun is a star or 1 = 2\"?",
+      "answer": "It is true",
+      "wrong": [
+        "It is false",
+        "It is incomplete",
+        "It is not a statement"
+      ],
+      "explanation": "The first part is true."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "Кој знак се користи за логичко „и“?",
+    "answer": "∧",
+    "wrong": [
+      "∨",
+      "¬",
+      "⇒"
+    ],
+    "explanation": "Личи на врв од стрелка нагоре.",
+    "en": {
+      "question": "Which symbol stands for logical \"and\"?",
+      "answer": "∧",
+      "wrong": [
+        "∨",
+        "¬",
+        "⇒"
+      ],
+      "explanation": "It looks like an arrowhead pointing up."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "Што значи знакот ¬?",
+    "answer": "Не (негација)",
+    "wrong": [
+      "И",
+      "Или",
+      "Следува"
+    ],
+    "explanation": "¬A се чита „не A“.",
+    "en": {
+      "question": "What does the symbol ¬ mean?",
+      "answer": "Not (negation)",
+      "wrong": [
+        "And",
+        "Or",
+        "Implies"
+      ],
+      "explanation": "¬A is read \"not A\"."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "Кој знак се користи за логичко „или“?",
+    "answer": "∨",
+    "wrong": [
+      "∧",
+      "⇔",
+      "∀"
+    ],
+    "explanation": "Од латинското „vel“.",
+    "en": {
+      "question": "Which symbol stands for logical \"or\"?",
+      "answer": "∨",
+      "wrong": [
+        "∧",
+        "⇔",
+        "∀"
+      ],
+      "explanation": "From the Latin \"vel\"."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "Колку редови има таблица на вистинитост за два исказа?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "6",
+      "8"
+    ],
+    "explanation": "ТТ, ТН, НТ и НН.",
+    "en": {
+      "question": "How many rows does a truth table for two statements have?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "6",
+        "8"
+      ],
+      "explanation": "TT, TF, FT and FF."
+    }
+  },
+  {
+    "category": "И, или, не",
+    "question": "На мени пишува „супа или салата“ (само едно). Каква „или“ е тоа?",
+    "answer": "Исклучива",
+    "wrong": [
+      "Вклучива",
+      "Двојна",
+      "Негирана"
+    ],
+    "explanation": "Логичката операција се вика XOR.",
+    "en": {
+      "question": "A menu says \"soup or salad\" (only one). What kind of \"or\" is it?",
+      "answer": "Exclusive",
+      "wrong": [
+        "Inclusive",
+        "Double",
+        "Negated"
+      ],
+      "explanation": "The logical operation is called XOR."
+    }
+  },
+  {
+    "category": "Ако — тогаш",
+    "question": "Како се вика исказ со облик „ако A, тогаш B“?",
+    "answer": "Импликација",
+    "wrong": [
+      "Конјункција",
+      "Негација",
+      "Дефиниција"
+    ],
+    "explanation": "A е услов, а B последица.",
+    "en": {
+      "question": "What is a statement of the form \"if A then B\" called?",
+      "answer": "An implication",
+      "wrong": [
+        "A conjunction",
+        "A negation",
+        "A definition"
+      ],
+      "explanation": "A is the condition and B the consequence."
+    }
+  },
+  {
+    "category": "Ако — тогаш",
+    "question": "„Ако врне, улицата е влажна.“ Врне. Што следува?",
+    "answer": "Улицата е влажна",
+    "wrong": [
+      "Улицата е сува",
+      "Утре ќе врне",
+      "Ништо"
+    ],
+    "explanation": "Условот е исполнет.",
+    "en": {
+      "question": "\"If it rains, the street is wet.\" It is raining. What follows?",
+      "answer": "The street is wet",
+      "wrong": [
+        "The street is dry",
+        "It will rain tomorrow",
+        "Nothing"
+      ],
+      "explanation": "The condition holds."
+    }
+  },
+  {
+    "category": "Ако — тогаш",
+    "question": "„Ако врне, улицата е влажна.“ Улицата е влажна. Дали сигурно врнело?",
+    "answer": "Не, може некој ја измил",
+    "wrong": [
+      "Да, секогаш",
+      "Да, ако е ноќ",
+      "Не, никогаш не врне"
+    ],
+    "explanation": "Последицата може да има и друга причина.",
+    "en": {
+      "question": "\"If it rains, the street is wet.\" The street is wet. Did it surely rain?",
+      "answer": "No, someone may have washed it",
+      "wrong": [
+        "Yes, always",
+        "Yes, if it is night",
+        "No, it never rains"
+      ],
+      "explanation": "The consequence may have another cause."
+    }
+  },
+  {
+    "category": "Ако — тогаш",
+    "question": "„Ако врне, улицата е влажна.“ Улицата е сува. Што следува?",
+    "answer": "Не врне",
+    "wrong": [
+      "Врне слабо",
+      "Улицата е нова",
+      "Ништо"
+    ],
+    "explanation": "Кога би врнело, би била влажна.",
+    "en": {
+      "question": "\"If it rains, the street is wet.\" The street is dry. What follows?",
+      "answer": "It is not raining",
+      "wrong": [
+        "It is raining lightly",
+        "The street is new",
+        "Nothing"
+      ],
+      "explanation": "Had it rained, it would be wet."
+    }
+  },
+  {
+    "category": "Ако — тогаш",
+    "question": "Кога е неточна импликацијата „ако A, тогаш B“?",
+    "answer": "Само кога A е точно, а B неточно",
+    "wrong": [
+      "Кога A е неточно",
+      "Кога двете се точни",
+      "Секогаш кога B е точно"
+    ],
+    "explanation": "Ветувањето е прекршено само во тој случај.",
+    "en": {
+      "question": "When is \"if A then B\" false?",
+      "answer": "Only when A is true and B is false",
+      "wrong": [
+        "When A is false",
+        "When both are true",
+        "Whenever B is true"
+      ],
+      "explanation": "The promise is broken only in that case."
+    }
+  },
+  {
+    "category": "Ако — тогаш",
+    "question": "Мајка вели: „Ако добиеш петка, ќе добиеш сладолед.“ Детето добива четворка и сладолед. Дали мајката лажела?",
+    "answer": "Не, ветувањето важи само за петка",
+    "wrong": [
+      "Да, секако",
+      "Да, ако е лето",
+      "Не може да се знае"
+    ],
+    "explanation": "Условот не е исполнет, па нема прекршување.",
+    "en": {
+      "question": "A mother says: \"If you get an A, you get ice cream.\" The child gets a B and ice cream. Did she lie?",
+      "answer": "No, the promise covers only an A",
+      "wrong": [
+        "Yes, of course",
+        "Yes, if it is summer",
+        "It cannot be known"
+      ],
+      "explanation": "The condition was not met, so nothing was broken."
+    }
+  },
+  {
+    "category": "Ако — тогаш",
+    "question": "Што значи „A ако и само ако B“?",
+    "answer": "A и B се или двете точни или двете неточни",
+    "wrong": [
+      "A е точно, а B не е",
+      "Барем едно е точно",
+      "Ниту едно не е точно"
+    ],
+    "explanation": "Се означува со ⇔.",
+    "en": {
+      "question": "What does \"A if and only if B\" mean?",
+      "answer": "A and B are both true or both false",
+      "wrong": [
+        "A is true and B is not",
+        "At least one is true",
+        "Neither is true"
+      ],
+      "explanation": "It is written ⇔."
+    }
+  },
+  {
+    "category": "Сите и некои",
+    "question": "„Сите птици летаат.“ Кој пример го побива тоа?",
+    "answer": "Пингвин",
+    "wrong": [
+      "Врапче",
+      "Орел",
+      "Лебед"
+    ],
+    "explanation": "Доволен е еден контрапример.",
+    "en": {
+      "question": "\"All birds fly.\" Which example refutes it?",
+      "answer": "A penguin",
+      "wrong": [
+        "A sparrow",
+        "An eagle",
+        "A swan"
+      ],
+      "explanation": "One counterexample is enough."
+    }
+  },
+  {
+    "category": "Сите и некои",
+    "question": "Сите мачки се животни. Мица е мачка. Што следува?",
+    "answer": "Мица е животно",
+    "wrong": [
+      "Сите животни се мачки",
+      "Мица е единствена мачка",
+      "Мица не е животно"
+    ],
+    "explanation": "Важи за секоја мачка, па и за Мица.",
+    "en": {
+      "question": "All cats are animals. Mica is a cat. What follows?",
+      "answer": "Mica is an animal",
+      "wrong": [
+        "All animals are cats",
+        "Mica is the only cat",
+        "Mica is not an animal"
+      ],
+      "explanation": "It holds for every cat, including Mica."
+    }
+  },
+  {
+    "category": "Сите и некои",
+    "question": "Сите рози се цвеќиња. Дали сите цвеќиња се рози?",
+    "answer": "Не мора",
+    "wrong": [
+      "Да, секогаш",
+      "Да, во пролет",
+      "Само ако се црвени"
+    ],
+    "explanation": "Насоката не смее да се превртува.",
+    "en": {
+      "question": "All roses are flowers. Are all flowers roses?",
+      "answer": "Not necessarily",
+      "wrong": [
+        "Yes, always",
+        "Yes, in spring",
+        "Only if red"
+      ],
+      "explanation": "The direction must not be reversed."
+    }
+  },
+  {
+    "category": "Сите и некои",
+    "question": "Негацијата на „Сите ученици се тука“ е:",
+    "answer": "Барем еден ученик не е тука",
+    "wrong": [
+      "Ниту еден ученик не е тука",
+      "Сите ученици се дома",
+      "Некои ученици се тука"
+    ],
+    "explanation": "Доволно е еден да недостига.",
+    "en": {
+      "question": "The negation of \"All pupils are here\" is:",
+      "answer": "At least one pupil is not here",
+      "wrong": [
+        "No pupil is here",
+        "All pupils are at home",
+        "Some pupils are here"
+      ],
+      "explanation": "One missing pupil is enough."
+    }
+  },
+  {
+    "category": "Сите и некои",
+    "question": "Негацијата на „Некој ја знае тајната“ е:",
+    "answer": "Никој не ја знае тајната",
+    "wrong": [
+      "Сите ја знаат тајната",
+      "Некој не ја знае тајната",
+      "Тајната не постои"
+    ],
+    "explanation": "„Некој“ значи „барем еден“.",
+    "en": {
+      "question": "The negation of \"Somebody knows the secret\" is:",
+      "answer": "Nobody knows the secret",
+      "wrong": [
+        "Everybody knows the secret",
+        "Somebody does not know the secret",
+        "There is no secret"
+      ],
+      "explanation": "\"Somebody\" means \"at least one\"."
+    }
+  },
+  {
+    "category": "Сите и некои",
+    "question": "Што значи знакот ∀?",
+    "answer": "За секој",
+    "wrong": [
+      "Постои",
+      "Не припаѓа",
+      "Еднакво"
+    ],
+    "explanation": "Превртена буква A, од англиското „all“.",
+    "en": {
+      "question": "What does the symbol ∀ mean?",
+      "answer": "For all",
+      "wrong": [
+        "There exists",
+        "Does not belong",
+        "Equals"
+      ],
+      "explanation": "An upside-down A, from \"all\"."
+    }
+  },
+  {
+    "category": "Сите и некои",
+    "question": "Што значи знакот ∃?",
+    "answer": "Постои",
+    "wrong": [
+      "За секој",
+      "Следува",
+      "Помало"
+    ],
+    "explanation": "Превртена буква E, од „exists“.",
+    "en": {
+      "question": "What does the symbol ∃ mean?",
+      "answer": "There exists",
+      "wrong": [
+        "For all",
+        "Implies",
+        "Less than"
+      ],
+      "explanation": "A reversed E, from \"exists\"."
+    }
+  },
+  {
+    "category": "Сите и некои",
+    "question": "Кој исказ е точен?",
+    "answer": "Постои парен прост број",
+    "wrong": [
+      "Сите прости броеви се непарни",
+      "Ниту еден прост број не е помал од 5",
+      "Сите парни броеви се прости"
+    ],
+    "explanation": "Бројот 2 е парен и прост.",
+    "en": {
+      "question": "Which statement is true?",
+      "answer": "There is an even prime number",
+      "wrong": [
+        "All primes are odd",
+        "No prime is less than 5",
+        "All even numbers are prime"
+      ],
+      "explanation": "The number 2 is even and prime."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Кои елементи ги има пресекот на {1, 2, 3} и {2, 3, 4}?",
+    "answer": "{2, 3}",
+    "wrong": [
+      "{1, 4}",
+      "{1, 2, 3, 4}",
+      "{2}"
+    ],
+    "explanation": "Тоа се заедничките елементи.",
+    "en": {
+      "question": "What is the intersection of {1, 2, 3} and {2, 3, 4}?",
+      "answer": "{2, 3}",
+      "wrong": [
+        "{1, 4}",
+        "{1, 2, 3, 4}",
+        "{2}"
+      ],
+      "explanation": "These are the common elements."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Која е унијата на {a, b} и {b, c}?",
+    "answer": "{a, b, c}",
+    "wrong": [
+      "{b}",
+      "{a, c}",
+      "{a, b, b, c, d}"
+    ],
+    "explanation": "Секој елемент се пишува еднаш.",
+    "en": {
+      "question": "What is the union of {a, b} and {b, c}?",
+      "answer": "{a, b, c}",
+      "wrong": [
+        "{b}",
+        "{a, c}",
+        "{a, b, b, c, d}"
+      ],
+      "explanation": "Each element is written once."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Што е празно множество?",
+    "answer": "Множество без елементи",
+    "wrong": [
+      "Множество со нула како елемент",
+      "Множество само со букви",
+      "Бесконечно множество"
+    ],
+    "explanation": "Се означува со ∅.",
+    "en": {
+      "question": "What is the empty set?",
+      "answer": "A set with no elements",
+      "wrong": [
+        "A set containing zero",
+        "A set of letters only",
+        "An infinite set"
+      ],
+      "explanation": "It is written ∅."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Што значи 3 ∈ A?",
+    "answer": "3 е елемент на A",
+    "wrong": [
+      "A е поголемо од 3",
+      "A има 3 елементи",
+      "3 не е во A"
+    ],
+    "explanation": "Знакот се чита „припаѓа“.",
+    "en": {
+      "question": "What does 3 ∈ A mean?",
+      "answer": "3 is an element of A",
+      "wrong": [
+        "A is greater than 3",
+        "A has 3 elements",
+        "3 is not in A"
+      ],
+      "explanation": "The sign is read \"belongs to\"."
+    }
+  },
+  {
+    "category": "Множества",
+    "question": "Со кој цртеж се прикажуваат односи меѓу множества со кругови?",
+    "answer": "Венов дијаграм",
+    "wrong": [
+      "Хистограм",
+      "Дрво",
+      "Координатен систем"
+    ],
+    "explanation": "Преклопениот дел е пресекот.",
+    "en": {
+      "question": "Which drawing shows relations between sets with circles?",
+      "answer": "A Venn diagram",
+      "wrong": [
+        "A histogram",
+        "A tree",
+        "A coordinate system"
+      ],
+      "explanation": "The overlap is the intersection."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Ана е повисока од Бојан, а Бојан од Цветан. Кој е најнизок?",
+    "answer": "Цветан",
+    "wrong": [
+      "Бојан",
+      "Ана",
+      "Не може да се знае"
+    ],
+    "explanation": "Ана > Бојан > Цветан.",
+    "en": {
+      "question": "Ana is taller than Bojan, and Bojan than Cvetan. Who is the shortest?",
+      "answer": "Cvetan",
+      "wrong": [
+        "Bojan",
+        "Ana",
+        "It cannot be known"
+      ],
+      "explanation": "Ana > Bojan > Cvetan."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Марко е постар од Елена, а Елена е постара од Иван. Што сигурно важи?",
+    "answer": "Марко е постар од Иван",
+    "wrong": [
+      "Иван е постар од Марко",
+      "Марко и Иван се врсници",
+      "Елена е најстара"
+    ],
+    "explanation": "Односот „постар“ се пренесува (транзитивност).",
+    "en": {
+      "question": "Marko is older than Elena, and Elena is older than Ivan. What must be true?",
+      "answer": "Marko is older than Ivan",
+      "wrong": [
+        "Ivan is older than Marko",
+        "Marko and Ivan are the same age",
+        "Elena is the oldest"
+      ],
+      "explanation": "\"Older\" carries over (transitivity)."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Во кутија се само сини и црвени топчиња. Топчето не е сино. Какво е?",
+    "answer": "Црвено",
+    "wrong": [
+      "Сино",
+      "Зелено",
+      "Не може да се знае"
+    ],
+    "explanation": "Остана само една можност.",
+    "en": {
+      "question": "A box has only blue and red balls. The ball is not blue. What colour is it?",
+      "answer": "Red",
+      "wrong": [
+        "Blue",
+        "Green",
+        "It cannot be known"
+      ],
+      "explanation": "Only one possibility remains."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Клучот е во џебот или во чантата. Во џебот го нема. Каде е?",
+    "answer": "Во чантата",
+    "wrong": [
+      "Во џебот",
+      "На масата",
+      "Изгубен е"
+    ],
+    "explanation": "Едната од двете можности отпадна.",
+    "en": {
+      "question": "The key is in the pocket or the bag. It is not in the pocket. Where is it?",
+      "answer": "In the bag",
+      "wrong": [
+        "In the pocket",
+        "On the table",
+        "It is lost"
+      ],
+      "explanation": "One of the two options is ruled out."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Како се вика тврдење што е докажано со правилата на логиката?",
+    "answer": "Теорема",
+    "wrong": [
+      "Мислење",
+      "Претпоставка",
+      "Загатка"
+    ],
+    "explanation": "Питагоровата теорема е пример.",
+    "en": {
+      "question": "What is a statement proved by the rules of logic called?",
+      "answer": "A theorem",
+      "wrong": [
+        "An opinion",
+        "A conjecture",
+        "A riddle"
+      ],
+      "explanation": "The Pythagorean theorem is an example."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Како се вика тврдење што се прифаќа без доказ?",
+    "answer": "Аксиома",
+    "wrong": [
+      "Теорема",
+      "Последица",
+      "Контрапример"
+    ],
+    "explanation": "На пример: низ две точки минува точно една права.",
+    "en": {
+      "question": "What is a statement accepted without proof called?",
+      "answer": "An axiom",
+      "wrong": [
+        "A theorem",
+        "A corollary",
+        "A counterexample"
+      ],
+      "explanation": "For example: exactly one line passes through two points."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "„Оваа реченица е лажна.“ Што е невообичаено кај неа?",
+    "answer": "Не може да биде ни точна ни неточна",
+    "wrong": [
+      "Премногу е кратка",
+      "Нема подмет",
+      "Секогаш е точна"
+    ],
+    "explanation": "Ова е парадоксот на лажгото.",
+    "en": {
+      "question": "\"This sentence is false.\" What is unusual about it?",
+      "answer": "It can be neither true nor false",
+      "wrong": [
+        "It is too short",
+        "It has no subject",
+        "It is always true"
+      ],
+      "explanation": "This is the liar paradox."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Кој старогрчки филозоф се смета за основач на формалната логика?",
+    "answer": "Аристотел",
+    "wrong": [
+      "Хомер",
+      "Архимед",
+      "Херодот"
+    ],
+    "explanation": "Ги опишал силогизмите во „Органон“.",
+    "en": {
+      "question": "Which ancient Greek philosopher is considered the founder of formal logic?",
+      "answer": "Aristotle",
+      "wrong": [
+        "Homer",
+        "Archimedes",
+        "Herodotus"
+      ],
+      "explanation": "He described syllogisms in the \"Organon\"."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "По кој математичар е наречена алгебрата со вредности точно и неточно?",
+    "answer": "Џорџ Бул",
+    "wrong": [
+      "Леонард Ојлер",
+      "Рене Декарт",
+      "Карл Гаус"
+    ],
+    "explanation": "Булова алгебра; од неа доаѓа и типот boolean.",
+    "en": {
+      "question": "After which mathematician is the algebra of true and false named?",
+      "answer": "George Boole",
+      "wrong": [
+        "Leonhard Euler",
+        "René Descartes",
+        "Carl Gauss"
+      ],
+      "explanation": "Boolean algebra; the type boolean comes from it too."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Кој збор ја прави реченицата „___ број делив со 4 е парен“ точна?",
+    "answer": "Секој",
+    "wrong": [
+      "Ниту еден",
+      "Само еден",
+      "Не секој"
+    ],
+    "explanation": "4k = 2 · 2k.",
+    "en": {
+      "question": "Which word makes \"___ number divisible by 4 is even\" true?",
+      "answer": "Every",
+      "wrong": [
+        "No",
+        "Only one",
+        "Not every"
+      ],
+      "explanation": "4k = 2 · 2k."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Кој број е контрапример за „сите непарни броеви се прости“?",
+    "answer": "9",
+    "wrong": [
+      "7",
+      "5",
+      "8"
+    ],
+    "explanation": "9 е непарен, но 9 = 3 · 3.",
+    "en": {
+      "question": "Which number is a counterexample to \"all odd numbers are prime\"?",
+      "answer": "9",
+      "wrong": [
+        "7",
+        "5",
+        "8"
+      ],
+      "explanation": "9 is odd, but 9 = 3 · 3."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "A е неточно. Што е „не A или B“?",
+    "answer": "Точно, какво и да е B",
+    "wrong": [
+      "Неточно, какво и да е B",
+      "Исто како B",
+      "Не е исказ"
+    ],
+    "explanation": "„Не A“ е точно, а тоа е доволно.",
+    "en": {
+      "question": "A is false. What is \"not A or B\"?",
+      "answer": "True, whatever B is",
+      "wrong": [
+        "False, whatever B is",
+        "The same as B",
+        "It is not a statement"
+      ],
+      "explanation": "\"Not A\" is true, and that is enough."
+    }
+  },
+  {
+    "category": "Заклучување",
+    "question": "Влез: „потребен е билет И лична карта“. Имаш само билет. Дали смееш да влезеш?",
+    "answer": "Не, потребни се и двете",
+    "wrong": [
+      "Да, доволно е едното",
+      "Да, ако е викенд",
+      "Да, билетот е поважен"
+    ],
+    "explanation": "„И“ бара да се исполнети двата услова.",
+    "en": {
+      "question": "Entry: \"a ticket AND an identity card are required\". You only have a ticket. May you enter?",
+      "answer": "No, both are needed",
+      "wrong": [
+        "Yes, one is enough",
+        "Yes, at the weekend",
+        "Yes, the ticket matters more"
+      ],
+      "explanation": "\"And\" requires both conditions."
+    }
+  }
+]

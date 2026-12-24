@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што е база на податоци?",
+    "answer": "Организирана збирка податоци што лесно се пребарува и менува",
+    "wrong": [
+      "Папка со слики",
+      "Програма за цртање графици",
+      "Уред за копирање"
+    ],
+    "explanation": "Со неа управува систем како MySQL, PostgreSQL или Oracle.",
+    "en": {
+      "question": "What is a database?",
+      "answer": "An organised collection of data that is easy to search and change",
+      "wrong": [
+        "A folder of pictures",
+        "A program for drawing charts",
+        "A copying device"
+      ],
+      "explanation": "It is managed by a system such as MySQL, PostgreSQL or Oracle."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што претставува еден ред во табелата „Студенти“?",
+    "answer": "Еден студент",
+    "wrong": [
+      "Едно својство, на пример име",
+      "Сите студенти",
+      "Една база"
+    ],
+    "explanation": "Колоните се својствата, а редовите поединечните записи.",
+    "en": {
+      "question": "What does one row in the table \"Students\" represent?",
+      "answer": "One student",
+      "wrong": [
+        "One property, such as a name",
+        "All students",
+        "One database"
+      ],
+      "explanation": "Columns are properties and rows are individual records."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што претставува колоната „град“ во табела со корисници?",
+    "answer": "Својство што го има секој корисник",
+    "wrong": [
+      "Еден корисник",
+      "Име на табелата",
+      "Врска кон друг сервер"
+    ],
+    "explanation": "Секоја колона има име и тип на податок.",
+    "en": {
+      "question": "What does the column \"city\" in a table of users represent?",
+      "answer": "A property every user has",
+      "wrong": [
+        "A single user",
+        "The name of the table",
+        "A link to another server"
+      ],
+      "explanation": "Each column has a name and a data type."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е примарен клуч?",
+    "answer": "Колона што единствено го означува секој ред",
+    "wrong": [
+      "Лозинка за базата",
+      "Првиот ред во табелата",
+      "Најголемата вредност во колоната"
+    ],
+    "explanation": "Не смее да се повторува ниту да биде NULL.",
+    "en": {
+      "question": "What is a primary key?",
+      "answer": "A column that uniquely identifies each row",
+      "wrong": [
+        "The database password",
+        "The first row of the table",
+        "The largest value in a column"
+      ],
+      "explanation": "It must not repeat or be NULL."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој е најдобар избор за примарен клуч на студент?",
+    "answer": "Број на индекс",
+    "wrong": [
+      "Име",
+      "Град",
+      "Година на раѓање"
+    ],
+    "explanation": "Името, градот и годината може да се повторуваат кај повеќе студенти.",
+    "en": {
+      "question": "Which is the best primary key for a student?",
+      "answer": "Student ID number",
+      "wrong": [
+        "First name",
+        "City",
+        "Year of birth"
+      ],
+      "explanation": "Names, cities and years can repeat for several students."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е надворешен (foreign) клуч?",
+    "answer": "Колона што покажува на ред во друга табела",
+    "wrong": [
+      "Клуч што се чува на друг сервер",
+      "Резервна лозинка",
+      "Клуч за странски корисници"
+    ],
+    "explanation": "Со него нарачката, на пример, знае на кој купувач му припаѓа.",
+    "en": {
+      "question": "What is a foreign key?",
+      "answer": "A column that points to a row in another table",
+      "wrong": [
+        "A key stored on another server",
+        "A backup password",
+        "A key for foreign users"
+      ],
+      "explanation": "It lets an order, for example, know which customer it belongs to."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што значи NULL?",
+    "answer": "Вредноста е непозната или ја нема",
+    "wrong": [
+      "Бројот нула",
+      "Празно место",
+      "Грешка во базата"
+    ],
+    "explanation": "NULL не е исто што и 0 или празен текст.",
+    "en": {
+      "question": "What does NULL mean?",
+      "answer": "The value is unknown or missing",
+      "wrong": [
+        "The number zero",
+        "A blank space",
+        "A database error"
+      ],
+      "explanation": "NULL is not the same as 0 or an empty string."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што значи кратенката SQL?",
+    "answer": "Structured Query Language",
+    "wrong": [
+      "Simple Question Language",
+      "System Quality Level",
+      "Stored Query Link"
+    ],
+    "explanation": "Јазикот настанал во IBM во седумдесеттите години.",
+    "en": {
+      "question": "What does the abbreviation SQL stand for?",
+      "answer": "Structured Query Language",
+      "wrong": [
+        "Simple Question Language",
+        "System Quality Level",
+        "Stored Query Link"
+      ],
+      "explanation": "The language was developed at IBM in the 1970s."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој од овие е систем за управување со релациски бази?",
+    "answer": "PostgreSQL",
+    "wrong": [
+      "Photoshop",
+      "Firefox",
+      "Python"
+    ],
+    "explanation": "Други примери се MySQL, SQL Server и SQLite.",
+    "en": {
+      "question": "Which of these is a relational database management system?",
+      "answer": "PostgreSQL",
+      "wrong": [
+        "Photoshop",
+        "Firefox",
+        "Python"
+      ],
+      "explanation": "Other examples are MySQL, SQL Server and SQLite."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Зошто податоците се чуваат во база, а не во обична текстуална датотека?",
+    "answer": "Повеќе корисници може брзо и безбедно да ги користат истовремено",
+    "wrong": [
+      "Датотеката не може да содржи броеви",
+      "Базата не зафаќа простор",
+      "Текстот се брише по еден ден"
+    ],
+    "explanation": "Базата нуди пребарување, правила и заштита при истовремени промени.",
+    "en": {
+      "question": "Why is data kept in a database rather than a plain text file?",
+      "answer": "Several users can use it quickly and safely at once",
+      "wrong": [
+        "A file cannot contain numbers",
+        "A database takes no space",
+        "The text is deleted after a day"
+      ],
+      "explanation": "A database offers searching, rules and protection during simultaneous changes."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој тип е соодветен за датум на раѓање?",
+    "answer": "DATE",
+    "wrong": [
+      "INTEGER",
+      "BOOLEAN",
+      "VARCHAR(1)"
+    ],
+    "explanation": "Со тип DATE базата може да споредува датуми и да пресметува разлика.",
+    "en": {
+      "question": "Which type is suitable for a date of birth?",
+      "answer": "DATE",
+      "wrong": [
+        "INTEGER",
+        "BOOLEAN",
+        "VARCHAR(1)"
+      ],
+      "explanation": "With DATE the database can compare dates and compute differences."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Која наредба чита податоци од табела?",
+    "answer": "SELECT",
+    "wrong": [
+      "GET",
+      "READ",
+      "SHOW ALL"
+    ],
+    "explanation": "На пример `SELECT ime FROM studenti;`.",
+    "en": {
+      "question": "Which statement reads data from a table?",
+      "answer": "SELECT",
+      "wrong": [
+        "GET",
+        "READ",
+        "SHOW ALL"
+      ],
+      "explanation": "For example `SELECT name FROM students;`."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Што означува `*` во `SELECT * FROM knigi`?",
+    "answer": "Сите колони",
+    "wrong": [
+      "Сите табели",
+      "Множење",
+      "Само првиот ред"
+    ],
+    "explanation": "Во вистински програми подобро е да се наведат само потребните колони.",
+    "en": {
+      "question": "What does `*` mean in `SELECT * FROM books`?",
+      "answer": "All columns",
+      "wrong": [
+        "All tables",
+        "Multiplication",
+        "Only the first row"
+      ],
+      "explanation": "In real programs it is better to list only the columns you need."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Со кој збор се филтрираат редовите?",
+    "answer": "WHERE",
+    "wrong": [
+      "FILTER",
+      "IF",
+      "WHEN"
+    ],
+    "explanation": "На пример `WHERE cena < 500`.",
+    "en": {
+      "question": "Which keyword filters rows?",
+      "answer": "WHERE",
+      "wrong": [
+        "FILTER",
+        "IF",
+        "WHEN"
+      ],
+      "explanation": "For example `WHERE price < 500`."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Со што се подредува резултатот?",
+    "answer": "ORDER BY",
+    "wrong": [
+      "SORT",
+      "GROUP BY",
+      "ARRANGE"
+    ],
+    "explanation": "`GROUP BY` служи за групирање, а не за подредување.",
+    "en": {
+      "question": "What sorts the result?",
+      "answer": "ORDER BY",
+      "wrong": [
+        "SORT",
+        "GROUP BY",
+        "ARRANGE"
+      ],
+      "explanation": "`GROUP BY` is for grouping, not sorting."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Што значи `ORDER BY poeni DESC`?",
+    "answer": "Од најмногу кон најмалку поени",
+    "wrong": [
+      "Од најмалку кон најмногу поени",
+      "Случаен редослед",
+      "По азбучен ред"
+    ],
+    "explanation": "Без DESC редоследот е растечки (ASC).",
+    "en": {
+      "question": "What does `ORDER BY points DESC` mean?",
+      "answer": "From most to fewest points",
+      "wrong": [
+        "From fewest to most points",
+        "Random order",
+        "Alphabetical order"
+      ],
+      "explanation": "Without DESC the order is ascending (ASC)."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Што враќа `SELECT COUNT(*) FROM filmovi`?",
+    "answer": "Бројот на редови",
+    "wrong": [
+      "Сите филмови",
+      "Збирот на цените",
+      "Бројот на колони"
+    ],
+    "explanation": "COUNT брои, а SUM собира.",
+    "en": {
+      "question": "What does `SELECT COUNT(*) FROM films` return?",
+      "answer": "The number of rows",
+      "wrong": [
+        "All films",
+        "The sum of prices",
+        "The number of columns"
+      ],
+      "explanation": "COUNT counts, while SUM adds."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Која функција дава просек?",
+    "answer": "AVG",
+    "wrong": [
+      "SUM",
+      "MID",
+      "MEAN"
+    ],
+    "explanation": "AVG е скратено од average.",
+    "en": {
+      "question": "Which function gives the average?",
+      "answer": "AVG",
+      "wrong": [
+        "SUM",
+        "MID",
+        "MEAN"
+      ],
+      "explanation": "AVG is short for average."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Како се бараат луѓе од Охрид?",
+    "answer": "`WHERE grad = 'Охрид'`",
+    "wrong": [
+      "`WHERE grad == Охрид`",
+      "`WHERE Охрид`",
+      "`FIND grad 'Охрид'`"
+    ],
+    "explanation": "Текстот во SQL се пишува во единечни наводници, а споредбата е со едно `=`.",
+    "en": {
+      "question": "How do you find people from Ohrid?",
+      "answer": "`WHERE city = 'Ohrid'`",
+      "wrong": [
+        "`WHERE city == Ohrid`",
+        "`WHERE Ohrid`",
+        "`FIND city 'Ohrid'`"
+      ],
+      "explanation": "Text in SQL goes in single quotes and comparison uses a single `=`."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Што прави DISTINCT во `SELECT DISTINCT grad FROM korisnici`?",
+    "answer": "Го прикажува секој град само еднаш",
+    "wrong": [
+      "Ги брои градовите",
+      "Го прикажува само првиот град",
+      "Ги подредува градовите"
+    ],
+    "explanation": "Повторените вредности се отстрануваат од резултатот.",
+    "en": {
+      "question": "What does DISTINCT do in `SELECT DISTINCT city FROM users`?",
+      "answer": "It shows each city only once",
+      "wrong": [
+        "It counts the cities",
+        "It shows only the first city",
+        "It sorts the cities"
+      ],
+      "explanation": "Repeated values are removed from the result."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Како се проверува дали нема вредност во колоната `telefon`?",
+    "answer": "`telefon IS NULL`",
+    "wrong": [
+      "`telefon = NULL`",
+      "`telefon == 0`",
+      "`NOT telefon`"
+    ],
+    "explanation": "Споредба со `= NULL` никогаш не е точна.",
+    "en": {
+      "question": "How do you check that the column `phone` has no value?",
+      "answer": "`phone IS NULL`",
+      "wrong": [
+        "`phone = NULL`",
+        "`phone == 0`",
+        "`NOT phone`"
+      ],
+      "explanation": "A comparison with `= NULL` is never true."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Кои имиња ги наоѓа `WHERE ime LIKE 'М%'`?",
+    "answer": "Оние што почнуваат на М",
+    "wrong": [
+      "Оние што завршуваат на М",
+      "Оние што имаат точно едно М",
+      "Само името „М“"
+    ],
+    "explanation": "Знакот `%` заменува произволен број знаци.",
+    "en": {
+      "question": "Which names does `WHERE name LIKE 'M%'` find?",
+      "answer": "Those starting with M",
+      "wrong": [
+        "Those ending with M",
+        "Those with exactly one M",
+        "Only the name \"M\""
+      ],
+      "explanation": "The `%` sign stands for any number of characters."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Што враќа `WHERE cena BETWEEN 100 AND 200`?",
+    "answer": "Цени од 100 до 200, вклучувајќи ги и границите",
+    "wrong": [
+      "Само цени 100 и 200",
+      "Цени под 100 и над 200",
+      "Цени од 101 до 199"
+    ],
+    "explanation": "BETWEEN ги вклучува двете граници.",
+    "en": {
+      "question": "What does `WHERE price BETWEEN 100 AND 200` return?",
+      "answer": "Prices from 100 to 200, including the limits",
+      "wrong": [
+        "Only prices 100 and 200",
+        "Prices under 100 and over 200",
+        "Prices from 101 to 199"
+      ],
+      "explanation": "BETWEEN includes both limits."
+    }
+  },
+  {
+    "category": "Читање податоци со SQL",
+    "question": "Што прави `LIMIT 10` (во MySQL и PostgreSQL)?",
+    "answer": "Враќа најмногу 10 редови",
+    "wrong": [
+      "Го прескокнува десеттиот ред",
+      "Враќа 10 колони",
+      "Го ограничува времето на 10 секунди"
+    ],
+    "explanation": "Често се комбинира со ORDER BY за листа „најдобри 10“.",
+    "en": {
+      "question": "What does `LIMIT 10` do (in MySQL and PostgreSQL)?",
+      "answer": "It returns at most 10 rows",
+      "wrong": [
+        "It skips the tenth row",
+        "It returns 10 columns",
+        "It limits the time to 10 seconds"
+      ],
+      "explanation": "It is often combined with ORDER BY for a \"top 10\" list."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Која наредба додава нов ред?",
+    "answer": "INSERT",
+    "wrong": [
+      "UPDATE",
+      "CREATE",
+      "APPEND"
+    ],
+    "explanation": "На пример `INSERT INTO gradovi (ime) VALUES ('Битола')`.",
+    "en": {
+      "question": "Which statement adds a new row?",
+      "answer": "INSERT",
+      "wrong": [
+        "UPDATE",
+        "CREATE",
+        "APPEND"
+      ],
+      "explanation": "For example `INSERT INTO cities (name) VALUES ('Bitola')`."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Која наредба менува постојни податоци?",
+    "answer": "UPDATE",
+    "wrong": [
+      "ALTER",
+      "INSERT",
+      "CHANGE"
+    ],
+    "explanation": "ALTER ја менува структурата на табелата, а не податоците.",
+    "en": {
+      "question": "Which statement changes existing data?",
+      "answer": "UPDATE",
+      "wrong": [
+        "ALTER",
+        "INSERT",
+        "CHANGE"
+      ],
+      "explanation": "ALTER changes the table's structure, not its data."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Што ќе се случи со `DELETE FROM korisnici;` без WHERE?",
+    "answer": "Се бришат сите редови",
+    "wrong": [
+      "Се брише само првиот ред",
+      "Се брише табелата со структурата",
+      "Базата одбива"
+    ],
+    "explanation": "Затоа услов секогаш се проверува пред бришење.",
+    "en": {
+      "question": "What happens with `DELETE FROM users;` without WHERE?",
+      "answer": "All rows are deleted",
+      "wrong": [
+        "Only the first row is deleted",
+        "The table and its structure are deleted",
+        "The database refuses"
+      ],
+      "explanation": "That is why the condition is always checked before deleting."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Која наредба создава нова табела?",
+    "answer": "CREATE TABLE",
+    "wrong": [
+      "NEW TABLE",
+      "INSERT TABLE",
+      "MAKE TABLE"
+    ],
+    "explanation": "Во заградите се наведуваат колоните и нивните типови.",
+    "en": {
+      "question": "Which statement creates a new table?",
+      "answer": "CREATE TABLE",
+      "wrong": [
+        "NEW TABLE",
+        "INSERT TABLE",
+        "MAKE TABLE"
+      ],
+      "explanation": "The columns and their types are listed in brackets."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Која наредба ја брише целата табела, заедно со структурата?",
+    "answer": "DROP TABLE",
+    "wrong": [
+      "DELETE",
+      "CLEAR",
+      "REMOVE ROW"
+    ],
+    "explanation": "DELETE брише редови, а табелата останува.",
+    "en": {
+      "question": "Which statement deletes a whole table including its structure?",
+      "answer": "DROP TABLE",
+      "wrong": [
+        "DELETE",
+        "CLEAR",
+        "REMOVE ROW"
+      ],
+      "explanation": "DELETE removes rows, while the table remains."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Што прави `UPDATE proizvodi SET cena = 90 WHERE id = 5`?",
+    "answer": "Ја поставува цената на производот 5 на 90",
+    "wrong": [
+      "Додава 90 производи",
+      "Ја зголемува цената за 90",
+      "Ја менува цената на сите производи"
+    ],
+    "explanation": "Условот WHERE го ограничува менувањето на еден ред.",
+    "en": {
+      "question": "What does `UPDATE products SET price = 90 WHERE id = 5` do?",
+      "answer": "It sets the price of product 5 to 90",
+      "wrong": [
+        "It adds 90 products",
+        "It increases the price by 90",
+        "It changes the price of all products"
+      ],
+      "explanation": "The WHERE condition limits the change to one row."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Што обезбедува ограничувањето NOT NULL?",
+    "answer": "Колоната мора да има вредност",
+    "wrong": [
+      "Вредноста мора да е нула",
+      "Вредноста е единствена",
+      "Колоната не може да се чита"
+    ],
+    "explanation": "Без него редот може да се внесе и без податок.",
+    "en": {
+      "question": "What does the NOT NULL constraint ensure?",
+      "answer": "The column must have a value",
+      "wrong": [
+        "The value must be zero",
+        "The value is unique",
+        "The column cannot be read"
+      ],
+      "explanation": "Without it a row can be inserted without that data."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Кое ограничување спречува две сметки со иста е-пошта?",
+    "answer": "UNIQUE",
+    "wrong": [
+      "NOT NULL",
+      "DEFAULT",
+      "CHECK"
+    ],
+    "explanation": "Базата ќе го одбие вториот внес со иста вредност.",
+    "en": {
+      "question": "Which constraint prevents two accounts with the same email?",
+      "answer": "UNIQUE",
+      "wrong": [
+        "NOT NULL",
+        "DEFAULT",
+        "CHECK"
+      ],
+      "explanation": "The database will reject a second entry with the same value."
+    }
+  },
+  {
+    "category": "Менување податоци",
+    "question": "Што прави DEFAULT кај колона?",
+    "answer": "Дава вредност кога не е наведена при внесување",
+    "wrong": [
+      "Ја забранува промената",
+      "Ја брише старата вредност",
+      "Го подредува резултатот"
+    ],
+    "explanation": "На пример, статусот на нова нарачка да биде „примена“.",
+    "en": {
+      "question": "What does DEFAULT do on a column?",
+      "answer": "It supplies a value when none is given on insert",
+      "wrong": [
+        "It forbids changes",
+        "It deletes the old value",
+        "It sorts the result"
+      ],
+      "explanation": "For example, a new order's status can be \"received\"."
+    }
+  },
+  {
+    "category": "Врски меѓу табели",
+    "question": "Еден автор има многу книги, а секоја книга еден автор. Каква е врската?",
+    "answer": "Еден кон многу",
+    "wrong": [
+      "Еден кон еден",
+      "Многу кон многу",
+      "Нема врска"
+    ],
+    "explanation": "Во табелата книги се става колона `avtor_id`.",
+    "en": {
+      "question": "One author has many books, and each book has one author. What relationship is this?",
+      "answer": "One to many",
+      "wrong": [
+        "One to one",
+        "Many to many",
+        "No relationship"
+      ],
+      "explanation": "The books table gets an `author_id` column."
+    }
+  },
+  {
+    "category": "Врски меѓу табели",
+    "question": "Студентите слушаат повеќе предмети, а секој предмет го слушаат повеќе студенти. Каква е врската?",
+    "answer": "Многу кон многу",
+    "wrong": [
+      "Еден кон многу",
+      "Еден кон еден",
+      "Многу кон еден"
+    ],
+    "explanation": "Се решава со трета табела што ги спојува студентите и предметите.",
+    "en": {
+      "question": "Students take many courses and each course has many students. What relationship is this?",
+      "answer": "Many to many",
+      "wrong": [
+        "One to many",
+        "One to one",
+        "Many to one"
+      ],
+      "explanation": "It is solved with a third table that links students and courses."
+    }
+  },
+  {
+    "category": "Врски меѓу табели",
+    "question": "Која наредба ги спојува податоците од две табели?",
+    "answer": "JOIN",
+    "wrong": [
+      "MERGE CELLS",
+      "LINK",
+      "GLUE"
+    ],
+    "explanation": "Условот по ON кажува кои редови одговараат.",
+    "en": {
+      "question": "Which keyword combines data from two tables?",
+      "answer": "JOIN",
+      "wrong": [
+        "MERGE CELLS",
+        "LINK",
+        "GLUE"
+      ],
+      "explanation": "The condition after ON says which rows match."
+    }
+  },
+  {
+    "category": "Врски меѓу табели",
+    "question": "Што се пишува по ON во JOIN?",
+    "answer": "Условот според кој се поврзуваат редовите",
+    "wrong": [
+      "Името на базата",
+      "Бројот на редови",
+      "Редоследот на приказ"
+    ],
+    "explanation": "На пример `ON knigi.avtor_id = avtori.id`.",
+    "en": {
+      "question": "What is written after ON in a JOIN?",
+      "answer": "The condition that matches the rows",
+      "wrong": [
+        "The name of the database",
+        "The number of rows",
+        "The display order"
+      ],
+      "explanation": "For example `ON books.author_id = authors.id`."
+    }
+  },
+  {
+    "category": "Врски меѓу табели",
+    "question": "Зошто името на градот не се пишува кај секој корисник, туку се чува `grad_id`?",
+    "answer": "Името се чува на едно место и не може различно да се напише",
+    "wrong": [
+      "Бројот е поубав за приказ",
+      "SQL не дозволува текст",
+      "За корисникот да не го знае градот"
+    ],
+    "explanation": "Промена на името тогаш се прави само во еден ред.",
+    "en": {
+      "question": "Why store `city_id` for each user rather than writing the city name?",
+      "answer": "The name is kept in one place and cannot be spelled differently",
+      "wrong": [
+        "A number looks nicer",
+        "SQL does not allow text",
+        "So the user does not know the city"
+      ],
+      "explanation": "A name change is then made in just one row."
+    }
+  },
+  {
+    "category": "Врски меѓу табели",
+    "question": "Што прикажува ER-дијаграм?",
+    "answer": "Табелите (ентитетите) и врските меѓу нив",
+    "wrong": [
+      "Брзината на барањата",
+      "Лозинките на корисниците",
+      "Распоредот на дисковите"
+    ],
+    "explanation": "Се црта пред да се создаде базата.",
+    "en": {
+      "question": "What does an ER diagram show?",
+      "answer": "The tables (entities) and the relationships between them",
+      "wrong": [
+        "The speed of queries",
+        "Users' passwords",
+        "The layout of the disks"
+      ],
+      "explanation": "It is drawn before the database is created."
+    }
+  },
+  {
+    "category": "Врски меѓу табели",
+    "question": "Што се случува ако се избрише автор на кого му припаѓаат книги, а постои надворешен клуч?",
+    "answer": "Базата по правило го одбива бришењето",
+    "wrong": [
+      "Книгите добиваат случаен автор",
+      "Базата се исклучува",
+      "Ништо не се проверува"
+    ],
+    "explanation": "Поинаку е само ако е зададено ON DELETE CASCADE или SET NULL.",
+    "en": {
+      "question": "What happens if you delete an author who has books and a foreign key exists?",
+      "answer": "The database normally rejects the deletion",
+      "wrong": [
+        "The books get a random author",
+        "The database shuts down",
+        "Nothing is checked"
+      ],
+      "explanation": "It differs only if ON DELETE CASCADE or SET NULL is set."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Зошто се прават резервни копии на базата?",
+    "answer": "За враќање на податоците по дефект или грешка",
+    "wrong": [
+      "За побрзи барања",
+      "За помалку табели",
+      "За менување на лозинките"
+    ],
+    "explanation": "Копијата вреди само ако е проверено дека може да се врати.",
+    "en": {
+      "question": "Why are database backups made?",
+      "answer": "To restore data after a failure or mistake",
+      "wrong": [
+        "For faster queries",
+        "For fewer tables",
+        "To change passwords"
+      ],
+      "explanation": "A backup is useful only if restoring it has been tested."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Како треба да се чува лозинката на корисникот во база?",
+    "answer": "Како хеш, а не како обичен текст",
+    "wrong": [
+      "Како обичен текст",
+      "Во името на табелата",
+      "Во посебна слика"
+    ],
+    "explanation": "При најава се споредува хешот на внесената лозинка.",
+    "en": {
+      "question": "How should a user's password be stored in a database?",
+      "answer": "As a hash, not as plain text",
+      "wrong": [
+        "As plain text",
+        "In the table name",
+        "In a separate image"
+      ],
+      "explanation": "At login the hash of the entered password is compared."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Што е индекс во база?",
+    "answer": "Помошна структура што го забрзува пребарувањето",
+    "wrong": [
+      "Список на грешки",
+      "Првата табела во базата",
+      "Број на корисници"
+    ],
+    "explanation": "Сличен е на азбучен регистар на крајот од книга.",
+    "en": {
+      "question": "What is an index in a database?",
+      "answer": "An auxiliary structure that speeds up searching",
+      "wrong": [
+        "A list of errors",
+        "The first table in the database",
+        "The number of users"
+      ],
+      "explanation": "It is similar to the alphabetical index at the back of a book."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Која од овие бази е целосна во една датотека и често се користи во мобилни апликации?",
+    "answer": "SQLite",
+    "wrong": [
+      "Oracle",
+      "SQL Server",
+      "Cassandra"
+    ],
+    "explanation": "SQLite не бара посебен сервер.",
+    "en": {
+      "question": "Which of these databases is contained in a single file and often used in mobile apps?",
+      "answer": "SQLite",
+      "wrong": [
+        "Oracle",
+        "SQL Server",
+        "Cassandra"
+      ],
+      "explanation": "SQLite needs no separate server."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Дали SQL прави разлика меѓу `select` и `SELECT`?",
+    "answer": "Не, клучните зборови може да се пишуваат и со мали букви",
+    "wrong": [
+      "Да, мали букви се грешка",
+      "Да, `select` брише податоци",
+      "Само во MySQL"
+    ],
+    "explanation": "Големите букви се само договор за полесно читање.",
+    "en": {
+      "question": "Does SQL distinguish between `select` and `SELECT`?",
+      "answer": "No, keywords can also be written in lower case",
+      "wrong": [
+        "Yes, lower case is an error",
+        "Yes, `select` deletes data",
+        "Only in MySQL"
+      ],
+      "explanation": "Capitals are just a convention for easier reading."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Која функција ја враќа најмалата вредност во колоната?",
+    "answer": "MIN",
+    "wrong": [
+      "LOW",
+      "FIRST",
+      "SMALL"
+    ],
+    "explanation": "За најголемата се користи MAX.",
+    "en": {
+      "question": "Which function returns the smallest value in a column?",
+      "answer": "MIN",
+      "wrong": [
+        "LOW",
+        "FIRST",
+        "SMALL"
+      ],
+      "explanation": "MAX is used for the largest."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Кој услов ги наоѓа производите поевтини од 100 што ги има на залиха?",
+    "answer": "`cena < 100 AND zaliha > 0`",
+    "wrong": [
+      "`cena < 100 OR zaliha > 0`",
+      "`cena > 100 AND zaliha = 0`",
+      "`NOT cena < 100`"
+    ],
+    "explanation": "Двата услова мора да важат, па се користи AND.",
+    "en": {
+      "question": "Which condition finds products cheaper than 100 that are in stock?",
+      "answer": "`price < 100 AND stock > 0`",
+      "wrong": [
+        "`price < 100 OR stock > 0`",
+        "`price > 100 AND stock = 0`",
+        "`NOT price < 100`"
+      ],
+      "explanation": "Both conditions must hold, so AND is used."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Што враќа `WHERE grad IN ('Скопје', 'Битола')`?",
+    "answer": "Редови од Скопје или од Битола",
+    "wrong": [
+      "Редови што ги содржат двата града",
+      "Сите други градови",
+      "Само првиот град"
+    ],
+    "explanation": "IN е пократок запис за повеќе услови со OR.",
+    "en": {
+      "question": "What does `WHERE city IN ('Skopje', 'Bitola')` return?",
+      "answer": "Rows from Skopje or from Bitola",
+      "wrong": [
+        "Rows containing both cities",
+        "All other cities",
+        "Only the first city"
+      ],
+      "explanation": "IN is a shorter form of several OR conditions."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Со што се додава нова колона во постојна табела?",
+    "answer": "ALTER TABLE",
+    "wrong": [
+      "UPDATE TABLE",
+      "INSERT COLUMN",
+      "CREATE COLUMN"
+    ],
+    "explanation": "На пример `ALTER TABLE studenti ADD email VARCHAR(100)`.",
+    "en": {
+      "question": "What adds a new column to an existing table?",
+      "answer": "ALTER TABLE",
+      "wrong": [
+        "UPDATE TABLE",
+        "INSERT COLUMN",
+        "CREATE COLUMN"
+      ],
+      "explanation": "For example `ALTER TABLE students ADD email VARCHAR(100)`."
+    }
+  },
+  {
+    "category": "Употреба и заштита",
+    "question": "Што прави AUTO_INCREMENT (или IDENTITY) кај id?",
+    "answer": "Секој нов ред добива следен број",
+    "wrong": [
+      "Бројот се зголемува при секое читање",
+      "Редовите се подредуваат по име",
+      "Старите редови се бришат"
+    ],
+    "explanation": "Така примарниот клуч не мора рачно да се внесува.",
+    "en": {
+      "question": "What does AUTO_INCREMENT (or IDENTITY) do for an id?",
+      "answer": "Each new row gets the next number",
+      "wrong": [
+        "The number grows with every read",
+        "Rows are sorted by name",
+        "Old rows are deleted"
+      ],
+      "explanation": "The primary key then need not be entered by hand."
+    }
+  }
+]

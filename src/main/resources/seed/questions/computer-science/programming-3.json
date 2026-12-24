@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\ndef f(x, l=[]):\n    l.append(x)\n    return l\nf(1)\nprint(f(2))\n```",
+    "answer": "[1, 2]",
+    "wrong": [
+      "[2]",
+      "[1]",
+      "[2, 1]"
+    ],
+    "explanation": "Стандардната вредност се создава само еднаш, при дефинирањето, па двата повика ја делат истата листа.",
+    "en": {
+      "question": "What is printed?\n```\ndef f(x, l=[]):\n    l.append(x)\n    return l\nf(1)\nprint(f(2))\n```",
+      "answer": "[1, 2]",
+      "wrong": [
+        "[2]",
+        "[1]",
+        "[2, 1]"
+      ],
+      "explanation": "The default value is created only once, at definition time, so both calls share the same list."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\nfs = []\nfor i in range(3):\n    fs.append(lambda: i)\nprint([f() for f in fs])\n```",
+    "answer": "[2, 2, 2]",
+    "wrong": [
+      "[0, 1, 2]",
+      "[0, 0, 0]",
+      "[3, 3, 3]"
+    ],
+    "explanation": "Функциите ја паметат променливата `i`, а не вредноста; по циклусот таа е 2.",
+    "en": {
+      "question": "What is printed?\n```\nfs = []\nfor i in range(3):\n    fs.append(lambda: i)\nprint([f() for f in fs])\n```",
+      "answer": "[2, 2, 2]",
+      "wrong": [
+        "[0, 1, 2]",
+        "[0, 0, 0]",
+        "[3, 3, 3]"
+      ],
+      "explanation": "The functions remember the variable `i`, not its value; after the loop it is 2."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати во Java?\n```\nString a = \"zdravo\";\nString b = new String(\"zdravo\");\nSystem.out.println((a == b) + \" \" + a.equals(b));\n```",
+    "answer": "false true",
+    "wrong": [
+      "true true",
+      "false false",
+      "true false"
+    ],
+    "explanation": "`==` споредува референци, а `equals` содржина; `new` секогаш создава нов објект.",
+    "en": {
+      "question": "What is printed in Java?\n```\nString a = \"zdravo\";\nString b = new String(\"zdravo\");\nSystem.out.println((a == b) + \" \" + a.equals(b));\n```",
+      "answer": "false true",
+      "wrong": [
+        "true true",
+        "false false",
+        "true false"
+      ],
+      "explanation": "`==` compares references and `equals` compares content; `new` always creates a new object."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати во JavaScript?\n```\nconsole.log(\"5\" + 3, \"5\" - 3);\n```",
+    "answer": "53 2",
+    "wrong": [
+      "8 2",
+      "53 53",
+      "8 8"
+    ],
+    "explanation": "`+` со текст спојува, а `-` ги претвора операндите во броеви.",
+    "en": {
+      "question": "What is printed in JavaScript?\n```\nconsole.log(\"5\" + 3, \"5\" - 3);\n```",
+      "answer": "53 2",
+      "wrong": [
+        "8 2",
+        "53 53",
+        "8 8"
+      ],
+      "explanation": "`+` with a string concatenates, while `-` converts the operands to numbers."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати во C?\n```\nint a[] = {10, 20, 30};\nint *p = a;\np++;\nprintf(\"%d\", *p + 1);\n```",
+    "answer": "21",
+    "wrong": [
+      "11",
+      "30",
+      "31"
+    ],
+    "explanation": "`p++` го поместува покажувачот на вториот елемент (20), па 20 + 1 = 21.",
+    "en": {
+      "question": "What is printed in C?\n```\nint a[] = {10, 20, 30};\nint *p = a;\np++;\nprintf(\"%d\", *p + 1);\n```",
+      "answer": "21",
+      "wrong": [
+        "11",
+        "30",
+        "31"
+      ],
+      "explanation": "`p++` moves the pointer to the second element (20), so 20 + 1 = 21."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати во Java?\n```\nint x = 5;\nx = x++ + ++x;\nSystem.out.println(x);\n```",
+    "answer": "12",
+    "wrong": [
+      "11",
+      "10",
+      "13"
+    ],
+    "explanation": "`x++` дава 5 и x станува 6; `++x` дава 7; збирот е 12.",
+    "en": {
+      "question": "What is printed in Java?\n```\nint x = 5;\nx = x++ + ++x;\nSystem.out.println(x);\n```",
+      "answer": "12",
+      "wrong": [
+        "11",
+        "10",
+        "13"
+      ],
+      "explanation": "`x++` yields 5 and x becomes 6; `++x` yields 7; the sum is 12."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа `f(13)`?\n```\nint f(int n) {\n    int c = 0;\n    while (n > 0) { c += n & 1; n >>= 1; }\n    return c;\n} \n```",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "2",
+      "13"
+    ],
+    "explanation": "Функцијата брои единици во бинарниот запис; 13 е 1101, значи три единици.",
+    "en": {
+      "question": "What does `f(13)` return?\n```\nint f(int n) {\n    int c = 0;\n    while (n > 0) { c += n & 1; n >>= 1; }\n    return c;\n} \n```",
+      "answer": "3",
+      "wrong": [
+        "4",
+        "2",
+        "13"
+      ],
+      "explanation": "The function counts ones in the binary form; 13 is 1101, so three ones."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\na = [[0] * 2] * 3\na[0][0] = 1\nprint(a)\n```",
+    "answer": "[[1, 0], [1, 0], [1, 0]]",
+    "wrong": [
+      "[[1, 0], [0, 0], [0, 0]]",
+      "[[1, 1], [0, 0], [0, 0]]",
+      "[[1, 1], [1, 1], [1, 1]]"
+    ],
+    "explanation": "`* 3` ја копира референцата, па трите реда се иста листа.",
+    "en": {
+      "question": "What is printed?\n```\na = [[0] * 2] * 3\na[0][0] = 1\nprint(a)\n```",
+      "answer": "[[1, 0], [1, 0], [1, 0]]",
+      "wrong": [
+        "[[1, 0], [0, 0], [0, 0]]",
+        "[[1, 1], [0, 0], [0, 0]]",
+        "[[1, 1], [1, 1], [1, 1]]"
+      ],
+      "explanation": "`* 3` copies the reference, so all three rows are the same list."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати во Java?\n```\nInteger a = 127, b = 127;\nInteger c = 128, d = 128;\nSystem.out.println((a == b) + \" \" + (c == d));\n```",
+    "answer": "true false",
+    "wrong": [
+      "true true",
+      "false false",
+      "false true"
+    ],
+    "explanation": "Java ги кешира објектите `Integer` од −128 до 127; за поголеми вредности `==` споредува различни објекти.",
+    "en": {
+      "question": "What is printed in Java?\n```\nInteger a = 127, b = 127;\nInteger c = 128, d = 128;\nSystem.out.println((a == b) + \" \" + (c == d));\n```",
+      "answer": "true false",
+      "wrong": [
+        "true true",
+        "false false",
+        "false true"
+      ],
+      "explanation": "Java caches `Integer` objects from −128 to 127; for larger values `==` compares different objects."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа `m(48, 18)`?\n```\ndef m(a, b):\n    return a if b == 0 else m(b, a % b)\n```",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "18",
+      "144"
+    ],
+    "explanation": "Ова е Евклидовиот алгоритам за најголем заеднички делител: (48, 18) → (18, 12) → (12, 6) → (6, 0).",
+    "en": {
+      "question": "What does `m(48, 18)` return?\n```\ndef m(a, b):\n    return a if b == 0 else m(b, a % b)\n```",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "18",
+        "144"
+      ],
+      "explanation": "This is Euclid's algorithm for the greatest common divisor: (48, 18) → (18, 12) → (12, 6) → (6, 0)."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Во кој редослед се печати?\n```\nconsole.log(\"A\");\nsetTimeout(() => console.log(\"B\"), 0);\nPromise.resolve().then(() => console.log(\"C\"));\nconsole.log(\"D\");\n```",
+    "answer": "A D C B",
+    "wrong": [
+      "A B C D",
+      "A D B C",
+      "A C D B"
+    ],
+    "explanation": "Прво тековниот код, потоа микрозадачите (Promise), па тајмерите.",
+    "en": {
+      "question": "In what order is it printed?\n```\nconsole.log(\"A\");\nsetTimeout(() => console.log(\"B\"), 0);\nPromise.resolve().then(() => console.log(\"C\"));\nconsole.log(\"D\");\n```",
+      "answer": "A D C B",
+      "wrong": [
+        "A B C D",
+        "A D B C",
+        "A C D B"
+      ],
+      "explanation": "The current code runs first, then microtasks (Promise), then timers."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа методот?\n```\nint f() {\n    try { return 1; }\n    finally { return 2; }\n} \n```",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "Не се преведува"
+    ],
+    "explanation": "`return` во `finally` ја заменува вредноста од `try`; затоа се смета за лоша практика.",
+    "en": {
+      "question": "What does this method return?\n```\nint f() {\n    try { return 1; }\n    finally { return 2; }\n} \n```",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "It does not compile"
+      ],
+      "explanation": "The `return` in `finally` replaces the value from `try`, which is why it is considered bad practice."
+    }
+  },
+  {
+    "category": "Сложеност на код",
+    "question": "Која е временската сложеност?\n```\nfor (int i = 1; i < n; i *= 2)\n    for (int j = 0; j < n; j++)\n        x++;\n```",
+    "answer": "O(n log n)",
+    "wrong": [
+      "O(n²)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "explanation": "Надворешниот циклус се извршува log n пати, а внатрешниот n пати.",
+    "en": {
+      "question": "What is the time complexity?\n```\nfor (int i = 1; i < n; i *= 2)\n    for (int j = 0; j < n; j++)\n        x++;\n```",
+      "answer": "O(n log n)",
+      "wrong": [
+        "O(n²)",
+        "O(n)",
+        "O(log n)"
+      ],
+      "explanation": "The outer loop runs log n times and the inner one n times."
+    }
+  },
+  {
+    "category": "Сложеност на код",
+    "question": "Која е сложеноста на рекурзијата `f(n) = f(n-1) + f(n-2)` без паметење резултати?",
+    "answer": "Експоненцијална",
+    "wrong": [
+      "Линеарна",
+      "Квадратна",
+      "Логаритамска"
+    ],
+    "explanation": "Истите потпроблеми се решаваат многупати; со паметење (мемоизација) станува линеарна.",
+    "en": {
+      "question": "What is the complexity of the recursion `f(n) = f(n-1) + f(n-2)` without storing results?",
+      "answer": "Exponential",
+      "wrong": [
+        "Linear",
+        "Quadratic",
+        "Logarithmic"
+      ],
+      "explanation": "The same subproblems are solved many times; with memoisation it becomes linear."
+    }
+  },
+  {
+    "category": "Сложеност на код",
+    "question": "Зошто спојувањето текст со `s = s + c` во циклус од n чекори може да биде бавно во Java?",
+    "answer": "Секој пат се создава нов текст, вкупно O(n²) копирања",
+    "wrong": [
+      "Знаците се подредуваат по азбука",
+      "Циклусот се извршува двапати",
+      "Текстот се запишува на диск"
+    ],
+    "explanation": "Затоа се користи `StringBuilder`, кој додава во ист простор.",
+    "en": {
+      "question": "Why can joining text with `s = s + c` in an n-step loop be slow in Java?",
+      "answer": "A new string is created each time, O(n²) copying in total",
+      "wrong": [
+        "Characters are sorted alphabetically",
+        "The loop runs twice",
+        "The text is written to disk"
+      ],
+      "explanation": "That is why `StringBuilder` is used, which appends in the same space."
+    }
+  },
+  {
+    "category": "Сложеност на код",
+    "question": "Програма со O(n²) обработува 10 000 записи за 1 секунда. Приближно колку време ќе ѝ треба за 100 000?",
+    "answer": "100 секунди",
+    "wrong": [
+      "10 секунди",
+      "20 секунди",
+      "1000 секунди"
+    ],
+    "explanation": "Десет пати поголем влез значи 10² = 100 пати повеќе работа.",
+    "en": {
+      "question": "An O(n²) program processes 10,000 records in 1 second. Roughly how long will 100,000 take?",
+      "answer": "100 seconds",
+      "wrong": [
+        "10 seconds",
+        "20 seconds",
+        "1000 seconds"
+      ],
+      "explanation": "Ten times more input means 10² = 100 times more work."
+    }
+  },
+  {
+    "category": "Сложеност на код",
+    "question": "Кој пристап најдобро проверува дали во листа од n броеви има дупликат?",
+    "answer": "Додавање во хеш-множество додека се изминува",
+    "wrong": [
+      "Споредба на секој со секој",
+      "Рекурзивно делење на два дела без спојување",
+      "Случајно избирање парови"
+    ],
+    "explanation": "Со множество проверката е во просек O(n), наместо O(n²).",
+    "en": {
+      "question": "What is the best way to check whether a list of n numbers contains a duplicate?",
+      "answer": "Adding to a hash set while iterating",
+      "wrong": [
+        "Comparing each with every other",
+        "Splitting recursively in two without merging",
+        "Choosing pairs at random"
+      ],
+      "explanation": "With a set the check is O(n) on average, instead of O(n²)."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Каде е грешката во бинарното пребарување?\n```\nwhile (lo < hi) {\n    int mid = (lo + hi) / 2;\n    if (a[mid] < x) lo = mid;\n    else hi = mid;\n} \n```",
+    "answer": "Кога hi = lo + 1, lo може да остане ист и циклусот да не заврши",
+    "wrong": [
+      "mid секогаш е поголем од hi",
+      "Условот треба да е lo > hi",
+      "Низата се чита од крајот"
+    ],
+    "explanation": "Треба `lo = mid + 1`; инаку mid е еднаков на lo и ништо не се менува.",
+    "en": {
+      "question": "Where is the bug in this binary search?\n```\nwhile (lo < hi) {\n    int mid = (lo + hi) / 2;\n    if (a[mid] < x) lo = mid;\n    else hi = mid;\n} \n```",
+      "answer": "When hi = lo + 1, lo may stay the same and the loop never ends",
+      "wrong": [
+        "mid is always greater than hi",
+        "The condition should be lo > hi",
+        "The array is read from the end"
+      ],
+      "explanation": "It should be `lo = mid + 1`; otherwise mid equals lo and nothing changes."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Зошто `mid = (lo + hi) / 2` може да згреши кај огромни низи во Java?",
+    "answer": "Збирот може да го надмине опсегот на int",
+    "wrong": [
+      "Делењето со 2 не е точно",
+      "lo секогаш е негативно",
+      "Резултатот е децимален"
+    ],
+    "explanation": "Посигурно е `lo + (hi - lo) / 2`.",
+    "en": {
+      "question": "Why can `mid = (lo + hi) / 2` fail for huge arrays in Java?",
+      "answer": "The sum may exceed the range of int",
+      "wrong": [
+        "Division by 2 is inexact",
+        "lo is always negative",
+        "The result is a fraction"
+      ],
+      "explanation": "`lo + (hi - lo) / 2` is safer."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Што се случува во Java?\n```\nfor (String s : lista)\n    if (s.isEmpty()) lista.remove(s);\n```",
+    "answer": "Може да се фрли ConcurrentModificationException",
+    "wrong": [
+      "Се бришат сите елементи",
+      "Кодот не се преведува",
+      "Празните елементи се прескокнуваат"
+    ],
+    "explanation": "Листата не смее да се менува додека се изминува со for-each; се користи `removeIf` или итератор.",
+    "en": {
+      "question": "What happens in Java?\n```\nfor (String s : list)\n    if (s.isEmpty()) list.remove(s);\n```",
+      "answer": "A ConcurrentModificationException may be thrown",
+      "wrong": [
+        "All elements are deleted",
+        "The code does not compile",
+        "Empty elements are skipped"
+      ],
+      "explanation": "A list must not be modified while iterating with for-each; use `removeIf` or an iterator."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Две нишки истовремено извршуваат `brojac++` по 1000 пати, а резултатот е помал од 2000. Зошто?",
+    "answer": "Операцијата не е атомска, па се губат зголемувања",
+    "wrong": [
+      "Нишките работат на различни бројачи",
+      "Бројачот има најголема вредност 1999",
+      "Втората нишка секогаш почнува подоцна"
+    ],
+    "explanation": "Читањето, зголемувањето и запишувањето се три чекора што можат да се измешаат; помага заклучување или атомски тип.",
+    "en": {
+      "question": "Two threads each run `counter++` 1000 times, but the result is less than 2000. Why?",
+      "answer": "The operation is not atomic, so increments are lost",
+      "wrong": [
+        "The threads use different counters",
+        "The counter has a maximum of 1999",
+        "The second thread always starts later"
+      ],
+      "explanation": "Reading, adding and writing are three steps that can interleave; a lock or an atomic type helps."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Грешката се појавува само кога нема дебагер и исчезнува кога ќе се додаде печатење. Што е најверојатно?",
+    "answer": "Проблем со временскиот редослед меѓу нишки",
+    "wrong": [
+      "Синтаксичка грешка",
+      "Погрешна верзија на текстот",
+      "Премалку коментари"
+    ],
+    "explanation": "Печатењето го менува времето на извршување, па тркачката состојба (race condition) се прикрива.",
+    "en": {
+      "question": "A bug appears only without the debugger and disappears when printing is added. What is most likely?",
+      "answer": "A timing problem between threads",
+      "wrong": [
+        "A syntax error",
+        "The wrong text version",
+        "Too few comments"
+      ],
+      "explanation": "Printing changes the timing, so the race condition is hidden."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Методот `equals` на класата е променет, но `hashCode` не е. Каде најпрво ќе се појави проблем?",
+    "answer": "Кај HashMap и HashSet",
+    "wrong": [
+      "Кај обичните низи",
+      "Кај циклусите for",
+      "Кај текстовите"
+    ],
+    "explanation": "Еднакви објекти со различен хеш завршуваат во различни групи, па не се наоѓаат.",
+    "en": {
+      "question": "A class overrides `equals` but not `hashCode`. Where will problems appear first?",
+      "answer": "In HashMap and HashSet",
+      "wrong": [
+        "In plain arrays",
+        "In for loops",
+        "In strings"
+      ],
+      "explanation": "Equal objects with different hashes land in different buckets, so they are not found."
+    }
+  },
+  {
+    "category": "Дебагирање",
+    "question": "Што е проблемот?\n```\nString q = \"SELECT * FROM users WHERE name = '\" + ime + \"'\";\n```",
+    "answer": "Дозволува SQL-инјекција",
+    "wrong": [
+      "Барањето враќа премалку колони",
+      "Името мора да е број",
+      "Недостига точка-запирка"
+    ],
+    "explanation": "Влез како `' OR '1'='1` го менува значењето на барањето; се користат параметризирани барања.",
+    "en": {
+      "question": "What is the problem here?\n```\nString q = \"SELECT * FROM users WHERE name = '\" + name + \"'\";\n```",
+      "answer": "It allows SQL injection",
+      "wrong": [
+        "The query returns too few columns",
+        "The name must be a number",
+        "A semicolon is missing"
+      ],
+      "explanation": "Input such as `' OR '1'='1` changes the meaning of the query; use parameterised queries."
+    }
+  },
+  {
+    "category": "Објектно дизајнирање",
+    "question": "Што бара принципот на Лисков (буквата L во SOLID)?",
+    "answer": "Подкласата да може да ја замени надкласата без изненадувања",
+    "wrong": [
+      "Секоја класа да има точно еден метод",
+      "Сите полиња да бидат јавни",
+      "Класите да не се наследуваат"
+    ],
+    "explanation": "Ако `Kvadrat` ја менува логиката на `Pravoagolnik`, кодот што очекува правоаголник се расипува.",
+    "en": {
+      "question": "What does the Liskov principle (the L in SOLID) require?",
+      "answer": "A subclass can replace its superclass without surprises",
+      "wrong": [
+        "Every class has exactly one method",
+        "All fields are public",
+        "Classes are never inherited"
+      ],
+      "explanation": "If `Square` changes the logic of `Rectangle`, code expecting a rectangle breaks."
+    }
+  },
+  {
+    "category": "Објектно дизајнирање",
+    "question": "Кој шаблон гарантира дека од класата има само еден објект?",
+    "answer": "Singleton",
+    "wrong": [
+      "Factory",
+      "Observer",
+      "Strategy"
+    ],
+    "explanation": "Често се избегнува бидејќи однесува слично на глобална променлива и го отежнува тестирањето.",
+    "en": {
+      "question": "Which pattern guarantees that a class has only one object?",
+      "answer": "Singleton",
+      "wrong": [
+        "Factory",
+        "Observer",
+        "Strategy"
+      ],
+      "explanation": "It is often avoided because it behaves like a global variable and makes testing harder."
+    }
+  },
+  {
+    "category": "Објектно дизајнирање",
+    "question": "Кој шаблон опишува известување на многу објекти кога еден ќе се промени?",
+    "answer": "Observer",
+    "wrong": [
+      "Adapter",
+      "Builder",
+      "Decorator"
+    ],
+    "explanation": "Вака работат копчињата во графичките апликации: слушателите се пријавуваат за настан.",
+    "en": {
+      "question": "Which pattern describes notifying many objects when one changes?",
+      "answer": "Observer",
+      "wrong": [
+        "Adapter",
+        "Builder",
+        "Decorator"
+      ],
+      "explanation": "Buttons in graphical applications work this way: listeners subscribe to an event."
+    }
+  },
+  {
+    "category": "Објектно дизајнирање",
+    "question": "Начинот на плаќање (картичка, готовина, ваучер) треба лесно да се менува. Кој шаблон е најприроден?",
+    "answer": "Strategy",
+    "wrong": [
+      "Singleton",
+      "Iterator",
+      "Prototype"
+    ],
+    "explanation": "Секој начин е посебна класа со ист интерфејс, па се заменува без долги `if` наредби.",
+    "en": {
+      "question": "The payment method (card, cash, voucher) should be easy to swap. Which pattern fits best?",
+      "answer": "Strategy",
+      "wrong": [
+        "Singleton",
+        "Iterator",
+        "Prototype"
+      ],
+      "explanation": "Each method is a separate class with the same interface, so it is swapped without long `if` chains."
+    }
+  },
+  {
+    "category": "Објектно дизајнирање",
+    "question": "Зошто често се вели „претпочитај композиција пред наследување“?",
+    "answer": "Поврзаноста меѓу класите е послаба и деловите полесно се менуваат",
+    "wrong": [
+      "Наследувањето не постои во Java",
+      "Композицијата не користи меморија",
+      "Наследените методи не можат да се тестираат"
+    ],
+    "explanation": "Наследувањето ја врзува подкласата за внатрешните детали на надкласата.",
+    "en": {
+      "question": "Why is \"prefer composition over inheritance\" often advised?",
+      "answer": "Classes are less tightly coupled and parts are easier to swap",
+      "wrong": [
+        "Inheritance does not exist in Java",
+        "Composition uses no memory",
+        "Inherited methods cannot be tested"
+      ],
+      "explanation": "Inheritance ties a subclass to the internal details of its superclass."
+    }
+  },
+  {
+    "category": "Објектно дизајнирање",
+    "question": "Што е вбризгување зависности (dependency injection)?",
+    "answer": "Објектот ги добива соработниците однадвор наместо сам да ги создава",
+    "wrong": [
+      "Класата автоматски ги наследува сите методи",
+      "Библиотеките се вградуваат во процесорот",
+      "Зависностите се бришат при преведување"
+    ],
+    "explanation": "Така во тестовите вистинската база лесно се заменува со лажна; ова е основа на Spring.",
+    "en": {
+      "question": "What is dependency injection?",
+      "answer": "An object receives its collaborators from outside instead of creating them",
+      "wrong": [
+        "A class automatically inherits all methods",
+        "Libraries are built into the processor",
+        "Dependencies are deleted during compilation"
+      ],
+      "explanation": "In tests a real database is then easily replaced by a fake one; Spring is built on this."
+    }
+  },
+  {
+    "category": "Функционално програмирање",
+    "question": "Што враќа изразот?\n```\n[1, 2, 3, 4].filter(x => x % 2 === 0).map(x => x * x)\n```",
+    "answer": "[4, 16]",
+    "wrong": [
+      "[1, 9]",
+      "[2, 4]",
+      "[1, 4, 9, 16]"
+    ],
+    "explanation": "Прво остануваат парните броеви 2 и 4, а потоа се квадрираат.",
+    "en": {
+      "question": "What does the expression return?\n```\n[1, 2, 3, 4].filter(x => x % 2 === 0).map(x => x * x)\n```",
+      "answer": "[4, 16]",
+      "wrong": [
+        "[1, 9]",
+        "[2, 4]",
+        "[1, 4, 9, 16]"
+      ],
+      "explanation": "First the even numbers 2 and 4 remain, then they are squared."
+    }
+  },
+  {
+    "category": "Функционално програмирање",
+    "question": "Што враќа `[1, 2, 3].reduce((a, b) => a * b, 10)`?",
+    "answer": "60",
+    "wrong": [
+      "16",
+      "6",
+      "10"
+    ],
+    "explanation": "Почнува од 10 и се множи редум: 10 · 1 · 2 · 3 = 60.",
+    "en": {
+      "question": "What does `[1, 2, 3].reduce((a, b) => a * b, 10)` return?",
+      "answer": "60",
+      "wrong": [
+        "16",
+        "6",
+        "10"
+      ],
+      "explanation": "It starts from 10 and multiplies in turn: 10 · 1 · 2 · 3 = 60."
+    }
+  },
+  {
+    "category": "Функционално програмирање",
+    "question": "Што е „чиста функција“?",
+    "answer": "За ист влез секогаш дава ист излез и нема странични ефекти",
+    "wrong": [
+      "Нема параметри и ништо не враќа",
+      "Користи само цели броеви",
+      "Напишана е во еден ред"
+    ],
+    "explanation": "Функција што чита тековно време или запишува во датотека не е чиста.",
+    "en": {
+      "question": "What is a \"pure function\"?",
+      "answer": "It gives the same output for the same input and has no side effects",
+      "wrong": [
+        "It has no parameters and returns nothing",
+        "It uses only whole numbers",
+        "It is written on one line"
+      ],
+      "explanation": "A function that reads the current time or writes to a file is not pure."
+    }
+  },
+  {
+    "category": "Функционално програмирање",
+    "question": "Што е затворање (closure)?",
+    "answer": "Функција што ги памети променливите од местото каде што е создадена",
+    "wrong": [
+      "Крај на блокот со заграда",
+      "Наредба што ја затвора датотеката",
+      "Класа без јавни методи"
+    ],
+    "explanation": "Со него бројач може да чува состојба без глобална променлива.",
+    "en": {
+      "question": "What is a closure?",
+      "answer": "A function that remembers variables from where it was created",
+      "wrong": [
+        "The end of a block with a bracket",
+        "A statement that closes a file",
+        "A class without public methods"
+      ],
+      "explanation": "It lets a counter keep state without a global variable."
+    }
+  },
+  {
+    "category": "Функционално програмирање",
+    "question": "Зошто непроменливите (immutable) објекти се погодни за програми со повеќе нишки?",
+    "answer": "Не можат да се менуваат, па не им треба заклучување",
+    "wrong": [
+      "Тие се чуваат во процесорот",
+      "Секоја нишка ги брише по користење",
+      "Зафаќаат точно еден бајт"
+    ],
+    "explanation": "Ако никој не може да ја смени вредноста, нема ни опасност од истовремена промена.",
+    "en": {
+      "question": "Why are immutable objects convenient in multithreaded programs?",
+      "answer": "They cannot change, so no locking is needed",
+      "wrong": [
+        "They are kept in the processor",
+        "Each thread deletes them after use",
+        "They take exactly one byte"
+      ],
+      "explanation": "If nobody can change the value, there is no danger of simultaneous modification."
+    }
+  },
+  {
+    "category": "Меморија и извршување",
+    "question": "Каде обично се сместуваат локалните променливи од примитивен тип?",
+    "answer": "На стекот",
+    "wrong": [
+      "На купот (heap)",
+      "На дискот",
+      "Во регистарот на Windows"
+    ],
+    "explanation": "Меморијата на стекот се ослободува сама кога функцијата ќе заврши.",
+    "en": {
+      "question": "Where are local variables of primitive types usually placed?",
+      "answer": "On the stack",
+      "wrong": [
+        "On the heap",
+        "On the disk",
+        "In the Windows registry"
+      ],
+      "explanation": "Stack memory is released automatically when the function ends."
+    }
+  },
+  {
+    "category": "Меморија и извршување",
+    "question": "Кога собирачот на отпад (garbage collector) смее да отстрани објект?",
+    "answer": "Кога до него повеќе не води ниедна референца",
+    "wrong": [
+      "Веднаш по создавањето",
+      "Кога објектот е поголем од 1 MB",
+      "Кога ќе се повика print"
+    ],
+    "explanation": "Дури и два објекта што покажуваат еден на друг се отстрануваат ако не се достапни од програмата.",
+    "en": {
+      "question": "When may the garbage collector remove an object?",
+      "answer": "When no reference leads to it any more",
+      "wrong": [
+        "Immediately after creation",
+        "When the object is larger than 1 MB",
+        "When print is called"
+      ],
+      "explanation": "Even two objects pointing to each other are removed if the program cannot reach them."
+    }
+  },
+  {
+    "category": "Меморија и извршување",
+    "question": "Што е „висечки покажувач“ (dangling pointer) во C?",
+    "answer": "Покажувач кон меморија што веќе е ослободена",
+    "wrong": [
+      "Покажувач кон друг покажувач",
+      "Покажувач со вредност NULL",
+      "Покажувач кон функција"
+    ],
+    "explanation": "Користењето по `free` може да прочита туѓи податоци или да ја сруши програмата.",
+    "en": {
+      "question": "What is a dangling pointer in C?",
+      "answer": "A pointer to memory that has already been freed",
+      "wrong": [
+        "A pointer to another pointer",
+        "A pointer with the value NULL",
+        "A pointer to a function"
+      ],
+      "explanation": "Using it after `free` may read foreign data or crash the program."
+    }
+  },
+  {
+    "category": "Меморија и извршување",
+    "question": "Што ќе врати `f()` во C ако `int *f() { int x = 5; return &x; }`?",
+    "answer": "Адреса на променлива што повеќе не постои",
+    "wrong": [
+      "Секогаш бројот 5",
+      "Секогаш NULL",
+      "Адреса на функцијата"
+    ],
+    "explanation": "Локалната `x` исчезнува со крајот на функцијата, па користењето на адресата е недефинирано однесување.",
+    "en": {
+      "question": "What does `f()` return in C if `int *f() { int x = 5; return &x; }`?",
+      "answer": "The address of a variable that no longer exists",
+      "wrong": [
+        "Always the number 5",
+        "Always NULL",
+        "The address of the function"
+      ],
+      "explanation": "The local `x` disappears when the function ends, so using the address is undefined behaviour."
+    }
+  },
+  {
+    "category": "Меморија и извршување",
+    "question": "Што прави JIT компајлерот во виртуелната машина на Java?",
+    "answer": "Често извршуваниот бајткод го преведува во машински код додека работи",
+    "wrong": [
+      "Го проверува правописот во коментарите",
+      "Го претвора Java кодот во Python",
+      "Го компресира изворниот код"
+    ],
+    "explanation": "Затоа програмата на Java често се забрзува по првите секунди.",
+    "en": {
+      "question": "What does the JIT compiler do in the Java virtual machine?",
+      "answer": "It translates frequently run bytecode into machine code at run time",
+      "wrong": [
+        "It checks the spelling in comments",
+        "It converts Java code to Python",
+        "It compresses the source code"
+      ],
+      "explanation": "That is why a Java program often speeds up after the first few seconds."
+    }
+  },
+  {
+    "category": "Синтакса и изрази",
+    "question": "Кој регуларен израз одговара точно на македонски поштенски број (4 цифри)?",
+    "answer": "`^\\d{4}$`",
+    "wrong": [
+      "`\\d+`",
+      "`^[a-z]{4}$`",
+      "`^\\d*4$`"
+    ],
+    "explanation": "`^` и `$` ги означуваат почетокот и крајот, а `\\d{4}` точно четири цифри.",
+    "en": {
+      "question": "Which regular expression matches exactly a 4-digit postal code?",
+      "answer": "`^\\d{4}$`",
+      "wrong": [
+        "`\\d+`",
+        "`^[a-z]{4}$`",
+        "`^\\d*4$`"
+      ],
+      "explanation": "`^` and `$` mark the start and end, and `\\d{4}` exactly four digits."
+    }
+  },
+  {
+    "category": "Синтакса и изрази",
+    "question": "Што дава скратеното пресметување (short-circuit) во `if (a != null && a.length() > 0)`?",
+    "answer": "Вториот дел не се извршува ако a е null",
+    "wrong": [
+      "Двата дела се извршуваат истовремено",
+      "Прво се извршува десниот дел",
+      "Условот секогаш е точен"
+    ],
+    "explanation": "Штом левиот дел е неточен, резултатот на `&&` е познат, па нема исклучок.",
+    "en": {
+      "question": "What does short-circuit evaluation provide in `if (a != null && a.length() > 0)`?",
+      "answer": "The second part is not run if a is null",
+      "wrong": [
+        "Both parts run at the same time",
+        "The right part runs first",
+        "The condition is always true"
+      ],
+      "explanation": "Once the left part is false the result of `&&` is known, so no exception occurs."
+    }
+  },
+  {
+    "category": "Синтакса и изрази",
+    "question": "Колку е `7 & 3`?",
+    "answer": "3",
+    "wrong": [
+      "10",
+      "7",
+      "4"
+    ],
+    "explanation": "111 & 011 = 011, односно 3: остануваат само заедничките единици.",
+    "en": {
+      "question": "What is `7 & 3`?",
+      "answer": "3",
+      "wrong": [
+        "10",
+        "7",
+        "4"
+      ],
+      "explanation": "111 & 011 = 011, that is 3: only the shared ones remain."
+    }
+  },
+  {
+    "category": "Синтакса и изрази",
+    "question": "Колку е `1 << 5`?",
+    "answer": "32",
+    "wrong": [
+      "15",
+      "10",
+      "6"
+    ],
+    "explanation": "Поместување налево за 5 места е множење со 2⁵ = 32.",
+    "en": {
+      "question": "What is `1 << 5`?",
+      "answer": "32",
+      "wrong": [
+        "15",
+        "10",
+        "6"
+      ],
+      "explanation": "Shifting left by 5 places multiplies by 2⁵ = 32."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати?\n```\ndef g():\n    print(\"a\", end=\"\")\n    yield 1\n    print(\"b\", end=\"\")\nx = g()\nprint(\"c\", end=\"\")\nnext(x)\n```",
+    "answer": "ca",
+    "wrong": [
+      "abc",
+      "cab",
+      "ac"
+    ],
+    "explanation": "Телото на генераторот почнува дури при `next`, и запира кај `yield`.",
+    "en": {
+      "question": "What is printed?\n```\ndef g():\n    print(\"a\", end=\"\")\n    yield 1\n    print(\"b\", end=\"\")\nx = g()\nprint(\"c\", end=\"\")\nnext(x)\n```",
+      "answer": "ca",
+      "wrong": [
+        "abc",
+        "cab",
+        "ac"
+      ],
+      "explanation": "The generator body starts only at `next` and pauses at `yield`."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што враќа `h(\"abcba\")`?\n```\ndef h(s):\n    return len(s) < 2 or (s[0] == s[-1] and h(s[1:-1]))\n```",
+    "answer": "True",
+    "wrong": [
+      "False",
+      "\"cba\"",
+      "5"
+    ],
+    "explanation": "Функцијата проверува дали текстот е палиндром, споредувајќи ги првиот и последниот знак.",
+    "en": {
+      "question": "What does `h(\"abcba\")` return?\n```\ndef h(s):\n    return len(s) < 2 or (s[0] == s[-1] and h(s[1:-1]))\n```",
+      "answer": "True",
+      "wrong": [
+        "False",
+        "\"cba\"",
+        "5"
+      ],
+      "explanation": "The function checks for a palindrome by comparing the first and last characters."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати во C?\n```\nunsigned char c = 255;\nc = c + 1;\nprintf(\"%d\", c);\n```",
+    "answer": "0",
+    "wrong": [
+      "256",
+      "−1",
+      "255"
+    ],
+    "explanation": "Типот има 8 бита, па 256 се сведува на 0.",
+    "en": {
+      "question": "What is printed in C?\n```\nunsigned char c = 255;\nc = c + 1;\nprintf(\"%d\", c);\n```",
+      "answer": "0",
+      "wrong": [
+        "256",
+        "−1",
+        "255"
+      ],
+      "explanation": "The type has 8 bits, so 256 wraps around to 0."
+    }
+  },
+  {
+    "category": "Предвидување на излезот",
+    "question": "Што ќе се испечати во Java?\n```\nclass A { String t() { return \"A\"; } }\nclass B extends A { String t() { return \"B\"; } }\nA x = new B();\nSystem.out.println(x.t());\n```",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "AB",
+      "Не се преведува"
+    ],
+    "explanation": "Методот се избира според вистинскиот тип на објектот, а не според типот на променливата.",
+    "en": {
+      "question": "What is printed in Java?\n```\nclass A { String t() { return \"A\"; } }\nclass B extends A { String t() { return \"B\"; } }\nA x = new B();\nSystem.out.println(x.t());\n```",
+      "answer": "B",
+      "wrong": [
+        "A",
+        "AB",
+        "It does not compile"
+      ],
+      "explanation": "The method is chosen by the actual type of the object, not the type of the variable."
+    }
+  },
+  {
+    "category": "Сложеност на код",
+    "question": "Рекурзивна функција го дели проблемот на два дела со половина големина и ги спојува за O(n). Колкава е вкупната сложеност?",
+    "answer": "O(n log n)",
+    "wrong": [
+      "O(n²)",
+      "O(log n)",
+      "O(2ⁿ)"
+    ],
+    "explanation": "Има log n нивоа, а на секое се работи вкупно O(n); така работи сортирањето со спојување.",
+    "en": {
+      "question": "A recursive function splits a problem into two halves and merges them in O(n). What is the total complexity?",
+      "answer": "O(n log n)",
+      "wrong": [
+        "O(n²)",
+        "O(log n)",
+        "O(2ⁿ)"
+      ],
+      "explanation": "There are log n levels with O(n) work each; merge sort works this way."
+    }
+  },
+  {
+    "category": "Паралелно програмирање",
+    "question": "Кога е асинхроно програмирање најкорисно?",
+    "answer": "Кога програмата многу чека на мрежа или диск",
+    "wrong": [
+      "Кога се пресметуваат цифрите на π",
+      "Кога сите пресметки се на едно јадро",
+      "Кога програмата нема влез и излез"
+    ],
+    "explanation": "Додека се чека одговор, истата нишка може да опслужува други барања.",
+    "en": {
+      "question": "When is asynchronous programming most useful?",
+      "answer": "When a program waits a lot for the network or disk",
+      "wrong": [
+        "When computing the digits of π",
+        "When all calculations run on one core",
+        "When a program has no input or output"
+      ],
+      "explanation": "While waiting for a reply, the same thread can serve other requests."
+    }
+  }
+]

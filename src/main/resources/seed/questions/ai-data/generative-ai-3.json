@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Семплирање и веројатности",
+    "question": "Логити (2, 0) со температура 1. Колкава е веројатноста на првиот токен?",
+    "answer": "Околу 0,88",
+    "wrong": [
+      "Околу 0,50",
+      "Околу 0,67",
+      "1,00"
+    ],
+    "explanation": "e² / (e² + 1) = 7,39 / 8,39.",
+    "en": {
+      "question": "Logits (2, 0) at temperature 1. What is the probability of the first token?",
+      "answer": "About 0.88",
+      "wrong": [
+        "About 0.50",
+        "About 0.67",
+        "1.00"
+      ],
+      "explanation": "e² / (e² + 1) = 7.39 / 8.39."
+    }
+  },
+  {
+    "category": "Семплирање и веројатности",
+    "question": "Истите логити (2, 0) со температура 2. Колкава е веројатноста сега?",
+    "answer": "Околу 0,73",
+    "wrong": [
+      "Околу 0,98",
+      "Околу 0,88",
+      "0,50"
+    ],
+    "explanation": "e¹ / (e¹ + 1) = 2,72 / 3,72.",
+    "en": {
+      "question": "The same logits (2, 0) at temperature 2. What is the probability now?",
+      "answer": "About 0.73",
+      "wrong": [
+        "About 0.98",
+        "About 0.88",
+        "0.50"
+      ],
+      "explanation": "e¹ / (e¹ + 1) = 2.72 / 3.72."
+    }
+  },
+  {
+    "category": "Семплирање и веројатности",
+    "question": "Токен по токен веројатностите се 0,5, 0,5 и 0,4. Колкава е веројатноста на целата низа?",
+    "answer": "0,1",
+    "wrong": [
+      "1,4",
+      "0,47",
+      "0,4"
+    ],
+    "explanation": "Условните веројатности се множат: 0,5 · 0,5 · 0,4.",
+    "en": {
+      "question": "Token by token the probabilities are 0.5, 0.5 and 0.4. What is the probability of the whole sequence?",
+      "answer": "0.1",
+      "wrong": [
+        "1.4",
+        "0.47",
+        "0.4"
+      ],
+      "explanation": "Conditional probabilities multiply: 0.5 · 0.5 · 0.4."
+    }
+  },
+  {
+    "category": "Семплирање и веројатности",
+    "question": "Просечната вкрстена ентропија е ln 8 по токен. Колкава е перплексноста?",
+    "answer": "8",
+    "wrong": [
+      "2,08",
+      "3",
+      "64"
+    ],
+    "explanation": "Перплексноста е e на загубата: како избор меѓу 8 подеднакво веројатни токени.",
+    "en": {
+      "question": "The average cross-entropy is ln 8 per token. What is the perplexity?",
+      "answer": "8",
+      "wrong": [
+        "2.08",
+        "3",
+        "64"
+      ],
+      "explanation": "Perplexity is e to the loss: like choosing among 8 equally likely tokens."
+    }
+  },
+  {
+    "category": "Семплирање и веројатности",
+    "question": "Зошто алчното декодирање не ја наоѓа секогаш најверојатната реченица?",
+    "answer": "Најдобриот прв токен може да води кон слабо продолжение",
+    "wrong": [
+      "Алчното декодирање избира случајно",
+      "Веројатностите се собираат, а не се множат",
+      "Моделот го менува речникот по секој токен"
+    ],
+    "explanation": "Beam search следи неколку продолженија одеднаш.",
+    "en": {
+      "question": "Why does greedy decoding not always find the most probable sentence?",
+      "answer": "The best first token may lead to a poor continuation",
+      "wrong": [
+        "Greedy decoding chooses at random",
+        "Probabilities are added, not multiplied",
+        "The model changes vocabulary after each token"
+      ],
+      "explanation": "Beam search follows several continuations at once."
+    }
+  },
+  {
+    "category": "Семплирање и веројатности",
+    "question": "Точност по чекор 95%. Колкава е шансата 20 независни чекори на агент да се точни?",
+    "answer": "Околу 36%",
+    "wrong": [
+      "95%",
+      "Околу 75%",
+      "Околу 5%"
+    ],
+    "explanation": "0,95²⁰ ≈ 0,36. Затоа се важни проверки меѓу чекорите.",
+    "en": {
+      "question": "Per-step accuracy is 95%. What is the chance that 20 independent agent steps are all right?",
+      "answer": "About 36%",
+      "wrong": [
+        "95%",
+        "About 75%",
+        "About 5%"
+      ],
+      "explanation": "0.95²⁰ ≈ 0.36. Checks between steps are therefore important."
+    }
+  },
+  {
+    "category": "Семплирање и веројатности",
+    "question": "Моделот одговара 5 пати: 42, 42, 17, 42, 40. Кој одговор го избира методот self-consistency?",
+    "answer": "42",
+    "wrong": [
+      "17",
+      "40",
+      "36,6"
+    ],
+    "explanation": "Се зема најчестиот одговор од повеќе независни решенија.",
+    "en": {
+      "question": "A model answers 5 times: 42, 42, 17, 42, 40. Which answer does self-consistency choose?",
+      "answer": "42",
+      "wrong": [
+        "17",
+        "40",
+        "36.6"
+      ],
+      "explanation": "The most frequent answer of several independent solutions is taken."
+    }
+  },
+  {
+    "category": "Токенизација",
+    "question": "Како BPE гради речник?",
+    "answer": "Постојано го спојува најчестиот пар соседни симболи",
+    "wrong": [
+      "Ги зема сите зборови од правопис",
+      "Го дели текстот на еднакви делови од 4 букви",
+      "Ги брише сите ретки букви"
+    ],
+    "explanation": "Почнува од бајти или знаци и расте до зададена големина.",
+    "en": {
+      "question": "How does BPE build its vocabulary?",
+      "answer": "It repeatedly merges the most frequent adjacent pair",
+      "wrong": [
+        "It takes all words from a dictionary",
+        "It cuts text into equal parts of 4 letters",
+        "It deletes all rare letters"
+      ],
+      "explanation": "It starts from bytes or characters and grows to a set size."
+    }
+  },
+  {
+    "category": "Токенизација",
+    "question": "Во „aaab“ и „aab“ кој пар прво го спојува BPE?",
+    "answer": "aa",
+    "wrong": [
+      "ab",
+      "ba",
+      "bb"
+    ],
+    "explanation": "Парот aa се јавува 3 пати, а ab 2 пати.",
+    "en": {
+      "question": "In \"aaab\" and \"aab\", which pair does BPE merge first?",
+      "answer": "aa",
+      "wrong": [
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "explanation": "The pair aa occurs 3 times and ab 2 times."
+    }
+  },
+  {
+    "category": "Токенизација",
+    "question": "Зошто македонски текст често троши повеќе токени од ист англиски текст?",
+    "answer": "Зборовите се делат на повеќе ретки парчиња",
+    "wrong": [
+      "Кирилицата не може да се запише во бајти",
+      "Македонскиот има повеќе букви во азбуката",
+      "Моделот прво го преведува текстот"
+    ],
+    "explanation": "Тоа влијае и врз цената и врз искористениот контекст.",
+    "en": {
+      "question": "Why does Macedonian text often use more tokens than the same English text?",
+      "answer": "Words are split into more rare pieces",
+      "wrong": [
+        "Cyrillic cannot be written in bytes",
+        "Macedonian has more letters in its alphabet",
+        "The model translates the text first"
+      ],
+      "explanation": "This affects both cost and used context."
+    }
+  },
+  {
+    "category": "Градење на RAG",
+    "question": "RAG-систем наоѓа 10 делови, но точниот е на 14-то место. Која мерка помага?",
+    "answer": "Земање повеќе делови и повторно рангирање",
+    "wrong": [
+      "Скратување на прашањето на еден збор",
+      "Поголема температура при одговорот",
+      "Отстранување на векторската база"
+    ],
+    "explanation": "Преранжирачот ги оценува прашањето и делот заедно.",
+    "en": {
+      "question": "A RAG system returns 10 chunks, but the right one ranks 14th. Which measure helps?",
+      "answer": "Retrieving more chunks and reranking",
+      "wrong": [
+        "Shortening the query to one word",
+        "A higher temperature for the answer",
+        "Removing the vector database"
+      ],
+      "explanation": "A reranker scores the query and chunk together."
+    }
+  },
+  {
+    "category": "Градење на RAG",
+    "question": "Пребарување по значење не ја наоѓа шифрата „XR-4417“. Што да се додаде?",
+    "answer": "Пребарување по клучни зборови (BM25)",
+    "wrong": [
+      "Подолг опис на компанијата",
+      "Уште еден јазичен модел за превод",
+      "Поголем фонт во документите"
+    ],
+    "explanation": "Хибридното пребарување спојува точни зборови и значење.",
+    "en": {
+      "question": "Semantic search fails to find the code \"XR-4417\". What should be added?",
+      "answer": "Keyword search (BM25)",
+      "wrong": [
+        "A longer company description",
+        "Another language model for translation",
+        "A larger font in the documents"
+      ],
+      "explanation": "Hybrid search combines exact words with meaning."
+    }
+  },
+  {
+    "category": "Градење на RAG",
+    "question": "Recall@5 = 0,6 на 50 прашања. Што значи тоа?",
+    "answer": "За 30 прашања точниот дел е меѓу првите 5",
+    "wrong": [
+      "За 5 прашања одговорот е точен",
+      "Само 6 документи се пронајдени",
+      "Моделот одговара за 0,6 секунди"
+    ],
+    "explanation": "0,6 · 50 = 30. За другите 20 ни добар модел не може да помогне.",
+    "en": {
+      "question": "Recall@5 = 0.6 on 50 questions. What does it mean?",
+      "answer": "For 30 questions the right chunk is in the top 5",
+      "wrong": [
+        "For 5 questions the answer is right",
+        "Only 6 documents were found",
+        "The model answers in 0.6 seconds"
+      ],
+      "explanation": "0.6 · 50 = 30. For the other 20 even a good model cannot help."
+    }
+  },
+  {
+    "category": "Градење на RAG",
+    "question": "Делови од 1000 токени со преклоп 200. Зошто преклоп?",
+    "answer": "Реченица на границата да не остане без контекст",
+    "wrong": [
+      "За да се удвои цената на складирање",
+      "За деловите да имаат различен јазик",
+      "За да се избегне пребарување"
+    ],
+    "explanation": "Инаку важна информација може да се пресече на два дела.",
+    "en": {
+      "question": "Chunks of 1000 tokens with an overlap of 200. Why overlap?",
+      "answer": "So that a sentence at the edge keeps its context",
+      "wrong": [
+        "To double the storage cost",
+        "So that chunks have different languages",
+        "To avoid searching"
+      ],
+      "explanation": "Otherwise key information may be cut in two."
+    }
+  },
+  {
+    "category": "Градење на RAG",
+    "question": "Документ од 5000 токени, делови од 1000 со преклоп 200. Колку делови се потребни?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "7",
+      "25"
+    ],
+    "explanation": "Чекорот е 800: почетоци на 0, 800, 1600, 2400, 3200 и 4000.",
+    "en": {
+      "question": "A 5000-token document, chunks of 1000 with overlap 200. How many chunks are needed?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "25"
+      ],
+      "explanation": "The step is 800: starts at 0, 800, 1600, 2400, 3200 and 4000."
+    }
+  },
+  {
+    "category": "Градење на RAG",
+    "question": "Зошто податоци ставени во средината на многу долг контекст понекогаш се занемаруваат?",
+    "answer": "Моделите често подобро ги користат почетокот и крајот",
+    "wrong": [
+      "Средината не се претвора во токени",
+      "Прозорецот ги брише парните редови",
+      "Корисникот не може да ги види"
+    ],
+    "explanation": "Појавата е позната како „изгубено во средината“.",
+    "en": {
+      "question": "Why is data in the middle of a very long context sometimes ignored?",
+      "answer": "Models often use the beginning and end better",
+      "wrong": [
+        "The middle is not converted into tokens",
+        "The window deletes even-numbered lines",
+        "The user cannot see it"
+      ],
+      "explanation": "The effect is known as \"lost in the middle\"."
+    }
+  },
+  {
+    "category": "Градење на RAG",
+    "question": "Како да се ограничат документите според правата на корисникот во RAG?",
+    "answer": "Филтрирање по права пред да се даде текстот на моделот",
+    "wrong": [
+      "Молба до моделот да не ги спомнува тајните",
+      "Праќање на сите документи со предупредување",
+      "Пишување на тајните со црвена боја"
+    ],
+    "explanation": "Она што моделот го добил може да протече во одговорот.",
+    "en": {
+      "question": "How should documents be limited by user rights in RAG?",
+      "answer": "Filter by rights before the text reaches the model",
+      "wrong": [
+        "Ask the model not to mention secrets",
+        "Send all documents with a warning",
+        "Write the secrets in red"
+      ],
+      "explanation": "Anything the model receives may leak into the answer."
+    }
+  },
+  {
+    "category": "Безбедност на агенти",
+    "question": "Агент чита е-пошта и може да праќа пораки. Што е „индиректна инјекција“?",
+    "answer": "Напаѓачот го крие упатството во порака што агентот ја чита",
+    "wrong": [
+      "Корисникот двапати го праќа истото прашање",
+      "Администраторот го менува системското упатство",
+      "Моделот пребарува во погрешна папка"
+    ],
+    "explanation": "Наредбата доаѓа од податоци, а не од корисникот.",
+    "en": {
+      "question": "An agent reads email and can send messages. What is \"indirect injection\"?",
+      "answer": "An attacker hides instructions in a message the agent reads",
+      "wrong": [
+        "The user sends the same question twice",
+        "The administrator changes the system prompt",
+        "The model searches the wrong folder"
+      ],
+      "explanation": "The command comes from data, not from the user."
+    }
+  },
+  {
+    "category": "Безбедност на агенти",
+    "question": "Кои три особини заедно го прават агентот најранлив на крадење податоци?",
+    "answer": "Приватни податоци, недоверлива содржина и можност за праќање надвор",
+    "wrong": [
+      "Брз процесор, голем екран и добар звук",
+      "Долго упатство, ниска температура и кеш",
+      "Македонски јазик, англиски јазик и слики"
+    ],
+    "explanation": "Доволно е да се отстрани една за ризикот значително да падне.",
+    "en": {
+      "question": "Which three traits together make an agent most vulnerable to data theft?",
+      "answer": "Private data, untrusted content and a way to send data out",
+      "wrong": [
+        "A fast processor, a large screen and good sound",
+        "A long prompt, low temperature and a cache",
+        "Macedonian, English and pictures"
+      ],
+      "explanation": "Removing any one of them greatly reduces the risk."
+    }
+  },
+  {
+    "category": "Безбедност на агенти",
+    "question": "Зошто филтер со забранети зборови не е доволна заштита од инјекција?",
+    "answer": "Истата намера може да се изрази на безброј начини",
+    "wrong": [
+      "Зборовите не може да се споредуваат во програма",
+      "Филтерот го брише целиот разговор",
+      "Моделот не чита зборови со големи букви"
+    ],
+    "explanation": "Потребни се ограничени права и потврда за чувствителни дејства.",
+    "en": {
+      "question": "Why is a banned-word filter not enough against injection?",
+      "answer": "The same intent can be expressed in countless ways",
+      "wrong": [
+        "Words cannot be compared in a program",
+        "The filter deletes the whole chat",
+        "The model cannot read capital letters"
+      ],
+      "explanation": "Limited rights and confirmation for sensitive actions are needed."
+    }
+  },
+  {
+    "category": "Безбедност на агенти",
+    "question": "Моделот создава SQL од прашање на корисник. Што е најбезбедно?",
+    "answer": "Корисник во базата само за читање и ограничени табели",
+    "wrong": [
+      "Администраторски пристап за да нема грешки",
+      "Извршување без ограничување на времето",
+      "Проверка само дали SQL почнува со SELECT"
+    ],
+    "explanation": "Така и погрешно барање не може да избрише податоци.",
+    "en": {
+      "question": "A model generates SQL from a user's question. What is safest?",
+      "answer": "A read-only database user with limited tables",
+      "wrong": [
+        "Administrator access to avoid errors",
+        "Execution without a time limit",
+        "Checking only that the SQL starts with SELECT"
+      ],
+      "explanation": "Even a wrong query then cannot delete data."
+    }
+  },
+  {
+    "category": "Безбедност на агенти",
+    "question": "Веб-апликација го прикажува одговорот од моделот како HTML. Кој е ризикот?",
+    "answer": "XSS, ако одговорот содржи скрипта",
+    "wrong": [
+      "Преголема температура на страницата",
+      "Губење на векторите во базата",
+      "Бавно вчитување на фонтови"
+    ],
+    "explanation": "Излезот од модел се третира како недоверлив влез.",
+    "en": {
+      "question": "A web app renders the model's answer as HTML. What is the risk?",
+      "answer": "XSS, if the answer contains a script",
+      "wrong": [
+        "Too high a temperature on the page",
+        "Losing the vectors in the database",
+        "Slow loading of fonts"
+      ],
+      "explanation": "Model output is treated as untrusted input."
+    }
+  },
+  {
+    "category": "Обука и прилагодување",
+    "question": "Кога дообучувањето е подобро од RAG?",
+    "answer": "Кога треба постојан стил или облик, а не нови факти",
+    "wrong": [
+      "Кога фактите се менуваат секој ден",
+      "Кога мора да се наведе извор за секој одговор",
+      "Кога имаме само три примери"
+    ],
+    "explanation": "За факти што се менуваат посоодветен е RAG.",
+    "en": {
+      "question": "When is fine-tuning better than RAG?",
+      "answer": "When a consistent style or format is needed, not new facts",
+      "wrong": [
+        "When facts change every day",
+        "When every answer must cite its source",
+        "When we have only three examples"
+      ],
+      "explanation": "RAG suits changing facts better."
+    }
+  },
+  {
+    "category": "Обука и прилагодување",
+    "question": "Што учи моделот за награда кај RLHF?",
+    "answer": "Кој од два одговора луѓето би го избрале",
+    "wrong": [
+      "Колку токени има секој одговор",
+      "Точниот датум на секој настан",
+      "Јазикот на корисникот"
+    ],
+    "explanation": "Потоа јазичниот модел се насочува кон повисока награда.",
+    "en": {
+      "question": "What does the reward model in RLHF learn?",
+      "answer": "Which of two answers people would prefer",
+      "wrong": [
+        "How many tokens each answer has",
+        "The exact date of every event",
+        "The user's language"
+      ],
+      "explanation": "The language model is then steered toward higher reward."
+    }
+  },
+  {
+    "category": "Обука и прилагодување",
+    "question": "Во што DPO се разликува од класичниот RLHF?",
+    "answer": "Учи директно од парови, без посебен модел за награда",
+    "wrong": [
+      "Не користи никакви човечки избори",
+      "Обучува само на слики",
+      "Го зголемува речникот двојно"
+    ],
+    "explanation": "Изборите се користат во едноставна функција на загуба.",
+    "en": {
+      "question": "How does DPO differ from classic RLHF?",
+      "answer": "It learns directly from pairs, without a separate reward model",
+      "wrong": [
+        "It uses no human preferences",
+        "It trains only on images",
+        "It doubles the vocabulary"
+      ],
+      "explanation": "Preferences are used in a simple loss function."
+    }
+  },
+  {
+    "category": "Обука и прилагодување",
+    "question": "По многу чекори наградата расте, а одговорите стануваат предолги и празни. Што се случува?",
+    "answer": "Моделот ја искористува слабоста на моделот за награда",
+    "wrong": [
+      "Моделот го достигнал совршенството",
+      "Речникот е потрошен",
+      "Температурата е паднала на нула"
+    ],
+    "explanation": "Законот на Гудхарт: мерка што станала цел престанува да е добра мерка.",
+    "en": {
+      "question": "After many steps reward rises but answers become long and empty. What is happening?",
+      "answer": "The model exploits a weakness of the reward model",
+      "wrong": [
+        "The model has reached perfection",
+        "The vocabulary has run out",
+        "The temperature has dropped to zero"
+      ],
+      "explanation": "Goodhart's law: a measure that becomes a target stops being a good measure."
+    }
+  },
+  {
+    "category": "Обука и прилагодување",
+    "question": "Што е синтетички податок за обука?",
+    "answer": "Пример создаден од модел",
+    "wrong": [
+      "Пример од лабораторија за хемија",
+      "Пример преведен од човек",
+      "Пример избришан од збирката"
+    ],
+    "explanation": "Без проверка може да ги пренесе грешките на изворниот модел.",
+    "en": {
+      "question": "What is synthetic training data?",
+      "answer": "An example generated by a model",
+      "wrong": [
+        "An example from a chemistry lab",
+        "An example translated by a person",
+        "An example deleted from the set"
+      ],
+      "explanation": "Unchecked, it can pass on the source model's errors."
+    }
+  },
+  {
+    "category": "Обука и прилагодување",
+    "question": "Модел постојано се обучува само на текст од претходната верзија. Што се очекува?",
+    "answer": "Губење на разновидност и ретки случаи",
+    "wrong": [
+      "Сè поголема точност без граница",
+      "Моделот учи нови јазици",
+      "Нема никаква промена"
+    ],
+    "explanation": "Појавата се нарекува колапс на моделот.",
+    "en": {
+      "question": "A model is repeatedly trained only on its previous version's text. What is expected?",
+      "answer": "Loss of diversity and rare cases",
+      "wrong": [
+        "Ever-growing accuracy without limit",
+        "The model learns new languages",
+        "No change at all"
+      ],
+      "explanation": "The effect is called model collapse."
+    }
+  },
+  {
+    "category": "Оценување и анализа",
+    "question": "Судија-модел почесто го избира првиот прикажан одговор. Како се отстранува ефектот?",
+    "answer": "Се оценува двапати со заменет редослед",
+    "wrong": [
+      "Се користи само првиот одговор",
+      "Се брише вториот одговор",
+      "Се зголемува температурата на судијата"
+    ],
+    "explanation": "Ова е пристрасност по позиција.",
+    "en": {
+      "question": "A judge model favours the first answer shown. How is the effect removed?",
+      "answer": "Judge twice with the order swapped",
+      "wrong": [
+        "Use only the first answer",
+        "Delete the second answer",
+        "Raise the judge's temperature"
+      ],
+      "explanation": "This is position bias."
+    }
+  },
+  {
+    "category": "Оценување и анализа",
+    "question": "Две упатства имаат 78% и 81% на 100 прашања. Што може да се каже?",
+    "answer": "Разликата може лесно да е случајна",
+    "wrong": [
+      "Второто е сигурно подобро за 3% секогаш",
+      "Првото треба веднаш да се избрише",
+      "Прашањата се премногу"
+    ],
+    "explanation": "Стандардната грешка е околу 4 процентни поени.",
+    "en": {
+      "question": "Two prompts score 78% and 81% on 100 questions. What can be said?",
+      "answer": "The difference may easily be chance",
+      "wrong": [
+        "The second is surely 3% better always",
+        "The first should be deleted at once",
+        "There are too many questions"
+      ],
+      "explanation": "The standard error is about 4 percentage points."
+    }
+  },
+  {
+    "category": "Оценување и анализа",
+    "question": "Мериш „верност“ (faithfulness) на RAG-одговор. Што споредуваш?",
+    "answer": "Дали секое тврдење е поткрепено во дадениот текст",
+    "wrong": [
+      "Дали одговорот е подолг од прашањето",
+      "Дали корисникот го прочитал одговорот",
+      "Дали документот има наслов"
+    ],
+    "explanation": "Посебно се мери дали одговорот е и релевантен.",
+    "en": {
+      "question": "You measure the faithfulness of a RAG answer. What do you compare?",
+      "answer": "Whether each claim is supported by the given text",
+      "wrong": [
+        "Whether the answer is longer than the question",
+        "Whether the user read the answer",
+        "Whether the document has a title"
+      ],
+      "explanation": "Relevance of the answer is measured separately."
+    }
+  },
+  {
+    "category": "Оценување и анализа",
+    "question": "Моделот објаснува како дошол до одговор. Дали објаснувањето е сигурно вистинската причина?",
+    "answer": "Не, може да е убедлива приказна направена потоа",
+    "wrong": [
+      "Да, моделот не може да напише погрешна причина",
+      "Да, ако објаснувањето има повеќе чекори",
+      "Не, моделите не можат да пишуваат објаснувања"
+    ],
+    "explanation": "Верноста на образложенијата е отворено истражувачко прашање.",
+    "en": {
+      "question": "A model explains how it reached an answer. Is the explanation surely the real cause?",
+      "answer": "No, it may be a convincing story made afterwards",
+      "wrong": [
+        "Yes, a model cannot write a wrong reason",
+        "Yes, if the explanation has several steps",
+        "No, models cannot write explanations"
+      ],
+      "explanation": "The faithfulness of explanations is an open research question."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Влез 2000 токени по 3 $ и излез 500 по 15 $ за милион. Колку чинат 1000 барања?",
+    "answer": "13,50 $",
+    "wrong": [
+      "6,00 $",
+      "18,00 $",
+      "7,50 $"
+    ],
+    "explanation": "2 милиони · 3 + 0,5 милиони · 15 = 6 + 7,5.",
+    "en": {
+      "question": "Input 2000 tokens at $3 and output 500 at $15 per million. What do 1000 requests cost?",
+      "answer": "$13.50",
+      "wrong": [
+        "$6.00",
+        "$18.00",
+        "$7.50"
+      ],
+      "explanation": "2 million · 3 + 0.5 million · 15 = 6 + 7.5."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "80% од влезот се чита од кеш по 10% од цената. На колку проценти се намалува цената на влезот?",
+    "answer": "28%",
+    "wrong": [
+      "20%",
+      "80%",
+      "10%"
+    ],
+    "explanation": "0,2 · 1 + 0,8 · 0,1 = 0,28.",
+    "en": {
+      "question": "80% of the input is read from a cache at 10% of the price. To what percentage does the input cost fall?",
+      "answer": "28%",
+      "wrong": [
+        "20%",
+        "80%",
+        "10%"
+      ],
+      "explanation": "0.2 · 1 + 0.8 · 0.1 = 0.28."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Првиот токен доаѓа за 0,5 s, а потоа 50 токени во секунда. Колку трае одговор од 300 токени?",
+    "answer": "Околу 6,5 s",
+    "wrong": [
+      "6 s точно без чекање",
+      "15 s",
+      "0,5 s"
+    ],
+    "explanation": "0,5 + 300 / 50 = 6,5.",
+    "en": {
+      "question": "The first token arrives in 0.5 s, then 50 tokens per second. How long does a 300-token answer take?",
+      "answer": "About 6.5 s",
+      "wrong": [
+        "Exactly 6 s with no wait",
+        "15 s",
+        "0.5 s"
+      ],
+      "explanation": "0.5 + 300 / 50 = 6.5."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Два текста имаат единични вектори со скаларен производ 0,95. Што значи тоа?",
+    "answer": "Многу слично значење",
+    "wrong": [
+      "Спротивно значење",
+      "95% исти букви",
+      "Немаат ништо заедничко"
+    ],
+    "explanation": "За единични вектори скаларниот производ е косинусната сличност.",
+    "en": {
+      "question": "Two texts have unit vectors with dot product 0.95. What does it mean?",
+      "answer": "Very similar meaning",
+      "wrong": [
+        "Opposite meaning",
+        "95% identical letters",
+        "Nothing in common"
+      ],
+      "explanation": "For unit vectors the dot product is the cosine similarity."
+    }
+  },
+  {
+    "category": "Дифузни модели",
+    "question": "Што прави процесот нанапред кај дифузен модел?",
+    "answer": "Постепено додава шум додека сликата не стане случајна",
+    "wrong": [
+      "Постепено ја зголемува резолуцијата на сликата",
+      "Ги собира сите слики во една просечна",
+      "Го преведува описот на англиски"
+    ],
+    "explanation": "Мрежата го учи обратниот процес.",
+    "en": {
+      "question": "What does the forward process of a diffusion model do?",
+      "answer": "It gradually adds noise until the image is random",
+      "wrong": [
+        "It gradually raises the image's resolution",
+        "It averages all the images into one",
+        "It translates the description into English"
+      ],
+      "explanation": "The network learns the reverse process."
+    }
+  },
+  {
+    "category": "Дифузни модели",
+    "question": "Сликата е 512 × 512 × 3, а скриениот простор 64 × 64 × 4. Колку пати има помалку вредности?",
+    "answer": "48",
+    "wrong": [
+      "64",
+      "8",
+      "12"
+    ],
+    "explanation": "786 432 / 16 384 = 48.",
+    "en": {
+      "question": "An image is 512 × 512 × 3 and the latent space 64 × 64 × 4. How many times fewer values are there?",
+      "answer": "48",
+      "wrong": [
+        "64",
+        "8",
+        "12"
+      ],
+      "explanation": "786,432 / 16,384 = 48."
+    }
+  },
+  {
+    "category": "Дифузни модели",
+    "question": "Како текстот влијае врз сликата кај Stable Diffusion?",
+    "answer": "Преку вкрстено внимание во мрежата што го отстранува шумот",
+    "wrong": [
+      "Со печатење на зборовите врз почетната слика",
+      "Преку избор на готова слика од каталог",
+      "Со менување на бројот на пиксели за секој збор"
+    ],
+    "explanation": "Векторите на текстот се клучеви и вредности.",
+    "en": {
+      "question": "How does text influence the image in Stable Diffusion?",
+      "answer": "Through cross-attention in the denoising network",
+      "wrong": [
+        "By printing the words on the initial image",
+        "By choosing a ready picture from a catalogue",
+        "By changing the number of pixels per word"
+      ],
+      "explanation": "The text vectors serve as keys and values."
+    }
+  },
+  {
+    "category": "Дифузни модели",
+    "question": "Што овозможува ControlNet?",
+    "answer": "Сликата да ја следи зададената поза или рабови",
+    "wrong": [
+      "Далечинско управување со роботи",
+      "Контрола на пристапот со лозинка",
+      "Ограничување на бројот на слики дневно"
+    ],
+    "explanation": "Дополнителен влез, како скица, го одредува распоредот.",
+    "en": {
+      "question": "What does ControlNet allow?",
+      "answer": "The image follows a given pose or edges",
+      "wrong": [
+        "Remote control of robots",
+        "Access control with a password",
+        "Limiting the number of images per day"
+      ],
+      "explanation": "An extra input such as a sketch determines the layout."
+    }
+  },
+  {
+    "category": "Дифузни модели",
+    "question": "Премногу висока сила на насочување (guidance) често дава:",
+    "answer": "презаситени бои и неприродни детали",
+    "wrong": [
+      "слика без никаква врска со описот",
+      "секогаш поголема разновидност",
+      "слика со помала резолуција"
+    ],
+    "explanation": "Умерена вредност ги балансира верноста и природноста.",
+    "en": {
+      "question": "Too high a guidance scale often gives:",
+      "answer": "oversaturated colours and unnatural details",
+      "wrong": [
+        "an image unrelated to the description",
+        "always greater variety",
+        "an image of lower resolution"
+      ],
+      "explanation": "A moderate value balances fidelity and naturalness."
+    }
+  },
+  {
+    "category": "Архитектура на јазични модели",
+    "question": "Зошто GPT-моделите користат само декодер?",
+    "answer": "Задачата им е да го предвидат следниот токен",
+    "wrong": [
+      "Кодерот не може да чита латиница",
+      "Декодерот нема ниту еден параметар",
+      "Кодерот е заштитен со патент"
+    ],
+    "explanation": "Маскираното внимание гледа само во претходните токени.",
+    "en": {
+      "question": "Why do GPT models use only a decoder?",
+      "answer": "Their task is to predict the next token",
+      "wrong": [
+        "An encoder cannot read the Latin alphabet",
+        "A decoder has no parameters at all",
+        "The encoder is protected by a patent"
+      ],
+      "explanation": "Masked attention looks only at previous tokens."
+    }
+  },
+  {
+    "category": "Архитектура на јазични модели",
+    "question": "Што кодираат ротациските позициски вектори (RoPE)?",
+    "answer": "Релативна положба преку ротација на прашањата и клучевите",
+    "wrong": [
+      "Насока во која корисникот го врти телефонот",
+      "Аголот на буквите во фонтот",
+      "Редоследот на слоевите во мрежата"
+    ],
+    "explanation": "Скаларниот производ тогаш зависи од растојанието меѓу токените.",
+    "en": {
+      "question": "What do rotary position embeddings (RoPE) encode?",
+      "answer": "Relative position by rotating queries and keys",
+      "wrong": [
+        "The direction in which the user turns the phone",
+        "The angle of the letters in the font",
+        "The order of the layers in the network"
+      ],
+      "explanation": "The dot product then depends on the distance between tokens."
+    }
+  },
+  {
+    "category": "Архитектура на јазични модели",
+    "question": "Речник од 50 000 токени и димензија 4096. Колку параметри има влезната матрица?",
+    "answer": "204,8 милиони",
+    "wrong": [
+      "54 096",
+      "4,1 милиони",
+      "2 милијарди"
+    ],
+    "explanation": "50 000 · 4096 = 204 800 000.",
+    "en": {
+      "question": "A vocabulary of 50,000 tokens and dimension 4096. How many parameters does the embedding matrix have?",
+      "answer": "204.8 million",
+      "wrong": [
+        "54,096",
+        "4.1 million",
+        "2 billion"
+      ],
+      "explanation": "50,000 · 4096 = 204,800,000."
+    }
+  },
+  {
+    "category": "Архитектура на јазични модели",
+    "question": "KV-кеш: 32 слоја, димензија 4096, 2 бајта, клуч и вредност. Колку меморија по токен?",
+    "answer": "512 KB",
+    "wrong": [
+      "256 KB",
+      "8 KB",
+      "32 KB"
+    ],
+    "explanation": "32 · 2 · 4096 · 2 = 524 288 бајти.",
+    "en": {
+      "question": "KV cache: 32 layers, dimension 4096, 2 bytes, key and value. How much memory per token?",
+      "answer": "512 KB",
+      "wrong": [
+        "256 KB",
+        "8 KB",
+        "32 KB"
+      ],
+      "explanation": "32 · 2 · 4096 · 2 = 524,288 bytes."
+    }
+  },
+  {
+    "category": "Архитектура на јазични модели",
+    "question": "Моделот решава задача од два примера во упатството, без промена на тежините. Како се вика тоа?",
+    "answer": "Учење во контекст",
+    "wrong": [
+      "Дообучување",
+      "Дестилација",
+      "Преднамерено заборавање"
+    ],
+    "explanation": "Знаењето исчезнува кога разговорот ќе заврши.",
+    "en": {
+      "question": "A model solves a task from two examples in the prompt with no weight changes. What is it called?",
+      "answer": "In-context learning",
+      "wrong": [
+        "Fine-tuning",
+        "Distillation",
+        "Machine unlearning"
+      ],
+      "explanation": "The knowledge disappears when the conversation ends."
+    }
+  },
+  {
+    "category": "Дизајн на системи",
+    "question": "Чатбот за продавница треба точна цена од базата. Кој дизајн е најдобар?",
+    "answer": "Моделот повикува алатка што ја чита цената",
+    "wrong": [
+      "Цените се внесуваат во тежините со обука",
+      "Моделот ја проценува цената според описот",
+      "Корисникот сам ја внесува цената"
+    ],
+    "explanation": "Цените се менуваат, а алатката секогаш ја враќа тековната.",
+    "en": {
+      "question": "A shop chatbot needs the exact price from the database. Which design is best?",
+      "answer": "The model calls a tool that reads the price",
+      "wrong": [
+        "Prices are trained into the weights",
+        "The model estimates the price from the description",
+        "The user enters the price"
+      ],
+      "explanation": "Prices change, and the tool always returns the current one."
+    }
+  },
+  {
+    "category": "Дизајн на системи",
+    "question": "Одговорот мора да содржи само податоци од документот со цитати. Како да се провери автоматски?",
+    "answer": "Проверка дали секој цитат дословно постои во документот",
+    "wrong": [
+      "Проверка дали одговорот има барем 100 збора",
+      "Споредба на датумот на двете датотеки",
+      "Прашање до моделот дали е сигурен"
+    ],
+    "explanation": "Обична споредба на текст открива измислени цитати.",
+    "en": {
+      "question": "An answer must use only the document, with quotes. How can this be checked automatically?",
+      "answer": "Check that each quote exists verbatim in the document",
+      "wrong": [
+        "Check that the answer has at least 100 words",
+        "Compare the dates of the two files",
+        "Ask the model whether it is sure"
+      ],
+      "explanation": "A plain text comparison reveals invented quotes."
+    }
+  },
+  {
+    "category": "Дизајн на системи",
+    "question": "Агент заглавува во ист чекор 40 пати. Која заштита е најосновна?",
+    "answer": "Ограничување на бројот на чекори и откривање повторувања",
+    "wrong": [
+      "Подолго системско упатство со повеќе љубезност",
+      "Поголем контекстен прозорец",
+      "Повеќе алатки за избор"
+    ],
+    "explanation": "Без граница растат и цената и ризикот.",
+    "en": {
+      "question": "An agent gets stuck repeating a step 40 times. What is the most basic safeguard?",
+      "answer": "A step limit and detection of repetition",
+      "wrong": [
+        "A longer and politer system prompt",
+        "A larger context window",
+        "More tools to choose from"
+      ],
+      "explanation": "Without a limit both cost and risk grow."
+    }
+  },
+  {
+    "category": "Дизајн на системи",
+    "question": "Две барања со 100 000 исти почетни токени: корисничкото име е во првиот ред. Зошто кешот не помага?",
+    "answer": "Разликата на почетокот го поништува целиот префикс",
+    "wrong": [
+      "Кешот прима најмногу едно барање дневно",
+      "Имињата не може да се токенизираат",
+      "Кешот работи само за слики"
+    ],
+    "explanation": "Променливиот дел треба да се премести на крајот.",
+    "en": {
+      "question": "Two requests share 100,000 tokens but the username is in the first line. Why does the cache not help?",
+      "answer": "The difference at the start invalidates the whole prefix",
+      "wrong": [
+        "A cache accepts at most one request per day",
+        "Names cannot be tokenised",
+        "The cache works only for images"
+      ],
+      "explanation": "The variable part should be moved to the end."
+    }
+  }
+]

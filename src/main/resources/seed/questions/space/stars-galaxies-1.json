@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Ѕвезди",
+    "question": "Што е ѕвезда?",
+    "answer": "Огромна топка од врел гас",
+    "wrong": [
+      "Планета со светилки",
+      "Замрзната топка",
+      "Светлечки камен"
+    ],
+    "explanation": "Гасот е толку врел што е плазма.",
+    "en": {
+      "question": "What is a star?",
+      "answer": "A huge ball of hot gas",
+      "wrong": [
+        "A planet with lamps",
+        "A frozen ball",
+        "A glowing stone"
+      ],
+      "explanation": "The gas is so hot it is plasma."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Каде се раѓаат ѕвездите?",
+    "answer": "Во облаци од гас и прашина",
+    "wrong": [
+      "На планети",
+      "Во океани",
+      "Во вулкани"
+    ],
+    "explanation": "Облаците се викаат маглини.",
+    "en": {
+      "question": "Where are stars born?",
+      "answer": "In clouds of gas and dust",
+      "wrong": [
+        "On planets",
+        "In oceans",
+        "In volcanoes"
+      ],
+      "explanation": "The clouds are called nebulae."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Дали ѕвездите живеат вечно?",
+    "answer": "Не, ги трошат резервите гориво",
+    "wrong": [
+      "Да, секогаш",
+      "Не, траат една година",
+      "Да, ако се сини"
+    ],
+    "explanation": "Траат милиони до билиони години.",
+    "en": {
+      "question": "Do stars live forever?",
+      "answer": "No, they use up their fuel",
+      "wrong": [
+        "Yes, always",
+        "No, they last a year",
+        "Yes, if they are blue"
+      ],
+      "explanation": "They last millions to trillions of years."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Дали сите ѕвезди се исти по боја?",
+    "answer": "Не, има сини, бели, жолти и црвени",
+    "wrong": [
+      "Да, сите се бели",
+      "Да, сите се жолти",
+      "Не, има и зелени како трева"
+    ],
+    "explanation": "Бојата зависи од температурата.",
+    "en": {
+      "question": "Are all stars the same colour?",
+      "answer": "No, there are blue, white, yellow and red ones",
+      "wrong": [
+        "Yes, all are white",
+        "Yes, all are yellow",
+        "No, some are grass green"
+      ],
+      "explanation": "Colour depends on temperature."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Која боја имаат најладните ѕвезди?",
+    "answer": "Црвена",
+    "wrong": [
+      "Сина",
+      "Бела",
+      "Жолта"
+    ],
+    "explanation": "Како ладеењето на вжарено железо.",
+    "en": {
+      "question": "What colour are the coolest stars?",
+      "answer": "Red",
+      "wrong": [
+        "Blue",
+        "White",
+        "Yellow"
+      ],
+      "explanation": "Like glowing iron cooling down."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Каква ѕвезда е Сонцето според големина?",
+    "answer": "Просечна",
+    "wrong": [
+      "Најголема од сите",
+      "Најмала од сите",
+      "Поголема од галаксија"
+    ],
+    "explanation": "Повеќето ѕвезди се дури и помали.",
+    "en": {
+      "question": "How big a star is the Sun?",
+      "answer": "Average",
+      "wrong": [
+        "The largest of all",
+        "The smallest of all",
+        "Larger than a galaxy"
+      ],
+      "explanation": "Most stars are even smaller."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Што е двојна ѕвезда?",
+    "answer": "Две ѕвезди што кружат една околу друга",
+    "wrong": [
+      "Ѕвезда со два краја",
+      "Одраз во вода",
+      "Ѕвезда и сателит"
+    ],
+    "explanation": "Многу ѕвезди имаат другарка.",
+    "en": {
+      "question": "What is a binary star?",
+      "answer": "Two stars orbiting each other",
+      "wrong": [
+        "A star with two ends",
+        "A reflection in water",
+        "A star and a satellite"
+      ],
+      "explanation": "Many stars have a companion."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Што е ѕвездено јато?",
+    "answer": "Група ѕвезди настанати заедно",
+    "wrong": [
+      "Јато птици ноќе",
+      "Група планети",
+      "Повеќе комети"
+    ],
+    "explanation": "На пример, Плејадите.",
+    "en": {
+      "question": "What is a star cluster?",
+      "answer": "A group of stars born together",
+      "wrong": [
+        "Birds at night",
+        "A group of planets",
+        "Several comets"
+      ],
+      "explanation": "For example the Pleiades."
+    }
+  },
+  {
+    "category": "Ѕвезди",
+    "question": "Бетелгез во соѕвездието Орион е ѕвезда од типот:",
+    "answer": "црвен суперџин",
+    "wrong": [
+      "бело џуџе",
+      "планета",
+      "комета"
+    ],
+    "explanation": "Да е на местото на Сонцето, би ја „проголтала“ Земјата.",
+    "en": {
+      "question": "Betelgeuse in Orion is:",
+      "answer": "a red supergiant",
+      "wrong": [
+        "a white dwarf",
+        "a planet",
+        "a comet"
+      ],
+      "explanation": "In the Sun's place it would swallow Earth."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Како се вика огромната експлозија на масивна ѕвезда?",
+    "answer": "Супернова",
+    "wrong": [
+      "Затемнување",
+      "Метеор",
+      "Сончева дамка"
+    ],
+    "explanation": "Накратко сјае колку цела галаксија.",
+    "en": {
+      "question": "What is the huge explosion of a massive star called?",
+      "answer": "A supernova",
+      "wrong": [
+        "An eclipse",
+        "A meteor",
+        "A sunspot"
+      ],
+      "explanation": "Briefly it shines like a whole galaxy."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Што може да остане по смртта на многу масивна ѕвезда?",
+    "answer": "Црна дупка",
+    "wrong": [
+      "Нова планета како Земјата",
+      "Месечина",
+      "Соѕвездие"
+    ],
+    "explanation": "Или неутронска ѕвезда.",
+    "en": {
+      "question": "What may remain after a very massive star dies?",
+      "answer": "A black hole",
+      "wrong": [
+        "A new Earth-like planet",
+        "A moon",
+        "A constellation"
+      ],
+      "explanation": "Or a neutron star."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Зошто црната дупка е „црна“?",
+    "answer": "Ни светлината не може да излезе",
+    "wrong": [
+      "Обоена е",
+      "Полна е со јаглен",
+      "Многу е студена"
+    ],
+    "explanation": "Гравитацијата ѝ е исклучително силна.",
+    "en": {
+      "question": "Why is a black hole \"black\"?",
+      "answer": "Not even light can escape",
+      "wrong": [
+        "It is painted",
+        "It is full of coal",
+        "It is very cold"
+      ],
+      "explanation": "Its gravity is extremely strong."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Дали Сонцето ќе стане црна дупка?",
+    "answer": "Не, премногу е мало",
+    "wrong": [
+      "Да, утре",
+      "Да, за 100 години",
+      "Да, кога ќе се излади"
+    ],
+    "explanation": "Ќе заврши како бело џуџе.",
+    "en": {
+      "question": "Will the Sun become a black hole?",
+      "answer": "No, it is too small",
+      "wrong": [
+        "Yes, tomorrow",
+        "Yes, in 100 years",
+        "Yes, once it cools"
+      ],
+      "explanation": "It will end as a white dwarf."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Железото во нашата крв настанало во:",
+    "answer": "ѕвезди",
+    "wrong": [
+      "вулкани на Марс",
+      "океани",
+      "облаци на Земјата"
+    ],
+    "explanation": "„Направени сме од ѕвездена прашина“.",
+    "en": {
+      "question": "The iron in our blood was made in:",
+      "answer": "stars",
+      "wrong": [
+        "volcanoes on Mars",
+        "oceans",
+        "Earth's clouds"
+      ],
+      "explanation": "\"We are made of star stuff\"."
+    }
+  },
+  {
+    "category": "Крај на ѕвездите",
+    "question": "Што гледаме во маглината Рак?",
+    "answer": "Остатоци од експлодирана ѕвезда",
+    "wrong": [
+      "Живи ракови",
+      "Планета со прстени",
+      "Комета"
+    ],
+    "explanation": "Експлозијата ја виделе во 1054 година.",
+    "en": {
+      "question": "What do we see in the Crab Nebula?",
+      "answer": "Remains of an exploded star",
+      "wrong": [
+        "Living crabs",
+        "A ringed planet",
+        "A comet"
+      ],
+      "explanation": "The explosion was seen in 1054."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Како се вика галаксијата во која живееме?",
+    "answer": "Млечен Пат",
+    "wrong": [
+      "Андромеда",
+      "Сомбреро",
+      "Орион"
+    ],
+    "explanation": "Има над 100 милијарди ѕвезди.",
+    "en": {
+      "question": "What is the galaxy we live in called?",
+      "answer": "The Milky Way",
+      "wrong": [
+        "Andromeda",
+        "The Sombrero",
+        "Orion"
+      ],
+      "explanation": "It has over 100 billion stars."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Каков облик има Млечниот Пат?",
+    "answer": "Спирала",
+    "wrong": [
+      "Коцка",
+      "Прстен без средина",
+      "Права линија"
+    ],
+    "explanation": "Со краци што се вртат околу центарот.",
+    "en": {
+      "question": "What shape is the Milky Way?",
+      "answer": "A spiral",
+      "wrong": [
+        "A cube",
+        "A ring with no centre",
+        "A straight line"
+      ],
+      "explanation": "With arms around its centre."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Која голема галаксија ни е најблиска?",
+    "answer": "Андромеда",
+    "wrong": [
+      "Сомбреро",
+      "Водоворот",
+      "Млечен Пат 2"
+    ],
+    "explanation": "На околу 2,5 милиони светлосни години.",
+    "en": {
+      "question": "Which large galaxy is nearest to us?",
+      "answer": "Andromeda",
+      "wrong": [
+        "The Sombrero",
+        "The Whirlpool",
+        "Triangulum Australe"
+      ],
+      "explanation": "About 2.5 million light-years away."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Каде во Млечниот Пат се наоѓа Сонцето?",
+    "answer": "На еден од спиралните краци",
+    "wrong": [
+      "Точно во центарот",
+      "Надвор од галаксијата",
+      "Во црна дупка"
+    ],
+    "explanation": "На околу 26 000 светлосни години од центарот.",
+    "en": {
+      "question": "Where in the Milky Way is the Sun?",
+      "answer": "In one of the spiral arms",
+      "wrong": [
+        "Exactly at the centre",
+        "Outside the galaxy",
+        "In a black hole"
+      ],
+      "explanation": "About 26,000 light-years from the centre."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Што има во центарот на нашата галаксија?",
+    "answer": "Огромна црна дупка",
+    "wrong": [
+      "Сонцето",
+      "Планета",
+      "Празнина"
+    ],
+    "explanation": "Се вика Стрелец A*.",
+    "en": {
+      "question": "What lies at the centre of our galaxy?",
+      "answer": "A giant black hole",
+      "wrong": [
+        "The Sun",
+        "A planet",
+        "Nothing"
+      ],
+      "explanation": "It is called Sagittarius A*."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Колку приближно е широк Млечниот Пат?",
+    "answer": "100 000 светлосни години",
+    "wrong": [
+      "100 km",
+      "1 светлосна година",
+      "8 светлосни минути"
+    ],
+    "explanation": "И светлината патува 100 000 години.",
+    "en": {
+      "question": "About how wide is the Milky Way?",
+      "answer": "100,000 light-years",
+      "wrong": [
+        "100 km",
+        "1 light-year",
+        "8 light-minutes"
+      ],
+      "explanation": "Even light takes 100,000 years."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Приближно колку галаксии има во видливата вселена?",
+    "answer": "Стотици милијарди или повеќе",
+    "wrong": [
+      "Десет",
+      "Илјада",
+      "Само една"
+    ],
+    "explanation": "Проценките се движат и до два билиона.",
+    "en": {
+      "question": "About how many galaxies are in the observable universe?",
+      "answer": "Hundreds of billions or more",
+      "wrong": [
+        "Ten",
+        "A thousand",
+        "Just one"
+      ],
+      "explanation": "Estimates go up to two trillion."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Што се случува кога две галаксии се судираат?",
+    "answer": "Најчесто се спојуваат во една",
+    "wrong": [
+      "Двете исчезнуваат",
+      "Се одбиваат како топки",
+      "Стануваат ѕвезда"
+    ],
+    "explanation": "Ѕвездите ретко се удираат меѓу себе.",
+    "en": {
+      "question": "What usually happens when two galaxies collide?",
+      "answer": "They merge into one",
+      "wrong": [
+        "Both vanish",
+        "They bounce like balls",
+        "They become a star"
+      ],
+      "explanation": "Stars rarely hit each other."
+    }
+  },
+  {
+    "category": "Галаксии",
+    "question": "Елиптична галаксија личи на:",
+    "answer": "јајце или топка",
+    "wrong": [
+      "спирала",
+      "прстен",
+      "крст"
+    ],
+    "explanation": "Има малку гас и стари ѕвезди.",
+    "en": {
+      "question": "An elliptical galaxy looks like:",
+      "answer": "an egg or a ball",
+      "wrong": [
+        "a spiral",
+        "a ring",
+        "a cross"
+      ],
+      "explanation": "It has little gas and old stars."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Како се вика теоријата за настанокот на вселената?",
+    "answer": "Голема експлозија (Биг бенг)",
+    "wrong": [
+      "Голема поплава",
+      "Голема промена",
+      "Голем одмор"
+    ],
+    "explanation": "Вселената се шири од многу густа и топла состојба.",
+    "en": {
+      "question": "What is the theory of the universe's origin called?",
+      "answer": "The Big Bang",
+      "wrong": [
+        "The Big Flood",
+        "The Big Change",
+        "The Big Rest"
+      ],
+      "explanation": "The universe expanded from a hot dense state."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Дали вселената се менува по големина?",
+    "answer": "Да, се шири",
+    "wrong": [
+      "Не, иста е",
+      "Да, се смалува секој ден",
+      "Се шири само ноќе"
+    ],
+    "explanation": "Далечните галаксии се оддалечуваат.",
+    "en": {
+      "question": "Is the universe changing in size?",
+      "answer": "Yes, it is expanding",
+      "wrong": [
+        "No, it stays the same",
+        "Yes, it shrinks daily",
+        "It expands only at night"
+      ],
+      "explanation": "Distant galaxies move away."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кое од овие е најголемо?",
+    "answer": "Вселената",
+    "wrong": [
+      "Галаксијата",
+      "Сончевиот систем",
+      "Ѕвездата"
+    ],
+    "explanation": "Во неа е сè што постои.",
+    "en": {
+      "question": "Which of these is the largest?",
+      "answer": "The universe",
+      "wrong": [
+        "A galaxy",
+        "The Solar System",
+        "A star"
+      ],
+      "explanation": "It contains everything."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Како се подредени од најмало до најголемо?",
+    "answer": "Планета, ѕвезда, галаксија, вселена",
+    "wrong": [
+      "Галаксија, планета, ѕвезда, вселена",
+      "Ѕвезда, планета, вселена, галаксија",
+      "Вселена, галаксија, ѕвезда, планета"
+    ],
+    "explanation": "Просечна планета е помала од ѕвезда.",
+    "en": {
+      "question": "How do these go from smallest to largest?",
+      "answer": "Planet, star, galaxy, universe",
+      "wrong": [
+        "Galaxy, planet, star, universe",
+        "Star, planet, universe, galaxy",
+        "Universe, galaxy, star, planet"
+      ],
+      "explanation": "A typical planet is smaller than a star."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кој бил првиот и најзастапен елемент во вселената?",
+    "answer": "Водород",
+    "wrong": [
+      "Злато",
+      "Железо",
+      "Кислород"
+    ],
+    "explanation": "Сè уште е околу три четвртини од обичната материја.",
+    "en": {
+      "question": "Which element came first and is most common in the universe?",
+      "answer": "Hydrogen",
+      "wrong": [
+        "Gold",
+        "Iron",
+        "Oxygen"
+      ],
+      "explanation": "It is still about three quarters of ordinary matter."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Зошто кога гледаме далеку во вселената гледаме во минатото?",
+    "answer": "На светлината ѝ треба време да стигне",
+    "wrong": [
+      "Телескопот го враќа времето",
+      "Далеку часовниците се стари",
+      "Ноќта е постара од денот"
+    ],
+    "explanation": "Светлината има конечна брзина.",
+    "en": {
+      "question": "Why does looking far into space mean looking into the past?",
+      "answer": "Light takes time to arrive",
+      "wrong": [
+        "Telescopes turn back time",
+        "Distant clocks are old",
+        "Night is older than day"
+      ],
+      "explanation": "Light has a finite speed."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Дали некогаш е најден доказ за вонземски живот, до крајот на 2025 година?",
+    "answer": "Не, засега нема потврден доказ",
+    "wrong": [
+      "Да, на Месечината",
+      "Да, на Марс живеат луѓе",
+      "Да, во 1969 година"
+    ],
+    "explanation": "Потрагата продолжува.",
+    "en": {
+      "question": "As of the end of 2025, had confirmed evidence of alien life been found?",
+      "answer": "No, none had been confirmed",
+      "wrong": [
+        "Yes, on the Moon",
+        "Yes, people live on Mars",
+        "Yes, in 1969"
+      ],
+      "explanation": "The search goes on."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Како се вика планета што кружи околу друга ѕвезда?",
+    "answer": "Егзопланета",
+    "wrong": [
+      "Џуџеста планета",
+      "Астероид",
+      "Месечина"
+    ],
+    "explanation": "Потврдени се илјадници.",
+    "en": {
+      "question": "What is a planet orbiting another star called?",
+      "answer": "An exoplanet",
+      "wrong": [
+        "A dwarf planet",
+        "An asteroid",
+        "A moon"
+      ],
+      "explanation": "Thousands are confirmed."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Зошто научниците бараат планети во „населива зона“?",
+    "answer": "Таму може да има течна вода",
+    "wrong": [
+      "Таму има луѓе",
+      "Таму нема ѕвезди",
+      "Таму е најладно"
+    ],
+    "explanation": "Не премногу топло, ниту студено.",
+    "en": {
+      "question": "Why do scientists look for planets in the \"habitable zone\"?",
+      "answer": "Liquid water could exist there",
+      "wrong": [
+        "People are there",
+        "There are no stars there",
+        "It is coldest there"
+      ],
+      "explanation": "Neither too hot nor too cold."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Зошто егзопланетите тешко се гледаат директно?",
+    "answer": "Нивната ѕвезда ги надјачува со сјај",
+    "wrong": [
+      "Се невидливи",
+      "Се движат побрзо од светлината",
+      "Нема телескопи"
+    ],
+    "explanation": "Како светулка до рефлектор.",
+    "en": {
+      "question": "Why are exoplanets hard to see directly?",
+      "answer": "Their star outshines them",
+      "wrong": [
+        "They are invisible",
+        "They outrun light",
+        "There are no telescopes"
+      ],
+      "explanation": "Like a firefly beside a floodlight."
+    }
+  },
+  {
+    "category": "Планети кај други ѕвезди",
+    "question": "Каде веројатно има најмногу планети во нашата галаксија?",
+    "answer": "Околу повеќето ѕвезди",
+    "wrong": [
+      "Само околу Сонцето",
+      "Само во центарот",
+      "Никаде"
+    ],
+    "explanation": "Во просек барем една планета по ѕвезда.",
+    "en": {
+      "question": "Where are planets likely found in our galaxy?",
+      "answer": "Around most stars",
+      "wrong": [
+        "Only around the Sun",
+        "Only at the centre",
+        "Nowhere"
+      ],
+      "explanation": "On average at least one planet per star."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Што е маглина?",
+    "answer": "Облак од гас и прашина во вселената",
+    "wrong": [
+      "Магла над езеро",
+      "Ѕвезда без светлина",
+      "Вид телескоп"
+    ],
+    "explanation": "Некои изгледаат како шарени слики.",
+    "en": {
+      "question": "What is a nebula?",
+      "answer": "A cloud of gas and dust in space",
+      "wrong": [
+        "Mist over a lake",
+        "A star without light",
+        "A kind of telescope"
+      ],
+      "explanation": "Some look like colourful paintings."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Што мериме со светлосни години кај ѕвездите?",
+    "answer": "Колку се далеку",
+    "wrong": [
+      "Колку се стари",
+      "Колку се тешки",
+      "Колку се топли"
+    ],
+    "explanation": "Мерка за растојание, не за време.",
+    "en": {
+      "question": "What do light-years tell us about stars?",
+      "answer": "How far they are",
+      "wrong": [
+        "How old they are",
+        "How heavy they are",
+        "How hot they are"
+      ],
+      "explanation": "A measure of distance, not time."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Зошто Сонцето изгледа многу поголемо од другите ѕвезди?",
+    "answer": "Многу ни е поблиску",
+    "wrong": [
+      "Навистина е најголемо",
+      "Другите се планети",
+      "Има повеќе боја"
+    ],
+    "explanation": "Следната ѕвезда е 270 000 пати подалеку.",
+    "en": {
+      "question": "Why does the Sun look much bigger than other stars?",
+      "answer": "It is much closer to us",
+      "wrong": [
+        "It really is the largest",
+        "The others are planets",
+        "It has more colour"
+      ],
+      "explanation": "The next star is about 270,000 times farther."
+    }
+  },
+  {
+    "category": "Поими",
+    "question": "Каков е обликот на ѕвездите во вистина?",
+    "answer": "Топка",
+    "wrong": [
+      "Петокрака",
+      "Плоча",
+      "Триаголник"
+    ],
+    "explanation": "Краците на цртежите се оптички ефект.",
+    "en": {
+      "question": "What shape are stars really?",
+      "answer": "A ball",
+      "wrong": [
+        "Five-pointed",
+        "A plate",
+        "A triangle"
+      ],
+      "explanation": "The points in drawings are an optical effect."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Антарес, „срцето“ на скорпијата, свети со боја:",
+    "answer": "црвеникава",
+    "wrong": [
+      "сина",
+      "зелена",
+      "виолетова"
+    ],
+    "explanation": "Црвен суперџин.",
+    "en": {
+      "question": "Antares, the \"heart\" of the scorpion, shines:",
+      "answer": "reddish",
+      "wrong": [
+        "blue",
+        "green",
+        "purple"
+      ],
+      "explanation": "It is a red supergiant."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Која ѕвезда е дел од „летниот триаголник“?",
+    "answer": "Вега",
+    "wrong": [
+      "Сириус",
+      "Северницата",
+      "Бетелгез"
+    ],
+    "explanation": "Заедно со Денеб и Алтаир.",
+    "en": {
+      "question": "Which star belongs to the \"Summer Triangle\"?",
+      "answer": "Vega",
+      "wrong": [
+        "Sirius",
+        "The North Star",
+        "Betelgeuse"
+      ],
+      "explanation": "Together with Deneb and Altair."
+    }
+  },
+  {
+    "category": "Соѕвездија",
+    "question": "Дали ѕвездите во едно соѕвездие се блиску една до друга?",
+    "answer": "Најчесто не, само така изгледа од Земјата",
+    "wrong": [
+      "Да, се допираат",
+      "Да, врзани се со конец",
+      "Да, секогаш се близнаци"
+    ],
+    "explanation": "На различни растојанија се.",
+    "en": {
+      "question": "Are stars in a constellation close to each other?",
+      "answer": "Usually not, it only looks so from Earth",
+      "wrong": [
+        "Yes, they touch",
+        "Yes, tied by threads",
+        "Yes, they are always twins"
+      ],
+      "explanation": "They lie at different distances."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Што е поголемо: бројот на ѕвезди во видливата вселена или зрната песок на сите плажи, според честа проценка?",
+    "answer": "Бројот на ѕвезди",
+    "wrong": [
+      "Зрната песок",
+      "Сосема исти се",
+      "Ѕвезди има само 5 000"
+    ],
+    "explanation": "Со голо око гледаме само неколку илјади.",
+    "en": {
+      "question": "Which is larger by a common estimate: stars in the observable universe or grains of sand on all beaches?",
+      "answer": "The number of stars",
+      "wrong": [
+        "The grains of sand",
+        "Exactly equal",
+        "There are only 5,000 stars"
+      ],
+      "explanation": "We see only a few thousand by eye."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Колку приближно ѕвезди може да се видат со голо око во темна ноќ?",
+    "answer": "2 000–3 000",
+    "wrong": [
+      "50",
+      "1 милион",
+      "100 милијарди"
+    ],
+    "explanation": "Половина од видливите се под хоризонтот.",
+    "en": {
+      "question": "About how many stars can the naked eye see on a dark night?",
+      "answer": "2,000–3,000",
+      "wrong": [
+        "50",
+        "1 million",
+        "100 billion"
+      ],
+      "explanation": "Half of the visible ones are below the horizon."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Галаксијата Сомбреро го добила името бидејќи личи на:",
+    "answer": "мексиканска капа",
+    "wrong": [
+      "риба",
+      "цвет",
+      "часовник"
+    ],
+    "explanation": "Има светло јадро и темен раб.",
+    "en": {
+      "question": "The Sombrero Galaxy got its name because it looks like:",
+      "answer": "a Mexican hat",
+      "wrong": [
+        "a fish",
+        "a flower",
+        "a clock"
+      ],
+      "explanation": "It has a bright core and a dark edge."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој вселенски поим доаѓа од грчкиот збор за млеко?",
+    "answer": "Галаксија",
+    "wrong": [
+      "Планета",
+      "Комета",
+      "Космос"
+    ],
+    "explanation": "Грчкото „gala“ значи млеко.",
+    "en": {
+      "question": "Which space word comes from the Greek for \"milk\"?",
+      "answer": "Galaxy",
+      "wrong": [
+        "Planet",
+        "Comet",
+        "Cosmos"
+      ],
+      "explanation": "The Greek \"gala\" means milk."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој телескоп од 2022 година праќа нови слики на далечни галаксии?",
+    "answer": "„Џејмс Веб“",
+    "wrong": [
+      "„Галилео“",
+      "„Спутник“",
+      "„Игл“"
+    ],
+    "explanation": "Гледа во инфрацрвена светлина.",
+    "en": {
+      "question": "Which telescope has sent new images of distant galaxies since 2022?",
+      "answer": "James Webb",
+      "wrong": [
+        "Galileo",
+        "Sputnik",
+        "Eagle"
+      ],
+      "explanation": "It sees infrared light."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "„Столбовите на создавањето“ на познатата слика на „Хабл“ се:",
+    "answer": "столбови од гас и прашина каде се раѓаат ѕвезди",
+    "wrong": [
+      "згради на Марс",
+      "планини на Земјата",
+      "ракети"
+    ],
+    "explanation": "Дел од маглината Орел.",
+    "en": {
+      "question": "The \"Pillars of Creation\" in Hubble's famous photo are:",
+      "answer": "columns of gas and dust where stars form",
+      "wrong": [
+        "buildings on Mars",
+        "mountains on Earth",
+        "rockets"
+      ],
+      "explanation": "Part of the Eagle Nebula."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Од која страна на небото ја гледаме нашата галаксија најгусто?",
+    "answer": "Кон соѕвездието Стрелец",
+    "wrong": [
+      "Кон Северницата",
+      "Кон Голема Мечка",
+      "Кон Месечината"
+    ],
+    "explanation": "Таму е центарот на галаксијата.",
+    "en": {
+      "question": "In which direction does our galaxy look densest?",
+      "answer": "Towards Sagittarius",
+      "wrong": [
+        "Towards the North Star",
+        "Towards the Great Bear",
+        "Towards the Moon"
+      ],
+      "explanation": "The galactic centre lies there."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Која ѕвезда ќе изгаси побрзо?",
+    "answer": "Многу голема и сина",
+    "wrong": [
+      "Мала и црвена",
+      "Сонцето",
+      "Сите истовремено"
+    ],
+    "explanation": "Големите трошат гориво многу брзо.",
+    "en": {
+      "question": "Which star will burn out sooner?",
+      "answer": "A very large blue one",
+      "wrong": [
+        "A small red one",
+        "The Sun",
+        "All at the same time"
+      ],
+      "explanation": "Big stars use fuel very fast."
+    }
+  }
+]

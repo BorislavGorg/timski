@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Специфична топлина",
+    "question": "Колку топлина треба за 2 kg вода да се загрее за 10 °C (c ≈ 4,2 kJ/kg·K)?",
+    "answer": "84 kJ",
+    "wrong": [
+      "42 kJ",
+      "21 kJ",
+      "8,4 kJ"
+    ],
+    "explanation": "Q = m · c · ΔT.",
+    "en": {
+      "question": "How much heat raises 2 kg of water by 10 °C (c ≈ 4.2 kJ/kg·K)?",
+      "answer": "84 kJ",
+      "wrong": [
+        "42 kJ",
+        "21 kJ",
+        "8.4 kJ"
+      ],
+      "explanation": "Q = m · c · ΔT."
+    }
+  },
+  {
+    "category": "Специфична топлина",
+    "question": "Зошто водата е добра за ладење мотори?",
+    "answer": "Има голема специфична топлина",
+    "wrong": [
+      "Има мала густина",
+      "Лесно гори",
+      "Е провидна"
+    ],
+    "explanation": "Прима многу топлина со мала промена на температурата.",
+    "en": {
+      "question": "Why is water good for cooling engines?",
+      "answer": "It has a high specific heat",
+      "wrong": [
+        "It has low density",
+        "It burns easily",
+        "It is transparent"
+      ],
+      "explanation": "It absorbs much heat with a small temperature change."
+    }
+  },
+  {
+    "category": "Специфична топлина",
+    "question": "Песокот на плажа е жежок, а морето ладно. Зошто?",
+    "answer": "Песокот има помала специфична топлина",
+    "wrong": [
+      "Песокот е посветол",
+      "Морето е длабоко сино",
+      "Песокот е потежок"
+    ],
+    "explanation": "Со иста топлина песокот повеќе се загрева.",
+    "en": {
+      "question": "Beach sand is hot while the sea is cool. Why?",
+      "answer": "Sand has a lower specific heat",
+      "wrong": [
+        "Sand is lighter in colour",
+        "The sea is deep blue",
+        "Sand is heavier"
+      ],
+      "explanation": "The same heat warms sand more."
+    }
+  },
+  {
+    "category": "Специфична топлина",
+    "question": "Мешаш 1 kg вода од 80 °C со 3 kg од 20 °C. Колкава е крајната температура?",
+    "answer": "35 °C",
+    "wrong": [
+      "50 °C",
+      "40 °C",
+      "65 °C"
+    ],
+    "explanation": "(80 + 60) : 4.",
+    "en": {
+      "question": "You mix 1 kg of water at 80 °C with 3 kg at 20 °C. What is the final temperature?",
+      "answer": "35 °C",
+      "wrong": [
+        "50 °C",
+        "40 °C",
+        "65 °C"
+      ],
+      "explanation": "(80 + 60) ÷ 4."
+    }
+  },
+  {
+    "category": "Специфична топлина",
+    "question": "Тело од 0,5 kg прима 900 J и се загрева за 2 °C. Колкава е специфичната топлина?",
+    "answer": "900 J/kg·K",
+    "wrong": [
+      "450 J/kg·K",
+      "1 800 J/kg·K",
+      "225 J/kg·K"
+    ],
+    "explanation": "Q / (m · ΔT).",
+    "en": {
+      "question": "A 0.5 kg body absorbs 900 J and warms by 2 °C. What is its specific heat?",
+      "answer": "900 J/kg·K",
+      "wrong": [
+        "450 J/kg·K",
+        "1,800 J/kg·K",
+        "225 J/kg·K"
+      ],
+      "explanation": "Q / (m · ΔT)."
+    }
+  },
+  {
+    "category": "Специфична топлина",
+    "question": "Грејач од 2 kW загрева 1 kg вода за 80 °C (c = 4,2). Колку време приближно е потребно?",
+    "answer": "168 s",
+    "wrong": [
+      "40 s",
+      "336 s",
+      "80 s"
+    ],
+    "explanation": "336 kJ : 2 kW.",
+    "en": {
+      "question": "A 2 kW heater warms 1 kg of water by 80 °C (c = 4.2). About how long does it take?",
+      "answer": "168 s",
+      "wrong": [
+        "40 s",
+        "336 s",
+        "80 s"
+      ],
+      "explanation": "336 kJ ÷ 2 kW."
+    }
+  },
+  {
+    "category": "Специфична топлина",
+    "question": "Со кој уред се мери разменетата топлина во лабораторија?",
+    "answer": "Калориметар",
+    "wrong": [
+      "Барометар",
+      "Хигрометар",
+      "Манометар"
+    ],
+    "explanation": "Добро изолиран сад со термометар.",
+    "en": {
+      "question": "Which device measures exchanged heat in a lab?",
+      "answer": "A calorimeter",
+      "wrong": [
+        "A barometer",
+        "A hygrometer",
+        "A manometer"
+      ],
+      "explanation": "A well-insulated vessel with a thermometer."
+    }
+  },
+  {
+    "category": "Фазни премини",
+    "question": "За топење 1 kg мраз од 0 °C се потребни 334 kJ. Колку за 0,5 kg?",
+    "answer": "167 kJ",
+    "wrong": [
+      "334 kJ",
+      "668 kJ",
+      "84 kJ"
+    ],
+    "explanation": "Половина.",
+    "en": {
+      "question": "Melting 1 kg of ice at 0 °C takes 334 kJ. How much for 0.5 kg?",
+      "answer": "167 kJ",
+      "wrong": [
+        "334 kJ",
+        "668 kJ",
+        "84 kJ"
+      ],
+      "explanation": "Half."
+    }
+  },
+  {
+    "category": "Фазни премини",
+    "question": "Зошто изгореница од пареа е поопасна од онаа со врела вода?",
+    "answer": "Пареата ослободува и латентна топлина",
+    "wrong": [
+      "Пареата е потешка",
+      "Пареата е кисела",
+      "Водата е посува"
+    ],
+    "explanation": "При кондензација се ослободуваат околу 2 260 kJ/kg.",
+    "en": {
+      "question": "Why is a steam burn worse than one from boiling water?",
+      "answer": "Steam also releases latent heat",
+      "wrong": [
+        "Steam is heavier",
+        "Steam is acidic",
+        "Water is drier"
+      ],
+      "explanation": "Condensation releases about 2,260 kJ/kg."
+    }
+  },
+  {
+    "category": "Фазни премини",
+    "question": "Што бара повеќе топлина за 1 kg вода?",
+    "answer": "Испарување на 100 °C",
+    "wrong": [
+      "Топење на мразот",
+      "Загревање од 0 до 100 °C",
+      "Загревање од 20 до 60 °C"
+    ],
+    "explanation": "2 260 наспроти 334 и 420 kJ.",
+    "en": {
+      "question": "Which needs the most heat for 1 kg of water?",
+      "answer": "Evaporating it at 100 °C",
+      "wrong": [
+        "Melting the ice",
+        "Heating from 0 to 100 °C",
+        "Heating from 20 to 60 °C"
+      ],
+      "explanation": "2,260 against 334 and 420 kJ."
+    }
+  },
+  {
+    "category": "Фазни премини",
+    "question": "На врвот на Монт Еверест водата врие на околу:",
+    "answer": "70 °C",
+    "wrong": [
+      "100 °C",
+      "120 °C",
+      "50 °C"
+    ],
+    "explanation": "Атмосферскиот притисок е околу третина од нормалниот.",
+    "en": {
+      "question": "At the top of Mount Everest water boils at about:",
+      "answer": "70 °C",
+      "wrong": [
+        "100 °C",
+        "120 °C",
+        "50 °C"
+      ],
+      "explanation": "Air pressure is about a third of normal."
+    }
+  },
+  {
+    "category": "Фазни премини",
+    "question": "Што е тројна точка на водата?",
+    "answer": "Услови кога постојат мраз, вода и пареа заедно",
+    "wrong": [
+      "Три чаши вода",
+      "Температура 3 °C",
+      "Смеса од три течности"
+    ],
+    "explanation": "На 0,01 °C и околу 611 Pa.",
+    "en": {
+      "question": "What is the triple point of water?",
+      "answer": "Conditions where ice, water and vapour coexist",
+      "wrong": [
+        "Three glasses of water",
+        "A temperature of 3 °C",
+        "A mix of three liquids"
+      ],
+      "explanation": "At 0.01 °C and about 611 Pa."
+    }
+  },
+  {
+    "category": "Фазни премини",
+    "question": "На графикот на загревање рамниот дел значи:",
+    "answer": "промена на агрегатната состојба",
+    "wrong": [
+      "престанок на греењето",
+      "губење на маса",
+      "расипан термометар"
+    ],
+    "explanation": "Топлината се троши на раскинување врски.",
+    "en": {
+      "question": "On a heating curve a flat section means:",
+      "answer": "a change of state",
+      "wrong": [
+        "heating has stopped",
+        "mass is being lost",
+        "a broken thermometer"
+      ],
+      "explanation": "Heat goes into breaking bonds."
+    }
+  },
+  {
+    "category": "Фазни премини",
+    "question": "Кога водата има најголема густина?",
+    "answer": "На 4 °C",
+    "wrong": [
+      "На 0 °C",
+      "На 100 °C",
+      "На −4 °C"
+    ],
+    "explanation": "Затоа на дното на езерата зиме е околу 4 °C.",
+    "en": {
+      "question": "When is water densest?",
+      "answer": "At 4 °C",
+      "wrong": [
+        "At 0 °C",
+        "At 100 °C",
+        "At −4 °C"
+      ],
+      "explanation": "So lake bottoms stay near 4 °C in winter."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Гас од 6 L на 1 bar се збива на 2 L при иста температура. Колкав е притисокот?",
+    "answer": "3 bar",
+    "wrong": [
+      "0,33 bar",
+      "12 bar",
+      "2 bar"
+    ],
+    "explanation": "Бојл: p · V = const.",
+    "en": {
+      "question": "A gas of 6 L at 1 bar is compressed to 2 L at constant temperature. What is the pressure?",
+      "answer": "3 bar",
+      "wrong": [
+        "0.33 bar",
+        "12 bar",
+        "2 bar"
+      ],
+      "explanation": "Boyle: p · V = const."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Гас се загрева од 300 K на 600 K при постојан притисок. Волуменот:",
+    "answer": "се удвојува",
+    "wrong": [
+      "се преполовува",
+      "не се менува",
+      "расте 4 пати"
+    ],
+    "explanation": "Закон на Шарл / Геј-Лисак.",
+    "en": {
+      "question": "A gas is heated from 300 K to 600 K at constant pressure. Its volume:",
+      "answer": "doubles",
+      "wrong": [
+        "halves",
+        "stays the same",
+        "grows 4 times"
+      ],
+      "explanation": "Charles's law."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Гума има 2 bar на 300 K. Колкав е притисокот на 330 K при ист волумен?",
+    "answer": "2,2 bar",
+    "wrong": [
+      "2 bar",
+      "1,8 bar",
+      "3,3 bar"
+    ],
+    "explanation": "2 · 330/300.",
+    "en": {
+      "question": "A tyre has 2 bar at 300 K. What is the pressure at 330 K at the same volume?",
+      "answer": "2.2 bar",
+      "wrong": [
+        "2 bar",
+        "1.8 bar",
+        "3.3 bar"
+      ],
+      "explanation": "2 · 330/300."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Зошто во гасните закони се користат келвини, а не целзиусови степени?",
+    "answer": "Почнуваат од апсолутна нула",
+    "wrong": [
+      "Се поголеми броеви",
+      "Се поевтини",
+      "Целзиусот не е точен"
+    ],
+    "explanation": "Инаку удвојувањето нема смисла.",
+    "en": {
+      "question": "Why do gas laws use kelvins and not degrees Celsius?",
+      "answer": "They start from absolute zero",
+      "wrong": [
+        "They are bigger numbers",
+        "They are cheaper",
+        "Celsius is inaccurate"
+      ],
+      "explanation": "Otherwise doubling makes no sense."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Која е равенката на идеален гас?",
+    "answer": "pV = nRT",
+    "wrong": [
+      "F = ma",
+      "E = mc²",
+      "U = IR"
+    ],
+    "explanation": "R ≈ 8,31 J/(mol·K).",
+    "en": {
+      "question": "What is the ideal gas equation?",
+      "answer": "pV = nRT",
+      "wrong": [
+        "F = ma",
+        "E = mc²",
+        "V = IR"
+      ],
+      "explanation": "R ≈ 8.31 J/(mol·K)."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Од што потекнува притисокот на гас врз ѕидот?",
+    "answer": "Од удари на честичките",
+    "wrong": [
+      "Од тежината на ѕидот",
+      "Од бојата на гасот",
+      "Од магнетизам"
+    ],
+    "explanation": "Повеќе и посилни удари, поголем притисок.",
+    "en": {
+      "question": "What causes gas pressure on a wall?",
+      "answer": "Collisions of particles",
+      "wrong": [
+        "The wall's weight",
+        "The gas's colour",
+        "Magnetism"
+      ],
+      "explanation": "More and harder hits mean higher pressure."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Како се вика процес при постојана температура?",
+    "answer": "Изотермен",
+    "wrong": [
+      "Изобарен",
+      "Изохорен",
+      "Адијабатски"
+    ],
+    "explanation": "Изобарен е при постојан притисок.",
+    "en": {
+      "question": "What is a process at constant temperature called?",
+      "answer": "Isothermal",
+      "wrong": [
+        "Isobaric",
+        "Isochoric",
+        "Adiabatic"
+      ],
+      "explanation": "Isobaric means constant pressure."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Како се вика процес без размена на топлина?",
+    "answer": "Адијабатски",
+    "wrong": [
+      "Изотермен",
+      "Изобарен",
+      "Изохорен"
+    ],
+    "explanation": "На пример, многу брзо збивање.",
+    "en": {
+      "question": "What is a process without heat exchange called?",
+      "answer": "Adiabatic",
+      "wrong": [
+        "Isothermal",
+        "Isobaric",
+        "Isochoric"
+      ],
+      "explanation": "For example very fast compression."
+    }
+  },
+  {
+    "category": "Гасни закони",
+    "question": "Меурче воздух се крева од дното на езеро. Волуменот:",
+    "answer": "расте",
+    "wrong": [
+      "се намалува",
+      "не се менува",
+      "станува нула"
+    ],
+    "explanation": "Притисокот на водата опаѓа.",
+    "en": {
+      "question": "An air bubble rises from a lake bottom. Its volume:",
+      "answer": "grows",
+      "wrong": [
+        "shrinks",
+        "stays the same",
+        "becomes zero"
+      ],
+      "explanation": "Water pressure falls."
+    }
+  },
+  {
+    "category": "Закони на термодинамиката",
+    "question": "Што тврди првиот закон на термодинамиката?",
+    "answer": "Енергијата се зачувува",
+    "wrong": [
+      "Ентропијата опаѓа",
+      "Температурата е постојана",
+      "Топлината оди од ладно кон топло"
+    ],
+    "explanation": "ΔU = Q − W.",
+    "en": {
+      "question": "What does the first law of thermodynamics state?",
+      "answer": "Energy is conserved",
+      "wrong": [
+        "Entropy falls",
+        "Temperature is constant",
+        "Heat flows from cold to hot"
+      ],
+      "explanation": "ΔU = Q − W."
+    }
+  },
+  {
+    "category": "Закони на термодинамиката",
+    "question": "Гас прима 500 J топлина и врши работа 200 J. Колку се менува внатрешната енергија?",
+    "answer": "+300 J",
+    "wrong": [
+      "+700 J",
+      "−300 J",
+      "+200 J"
+    ],
+    "explanation": "500 − 200.",
+    "en": {
+      "question": "A gas absorbs 500 J of heat and does 200 J of work. How much does its internal energy change?",
+      "answer": "+300 J",
+      "wrong": [
+        "+700 J",
+        "−300 J",
+        "+200 J"
+      ],
+      "explanation": "500 − 200."
+    }
+  },
+  {
+    "category": "Закони на термодинамиката",
+    "question": "Гас се збива со 400 J работа и оддава 150 J топлина. Колку расте внатрешната енергија?",
+    "answer": "250 J",
+    "wrong": [
+      "550 J",
+      "150 J",
+      "400 J"
+    ],
+    "explanation": "400 − 150.",
+    "en": {
+      "question": "A gas is compressed with 400 J of work and gives off 150 J of heat. How much does its internal energy rise?",
+      "answer": "250 J",
+      "wrong": [
+        "550 J",
+        "150 J",
+        "400 J"
+      ],
+      "explanation": "400 − 150."
+    }
+  },
+  {
+    "category": "Закони на термодинамиката",
+    "question": "Нулти закон: А е во рамнотежа со В, а В со С. Тогаш:",
+    "answer": "А и С имаат иста температура",
+    "wrong": [
+      "А е потопло од С",
+      "С е потопло од А",
+      "ништо не следува"
+    ],
+    "explanation": "На тоа се базираат термометрите.",
+    "en": {
+      "question": "Zeroth law: A is in equilibrium with B, and B with C. Then:",
+      "answer": "A and C have the same temperature",
+      "wrong": [
+        "A is warmer than C",
+        "C is warmer than A",
+        "nothing follows"
+      ],
+      "explanation": "Thermometers rely on this."
+    }
+  },
+  {
+    "category": "Закони на термодинамиката",
+    "question": "Зошто не постои „вечен двигател“ од прв вид?",
+    "answer": "Би создавал енергија од ништо",
+    "wrong": [
+      "Би бил премногу тежок",
+      "Би бил бучен",
+      "Нема доволно челик"
+    ],
+    "explanation": "Спротивно на зачувувањето на енергијата.",
+    "en": {
+      "question": "Why is a perpetual motion machine of the first kind impossible?",
+      "answer": "It would create energy from nothing",
+      "wrong": [
+        "It would be too heavy",
+        "It would be noisy",
+        "There is not enough steel"
+      ],
+      "explanation": "It violates energy conservation."
+    }
+  },
+  {
+    "category": "Закони на термодинамиката",
+    "question": "Може ли фрижидер со отворена врата да ја разлади кујната?",
+    "answer": "Не, вкупно ја загрева",
+    "wrong": [
+      "Да, за неколку степени",
+      "Да, ако е голем",
+      "Само ноќе"
+    ],
+    "explanation": "Позади ослободува повеќе топлина отколку што зема внатре.",
+    "en": {
+      "question": "Can a fridge with its door open cool the kitchen?",
+      "answer": "No, overall it warms it",
+      "wrong": [
+        "Yes, by a few degrees",
+        "Yes, if it is big",
+        "Only at night"
+      ],
+      "explanation": "It releases more heat at the back than it removes inside."
+    }
+  },
+  {
+    "category": "Закони на термодинамиката",
+    "question": "Што мери ентропијата, поедноставено?",
+    "answer": "Бројот на можни распореди (неред)",
+    "wrong": [
+      "Бојата на телото",
+      "Брзината на звукот",
+      "Притисокот"
+    ],
+    "explanation": "Во изолиран систем не се намалува.",
+    "en": {
+      "question": "Put simply, what does entropy measure?",
+      "answer": "The number of possible arrangements (disorder)",
+      "wrong": [
+        "A body's colour",
+        "The speed of sound",
+        "The pressure"
+      ],
+      "explanation": "It does not decrease in an isolated system."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Мотор прима 1 000 J, а врши 300 J работа. Колкав е степенот на корисност?",
+    "answer": "30%",
+    "wrong": [
+      "70%",
+      "3%",
+      "333%"
+    ],
+    "explanation": "300 / 1000.",
+    "en": {
+      "question": "An engine takes 1,000 J and does 300 J of work. What is its efficiency?",
+      "answer": "30%",
+      "wrong": [
+        "70%",
+        "3%",
+        "333%"
+      ],
+      "explanation": "300 / 1000."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Колку топлина тој мотор испушта во околината?",
+    "answer": "700 J",
+    "wrong": [
+      "300 J",
+      "1 300 J",
+      "1 000 J"
+    ],
+    "explanation": "1000 − 300.",
+    "en": {
+      "question": "How much heat does that engine (1,000 J in, 300 J of work) release to the surroundings?",
+      "answer": "700 J",
+      "wrong": [
+        "300 J",
+        "1,300 J",
+        "1,000 J"
+      ],
+      "explanation": "1000 − 300."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Кој го усовршил парниот мотор во 18 век?",
+    "answer": "Џејмс Ват",
+    "wrong": [
+      "Никола Тесла",
+      "Хенри Форд",
+      "Рудолф Дизел"
+    ],
+    "explanation": "Додал одделен кондензатор.",
+    "en": {
+      "question": "Who improved the steam engine in the 18th century?",
+      "answer": "James Watt",
+      "wrong": [
+        "Nikola Tesla",
+        "Henry Ford",
+        "Rudolf Diesel"
+      ],
+      "explanation": "He added a separate condenser."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Кои се четирите такта на бензинскиот мотор?",
+    "answer": "Всисување, збивање, согорување, издувување",
+    "wrong": [
+      "Палење, гасење, ладење, греење",
+      "Кревање, спуштање, вртење, кочење",
+      "Топење, вриење, мрзнење, кондензација"
+    ],
+    "explanation": "Работа се врши во третиот такт.",
+    "en": {
+      "question": "What are the four strokes of a petrol engine?",
+      "answer": "Intake, compression, combustion, exhaust",
+      "wrong": [
+        "Lighting, stopping, cooling, heating",
+        "Lifting, lowering, turning, braking",
+        "Melting, boiling, freezing, condensing"
+      ],
+      "explanation": "Work is done in the third stroke."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Топлинска пумпа со COP = 4 троши 1 kWh. Колку топлина дава?",
+    "answer": "4 kWh",
+    "wrong": [
+      "1 kWh",
+      "0,25 kWh",
+      "5 kWh"
+    ],
+    "explanation": "Другите 3 kWh ги зема од околината.",
+    "en": {
+      "question": "A heat pump with COP = 4 uses 1 kWh. How much heat does it deliver?",
+      "answer": "4 kWh",
+      "wrong": [
+        "1 kWh",
+        "0.25 kWh",
+        "5 kWh"
+      ],
+      "explanation": "It takes the other 3 kWh from the surroundings."
+    }
+  },
+  {
+    "category": "Топлински машини",
+    "question": "Што ја пренесува топлината од внатрешноста на фрижидерот?",
+    "answer": "Работен флуид што испарува и се кондензира",
+    "wrong": [
+      "Светлото",
+      "Магнетот на вратата",
+      "Решетките за храна"
+    ],
+    "explanation": "Внатре испарува, надвор се кондензира.",
+    "en": {
+      "question": "What carries heat out of a fridge?",
+      "answer": "A refrigerant that evaporates and condenses",
+      "wrong": [
+        "The light",
+        "The door magnet",
+        "The shelves"
+      ],
+      "explanation": "It evaporates inside and condenses outside."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Биметална лента се витка при загревање. Зошто?",
+    "answer": "Двата метали различно се шират",
+    "wrong": [
+      "Едниот метал се топи",
+      "Металите се магнетни",
+      "Лентата е тенка"
+    ],
+    "explanation": "Се користи во термостати.",
+    "en": {
+      "question": "A bimetallic strip bends on heating. Why?",
+      "answer": "The two metals expand differently",
+      "wrong": [
+        "One metal melts",
+        "The metals are magnetic",
+        "The strip is thin"
+      ],
+      "explanation": "It is used in thermostats."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Челичен мост од 100 m се загрева за 50 °C (α = 1,2 · 10⁻⁵). Колку се издолжува?",
+    "answer": "6 cm",
+    "wrong": [
+      "6 mm",
+      "60 cm",
+      "1,2 cm"
+    ],
+    "explanation": "100 · 50 · 1,2 · 10⁻⁵ = 0,06 m.",
+    "en": {
+      "question": "A 100 m steel bridge warms by 50 °C (α = 1.2 · 10⁻⁵). By how much does it lengthen?",
+      "answer": "6 cm",
+      "wrong": [
+        "6 mm",
+        "60 cm",
+        "1.2 cm"
+      ],
+      "explanation": "100 · 50 · 1.2 · 10⁻⁵ = 0.06 m."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Метална плоча со дупка се загрева. Што станува со дупката?",
+    "answer": "Се зголемува",
+    "wrong": [
+      "Се намалува",
+      "Не се менува",
+      "Се затвора"
+    ],
+    "explanation": "Сѐ се шири пропорционално.",
+    "en": {
+      "question": "A metal plate with a hole is heated. What happens to the hole?",
+      "answer": "It grows",
+      "wrong": [
+        "It shrinks",
+        "It stays the same",
+        "It closes"
+      ],
+      "explanation": "Everything expands in proportion."
+    }
+  },
+  {
+    "category": "Ширење",
+    "question": "Зошто боросиликатното (огноотпорно) стакло не пука лесно?",
+    "answer": "Малку се шири при загревање",
+    "wrong": [
+      "Е подебело",
+      "Содржи железо",
+      "Не спроведува светлина"
+    ],
+    "explanation": "Затоа внатрешните напрегања се мали.",
+    "en": {
+      "question": "Why does borosilicate (ovenproof) glass not crack easily?",
+      "answer": "It expands little on heating",
+      "wrong": [
+        "It is thicker",
+        "It contains iron",
+        "It blocks light"
+      ],
+      "explanation": "So internal stresses stay small."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Зошто двојните прозорци подобро изолираат?",
+    "answer": "Слојот гас меѓу стаклата слабо спроведува",
+    "wrong": [
+      "Стаклото е обоено",
+      "Прозорецот е потежок",
+      "Пропуштаат повеќе ветер"
+    ],
+    "explanation": "Често се полни со аргон.",
+    "en": {
+      "question": "Why do double-glazed windows insulate better?",
+      "answer": "The gas layer between panes conducts poorly",
+      "wrong": [
+        "The glass is tinted",
+        "The window is heavier",
+        "They let in more wind"
+      ],
+      "explanation": "Argon is often used."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Кој облик на зрачење оддаваат телата на собна температура?",
+    "answer": "Инфрацрвено",
+    "wrong": [
+      "Ултравиолетово",
+      "Рендгенско",
+      "Видливо"
+    ],
+    "explanation": "Затоа ги гледа термалната камера.",
+    "en": {
+      "question": "Which radiation do room-temperature bodies emit?",
+      "answer": "Infrared",
+      "wrong": [
+        "Ultraviolet",
+        "X-ray",
+        "Visible"
+      ],
+      "explanation": "That is how thermal cameras see them."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Зошто радијаторите се ставаат под прозорец?",
+    "answer": "За подобро кружење на топлиот воздух",
+    "wrong": [
+      "За да се стопи стаклото",
+      "За да се гледаат",
+      "За помала сметка за вода"
+    ],
+    "explanation": "Го запира студениот воздух што паѓа.",
+    "en": {
+      "question": "Why are radiators placed under windows?",
+      "answer": "For better circulation of warm air",
+      "wrong": [
+        "To melt the glass",
+        "To be seen",
+        "To save water"
+      ],
+      "explanation": "They stop the falling cold air."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Радијатор во автомобил го лади моторот со:",
+    "answer": "течност и воздух што струи",
+    "wrong": [
+      "мраз",
+      "магнет",
+      "звук"
+    ],
+    "explanation": "Водата ја зема топлината, а воздухот ја одведува.",
+    "en": {
+      "question": "A car radiator cools the engine using:",
+      "answer": "a liquid and flowing air",
+      "wrong": [
+        "ice",
+        "a magnet",
+        "sound"
+      ],
+      "explanation": "The coolant takes the heat and the air removes it."
+    }
+  },
+  {
+    "category": "Пренос на топлина",
+    "question": "Како ветерот влијае на брзината на испарување?",
+    "answer": "Се забрзува",
+    "wrong": [
+      "Се забавува",
+      "Престанува",
+      "Не се менува"
+    ],
+    "explanation": "Ветерот ја одведува влагата над површината.",
+    "en": {
+      "question": "What does wind do to the rate of evaporation?",
+      "answer": "Speeds it up",
+      "wrong": [
+        "Slows it down",
+        "Stops it",
+        "Leaves it unchanged"
+      ],
+      "explanation": "Wind carries away the moist air above the surface."
+    }
+  },
+  {
+    "category": "Влажност",
+    "question": "Релативна влажност 100% значи дека воздухот:",
+    "answer": "не може да прими повеќе пареа",
+    "wrong": [
+      "е само вода",
+      "нема кислород",
+      "е сув"
+    ],
+    "explanation": "Вишокот се кондензира.",
+    "en": {
+      "question": "A relative humidity of 100% means the air:",
+      "answer": "cannot hold more vapour",
+      "wrong": [
+        "is only water",
+        "has no oxygen",
+        "is dry"
+      ],
+      "explanation": "The excess condenses."
+    }
+  },
+  {
+    "category": "Влажност",
+    "question": "Воздух со иста количина пареа се загрева. Релативната влажност:",
+    "answer": "се намалува",
+    "wrong": [
+      "расте",
+      "не се менува",
+      "станува 100%"
+    ],
+    "explanation": "Топлиот воздух може да собере повеќе пареа.",
+    "en": {
+      "question": "Air with the same amount of vapour is heated. Its relative humidity:",
+      "answer": "falls",
+      "wrong": [
+        "rises",
+        "stays the same",
+        "becomes 100%"
+      ],
+      "explanation": "Warm air can hold more vapour."
+    }
+  },
+  {
+    "category": "Влажност",
+    "question": "Температурата на која започнува кондензација на пареата се вика:",
+    "answer": "точка на роса",
+    "wrong": [
+      "точка на вриење",
+      "тројна точка",
+      "критична точка"
+    ],
+    "explanation": "Под неа се јавува роса или магла.",
+    "en": {
+      "question": "The temperature at which vapour starts to condense is called the:",
+      "answer": "dew point",
+      "wrong": [
+        "boiling point",
+        "triple point",
+        "critical point"
+      ],
+      "explanation": "Below it dew or fog appears."
+    }
+  },
+  {
+    "category": "Влажност",
+    "question": "Зошто влажна жештина тешко се поднесува?",
+    "answer": "Потта послабо испарува",
+    "wrong": [
+      "Воздухот е потежок",
+      "Сонцето е поблиску",
+      "Кислородот исчезнува"
+    ],
+    "explanation": "Телото потешко се лади.",
+    "en": {
+      "question": "Why is humid heat hard to bear?",
+      "answer": "Sweat evaporates less",
+      "wrong": [
+        "Air is heavier",
+        "The Sun is closer",
+        "Oxygen vanishes"
+      ],
+      "explanation": "The body cools with difficulty."
+    }
+  },
+  {
+    "category": "Горење и гориво",
+    "question": "Гориво има топлинска моќ 40 MJ/kg. Колку топлина даваат 0,5 kg?",
+    "answer": "20 MJ",
+    "wrong": [
+      "80 MJ",
+      "40 MJ",
+      "2 MJ"
+    ],
+    "explanation": "Q = q · m.",
+    "en": {
+      "question": "A fuel has a heating value of 40 MJ/kg. How much heat do 0.5 kg give?",
+      "answer": "20 MJ",
+      "wrong": [
+        "80 MJ",
+        "40 MJ",
+        "2 MJ"
+      ],
+      "explanation": "Q = q · m."
+    }
+  }
+]

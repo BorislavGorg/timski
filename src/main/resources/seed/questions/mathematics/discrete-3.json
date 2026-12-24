@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Теорија на броеви",
+    "question": "Колку е 2¹⁰⁰ mod 7?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "4",
+      "0"
+    ],
+    "explanation": "2³ ≡ 1, а 100 = 3 · 33 + 1.",
+    "en": {
+      "question": "What is 2¹⁰⁰ mod 7?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "4",
+        "0"
+      ],
+      "explanation": "2³ ≡ 1 and 100 = 3 · 33 + 1."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Според малата теорема на Ферма, колку е 5¹² mod 13?",
+    "answer": "1",
+    "wrong": [
+      "5",
+      "12",
+      "0"
+    ],
+    "explanation": "a^(p−1) ≡ 1 (mod p).",
+    "en": {
+      "question": "By Fermat's little theorem, what is 5¹² mod 13?",
+      "answer": "1",
+      "wrong": [
+        "5",
+        "12",
+        "0"
+      ],
+      "explanation": "a^(p−1) ≡ 1 (mod p)."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Колку е Ојлеровата функција φ(36)?",
+    "answer": "12",
+    "wrong": [
+      "18",
+      "24",
+      "6"
+    ],
+    "explanation": "36 · (1 − 1/2) · (1 − 1/3).",
+    "en": {
+      "question": "What is Euler's totient φ(36)?",
+      "answer": "12",
+      "wrong": [
+        "18",
+        "24",
+        "6"
+      ],
+      "explanation": "36 · (1 − 1/2) · (1 − 1/3)."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "x ≡ 2 (mod 3), x ≡ 3 (mod 5), x ≡ 2 (mod 7). Кој е најмалиот позитивен x?",
+    "answer": "23",
+    "wrong": [
+      "17",
+      "38",
+      "53"
+    ],
+    "explanation": "Кинеска теорема за остатоци.",
+    "en": {
+      "question": "x ≡ 2 (mod 3), x ≡ 3 (mod 5), x ≡ 2 (mod 7). What is the least positive x?",
+      "answer": "23",
+      "wrong": [
+        "17",
+        "38",
+        "53"
+      ],
+      "explanation": "The Chinese remainder theorem."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "RSA: p = 3, q = 11, e = 7. Колку е приватниот експонент d?",
+    "answer": "3",
+    "wrong": [
+      "7",
+      "13",
+      "20"
+    ],
+    "explanation": "φ = 20, а 7 · 3 = 21 ≡ 1.",
+    "en": {
+      "question": "RSA: p = 3, q = 11, e = 7. What is the private exponent d?",
+      "answer": "3",
+      "wrong": [
+        "7",
+        "13",
+        "20"
+      ],
+      "explanation": "φ = 20 and 7 · 3 = 21 ≡ 1."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Со истиот RSA (n = 33, e = 7), како се шифрира пораката m = 2?",
+    "answer": "29",
+    "wrong": [
+      "14",
+      "128",
+      "18"
+    ],
+    "explanation": "2⁷ = 128 = 3 · 33 + 29.",
+    "en": {
+      "question": "With the same RSA (n = 33, e = 7), how is the message m = 2 encrypted?",
+      "answer": "29",
+      "wrong": [
+        "14",
+        "128",
+        "18"
+      ],
+      "explanation": "2⁷ = 128 = 3 · 33 + 29."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Колку делители има бројот 720?",
+    "answer": "30",
+    "wrong": [
+      "24",
+      "20",
+      "36"
+    ],
+    "explanation": "720 = 2⁴ · 3² · 5, па 5 · 3 · 2.",
+    "en": {
+      "question": "How many divisors does 720 have?",
+      "answer": "30",
+      "wrong": [
+        "24",
+        "20",
+        "36"
+      ],
+      "explanation": "720 = 2⁴ · 3² · 5, so 5 · 3 · 2."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Со колку нули завршува 100!?",
+    "answer": "24",
+    "wrong": [
+      "20",
+      "10",
+      "25"
+    ],
+    "explanation": "100/5 + 100/25 = 20 + 4.",
+    "en": {
+      "question": "How many zeros does 100! end in?",
+      "answer": "24",
+      "wrong": [
+        "20",
+        "10",
+        "25"
+      ],
+      "explanation": "100/5 + 100/25 = 20 + 4."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Кои последни две цифри ги има 7²⁰²²?",
+    "answer": "49",
+    "wrong": [
+      "07",
+      "01",
+      "43"
+    ],
+    "explanation": "7⁴ = 2401 ≡ 1 (mod 100), а 2022 ≡ 2 (mod 4).",
+    "en": {
+      "question": "What are the last two digits of 7²⁰²²?",
+      "answer": "49",
+      "wrong": [
+        "07",
+        "01",
+        "43"
+      ],
+      "explanation": "7⁴ = 2401 ≡ 1 (mod 100) and 2022 ≡ 2 (mod 4)."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Која сума НЕ може да се плати со банкноти од 6 и 10?",
+    "answer": "9",
+    "wrong": [
+      "16",
+      "22",
+      "26"
+    ],
+    "explanation": "Збирот секогаш е парен: НЗД(6, 10) = 2.",
+    "en": {
+      "question": "Which amount can NOT be paid with notes of 6 and 10?",
+      "answer": "9",
+      "wrong": [
+        "16",
+        "22",
+        "26"
+      ],
+      "explanation": "The sum is always even: gcd(6, 10) = 2."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Кој е најголемиот износ што не може да се состави од 5 и 7?",
+    "answer": "23",
+    "wrong": [
+      "34",
+      "29",
+      "12"
+    ],
+    "explanation": "Фробениус: 5 · 7 − 5 − 7.",
+    "en": {
+      "question": "What is the largest amount that cannot be made from 5s and 7s?",
+      "answer": "23",
+      "wrong": [
+        "34",
+        "29",
+        "12"
+      ],
+      "explanation": "Frobenius: 5 · 7 − 5 − 7."
+    }
+  },
+  {
+    "category": "Рекурентни равенки",
+    "question": "Кој е општиот член на aₙ = 5aₙ₋₁ − 6aₙ₋₂?",
+    "answer": "A · 2ⁿ + B · 3ⁿ",
+    "wrong": [
+      "A · 5ⁿ + B · 6ⁿ",
+      "(A + Bn) · 5ⁿ",
+      "A · 6ⁿ + B"
+    ],
+    "explanation": "r² − 5r + 6 = 0, r = 2 и r = 3.",
+    "en": {
+      "question": "What is the general solution of aₙ = 5aₙ₋₁ − 6aₙ₋₂?",
+      "answer": "A · 2ⁿ + B · 3ⁿ",
+      "wrong": [
+        "A · 5ⁿ + B · 6ⁿ",
+        "(A + Bn) · 5ⁿ",
+        "A · 6ⁿ + B"
+      ],
+      "explanation": "r² − 5r + 6 = 0, so r = 2 and r = 3."
+    }
+  },
+  {
+    "category": "Рекурентни равенки",
+    "question": "aₙ = 4aₙ₋₁ − 4aₙ₋₂ има општ член:",
+    "answer": "(A + Bn) · 2ⁿ",
+    "wrong": [
+      "A · 2ⁿ + B · 4ⁿ",
+      "A · 4ⁿ",
+      "A · 2ⁿ + B"
+    ],
+    "explanation": "Двоен корен r = 2.",
+    "en": {
+      "question": "aₙ = 4aₙ₋₁ − 4aₙ₋₂ has the general solution:",
+      "answer": "(A + Bn) · 2ⁿ",
+      "wrong": [
+        "A · 2ⁿ + B · 4ⁿ",
+        "A · 4ⁿ",
+        "A · 2ⁿ + B"
+      ],
+      "explanation": "A double root r = 2."
+    }
+  },
+  {
+    "category": "Рекурентни равенки",
+    "question": "Кон што тежи односот на соседни Фибоначиеви броеви?",
+    "answer": "(1 + √5)/2",
+    "wrong": [
+      "√2",
+      "2",
+      "e/2"
+    ],
+    "explanation": "Златен пресек, околу 1,618.",
+    "en": {
+      "question": "What does the ratio of consecutive Fibonacci numbers approach?",
+      "answer": "(1 + √5)/2",
+      "wrong": [
+        "√2",
+        "2",
+        "e/2"
+      ],
+      "explanation": "The golden ratio, about 1.618."
+    }
+  },
+  {
+    "category": "Рекурентни равенки",
+    "question": "T(n) = 2T(n/2) + n. Колкав е редот на растење?",
+    "answer": "n log n",
+    "wrong": [
+      "n²",
+      "n",
+      "log n"
+    ],
+    "explanation": "Мастер-теорема; така работи сортирањето со спојување.",
+    "en": {
+      "question": "T(n) = 2T(n/2) + n. What is the order of growth?",
+      "answer": "n log n",
+      "wrong": [
+        "n²",
+        "n",
+        "log n"
+      ],
+      "explanation": "The master theorem; merge sort works this way."
+    }
+  },
+  {
+    "category": "Рекурентни равенки",
+    "question": "T(n) = 3T(n/2) + n (Карацуба). Колкав е редот на растење?",
+    "answer": "n^log₂3 ≈ n^1,585",
+    "wrong": [
+      "n log n",
+      "n²",
+      "n³"
+    ],
+    "explanation": "a = 3 > b¹ = 2, па доминираат листовите.",
+    "en": {
+      "question": "T(n) = 3T(n/2) + n (Karatsuba). What is the order of growth?",
+      "answer": "n^log₂3 ≈ n^1.585",
+      "wrong": [
+        "n log n",
+        "n²",
+        "n³"
+      ],
+      "explanation": "a = 3 > b¹ = 2, so the leaves dominate."
+    }
+  },
+  {
+    "category": "Рекурентни равенки",
+    "question": "Колку бинарни низи со должина 6 немаат две соседни единици?",
+    "answer": "21",
+    "wrong": [
+      "13",
+      "32",
+      "34"
+    ],
+    "explanation": "Фибоначи: 2, 3, 5, 8, 13, 21.",
+    "en": {
+      "question": "How many binary strings of length 6 have no two adjacent ones?",
+      "answer": "21",
+      "wrong": [
+        "13",
+        "32",
+        "34"
+      ],
+      "explanation": "Fibonacci: 2, 3, 5, 8, 13, 21."
+    }
+  },
+  {
+    "category": "Напредно броење",
+    "question": "Колку правилни распореди на загради има со 4 пара?",
+    "answer": "14",
+    "wrong": [
+      "24",
+      "16",
+      "42"
+    ],
+    "explanation": "Каталанов број C(8, 4) / 5 = 70 / 5.",
+    "en": {
+      "question": "How many valid bracket sequences are there with 4 pairs?",
+      "answer": "14",
+      "wrong": [
+        "24",
+        "16",
+        "42"
+      ],
+      "explanation": "The Catalan number C(8, 4) / 5 = 70 / 5."
+    }
+  },
+  {
+    "category": "Напредно броење",
+    "question": "Колку сурјекции има од 4 елементи на 3 елементи?",
+    "answer": "36",
+    "wrong": [
+      "81",
+      "24",
+      "64"
+    ],
+    "explanation": "3⁴ − 3 · 2⁴ + 3 = 81 − 48 + 3.",
+    "en": {
+      "question": "How many surjections are there from 4 elements onto 3?",
+      "answer": "36",
+      "wrong": [
+        "81",
+        "24",
+        "64"
+      ],
+      "explanation": "3⁴ − 3 · 2⁴ + 3 = 81 − 48 + 3."
+    }
+  },
+  {
+    "category": "Напредно броење",
+    "question": "На колку начини 4 различни предмети се делат во 2 непразни неозначени групи?",
+    "answer": "7",
+    "wrong": [
+      "14",
+      "8",
+      "6"
+    ],
+    "explanation": "Стирлингов број S(4, 2) = (2⁴ − 2) / 2.",
+    "en": {
+      "question": "In how many ways can 4 distinct objects be split into 2 non-empty unlabelled groups?",
+      "answer": "7",
+      "wrong": [
+        "14",
+        "8",
+        "6"
+      ],
+      "explanation": "The Stirling number S(4, 2) = (2⁴ − 2) / 2."
+    }
+  },
+  {
+    "category": "Напредно броење",
+    "question": "Колку решенија во природни броеви (≥ 1) има x + y + z = 10?",
+    "answer": "36",
+    "wrong": [
+      "66",
+      "45",
+      "120"
+    ],
+    "explanation": "C(9, 2).",
+    "en": {
+      "question": "How many solutions in positive integers (≥ 1) does x + y + z = 10 have?",
+      "answer": "36",
+      "wrong": [
+        "66",
+        "45",
+        "120"
+      ],
+      "explanation": "C(9, 2)."
+    }
+  },
+  {
+    "category": "Напредно броење",
+    "question": "Колку различни ѓердани има од 4 топчиња во 2 бои, ако ротациите се сметаат за исти?",
+    "answer": "6",
+    "wrong": [
+      "16",
+      "8",
+      "5"
+    ],
+    "explanation": "Бернсајд: (16 + 2 + 4 + 2) / 4.",
+    "en": {
+      "question": "How many necklaces of 4 beads in 2 colours are there if rotations count as the same?",
+      "answer": "6",
+      "wrong": [
+        "16",
+        "8",
+        "5"
+      ],
+      "explanation": "Burnside: (16 + 2 + 4 + 2) / 4."
+    }
+  },
+  {
+    "category": "Напредно броење",
+    "question": "Колкав е коефициентот пред x³ во (1 + 2x)⁵?",
+    "answer": "80",
+    "wrong": [
+      "10",
+      "40",
+      "32"
+    ],
+    "explanation": "C(5, 3) · 2³.",
+    "en": {
+      "question": "What is the coefficient of x³ in (1 + 2x)⁵?",
+      "answer": "80",
+      "wrong": [
+        "10",
+        "40",
+        "32"
+      ],
+      "explanation": "C(5, 3) · 2³."
+    }
+  },
+  {
+    "category": "Напредно броење",
+    "question": "Која низа ја претставува генераторната функција 1/(1 − 2x)?",
+    "answer": "1, 2, 4, 8, …",
+    "wrong": [
+      "1, 1, 1, 1, …",
+      "1, 2, 3, 4, …",
+      "2, 4, 6, 8, …"
+    ],
+    "explanation": "Збирот на (2x)ⁿ.",
+    "en": {
+      "question": "Which sequence has the generating function 1/(1 − 2x)?",
+      "answer": "1, 2, 4, 8, …",
+      "wrong": [
+        "1, 1, 1, 1, …",
+        "1, 2, 3, 4, …",
+        "2, 4, 6, 8, …"
+      ],
+      "explanation": "The sum of (2x)ⁿ."
+    }
+  },
+  {
+    "category": "Напредно броење",
+    "question": "Колку има поделби (партиции) на бројот 5?",
+    "answer": "7",
+    "wrong": [
+      "5",
+      "6",
+      "8"
+    ],
+    "explanation": "5; 4+1; 3+2; 3+1+1; 2+2+1; 2+1+1+1; 1+1+1+1+1.",
+    "en": {
+      "question": "How many partitions does the number 5 have?",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "6",
+        "8"
+      ],
+      "explanation": "5; 4+1; 3+2; 3+1+1; 2+2+1; 2+1+1+1; 1+1+1+1+1."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Колку различни (означени) дрва има со 5 темиња?",
+    "answer": "125",
+    "wrong": [
+      "120",
+      "25",
+      "60"
+    ],
+    "explanation": "Кејлиева формула: n^(n−2) = 5³.",
+    "en": {
+      "question": "How many labelled trees are there on 5 vertices?",
+      "answer": "125",
+      "wrong": [
+        "120",
+        "25",
+        "60"
+      ],
+      "explanation": "Cayley's formula: n^(n−2) = 5³."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Зошто K₅ не е рамнински граф?",
+    "answer": "Има 10 рабови, а дозволени се најмногу 9",
+    "wrong": [
+      "Има 5 темиња",
+      "Има непарен циклус",
+      "Не е поврзан"
+    ],
+    "explanation": "За рамнински граф E ≤ 3V − 6.",
+    "en": {
+      "question": "Why is K₅ not planar?",
+      "answer": "It has 10 edges, while at most 9 are allowed",
+      "wrong": [
+        "It has 5 vertices",
+        "It has an odd cycle",
+        "It is not connected"
+      ],
+      "explanation": "A planar graph satisfies E ≤ 3V − 6."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Загатката „три куќи и три комунални услуги“ нема решение бидејќи граф K₃,₃:",
+    "answer": "не е рамнински",
+    "wrong": [
+      "не е поврзан",
+      "има Ојлеров циклус",
+      "има премногу бои"
+    ],
+    "explanation": "Без триаголници важи E ≤ 2V − 4 = 8, а има 9.",
+    "en": {
+      "question": "The \"three houses, three utilities\" puzzle has no solution because K₃,₃:",
+      "answer": "is not planar",
+      "wrong": [
+        "is not connected",
+        "has an Euler circuit",
+        "needs too many colours"
+      ],
+      "explanation": "Without triangles E ≤ 2V − 4 = 8, but it has 9."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Колкав е хроматскиот број на циклус со 7 темиња?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "7",
+      "4"
+    ],
+    "explanation": "Непарниот циклус не може со две бои.",
+    "en": {
+      "question": "What is the chromatic number of a cycle on 7 vertices?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "7",
+        "4"
+      ],
+      "explanation": "An odd cycle cannot be 2-coloured."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Колку најмалку лица треба за сигурно 3 меѓусебни познаници или 3 меѓусебни непознати?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "9",
+      "7"
+    ],
+    "explanation": "Рамзеев број R(3, 3).",
+    "en": {
+      "question": "How many people guarantee 3 mutual acquaintances or 3 mutual strangers?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "9",
+        "7"
+      ],
+      "explanation": "The Ramsey number R(3, 3)."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Кога Дајкстриниот алгоритам може да даде погрешен резултат?",
+    "answer": "Кога има рабови со негативна тежина",
+    "wrong": [
+      "Кога графот има циклус",
+      "Кога графот е насочен",
+      "Кога има повеќе од 100 темиња"
+    ],
+    "explanation": "Тогаш се користи Белман–Форд.",
+    "en": {
+      "question": "When can Dijkstra's algorithm give a wrong result?",
+      "answer": "When some edges have negative weight",
+      "wrong": [
+        "When the graph has a cycle",
+        "When the graph is directed",
+        "When it has over 100 vertices"
+      ],
+      "explanation": "Bellman–Ford is used instead."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Матрицата на соседство A. Што брои елементот (i, j) во A³?",
+    "answer": "Прошетки со должина 3 од i до j",
+    "wrong": [
+      "Триаголници во целиот граф",
+      "Рабови со тежина 3",
+      "Најкраткиот пат од i до j"
+    ],
+    "explanation": "Множењето ги собира сите меѓутемиња.",
+    "en": {
+      "question": "Let A be the adjacency matrix. What does entry (i, j) of A³ count?",
+      "answer": "Walks of length 3 from i to j",
+      "wrong": [
+        "Triangles in the whole graph",
+        "Edges of weight 3",
+        "The shortest path from i to j"
+      ],
+      "explanation": "Multiplication sums over all intermediate vertices."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Според теоремата на Хол, кога 4 кандидати може сите да добијат различни работи?",
+    "answer": "Кога секои k од нив заедно се соодветни за барем k работи",
+    "wrong": [
+      "Кога секој е соодветен за една работа",
+      "Кога има точно 4 работи",
+      "Кога сите сакаат иста работа"
+    ],
+    "explanation": "Услов за совршено спарување.",
+    "en": {
+      "question": "By Hall's theorem, when can 4 candidates all get different jobs?",
+      "answer": "When any k of them together suit at least k jobs",
+      "wrong": [
+        "When each suits one job",
+        "When there are exactly 4 jobs",
+        "When all want the same job"
+      ],
+      "explanation": "It is the condition for a matching."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Во мрежа најмалиот пресек има капацитет 12. Колкав е најголемиот проток?",
+    "answer": "12",
+    "wrong": [
+      "6",
+      "24",
+      "Не може да се знае"
+    ],
+    "explanation": "Теорема за максимален проток и минимален пресек.",
+    "en": {
+      "question": "In a network the minimum cut has capacity 12. What is the maximum flow?",
+      "answer": "12",
+      "wrong": [
+        "6",
+        "24",
+        "It cannot be known"
+      ],
+      "explanation": "The max-flow min-cut theorem."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Тврдење: „во секоја група барем двајца имаат ист број пријатели во групата“. Што го докажува?",
+    "answer": "Дирихлеовиот принцип",
+    "wrong": [
+      "Индукција по возраст",
+      "Теоремата за четири бои",
+      "Законот за големи броеви"
+    ],
+    "explanation": "Степените 0 и n − 1 не може да се јават заедно.",
+    "en": {
+      "question": "Claim: \"in every group at least two people have the same number of friends in it\". What proves it?",
+      "answer": "The pigeonhole principle",
+      "wrong": [
+        "Induction on age",
+        "The four colour theorem",
+        "The law of large numbers"
+      ],
+      "explanation": "Degrees 0 and n − 1 cannot both occur."
+    }
+  },
+  {
+    "category": "Теорија на графови",
+    "question": "Колку Хамилтонови циклуси има K₅ (без оглед на насока и почеток)?",
+    "answer": "12",
+    "wrong": [
+      "24",
+      "60",
+      "120"
+    ],
+    "explanation": "4! / 2.",
+    "en": {
+      "question": "How many Hamiltonian cycles does K₅ have (ignoring direction and start)?",
+      "answer": "12",
+      "wrong": [
+        "24",
+        "60",
+        "120"
+      ],
+      "explanation": "4! / 2."
+    }
+  },
+  {
+    "category": "Алгебарски структури",
+    "question": "Дали целите броеви со множење прават група?",
+    "answer": "Не, немаат сите инверзен елемент",
+    "wrong": [
+      "Да, единица е 1",
+      "Не, множењето не е асоцијативно",
+      "Да, како и со собирање"
+    ],
+    "explanation": "За 2 инверзен би бил 1/2.",
+    "en": {
+      "question": "Do the integers form a group under multiplication?",
+      "answer": "No, not all have an inverse",
+      "wrong": [
+        "Yes, the identity is 1",
+        "No, multiplication is not associative",
+        "Yes, just as under addition"
+      ],
+      "explanation": "The inverse of 2 would be 1/2."
+    }
+  },
+  {
+    "category": "Алгебарски структури",
+    "question": "Колку елементи има групата на симетрии на квадрат?",
+    "answer": "8",
+    "wrong": [
+      "4",
+      "16",
+      "6"
+    ],
+    "explanation": "4 ротации и 4 рефлексии.",
+    "en": {
+      "question": "How many elements does the symmetry group of a square have?",
+      "answer": "8",
+      "wrong": [
+        "4",
+        "16",
+        "6"
+      ],
+      "explanation": "4 rotations and 4 reflections."
+    }
+  },
+  {
+    "category": "Алгебарски структури",
+    "question": "Група има 12 елементи. Која големина НЕ може да ја има нејзина подгрупа?",
+    "answer": "5",
+    "wrong": [
+      "4",
+      "3",
+      "6"
+    ],
+    "explanation": "Лагранж: редот на подгрупата го дели редот на групата.",
+    "en": {
+      "question": "A group has 12 elements. Which size can a subgroup NOT have?",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "3",
+        "6"
+      ],
+      "explanation": "Lagrange: the order of a subgroup divides the order of the group."
+    }
+  },
+  {
+    "category": "Алгебарски структури",
+    "question": "Пермутацијата (1 2 3)(4 5) — по колку повторувања се враќа во почетна состојба?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "3",
+      "2"
+    ],
+    "explanation": "НЗС(3, 2).",
+    "en": {
+      "question": "After how many repetitions does the permutation (1 2 3)(4 5) return to the start?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "3",
+        "2"
+      ],
+      "explanation": "lcm(3, 2)."
+    }
+  },
+  {
+    "category": "Алгебарски структури",
+    "question": "За кој n остатоците по модул n прават поле?",
+    "answer": "7",
+    "wrong": [
+      "6",
+      "8",
+      "9"
+    ],
+    "explanation": "Само за прост n секој ненулти елемент има инверзен.",
+    "en": {
+      "question": "For which n do the residues modulo n form a field?",
+      "answer": "7",
+      "wrong": [
+        "6",
+        "8",
+        "9"
+      ],
+      "explanation": "Only for prime n does each non-zero element have an inverse."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Код има минимално Хамингово растојание 3. Што може сигурно?",
+    "answer": "Да поправи 1 грешка",
+    "wrong": [
+      "Да поправи 3 грешки",
+      "Да открие 3 грешки",
+      "Само да открие 1 грешка"
+    ],
+    "explanation": "Поправа ⌊(d − 1)/2⌋, а открива d − 1.",
+    "en": {
+      "question": "A code has minimum Hamming distance 3. What can it surely do?",
+      "answer": "Correct 1 error",
+      "wrong": [
+        "Correct 3 errors",
+        "Detect 3 errors",
+        "Only detect 1 error"
+      ],
+      "explanation": "It corrects ⌊(d − 1)/2⌋ and detects d − 1."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Колкаво е Хаминговото растојание меѓу 10110 и 11100?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "Се разликуваат втората и четвртата позиција.",
+    "en": {
+      "question": "What is the Hamming distance between 10110 and 11100?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "The second and fourth positions differ."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Кој јазик НЕ може да го препознае конечен автомат?",
+    "answer": "aⁿbⁿ (исто a и b)",
+    "wrong": [
+      "Низи што почнуваат со a",
+      "Низи со парен број a",
+      "Низи без b"
+    ],
+    "explanation": "Потребно е неограничено броење.",
+    "en": {
+      "question": "Which language can a finite automaton NOT recognise?",
+      "answer": "aⁿbⁿ (equally many a and b)",
+      "wrong": [
+        "Strings starting with a",
+        "Strings with an even number of a",
+        "Strings without b"
+      ],
+      "explanation": "It needs unbounded counting."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Колку состојби најмалку има автомат што проверува дали бинарен број е делив со 3?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "9",
+      "8"
+    ],
+    "explanation": "По една за секој остаток: 0, 1 и 2.",
+    "en": {
+      "question": "What is the least number of states of an automaton testing divisibility of a binary number by 3?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "9",
+        "8"
+      ],
+      "explanation": "One for each remainder: 0, 1 and 2."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Хафманов код за честоти 0,5; 0,25; 0,125; 0,125. Колкава е просечната должина на код?",
+    "answer": "1,75 бита",
+    "wrong": [
+      "2 бита",
+      "1,5 бита",
+      "4 бита"
+    ],
+    "explanation": "0,5 · 1 + 0,25 · 2 + 2 · 0,125 · 3.",
+    "en": {
+      "question": "Huffman coding for frequencies 0.5, 0.25, 0.125, 0.125. What is the average code length?",
+      "answer": "1.75 bits",
+      "wrong": [
+        "2 bits",
+        "1.5 bits",
+        "4 bits"
+      ],
+      "explanation": "0.5 · 1 + 0.25 · 2 + 2 · 0.125 · 3."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Колку најмногу мерења на теразии треба да се најде едно полесно топче меѓу 27?",
+    "answer": "3",
+    "wrong": [
+      "5",
+      "9",
+      "13"
+    ],
+    "explanation": "Секое мерење ги дели на три: 3³ = 27.",
+    "en": {
+      "question": "How many balance weighings suffice to find one lighter ball among 27?",
+      "answer": "3",
+      "wrong": [
+        "5",
+        "9",
+        "13"
+      ],
+      "explanation": "Each weighing splits them in three: 3³ = 27."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Во граф со 10 темиња без триаголник, колку рабови може да има најмногу?",
+    "answer": "25",
+    "wrong": [
+      "45",
+      "20",
+      "30"
+    ],
+    "explanation": "Мантел: ⌊n²/4⌋, се постигнува со K₅,₅.",
+    "en": {
+      "question": "What is the most edges a triangle-free graph on 10 vertices can have?",
+      "answer": "25",
+      "wrong": [
+        "45",
+        "20",
+        "30"
+      ],
+      "explanation": "Mantel: ⌊n²/4⌋, reached by K₅,₅."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Ним: купчиња 3, 5 и 7. Дали првиот играч има добитна стратегија?",
+    "answer": "Да, бидејќи 3 ⊕ 5 ⊕ 7 = 1 ≠ 0",
+    "wrong": [
+      "Не, бидејќи збирот е непарен",
+      "Да, бидејќи има три купчиња",
+      "Не, бидејќи 7 > 3"
+    ],
+    "explanation": "Нимскиот збир (XOR) различен од 0 е добитна позиција.",
+    "en": {
+      "question": "Nim: piles of 3, 5 and 7. Does the first player have a winning strategy?",
+      "answer": "Yes, since 3 ⊕ 5 ⊕ 7 = 1 ≠ 0",
+      "wrong": [
+        "No, since the sum is odd",
+        "Yes, since there are three piles",
+        "No, since 7 > 3"
+      ],
+      "explanation": "A non-zero nim-sum (XOR) is a winning position."
+    }
+  },
+  {
+    "category": "Кодови и автомати",
+    "question": "Двајца земаат 1–3 чкорчиња од куп со 21; победува кој ќе го земе последното. Колку треба прво да се земат?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "3",
+      "Не е важно"
+    ],
+    "explanation": "Му се остава на противникот број делив со 4: 20.",
+    "en": {
+      "question": "Two players take 1–3 matches from a pile of 21; whoever takes the last one wins. How many should be taken first?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "3",
+        "It does not matter"
+      ],
+      "explanation": "Leave the opponent a multiple of 4: 20."
+    }
+  }
+]

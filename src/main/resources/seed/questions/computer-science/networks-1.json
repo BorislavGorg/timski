@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што е компјутерска мрежа?",
+    "answer": "Поврзани уреди што разменуваат податоци",
+    "wrong": [
+      "Еден компјутер со два екрана",
+      "Програма за пишување текст",
+      "Збирка од датотеки"
+    ],
+    "explanation": "Домашниот Wi-Fi и целиот интернет се примери за мрежи.",
+    "en": {
+      "question": "What is a computer network?",
+      "answer": "Connected devices that exchange data",
+      "wrong": [
+        "One computer with two screens",
+        "A program for writing text",
+        "A collection of files"
+      ],
+      "explanation": "Your home Wi-Fi and the whole internet are examples of networks."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што значи LAN?",
+    "answer": "Локална мрежа",
+    "wrong": [
+      "Далечна мрежа",
+      "Безжичен рутер",
+      "Јавна адреса"
+    ],
+    "explanation": "Кратенка е за Local Area Network, на пример мрежа во училиште или стан.",
+    "en": {
+      "question": "What does LAN mean?",
+      "answer": "Local area network",
+      "wrong": [
+        "Long-distance network",
+        "Wireless router",
+        "Public address"
+      ],
+      "explanation": "An example is the network in a school or a flat."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која мрежа поврзува градови и држави?",
+    "answer": "WAN",
+    "wrong": [
+      "LAN",
+      "PAN",
+      "USB"
+    ],
+    "explanation": "Интернетот е најголемиот пример за широкоопфатна мрежа.",
+    "en": {
+      "question": "Which network connects cities and countries?",
+      "answer": "WAN",
+      "wrong": [
+        "LAN",
+        "PAN",
+        "USB"
+      ],
+      "explanation": "The internet is the largest example of a wide area network."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е разликата меѓу интернет и веб?",
+    "answer": "Интернетот е мрежата, а вебот е услуга што работи на неа",
+    "wrong": [
+      "Вебот е мрежата, а интернетот е прелистувач",
+      "Нема разлика",
+      "Интернетот работи само на телефон"
+    ],
+    "explanation": "Е-поштата и видеоповиците исто така користат интернет, но не се веб.",
+    "en": {
+      "question": "What is the difference between the internet and the web?",
+      "answer": "The internet is the network, the web is a service running on it",
+      "wrong": [
+        "The web is the network, the internet is a browser",
+        "There is no difference",
+        "The internet works only on phones"
+      ],
+      "explanation": "Email and video calls also use the internet but are not the web."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е сервер?",
+    "answer": "Компјутер или програма што дава услуги на други",
+    "wrong": [
+      "Кабел за интернет",
+      "Екран на рецепција",
+      "Лозинка за мрежа"
+    ],
+    "explanation": "Клиентот бара, а серверот одговара.",
+    "en": {
+      "question": "What is a server?",
+      "answer": "A computer or program that provides services to others",
+      "wrong": [
+        "An internet cable",
+        "A reception screen",
+        "A network password"
+      ],
+      "explanation": "The client asks and the server answers."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Во што се делат податоците кога се праќаат преку интернет?",
+    "answer": "Во пакети",
+    "wrong": [
+      "Во страници",
+      "Во папки",
+      "Во пиксели"
+    ],
+    "explanation": "Секој пакет може да оди по различен пат, а на крајот се составуваат.",
+    "en": {
+      "question": "What is data split into when sent over the internet?",
+      "answer": "Packets",
+      "wrong": [
+        "Pages",
+        "Folders",
+        "Pixels"
+      ],
+      "explanation": "Each packet may take a different path, and they are reassembled at the end."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е протокол?",
+    "answer": "Договорени правила за комуникација",
+    "wrong": [
+      "Вид на кабел",
+      "Име на компјутер",
+      "Извештај од состанок"
+    ],
+    "explanation": "Ако двата уреда ги почитуваат истите правила, се разбираат.",
+    "en": {
+      "question": "What is a protocol?",
+      "answer": "Agreed rules for communication",
+      "wrong": [
+        "A type of cable",
+        "The name of a computer",
+        "Meeting minutes"
+      ],
+      "explanation": "If both devices follow the same rules, they understand each other."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Во што се мери брзината на интернет-врска?",
+    "answer": "Mb/s",
+    "wrong": [
+      "GB",
+      "GHz",
+      "dpi"
+    ],
+    "explanation": "Мегабити во секунда; 8 мегабити се еден мегабајт.",
+    "en": {
+      "question": "What is the speed of an internet connection measured in?",
+      "answer": "Mb/s",
+      "wrong": [
+        "GB",
+        "GHz",
+        "dpi"
+      ],
+      "explanation": "Megabits per second; 8 megabits are one megabyte."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Колку мегабајти во секунда приближно дава врска од 80 Mb/s?",
+    "answer": "10",
+    "wrong": [
+      "80",
+      "8",
+      "640"
+    ],
+    "explanation": "Еден бајт има 8 бита: 80 / 8 = 10 MB/s.",
+    "en": {
+      "question": "About how many megabytes per second does an 80 Mb/s connection give?",
+      "answer": "10",
+      "wrong": [
+        "80",
+        "8",
+        "640"
+      ],
+      "explanation": "One byte has 8 bits: 80 / 8 = 10 MB/s."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што покажува ping?",
+    "answer": "Колку време им треба на податоците да стигнат и да се вратат",
+    "wrong": [
+      "Колку податоци се преземени",
+      "Колку уреди се вклучени",
+      "Колку е силен звукот"
+    ],
+    "explanation": "Се мери во милисекунди; за онлајн игри е важно да биде мал.",
+    "en": {
+      "question": "What does ping show?",
+      "answer": "How long data takes to travel there and back",
+      "wrong": [
+        "How much data has been downloaded",
+        "How many devices are on",
+        "How loud the sound is"
+      ],
+      "explanation": "It is measured in milliseconds; a low value matters for online games."
+    }
+  },
+  {
+    "category": "Уреди",
+    "question": "Која е главната задача на рутерот?",
+    "answer": "Да насочува податоци меѓу мрежи",
+    "wrong": [
+      "Да чува датотеки",
+      "Да печати документи",
+      "Да ја зголемува меморијата"
+    ],
+    "explanation": "Домашниот рутер ја поврзува куќната мрежа со интернет.",
+    "en": {
+      "question": "What is a router's main job?",
+      "answer": "To direct data between networks",
+      "wrong": [
+        "To store files",
+        "To print documents",
+        "To increase memory"
+      ],
+      "explanation": "A home router connects the house network to the internet."
+    }
+  },
+  {
+    "category": "Уреди",
+    "question": "Кој уред поврзува повеќе компјутери со кабел во иста мрежа?",
+    "answer": "Свич (switch)",
+    "wrong": [
+      "Скенер",
+      "Микрофон",
+      "Проектор"
+    ],
+    "explanation": "Свичот ги праќа податоците само кон уредот за кој се наменети.",
+    "en": {
+      "question": "Which device connects several computers by cable in the same network?",
+      "answer": "A switch",
+      "wrong": [
+        "A scanner",
+        "A microphone",
+        "A projector"
+      ],
+      "explanation": "A switch sends data only to the device it is meant for."
+    }
+  },
+  {
+    "category": "Уреди",
+    "question": "Што прави модемот?",
+    "answer": "Го претвора сигналот од операторот во податоци за мрежата",
+    "wrong": [
+      "Ги брише вирусите",
+      "Го полни телефонот",
+      "Ги чува лозинките"
+    ],
+    "explanation": "Денес модемот и рутерот често се во ист уред.",
+    "en": {
+      "question": "What does a modem do?",
+      "answer": "It converts the provider's signal into data for the network",
+      "wrong": [
+        "It removes viruses",
+        "It charges the phone",
+        "It stores passwords"
+      ],
+      "explanation": "Today the modem and router are often in one device."
+    }
+  },
+  {
+    "category": "Уреди",
+    "question": "Што е точка за пристап (access point)?",
+    "answer": "Уред што овозможува безжично поврзување",
+    "wrong": [
+      "Копче за вклучување",
+      "Јавен телефон",
+      "Место за паркирање на серверот"
+    ],
+    "explanation": "Во хотел обично има по една на секој кат.",
+    "en": {
+      "question": "What is an access point?",
+      "answer": "A device that enables wireless connection",
+      "wrong": [
+        "A power button",
+        "A public phone",
+        "A parking spot for the server"
+      ],
+      "explanation": "A hotel usually has one on every floor."
+    }
+  },
+  {
+    "category": "Уреди",
+    "question": "Кој кабел пренесува податоци со светлина?",
+    "answer": "Оптички",
+    "wrong": [
+      "Коаксијален",
+      "Телефонски",
+      "HDMI"
+    ],
+    "explanation": "Оптичките влакна овозможуваат големи брзини на големи растојанија.",
+    "en": {
+      "question": "Which cable carries data as light?",
+      "answer": "Fibre-optic",
+      "wrong": [
+        "Coaxial",
+        "Telephone",
+        "HDMI"
+      ],
+      "explanation": "Optical fibres allow high speeds over long distances."
+    }
+  },
+  {
+    "category": "Уреди",
+    "question": "Кој приклучок се користи за обичен мрежен кабел (Ethernet)?",
+    "answer": "RJ45",
+    "wrong": [
+      "USB-C",
+      "HDMI",
+      "VGA"
+    ],
+    "explanation": "Личи на телефонски приклучок, но е поширок.",
+    "en": {
+      "question": "Which connector is used for an ordinary network (Ethernet) cable?",
+      "answer": "RJ45",
+      "wrong": [
+        "USB-C",
+        "HDMI",
+        "VGA"
+      ],
+      "explanation": "It looks like a telephone plug but is wider."
+    }
+  },
+  {
+    "category": "Уреди",
+    "question": "Што прави мрежната картичка?",
+    "answer": "Му овозможува на компјутерот да се поврзе на мрежа",
+    "wrong": [
+      "Го забрзува процесорот",
+      "Ја зголемува резолуцијата",
+      "Го лади компјутерот"
+    ],
+    "explanation": "Може да биде за кабел или за безжична врска.",
+    "en": {
+      "question": "What does a network card do?",
+      "answer": "It lets a computer connect to a network",
+      "wrong": [
+        "It speeds up the processor",
+        "It increases the resolution",
+        "It cools the computer"
+      ],
+      "explanation": "It can be for cable or for wireless."
+    }
+  },
+  {
+    "category": "Уреди",
+    "question": "Како се вика компанијата што обезбедува пристап до интернет?",
+    "answer": "Интернет-оператор (ISP)",
+    "wrong": [
+      "Веб-дизајнер",
+      "Прелистувач",
+      "Домен"
+    ],
+    "explanation": "Таа ви дава врска и јавна IP-адреса.",
+    "en": {
+      "question": "What is the company that provides internet access called?",
+      "answer": "An internet service provider (ISP)",
+      "wrong": [
+        "A web designer",
+        "A browser",
+        "A domain"
+      ],
+      "explanation": "It gives you a connection and a public IP address."
+    }
+  },
+  {
+    "category": "Адреси и имиња",
+    "question": "За што служи IP-адресата?",
+    "answer": "За означување на уред во мрежа",
+    "wrong": [
+      "За чување лозинка",
+      "За мерење на брзина",
+      "За име на корисник"
+    ],
+    "explanation": "Без адреса рутерите не би знаеле каде да ги пратат податоците.",
+    "en": {
+      "question": "What is an IP address for?",
+      "answer": "Identifying a device on a network",
+      "wrong": [
+        "Storing a password",
+        "Measuring speed",
+        "A user's name"
+      ],
+      "explanation": "Without an address routers would not know where to send data."
+    }
+  },
+  {
+    "category": "Адреси и имиња",
+    "question": "Кое од овие е исправна IPv4-адреса?",
+    "answer": "192.168.1.15",
+    "wrong": [
+      "192.168.1.300",
+      "192.168.1",
+      "192-168-1-15"
+    ],
+    "explanation": "Има четири броја од 0 до 255, одделени со точки.",
+    "en": {
+      "question": "Which of these is a valid IPv4 address?",
+      "answer": "192.168.1.15",
+      "wrong": [
+        "192.168.1.300",
+        "192.168.1",
+        "192-168-1-15"
+      ],
+      "explanation": "It has four numbers from 0 to 255 separated by dots."
+    }
+  },
+  {
+    "category": "Адреси и имиња",
+    "question": "Што прави DNS?",
+    "answer": "Го претвора името на сајтот во IP-адреса",
+    "wrong": [
+      "Ги шифрира пораките",
+      "Ја мери брзината",
+      "Ги блокира рекламите"
+    ],
+    "explanation": "Сличен е на телефонски именик на интернетот.",
+    "en": {
+      "question": "What does DNS do?",
+      "answer": "It turns a site's name into an IP address",
+      "wrong": [
+        "It encrypts messages",
+        "It measures speed",
+        "It blocks adverts"
+      ],
+      "explanation": "It is like the phone book of the internet."
+    }
+  },
+  {
+    "category": "Адреси и имиња",
+    "question": "Кој автоматски му доделува IP-адреса на телефонот кога се поврзува на Wi-Fi?",
+    "answer": "DHCP",
+    "wrong": [
+      "HTTP",
+      "FTP",
+      "PDF"
+    ],
+    "explanation": "Најчесто оваа услуга ја дава домашниот рутер.",
+    "en": {
+      "question": "What automatically assigns an IP address to a phone when it joins Wi-Fi?",
+      "answer": "DHCP",
+      "wrong": [
+        "HTTP",
+        "FTP",
+        "PDF"
+      ],
+      "explanation": "This service is usually provided by the home router."
+    }
+  },
+  {
+    "category": "Адреси и имиња",
+    "question": "Што е MAC-адреса?",
+    "answer": "Фабрички број на мрежната картичка",
+    "wrong": [
+      "Адреса на компанијата Apple",
+      "Адреса на веб-сајт",
+      "Поштенски број"
+    ],
+    "explanation": "Се запишува со парови знаци, на пример 3C:52:82:1A:0B:7F.",
+    "en": {
+      "question": "What is a MAC address?",
+      "answer": "A factory number of the network card",
+      "wrong": [
+        "The address of the company Apple",
+        "The address of a website",
+        "A postal code"
+      ],
+      "explanation": "It is written in pairs of characters, for example 3C:52:82:1A:0B:7F."
+    }
+  },
+  {
+    "category": "Адреси и имиња",
+    "question": "На кој уред покажува адресата 127.0.0.1?",
+    "answer": "На истиот компјутер",
+    "wrong": [
+      "На рутерот",
+      "На операторот",
+      "На најблискиот сервер"
+    ],
+    "explanation": "Се вика и localhost и се користи за проба на програми.",
+    "en": {
+      "question": "Which device does the address 127.0.0.1 point to?",
+      "answer": "The same computer",
+      "wrong": [
+        "The router",
+        "The provider",
+        "The nearest server"
+      ],
+      "explanation": "It is also called localhost and is used for testing programs."
+    }
+  },
+  {
+    "category": "Безжични мрежи",
+    "question": "Што е SSID?",
+    "answer": "Името на Wi-Fi мрежата",
+    "wrong": [
+      "Лозинката на мрежата",
+      "Брзината на мрежата",
+      "Бројот на корисници"
+    ],
+    "explanation": "Тоа е името што се гледа во списокот на достапни мрежи.",
+    "en": {
+      "question": "What is an SSID?",
+      "answer": "The name of a Wi-Fi network",
+      "wrong": [
+        "The network's password",
+        "The network's speed",
+        "The number of users"
+      ],
+      "explanation": "It is the name you see in the list of available networks."
+    }
+  },
+  {
+    "category": "Безжични мрежи",
+    "question": "Што најмногу го слабее Wi-Fi сигналот во стан?",
+    "answer": "Дебели ѕидови",
+    "wrong": [
+      "Светлина од сијалица",
+      "Отворен прозорец",
+      "Тепих"
+    ],
+    "explanation": "Бетонот и металот го слабеат сигналот најмногу.",
+    "en": {
+      "question": "What weakens a Wi-Fi signal in a flat the most?",
+      "answer": "Thick walls",
+      "wrong": [
+        "Light from a bulb",
+        "An open window",
+        "A carpet"
+      ],
+      "explanation": "Concrete and metal weaken the signal most."
+    }
+  },
+  {
+    "category": "Безжични мрежи",
+    "question": "Каде е најдобро да се стави домашниот рутер?",
+    "answer": "На отворено место во средината на станот",
+    "wrong": [
+      "Во метален шкаф",
+      "Во подрум",
+      "Зад телевизорот до ѕидот"
+    ],
+    "explanation": "Така сигналот подеднакво стигнува до сите простории.",
+    "en": {
+      "question": "Where is the best place for a home router?",
+      "answer": "In an open spot in the middle of the flat",
+      "wrong": [
+        "In a metal cabinet",
+        "In the basement",
+        "Behind the TV against the wall"
+      ],
+      "explanation": "That way the signal reaches all rooms evenly."
+    }
+  },
+  {
+    "category": "Безжични мрежи",
+    "question": "Која технологија е за врска на неколку метри, на пример безжични слушалки?",
+    "answer": "Bluetooth",
+    "wrong": [
+      "5G",
+      "Оптика",
+      "Сателит"
+    ],
+    "explanation": "Троши малку енергија и не бара интернет.",
+    "en": {
+      "question": "Which technology is for connections of a few metres, such as wireless headphones?",
+      "answer": "Bluetooth",
+      "wrong": [
+        "5G",
+        "Fibre",
+        "Satellite"
+      ],
+      "explanation": "It uses little energy and needs no internet."
+    }
+  },
+  {
+    "category": "Безжични мрежи",
+    "question": "За што се користи NFC?",
+    "answer": "За плаќање со приближување на телефон",
+    "wrong": [
+      "За гледање филмови",
+      "За далечни повици",
+      "За мерење температура"
+    ],
+    "explanation": "Работи само на неколку сантиметри.",
+    "en": {
+      "question": "What is NFC used for?",
+      "answer": "Paying by tapping a phone",
+      "wrong": [
+        "Watching films",
+        "Long-distance calls",
+        "Measuring temperature"
+      ],
+      "explanation": "It works only within a few centimetres."
+    }
+  },
+  {
+    "category": "Безжични мрежи",
+    "question": "Што значи „5G“ кај мобилните мрежи?",
+    "answer": "Петта генерација",
+    "wrong": [
+      "5 гигабајти",
+      "5 гигахерци",
+      "Пет антени"
+    ],
+    "explanation": "Следи по 4G и нуди поголема брзина и помало доцнење.",
+    "en": {
+      "question": "What does \"5G\" mean in mobile networks?",
+      "answer": "Fifth generation",
+      "wrong": [
+        "5 gigabytes",
+        "5 gigahertz",
+        "Five antennas"
+      ],
+      "explanation": "It follows 4G and offers higher speed and lower delay."
+    }
+  },
+  {
+    "category": "Услуги",
+    "question": "Кој протокол го користат прелистувачите за веб-страници?",
+    "answer": "HTTP",
+    "wrong": [
+      "SMTP",
+      "FTP",
+      "DHCP"
+    ],
+    "explanation": "Безбедната верзија е HTTPS.",
+    "en": {
+      "question": "Which protocol do browsers use for web pages?",
+      "answer": "HTTP",
+      "wrong": [
+        "SMTP",
+        "FTP",
+        "DHCP"
+      ],
+      "explanation": "The secure version is HTTPS."
+    }
+  },
+  {
+    "category": "Услуги",
+    "question": "Што покажува „https“ на почетокот од адресата?",
+    "answer": "Дека врската е шифрирана",
+    "wrong": [
+      "Дека сајтот е бесплатен",
+      "Дека сајтот е од државата",
+      "Дека страницата е на македонски"
+    ],
+    "explanation": "Шифрирањето не значи дека сајтот е чесен, само дека никој не ја прислушува врската.",
+    "en": {
+      "question": "What does \"https\" at the start of an address show?",
+      "answer": "That the connection is encrypted",
+      "wrong": [
+        "That the site is free",
+        "That the site is run by the state",
+        "That the page is in English"
+      ],
+      "explanation": "Encryption does not mean the site is honest, only that nobody can eavesdrop."
+    }
+  },
+  {
+    "category": "Услуги",
+    "question": "Која услуга се користи за пренос на датотеки?",
+    "answer": "FTP",
+    "wrong": [
+      "DNS",
+      "NTP",
+      "SMS"
+    ],
+    "explanation": "Кратенката е од File Transfer Protocol.",
+    "en": {
+      "question": "Which service is used for transferring files?",
+      "answer": "FTP",
+      "wrong": [
+        "DNS",
+        "NTP",
+        "SMS"
+      ],
+      "explanation": "It stands for File Transfer Protocol."
+    }
+  },
+  {
+    "category": "Услуги",
+    "question": "Што значи „облак“ (cloud)?",
+    "answer": "Услуги и простор на оддалечени сервери",
+    "wrong": [
+      "Безжичен сигнал",
+      "Заштита од вируси",
+      "Екран без кабел"
+    ],
+    "explanation": "На пример, датотеките на Google Drive се на сервери на Google.",
+    "en": {
+      "question": "What does \"the cloud\" mean?",
+      "answer": "Services and storage on remote servers",
+      "wrong": [
+        "A wireless signal",
+        "Virus protection",
+        "A cordless screen"
+      ],
+      "explanation": "For example, files on Google Drive are on Google's servers."
+    }
+  },
+  {
+    "category": "Услуги",
+    "question": "Што е разликата меѓу преземање (download) и поставување (upload)?",
+    "answer": "Преземање е од интернет кон тебе, поставување е од тебе кон интернет",
+    "wrong": [
+      "Преземање е побрзо од поставување на секоја врска",
+      "Поставување е само за слики",
+      "Нема разлика"
+    ],
+    "explanation": "Кога праќаш слика, ја поставуваш; кога гледаш филм, преземаш.",
+    "en": {
+      "question": "What is the difference between download and upload?",
+      "answer": "Download is from the internet to you, upload from you to it",
+      "wrong": [
+        "Download is faster than upload on every connection",
+        "Upload is only for pictures",
+        "There is no difference"
+      ],
+      "explanation": "Sending a photo is an upload; watching a film is a download."
+    }
+  },
+  {
+    "category": "Услуги",
+    "question": "Што е стриминг?",
+    "answer": "Гледање или слушање додека податоците пристигнуваат",
+    "wrong": [
+      "Чување филм на USB",
+      "Праќање е-пошта",
+      "Печатење преку мрежа"
+    ],
+    "explanation": "Не мора да се чека целата датотека да се преземе.",
+    "en": {
+      "question": "What is streaming?",
+      "answer": "Watching or listening while the data arrives",
+      "wrong": [
+        "Saving a film to USB",
+        "Sending email",
+        "Printing over a network"
+      ],
+      "explanation": "You do not have to wait for the whole file to download."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Што прави огнен ѕид (firewall)?",
+    "answer": "Пропушта или блокира сообраќај според правила",
+    "wrong": [
+      "Го лади серверот",
+      "Ја зголемува брзината",
+      "Ги чува фотографиите"
+    ],
+    "explanation": "Може да биде програма или посебен уред.",
+    "en": {
+      "question": "What does a firewall do?",
+      "answer": "It allows or blocks traffic according to rules",
+      "wrong": [
+        "It cools the server",
+        "It increases the speed",
+        "It stores photos"
+      ],
+      "explanation": "It can be a program or a separate device."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Зошто домашниот Wi-Fi треба да има лозинка?",
+    "answer": "За непознати да не ја користат и прислушуваат мрежата",
+    "wrong": [
+      "За сигналот да е посилен",
+      "За телефонот да троши помалку",
+      "За сајтовите да се отвораат на македонски"
+    ],
+    "explanation": "Препорачана заштита е WPA2 или WPA3.",
+    "en": {
+      "question": "Why should home Wi-Fi have a password?",
+      "answer": "So strangers cannot use or eavesdrop on the network",
+      "wrong": [
+        "So the signal is stronger",
+        "So the phone uses less power",
+        "So sites open in English"
+      ],
+      "explanation": "WPA2 or WPA3 protection is recommended."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Што треба да се избегнува на јавна Wi-Fi мрежа без лозинка?",
+    "answer": "Најава на сајт без HTTPS",
+    "wrong": [
+      "Читање вести",
+      "Гледање на времето",
+      "Проверка на картата"
+    ],
+    "explanation": "На отворена мрежа друг може да ги види нешифрираните податоци.",
+    "en": {
+      "question": "What should be avoided on a public Wi-Fi network without a password?",
+      "answer": "Logging in to a site without HTTPS",
+      "wrong": [
+        "Reading the news",
+        "Checking the weather",
+        "Looking at the map"
+      ],
+      "explanation": "On an open network others can see unencrypted data."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Само еден сајт не се отвора, а другите работат. Каде е најверојатно проблемот?",
+    "answer": "Кај тој сајт",
+    "wrong": [
+      "Во мрежниот кабел",
+      "Во лозинката за Wi-Fi",
+      "Во екранот"
+    ],
+    "explanation": "Ако врската не работеше, ниеден сајт немаше да се отвори.",
+    "en": {
+      "question": "Only one site does not open while others work. Where is the problem most likely?",
+      "answer": "With that site",
+      "wrong": [
+        "In the network cable",
+        "In the Wi-Fi password",
+        "In the screen"
+      ],
+      "explanation": "If the connection were down, no site would open."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Ниеден уред во домот нема интернет. Кој е разумен прв чекор?",
+    "answer": "Да се рестартира рутерот",
+    "wrong": [
+      "Да се купи нов телефон",
+      "Да се избришат сите програми",
+      "Да се смени е-поштата"
+    ],
+    "explanation": "Ако не помогне, се проверува дали има прекин кај операторот.",
+    "en": {
+      "question": "No device at home has internet. What is a sensible first step?",
+      "answer": "Restart the router",
+      "wrong": [
+        "Buy a new phone",
+        "Delete all programs",
+        "Change your email"
+      ],
+      "explanation": "If that does not help, check whether the provider has an outage."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "За што се користи VPN?",
+    "answer": "За шифрирана врска низ туѓа мрежа",
+    "wrong": [
+      "За побрз процесор",
+      "За поголем екран",
+      "За чистење на дискот"
+    ],
+    "explanation": "Често се користи за безбеден пристап до мрежата на фирмата од дома.",
+    "en": {
+      "question": "What is a VPN used for?",
+      "answer": "An encrypted connection through someone else's network",
+      "wrong": [
+        "A faster processor",
+        "A larger screen",
+        "Cleaning the disk"
+      ],
+      "explanation": "It is often used for secure access to a company network from home."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Кој уред го засилува и го проширува Wi-Fi сигналот во голема куќа?",
+    "answer": "Засилувач (repeater)",
+    "wrong": [
+      "Скенер",
+      "Звучник",
+      "Огнен ѕид"
+    ],
+    "explanation": "Се поставува таму каде што сигналот од рутерот сè уште е добар.",
+    "en": {
+      "question": "Which device extends the Wi-Fi signal in a large house?",
+      "answer": "A repeater",
+      "wrong": [
+        "A scanner",
+        "A speaker",
+        "A firewall"
+      ],
+      "explanation": "It is placed where the router's signal is still good."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Која врска обично е постабилна за онлајн игри?",
+    "answer": "Мрежен кабел",
+    "wrong": [
+      "Wi-Fi од друга соба",
+      "Јавен Wi-Fi",
+      "Bluetooth"
+    ],
+    "explanation": "Кабелот има помало доцнење и нема пречки од ѕидови.",
+    "en": {
+      "question": "Which connection is usually more stable for online games?",
+      "answer": "A network cable",
+      "wrong": [
+        "Wi-Fi from another room",
+        "Public Wi-Fi",
+        "Bluetooth"
+      ],
+      "explanation": "A cable has lower delay and no interference from walls."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Што е топологија „ѕвезда“?",
+    "answer": "Сите уреди се поврзани со еден централен уред",
+    "wrong": [
+      "Уредите се поврзани во круг",
+      "Секој уред е поврзан со секој друг",
+      "Сите уреди се на еден долг кабел"
+    ],
+    "explanation": "Ако откаже централниот уред, престанува целата мрежа.",
+    "en": {
+      "question": "What is a \"star\" topology?",
+      "answer": "All devices connect to one central device",
+      "wrong": [
+        "Devices are connected in a circle",
+        "Every device connects to every other",
+        "All devices share one long cable"
+      ],
+      "explanation": "If the central device fails, the whole network stops."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Во топологија „ѕвезда“ се скина кабелот на еден компјутер. Што се случува?",
+    "answer": "Само тој компјутер останува без мрежа",
+    "wrong": [
+      "Престанува целата мрежа",
+      "Два соседни компјутери се исклучуваат",
+      "Рутерот се рестартира"
+    ],
+    "explanation": "Другите уреди имаат сопствени кабли до централниот уред.",
+    "en": {
+      "question": "In a star topology one computer's cable breaks. What happens?",
+      "answer": "Only that computer loses the network",
+      "wrong": [
+        "The whole network stops",
+        "Two neighbouring computers disconnect",
+        "The router restarts"
+      ],
+      "explanation": "The other devices have their own cables to the central device."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Филм од 4 GB се презема со 10 MB/s. Колку приближно трае?",
+    "answer": "7 минути",
+    "wrong": [
+      "40 секунди",
+      "40 минути",
+      "4 часа"
+    ],
+    "explanation": "4000 MB / 10 MB/s = 400 секунди, околу 6,7 минути.",
+    "en": {
+      "question": "A 4 GB film downloads at 10 MB/s. About how long does it take?",
+      "answer": "7 minutes",
+      "wrong": [
+        "40 seconds",
+        "40 minutes",
+        "4 hours"
+      ],
+      "explanation": "4000 MB / 10 MB/s = 400 seconds, about 6.7 minutes."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Која мрежа била претходник на интернетот?",
+    "answer": "ARPANET",
+    "wrong": [
+      "Facebook",
+      "Bluetooth",
+      "Windows"
+    ],
+    "explanation": "Првата порака била пратена во 1969 година меѓу два универзитета во Калифорнија.",
+    "en": {
+      "question": "Which network was the predecessor of the internet?",
+      "answer": "ARPANET",
+      "wrong": [
+        "Facebook",
+        "Bluetooth",
+        "Windows"
+      ],
+      "explanation": "The first message was sent in 1969 between two sites in California."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Како најголем дел од интернет-сообраќајот минува меѓу континентите?",
+    "answer": "Преку подморски кабли",
+    "wrong": [
+      "Преку сателити",
+      "Преку радио-антени",
+      "Преку авиони"
+    ],
+    "explanation": "Сателитите пренесуваат само мал дел од сообраќајот.",
+    "en": {
+      "question": "How does most internet traffic travel between continents?",
+      "answer": "Through undersea cables",
+      "wrong": [
+        "Through satellites",
+        "Through radio masts",
+        "Through aircraft"
+      ],
+      "explanation": "Satellites carry only a small share of the traffic."
+    }
+  },
+  {
+    "category": "Безбедност и решавање проблеми",
+    "question": "Што значи дека мрежата е „peer-to-peer“?",
+    "answer": "Уредите разменуваат податоци директно, без главен сервер",
+    "wrong": [
+      "Сите уреди имаат ист сопственик",
+      "Мрежата работи само во парови кабли",
+      "Само еден уред може да праќа"
+    ],
+    "explanation": "Така работат торентите: секој и презема и праќа делови.",
+    "en": {
+      "question": "What does it mean that a network is peer-to-peer?",
+      "answer": "Devices exchange data directly, without a main server",
+      "wrong": [
+        "All devices have the same owner",
+        "The network works only over paired cables",
+        "Only one device may send"
+      ],
+      "explanation": "Torrents work this way: everyone both downloads and sends pieces."
+    }
+  }
+]

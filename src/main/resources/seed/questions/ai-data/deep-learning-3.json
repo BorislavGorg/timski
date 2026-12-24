@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Внимание во длабочина",
+    "question": "Зошто скаларните производи кај вниманието се делат со √d?",
+    "answer": "Инаку softmax се заситува и градиентите се мали",
+    "wrong": [
+      "За броевите да станат цели",
+      "За секој токен да добие исто внимание",
+      "За да се намали бројот на параметри"
+    ],
+    "explanation": "Варијансата на производот расте со димензијата d.",
+    "en": {
+      "question": "Why are attention dot products divided by √d?",
+      "answer": "Otherwise softmax saturates and gradients become tiny",
+      "wrong": [
+        "So that the numbers become integers",
+        "So that each token gets equal attention",
+        "To reduce the number of parameters"
+      ],
+      "explanation": "The variance of the product grows with the dimension d."
+    }
+  },
+  {
+    "category": "Внимание во длабочина",
+    "question": "Прашање (1, 0), клучеви (2, 0) и (0, 3). Кои се скаларните производи?",
+    "answer": "2 и 0",
+    "wrong": [
+      "0 и 3",
+      "2 и 3",
+      "3 и 0"
+    ],
+    "explanation": "Првиот токен ќе добие поголема тежина.",
+    "en": {
+      "question": "Query (1, 0), keys (2, 0) and (0, 3). What are the dot products?",
+      "answer": "2 and 0",
+      "wrong": [
+        "0 and 3",
+        "2 and 3",
+        "3 and 0"
+      ],
+      "explanation": "The first token will get the larger weight."
+    }
+  },
+  {
+    "category": "Внимание во длабочина",
+    "question": "Модел има димензија 512 и 8 глави. Колкава е димензијата по глава?",
+    "answer": "64",
+    "wrong": [
+      "512",
+      "4096",
+      "8"
+    ],
+    "explanation": "512 / 8 = 64.",
+    "en": {
+      "question": "A model has dimension 512 and 8 heads. What is the dimension per head?",
+      "answer": "64",
+      "wrong": [
+        "512",
+        "4096",
+        "8"
+      ],
+      "explanation": "512 / 8 = 64."
+    }
+  },
+  {
+    "category": "Внимание во длабочина",
+    "question": "Која е користа од повеќе глави на внимание?",
+    "answer": "Секоја може да следи различен вид врска",
+    "wrong": [
+      "Секоја чита по еден збор од текстот",
+      "Моделот користи помалку меморија",
+      "Не е потребна обука"
+    ],
+    "explanation": "На пример, една следи граматика, а друга на кого се однесува заменката.",
+    "en": {
+      "question": "What is the benefit of multiple attention heads?",
+      "answer": "Each can track a different kind of relation",
+      "wrong": [
+        "Each reads one word of the text",
+        "The model uses less memory",
+        "No training is needed"
+      ],
+      "explanation": "One may follow grammar, another what a pronoun refers to."
+    }
+  },
+  {
+    "category": "Внимание во длабочина",
+    "question": "Матриците за прашање, клуч, вредност и излез се по 512 × 512, без поместувања. Колку параметри вкупно?",
+    "answer": "1 048 576",
+    "wrong": [
+      "262 144",
+      "2048",
+      "524 288"
+    ],
+    "explanation": "4 · 512² = 1 048 576.",
+    "en": {
+      "question": "The query, key, value and output matrices are 512 × 512 each, without biases. How many parameters in total?",
+      "answer": "1,048,576",
+      "wrong": [
+        "262,144",
+        "2048",
+        "524,288"
+      ],
+      "explanation": "4 · 512² = 1,048,576."
+    }
+  },
+  {
+    "category": "Внимание во длабочина",
+    "question": "Контекстот се зголемува 4 пати. Колку пати расте цената на целосното внимание?",
+    "answer": "16 пати",
+    "wrong": [
+      "4 пати",
+      "8 пати",
+      "2 пати"
+    ],
+    "explanation": "Цената е сразмерна на квадратот на должината.",
+    "en": {
+      "question": "The context grows 4 times. By how much does the cost of full attention rise?",
+      "answer": "16 times",
+      "wrong": [
+        "4 times",
+        "8 times",
+        "2 times"
+      ],
+      "explanation": "The cost is proportional to the square of the length."
+    }
+  },
+  {
+    "category": "Внимание во длабочина",
+    "question": "Што забрзува KV-кешот при создавање текст?",
+    "answer": "Клучевите и вредностите на старите токени не се пресметуваат пак",
+    "wrong": [
+      "Веќе создадените реченици се читаат од интернет",
+      "Секој токен се пресметува двапати за проверка",
+      "Тежините се чуваат на побавен диск"
+    ],
+    "explanation": "Цената е дополнителна меморија што расте со должината.",
+    "en": {
+      "question": "What does a KV cache speed up in text generation?",
+      "answer": "Keys and values of old tokens are not recomputed",
+      "wrong": [
+        "Previously generated sentences are read from the internet",
+        "Each token is computed twice as a check",
+        "Weights are kept on a slower disk"
+      ],
+      "explanation": "The price is extra memory that grows with length."
+    }
+  },
+  {
+    "category": "Внимание во длабочина",
+    "question": "Во вкрстено внимание (преведувач), од каде доаѓаат прашањата, а од каде клучевите?",
+    "answer": "Прашања од декодерот, клучеви од кодерот",
+    "wrong": [
+      "Прашања од кодерот, клучеви од декодерот",
+      "И двете од кодерот",
+      "И двете од корисникот"
+    ],
+    "explanation": "Така секој преведен збор „гледа“ во изворната реченица.",
+    "en": {
+      "question": "In cross-attention (a translator), where do queries and keys come from?",
+      "answer": "Queries from the decoder, keys from the encoder",
+      "wrong": [
+        "Queries from the encoder, keys from the decoder",
+        "Both from the encoder",
+        "Both from the user"
+      ],
+      "explanation": "Each translated word thus \"looks\" at the source sentence."
+    }
+  },
+  {
+    "category": "Внимание во длабочина",
+    "question": "Softmax врз резултати [0, −∞] дава:",
+    "answer": "[1, 0]",
+    "wrong": [
+      "[0, 1]",
+      "[0,5, 0,5]",
+      "[0, 0]"
+    ],
+    "explanation": "Затоа забранетите позиции се маскираат со −∞ пред softmax.",
+    "en": {
+      "question": "Softmax over scores [0, −∞] gives:",
+      "answer": "[1, 0]",
+      "wrong": [
+        "[0, 1]",
+        "[0.5, 0.5]",
+        "[0, 0]"
+      ],
+      "explanation": "That is why forbidden positions are masked with −∞ before softmax."
+    }
+  },
+  {
+    "category": "Напредни конволуции",
+    "question": "Разделива по длабочина конволуција: 32 влеза, 64 излеза, филтер 3 × 3, без поместувања. Колку тежини?",
+    "answer": "2336",
+    "wrong": [
+      "18 432",
+      "576",
+      "2048"
+    ],
+    "explanation": "32 · 9 + 32 · 64 = 288 + 2048, наспроти 18 432 кај обична.",
+    "en": {
+      "question": "Depthwise separable convolution: 32 inputs, 64 outputs, 3 × 3 filter, no biases. How many weights?",
+      "answer": "2336",
+      "wrong": [
+        "18,432",
+        "576",
+        "2048"
+      ],
+      "explanation": "32 · 9 + 32 · 64 = 288 + 2048, versus 18,432 for an ordinary one."
+    }
+  },
+  {
+    "category": "Напредни конволуции",
+    "question": "Проширена (dilated) конволуција 3 × 3 со растојание 2 опфаќа поле од:",
+    "answer": "5 × 5",
+    "wrong": [
+      "3 × 3",
+      "6 × 6",
+      "9 × 9"
+    ],
+    "explanation": "Бројот на тежини останува 9, а полето е 3 + 2 · 1 = 5.",
+    "en": {
+      "question": "A 3 × 3 convolution with dilation 2 covers a field of:",
+      "answer": "5 × 5",
+      "wrong": [
+        "3 × 3",
+        "6 × 6",
+        "9 × 9"
+      ],
+      "explanation": "The number of weights stays 9 and the field is 3 + 2 · 1 = 5."
+    }
+  },
+  {
+    "category": "Напредни конволуции",
+    "question": "Три слоја 3 × 3 наспроти еден 7 × 7 со C влезни и излезни канали. Кој има помалку тежини?",
+    "answer": "Трите 3 × 3: 27C² наспроти 49C²",
+    "wrong": [
+      "Едниот 7 × 7: 7C² наспроти 9C²",
+      "Имаат точно ист број",
+      "Зависи од големината на сликата"
+    ],
+    "explanation": "Полето е исто, а има и повеќе нелинеарности. Ова го користи VGG.",
+    "en": {
+      "question": "Three 3 × 3 layers versus one 7 × 7 with C input and output channels. Which has fewer weights?",
+      "answer": "The three 3 × 3: 27C² versus 49C²",
+      "wrong": [
+        "The single 7 × 7: 7C² versus 9C²",
+        "They have exactly the same number",
+        "It depends on the image size"
+      ],
+      "explanation": "The field is equal and there are more non-linearities. VGG uses this."
+    }
+  },
+  {
+    "category": "Напредни конволуции",
+    "question": "Што значи дека конволуцијата е еквиваријантна на поместување?",
+    "answer": "Поместен влез дава исто толку поместен излез",
+    "wrong": [
+      "Поместен влез дава секогаш ист излез",
+      "Влезот не смее да биде поместен",
+      "Филтерот се менува со поместувањето"
+    ],
+    "explanation": "Инваријантност, односно ист излез, даваат здружувањата.",
+    "en": {
+      "question": "What does it mean that convolution is translation-equivariant?",
+      "answer": "A shifted input gives an equally shifted output",
+      "wrong": [
+        "A shifted input always gives the same output",
+        "The input must not be shifted",
+        "The filter changes with the shift"
+      ],
+      "explanation": "Invariance, i.e. the same output, comes from pooling."
+    }
+  },
+  {
+    "category": "Напредни конволуции",
+    "question": "Што заменува глобалното средно здружување пред последниот слој?",
+    "answer": "Големи целосно поврзани слоеви",
+    "wrong": [
+      "Функцијата на загуба",
+      "Првата конволуција",
+      "Нормализацијата"
+    ],
+    "explanation": "Од 7 × 7 × 2048 остануваат само 2048 вредности.",
+    "en": {
+      "question": "What does global average pooling before the last layer replace?",
+      "answer": "Large fully connected layers",
+      "wrong": [
+        "The loss function",
+        "The first convolution",
+        "Normalisation"
+      ],
+      "explanation": "From 7 × 7 × 2048 only 2048 values remain."
+    }
+  },
+  {
+    "category": "Напредни конволуции",
+    "question": "Конволуција: влез 224, филтер 7, дополнување 3, чекор 2. Колкав е излезот (со заокружување надолу)?",
+    "answer": "112",
+    "wrong": [
+      "111",
+      "113",
+      "109"
+    ],
+    "explanation": "⌊(224 + 6 − 7) / 2⌋ + 1 = 111 + 1.",
+    "en": {
+      "question": "Convolution: input 224, filter 7, padding 3, stride 2. What is the output (rounding down)?",
+      "answer": "112",
+      "wrong": [
+        "111",
+        "113",
+        "109"
+      ],
+      "explanation": "⌊(224 + 6 − 7) / 2⌋ + 1 = 111 + 1."
+    }
+  },
+  {
+    "category": "Генеративни модели",
+    "question": "Кога GAN е во рамнотежа, што дава идеалниот дискриминатор за секоја слика?",
+    "answer": "0,5",
+    "wrong": [
+      "1",
+      "0",
+      "0,99"
+    ],
+    "explanation": "Не може да разликува вистински од создадени примери.",
+    "en": {
+      "question": "When a GAN is at equilibrium, what does the ideal discriminator output for each image?",
+      "answer": "0.5",
+      "wrong": [
+        "1",
+        "0",
+        "0.99"
+      ],
+      "explanation": "It cannot tell real from generated examples."
+    }
+  },
+  {
+    "category": "Генеративни модели",
+    "question": "Што предвидува мрежата кај типичен дифузен модел (DDPM)?",
+    "answer": "Шумот додаден на сликата",
+    "wrong": [
+      "Класата на сликата",
+      "Бројот на пиксели",
+      "Името на авторот"
+    ],
+    "explanation": "Со предвидениот шум сликата се чисти чекор по чекор.",
+    "en": {
+      "question": "What does the network predict in a typical diffusion model (DDPM)?",
+      "answer": "The noise added to the image",
+      "wrong": [
+        "The image's class",
+        "The number of pixels",
+        "The author's name"
+      ],
+      "explanation": "With the predicted noise the image is cleaned step by step."
+    }
+  },
+  {
+    "category": "Генеративни модели",
+    "question": "Зошто латентната дифузија (Stable Diffusion) е побрза?",
+    "answer": "Шумот се отстранува во компресиран простор",
+    "wrong": [
+      "Користи само еден чекор секогаш",
+      "Ги прескокнува темните бои",
+      "Не користи невронска мрежа"
+    ],
+    "explanation": "Автоенкодер ја враќа сликата во полна големина на крај.",
+    "en": {
+      "question": "Why is latent diffusion (Stable Diffusion) faster?",
+      "answer": "Noise is removed in a compressed space",
+      "wrong": [
+        "It always uses only one step",
+        "It skips dark colours",
+        "It uses no neural network"
+      ],
+      "explanation": "An autoencoder restores the image to full size at the end."
+    }
+  },
+  {
+    "category": "Генеративни модели",
+    "question": "Во насочување без класификатор: ε = ε₀ + s(ε₁ − ε₀). Што прави поголемо s?",
+    "answer": "Посилно го следи текстот, но со помала разновидност",
+    "wrong": [
+      "Создава слика без никаква врска со текстот",
+      "Го намалува бројот на бои на две",
+      "Ја враќа почетната слика од обуката"
+    ],
+    "explanation": "ε₀ е предвидување без текст, а ε₁ со текст.",
+    "en": {
+      "question": "In classifier-free guidance ε = ε₀ + s(ε₁ − ε₀). What does a larger s do?",
+      "answer": "Follows the text more strongly, with less variety",
+      "wrong": [
+        "Creates an image unrelated to the text",
+        "Reduces the number of colours to two",
+        "Returns the original training image"
+      ],
+      "explanation": "ε₀ is the prediction without text, ε₁ with text."
+    }
+  },
+  {
+    "category": "Генеративни модели",
+    "question": "Од кои два дела се состои загубата на VAE?",
+    "answer": "Грешка на реконструкција и KL-дивергенција",
+    "wrong": [
+      "Прецизност и одѕив",
+      "Загуба на генератор и дискриминатор",
+      "Пресек и унија"
+    ],
+    "explanation": "KL-делот го држи скриениот простор близу до нормална распределба.",
+    "en": {
+      "question": "Which two parts make up a VAE's loss?",
+      "answer": "Reconstruction error and KL divergence",
+      "wrong": [
+        "Precision and recall",
+        "Generator and discriminator loss",
+        "Intersection and union"
+      ],
+      "explanation": "The KL part keeps the latent space close to a normal distribution."
+    }
+  },
+  {
+    "category": "Генеративни модели",
+    "question": "Помал FID значи:",
+    "answer": "создадените слики се послични на вистинските",
+    "wrong": [
+      "сликите се со помала резолуција",
+      "обуката траела пократко",
+      "моделот има помалку параметри"
+    ],
+    "explanation": "FID ги споредува распределбите на карактеристики.",
+    "en": {
+      "question": "A lower FID means:",
+      "answer": "generated images are more similar to real ones",
+      "wrong": [
+        "images have a lower resolution",
+        "training took less time",
+        "the model has fewer parameters"
+      ],
+      "explanation": "FID compares feature distributions."
+    }
+  },
+  {
+    "category": "Самонадгледувано учење",
+    "question": "Како BERT учи без рачно означени податоци?",
+    "answer": "Погодува сокриени зборови во реченици",
+    "wrong": [
+      "Добива оценка од уредник за секоја реченица",
+      "Преведува речник од два јазика",
+      "Гледа слики со опис од луѓе"
+    ],
+    "explanation": "Точниот одговор е веќе во текстот.",
+    "en": {
+      "question": "How does BERT learn without hand-labelled data?",
+      "answer": "It guesses masked words in sentences",
+      "wrong": [
+        "It gets an editor's grade for each sentence",
+        "It translates a bilingual dictionary",
+        "It looks at pictures described by people"
+      ],
+      "explanation": "The correct answer is already in the text."
+    }
+  },
+  {
+    "category": "Самонадгледувано учење",
+    "question": "Што учи контрастното учење (SimCLR)?",
+    "answer": "Две верзии на иста слика да имаат блиски вектори",
+    "wrong": [
+      "Секоја слика да има ист вектор",
+      "Да се зголеми контрастот на екранот",
+      "Да се одреди датумот на фотографијата"
+    ],
+    "explanation": "Различни слики се раздалечуваат.",
+    "en": {
+      "question": "What does contrastive learning (SimCLR) teach?",
+      "answer": "Two versions of one image should have close vectors",
+      "wrong": [
+        "Every image should have the same vector",
+        "To increase the screen's contrast",
+        "To determine a photo's date"
+      ],
+      "explanation": "Different images are pushed apart."
+    }
+  },
+  {
+    "category": "Самонадгледувано учење",
+    "question": "На што е обучен моделот CLIP?",
+    "answer": "Парови од слика и текст",
+    "wrong": [
+      "Само на рачно напишани цифри",
+      "Снимки од говор на сто јазици",
+      "Партии од видеоигри"
+    ],
+    "explanation": "Затоа може да класифицира по опис, без нова обука.",
+    "en": {
+      "question": "What was the CLIP model trained on?",
+      "answer": "Pairs of image and text",
+      "wrong": [
+        "Only handwritten digits",
+        "Speech recordings in a hundred languages",
+        "Video game matches"
+      ],
+      "explanation": "It can therefore classify from a description without new training."
+    }
+  },
+  {
+    "category": "Самонадгледувано учење",
+    "question": "Со CLIP сакаш да класифицираш птици без ниту еден означен пример. Како?",
+    "answer": "Ги споредувам векторите на сликата и на описите",
+    "wrong": [
+      "Прво означувам 10 000 птици рачно",
+      "Обучувам нов модел од почеток",
+      "Ја бирам секогаш првата класа"
+    ],
+    "explanation": "Се избира описот со најголема сличност (zero-shot).",
+    "en": {
+      "question": "You want to classify birds with CLIP without any labelled example. How?",
+      "answer": "Compare the image vector with the description vectors",
+      "wrong": [
+        "First label 10,000 birds by hand",
+        "Train a new model from scratch",
+        "Always choose the first class"
+      ],
+      "explanation": "The most similar description is chosen (zero-shot)."
+    }
+  },
+  {
+    "category": "Скалирање и ефикасност",
+    "question": "Модел има 7 милијарди параметри по 2 бајта. Колку меморија зафаќаат тежините?",
+    "answer": "14 GB",
+    "wrong": [
+      "7 GB",
+      "3,5 GB",
+      "28 GB"
+    ],
+    "explanation": "7 · 10⁹ · 2 = 14 · 10⁹ бајти.",
+    "en": {
+      "question": "A model has 7 billion parameters of 2 bytes each. How much memory do the weights take?",
+      "answer": "14 GB",
+      "wrong": [
+        "7 GB",
+        "3.5 GB",
+        "28 GB"
+      ],
+      "explanation": "7 · 10⁹ · 2 = 14 · 10⁹ bytes."
+    }
+  },
+  {
+    "category": "Скалирање и ефикасност",
+    "question": "Истиот модел со 4-битна квантизација зафаќа околу:",
+    "answer": "3,5 GB",
+    "wrong": [
+      "14 GB",
+      "1 GB",
+      "28 GB"
+    ],
+    "explanation": "4 бита се половина бајт.",
+    "en": {
+      "question": "The same model with 4-bit quantisation takes about:",
+      "answer": "3.5 GB",
+      "wrong": [
+        "14 GB",
+        "1 GB",
+        "28 GB"
+      ],
+      "explanation": "4 bits are half a byte."
+    }
+  },
+  {
+    "category": "Скалирање и ефикасност",
+    "question": "LoRA со ранг 8 на матрица 4096 × 4096. Колку нови тежини се учат?",
+    "answer": "65 536",
+    "wrong": [
+      "16 777 216",
+      "32 768",
+      "4096"
+    ],
+    "explanation": "2 · 4096 · 8 = 65 536, околу 0,4% од матрицата.",
+    "en": {
+      "question": "LoRA of rank 8 on a 4096 × 4096 matrix. How many new weights are trained?",
+      "answer": "65,536",
+      "wrong": [
+        "16,777,216",
+        "32,768",
+        "4096"
+      ],
+      "explanation": "2 · 4096 · 8 = 65,536, about 0.4% of the matrix."
+    }
+  },
+  {
+    "category": "Скалирање и ефикасност",
+    "question": "Што е идејата кај „мешавина од експерти“ (MoE)?",
+    "answer": "За секој токен работат само неколку од многуте експерти",
+    "wrong": [
+      "Повеќе луѓе рачно ги проверуваат одговорите",
+      "Сите експерти секогаш работат на секој токен",
+      "Секој експерт е посебна компанија"
+    ],
+    "explanation": "Капацитетот е голем, а пресметките по токен се помали.",
+    "en": {
+      "question": "What is the idea behind a mixture of experts (MoE)?",
+      "answer": "Only a few of the many experts process each token",
+      "wrong": [
+        "Several people check the answers by hand",
+        "All experts always process every token",
+        "Each expert is a separate company"
+      ],
+      "explanation": "Capacity is large while the computation per token is smaller."
+    }
+  },
+  {
+    "category": "Скалирање и ефикасност",
+    "question": "Што покажа законот за скалирање Chinchilla (2022)?",
+    "answer": "Податоците треба да растат заедно со големината на моделот",
+    "wrong": [
+      "Поголем модел секогаш бара помалку податоци",
+      "Бројот на слоеви е единствениот важен фактор",
+      "Квалитетот не зависи од бројот на токени"
+    ],
+    "explanation": "Многу големи модели биле обучени на премалку токени.",
+    "en": {
+      "question": "What did the Chinchilla scaling law (2022) show?",
+      "answer": "Data should grow together with model size",
+      "wrong": [
+        "A larger model always needs less data",
+        "The number of layers is the only factor that matters",
+        "Quality does not depend on the number of tokens"
+      ],
+      "explanation": "Many large models had been trained on too few tokens."
+    }
+  },
+  {
+    "category": "Скалирање и ефикасност",
+    "question": "Како шпекулативното декодирање забрзува голем модел?",
+    "answer": "Мал модел предлага токени, а големиот ги проверува заедно",
+    "wrong": [
+      "Големиот модел прескокнува секој втор токен",
+      "Корисникот го избира следниот токен рачно",
+      "Одговорот се чита од претходни разговори"
+    ],
+    "explanation": "Резултатот останува ист како кај големиот модел.",
+    "en": {
+      "question": "How does speculative decoding speed up a large model?",
+      "answer": "A small model proposes tokens and the large one verifies them together",
+      "wrong": [
+        "The large model skips every second token",
+        "The user picks the next token by hand",
+        "The answer is read from earlier conversations"
+      ],
+      "explanation": "The result stays the same as the large model's."
+    }
+  },
+  {
+    "category": "Скалирање и ефикасност",
+    "question": "Модел се обучува на 4 картички, секоја со иста копија и друг дел податоци. Како се вика тоа?",
+    "answer": "Паралелизам на податоци",
+    "wrong": [
+      "Паралелизам на модел",
+      "Дестилација",
+      "Квантизација"
+    ],
+    "explanation": "Градиентите се усреднуваат по секој чекор.",
+    "en": {
+      "question": "A model is trained on 4 cards, each with the same copy and different data. What is it called?",
+      "answer": "Data parallelism",
+      "wrong": [
+        "Model parallelism",
+        "Distillation",
+        "Quantisation"
+      ],
+      "explanation": "Gradients are averaged after each step."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Мрежа за рендген има 98% во болница А, а 70% во болница Б. Што е најверојатно?",
+    "answer": "Моделот научил особини на апаратот од болница А",
+    "wrong": [
+      "Пациентите во болница Б се поздрави од сите други",
+      "Рендгенот не може да се користи со мрежи",
+      "Точноста секогаш опаѓа по еден ден"
+    ],
+    "explanation": "Ова е промена на доменот; потребни се податоци од повеќе болници.",
+    "en": {
+      "question": "An X-ray network scores 98% at hospital A but 70% at hospital B. What is most likely?",
+      "answer": "The model learned traits of hospital A's machine",
+      "wrong": [
+        "Patients at hospital B are healthier than all others",
+        "X-rays cannot be used with networks",
+        "Accuracy always falls after one day"
+      ],
+      "explanation": "This is domain shift; data from several hospitals is needed."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Преведувач при обука секогаш го добива точниот претходен збор, а при употреба својот. Како се вика обуката?",
+    "answer": "Форсирање од учителот (teacher forcing)",
+    "wrong": [
+      "Учење со поттикнување",
+      "Самонадгледувано групирање",
+      "Рано запирање"
+    ],
+    "explanation": "При употреба малите грешки може да се натрупаат.",
+    "en": {
+      "question": "In training a translator always gets the correct previous word, in use its own. What is this training called?",
+      "answer": "Teacher forcing",
+      "wrong": [
+        "Reinforcement learning",
+        "Self-supervised clustering",
+        "Early stopping"
+      ],
+      "explanation": "In use small errors may accumulate."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Зошто кај откривање објекти се користи фокусна загуба (focal loss)?",
+    "answer": "Позадината ја има многу почесто од објектите",
+    "wrong": [
+      "Сликите се заматени и не се во фокус",
+      "Бројот на класи не е познат однапред",
+      "Рамките мора да се квадратни"
+    ],
+    "explanation": "Лесните примери добиваат помала тежина.",
+    "en": {
+      "question": "Why is focal loss used in object detection?",
+      "answer": "Background is far more frequent than objects",
+      "wrong": [
+        "Images are blurred and out of focus",
+        "The number of classes is not known in advance",
+        "Boxes must be square"
+      ],
+      "explanation": "Easy examples get less weight."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Мрежа со BatchNorm добро учи, но со група 1 при употреба дава бесмислици. Што е заборавено?",
+    "answer": "`model.eval()`",
+    "wrong": [
+      "`optimizer.step()`",
+      "`loss.backward()`",
+      "`model.train()`"
+    ],
+    "explanation": "Во режим за употреба се користат запаметените просеци.",
+    "en": {
+      "question": "A BatchNorm network trains well but gives nonsense with batch size 1 in use. What was forgotten?",
+      "answer": "`model.eval()`",
+      "wrong": [
+        "`optimizer.step()`",
+        "`loss.backward()`",
+        "`model.train()`"
+      ],
+      "explanation": "In inference mode the stored averages are used."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Моделот ги меша лево и десно свртените стрелки. Која причина е најверојатна?",
+    "answer": "Во обуката сликите се превртувани хоризонтално",
+    "wrong": [
+      "Филтрите се со непарна големина",
+      "Стрелките имаат премалку бои",
+      "Моделот има премногу канали на влезот"
+    ],
+    "explanation": "Превртувањето ја менува ознаката, па не смее да се користи тука.",
+    "en": {
+      "question": "A model confuses left and right arrows. Which cause is most likely?",
+      "answer": "Training images were flipped horizontally",
+      "wrong": [
+        "The filters have an odd size",
+        "The arrows have too few colours",
+        "The model has too many input channels"
+      ],
+      "explanation": "Flipping changes the label, so it must not be used here."
+    }
+  },
+  {
+    "category": "Анализа на проблеми",
+    "question": "Што е погрешно ако тест-сликите се нормализирани со сопствен просек, а не со оној од обуката?",
+    "answer": "Моделот добива влез во друга скала од научената",
+    "wrong": [
+      "Сликите стануваат премногу големи за дискот",
+      "Бројот на класи автоматски се удвојува",
+      "Тежините се менуваат при тестирање"
+    ],
+    "explanation": "Истите параметри на подготовка важат и при употреба.",
+    "en": {
+      "question": "What is wrong if test images are normalised with their own mean rather than the training one?",
+      "answer": "The model gets input on a different scale than it learned",
+      "wrong": [
+        "The images become too large for the disk",
+        "The number of classes doubles automatically",
+        "The weights change during testing"
+      ],
+      "explanation": "The same preparation parameters apply in use."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Што печати кодот?\n```\nq = torch.randn(2, 5, 64)\nk = torch.randn(2, 7, 64)\nprint((q @ k.transpose(1, 2)).shape)\n```",
+    "answer": "`[2, 5, 7]`",
+    "wrong": [
+      "`[2, 7, 5]`",
+      "`[2, 5, 64]`",
+      "`[2, 64, 64]`"
+    ],
+    "explanation": "За секое од 5 прашања има резултат кон 7 клучеви.",
+    "en": {
+      "question": "What does the code print?\n```\nq = torch.randn(2, 5, 64)\nk = torch.randn(2, 7, 64)\nprint((q @ k.transpose(1, 2)).shape)\n```",
+      "answer": "`[2, 5, 7]`",
+      "wrong": [
+        "`[2, 7, 5]`",
+        "`[2, 5, 64]`",
+        "`[2, 64, 64]`"
+      ],
+      "explanation": "Each of the 5 queries has a score for 7 keys."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Која е маската за авторегресивно внимание?\n```\ntorch.tril(torch.ones(3, 3))\n```",
+    "answer": "Долен триаголник: секој токен гледа назад и во себе",
+    "wrong": [
+      "Горен триаголник: секој токен гледа само напред",
+      "Полна матрица: сите гледаат сè",
+      "Дијагонала: секој гледа само во себе"
+    ],
+    "explanation": "`tril` ги задржува елементите на и под дијагоналата.",
+    "en": {
+      "question": "Which mask for autoregressive attention does this create?\n```\ntorch.tril(torch.ones(3, 3))\n```",
+      "answer": "Lower triangle: each token looks back and at itself",
+      "wrong": [
+        "Upper triangle: each token looks only ahead",
+        "Full matrix: everyone sees everything",
+        "Diagonal: each sees only itself"
+      ],
+      "explanation": "`tril` keeps the elements on and below the diagonal."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Каде е грешката?\n```\nfor x, y in loader:\n    loss = loss_fn(net(x), y)\n    loss.backward()\n    opt.step()\n```",
+    "answer": "Недостига `opt.zero_grad()`",
+    "wrong": [
+      "`backward` треба пред пресметката на загубата",
+      "`loader` не може да се користи во циклус",
+      "`opt.step()` треба да се повика двапати"
+    ],
+    "explanation": "Градиентите се натрупуваат од претходните групи.",
+    "en": {
+      "question": "Where is the error?\n```\nfor x, y in loader:\n    loss = loss_fn(net(x), y)\n    loss.backward()\n    opt.step()\n```",
+      "answer": "`opt.zero_grad()` is missing",
+      "wrong": [
+        "`backward` should precede computing the loss",
+        "`loader` cannot be used in a loop",
+        "`opt.step()` should be called twice"
+      ],
+      "explanation": "Gradients accumulate from earlier batches."
+    }
+  },
+  {
+    "category": "Анализа на код",
+    "question": "Меморијата расте со секој чекор: `total += loss`. Зошто?",
+    "answer": "Се чува целиот граф на пресметки за секоја загуба",
+    "wrong": [
+      "Бројот `total` зафаќа сè повеќе цифри",
+      "Групите се копираат на дискот",
+      "Python не може да собира тензори"
+    ],
+    "explanation": "Решение: `total += loss.item()`.",
+    "en": {
+      "question": "Memory grows each step with `total += loss`. Why?",
+      "answer": "The whole computation graph is kept for every loss",
+      "wrong": [
+        "The number `total` takes more and more digits",
+        "Batches are copied to disk",
+        "Python cannot add tensors"
+      ],
+      "explanation": "Fix: `total += loss.item()`."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи во длабочина",
+    "question": "Кај RNN градиентот низ T чекори содржи Wᵀ. Што се случува ако најголемата сопствена вредност на W е 1,5 (линеарен случај)?",
+    "answer": "Експлодира",
+    "wrong": [
+      "Исчезнува",
+      "Останува точно 1",
+      "Станува негативен"
+    ],
+    "explanation": "1,5⁵⁰ е околу 6 · 10⁸.",
+    "en": {
+      "question": "In an RNN the gradient through T steps contains a power of W. What happens if W's largest eigenvalue is 1.5 (linear case)?",
+      "answer": "It explodes",
+      "wrong": [
+        "It vanishes",
+        "It stays exactly 1",
+        "It becomes negative"
+      ],
+      "explanation": "1.5⁵⁰ is about 6 · 10⁸."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи во длабочина",
+    "question": "Зошто клетката на LSTM подобро го пренесува градиентот?",
+    "answer": "Состојбата се ажурира со собирање, а не само со множење",
+    "wrong": [
+      "Градиентот се пресметува само за последниот збор",
+      "Тежините се еднакви на нула",
+      "Секоја порта секогаш е целосно отворена"
+    ],
+    "explanation": "c = f · c₋₁ + i · c̃; кога f е блиску до 1, информацијата тече непречено.",
+    "en": {
+      "question": "Why does the LSTM cell carry gradients better?",
+      "answer": "The state is updated by addition, not only multiplication",
+      "wrong": [
+        "The gradient is computed only for the last word",
+        "The weights are equal to zero",
+        "Every gate is always fully open"
+      ],
+      "explanation": "c = f · c₋₁ + i · c̃; when f is near 1 information flows freely."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи во длабочина",
+    "question": "Зошто кај LSTM поместувањето на портата за заборавање често се иницијализира на 1?",
+    "answer": "За мрежата на почетокот да памети",
+    "wrong": [
+      "За мрежата на почетокот сè да заборава",
+      "За излезот да биде веројатност",
+      "За да се намали бројот на параметри"
+    ],
+    "explanation": "Сигмоидот тогаш е поблиску до 1.",
+    "en": {
+      "question": "Why is an LSTM's forget gate bias often initialised to 1?",
+      "answer": "So that the network remembers at the start",
+      "wrong": [
+        "So that the network forgets everything at first",
+        "So that the output is a probability",
+        "To reduce the number of parameters"
+      ],
+      "explanation": "The sigmoid is then closer to 1."
+    }
+  },
+  {
+    "category": "Рекурентни мрежи во длабочина",
+    "question": "Скриена состојба 128, влез 64, обична RNN со едно поместување. Колку параметри има клетката?",
+    "answer": "24 704",
+    "wrong": [
+      "24 576",
+      "8192",
+      "192"
+    ],
+    "explanation": "128 · 64 + 128 · 128 + 128 = 24 704.",
+    "en": {
+      "question": "Hidden state 128, input 64, a plain RNN with one bias. How many parameters does the cell have?",
+      "answer": "24,704",
+      "wrong": [
+        "24,576",
+        "8192",
+        "192"
+      ],
+      "explanation": "128 · 64 + 128 · 128 + 128 = 24,704."
+    }
+  },
+  {
+    "category": "Откривање објекти",
+    "question": "Рамка A е (0, 0)–(4, 4), рамка B е (2, 2)–(6, 6). Колкав е IoU?",
+    "answer": "4/28 ≈ 0,14",
+    "wrong": [
+      "4/32 ≈ 0,13",
+      "4/16 = 0,25",
+      "16/28 ≈ 0,57"
+    ],
+    "explanation": "Пресекот е 2 · 2 = 4, а унијата 16 + 16 − 4 = 28.",
+    "en": {
+      "question": "Box A is (0, 0)–(4, 4), box B is (2, 2)–(6, 6). What is the IoU?",
+      "answer": "4/28 ≈ 0.14",
+      "wrong": [
+        "4/32 ≈ 0.13",
+        "4/16 = 0.25",
+        "16/28 ≈ 0.57"
+      ],
+      "explanation": "The intersection is 2 · 2 = 4 and the union 16 + 16 − 4 = 28."
+    }
+  },
+  {
+    "category": "Откривање објекти",
+    "question": "Што мери mAP@0.5 при откривање објекти?",
+    "answer": "Просечна прецизност по класи, со погодок ако IoU ≥ 0,5",
+    "wrong": [
+      "Дел од сликите со точно пола објект",
+      "Просечна брзина на 0,5 слики во секунда",
+      "Точност кога половина од податоците недостасуваат"
+    ],
+    "explanation": "Ја зема предвид и класата и положбата на рамката.",
+    "en": {
+      "question": "What does mAP@0.5 measure in object detection?",
+      "answer": "Mean average precision over classes, a hit if IoU ≥ 0.5",
+      "wrong": [
+        "The share of images with exactly half an object",
+        "The average speed at 0.5 images per second",
+        "Accuracy when half the data is missing"
+      ],
+      "explanation": "It accounts for both the class and the box position."
+    }
+  },
+  {
+    "category": "Откривање објекти",
+    "question": "По NMS со праг 0,5 имаме рамки со сигурност 0,9 и 0,8 и меѓусебен IoU 0,7. Што останува?",
+    "answer": "Само рамката со 0,9",
+    "wrong": [
+      "Само рамката со 0,8",
+      "И двете рамки",
+      "Ниту една рамка"
+    ],
+    "explanation": "Втората премногу се преклопува со посигурната.",
+    "en": {
+      "question": "NMS with threshold 0.5: boxes with confidence 0.9 and 0.8 and mutual IoU 0.7. What remains?",
+      "answer": "Only the 0.9 box",
+      "wrong": [
+        "Only the 0.8 box",
+        "Both boxes",
+        "Neither box"
+      ],
+      "explanation": "The second overlaps too much with the more confident one."
+    }
+  },
+  {
+    "category": "Откривање објекти",
+    "question": "Што користи DETR наместо рачно зададени рамки-сидра?",
+    "answer": "Трансформер со научени прашања за објекти",
+    "wrong": [
+      "Табела со сите можни големини на рамки",
+      "Дрво на одлуки за секој пиксел",
+      "Внес на рамките од корисникот"
+    ],
+    "explanation": "Предвидувањата се спаруваат со вистинските објекти еден на еден.",
+    "en": {
+      "question": "What does DETR use instead of hand-set anchor boxes?",
+      "answer": "A transformer with learned object queries",
+      "wrong": [
+        "A table of all possible box sizes",
+        "A decision tree for each pixel",
+        "Boxes entered by the user"
+      ],
+      "explanation": "Predictions are matched one-to-one with true objects."
+    }
+  }
+]

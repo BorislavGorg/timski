@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Функции на почеток",
+    "question": "f(x) = 3x − 2. Колку е f(4)?",
+    "answer": "10",
+    "wrong": [
+      "12",
+      "14",
+      "5"
+    ],
+    "explanation": "3 · 4 − 2.",
+    "en": {
+      "question": "f(x) = 3x − 2. What is f(4)?",
+      "answer": "10",
+      "wrong": [
+        "12",
+        "14",
+        "5"
+      ],
+      "explanation": "3 · 4 − 2."
+    }
+  },
+  {
+    "category": "Функции на почеток",
+    "question": "f(x) = x². Колку е f(−5)?",
+    "answer": "25",
+    "wrong": [
+      "−25",
+      "10",
+      "−10"
+    ],
+    "explanation": "Квадрат на негативен број е позитивен.",
+    "en": {
+      "question": "f(x) = x². What is f(−5)?",
+      "answer": "25",
+      "wrong": [
+        "−25",
+        "10",
+        "−10"
+      ],
+      "explanation": "The square of a negative number is positive."
+    }
+  },
+  {
+    "category": "Функции на почеток",
+    "question": "За кое x функцијата f(x) = 2x − 8 има вредност 0?",
+    "answer": "4",
+    "wrong": [
+      "−4",
+      "8",
+      "0"
+    ],
+    "explanation": "2x = 8.",
+    "en": {
+      "question": "For which x does f(x) = 2x − 8 equal 0?",
+      "answer": "4",
+      "wrong": [
+        "−4",
+        "8",
+        "0"
+      ],
+      "explanation": "2x = 8."
+    }
+  },
+  {
+    "category": "Функции на почеток",
+    "question": "Како се вика функција чиј график е права?",
+    "answer": "Линеарна",
+    "wrong": [
+      "Квадратна",
+      "Експоненцијална",
+      "Периодична"
+    ],
+    "explanation": "Општ облик: y = kx + n.",
+    "en": {
+      "question": "What is a function whose graph is a straight line called?",
+      "answer": "Linear",
+      "wrong": [
+        "Quadratic",
+        "Exponential",
+        "Periodic"
+      ],
+      "explanation": "Its general form is y = kx + n."
+    }
+  },
+  {
+    "category": "Функции на почеток",
+    "question": "Што е график на y = x²?",
+    "answer": "Парабола",
+    "wrong": [
+      "Права",
+      "Кружница",
+      "Хипербола"
+    ],
+    "explanation": "Темето е во координатниот почеток.",
+    "en": {
+      "question": "What is the graph of y = x²?",
+      "answer": "A parabola",
+      "wrong": [
+        "A straight line",
+        "A circle",
+        "A hyperbola"
+      ],
+      "explanation": "Its vertex is at the origin."
+    }
+  },
+  {
+    "category": "Функции на почеток",
+    "question": "Функција е растечка ако при зголемување на x:",
+    "answer": "y се зголемува",
+    "wrong": [
+      "y се намалува",
+      "y останува 0",
+      "x се намалува"
+    ],
+    "explanation": "Графикот се качува гледано одлево надесно.",
+    "en": {
+      "question": "A function is increasing if, as x grows:",
+      "answer": "y grows",
+      "wrong": [
+        "y falls",
+        "y stays 0",
+        "x falls"
+      ],
+      "explanation": "Its graph climbs from left to right."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Кон што се приближува 1/n кога n станува многу голем?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "Бесконечно",
+      "n"
+    ],
+    "explanation": "1/10, 1/100, 1/1000 …",
+    "en": {
+      "question": "What does 1/n approach as n becomes very large?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "Infinity",
+        "n"
+      ],
+      "explanation": "1/10, 1/100, 1/1000 …"
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Колку е границата на x + 3 кога x се приближува кон 2?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "2",
+      "6"
+    ],
+    "explanation": "Функцијата е непрекината, па само заменуваме.",
+    "en": {
+      "question": "What is the limit of x + 3 as x approaches 2?",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "2",
+        "6"
+      ],
+      "explanation": "The function is continuous, so we just substitute."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Кон што се стремат 0,9; 0,99; 0,999; …?",
+    "answer": "1",
+    "wrong": [
+      "0,9",
+      "0",
+      "10"
+    ],
+    "explanation": "Разликата до 1 станува сè помала.",
+    "en": {
+      "question": "What do 0.9, 0.99, 0.999, … tend to?",
+      "answer": "1",
+      "wrong": [
+        "0.9",
+        "0",
+        "10"
+      ],
+      "explanation": "The gap to 1 keeps shrinking."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Што описно значи „граница на функција во точка“?",
+    "answer": "Вредноста на која функцијата ѝ се приближува",
+    "wrong": [
+      "Најголемата вредност што воопшто ја има",
+      "Крајот на листот на кој е нацртана",
+      "Бројот на пресеци со оската"
+    ],
+    "explanation": "Во самата точка функцијата може и да не е дефинирана.",
+    "en": {
+      "question": "What does \"the limit of a function at a point\" mean informally?",
+      "answer": "The value the function gets close to",
+      "wrong": [
+        "The greatest value it ever takes",
+        "The edge of the paper it is drawn on",
+        "The number of axis crossings"
+      ],
+      "explanation": "The function need not even be defined at the point."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Колку е границата на x² кога x се приближува кон 3?",
+    "answer": "9",
+    "wrong": [
+      "6",
+      "3",
+      "0"
+    ],
+    "explanation": "3² = 9.",
+    "en": {
+      "question": "What is the limit of x² as x approaches 3?",
+      "answer": "9",
+      "wrong": [
+        "6",
+        "3",
+        "0"
+      ],
+      "explanation": "3² = 9."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Функција чиј график се црта без кревање на моливот е:",
+    "answer": "непрекината",
+    "wrong": [
+      "парна",
+      "обратна",
+      "случајна"
+    ],
+    "explanation": "Нема скокови ни дупки.",
+    "en": {
+      "question": "A function whose graph is drawn without lifting the pencil is:",
+      "answer": "continuous",
+      "wrong": [
+        "even",
+        "inverse",
+        "random"
+      ],
+      "explanation": "It has no jumps or holes."
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Што се случува со 5/x кога x се приближува кон 0 од десно?",
+    "answer": "Расте без граница",
+    "wrong": [
+      "Станува 5",
+      "Станува 0",
+      "Станува −5"
+    ],
+    "explanation": "5/0,1 = 50, 5/0,01 = 500 …",
+    "en": {
+      "question": "What happens to 5/x as x approaches 0 from the right?",
+      "answer": "It grows without bound",
+      "wrong": [
+        "It becomes 5",
+        "It becomes 0",
+        "It becomes −5"
+      ],
+      "explanation": "5/0.1 = 50, 5/0.01 = 500 …"
+    }
+  },
+  {
+    "category": "Граници",
+    "question": "Низата е 2, 2, 2, 2, … Која ѝ е границата?",
+    "answer": "2",
+    "wrong": [
+      "0",
+      "1",
+      "Нема граница"
+    ],
+    "explanation": "Постојаната низа веќе е во својата граница.",
+    "en": {
+      "question": "A sequence is 2, 2, 2, 2, … What is its limit?",
+      "answer": "2",
+      "wrong": [
+        "0",
+        "1",
+        "It has no limit"
+      ],
+      "explanation": "A constant sequence is already at its limit."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Што мери изводот на функција?",
+    "answer": "Брзината на промена",
+    "wrong": [
+      "Вкупната вредност",
+      "Бројот на нули",
+      "Растојанието до оската"
+    ],
+    "explanation": "На пример, брзината е извод на патот.",
+    "en": {
+      "question": "What does the derivative of a function measure?",
+      "answer": "Its rate of change",
+      "wrong": [
+        "Its total value",
+        "Its number of zeros",
+        "Its distance to the axis"
+      ],
+      "explanation": "For example, velocity is the derivative of position."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Што е изводот геометриски?",
+    "answer": "Наклон на тангентата",
+    "wrong": [
+      "Плоштина под кривата",
+      "Должина на кривата",
+      "Најниската точка"
+    ],
+    "explanation": "Тангентата ја допира кривата во таа точка.",
+    "en": {
+      "question": "What is a derivative geometrically?",
+      "answer": "The slope of the tangent",
+      "wrong": [
+        "The area under the curve",
+        "The length of the curve",
+        "The lowest point"
+      ],
+      "explanation": "The tangent touches the curve at that point."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е изводот на постојаната функција f(x) = 7?",
+    "answer": "0",
+    "wrong": [
+      "7",
+      "1",
+      "7x"
+    ],
+    "explanation": "Постојаната вредност не се менува.",
+    "en": {
+      "question": "What is the derivative of the constant function f(x) = 7?",
+      "answer": "0",
+      "wrong": [
+        "7",
+        "1",
+        "7x"
+      ],
+      "explanation": "A constant does not change."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е изводот на f(x) = x?",
+    "answer": "1",
+    "wrong": [
+      "0",
+      "x",
+      "x²"
+    ],
+    "explanation": "Правата y = x има наклон 1.",
+    "en": {
+      "question": "What is the derivative of f(x) = x?",
+      "answer": "1",
+      "wrong": [
+        "0",
+        "x",
+        "x²"
+      ],
+      "explanation": "The line y = x has slope 1."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е изводот на f(x) = 5x?",
+    "answer": "5",
+    "wrong": [
+      "x",
+      "5x",
+      "0"
+    ],
+    "explanation": "Наклонот на правата е 5.",
+    "en": {
+      "question": "What is the derivative of f(x) = 5x?",
+      "answer": "5",
+      "wrong": [
+        "x",
+        "5x",
+        "0"
+      ],
+      "explanation": "The slope of the line is 5."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е изводот на x²?",
+    "answer": "2x",
+    "wrong": [
+      "x",
+      "2",
+      "x³/3"
+    ],
+    "explanation": "Степенот слегува напред и се намалува за 1.",
+    "en": {
+      "question": "What is the derivative of x²?",
+      "answer": "2x",
+      "wrong": [
+        "x",
+        "2",
+        "x³/3"
+      ],
+      "explanation": "The exponent comes down and drops by 1."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е изводот на x³?",
+    "answer": "3x²",
+    "wrong": [
+      "x²",
+      "3x",
+      "3x³"
+    ],
+    "explanation": "Правило: n · xⁿ⁻¹.",
+    "en": {
+      "question": "What is the derivative of x³?",
+      "answer": "3x²",
+      "wrong": [
+        "x²",
+        "3x",
+        "3x³"
+      ],
+      "explanation": "The rule is n · xⁿ⁻¹."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е изводот на 4x²?",
+    "answer": "8x",
+    "wrong": [
+      "4x",
+      "8",
+      "16x"
+    ],
+    "explanation": "4 · 2x.",
+    "en": {
+      "question": "What is the derivative of 4x²?",
+      "answer": "8x",
+      "wrong": [
+        "4x",
+        "8",
+        "16x"
+      ],
+      "explanation": "4 · 2x."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е изводот на x² + 3x?",
+    "answer": "2x + 3",
+    "wrong": [
+      "2x",
+      "x + 3",
+      "2x + 3x"
+    ],
+    "explanation": "Се диференцира член по член.",
+    "en": {
+      "question": "What is the derivative of x² + 3x?",
+      "answer": "2x + 3",
+      "wrong": [
+        "2x",
+        "x + 3",
+        "2x + 3x"
+      ],
+      "explanation": "Differentiate term by term."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е изводот на x² + 10?",
+    "answer": "2x",
+    "wrong": [
+      "2x + 10",
+      "12x",
+      "10"
+    ],
+    "explanation": "Изводот на константата е 0.",
+    "en": {
+      "question": "What is the derivative of x² + 10?",
+      "answer": "2x",
+      "wrong": [
+        "2x + 10",
+        "12x",
+        "10"
+      ],
+      "explanation": "The derivative of the constant is 0."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е наклонот на тангентата на y = x² во x = 3?",
+    "answer": "6",
+    "wrong": [
+      "9",
+      "3",
+      "2"
+    ],
+    "explanation": "y′ = 2x, па 2 · 3.",
+    "en": {
+      "question": "What is the slope of the tangent to y = x² at x = 3?",
+      "answer": "6",
+      "wrong": [
+        "9",
+        "3",
+        "2"
+      ],
+      "explanation": "y′ = 2x, so 2 · 3."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Како најчесто се означува изводот на f?",
+    "answer": "f′(x)",
+    "wrong": [
+      "f²(x)",
+      "√f",
+      "f(−x)"
+    ],
+    "explanation": "Лајбницовата ознака е df/dx.",
+    "en": {
+      "question": "How is the derivative of f usually written?",
+      "answer": "f′(x)",
+      "wrong": [
+        "f²(x)",
+        "√f",
+        "f(−x)"
+      ],
+      "explanation": "Leibniz's notation is df/dx."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Изводот е позитивен на некој интервал. Што прави функцијата таму?",
+    "answer": "Расте",
+    "wrong": [
+      "Опаѓа",
+      "Е постојана",
+      "Е нула"
+    ],
+    "explanation": "Тангентите се насочени нагоре.",
+    "en": {
+      "question": "A derivative is positive on an interval. What does the function do there?",
+      "answer": "It increases",
+      "wrong": [
+        "It decreases",
+        "It is constant",
+        "It is zero"
+      ],
+      "explanation": "The tangents point upward."
+    }
+  },
+  {
+    "category": "Поим за извод",
+    "question": "Колкав е наклонот на тангентата на врвот на мазен рид?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "Бесконечен",
+      "−1"
+    ],
+    "explanation": "Таму тангентата е хоризонтална.",
+    "en": {
+      "question": "What is the slope of the tangent at the top of a smooth hill?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "Infinite",
+        "−1"
+      ],
+      "explanation": "The tangent there is horizontal."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Возило поминува 100 m за 5 s со постојана брзина. Колкава е брзината?",
+    "answer": "20 m/s",
+    "wrong": [
+      "500 m/s",
+      "95 m/s",
+      "5 m/s"
+    ],
+    "explanation": "Промена на патот / промена на времето.",
+    "en": {
+      "question": "A car covers 100 m in 5 s at constant speed. What is its speed?",
+      "answer": "20 m/s",
+      "wrong": [
+        "500 m/s",
+        "95 m/s",
+        "5 m/s"
+      ],
+      "explanation": "Change in distance / change in time."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Патот е s(t) = 5t метри. Колкава е брзината во секој момент?",
+    "answer": "5 m/s",
+    "wrong": [
+      "5t m/s",
+      "t m/s",
+      "0"
+    ],
+    "explanation": "Изводот на 5t е 5.",
+    "en": {
+      "question": "The distance is s(t) = 5t metres. What is the speed at each moment?",
+      "answer": "5 m/s",
+      "wrong": [
+        "5t m/s",
+        "t m/s",
+        "0"
+      ],
+      "explanation": "The derivative of 5t is 5."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Патот е s(t) = t². Колкава е моменталната брзина во t = 4?",
+    "answer": "8",
+    "wrong": [
+      "16",
+      "4",
+      "2"
+    ],
+    "explanation": "s′ = 2t.",
+    "en": {
+      "question": "The distance is s(t) = t². What is the instantaneous speed at t = 4?",
+      "answer": "8",
+      "wrong": [
+        "16",
+        "4",
+        "2"
+      ],
+      "explanation": "s′ = 2t."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Што е извод на брзината по време?",
+    "answer": "Забрзување",
+    "wrong": [
+      "Пат",
+      "Маса",
+      "Сила"
+    ],
+    "explanation": "Кажува колку брзо се менува брзината.",
+    "en": {
+      "question": "What is the derivative of velocity with respect to time?",
+      "answer": "Acceleration",
+      "wrong": [
+        "Distance",
+        "Mass",
+        "Force"
+      ],
+      "explanation": "It tells how fast velocity changes."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Брзинометарот во автомобил покажува:",
+    "answer": "моментална брзина",
+    "wrong": [
+      "просечна брзина за цел ден",
+      "вкупен пат",
+      "забрзување"
+    ],
+    "explanation": "Тоа е извод на патот во тој момент.",
+    "en": {
+      "question": "A car's speedometer shows:",
+      "answer": "instantaneous speed",
+      "wrong": [
+        "average speed for the day",
+        "total distance",
+        "acceleration"
+      ],
+      "explanation": "It is the derivative of distance at that moment."
+    }
+  },
+  {
+    "category": "Движење и брзина",
+    "question": "Вода се налева во базен со 3 литри во минута. Колкав е изводот на волуменот по време?",
+    "answer": "3 литри/min",
+    "wrong": [
+      "0",
+      "180 литри",
+      "Зависи од бојата"
+    ],
+    "explanation": "Брзината на промена на волуменот е постојана.",
+    "en": {
+      "question": "Water flows into a pool at 3 litres per minute. What is the derivative of volume with respect to time?",
+      "answer": "3 litres/min",
+      "wrong": [
+        "0",
+        "180 litres",
+        "It depends on the colour"
+      ],
+      "explanation": "The rate of change of volume is constant."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Што претставува одреден интеграл на позитивна функција?",
+    "answer": "Плоштина под графикот",
+    "wrong": [
+      "Наклон на графикот",
+      "Најголема вредност",
+      "Број на пресеци"
+    ],
+    "explanation": "Се собираат многу тенки правоаголници.",
+    "en": {
+      "question": "What does a definite integral of a positive function represent?",
+      "answer": "The area under the graph",
+      "wrong": [
+        "The slope of the graph",
+        "The greatest value",
+        "The number of crossings"
+      ],
+      "explanation": "Many thin rectangles are added up."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Која операција е обратна на изводот?",
+    "answer": "Интеграл",
+    "wrong": [
+      "Корен",
+      "Логаритам",
+      "Граница"
+    ],
+    "explanation": "Тоа го вели основната теорема на анализата.",
+    "en": {
+      "question": "Which operation is the inverse of the derivative?",
+      "answer": "The integral",
+      "wrong": [
+        "The root",
+        "The logarithm",
+        "The limit"
+      ],
+      "explanation": "This is the fundamental theorem of calculus."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Колку е интегралот на функцијата 4 од 0 до 3?",
+    "answer": "12",
+    "wrong": [
+      "7",
+      "4",
+      "3"
+    ],
+    "explanation": "Правоаголник 3 × 4.",
+    "en": {
+      "question": "What is the integral of the function 4 from 0 to 3?",
+      "answer": "12",
+      "wrong": [
+        "7",
+        "4",
+        "3"
+      ],
+      "explanation": "A 3 × 4 rectangle."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Колку е интегралот на y = x од 0 до 4?",
+    "answer": "8",
+    "wrong": [
+      "16",
+      "4",
+      "2"
+    ],
+    "explanation": "Триаголник со основа 4 и висина 4.",
+    "en": {
+      "question": "What is the integral of y = x from 0 to 4?",
+      "answer": "8",
+      "wrong": [
+        "16",
+        "4",
+        "2"
+      ],
+      "explanation": "A triangle with base 4 and height 4."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Која функција има извод 2x?",
+    "answer": "x²",
+    "wrong": [
+      "2",
+      "x",
+      "2x²"
+    ],
+    "explanation": "Затоа ∫2x dx = x² + C.",
+    "en": {
+      "question": "Which function has derivative 2x?",
+      "answer": "x²",
+      "wrong": [
+        "2",
+        "x",
+        "2x²"
+      ],
+      "explanation": "Hence ∫2x dx = x² + C."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Зошто кај неопределен интеграл се пишува „+ C“?",
+    "answer": "Изводот на константа е 0, па таа може да е која било",
+    "wrong": [
+      "C е ознака за центиметри",
+      "Така се означува крајот на задачата",
+      "C е секогаш 1"
+    ],
+    "explanation": "x² + 1 и x² + 5 имаат ист извод.",
+    "en": {
+      "question": "Why do we write \"+ C\" in an indefinite integral?",
+      "answer": "A constant's derivative is 0, so it can be anything",
+      "wrong": [
+        "C stands for centimetres",
+        "It marks the end of the exercise",
+        "C is always 1"
+      ],
+      "explanation": "x² + 1 and x² + 5 have the same derivative."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Колку е ∫3 dx?",
+    "answer": "3x + C",
+    "wrong": [
+      "3 + C",
+      "x³ + C",
+      "0"
+    ],
+    "explanation": "Изводот на 3x е 3.",
+    "en": {
+      "question": "What is ∫3 dx?",
+      "answer": "3x + C",
+      "wrong": [
+        "3 + C",
+        "x³ + C",
+        "0"
+      ],
+      "explanation": "The derivative of 3x is 3."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Возило се движи со 60 km/h два часа. Плоштината под графикот на брзината е:",
+    "answer": "120 km",
+    "wrong": [
+      "30 km",
+      "62 km",
+      "60 km"
+    ],
+    "explanation": "Интегралот на брзината по време е патот.",
+    "en": {
+      "question": "A car moves at 60 km/h for two hours. The area under the speed graph is:",
+      "answer": "120 km",
+      "wrong": [
+        "30 km",
+        "62 km",
+        "60 km"
+      ],
+      "explanation": "The integral of speed over time is distance."
+    }
+  },
+  {
+    "category": "Поим за интеграл",
+    "question": "Од која буква настанал знакот ∫?",
+    "answer": "Издолжено S",
+    "wrong": [
+      "Буквата J",
+      "Бројот 1",
+      "Буквата F"
+    ],
+    "explanation": "S е од латинскиот збор „summa“ (збир).",
+    "en": {
+      "question": "Which letter did the sign ∫ come from?",
+      "answer": "A long S",
+      "wrong": [
+        "The letter J",
+        "The digit 1",
+        "The letter F"
+      ],
+      "explanation": "S is from the Latin \"summa\" (sum)."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кои двајца научници независно ја развиле анализата во 17 век?",
+    "answer": "Њутн и Лајбниц",
+    "wrong": [
+      "Ајнштајн и Бор",
+      "Евклид и Архимед",
+      "Гаус и Ојлер"
+    ],
+    "explanation": "Долго се спореле кој бил прв.",
+    "en": {
+      "question": "Which two scientists independently developed calculus in the 17th century?",
+      "answer": "Newton and Leibniz",
+      "wrong": [
+        "Einstein and Bohr",
+        "Euclid and Archimedes",
+        "Gauss and Euler"
+      ],
+      "explanation": "They long disputed who was first."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој старогрчки парадокс вели дека Ахил никогаш не ја стигнува желката?",
+    "answer": "Зеноновиот",
+    "wrong": [
+      "Питагориниот",
+      "Талесовиот",
+      "Сократовиот"
+    ],
+    "explanation": "Бесконечен збир на сè помали растојанија може да биде конечен.",
+    "en": {
+      "question": "Which Greek philosopher's paradox says Achilles never catches the tortoise?",
+      "answer": "Zeno's",
+      "wrong": [
+        "Pythagoras's",
+        "Thales's",
+        "Socrates's"
+      ],
+      "explanation": "An infinite sum of ever smaller distances can be finite."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој математичар ја проценил вредноста на π со многуаголници со 96 страни?",
+    "answer": "Архимед",
+    "wrong": [
+      "Њутн",
+      "Декарт",
+      "Паскал"
+    ],
+    "explanation": "Добил дека π е меѓу 3 10/71 и 3 1/7.",
+    "en": {
+      "question": "Which mathematician estimated π using polygons with 96 sides?",
+      "answer": "Archimedes",
+      "wrong": [
+        "Newton",
+        "Descartes",
+        "Pascal"
+      ],
+      "explanation": "He found π to be between 3 10/71 and 3 1/7."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Колку приближно изнесува бројот e?",
+    "answer": "2,718",
+    "wrong": [
+      "3,142",
+      "1,618",
+      "1,414"
+    ],
+    "explanation": "Функцијата eˣ е еднаква на својот извод.",
+    "en": {
+      "question": "What is the approximate value of the number e?",
+      "answer": "2.718",
+      "wrong": [
+        "3.142",
+        "1.618",
+        "1.414"
+      ],
+      "explanation": "The function eˣ equals its own derivative."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Колкав е изводот на eˣ?",
+    "answer": "eˣ",
+    "wrong": [
+      "x · eˣ⁻¹",
+      "e",
+      "1"
+    ],
+    "explanation": "Единствена е по тоа што е сопствен извод.",
+    "en": {
+      "question": "What is the derivative of eˣ?",
+      "answer": "eˣ",
+      "wrong": [
+        "x · eˣ⁻¹",
+        "e",
+        "1"
+      ],
+      "explanation": "It is special for being its own derivative."
+    }
+  },
+  {
+    "category": "Читање график",
+    "question": "График на температура се качува до 14 часот, па се спушта. Кога изводот е нула?",
+    "answer": "Во 14 часот",
+    "wrong": [
+      "Во 8 часот",
+      "Во полноќ",
+      "Никогаш"
+    ],
+    "explanation": "На врвот промената застанува за миг.",
+    "en": {
+      "question": "A temperature graph rises until 2 pm and then falls. When is the derivative zero?",
+      "answer": "At 2 pm",
+      "wrong": [
+        "At 8 am",
+        "At midnight",
+        "Never"
+      ],
+      "explanation": "At the peak the change stops for an instant."
+    }
+  },
+  {
+    "category": "Читање график",
+    "question": "Графикот на патот по време е хоризонтален. Што прави телото?",
+    "answer": "Мирува",
+    "wrong": [
+      "Забрзува",
+      "Се движи рамномерно",
+      "Се враќа назад"
+    ],
+    "explanation": "Патот не се менува, па брзината е 0.",
+    "en": {
+      "question": "A distance–time graph is horizontal. What is the body doing?",
+      "answer": "It is at rest",
+      "wrong": [
+        "It is speeding up",
+        "It is moving steadily",
+        "It is going back"
+      ],
+      "explanation": "Distance does not change, so the speed is 0."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Кошарка",
+    "question": "Колку играчи од еден тим се истовремено на кошаркарскиот терен?",
+    "answer": "5",
+    "wrong": [
+      "6",
+      "7",
+      "4"
+    ],
+    "explanation": "Секој тим има пет играчи на теренот, а останатите се на клупата и можат да влегуваат со измени.",
+    "en": {
+      "question": "How many players from one team are on the basketball court at the same time?",
+      "answer": "5",
+      "wrong": [
+        "6",
+        "7",
+        "4"
+      ],
+      "explanation": "Each team has five players on the court, while the others are on the bench and can come in as substitutes."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку поени носи погодок од зад линијата за три поени?",
+    "answer": "3 поени",
+    "wrong": [
+      "2 поени",
+      "4 поени",
+      "1 поен"
+    ],
+    "explanation": "Шут од зад линијата носи три поени, од внатре два, а слободното фрлање еден поен.",
+    "en": {
+      "question": "How many points is a basket from behind the three-point line worth?",
+      "answer": "3 points",
+      "wrong": [
+        "2 points",
+        "4 points",
+        "1 point"
+      ],
+      "explanation": "A shot from behind the line is worth three points, one from inside two, and a free throw one point."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку поени носи погодено слободно фрлање?",
+    "answer": "1 поен",
+    "wrong": [
+      "2 поени",
+      "3 поени",
+      "4 поени"
+    ],
+    "explanation": "Слободните фрлања се досудуваат по фаул и секое погодено носи еден поен.",
+    "en": {
+      "question": "How many points is a successful free throw worth?",
+      "answer": "1 point",
+      "wrong": [
+        "2 points",
+        "3 points",
+        "4 points"
+      ],
+      "explanation": "Free throws are awarded after a foul, and each one made is worth one point."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која е најпознатата професионална кошаркарска лига во САД?",
+    "answer": "НБА",
+    "wrong": [
+      "НФЛ",
+      "НХЛ",
+      "МЛБ"
+    ],
+    "explanation": "НБА е кошаркарска лига; НФЛ е американски фудбал, НХЛ хокеј, а МЛБ бејзбол.",
+    "en": {
+      "question": "What is the best-known professional basketball league in the USA?",
+      "answer": "NBA",
+      "wrong": [
+        "NFL",
+        "NHL",
+        "MLB"
+      ],
+      "explanation": "The NBA is a basketball league; the NFL is American football, the NHL ice hockey and the MLB baseball."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Во кој тим Мајкл Џордан ги освои своите НБА титули?",
+    "answer": "Чикаго Булс",
+    "wrong": [
+      "Лос Анџелес Лејкерс",
+      "Бостон Селтикс",
+      "Вашингтон Визардс"
+    ],
+    "explanation": "Џордан ги освои сите шест титули со Чикаго Булс (1991–1993 и 1996–1998). Кариерата ја заврши во Вашингтон Визардс.",
+    "en": {
+      "question": "With which team did Michael Jordan win his NBA titles?",
+      "answer": "Chicago Bulls",
+      "wrong": [
+        "Los Angeles Lakers",
+        "Boston Celtics",
+        "Washington Wizards"
+      ],
+      "explanation": "Jordan won all six titles with the Chicago Bulls (1991–1993 and 1996–1998). He ended his career with the Washington Wizards."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика кога играчот ја става топката во кошот одозгора, со една или две раце?",
+    "answer": "Закуцување (данк)",
+    "wrong": [
+      "Блокада",
+      "Асистенција",
+      "Скок"
+    ],
+    "explanation": "Закуцувањето или данк е еден од најатрактивните потези во кошарката.",
+    "en": {
+      "question": "What is it called when a player puts the ball into the basket from above with one or both hands?",
+      "answer": "A dunk",
+      "wrong": [
+        "A block",
+        "An assist",
+        "A rebound"
+      ],
+      "explanation": "The dunk, or slam dunk, is one of the most attractive moves in basketball."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика прекршокот кога играч прави повеќе чекори со топката без да ја отскокнува?",
+    "answer": "Чекори",
+    "wrong": [
+      "Двојно водење",
+      "Аут",
+      "Фаул во напад"
+    ],
+    "explanation": "Ако играчот оди или трча со топката без дриблинг, тоа е прекршок „чекори“ и топката оди кај противникот.",
+    "en": {
+      "question": "What is the violation called when a player takes too many steps with the ball without dribbling it?",
+      "answer": "Travelling",
+      "wrong": [
+        "Double dribble",
+        "Out of bounds",
+        "Offensive foul"
+      ],
+      "explanation": "If a player walks or runs with the ball without dribbling, it is a \"travelling\" violation and the ball goes to the opponent."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Од колку четвртини се состои кошаркарски натпревар?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Натпреварот има четири четвртини; ако е нерешено, се играат продолженија.",
+    "en": {
+      "question": "How many quarters does a basketball game have?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "6"
+      ],
+      "explanation": "A game has four quarters; if it is tied, overtime is played."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Во која држава е измислена кошарката?",
+    "answer": "САД",
+    "wrong": [
+      "Канада",
+      "Англија",
+      "Грција"
+    ],
+    "explanation": "Кошарката ја измислил Канаѓанецот Џејмс Нејсмит во 1891 година, но во градот Спрингфилд во САД.",
+    "en": {
+      "question": "In which country was basketball invented?",
+      "answer": "USA",
+      "wrong": [
+        "Canada",
+        "England",
+        "Greece"
+      ],
+      "explanation": "Basketball was invented by the Canadian James Naismith in 1891, but in the city of Springfield in the USA."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "На која висина од подот е обрачот на кошот?",
+    "answer": "3,05 метри",
+    "wrong": [
+      "2,50 метри",
+      "3,50 метри",
+      "4,00 метри"
+    ],
+    "explanation": "Обрачот е на 10 стапки, што е 3,05 метри, и во НБА и во ФИБА.",
+    "en": {
+      "question": "How high above the floor is the basketball rim?",
+      "answer": "3.05 metres",
+      "wrong": [
+        "2.50 metres",
+        "3.50 metres",
+        "4.00 metres"
+      ],
+      "explanation": "The rim is at 10 feet, which is 3.05 metres, in both the NBA and FIBA."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку секунди има тимот за да шутира кон кошот во еден напад (НБА и ФИБА)?",
+    "answer": "24 секунди",
+    "wrong": [
+      "30 секунди",
+      "20 секунди",
+      "35 секунди"
+    ],
+    "explanation": "Правилото од 24 секунди ја забрзува играта: ако тимот не шутира навреме, ја губи топката.",
+    "en": {
+      "question": "How many seconds does a team have to shoot in one possession (NBA and FIBA)?",
+      "answer": "24 seconds",
+      "wrong": [
+        "30 seconds",
+        "20 seconds",
+        "35 seconds"
+      ],
+      "explanation": "The 24-second rule speeds up the game: if a team does not shoot in time, it loses the ball."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој кошаркар е познат по прекарот „Кралот“ (King James)?",
+    "answer": "Леброн Џејмс",
+    "wrong": [
+      "Коби Брајант",
+      "Стеф Кари",
+      "Кевин Дурант"
+    ],
+    "explanation": "Леброн Џејмс го доби прекарот „King James“ уште како тинејџер, поради неговиот талент.",
+    "en": {
+      "question": "Which basketball player is known by the nickname \"The King\" (King James)?",
+      "answer": "LeBron James",
+      "wrong": [
+        "Kobe Bryant",
+        "Steph Curry",
+        "Kevin Durant"
+      ],
+      "explanation": "LeBron James got the nickname \"King James\" as a teenager because of his talent."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "За кој тим ја одигра целата НБА кариера Коби Брајант?",
+    "answer": "Лос Анџелес Лејкерс",
+    "wrong": [
+      "Чикаго Булс",
+      "Мајами Хит",
+      "Лос Анџелес Клиперс"
+    ],
+    "explanation": "Коби Брајант играше 20 сезони само за Лејкерс и со нив освои пет НБА титули.",
+    "en": {
+      "question": "For which team did Kobe Bryant play his entire NBA career?",
+      "answer": "Los Angeles Lakers",
+      "wrong": [
+        "Chicago Bulls",
+        "Miami Heat",
+        "Los Angeles Clippers"
+      ],
+      "explanation": "Kobe Bryant played 20 seasons, all for the Lakers, and won five NBA titles with them."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Што е асистенција во кошарката?",
+    "answer": "Додавање по кое соиграчот веднаш постигнува кош",
+    "wrong": [
+      "Скок по промашен шут",
+      "Одземена топка од противникот",
+      "Блокиран шут"
+    ],
+    "explanation": "Асистенцијата се запишува на играчот што го дал последното додавање пред погодокот.",
+    "en": {
+      "question": "What is an assist in basketball?",
+      "answer": "A pass after which a teammate immediately scores",
+      "wrong": [
+        "A rebound after a missed shot",
+        "A ball taken from an opponent",
+        "A blocked shot"
+      ],
+      "explanation": "An assist is credited to the player who made the last pass before the basket."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој играч на Голден Стејт е рекордер по погодени тројки во историјата на НБА?",
+    "answer": "Стеф Кари",
+    "wrong": [
+      "Реј Ален",
+      "Клеј Томпсон",
+      "Џејмс Харден"
+    ],
+    "explanation": "Стеф Кари го надмина рекордот на Реј Ален во декември 2021 година и ја смени кошарката со шутирање од далечина.",
+    "en": {
+      "question": "Which Golden State player holds the record for most three-pointers made in NBA history?",
+      "answer": "Steph Curry",
+      "wrong": [
+        "Ray Allen",
+        "Klay Thompson",
+        "James Harden"
+      ],
+      "explanation": "Steph Curry passed Ray Allen's record in December 2021 and changed basketball with his long-range shooting."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку поени носи погодок од игра внатре во линијата за три поени?",
+    "answer": "2 поени",
+    "wrong": [
+      "1 поен",
+      "3 поени",
+      "4 поени"
+    ],
+    "explanation": "Секој кош од игра внатре во лакот вреди два поени.",
+    "en": {
+      "question": "How many points is a field goal from inside the three-point line worth?",
+      "answer": "2 points",
+      "wrong": [
+        "1 point",
+        "3 points",
+        "4 points"
+      ],
+      "explanation": "Every field goal from inside the arc is worth two points."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика прекршокот кога играчот ја води топката, застане, па повторно почне да ја води?",
+    "answer": "Двојно водење",
+    "wrong": [
+      "Чекори",
+      "Аут",
+      "Фаул во напад"
+    ],
+    "explanation": "Откако ќе престане со водењето, играчот смее само да додаде или да шутира.",
+    "en": {
+      "question": "What is the violation called when a player dribbles, stops, and then starts dribbling again?",
+      "answer": "Double dribble",
+      "wrong": [
+        "Travelling",
+        "Out of bounds",
+        "Offensive foul"
+      ],
+      "explanation": "Once a player stops dribbling, they may only pass or shoot."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика фаќањето на топката што отскокнала од обрачот по промашен шут?",
+    "answer": "Скок (рибаунд)",
+    "wrong": [
+      "Асистенција",
+      "Блокада",
+      "Пресретнување"
+    ],
+    "explanation": "Скоковите се делат на скокови во напад и скокови во одбрана.",
+    "en": {
+      "question": "What is it called when a player catches the ball as it bounces off the rim after a missed shot?",
+      "answer": "A rebound",
+      "wrong": [
+        "An assist",
+        "A block",
+        "A steal"
+      ],
+      "explanation": "Rebounds are divided into offensive and defensive rebounds."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку слободни фрлања добива играчот ако е фаулиран при неуспешен шут за три поени?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "4"
+    ],
+    "explanation": "Бројот на слободни фрлања е еднаков на вредноста на шутот што не влегол.",
+    "en": {
+      "question": "How many free throws does a player get if fouled while missing a three-point shot?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "4"
+      ],
+      "explanation": "The number of free throws equals the value of the shot that did not go in."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како започнува кошаркарски натпревар?",
+    "answer": "Со скок-топка во централниот круг",
+    "wrong": [
+      "Со слободно фрлање",
+      "Со аут од основната линија",
+      "Со ждрепка за посед"
+    ],
+    "explanation": "Судијата ја фрла топката меѓу двајца играчи што скокаат за неа.",
+    "en": {
+      "question": "How does a basketball game start?",
+      "answer": "With a jump ball in the centre circle",
+      "wrong": [
+        "With a free throw",
+        "With a throw-in from the baseline",
+        "With a draw for possession"
+      ],
+      "explanation": "The referee throws the ball up between two players who jump for it."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика кога одбранбениот играч со рака ќе го спречи шутот, допирајќи ја топката?",
+    "answer": "Блокада",
+    "wrong": [
+      "Скок",
+      "Пресретнување",
+      "Асистенција"
+    ],
+    "explanation": "Блокадата на шутот е дозволена ако играчот ја допира само топката, а не раката на шутерот.",
+    "en": {
+      "question": "What is it called when a defender stops a shot with their hand by touching the ball?",
+      "answer": "A block",
+      "wrong": [
+        "A rebound",
+        "A steal",
+        "An assist"
+      ],
+      "explanation": "Blocking a shot is allowed if the player touches only the ball and not the shooter's arm."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Во кој град игра НБА тимот Селтикс?",
+    "answer": "Бостон",
+    "wrong": [
+      "Њујорк",
+      "Филаделфија",
+      "Чикаго"
+    ],
+    "explanation": "Бостон Селтикс е еден од најтрофејните тимови во НБА.",
+    "en": {
+      "question": "In which city does the NBA team the Celtics play?",
+      "answer": "Boston",
+      "wrong": [
+        "New York",
+        "Philadelphia",
+        "Chicago"
+      ],
+      "explanation": "The Boston Celtics are one of the most decorated teams in the NBA."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Од која држава е центарот Виктор Вембанјама?",
+    "answer": "Франција",
+    "wrong": [
+      "Белгија",
+      "Канада",
+      "Шпанија"
+    ],
+    "explanation": "Вембанјама беше прв пик на драфтот 2023 и игра за Сан Антонио Спарс.",
+    "en": {
+      "question": "Which country is the centre Victor Wembanyama from?",
+      "answer": "France",
+      "wrong": [
+        "Belgium",
+        "Canada",
+        "Spain"
+      ],
+      "explanation": "Wembanyama was the first pick of the 2023 draft and plays for the San Antonio Spurs."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Каква е стандардната боја на кошаркарската топка?",
+    "answer": "Портокалова",
+    "wrong": [
+      "Бела",
+      "Црвена",
+      "Жолта"
+    ],
+    "explanation": "Портокаловата боја е воведена за топката да се гледа подобро.",
+    "en": {
+      "question": "What is the standard colour of a basketball?",
+      "answer": "Orange",
+      "wrong": [
+        "White",
+        "Red",
+        "Yellow"
+      ],
+      "explanation": "The orange colour was introduced so that the ball could be seen more easily."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Што значи кратенката НБА?",
+    "answer": "Национална кошаркарска асоцијација",
+    "wrong": [
+      "Нова кошаркарска алијанса",
+      "Национална бејзбол асоцијација",
+      "Северноамериканска кошаркарска асоцијација"
+    ],
+    "explanation": "NBA е National Basketball Association, професионалната лига во САД и Канада.",
+    "en": {
+      "question": "What does the abbreviation NBA stand for?",
+      "answer": "National Basketball Association",
+      "wrong": [
+        "New Basketball Alliance",
+        "National Baseball Association",
+        "North American Basketball Association"
+      ],
+      "explanation": "The NBA is the National Basketball Association, the professional league in the USA and Canada."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која организација е светската кошаркарска федерација?",
+    "answer": "ФИБА",
+    "wrong": [
+      "НБА",
+      "ФИФА",
+      "НКАА"
+    ],
+    "explanation": "ФИБА ги организира светските првенства и ги пишува меѓународните правила на кошарката.",
+    "en": {
+      "question": "Which organisation is the world basketball federation?",
+      "answer": "FIBA",
+      "wrong": [
+        "NBA",
+        "FIFA",
+        "NCAA"
+      ],
+      "explanation": "FIBA organises the world championships and writes the international rules of basketball."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Што се игра ако кошаркарскиот натпревар е нерешен по четирите четвртини?",
+    "answer": "Продолжение од 5 минути",
+    "wrong": [
+      "Пенали",
+      "Серија слободни фрлања",
+      "Нова четвртина од 10 минути"
+    ],
+    "explanation": "Се играат продолженија од по 5 минути сè додека еден тим не води.",
+    "en": {
+      "question": "What is played if a basketball game is tied after four quarters?",
+      "answer": "A 5-minute overtime",
+      "wrong": [
+        "Penalties",
+        "A series of free throws",
+        "Another 10-minute quarter"
+      ],
+      "explanation": "Overtime periods of 5 minutes each are played until one team is ahead."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која позиција обично ја игра највисокиот играч во тимот?",
+    "answer": "Центар",
+    "wrong": [
+      "Плејмејкер",
+      "Бек шутер",
+      "Ниско крило"
+    ],
+    "explanation": "Центарот игра најблиску до кошот и собира скокови.",
+    "en": {
+      "question": "Which position does the tallest player on the team usually play?",
+      "answer": "Centre",
+      "wrong": [
+        "Point guard",
+        "Shooting guard",
+        "Small forward"
+      ],
+      "explanation": "The centre plays closest to the basket and collects rebounds."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која позиција ја води играта и ги организира нападите на тимот?",
+    "answer": "Плејмејкер",
+    "wrong": [
+      "Центар",
+      "Крилен центар",
+      "Ниско крило"
+    ],
+    "explanation": "Плејмејкерот (организатор) најчесто ја носи топката и дели асистенции.",
+    "en": {
+      "question": "Which position runs the game and organises the team's attacks?",
+      "answer": "Point guard",
+      "wrong": [
+        "Centre",
+        "Power forward",
+        "Small forward"
+      ],
+      "explanation": "The point guard (playmaker) usually brings the ball up and hands out assists."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кое е најсилното клупско кошаркарско натпреварување во Европа?",
+    "answer": "Евролига",
+    "wrong": [
+      "Лига на шампиони",
+      "Еврокуп",
+      "АБА лига"
+    ],
+    "explanation": "Во Евролигата играат најдобрите европски клубови.",
+    "en": {
+      "question": "What is the top club basketball competition in Europe?",
+      "answer": "EuroLeague",
+      "wrong": [
+        "Champions League",
+        "EuroCup",
+        "ABA League"
+      ],
+      "explanation": "The best European clubs play in the EuroLeague."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика шутот од блиску по двата чекора, кога топката нежно се остава во кошот?",
+    "answer": "Полагање (лејап)",
+    "wrong": [
+      "Закуцување",
+      "Тројка",
+      "Слободно фрлање"
+    ],
+    "explanation": "Полагањето е првиот шут што се учи во кошарката.",
+    "en": {
+      "question": "What is the close-range shot called in which, after two steps, the ball is gently placed into the basket?",
+      "answer": "A lay-up",
+      "wrong": [
+        "A dunk",
+        "A three-pointer",
+        "A free throw"
+      ],
+      "explanation": "The lay-up is the first shot you learn in basketball."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој тим ја добива топката кога таа ќе излезе надвор од теренот?",
+    "answer": "Противникот на играчот што последен ја допрел",
+    "wrong": [
+      "Тимот што последен ја допрел",
+      "Секогаш домаќинот",
+      "Тимот што е во одбрана"
+    ],
+    "explanation": "Топката ја враќа со аут тимот што не ја допрел последен.",
+    "en": {
+      "question": "Which team gets the ball when it goes out of bounds?",
+      "answer": "The opponent of the player who touched it last",
+      "wrong": [
+        "The team that touched it last",
+        "Always the home team",
+        "The team that is defending"
+      ],
+      "explanation": "The ball is thrown in by the team that did not touch it last."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој е другиот НБА тим од Лос Анџелес, покрај Лејкерс?",
+    "answer": "Клиперс",
+    "wrong": [
+      "Кингс",
+      "Санс",
+      "Ворриорс"
+    ],
+    "explanation": "Клиперс и Лејкерс се двата НБА тима од Лос Анџелес.",
+    "en": {
+      "question": "Which is the other NBA team from Los Angeles besides the Lakers?",
+      "answer": "Clippers",
+      "wrong": [
+        "Kings",
+        "Suns",
+        "Warriors"
+      ],
+      "explanation": "The Clippers and the Lakers are the two NBA teams from Los Angeles."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој центар на Лејкерс и Орландо е познат по прекарот „Шак“?",
+    "answer": "Шакил О’Нил",
+    "wrong": [
+      "Карим Абдул-Џабар",
+      "Двајт Хауард",
+      "Патрик Јуинг"
+    ],
+    "explanation": "Шакил О’Нил освои четири НБА титули, три од нив со Лејкерс.",
+    "en": {
+      "question": "Which former Lakers and Orlando centre is known by the nickname \"Shaq\"?",
+      "answer": "Shaquille O'Neal",
+      "wrong": [
+        "Kareem Abdul-Jabbar",
+        "Dwight Howard",
+        "Patrick Ewing"
+      ],
+      "explanation": "Shaquille O'Neal won four NBA titles, three of them with the Lakers."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која репрезентација е најуспешна на олимписките кошаркарски турнири?",
+    "answer": "САД",
+    "wrong": [
+      "Советски Сојуз",
+      "Југославија",
+      "Аргентина"
+    ],
+    "explanation": "САД го освоиле олимпиското злато во машка кошарка најмногу пати.",
+    "en": {
+      "question": "Which national team is the most successful in Olympic basketball tournaments?",
+      "answer": "USA",
+      "wrong": [
+        "Soviet Union",
+        "Yugoslavia",
+        "Argentina"
+      ],
+      "explanation": "The USA has won Olympic gold in men's basketball the most times."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика кога одбранбениот играч ќе ја одземе топката од противникот при додавање или водење?",
+    "answer": "Пресретнување (украдена топка)",
+    "wrong": [
+      "Блокада",
+      "Скок",
+      "Асистенција"
+    ],
+    "explanation": "Пресретнувањето често води до брза контра и лесен кош.",
+    "en": {
+      "question": "What is it called when a defender takes the ball from an opponent during a pass or a dribble?",
+      "answer": "A steal",
+      "wrong": [
+        "A block",
+        "A rebound",
+        "An assist"
+      ],
+      "explanation": "A steal often leads to a fast break and an easy basket."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку поени вкупно носи акцијата „2+1“ ако е погодено и дополнителното слободно фрлање?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "Играчот погодува кош за два поени иако е фаулиран и добива уште едно слободно фрлање.",
+    "en": {
+      "question": "How many points in total does an \"and-one\" (2+1) play bring if the extra free throw is also made?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "The player scores a two-point basket despite being fouled and gets one more free throw."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку играчи по тим има на теренот во олимписката дисциплина кошарка 3х3?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "Кошарката 3х3 се игра на еден кош, со тројца играчи на секоја страна.",
+    "en": {
+      "question": "How many players per team are on the court in the Olympic event 3x3 basketball?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "3x3 basketball is played on one basket, with three players on each side."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој легендарен плејмејкер на Лејкерс е познат по прекарот „Меџик“?",
+    "answer": "Ервин Џонсон",
+    "wrong": [
+      "Карим Абдул-Џабар",
+      "Коби Брајант",
+      "Џери Вест"
+    ],
+    "explanation": "Меџик Џонсон освои пет НБА титули во 1980-тите.",
+    "en": {
+      "question": "Which legendary Lakers point guard is known by the nickname \"Magic\"?",
+      "answer": "Earvin Johnson",
+      "wrong": [
+        "Kareem Abdul-Jabbar",
+        "Kobe Bryant",
+        "Jerry West"
+      ],
+      "explanation": "Magic Johnson won five NBA titles in the 1980s."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика кратката пауза што ја бара тренерот за да им даде упатства на играчите?",
+    "answer": "Тајм-аут",
+    "wrong": [
+      "Полувреме",
+      "Продолжение",
+      "Замена"
+    ],
+    "explanation": "За време на тајм-аутот часовникот е запрен.",
+    "en": {
+      "question": "What is the short break called that a coach requests to give the players instructions?",
+      "answer": "A time-out",
+      "wrong": [
+        "Half-time",
+        "Overtime",
+        "A substitution"
+      ],
+      "explanation": "The clock is stopped during a time-out."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку тимови има во НБА лигата?",
+    "answer": "30",
+    "wrong": [
+      "28",
+      "32",
+      "24"
+    ],
+    "explanation": "НБА има 30 тимови: 29 од САД и еден од Канада.",
+    "en": {
+      "question": "How many teams are there in the NBA?",
+      "answer": "30",
+      "wrong": [
+        "28",
+        "32",
+        "24"
+      ],
+      "explanation": "The NBA has 30 teams: 29 from the USA and one from Canada."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Кој НБА тим е од Њујорк и игра во Медисон Сквер Гарден?",
+    "answer": "Њујорк Никс",
+    "wrong": [
+      "Бруклин Нетс",
+      "Филаделфија Севентисиксерс",
+      "Бостон Селтикс"
+    ],
+    "explanation": "Никс се домаќини во Медисон Сквер Гарден, „најпознатата сала на светот“.",
+    "en": {
+      "question": "Which NBA team is from New York and plays at Madison Square Garden?",
+      "answer": "New York Knicks",
+      "wrong": [
+        "Brooklyn Nets",
+        "Philadelphia 76ers",
+        "Boston Celtics"
+      ],
+      "explanation": "The Knicks play at home in Madison Square Garden, \"the world's most famous arena\"."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Како се вика шутот што влегува во кошот без да ги допре обрачот и таблата?",
+    "answer": "Чист кош („свиш“)",
+    "wrong": [
+      "Закуцување",
+      "Тројка од табла",
+      "Полагање"
+    ],
+    "explanation": "Името доаѓа од звукот кога топката ја допира само мрежата.",
+    "en": {
+      "question": "What is a shot called that goes in without touching the rim or the backboard?",
+      "answer": "A swish",
+      "wrong": [
+        "A dunk",
+        "A bank three",
+        "A lay-up"
+      ],
+      "explanation": "The name comes from the sound of the ball touching only the net."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Каква подлога има кошаркарски терен во сала?",
+    "answer": "Паркет (дрвена подлога)",
+    "wrong": [
+      "Бетон",
+      "Вештачка трева",
+      "Тартан"
+    ],
+    "explanation": "Професионалната кошарка се игра на дрвен паркет.",
+    "en": {
+      "question": "What surface does an indoor basketball court have?",
+      "answer": "Parquet (wooden floor)",
+      "wrong": [
+        "Concrete",
+        "Artificial grass",
+        "Tartan"
+      ],
+      "explanation": "Professional basketball is played on a wooden parquet floor."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Од која држава е легендата на Далас Маверикс, Дирк Новицки?",
+    "answer": "Германија",
+    "wrong": [
+      "Австрија",
+      "Холандија",
+      "Литванија"
+    ],
+    "explanation": "Новицки ја помина целата НБА кариера во Далас, од 1998 до 2019 година.",
+    "en": {
+      "question": "Which country is the Dallas Mavericks legend Dirk Nowitzki from?",
+      "answer": "Germany",
+      "wrong": [
+        "Austria",
+        "Netherlands",
+        "Lithuania"
+      ],
+      "explanation": "Nowitzki spent his entire NBA career in Dallas, from 1998 to 2019."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Која легенда на Бостон Селтикс беше голем ривал на Меџик Џонсон во 1980-тите?",
+    "answer": "Лери Бирд",
+    "wrong": [
+      "Бил Расел",
+      "Кевин Мекхејл",
+      "Пол Пирс"
+    ],
+    "explanation": "Ривалството Бирд – Меџик ја направи НБА глобално популарна.",
+    "en": {
+      "question": "Which Boston Celtics legend was a great rival of Magic Johnson in the 1980s?",
+      "answer": "Larry Bird",
+      "wrong": [
+        "Bill Russell",
+        "Kevin McHale",
+        "Paul Pierce"
+      ],
+      "explanation": "The Bird–Magic rivalry made the NBA popular around the world."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Што е НБА драфт?",
+    "answer": "Годишен избор на нови играчи во НБА тимовите",
+    "wrong": [
+      "Финалето на НБА",
+      "Натпревар на ѕвездите",
+      "Трансферен рок"
+    ],
+    "explanation": "На драфтот тимовите по утврден редослед избираат млади играчи од колеџите и од странство.",
+    "en": {
+      "question": "What is the NBA draft?",
+      "answer": "The annual selection of new players by NBA teams",
+      "wrong": [
+        "The NBA Finals",
+        "The All-Star Game",
+        "The transfer window"
+      ],
+      "explanation": "In the draft, teams take turns in a set order to choose young players from colleges and from abroad."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Што значи кратенката MVP во спортот?",
+    "answer": "Најкорисен играч",
+    "wrong": [
+      "Најдобар стрелец",
+      "Најмлад играч",
+      "Најдобар дебитант"
+    ],
+    "explanation": "MVP (Most Valuable Player) е наградата за најкорисен играч во сезоната или на турнирот.",
+    "en": {
+      "question": "What does the abbreviation MVP stand for in sport?",
+      "answer": "Most valuable player",
+      "wrong": [
+        "Top scorer",
+        "Youngest player",
+        "Best newcomer"
+      ],
+      "explanation": "MVP (Most Valuable Player) is the award for the most valuable player of a season or tournament."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку чекори смее да направи играчот откако ќе ја фати топката по водењето?",
+    "answer": "Два",
+    "wrong": [
+      "Еден",
+      "Три",
+      "Четири"
+    ],
+    "explanation": "Со третиот чекор се прави прекршокот „чекори“.",
+    "en": {
+      "question": "How many steps may a player take after picking up the ball from a dribble?",
+      "answer": "Two",
+      "wrong": [
+        "One",
+        "Three",
+        "Four"
+      ],
+      "explanation": "A third step is a \"travelling\" violation."
+    }
+  },
+  {
+    "category": "Кошарка",
+    "question": "Колку поени носи закуцувањето?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "4"
+    ],
+    "explanation": "Закуцувањето е обичен кош од игра и вреди два поени.",
+    "en": {
+      "question": "How many points is a dunk worth?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "4"
+      ],
+      "explanation": "A dunk is an ordinary field goal and is worth two points."
+    }
+  }
+]

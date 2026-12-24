@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Идентитети",
+    "question": "sin α + cos α = 1/2. Колку е sin 2α?",
+    "answer": "−3/4",
+    "wrong": [
+      "3/4",
+      "1/4",
+      "−1/4"
+    ],
+    "explanation": "По квадрирање: 1 + sin 2α = 1/4.",
+    "en": {
+      "question": "sin α + cos α = 1/2. What is sin 2α?",
+      "answer": "−3/4",
+      "wrong": [
+        "3/4",
+        "1/4",
+        "−1/4"
+      ],
+      "explanation": "Squaring gives 1 + sin 2α = 1/4."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "Колку е cos 15°?",
+    "answer": "(√6 + √2)/4",
+    "wrong": [
+      "(√6 − √2)/4",
+      "(√3 + 1)/4",
+      "√3/4"
+    ],
+    "explanation": "cos(45° − 30°).",
+    "en": {
+      "question": "What is cos 15°?",
+      "answer": "(√6 + √2)/4",
+      "wrong": [
+        "(√6 − √2)/4",
+        "(√3 + 1)/4",
+        "√3/4"
+      ],
+      "explanation": "cos(45° − 30°)."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "Колку е tan 15°?",
+    "answer": "2 − √3",
+    "wrong": [
+      "2 + √3",
+      "√3 − 1",
+      "1/3"
+    ],
+    "explanation": "(1 − 1/√3) / (1 + 1/√3).",
+    "en": {
+      "question": "What is tan 15°?",
+      "answer": "2 − √3",
+      "wrong": [
+        "2 + √3",
+        "√3 − 1",
+        "1/3"
+      ],
+      "explanation": "(1 − 1/√3) / (1 + 1/√3)."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "Колку е sin 10° · cos 10° · cos 20°, изразено преку sin 40°?",
+    "answer": "sin 40° / 4",
+    "wrong": [
+      "sin 40° / 2",
+      "sin 40°",
+      "2 sin 40°"
+    ],
+    "explanation": "Двапати се користи sin 2α = 2 sin α cos α.",
+    "en": {
+      "question": "What is sin 10° · cos 10° · cos 20° in terms of sin 40°?",
+      "answer": "sin 40° / 4",
+      "wrong": [
+        "sin 40° / 2",
+        "sin 40°",
+        "2 sin 40°"
+      ],
+      "explanation": "Use sin 2α = 2 sin α cos α twice."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "Колку е cos 20° · cos 40° · cos 80°?",
+    "answer": "1/8",
+    "wrong": [
+      "1/4",
+      "√3/8",
+      "1/2"
+    ],
+    "explanation": "Се множи со 8 sin 20°: се добива sin 160° = sin 20°.",
+    "en": {
+      "question": "What is cos 20° · cos 40° · cos 80°?",
+      "answer": "1/8",
+      "wrong": [
+        "1/4",
+        "√3/8",
+        "1/2"
+      ],
+      "explanation": "Multiply by 8 sin 20° to get sin 160° = sin 20°."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "Упрости: sin 2α / (1 + cos 2α).",
+    "answer": "tan α",
+    "wrong": [
+      "1/tan α",
+      "sin α",
+      "2 tan α"
+    ],
+    "explanation": "2 sin α cos α / (2cos²α).",
+    "en": {
+      "question": "Simplify sin 2α / (1 + cos 2α).",
+      "answer": "tan α",
+      "wrong": [
+        "1/tan α",
+        "sin α",
+        "2 tan α"
+      ],
+      "explanation": "2 sin α cos α / (2cos²α)."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "Колку е sin⁴α + cos⁴α ако sin 2α = 1?",
+    "answer": "1/2",
+    "wrong": [
+      "1",
+      "1/4",
+      "3/4"
+    ],
+    "explanation": "1 − 2 sin²α cos²α = 1 − (sin²2α)/2.",
+    "en": {
+      "question": "What is sin⁴α + cos⁴α if sin 2α = 1?",
+      "answer": "1/2",
+      "wrong": [
+        "1",
+        "1/4",
+        "3/4"
+      ],
+      "explanation": "1 − 2 sin²α cos²α = 1 − (sin²2α)/2."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "tan α = 2 и tan β = 3, остри агли. Колку е α + β?",
+    "answer": "135°",
+    "wrong": [
+      "45°",
+      "120°",
+      "90°"
+    ],
+    "explanation": "tan(α + β) = 5 / (1 − 6) = −1.",
+    "en": {
+      "question": "tan α = 2 and tan β = 3 are acute angles. What is α + β?",
+      "answer": "135°",
+      "wrong": [
+        "45°",
+        "120°",
+        "90°"
+      ],
+      "explanation": "tan(α + β) = 5 / (1 − 6) = −1."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "Кој израз е еднаков на cos 3α?",
+    "answer": "4cos³α − 3cos α",
+    "wrong": [
+      "3cos α − 4cos³α",
+      "3cos α",
+      "4cos³α + 3cos α"
+    ],
+    "explanation": "За α = 60°: 4/8 − 3/2 = −1 = cos 180°.",
+    "en": {
+      "question": "Which expression equals cos 3α?",
+      "answer": "4cos³α − 3cos α",
+      "wrong": [
+        "3cos α − 4cos³α",
+        "3cos α",
+        "4cos³α + 3cos α"
+      ],
+      "explanation": "For α = 60°: 4/8 − 3/2 = −1 = cos 180°."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "cos α = 1/3. Колку е cos 2α?",
+    "answer": "−7/9",
+    "wrong": [
+      "2/3",
+      "7/9",
+      "−8/9"
+    ],
+    "explanation": "2 · 1/9 − 1.",
+    "en": {
+      "question": "cos α = 1/3. What is cos 2α?",
+      "answer": "−7/9",
+      "wrong": [
+        "2/3",
+        "7/9",
+        "−8/9"
+      ],
+      "explanation": "2 · 1/9 − 1."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "tan(α/2) = 1/2. Колку е sin α?",
+    "answer": "4/5",
+    "wrong": [
+      "1",
+      "3/5",
+      "2/5"
+    ],
+    "explanation": "sin α = 2t / (1 + t²) = 1 / 1,25.",
+    "en": {
+      "question": "tan(α/2) = 1/2. What is sin α?",
+      "answer": "4/5",
+      "wrong": [
+        "1",
+        "3/5",
+        "2/5"
+      ],
+      "explanation": "sin α = 2t / (1 + t²) = 1 / 1.25."
+    }
+  },
+  {
+    "category": "Идентитети",
+    "question": "Колку е sin 75° + sin 15°?",
+    "answer": "√6/2",
+    "wrong": [
+      "√2/2",
+      "1",
+      "√3/2"
+    ],
+    "explanation": "2 sin 45° cos 30° = √2 · √3/2.",
+    "en": {
+      "question": "What is sin 75° + sin 15°?",
+      "answer": "√6/2",
+      "wrong": [
+        "√2/2",
+        "1",
+        "√3/2"
+      ],
+      "explanation": "2 sin 45° cos 30° = √2 · √3/2."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши 2sin²x − 3 sin x + 1 = 0 за 0° ≤ x < 360°.",
+    "answer": "30°, 90°, 150°",
+    "wrong": [
+      "30°, 150°",
+      "90°",
+      "30°, 90°, 270°"
+    ],
+    "explanation": "sin x = 1/2 или sin x = 1.",
+    "en": {
+      "question": "Solve 2sin²x − 3 sin x + 1 = 0 for 0° ≤ x < 360°.",
+      "answer": "30°, 90°, 150°",
+      "wrong": [
+        "30°, 150°",
+        "90°",
+        "30°, 90°, 270°"
+      ],
+      "explanation": "sin x = 1/2 or sin x = 1."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Колку решенија има sin 2x = sin x за 0° ≤ x < 360°?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "3",
+      "1"
+    ],
+    "explanation": "sin x (2cos x − 1) = 0: 0°, 60°, 180° и 300°.",
+    "en": {
+      "question": "How many solutions does sin 2x = sin x have for 0° ≤ x < 360°?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "3",
+        "1"
+      ],
+      "explanation": "sin x (2cos x − 1) = 0: 0°, 60°, 180° and 300°."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши sin x + cos x = √2 за 0° ≤ x < 360°.",
+    "answer": "45°",
+    "wrong": [
+      "45° и 225°",
+      "90°",
+      "0° и 90°"
+    ],
+    "explanation": "√2 sin(x + 45°) = √2, па x + 45° = 90°.",
+    "en": {
+      "question": "Solve sin x + cos x = √2 for 0° ≤ x < 360°.",
+      "answer": "45°",
+      "wrong": [
+        "45° and 225°",
+        "90°",
+        "0° and 90°"
+      ],
+      "explanation": "√2 sin(x + 45°) = √2, so x + 45° = 90°."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Колку решенија има sin 5x = 0 за 0° ≤ x < 360°?",
+    "answer": "10",
+    "wrong": [
+      "5",
+      "11",
+      "2"
+    ],
+    "explanation": "5x = 180°k, па x = 36°k за k = 0, …, 9.",
+    "en": {
+      "question": "How many solutions does sin 5x = 0 have for 0° ≤ x < 360°?",
+      "answer": "10",
+      "wrong": [
+        "5",
+        "11",
+        "2"
+      ],
+      "explanation": "5x = 180°k, so x = 36°k for k = 0, …, 9."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши cos 2x = cos x за 0° < x < 360°.",
+    "answer": "120° и 240°",
+    "wrong": [
+      "60° и 300°",
+      "180°",
+      "90° и 270°"
+    ],
+    "explanation": "2cos²x − cos x − 1 = 0 дава cos x = −1/2 (cos x = 1 е само за 0°).",
+    "en": {
+      "question": "Solve cos 2x = cos x for 0° < x < 360°.",
+      "answer": "120° and 240°",
+      "wrong": [
+        "60° and 300°",
+        "180°",
+        "90° and 270°"
+      ],
+      "explanation": "2cos²x − cos x − 1 = 0 gives cos x = −1/2 (cos x = 1 only at 0°)."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "За кои вредности на m равенката 3 sin x + 4 cos x = m има решение?",
+    "answer": "−5 ≤ m ≤ 5",
+    "wrong": [
+      "−7 ≤ m ≤ 7",
+      "−1 ≤ m ≤ 1",
+      "За сите m"
+    ],
+    "explanation": "Амплитудата е √(9 + 16) = 5.",
+    "en": {
+      "question": "For which m does 3 sin x + 4 cos x = m have a solution?",
+      "answer": "−5 ≤ m ≤ 5",
+      "wrong": [
+        "−7 ≤ m ≤ 7",
+        "−1 ≤ m ≤ 1",
+        "For all m"
+      ],
+      "explanation": "The amplitude is √(9 + 16) = 5."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Колку пати се сечат графиците y = sin x и y = x/10?",
+    "answer": "7",
+    "wrong": [
+      "3",
+      "1",
+      "5"
+    ],
+    "explanation": "x мора да е меѓу −10 и 10: во (0, 3π) има 3 пресеци за x > 0, уште 3 за x < 0 и x = 0.",
+    "en": {
+      "question": "How many times do the graphs y = sin x and y = x/10 meet?",
+      "answer": "7",
+      "wrong": [
+        "3",
+        "1",
+        "5"
+      ],
+      "explanation": "x must lie between −10 and 10: 3 crossings for x > 0 within (0, 3π), 3 for x < 0, plus x = 0."
+    }
+  },
+  {
+    "category": "Равенки",
+    "question": "Реши tan²x = 3 за 0° ≤ x < 360°.",
+    "answer": "60°, 120°, 240°, 300°",
+    "wrong": [
+      "60°, 240°",
+      "30°, 150°, 210°, 330°",
+      "60°, 120°"
+    ],
+    "explanation": "tan x = √3 или tan x = −√3.",
+    "en": {
+      "question": "Solve tan²x = 3 for 0° ≤ x < 360°.",
+      "answer": "60°, 120°, 240°, 300°",
+      "wrong": [
+        "60°, 240°",
+        "30°, 150°, 210°, 330°",
+        "60°, 120°"
+      ],
+      "explanation": "tan x = √3 or tan x = −√3."
+    }
+  },
+  {
+    "category": "Инверзни функции",
+    "question": "Колку е arcsin(sin 150°)?",
+    "answer": "30°",
+    "wrong": [
+      "150°",
+      "−30°",
+      "210°"
+    ],
+    "explanation": "Вредностите на arcsin се само од −90° до 90°.",
+    "en": {
+      "question": "What is arcsin(sin 150°)?",
+      "answer": "30°",
+      "wrong": [
+        "150°",
+        "−30°",
+        "210°"
+      ],
+      "explanation": "arcsin only takes values from −90° to 90°."
+    }
+  },
+  {
+    "category": "Инверзни функции",
+    "question": "Колку е sin(arccos(3/5))?",
+    "answer": "4/5",
+    "wrong": [
+      "3/5",
+      "5/3",
+      "3/4"
+    ],
+    "explanation": "√(1 − 9/25).",
+    "en": {
+      "question": "What is sin(arccos(3/5))?",
+      "answer": "4/5",
+      "wrong": [
+        "3/5",
+        "5/3",
+        "3/4"
+      ],
+      "explanation": "√(1 − 9/25)."
+    }
+  },
+  {
+    "category": "Инверзни функции",
+    "question": "Колку е arctan 1 + arctan 2 + arctan 3?",
+    "answer": "π",
+    "wrong": [
+      "π/2",
+      "3π/4",
+      "2π"
+    ],
+    "explanation": "arctan 2 + arctan 3 = 3π/4, а arctan 1 = π/4.",
+    "en": {
+      "question": "What is arctan 1 + arctan 2 + arctan 3?",
+      "answer": "π",
+      "wrong": [
+        "π/2",
+        "3π/4",
+        "2π"
+      ],
+      "explanation": "arctan 2 + arctan 3 = 3π/4 and arctan 1 = π/4."
+    }
+  },
+  {
+    "category": "Инверзни функции",
+    "question": "Колку е arcsin x + arccos x за секој x од −1 до 1?",
+    "answer": "π/2",
+    "wrong": [
+      "π",
+      "0",
+      "Зависи од x"
+    ],
+    "explanation": "sin α = cos(π/2 − α).",
+    "en": {
+      "question": "What is arcsin x + arccos x for every x from −1 to 1?",
+      "answer": "π/2",
+      "wrong": [
+        "π",
+        "0",
+        "It depends on x"
+      ],
+      "explanation": "sin α = cos(π/2 − α)."
+    }
+  },
+  {
+    "category": "Инверзни функции",
+    "question": "Колку е arctan(1/2) + arctan(1/3)?",
+    "answer": "45°",
+    "wrong": [
+      "30°",
+      "60°",
+      "40°"
+    ],
+    "explanation": "(1/2 + 1/3) / (1 − 1/6) = 1.",
+    "en": {
+      "question": "What is arctan(1/2) + arctan(1/3)?",
+      "answer": "45°",
+      "wrong": [
+        "30°",
+        "60°",
+        "40°"
+      ],
+      "explanation": "(1/2 + 1/3) / (1 − 1/6) = 1."
+    }
+  },
+  {
+    "category": "Инверзни функции",
+    "question": "Што враќа arctan x кога x расте без граница?",
+    "answer": "Се приближува кон π/2",
+    "wrong": [
+      "Расте без граница",
+      "Се приближува кон 1",
+      "Се враќа на 0"
+    ],
+    "explanation": "Хоризонтална асимптота y = π/2.",
+    "en": {
+      "question": "What does arctan x do as x grows without bound?",
+      "answer": "It approaches π/2",
+      "wrong": [
+        "It grows without bound",
+        "It approaches 1",
+        "It returns to 0"
+      ],
+      "explanation": "The horizontal asymptote is y = π/2."
+    }
+  },
+  {
+    "category": "Функции и екстреми",
+    "question": "Која е најголемата вредност на 5 sin x + 12 cos x?",
+    "answer": "13",
+    "wrong": [
+      "17",
+      "12",
+      "7"
+    ],
+    "explanation": "√(25 + 144) = 13.",
+    "en": {
+      "question": "What is the greatest value of 5 sin x + 12 cos x?",
+      "answer": "13",
+      "wrong": [
+        "17",
+        "12",
+        "7"
+      ],
+      "explanation": "√(25 + 144) = 13."
+    }
+  },
+  {
+    "category": "Функции и екстреми",
+    "question": "Која е најголемата вредност на sin x · cos x?",
+    "answer": "1/2",
+    "wrong": [
+      "1",
+      "√2/2",
+      "1/4"
+    ],
+    "explanation": "sin x cos x = (sin 2x)/2.",
+    "en": {
+      "question": "What is the greatest value of sin x · cos x?",
+      "answer": "1/2",
+      "wrong": [
+        "1",
+        "√2/2",
+        "1/4"
+      ],
+      "explanation": "sin x cos x = (sin 2x)/2."
+    }
+  },
+  {
+    "category": "Функции и екстреми",
+    "question": "Која е најмалата вредност на cos²x − 4 sin x (со sin x од −1 до 1)?",
+    "answer": "−4",
+    "wrong": [
+      "−5",
+      "0",
+      "4"
+    ],
+    "explanation": "1 − s² − 4s е најмало за s = 1: 1 − 1 − 4.",
+    "en": {
+      "question": "What is the smallest value of cos²x − 4 sin x (sin x from −1 to 1)?",
+      "answer": "−4",
+      "wrong": [
+        "−5",
+        "0",
+        "4"
+      ],
+      "explanation": "1 − s² − 4s is smallest at s = 1: 1 − 1 − 4."
+    }
+  },
+  {
+    "category": "Функции и екстреми",
+    "question": "Колкав е периодот на sin²x?",
+    "answer": "π",
+    "wrong": [
+      "2π",
+      "π/2",
+      "4π"
+    ],
+    "explanation": "sin²x = (1 − cos 2x)/2.",
+    "en": {
+      "question": "What is the period of sin²x?",
+      "answer": "π",
+      "wrong": [
+        "2π",
+        "π/2",
+        "4π"
+      ],
+      "explanation": "sin²x = (1 − cos 2x)/2."
+    }
+  },
+  {
+    "category": "Функции и екстреми",
+    "question": "Колкав е основниот период на sin 2x + sin 3x?",
+    "answer": "2π",
+    "wrong": [
+      "π",
+      "6π",
+      "5π"
+    ],
+    "explanation": "Периодите се π и 2π/3, а најмалиот заеднички е 2π.",
+    "en": {
+      "question": "What is the fundamental period of sin 2x + sin 3x?",
+      "answer": "2π",
+      "wrong": [
+        "π",
+        "6π",
+        "5π"
+      ],
+      "explanation": "The periods are π and 2π/3, whose least common multiple is 2π."
+    }
+  },
+  {
+    "category": "Функции и екстреми",
+    "question": "Која функција е парна?",
+    "answer": "x · sin x",
+    "wrong": [
+      "sin x",
+      "x · cos x",
+      "tan x"
+    ],
+    "explanation": "Производ на две непарни функции е парна.",
+    "en": {
+      "question": "Which function is even?",
+      "answer": "x · sin x",
+      "wrong": [
+        "sin x",
+        "x · cos x",
+        "tan x"
+      ],
+      "explanation": "A product of two odd functions is even."
+    }
+  },
+  {
+    "category": "Функции и екстреми",
+    "question": "Кога се собираат два тона од 440 и 442 Hz, се слуша треперење. Со која фреквенција?",
+    "answer": "2 Hz",
+    "wrong": [
+      "441 Hz",
+      "882 Hz",
+      "1 Hz"
+    ],
+    "explanation": "Збир на синуси дава производ; јачината се менува со разликата на фреквенциите.",
+    "en": {
+      "question": "Two tones of 440 and 442 Hz are added and beats are heard. At what rate?",
+      "answer": "2 Hz",
+      "wrong": [
+        "441 Hz",
+        "882 Hz",
+        "1 Hz"
+      ],
+      "explanation": "A sum of sines gives a product; loudness varies at the difference frequency."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Во триаголник a = 7, b = 8, c = 13. Колкав е аголот спроти c?",
+    "answer": "120°",
+    "wrong": [
+      "90°",
+      "150°",
+      "60°"
+    ],
+    "explanation": "(49 + 64 − 169) / 112 = −1/2.",
+    "en": {
+      "question": "In a triangle a = 7, b = 8, c = 13. What is the angle opposite c?",
+      "answer": "120°",
+      "wrong": [
+        "90°",
+        "150°",
+        "60°"
+      ],
+      "explanation": "(49 + 64 − 169) / 112 = −1/2."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Дадени се a = 5, b = 8 и α = 30°. Колку триаголници постојат?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "0",
+      "Бесконечно"
+    ],
+    "explanation": "b sin α = 4 < a = 5 < b = 8 — двозначен случај.",
+    "en": {
+      "question": "Given a = 5, b = 8 and α = 30°. How many triangles exist?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "0",
+        "Infinitely many"
+      ],
+      "explanation": "b sin α = 4 < a = 5 < b = 8, the ambiguous case."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Дадени се a = 3, b = 8 и α = 30°. Колку триаголници постојат?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "Висината 8 · sin 30° = 4 е поголема од 3.",
+    "en": {
+      "question": "Given a = 3, b = 8 and α = 30°. How many triangles exist?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "2",
+        "3"
+      ],
+      "explanation": "The height 8 · sin 30° = 4 exceeds 3."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Плоштината на триаголник е 15, две страни се 6 и 10. Колку може да биде аголот меѓу нив?",
+    "answer": "30° или 150°",
+    "wrong": [
+      "Само 30°",
+      "60° или 120°",
+      "45°"
+    ],
+    "explanation": "30 sin γ = 15.",
+    "en": {
+      "question": "A triangle has area 15 and two sides 6 and 10. What can the angle between them be?",
+      "answer": "30° or 150°",
+      "wrong": [
+        "Only 30°",
+        "60° or 120°",
+        "45°"
+      ],
+      "explanation": "30 sin γ = 15."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Страна 6 е спроти агол 30°. Колкав е радиусот на опишаната кружница?",
+    "answer": "6",
+    "wrong": [
+      "12",
+      "3",
+      "6√3"
+    ],
+    "explanation": "2R = 6 / sin 30° = 12.",
+    "en": {
+      "question": "A side of 6 lies opposite a 30° angle. What is the circumradius?",
+      "answer": "6",
+      "wrong": [
+        "12",
+        "3",
+        "6√3"
+      ],
+      "explanation": "2R = 6 / sin 30° = 12."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Од две точки оддалечени 100 m, врв се гледа под 30° и 60° (на иста права). Колку е висок?",
+    "answer": "50√3 m",
+    "wrong": [
+      "100 m",
+      "50 m",
+      "100√3 m"
+    ],
+    "explanation": "h/tan 30° − h/tan 60° = 100, па h · 2/√3 = 100.",
+    "en": {
+      "question": "From two points 100 m apart in line, a peak is seen at 30° and 60°. How high is it?",
+      "answer": "50√3 m",
+      "wrong": [
+        "100 m",
+        "50 m",
+        "100√3 m"
+      ],
+      "explanation": "h/tan 30° − h/tan 60° = 100, so h · 2/√3 = 100."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Брод плови 10 km на север, па 10 km во насока 60° источно од север. Колку е далеку од почетокот?",
+    "answer": "10√3 km",
+    "wrong": [
+      "20 km",
+      "10 km",
+      "10√2 km"
+    ],
+    "explanation": "Аголот во триаголникот е 120°: 100 + 100 + 100 = 300.",
+    "en": {
+      "question": "A ship sails 10 km north, then 10 km on a course 60° east of north. How far is it from the start?",
+      "answer": "10√3 km",
+      "wrong": [
+        "20 km",
+        "10 km",
+        "10√2 km"
+      ],
+      "explanation": "The triangle's angle is 120°: 100 + 100 + 100 = 300."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Во триаголник важи a cos β = b cos α. Каков е тој?",
+    "answer": "Рамнокрак",
+    "wrong": [
+      "Правоаголен",
+      "Рамностран секогаш",
+      "Тапоаголен"
+    ],
+    "explanation": "sin α cos β − cos α sin β = sin(α − β) = 0.",
+    "en": {
+      "question": "In a triangle a cos β = b cos α. What kind is it?",
+      "answer": "Isosceles",
+      "wrong": [
+        "Right-angled",
+        "Always equilateral",
+        "Obtuse"
+      ],
+      "explanation": "sin α cos β − cos α sin β = sin(α − β) = 0."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "Колку е (cos 20° + i sin 20°)⁹?",
+    "answer": "−1",
+    "wrong": [
+      "1",
+      "i",
+      "9"
+    ],
+    "explanation": "Моавр: cos 180° + i sin 180°.",
+    "en": {
+      "question": "What is (cos 20° + i sin 20°)⁹?",
+      "answer": "−1",
+      "wrong": [
+        "1",
+        "i",
+        "9"
+      ],
+      "explanation": "De Moivre: cos 180° + i sin 180°."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "Според Ојлер, колку е e^(iπ) + 1?",
+    "answer": "0",
+    "wrong": [
+      "2",
+      "i",
+      "−1"
+    ],
+    "explanation": "e^(iα) = cos α + i sin α.",
+    "en": {
+      "question": "By Euler's formula, what is e^(iπ) + 1?",
+      "answer": "0",
+      "wrong": [
+        "2",
+        "i",
+        "−1"
+      ],
+      "explanation": "e^(iα) = cos α + i sin α."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "Колку е збирот на трите кубни корени од 1?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "3",
+      "−1"
+    ],
+    "explanation": "Поставени се симетрично на единичната кружница.",
+    "en": {
+      "question": "What is the sum of the three cube roots of 1?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "3",
+        "−1"
+      ],
+      "explanation": "They lie symmetrically on the unit circle."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "Проектил со 20 m/s под агол α (g = 10 m/s²). За кој агол дометот е најголем?",
+    "answer": "45°",
+    "wrong": [
+      "60°",
+      "30°",
+      "90°"
+    ],
+    "explanation": "Дометот е v² sin 2α / g.",
+    "en": {
+      "question": "A projectile is launched at 20 m/s at angle α (g = 10 m/s²). Which angle gives the longest range?",
+      "answer": "45°",
+      "wrong": [
+        "60°",
+        "30°",
+        "90°"
+      ],
+      "explanation": "The range is v² sin 2α / g."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "За истиот проектил (20 m/s, g = 10 m/s²), колкав е најголемиот домет?",
+    "answer": "40 m",
+    "wrong": [
+      "20 m",
+      "80 m",
+      "28 m"
+    ],
+    "explanation": "400 · 1 / 10.",
+    "en": {
+      "question": "For the same projectile (20 m/s, g = 10 m/s²), what is the maximum range?",
+      "answer": "40 m",
+      "wrong": [
+        "20 m",
+        "80 m",
+        "28 m"
+      ],
+      "explanation": "400 · 1 / 10."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "Ератостен измерил разлика во аголот на Сонцето од 7,2° меѓу два града оддалечени 800 km. Колкав обем на Земјата следува?",
+    "answer": "40 000 km",
+    "wrong": [
+      "5 760 km",
+      "28 800 km",
+      "20 000 km"
+    ],
+    "explanation": "360 / 7,2 = 50, а 50 · 800.",
+    "en": {
+      "question": "Eratosthenes measured a 7.2° difference in the Sun's angle between two cities 800 km apart. What circumference of the Earth follows?",
+      "answer": "40,000 km",
+      "wrong": [
+        "5,760 km",
+        "28,800 km",
+        "20,000 km"
+      ],
+      "explanation": "360 / 7.2 = 50, and 50 · 800."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "За мал агол x во радијани, sin x е приближно:",
+    "answer": "x",
+    "wrong": [
+      "x²",
+      "1",
+      "x/2"
+    ],
+    "explanation": "На пример sin 0,1 ≈ 0,0998.",
+    "en": {
+      "question": "For a small angle x in radians, sin x is approximately:",
+      "answer": "x",
+      "wrong": [
+        "x²",
+        "1",
+        "x/2"
+      ],
+      "explanation": "For example sin 0.1 ≈ 0.0998."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "Правилен 12-аголник е впишан во единична кружница. Колкава е неговата плоштина?",
+    "answer": "3",
+    "wrong": [
+      "π",
+      "6",
+      "2√3"
+    ],
+    "explanation": "12 · 1/2 · sin 30° = 3.",
+    "en": {
+      "question": "A regular 12-gon is inscribed in the unit circle. What is its area?",
+      "answer": "3",
+      "wrong": [
+        "π",
+        "6",
+        "2√3"
+      ],
+      "explanation": "12 · 1/2 · sin 30° = 3."
+    }
+  },
+  {
+    "category": "Комплексни броеви и примена",
+    "question": "Месечината се гледа под агол од 0,5° и е на 384 000 km. Колкав ѝ е приближно дијаметарот?",
+    "answer": "3 350 km",
+    "wrong": [
+      "1 740 km",
+      "6 700 km",
+      "12 700 km"
+    ],
+    "explanation": "384 000 · 0,5 · π/180 ≈ 3 351.",
+    "en": {
+      "question": "The Moon spans 0.5° and is 384,000 km away. What is its approximate diameter?",
+      "answer": "3,350 km",
+      "wrong": [
+        "1,740 km",
+        "6,700 km",
+        "12,700 km"
+      ],
+      "explanation": "384,000 · 0.5 · π/180 ≈ 3,351."
+    }
+  }
+]

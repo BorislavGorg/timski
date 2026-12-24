@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знајко</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<main class="page">
+  <div class="container">
+    <section class="hero">
+      <div class="hero-main">
+        <span class="eyebrow light"><span data-icon="sparkles" data-size="16"></span><span id="hello-eyebrow" data-i18n="home.eyebrow"></span></span>
+        <h1 class="title-xl" id="hello-title" data-i18n="home.hello"></h1>
+        <p class="lead" data-i18n="home.lead"></p>
+        <div class="hero-actions">
+          <a class="btn btn-light btn-lg" href="#courses"><span data-icon="grid" data-size="18"></span><span data-i18n="home.chooseCourse"></span></a>
+          <a class="btn btn-glass btn-lg" href="host.html"><span data-icon="radio" data-size="18"></span><span data-i18n="home.organize"></span></a>
+        </div>
+      </div>
+
+      <form class="card pin-card" id="pin-form" novalidate>
+        <div class="tile-icon"><span data-icon="hash" data-size="24"></span></div>
+        <h2 data-i18n="home.pinTitle"></h2>
+        <p class="text-muted" data-i18n="home.pinText"></p>
+        <div class="pin-row">
+          <input type="text" id="pin" class="pin-input sm" inputmode="numeric" maxlength="6" placeholder="000000"
+                 autocomplete="off" data-i18n-aria-label="home.pinLabel">
+          <button class="btn btn-primary" type="submit" style="--h:50px"><span data-i18n="home.enter"></span><span data-icon="arrowRight" data-size="18"></span></button>
+        </div>
+      </form>
+    </section>
+
+    <section class="section hidden" id="stats-section" data-i18n-aria-label="home.progressLabel">
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="section hidden" id="continue-section">
+      <div class="section-head"><div><h2 data-i18n="home.continue"></h2></div></div>
+      <div class="course-grid" id="continue"></div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="common.courses"></h2>
+          <p class="text-muted" id="courses-hint"></p>
+        </div>
+      </div>
+      <div id="course-list"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><h2 data-i18n="home.how"></h2></div></div>
+      <div class="steps-grid">
+        <div class="card step-card">
+          <span class="step-num">1</span>
+          <div><h3 data-i18n="home.step1"></h3><p data-i18n="home.step1Text"></p></div>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">2</span>
+          <div><h3 data-i18n="home.step2"></h3><p data-i18n="home.step2Text"></p></div>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">3</span>
+          <div><h3 data-i18n="home.step3"></h3><p data-i18n="home.step3Text"></p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="js/icons.js"></script>
+<script src="js/i18n/mk.js"></script>
+<script src="js/i18n/en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/api.js"></script>
+<script src="js/catalog.js"></script>
+<script>
+  initPage({ active: 'courses', footer: true });
+  I18n.setTitle(t('home.title'));
+
+  const user = Auth.user;
+  if (user) {
+    setText(document.getElementById('hello-eyebrow'), t('home.eyebrowUser'));
+    setText(document.getElementById('hello-title'), t('home.helloUser', { name: user.username }));
+    document.getElementById('hello-title').before(h('a', { class: 'hero-avatar', href: 'profile.html', 'aria-label': t('nav.profile'), title: t('nav.profile') },
+      myAvatar('avatar-xl'), h('span', { class: 'hero-avatar-edit' }, icon('camera', { size: 14 }))));
+  }
+
+  document.getElementById('pin-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const pin = document.getElementById('pin').value.trim();
+    if (!/^\d{6}$/.test(pin)) { toast(t('home.pinInvalid'), 'error'); return; }
+    location.href = 'play.html?pin=' + pin;
+  });
+
+  function renderStats(topics) {
+    const levels = topics.flatMap(topicLevels);
+    const quizzes = topics.flatMap(topicQuizzes);
+    const passed = levels.filter(l => l.passed).length;
+    const unlocked = levels.filter(l => l.unlocked).length;
+    const played = levels.filter(l => l.bestPercent != null);
+    const avg = played.length ? Math.round(played.reduce((s, l) => s + l.bestPercent, 0) / played.length) : null;
+    const stat = (tone, ic, value, label, sub) => h('div', { class: 'card stat tone-' + tone },
+      h('div', { class: 'stat-icon' }, icon(ic, { size: 22 })),
+      h('div', {}, h('div', { class: 'stat-value' }, value), h('div', { class: 'stat-label' }, label),
+        sub ? h('div', { class: 'stat-sub' }, sub) : null));
+    const el = document.getElementById('stats');
+    el.append(
+      stat('indigo', 'book', topics.length, t('common.courses'), joinTexts(' · ', t('unit.quizzes', { n: quizzes.length }), t('unit.levels', { n: levels.length }))),
+      stat('success', 'award', passed + ' / ' + levels.length, t('home.statPassed')),
+      stat('sky', 'layers', unlocked, t('home.statUnlocked')),
+      stat('amber', 'target', avg == null ? '–' : avg + '%', t('home.statAverage'),
+        played.length ? t('home.statPlayed', { n: played.length }) : t('home.statNone')));
+    document.getElementById('stats-section').classList.remove('hidden');
+  }
+
+  /** Мала ознака за квиз во картичката на курсот: икона, име и поминати нивоа. */
+  function quizPill(topic, quiz, index) {
+    const levels = quizLevels(quiz);
+    const passed = levels.filter(l => l.passed).length;
+    const v = courseVisual(quiz, index);
+    return h('span', { class: 'quiz-pill tone-' + v.tone + (levels.length && passed === levels.length ? ' done' : ''),
+        title: joinTexts(': ', quiz.name, t('unit.levels', { n: levels.length })) },
+      icon(v.icon, { size: 14 }), loc(quiz.name),
+      Auth.isLoggedIn() ? h('b', {}, passed + '/' + levels.length) : null);
+  }
+
+  /** Најмногу ознаки за квизови во една картичка; останатите се како „+7“. */
+  const PILLS = 3;
+
+  function courseCard(topic, index) {
+    const quizzes = topicQuizzes(topic);
+    const levels = topicLevels(topic);
+    const passed = levels.filter(l => l.passed).length;
+    const pct = levels.length ? Math.round(passed / levels.length * 100) : 0;
+    const bar = h('div', { class: 'progress' + (pct === 100 ? ' success' : '') }, h('span'));
+    requestAnimationFrame(() => requestAnimationFrame(() => { bar.firstChild.style.width = pct + '%'; }));
+
+    return h('a', { class: 'card card-hover course-card', href: courseUrl(topic), 'aria-label': t('home.openCourseLabel', { name: topic.name }) },
+      h('div', { class: 'top' },
+        courseIcon(topic, index),
+        h('span', { class: 'badge badge-outline' }, icon('grid', { size: 14 }), t('unit.quizzes', { n: quizzes.length }))),
+      h('div', { class: 'body' },
+        h('h3', {}, loc(topic.name)),
+        h('p', {}, loc(topic.description))),
+      h('div', { class: 'quiz-pills' },
+        quizzes.slice(0, PILLS).map((q, i) => quizPill(topic, q, i)),
+        quizzes.length > PILLS ? h('span', { class: 'quiz-pill more' }, '+' + (quizzes.length - PILLS)) : null),
+      Auth.isLoggedIn()
+        ? h('div', {}, h('div', { class: 'progress-meta' }, h('span', {}, t('home.progress')), h('b', {}, t('common.progressOf', { passed, n: levels.length }))), bar)
+        : null,
+      h('div', { class: 'foot' },
+        // со најава бројот на нивоа веќе се гледа во напредокот
+        h('span', { class: 'text-muted small course-levels' },
+          Auth.isLoggedIn() ? null : [icon('layers', { size: 15 }), t('unit.levels', { n: levels.length })]),
+        h('span', { class: 'link-arrow' }, t('home.openCourse'), icon('arrowRight', { size: 16 }))));
+  }
+
+  /** Мала картичка што води право во квизот (резултат од пребарување или започнат квиз). */
+  function quizCard(topic, quiz, index, quizIndex) {
+    const levels = quizLevels(quiz);
+    const passed = levels.filter(l => l.passed).length;
+    return h('a', { class: 'card card-hover choice-card', href: quizUrl(topic, quiz) },
+      courseIcon(quiz, quizIndex),
+      h('div', { class: 'body' },
+        h('h3', {}, loc(quiz.name)),
+        h('p', {}, Auth.isLoggedIn()
+          ? joinTexts(' · ', topic.name, t('common.progressOf', { passed, n: levels.length }))
+          : loc(topic.name))),
+      icon('chevronRight', { size: 20 }));
+  }
+
+  /** Започнати, а незавршени квизови: до три, прво оние со најмногу поминати нивоа. */
+  function renderContinue(topics) {
+    const started = topics.flatMap((topic, index) => topicQuizzes(topic).map((quiz, quizIndex) => {
+      const levels = quizLevels(quiz);
+      return { topic, index, quiz, quizIndex, passed: levels.filter(l => l.passed).length,
+        open: levels.some(l => l.bestPercent != null) && levels.some(l => !l.passed) };
+    })).filter(r => r.open).sort((a, b) => b.passed - a.passed).slice(0, 3);
+    if (!started.length) return;
+    document.getElementById('continue').replaceChildren(...started.map(r => quizCard(r.topic, r.quiz, r.index, r.quizIndex)));
+    document.getElementById('continue-section').classList.remove('hidden');
+  }
+
+  async function loadCourses() {
+    const list = document.getElementById('course-list');
+    list.innerHTML = '';
+    list.append(skeletonCards(3));
+    try {
+      const topics = await api('/api/topics');
+      list.innerHTML = '';
+      if (!topics.length) {
+        list.append(emptyState({ ic: 'book', title: t('home.empty'), text: t('home.emptyText') }));
+        return;
+      }
+      const passPercents = [...new Set(topics.flatMap(topicLevels).map(l => l.passPercent))];
+      setText(document.getElementById('courses-hint'), Auth.isLoggedIn()
+        ? t('home.coursesHintUser', { percent: passPercents.join('/') + '%' })
+        : t('home.coursesHint'));
+      list.append(courseCatalog({ topics, renderCourse: courseCard, renderQuiz: quizCard, syncUrl: true }));
+      if (Auth.isLoggedIn()) {
+        renderStats(topics);
+        renderContinue(topics);
+      }
+    } catch (e) {
+      list.innerHTML = '';
+      list.append(errorState(errorText(e), loadCourses));
+    }
+  }
+
+  loadCourses();
+</script>
+</body>
+</html>

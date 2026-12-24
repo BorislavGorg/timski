@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Цицачи",
+    "question": "Како се вика младенчето на кравата?",
+    "answer": "Теле",
+    "wrong": [
+      "Јагне",
+      "Ждребе",
+      "Прасе"
+    ],
+    "explanation": "Кравата е говедо.",
+    "en": {
+      "question": "What is a baby cow called?",
+      "answer": "A calf",
+      "wrong": [
+        "A lamb",
+        "A foal",
+        "A piglet"
+      ],
+      "explanation": "The mother is a cow."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Како се вика младенчето на кобилата?",
+    "answer": "Ждребе",
+    "wrong": [
+      "Теле",
+      "Јаре",
+      "Пиле"
+    ],
+    "explanation": "Може да стане набргу по раѓањето.",
+    "en": {
+      "question": "What is a baby horse called?",
+      "answer": "A foal",
+      "wrong": [
+        "A calf",
+        "A kid",
+        "A chick"
+      ],
+      "explanation": "It can stand soon after birth."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Со што слонот ја зема водата?",
+    "answer": "Со сурлата",
+    "wrong": [
+      "Со опашката",
+      "Со ушите",
+      "Со забите"
+    ],
+    "explanation": "Потоа ја истура во устата.",
+    "en": {
+      "question": "What does an elephant use to pick up water?",
+      "answer": "Its trunk",
+      "wrong": [
+        "Its tail",
+        "Its ears",
+        "Its tusks"
+      ],
+      "explanation": "Then it pours it into its mouth."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Како се викаат долгите заби на слонот?",
+    "answer": "Кљови",
+    "wrong": [
+      "Рогови",
+      "Канџи",
+      "Шипки"
+    ],
+    "explanation": "Поради нив го ловат незаконски.",
+    "en": {
+      "question": "What are an elephant's long teeth called?",
+      "answer": "Tusks",
+      "wrong": [
+        "Horns",
+        "Claws",
+        "Antlers"
+      ],
+      "explanation": "Poachers kill elephants for them."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Каде кенгурчето го минува првиот дел од животот?",
+    "answer": "Во торбата на мајката",
+    "wrong": [
+      "Во гнездо на дрво",
+      "Во дупка под земја",
+      "Во вода"
+    ],
+    "explanation": "При раѓање е големо колку грав.",
+    "en": {
+      "question": "Where does a baby kangaroo spend its first months?",
+      "answer": "In its mother's pouch",
+      "wrong": [
+        "In a tree nest",
+        "In an underground burrow",
+        "In water"
+      ],
+      "explanation": "At birth it is bean-sized."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Кое животно има црно-бели ленти и личи на коњ?",
+    "answer": "Зебра",
+    "wrong": [
+      "Тигар",
+      "Жирафа",
+      "Јазовец"
+    ],
+    "explanation": "Секоја има поинаква шара.",
+    "en": {
+      "question": "Which animal has black and white stripes and looks like a horse?",
+      "answer": "A zebra",
+      "wrong": [
+        "A tiger",
+        "A giraffe",
+        "A badger"
+      ],
+      "explanation": "Each has a unique pattern."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Која мачка има наранџесто крзно со црни ленти?",
+    "answer": "Тигар",
+    "wrong": [
+      "Лав",
+      "Леопард",
+      "Рис"
+    ],
+    "explanation": "Најголема меѓу дивите мачки.",
+    "en": {
+      "question": "Which cat has orange fur with black stripes?",
+      "answer": "A tiger",
+      "wrong": [
+        "A lion",
+        "A leopard",
+        "A lynx"
+      ],
+      "explanation": "The largest wild cat."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Што има лавот, а лавицата нема?",
+    "answer": "Грива",
+    "wrong": [
+      "Опашка",
+      "Канџи",
+      "Мустаќи"
+    ],
+    "explanation": "Гривата го прави да изгледа поголем.",
+    "en": {
+      "question": "What does a lion have that a lioness does not?",
+      "answer": "A mane",
+      "wrong": [
+        "A tail",
+        "Claws",
+        "Whiskers"
+      ],
+      "explanation": "The mane makes him look bigger."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Кое животно има една или две грпки и живее во пустина?",
+    "answer": "Камила",
+    "wrong": [
+      "Коњ",
+      "Лама",
+      "Антилопа"
+    ],
+    "explanation": "Во грпката складира маснотии.",
+    "en": {
+      "question": "Which desert animal has one or two humps?",
+      "answer": "A camel",
+      "wrong": [
+        "A horse",
+        "A llama",
+        "An antelope"
+      ],
+      "explanation": "The hump stores fat."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Кое животно гради брани од дрвја на реките?",
+    "answer": "Дабар",
+    "wrong": [
+      "Видра",
+      "Лисица",
+      "Верверица"
+    ],
+    "explanation": "Ги глоде стеблата со предните заби.",
+    "en": {
+      "question": "Which animal builds dams of trees on rivers?",
+      "answer": "A beaver",
+      "wrong": [
+        "An otter",
+        "A fox",
+        "A squirrel"
+      ],
+      "explanation": "It gnaws trunks with its front teeth."
+    }
+  },
+  {
+    "category": "Цицачи",
+    "question": "Кој цицач е покриен со боцки и се свиткува во топче?",
+    "answer": "Еж",
+    "wrong": [
+      "Крт",
+      "Зајак",
+      "Стаорец"
+    ],
+    "explanation": "Така се брани.",
+    "en": {
+      "question": "Which mammal is covered in spines and rolls into a ball?",
+      "answer": "A hedgehog",
+      "wrong": [
+        "A mole",
+        "A hare",
+        "A rat"
+      ],
+      "explanation": "That is its defence."
+    }
+  },
+  {
+    "category": "Птици",
+    "question": "Која птица не лета, а одлично плива и живее на Антарктикот?",
+    "answer": "Пингвин",
+    "wrong": [
+      "Галеб",
+      "Пеликан",
+      "Чапја"
+    ],
+    "explanation": "Крилјата му служат како перки.",
+    "en": {
+      "question": "Which flightless bird swims well and lives in Antarctica?",
+      "answer": "A penguin",
+      "wrong": [
+        "A gull",
+        "A pelican",
+        "A heron"
+      ],
+      "explanation": "Its wings work as flippers."
+    }
+  },
+  {
+    "category": "Птици",
+    "question": "Со што е покриено телото на птиците?",
+    "answer": "Со пердуви",
+    "wrong": [
+      "Со крзно",
+      "Со крлушки",
+      "Со бодли"
+    ],
+    "explanation": "Помагаат за летање и топлина.",
+    "en": {
+      "question": "What covers a bird's body?",
+      "answer": "Feathers",
+      "wrong": [
+        "Fur",
+        "Scales",
+        "Spines"
+      ],
+      "explanation": "They help with flight and warmth."
+    }
+  },
+  {
+    "category": "Птици",
+    "question": "Која птица е активна ноќе и може многу да ја врти главата?",
+    "answer": "Був",
+    "wrong": [
+      "Врапче",
+      "Ластовица",
+      "Штрк"
+    ],
+    "explanation": "До околу 270 степени.",
+    "en": {
+      "question": "Which bird is active at night and can turn its head far?",
+      "answer": "An owl",
+      "wrong": [
+        "A sparrow",
+        "A swallow",
+        "A stork"
+      ],
+      "explanation": "Up to about 270 degrees."
+    }
+  },
+  {
+    "category": "Птици",
+    "question": "Која птица има голема шарена опашка што ја шири како лепеза?",
+    "answer": "Паун",
+    "wrong": [
+      "Гулаб",
+      "Врана",
+      "Гуска"
+    ],
+    "explanation": "Ја шири мажјакот.",
+    "en": {
+      "question": "Which bird fans out a large colourful tail?",
+      "answer": "A peacock",
+      "wrong": [
+        "A pigeon",
+        "A crow",
+        "A goose"
+      ],
+      "explanation": "Only the male does it."
+    }
+  },
+  {
+    "category": "Птици",
+    "question": "Која птица често гнезди на оџаци и според приказните носи бебиња?",
+    "answer": "Штрк",
+    "wrong": [
+      "Орел",
+      "Папагал",
+      "Фазан"
+    ],
+    "explanation": "Има долг црвен клун.",
+    "en": {
+      "question": "Which bird nests on chimneys and in tales brings babies?",
+      "answer": "A stork",
+      "wrong": [
+        "An eagle",
+        "A parrot",
+        "A pheasant"
+      ],
+      "explanation": "It has a long red beak."
+    }
+  },
+  {
+    "category": "Птици",
+    "question": "Која птица може да имитира човечки говор?",
+    "answer": "Папагал",
+    "wrong": [
+      "Врапче",
+      "Кокошка",
+      "Патка"
+    ],
+    "explanation": "На пример, сивиот африкански папагал.",
+    "en": {
+      "question": "Which bird can imitate human speech?",
+      "answer": "A parrot",
+      "wrong": [
+        "A sparrow",
+        "A hen",
+        "A duck"
+      ],
+      "explanation": "For example, the African grey parrot."
+    }
+  },
+  {
+    "category": "Птици",
+    "question": "Која птица ги несе јајцата во туѓи гнезда?",
+    "answer": "Кукавица",
+    "wrong": [
+      "Штрк",
+      "Ластовица",
+      "Гулаб"
+    ],
+    "explanation": "Другите птици ѝ ги гледаат пилињата.",
+    "en": {
+      "question": "Which bird lays its eggs in other birds' nests?",
+      "answer": "A cuckoo",
+      "wrong": [
+        "A stork",
+        "A swallow",
+        "A pigeon"
+      ],
+      "explanation": "Other birds raise its chicks."
+    }
+  },
+  {
+    "category": "Птици",
+    "question": "Зошто клукајдрвецот чука по дрвото?",
+    "answer": "За да најде инсекти и да издлаби гнездо",
+    "wrong": [
+      "За да го собори",
+      "За да се сонча",
+      "За да спие"
+    ],
+    "explanation": "Со чукањето и се огласува.",
+    "en": {
+      "question": "Why does a woodpecker peck at trees?",
+      "answer": "To find insects and carve a nest",
+      "wrong": [
+        "To cut them down",
+        "To warm up",
+        "To fall asleep"
+      ],
+      "explanation": "It also drums to communicate."
+    }
+  },
+  {
+    "category": "Влекачи и водоземци",
+    "question": "Што носи желката на грбот?",
+    "answer": "Оклоп",
+    "wrong": [
+      "Школка од полжав",
+      "Грпка",
+      "Боцки"
+    ],
+    "explanation": "Составен е од коска и рожнати плочи.",
+    "en": {
+      "question": "What does a tortoise carry on its back?",
+      "answer": "A shell",
+      "wrong": [
+        "A snail house",
+        "A hump",
+        "Spines"
+      ],
+      "explanation": "It is made of bone and horny plates."
+    }
+  },
+  {
+    "category": "Влекачи и водоземци",
+    "question": "Кој влекач нема нозе?",
+    "answer": "Змија",
+    "wrong": [
+      "Гуштер",
+      "Крокодил",
+      "Желка"
+    ],
+    "explanation": "Се движи со мускули и крлушки.",
+    "en": {
+      "question": "Which reptile has no legs?",
+      "answer": "A snake",
+      "wrong": [
+        "A lizard",
+        "A crocodile",
+        "A tortoise"
+      ],
+      "explanation": "It moves with muscles and scales."
+    }
+  },
+  {
+    "category": "Влекачи и водоземци",
+    "question": "Од што се развива жабата?",
+    "answer": "Од полноглавец",
+    "wrong": [
+      "Од гасеница",
+      "Од ларва на пчела",
+      "Од пиле"
+    ],
+    "explanation": "Полноглавецот живее во вода и има опашка.",
+    "en": {
+      "question": "What does a frog develop from?",
+      "answer": "A tadpole",
+      "wrong": [
+        "A caterpillar",
+        "A bee larva",
+        "A chick"
+      ],
+      "explanation": "A tadpole lives in water and has a tail."
+    }
+  },
+  {
+    "category": "Влекачи и водоземци",
+    "question": "Зошто змијата го вади јазикот?",
+    "answer": "За да мириса",
+    "wrong": [
+      "За да каса",
+      "За да пие",
+      "За да се лади"
+    ],
+    "explanation": "Собира честички мирис од воздухот.",
+    "en": {
+      "question": "Why does a snake flick its tongue?",
+      "answer": "To smell",
+      "wrong": [
+        "To bite",
+        "To drink",
+        "To cool off"
+      ],
+      "explanation": "It gathers scent particles from the air."
+    }
+  },
+  {
+    "category": "Влекачи и водоземци",
+    "question": "Што прави гуштерот кога некој ќе го фати за опашката?",
+    "answer": "Може да ја откине и да избега",
+    "wrong": [
+      "Ја претвора во нога",
+      "Заспива",
+      "Лета"
+    ],
+    "explanation": "Потоа му израснува нова.",
+    "en": {
+      "question": "What can a lizard do if caught by the tail?",
+      "answer": "Drop it and escape",
+      "wrong": [
+        "Turn it into a leg",
+        "Fall asleep",
+        "Fly away"
+      ],
+      "explanation": "A new one grows later."
+    }
+  },
+  {
+    "category": "Влекачи и водоземци",
+    "question": "Што прави змијата кога расте?",
+    "answer": "Ја соблекува старата кожа",
+    "wrong": [
+      "Ги менува нозете",
+      "Добива пердуви",
+      "Го менува оклопот"
+    ],
+    "explanation": "Се вика пресоблекување.",
+    "en": {
+      "question": "What does a snake do as it grows?",
+      "answer": "It sheds its old skin",
+      "wrong": [
+        "It changes its legs",
+        "It grows feathers",
+        "It swaps its shell"
+      ],
+      "explanation": "This is called moulting."
+    }
+  },
+  {
+    "category": "Риби и морски животни",
+    "question": "Која голема риба е позната по остри заби и перка што стрчи над вода?",
+    "answer": "Ајкула",
+    "wrong": [
+      "Крап",
+      "Пастрмка",
+      "Сардина"
+    ],
+    "explanation": "Забите постојано ѝ се обновуваат.",
+    "en": {
+      "question": "Which large fish is known for sharp teeth and a fin above water?",
+      "answer": "A shark",
+      "wrong": [
+        "A carp",
+        "A trout",
+        "A sardine"
+      ],
+      "explanation": "Its teeth keep growing back."
+    }
+  },
+  {
+    "category": "Риби и морски животни",
+    "question": "Колку краци најчесто има морската ѕвезда?",
+    "answer": "5",
+    "wrong": [
+      "8",
+      "3",
+      "10"
+    ],
+    "explanation": "Изгубен крак може да ѝ израсне.",
+    "en": {
+      "question": "How many arms does a starfish usually have?",
+      "answer": "5",
+      "wrong": [
+        "8",
+        "3",
+        "10"
+      ],
+      "explanation": "It can regrow a lost arm."
+    }
+  },
+  {
+    "category": "Риби и морски животни",
+    "question": "Колку краци има октоподот?",
+    "answer": "8",
+    "wrong": [
+      "5",
+      "6",
+      "12"
+    ],
+    "explanation": "На нив има вшмукувачи.",
+    "en": {
+      "question": "How many arms does an octopus have?",
+      "answer": "8",
+      "wrong": [
+        "5",
+        "6",
+        "12"
+      ],
+      "explanation": "They are lined with suckers."
+    }
+  },
+  {
+    "category": "Риби и морски животни",
+    "question": "Кое морско животно оди настрана и има штипки?",
+    "answer": "Рак",
+    "wrong": [
+      "Медуза",
+      "Делфин",
+      "Морско коњче"
+    ],
+    "explanation": "Телото му е во оклоп.",
+    "en": {
+      "question": "Which sea animal walks sideways and has pincers?",
+      "answer": "A crab",
+      "wrong": [
+        "A jellyfish",
+        "A dolphin",
+        "A seahorse"
+      ],
+      "explanation": "Its body is in a shell."
+    }
+  },
+  {
+    "category": "Риби и морски животни",
+    "question": "Од што е најмногу составена медузата?",
+    "answer": "Од вода",
+    "wrong": [
+      "Од коски",
+      "Од крв",
+      "Од песок"
+    ],
+    "explanation": "Околу 95% од телото.",
+    "en": {
+      "question": "What is a jellyfish mostly made of?",
+      "answer": "Water",
+      "wrong": [
+        "Bones",
+        "Blood",
+        "Sand"
+      ],
+      "explanation": "About 95% of its body."
+    }
+  },
+  {
+    "category": "Риби и морски животни",
+    "question": "Кое мало морско животно има глава како коњ?",
+    "answer": "Морско коњче",
+    "wrong": [
+      "Делфин",
+      "Риба-пила",
+      "Скуша"
+    ],
+    "explanation": "Всушност е риба.",
+    "en": {
+      "question": "Which small sea animal has a horse-like head?",
+      "answer": "A seahorse",
+      "wrong": [
+        "A dolphin",
+        "A sawfish",
+        "A mackerel"
+      ],
+      "explanation": "It is actually a fish."
+    }
+  },
+  {
+    "category": "Инсекти и други",
+    "question": "Што прават пчелите во кошницата?",
+    "answer": "Мед",
+    "wrong": [
+      "Млеко",
+      "Свила",
+      "Памук"
+    ],
+    "explanation": "Го прават од нектар.",
+    "en": {
+      "question": "What do bees make in a hive?",
+      "answer": "Honey",
+      "wrong": [
+        "Milk",
+        "Silk",
+        "Cotton"
+      ],
+      "explanation": "They make it from nectar."
+    }
+  },
+  {
+    "category": "Инсекти и други",
+    "question": "Кое животно плете мрежа за да фати храна?",
+    "answer": "Пајак",
+    "wrong": [
+      "Мравка",
+      "Бубамара",
+      "Скакулец"
+    ],
+    "explanation": "Пајакот не е инсект.",
+    "en": {
+      "question": "Which animal spins a web to catch food?",
+      "answer": "A spider",
+      "wrong": [
+        "An ant",
+        "A ladybird",
+        "A grasshopper"
+      ],
+      "explanation": "A spider is not an insect."
+    }
+  },
+  {
+    "category": "Инсекти и други",
+    "question": "Каков е обично грбот на бубамарата?",
+    "answer": "Црвен со црни точки",
+    "wrong": [
+      "Зелен со ленти",
+      "Син со ѕвезди",
+      "Бел"
+    ],
+    "explanation": "Бојата ги предупредува птиците.",
+    "en": {
+      "question": "What does a ladybird's back usually look like?",
+      "answer": "Red with black spots",
+      "wrong": [
+        "Green with stripes",
+        "Blue with stars",
+        "White"
+      ],
+      "explanation": "The colour warns birds."
+    }
+  },
+  {
+    "category": "Инсекти и други",
+    "question": "Кој инсект свети ноќе?",
+    "answer": "Светулка",
+    "wrong": [
+      "Мува",
+      "Скакулец",
+      "Мравка"
+    ],
+    "explanation": "Светлината служи за привлекување партнер.",
+    "en": {
+      "question": "Which insect glows at night?",
+      "answer": "A firefly",
+      "wrong": [
+        "A fly",
+        "A grasshopper",
+        "An ant"
+      ],
+      "explanation": "The light attracts mates."
+    }
+  },
+  {
+    "category": "Инсекти и други",
+    "question": "Како се вика водачот на пчелното семејство што несе јајца?",
+    "answer": "Матица",
+    "wrong": [
+      "Трут",
+      "Работничка",
+      "Стражар"
+    ],
+    "explanation": "Има една во кошницата.",
+    "en": {
+      "question": "What is the egg-laying head of a bee colony called?",
+      "answer": "The queen",
+      "wrong": [
+        "The drone",
+        "The worker",
+        "The guard"
+      ],
+      "explanation": "There is one per hive."
+    }
+  },
+  {
+    "category": "Инсекти и други",
+    "question": "Каде полжавот „живее“?",
+    "answer": "Во својата куќичка",
+    "wrong": [
+      "Во гнездо",
+      "Во пајажина",
+      "Во саќе"
+    ],
+    "explanation": "Ја носи на грбот.",
+    "en": {
+      "question": "Where does a snail \"live\"?",
+      "answer": "In its own shell",
+      "wrong": [
+        "In a nest",
+        "In a web",
+        "In a honeycomb"
+      ],
+      "explanation": "It carries it on its back."
+    }
+  },
+  {
+    "category": "Инсекти и други",
+    "question": "Кој мал инсект живее во голема колонија и носи товар потежок од себе?",
+    "answer": "Мравка",
+    "wrong": [
+      "Комарец",
+      "Пеперутка",
+      "Бубамара"
+    ],
+    "explanation": "Може да крене многукратно од својата тежина.",
+    "en": {
+      "question": "Which tiny insect lives in a big colony and carries loads heavier than itself?",
+      "answer": "An ant",
+      "wrong": [
+        "A mosquito",
+        "A butterfly",
+        "A ladybird"
+      ],
+      "explanation": "It lifts many times its own weight."
+    }
+  },
+  {
+    "category": "Инсекти и други",
+    "question": "Кој инсект цица крв и зуи ноќе околу нас?",
+    "answer": "Комарец",
+    "wrong": [
+      "Пеперутка",
+      "Светулка",
+      "Штурец"
+    ],
+    "explanation": "Крв цицаат само женките.",
+    "en": {
+      "question": "Which insect sucks blood and buzzes around us at night?",
+      "answer": "A mosquito",
+      "wrong": [
+        "A butterfly",
+        "A firefly",
+        "A cricket"
+      ],
+      "explanation": "Only the females take blood."
+    }
+  },
+  {
+    "category": "Домашни животни",
+    "question": "Кое животно ни дава волна?",
+    "answer": "Овца",
+    "wrong": [
+      "Свиња",
+      "Кокошка",
+      "Коњ"
+    ],
+    "explanation": "Се стриже еднаш до двапати годишно.",
+    "en": {
+      "question": "Which animal gives us wool?",
+      "answer": "A sheep",
+      "wrong": [
+        "A pig",
+        "A hen",
+        "A horse"
+      ],
+      "explanation": "It is shorn once or twice a year."
+    }
+  },
+  {
+    "category": "Домашни животни",
+    "question": "Кое домашно животно го чува стадото и куќата?",
+    "answer": "Куче",
+    "wrong": [
+      "Мачка",
+      "Зајак",
+      "Гуска"
+    ],
+    "explanation": "Шарпланинецот е позната пастирска раса.",
+    "en": {
+      "question": "Which domestic animal guards flocks and houses?",
+      "answer": "A dog",
+      "wrong": [
+        "A cat",
+        "A rabbit",
+        "A goose"
+      ],
+      "explanation": "The Šarplaninac is a famous guard breed."
+    }
+  },
+  {
+    "category": "Домашни животни",
+    "question": "Која раса на куче е именувана по Шар Планина?",
+    "answer": "Шарпланинец",
+    "wrong": [
+      "Далматинец",
+      "Пудлица",
+      "Хаски"
+    ],
+    "explanation": "Големо и храбро овчарско куче.",
+    "en": {
+      "question": "Which dog breed is named after the Šar Mountains?",
+      "answer": "Šarplaninac",
+      "wrong": [
+        "Dalmatian",
+        "Poodle",
+        "Husky"
+      ],
+      "explanation": "A large, brave shepherd dog."
+    }
+  },
+  {
+    "category": "Домашни животни",
+    "question": "Како се вика машката кокошка?",
+    "answer": "Петел",
+    "wrong": [
+      "Паун",
+      "Гусок",
+      "Паток"
+    ],
+    "explanation": "Пее рано наутро.",
+    "en": {
+      "question": "What is a male chicken called?",
+      "answer": "A rooster",
+      "wrong": [
+        "A peacock",
+        "A gander",
+        "A drake"
+      ],
+      "explanation": "It crows early in the morning."
+    }
+  },
+  {
+    "category": "Домашни животни",
+    "question": "Каде живеат домашните коњи на фарма?",
+    "answer": "Во штала",
+    "wrong": [
+      "Во кошница",
+      "Во кокошарник",
+      "Во аквариум"
+    ],
+    "explanation": "Таму имаат сено и вода.",
+    "en": {
+      "question": "Where do horses on a farm live?",
+      "answer": "In a stable",
+      "wrong": [
+        "In a hive",
+        "In a henhouse",
+        "In an aquarium"
+      ],
+      "explanation": "They have hay and water there."
+    }
+  },
+  {
+    "category": "Домашни животни",
+    "question": "Со што мачката се движи и се ориентира во темно?",
+    "answer": "Со мустаќите и добриот вид",
+    "wrong": [
+      "Со опашката како светилка",
+      "Со крилја",
+      "Со мирис на трева"
+    ],
+    "explanation": "Мустаќите чувствуваат допир.",
+    "en": {
+      "question": "How does a cat find its way in the dark?",
+      "answer": "With whiskers and good vision",
+      "wrong": [
+        "With a glowing tail",
+        "With wings",
+        "By the smell of grass"
+      ],
+      "explanation": "Whiskers sense touch."
+    }
+  },
+  {
+    "category": "Исхрана",
+    "question": "Што јаде волкот најчесто?",
+    "answer": "Месо",
+    "wrong": [
+      "Трева",
+      "Лисја",
+      "Мед"
+    ],
+    "explanation": "Лови во чопор.",
+    "en": {
+      "question": "What does a wolf mostly eat?",
+      "answer": "Meat",
+      "wrong": [
+        "Grass",
+        "Leaves",
+        "Honey"
+      ],
+      "explanation": "It hunts in a pack."
+    }
+  },
+  {
+    "category": "Исхрана",
+    "question": "Што собира и крие верверицата за зима?",
+    "answer": "Ореви и желади",
+    "wrong": [
+      "Риби",
+      "Камења",
+      "Перја"
+    ],
+    "explanation": "Некои заборавени семиња никнуваат.",
+    "en": {
+      "question": "What does a squirrel collect and hide for winter?",
+      "answer": "Nuts and acorns",
+      "wrong": [
+        "Fish",
+        "Stones",
+        "Feathers"
+      ],
+      "explanation": "Some forgotten seeds sprout."
+    }
+  },
+  {
+    "category": "Исхрана",
+    "question": "Што јаде жирафата од високите дрвја?",
+    "answer": "Лисја",
+    "wrong": [
+      "Птици",
+      "Кора и корења",
+      "Плодови од кактус"
+    ],
+    "explanation": "Јазикот ѝ е долг околу 45 cm.",
+    "en": {
+      "question": "What does a giraffe eat from tall trees?",
+      "answer": "Leaves",
+      "wrong": [
+        "Birds",
+        "Roots",
+        "Cactus fruit"
+      ],
+      "explanation": "Its tongue is about 45 cm long."
+    }
+  },
+  {
+    "category": "Исхрана",
+    "question": "Со што се храни крокодилот?",
+    "answer": "Со риби и други животни",
+    "wrong": [
+      "Со трева",
+      "Со цвеќиња",
+      "Со семки"
+    ],
+    "explanation": "Чека во вода мирно и скока брзо.",
+    "en": {
+      "question": "What does a crocodile feed on?",
+      "answer": "Fish and other animals",
+      "wrong": [
+        "Grass",
+        "Flowers",
+        "Seeds"
+      ],
+      "explanation": "It waits still in water and strikes fast."
+    }
+  },
+  {
+    "category": "Дом и движење",
+    "question": "Како се вика домот на лисицата?",
+    "answer": "Дувло",
+    "wrong": [
+      "Гнездо",
+      "Кошница",
+      "Пајажина"
+    ],
+    "explanation": "Го копа под земја.",
+    "en": {
+      "question": "What is a fox's home called?",
+      "answer": "A den",
+      "wrong": [
+        "A nest",
+        "A hive",
+        "A web"
+      ],
+      "explanation": "It digs it underground."
+    }
+  }
+]

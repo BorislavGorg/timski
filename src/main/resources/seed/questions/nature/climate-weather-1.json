@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Облаци и врнежи",
+    "question": "Од што се составени облаците?",
+    "answer": "Од ситни капки вода или мраз",
+    "wrong": [
+      "Од памук",
+      "Од чад",
+      "Од прав"
+    ],
+    "explanation": "Многу се лесни, па лебдат.",
+    "en": {
+      "question": "What are clouds made of?",
+      "answer": "Tiny drops of water or ice",
+      "wrong": [
+        "Cotton",
+        "Smoke",
+        "Dust"
+      ],
+      "explanation": "They are light enough to float."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Што паѓа од облаците кога е многу студено?",
+    "answer": "Снег",
+    "wrong": [
+      "Роса",
+      "Магла",
+      "Топол дожд"
+    ],
+    "explanation": "Составен е од ледени кристали.",
+    "en": {
+      "question": "What falls from clouds when it is very cold?",
+      "answer": "Snow",
+      "wrong": [
+        "Dew",
+        "Fog",
+        "Warm rain"
+      ],
+      "explanation": "It is made of ice crystals."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Колку краци обично има снегулката?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "5",
+      "8"
+    ],
+    "explanation": "Поради градбата на ледот.",
+    "en": {
+      "question": "How many arms does a snowflake usually have?",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "5",
+        "8"
+      ],
+      "explanation": "Because of ice's structure."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Како се викаат ледените топчиња што паѓаат во лето при бура?",
+    "answer": "Град",
+    "wrong": [
+      "Роса",
+      "Слана",
+      "Иње"
+    ],
+    "explanation": "Можат да ги оштетат лозјата.",
+    "en": {
+      "question": "What are the ice balls that fall in summer storms?",
+      "answer": "Hail",
+      "wrong": [
+        "Dew",
+        "Frost",
+        "Rime"
+      ],
+      "explanation": "They can damage vineyards."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Што е магла?",
+    "answer": "Облак близу до земјата",
+    "wrong": [
+      "Дим од оган",
+      "Прав од пустина",
+      "Пареа од чајник"
+    ],
+    "explanation": "Во неа слабо се гледа.",
+    "en": {
+      "question": "What is fog?",
+      "answer": "A cloud near the ground",
+      "wrong": [
+        "Smoke from a fire",
+        "Desert dust",
+        "Steam from a kettle"
+      ],
+      "explanation": "It reduces visibility."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Како се вика водата што наутро се појавува на тревата?",
+    "answer": "Роса",
+    "wrong": [
+      "Град",
+      "Дожд",
+      "Снег"
+    ],
+    "explanation": "Настанува со ладење на воздухот ноќе.",
+    "en": {
+      "question": "What is the water found on grass in the morning?",
+      "answer": "Dew",
+      "wrong": [
+        "Hail",
+        "Rain",
+        "Snow"
+      ],
+      "explanation": "It forms as air cools at night."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Од каква боја се облаците што носат дожд?",
+    "answer": "Темносиви",
+    "wrong": [
+      "Розови",
+      "Сосема бели",
+      "Зелени"
+    ],
+    "explanation": "Дебели се и пропуштаат малку светлина.",
+    "en": {
+      "question": "What colour are rain clouds?",
+      "answer": "Dark grey",
+      "wrong": [
+        "Pink",
+        "Pure white",
+        "Green"
+      ],
+      "explanation": "They are thick and let little light through."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Што се појавува на небото кога грее Сонце, а врне?",
+    "answer": "Виножито",
+    "wrong": [
+      "Северна светлина",
+      "Молња",
+      "Затемнување"
+    ],
+    "explanation": "Светлината се разложува во капките.",
+    "en": {
+      "question": "What appears when the Sun shines while it rains?",
+      "answer": "A rainbow",
+      "wrong": [
+        "The northern lights",
+        "Lightning",
+        "An eclipse"
+      ],
+      "explanation": "Light splits in the drops."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Што е ветер?",
+    "answer": "Движење на воздухот",
+    "wrong": [
+      "Звук од облаците",
+      "Топлина од земјата",
+      "Вода во воздухот"
+    ],
+    "explanation": "Од повисок кон понизок притисок.",
+    "en": {
+      "question": "What is wind?",
+      "answer": "Moving air",
+      "wrong": [
+        "The sound of clouds",
+        "Heat from the ground",
+        "Water in the air"
+      ],
+      "explanation": "From higher to lower pressure."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Со што се покажува од каде дува ветерот?",
+    "answer": "Со ветроказ",
+    "wrong": [
+      "Со термометар",
+      "Со вага",
+      "Со дождомер"
+    ],
+    "explanation": "Често има облик на петел.",
+    "en": {
+      "question": "What shows where the wind blows from?",
+      "answer": "A weather vane",
+      "wrong": [
+        "A thermometer",
+        "A scale",
+        "A rain gauge"
+      ],
+      "explanation": "It is often shaped like a rooster."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Ветерот што дува од север се вика:",
+    "answer": "северен",
+    "wrong": [
+      "јужен",
+      "источен",
+      "западен"
+    ],
+    "explanation": "Именува се според местото од каде доаѓа.",
+    "en": {
+      "question": "A wind blowing from the north is called a:",
+      "answer": "north wind",
+      "wrong": [
+        "south wind",
+        "east wind",
+        "west wind"
+      ],
+      "explanation": "Winds are named by where they come from."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Кој познат ветер дува долж долината на Вардар?",
+    "answer": "Вардарецот",
+    "wrong": [
+      "Бурата",
+      "Мистралот",
+      "Пасатот"
+    ],
+    "explanation": "Студен и сув северозападен ветер.",
+    "en": {
+      "question": "Which well-known wind blows down the Vardar valley?",
+      "answer": "The Vardarec",
+      "wrong": [
+        "The bora",
+        "The mistral",
+        "The trade wind"
+      ],
+      "explanation": "A cold, dry north-westerly."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Што може силниот ветер да произведе во ветерници?",
+    "answer": "Електрична енергија",
+    "wrong": [
+      "Дожд",
+      "Снег",
+      "Бензин"
+    ],
+    "explanation": "Ги врти перките.",
+    "en": {
+      "question": "What can strong wind produce at wind farms?",
+      "answer": "Electricity",
+      "wrong": [
+        "Rain",
+        "Snow",
+        "Petrol"
+      ],
+      "explanation": "It turns the blades."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Каков е ветерот кога листовите на дрвјата не мрдаат?",
+    "answer": "Тишина, нема ветер",
+    "wrong": [
+      "Ураган",
+      "Бура",
+      "Силен ветер"
+    ],
+    "explanation": "На Бофоровата скала е 0.",
+    "en": {
+      "question": "What is the wind like when leaves do not move?",
+      "answer": "Calm, no wind",
+      "wrong": [
+        "A hurricane",
+        "A storm",
+        "A gale"
+      ],
+      "explanation": "It is 0 on the Beaufort scale."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Што прво забележуваме при далечна грмотевица?",
+    "answer": "Молњата, па потоа громот",
+    "wrong": [
+      "Громот, па молњата",
+      "Двете точно истовремено",
+      "Само дождот"
+    ],
+    "explanation": "Светлината е побрза од звукот.",
+    "en": {
+      "question": "What do we notice first in a distant thunderstorm?",
+      "answer": "Lightning, then thunder",
+      "wrong": [
+        "Thunder, then lightning",
+        "Both exactly together",
+        "Only the rain"
+      ],
+      "explanation": "Light is faster than sound."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Каде НЕ треба да се засолниш при грмотевици?",
+    "answer": "Под осамено дрво",
+    "wrong": [
+      "Во куќа",
+      "Во автомобил",
+      "Во зграда"
+    ],
+    "explanation": "Молњата често удира во високи предмети.",
+    "en": {
+      "question": "Where should you NOT shelter in a thunderstorm?",
+      "answer": "Under a lone tree",
+      "wrong": [
+        "In a house",
+        "In a car",
+        "In a building"
+      ],
+      "explanation": "Lightning often strikes tall objects."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Што ги штити зградите од молња?",
+    "answer": "Громобран",
+    "wrong": [
+      "Оџак",
+      "Антена",
+      "Олук"
+    ],
+    "explanation": "Струјата ја спроведува во земја.",
+    "en": {
+      "question": "What protects buildings from lightning?",
+      "answer": "A lightning rod",
+      "wrong": [
+        "A chimney",
+        "An antenna",
+        "A gutter"
+      ],
+      "explanation": "It leads the current into the ground."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Како се вика вртлог од воздух во облик на инка што допира земја?",
+    "answer": "Торнадо",
+    "wrong": [
+      "Магла",
+      "Мразулец",
+      "Прилив"
+    ],
+    "explanation": "Може да крене автомобили.",
+    "en": {
+      "question": "What is a funnel-shaped whirl of air touching the ground?",
+      "answer": "A tornado",
+      "wrong": [
+        "Fog",
+        "An icicle",
+        "A tide"
+      ],
+      "explanation": "It can lift cars."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Што е мечава?",
+    "answer": "Силен снег со ветер",
+    "wrong": [
+      "Летен дожд",
+      "Топол ветер",
+      "Кратка магла"
+    ],
+    "explanation": "Речиси ништо не се гледа.",
+    "en": {
+      "question": "What is a blizzard?",
+      "answer": "Heavy snow with strong wind",
+      "wrong": [
+        "A summer shower",
+        "A warm wind",
+        "Brief fog"
+      ],
+      "explanation": "You can hardly see."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Што се случува кога долго нема дожд?",
+    "answer": "Суша",
+    "wrong": [
+      "Поплава",
+      "Град",
+      "Мечава"
+    ],
+    "explanation": "Почвата пука, а посевите страдаат.",
+    "en": {
+      "question": "What happens when it does not rain for a long time?",
+      "answer": "A drought",
+      "wrong": [
+        "A flood",
+        "Hail",
+        "A blizzard"
+      ],
+      "explanation": "The soil cracks and crops suffer."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Што може да настане по многу обилен дожд?",
+    "answer": "Поплава",
+    "wrong": [
+      "Суша",
+      "Песочна бура",
+      "Топлотен бран"
+    ],
+    "explanation": "Реките се излеваат.",
+    "en": {
+      "question": "What may follow very heavy rain?",
+      "answer": "A flood",
+      "wrong": [
+        "A drought",
+        "A sandstorm",
+        "A heatwave"
+      ],
+      "explanation": "Rivers overflow."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Со што се мери количеството дожд?",
+    "answer": "Со дождомер",
+    "wrong": [
+      "Со термометар",
+      "Со барометар",
+      "Со компас"
+    ],
+    "explanation": "Во милиметри.",
+    "en": {
+      "question": "What measures the amount of rain?",
+      "answer": "A rain gauge",
+      "wrong": [
+        "A thermometer",
+        "A barometer",
+        "A compass"
+      ],
+      "explanation": "In millimetres."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Со кој уред се мери атмосферскиот притисок?",
+    "answer": "Барометар",
+    "wrong": [
+      "Дождомер",
+      "Термометар",
+      "Спидометар"
+    ],
+    "explanation": "Измислен од Торичели.",
+    "en": {
+      "question": "Which device measures air pressure?",
+      "answer": "A barometer",
+      "wrong": [
+        "A rain gauge",
+        "A thermometer",
+        "A speedometer"
+      ],
+      "explanation": "Torricelli invented it."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "На кој степен Целзиусов мрзне водата?",
+    "answer": "0",
+    "wrong": [
+      "100",
+      "10",
+      "−50"
+    ],
+    "explanation": "Затоа околу 0 °C се јавува поледица.",
+    "en": {
+      "question": "At what temperature in Celsius does water freeze?",
+      "answer": "0",
+      "wrong": [
+        "100",
+        "10",
+        "−50"
+      ],
+      "explanation": "That is why roads ice over near 0 °C."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Како се вика човек што го предвидува времето?",
+    "answer": "Метеоролог",
+    "wrong": [
+      "Геолог",
+      "Астролог",
+      "Археолог"
+    ],
+    "explanation": "Користи сателити, радари и компјутери.",
+    "en": {
+      "question": "Who forecasts the weather?",
+      "answer": "A meteorologist",
+      "wrong": [
+        "A geologist",
+        "An astrologer",
+        "An archaeologist"
+      ],
+      "explanation": "Using satellites, radar and computers."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Што значи „минус 10 степени“?",
+    "answer": "10 степени под нулата",
+    "wrong": [
+      "10 степени над нулата",
+      "Многу топло",
+      "Точно 0"
+    ],
+    "explanation": "Водата веќе е мраз.",
+    "en": {
+      "question": "What does \"minus 10 degrees\" mean?",
+      "answer": "10 degrees below zero",
+      "wrong": [
+        "10 degrees above zero",
+        "Very hot",
+        "Exactly 0"
+      ],
+      "explanation": "Water is already ice."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Каде се мери температурата на воздухот правилно?",
+    "answer": "Во сенка",
+    "wrong": [
+      "На сонце",
+      "Крај радијатор",
+      "На асфалт"
+    ],
+    "explanation": "Сонцето би го загреало уредот.",
+    "en": {
+      "question": "Where is air temperature measured correctly?",
+      "answer": "In the shade",
+      "wrong": [
+        "In the sun",
+        "By a radiator",
+        "On asphalt"
+      ],
+      "explanation": "The Sun would heat the device."
+    }
+  },
+  {
+    "category": "Годишни времиња",
+    "question": "Кое годишно време доаѓа по зимата?",
+    "answer": "Пролет",
+    "wrong": [
+      "Лето",
+      "Есен",
+      "Пак зима"
+    ],
+    "explanation": "Дрвјата почнуваат да листаат.",
+    "en": {
+      "question": "Which season comes after winter?",
+      "answer": "Spring",
+      "wrong": [
+        "Summer",
+        "Autumn",
+        "Winter again"
+      ],
+      "explanation": "Trees start to leaf."
+    }
+  },
+  {
+    "category": "Годишни времиња",
+    "question": "Кога се најдолги деновите во Македонија?",
+    "answer": "Во јуни",
+    "wrong": [
+      "Во декември",
+      "Во март",
+      "Во октомври"
+    ],
+    "explanation": "Околу 21 јуни.",
+    "en": {
+      "question": "When are the days longest in Macedonia?",
+      "answer": "In June",
+      "wrong": [
+        "In December",
+        "In March",
+        "In October"
+      ],
+      "explanation": "Around 21 June."
+    }
+  },
+  {
+    "category": "Годишни времиња",
+    "question": "Зошто во лето е потопло?",
+    "answer": "Сонцето е повисоко и деновите се подолги",
+    "wrong": [
+      "Земјата е поблиску до Сонцето",
+      "Месечината грее",
+      "Нема ветер"
+    ],
+    "explanation": "Земјината оска е наведната.",
+    "en": {
+      "question": "Why is it warmer in summer?",
+      "answer": "The Sun is higher and days are longer",
+      "wrong": [
+        "Earth is nearer the Sun",
+        "The Moon gives heat",
+        "There is no wind"
+      ],
+      "explanation": "Earth's axis is tilted."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Каква е климата во пустина?",
+    "answer": "Многу сува",
+    "wrong": [
+      "Многу влажна",
+      "Секогаш снежна",
+      "Дождлива секој ден"
+    ],
+    "explanation": "Дење може да биде жешко, а ноќе студено.",
+    "en": {
+      "question": "What is a desert climate like?",
+      "answer": "Very dry",
+      "wrong": [
+        "Very wet",
+        "Always snowy",
+        "Rainy every day"
+      ],
+      "explanation": "Days may be hot and nights cold."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Каде на Земјата е најстудено?",
+    "answer": "На Антарктикот",
+    "wrong": [
+      "На екваторот",
+      "Во Сахара",
+      "Во Грција"
+    ],
+    "explanation": "Измерено е под −89 °C.",
+    "en": {
+      "question": "Where on Earth is it coldest?",
+      "answer": "In Antarctica",
+      "wrong": [
+        "At the equator",
+        "In the Sahara",
+        "In Greece"
+      ],
+      "explanation": "Below −89 °C was measured."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Каде е топло цела година?",
+    "answer": "Околу екваторот",
+    "wrong": [
+      "На Северниот Пол",
+      "На врвот на Алпите",
+      "На Антарктикот"
+    ],
+    "explanation": "Сонцето е високо секој ден.",
+    "en": {
+      "question": "Where is it warm all year?",
+      "answer": "Near the equator",
+      "wrong": [
+        "At the North Pole",
+        "On top of the Alps",
+        "In Antarctica"
+      ],
+      "explanation": "The Sun is high every day."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Зошто на врвот од планината е постудено?",
+    "answer": "Со висината температурата опаѓа",
+    "wrong": [
+      "Поблиску е до Месечината",
+      "Таму нема Сонце",
+      "Карпите се ладни од внатре"
+    ],
+    "explanation": "Околу 6,5 °C на километар.",
+    "en": {
+      "question": "Why is it colder on a mountain top?",
+      "answer": "Temperature falls with height",
+      "wrong": [
+        "It is nearer the Moon",
+        "There is no Sun",
+        "Rocks are cold inside"
+      ],
+      "explanation": "About 6.5 °C per kilometre."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Какво е летото во поголем дел од Македонија?",
+    "answer": "Топло и суво",
+    "wrong": [
+      "Студено и снежно",
+      "Без Сонце",
+      "Со секојдневни урагани"
+    ],
+    "explanation": "Во Повардарието достигнува и над 40 °C.",
+    "en": {
+      "question": "What is summer like in most of Macedonia?",
+      "answer": "Hot and dry",
+      "wrong": [
+        "Cold and snowy",
+        "Without Sun",
+        "With daily hurricanes"
+      ],
+      "explanation": "The Vardar valley may exceed 40 °C."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Што е разликата меѓу време и клима?",
+    "answer": "Времето е денес, климата е во текот на многу години",
+    "wrong": [
+      "Нема разлика",
+      "Климата трае еден ден",
+      "Времето е само на море"
+    ],
+    "explanation": "Климата се опишува со просек од околу 30 години.",
+    "en": {
+      "question": "What is the difference between weather and climate?",
+      "answer": "Weather is today, climate is over many years",
+      "wrong": [
+        "There is none",
+        "Climate lasts one day",
+        "Weather is only at sea"
+      ],
+      "explanation": "Climate is an average of about 30 years."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Што носи море на блиските места?",
+    "answer": "Поблаги зими и лета",
+    "wrong": [
+      "Вечен снег",
+      "Секојдневни земјотреси",
+      "Нема влијание"
+    ],
+    "explanation": "Водата бавно се загрева и лади.",
+    "en": {
+      "question": "What does the sea bring to nearby places?",
+      "answer": "Milder winters and summers",
+      "wrong": [
+        "Permanent snow",
+        "Daily earthquakes",
+        "No effect"
+      ],
+      "explanation": "Water warms and cools slowly."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто пред дожд често станува темно?",
+    "answer": "Густи облаци го закриваат Сонцето",
+    "wrong": [
+      "Сонцето се гаси",
+      "Месечината доаѓа",
+      "Воздухот се бои"
+    ],
+    "explanation": "Облаците се дебели и по неколку километри.",
+    "en": {
+      "question": "Why does it often get dark before rain?",
+      "answer": "Thick clouds cover the Sun",
+      "wrong": [
+        "The Sun goes out",
+        "The Moon arrives",
+        "The air changes colour"
+      ],
+      "explanation": "Clouds may be kilometres thick."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Каде оди барата по дождот кога ќе огрее Сонце?",
+    "answer": "Испарува",
+    "wrong": [
+      "Се претвора во песок",
+      "Се смрзнува",
+      "Останува засекогаш"
+    ],
+    "explanation": "Водената пареа се враќа во воздухот.",
+    "en": {
+      "question": "Where does a puddle go when the Sun comes out?",
+      "answer": "It evaporates",
+      "wrong": [
+        "It turns to sand",
+        "It freezes",
+        "It stays forever"
+      ],
+      "explanation": "Water vapour returns to the air."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Што треба да носиш кога времето е многу сончево?",
+    "answer": "Капа, очила и крема за сончање",
+    "wrong": [
+      "Чадор за снег",
+      "Зимски ракавици",
+      "Шал"
+    ],
+    "explanation": "Најсилно е околу пладне.",
+    "en": {
+      "question": "What should you use on a very sunny day?",
+      "answer": "A hat, sunglasses and sunscreen",
+      "wrong": [
+        "A snow shovel",
+        "Winter gloves",
+        "A scarf"
+      ],
+      "explanation": "The Sun is strongest around noon."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Што може да ни се случи ако предолго седиме на жешко сонце без вода?",
+    "answer": "Топлотен удар",
+    "wrong": [
+      "Настинка од снег",
+      "Морска болест",
+      "Алергија на полен"
+    ],
+    "explanation": "Треба ладна сенка и вода.",
+    "en": {
+      "question": "What can happen if we stay too long in hot sun without water?",
+      "answer": "Heatstroke",
+      "wrong": [
+        "Frostbite",
+        "Seasickness",
+        "Hay fever"
+      ],
+      "explanation": "Cool shade and water are needed."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто патиштата зиме ги посипуваат со сол?",
+    "answer": "За да се стопи мразот",
+    "wrong": [
+      "За да бидат бели",
+      "За да мирисаат",
+      "За да ги хранат птиците"
+    ],
+    "explanation": "Солената вода мрзне на пониска температура.",
+    "en": {
+      "question": "Why are roads salted in winter?",
+      "answer": "To melt the ice",
+      "wrong": [
+        "To make them white",
+        "To make them smell",
+        "To feed the birds"
+      ],
+      "explanation": "Salt water freezes at a lower temperature."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Што се мразулци?",
+    "answer": "Замрзнати капки што висат од стреа",
+    "wrong": [
+      "Камења",
+      "Вид облак",
+      "Цвеќиња"
+    ],
+    "explanation": "Настануваат кога водата капе и мрзне.",
+    "en": {
+      "question": "What are icicles?",
+      "answer": "Frozen drips hanging from a roof",
+      "wrong": [
+        "Stones",
+        "A kind of cloud",
+        "Flowers"
+      ],
+      "explanation": "They form as water drips and freezes."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Кој цртан знак во прогнозата значи сончево време?",
+    "answer": "Жолт круг со зраци",
+    "wrong": [
+      "Сив облак",
+      "Снегулка",
+      "Молња"
+    ],
+    "explanation": "Најпрост знак во секоја прогноза.",
+    "en": {
+      "question": "Which forecast symbol means sunny weather?",
+      "answer": "A yellow circle with rays",
+      "wrong": [
+        "A grey cloud",
+        "A snowflake",
+        "A lightning bolt"
+      ],
+      "explanation": "The simplest sign in any forecast."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто во топол летен ден морскиот брег е посвеж од градот?",
+    "answer": "Од морето дува ладен ветер",
+    "wrong": [
+      "Песокот лади",
+      "Таму Сонцето е помало",
+      "Галебите прават ветер"
+    ],
+    "explanation": "Дневен бриз.",
+    "en": {
+      "question": "Why is the seashore cooler than the city on a hot day?",
+      "answer": "A cool breeze blows from the sea",
+      "wrong": [
+        "Sand is cold",
+        "The Sun is smaller there",
+        "Gulls make wind"
+      ],
+      "explanation": "It is the sea breeze."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Кој месец обично е најстуден во Македонија?",
+    "answer": "Јануари",
+    "wrong": [
+      "Април",
+      "Јули",
+      "Октомври"
+    ],
+    "explanation": "Снег најчесто врне од декември до март.",
+    "en": {
+      "question": "Which month is usually the coldest in Macedonia?",
+      "answer": "January",
+      "wrong": [
+        "April",
+        "July",
+        "October"
+      ],
+      "explanation": "Snow mostly falls from December to March."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Како се вика период со необично високи температури повеќе денови?",
+    "answer": "Топлотен бран",
+    "wrong": [
+      "Леден бран",
+      "Прилив",
+      "Мечава"
+    ],
+    "explanation": "Опасен е за постари лица и деца.",
+    "en": {
+      "question": "What is a period of unusually high temperatures called?",
+      "answer": "A heatwave",
+      "wrong": [
+        "A cold snap",
+        "A tide",
+        "A blizzard"
+      ],
+      "explanation": "It is dangerous for the elderly and children."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Слана настанува кога:",
+    "answer": "росата замрзнува на студена површина",
+    "wrong": [
+      "врне солен дожд",
+      "паѓа песок",
+      "се топи снег"
+    ],
+    "explanation": "Белите кристалчиња се гледаат наутро.",
+    "en": {
+      "question": "Frost forms when:",
+      "answer": "moisture freezes on a cold surface",
+      "wrong": [
+        "salty rain falls",
+        "sand settles",
+        "snow melts"
+      ],
+      "explanation": "White crystals appear in the morning."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Кој облак е најниско, до самата земја?",
+    "answer": "Маглата",
+    "wrong": [
+      "Перјестиот",
+      "Градоносниот",
+      "Белиот летен"
+    ],
+    "explanation": "Составена е од исти капки како облаците.",
+    "en": {
+      "question": "Which cloud is lowest, right at the ground?",
+      "answer": "Fog",
+      "wrong": [
+        "A feathery cloud",
+        "A hail cloud",
+        "A white summer cloud"
+      ],
+      "explanation": "It has the same drops as other clouds."
+    }
+  },
+  {
+    "category": "Секојдневни појави",
+    "question": "Зошто дождот не е солен, иако водата доаѓа од море?",
+    "answer": "Солта останува во морето кога водата испарува",
+    "wrong": [
+      "Облаците ја јадат солта",
+      "Солта паѓа посебно",
+      "Птиците ја собираат"
+    ],
+    "explanation": "Испарува само чистата вода.",
+    "en": {
+      "question": "Why is rain not salty though the water comes from the sea?",
+      "answer": "Salt stays behind when water evaporates",
+      "wrong": [
+        "Clouds eat the salt",
+        "Salt falls separately",
+        "Birds collect it"
+      ],
+      "explanation": "Only pure water evaporates."
+    }
+  }
+]

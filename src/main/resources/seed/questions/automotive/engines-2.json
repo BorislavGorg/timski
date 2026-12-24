@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Тактови",
+    "question": "Во кој такт кај четиритактен мотор двата вентила се затворени, а клипот оди нагоре?",
+    "answer": "Компресија",
+    "wrong": [
+      "Всисување",
+      "Издувување",
+      "Ниеден"
+    ],
+    "explanation": "Мешавината се збива.",
+    "en": {
+      "question": "In which stroke are both valves closed while the piston rises?",
+      "answer": "Compression",
+      "wrong": [
+        "Intake",
+        "Exhaust",
+        "None"
+      ],
+      "explanation": "The mixture is squeezed."
+    }
+  },
+  {
+    "category": "Тактови",
+    "question": "Во кој такт се добива корисна работа?",
+    "answer": "Работен такт (согорување)",
+    "wrong": [
+      "Всисување",
+      "Компресија",
+      "Издувување"
+    ],
+    "explanation": "Гасот го турка клипот надолу.",
+    "en": {
+      "question": "Which stroke gives useful work?",
+      "answer": "The power stroke",
+      "wrong": [
+        "Intake",
+        "Compression",
+        "Exhaust"
+      ],
+      "explanation": "Gas pushes the piston down."
+    }
+  },
+  {
+    "category": "Тактови",
+    "question": "Колку вртежи на коленестото вратило се потребни за еден циклус кај четиритактен мотор?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "4",
+      "8"
+    ],
+    "explanation": "Секој такт е половина вртеж.",
+    "en": {
+      "question": "How many crankshaft turns make one four-stroke cycle?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "4",
+        "8"
+      ],
+      "explanation": "Each stroke is half a turn."
+    }
+  },
+  {
+    "category": "Тактови",
+    "question": "Колку вртежи се потребни кај двотактен мотор?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "4",
+      "0,5"
+    ],
+    "explanation": "Затоа дава импулс на секој вртеж.",
+    "en": {
+      "question": "How many turns make a two-stroke cycle?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "4",
+        "0.5"
+      ],
+      "explanation": "So it fires on every turn."
+    }
+  },
+  {
+    "category": "Тактови",
+    "question": "Кај класичен двотактен мотор маслото:",
+    "answer": "се меша со бензинот",
+    "wrong": [
+      "е во картер одделно и трае вечно",
+      "не е потребно",
+      "се става во радијатор"
+    ],
+    "explanation": "На пример, стари мопеди и моторни пили.",
+    "en": {
+      "question": "In a classic two-stroke, the oil is:",
+      "answer": "mixed with the petrol",
+      "wrong": [
+        "kept forever in the sump",
+        "not needed",
+        "put in the radiator"
+      ],
+      "explanation": "As in old mopeds and chainsaws."
+    }
+  },
+  {
+    "category": "Тактови",
+    "question": "Брегастото вратило кај четиритактен мотор се врти:",
+    "answer": "со половина од брзината на коленестото",
+    "wrong": [
+      "двојно побрзо",
+      "со иста брзина",
+      "воопшто не"
+    ],
+    "explanation": "Секој вентил се отвора еднаш на два вртежа.",
+    "en": {
+      "question": "In a four-stroke, the camshaft turns:",
+      "answer": "at half the crankshaft's speed",
+      "wrong": [
+        "twice as fast",
+        "at the same speed",
+        "not at all"
+      ],
+      "explanation": "Each valve opens once in two turns."
+    }
+  },
+  {
+    "category": "Тактови",
+    "question": "Брегастото вратило служи за:",
+    "answer": "отворање на вентилите",
+    "wrong": [
+      "полнење на акумулатор",
+      "кочење",
+      "ладење"
+    ],
+    "explanation": "Брегот го турка вентилот преку подигач.",
+    "en": {
+      "question": "The camshaft is for:",
+      "answer": "opening the valves",
+      "wrong": [
+        "charging the battery",
+        "braking",
+        "cooling"
+      ],
+      "explanation": "A cam pushes the valve via a lifter."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "Ознаката V6 значи:",
+    "answer": "шест цилиндри во два реда во облик на V",
+    "wrong": [
+      "шест вентили",
+      "шеста верзија",
+      "шест брзини"
+    ],
+    "explanation": "Пократок е од редниот шестцилиндричен.",
+    "en": {
+      "question": "V6 means:",
+      "answer": "six cylinders in two banks forming a V",
+      "wrong": [
+        "six valves",
+        "version six",
+        "six gears"
+      ],
+      "explanation": "It is shorter than an inline six."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "Боксер-мотор, на пример кај Subaru, има:",
+    "answer": "цилиндри положени хоризонтално еден наспроти друг",
+    "wrong": [
+      "цилиндри наредени во круг како ѕвезда",
+      "само еден голем цилиндар во средина",
+      "ротор наместо клипови и цилиндри"
+    ],
+    "explanation": "Низок центар на тежина.",
+    "en": {
+      "question": "A boxer engine, as in a Subaru, has:",
+      "answer": "cylinders lying flat opposite each other",
+      "wrong": [
+        "cylinders arranged in a circle like a star",
+        "a single large cylinder in the middle",
+        "a rotor instead of pistons and cylinders"
+      ],
+      "explanation": "It gives a low centre of gravity."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "DOHC значи:",
+    "answer": "две брегасти вратила во главата",
+    "wrong": [
+      "еден вентил",
+      "двоен издув",
+      "дизел со голема компресија"
+    ],
+    "explanation": "Double overhead camshaft.",
+    "en": {
+      "question": "DOHC means:",
+      "answer": "two camshafts in the cylinder head",
+      "wrong": [
+        "one valve",
+        "double exhaust",
+        "high-compression diesel"
+      ],
+      "explanation": "Double overhead camshaft."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "Мотор со 4 цилиндри и ознака 16V има по цилиндар:",
+    "answer": "4 вентили",
+    "wrong": [
+      "16 вентили",
+      "2 вентили",
+      "8 вентили"
+    ],
+    "explanation": "16 : 4.",
+    "en": {
+      "question": "A 4-cylinder engine marked 16V has per cylinder:",
+      "answer": "4 valves",
+      "wrong": [
+        "16 valves",
+        "2 valves",
+        "8 valves"
+      ],
+      "explanation": "16 ÷ 4."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "Мотор има 4 цилиндри по 499 cm³. Колкава е зафатнината, приближно?",
+    "answer": "2,0 l",
+    "wrong": [
+      "4,0 l",
+      "1,2 l",
+      "0,5 l"
+    ],
+    "explanation": "1 996 cm³.",
+    "en": {
+      "question": "An engine has 4 cylinders of 499 cm³. What is its approximate displacement?",
+      "answer": "2.0 l",
+      "wrong": [
+        "4.0 l",
+        "1.2 l",
+        "0.5 l"
+      ],
+      "explanation": "1,996 cm³."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "Што ја запечатува главата на моторот со блокот?",
+    "answer": "Дихтунгот на глава",
+    "wrong": [
+      "Клипниот прстен",
+      "Филтерот",
+      "Лежајот"
+    ],
+    "explanation": "Дели масло, вода и гасови.",
+    "en": {
+      "question": "What seals the cylinder head to the block?",
+      "answer": "The head gasket",
+      "wrong": [
+        "The piston ring",
+        "The filter",
+        "The bearing"
+      ],
+      "explanation": "It separates oil, water and gases."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "Клипните прстени служат за:",
+    "answer": "запечатување и бришење масло од ѕидовите",
+    "wrong": [
+      "палење на горивото на врвот од клипот",
+      "ладење на издувните гасови пред излез",
+      "држење на вентилите во главата"
+    ],
+    "explanation": "Истрошени даваат син чад.",
+    "en": {
+      "question": "Piston rings serve to:",
+      "answer": "seal and scrape oil off the walls",
+      "wrong": [
+        "igniting fuel at the top of the piston",
+        "cooling exhaust gases before the outlet",
+        "holding the valves in the head"
+      ],
+      "explanation": "Worn ones give blue smoke."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "Замаецот на моторот:",
+    "answer": "го изедначува вртењето",
+    "wrong": [
+      "го филтрира маслото",
+      "го мери горивото",
+      "го крева возилото"
+    ],
+    "explanation": "Тежок диск на крајот на вратилото.",
+    "en": {
+      "question": "The flywheel:",
+      "answer": "smooths out the rotation",
+      "wrong": [
+        "filters oil",
+        "measures fuel",
+        "lifts the car"
+      ],
+      "explanation": "A heavy disc on the end of the crankshaft."
+    }
+  },
+  {
+    "category": "Конструкција",
+    "question": "Од што најчесто се прави блокот кај полесните современи мотори?",
+    "answer": "Од алуминиумска легура",
+    "wrong": [
+      "Од олово",
+      "Од стакло",
+      "Од дрво"
+    ],
+    "explanation": "Постарите се од леано железо.",
+    "en": {
+      "question": "What are lighter modern engine blocks usually made of?",
+      "answer": "Aluminium alloy",
+      "wrong": [
+        "Lead",
+        "Glass",
+        "Wood"
+      ],
+      "explanation": "Older ones are cast iron."
+    }
+  },
+  {
+    "category": "Турбо и довод на воздух",
+    "question": "Што го врти турбополначот?",
+    "answer": "Издувните гасови",
+    "wrong": [
+      "Акумулаторот",
+      "Ременот од климата",
+      "Тркалата"
+    ],
+    "explanation": "Така се користи енергија што би се загубила.",
+    "en": {
+      "question": "What drives a turbocharger?",
+      "answer": "Exhaust gases",
+      "wrong": [
+        "The battery",
+        "The air con belt",
+        "The wheels"
+      ],
+      "explanation": "It uses energy that would be lost."
+    }
+  },
+  {
+    "category": "Турбо и довод на воздух",
+    "question": "Што прави интеркулерот?",
+    "answer": "Го лади збиениот воздух пред моторот",
+    "wrong": [
+      "Го лади возачот",
+      "Го загрева маслото",
+      "Го чисти горивото"
+    ],
+    "explanation": "Поладниот воздух има повеќе кислород.",
+    "en": {
+      "question": "What does an intercooler do?",
+      "answer": "Cools compressed air before the engine",
+      "wrong": [
+        "Cools the driver",
+        "Heats the oil",
+        "Cleans the fuel"
+      ],
+      "explanation": "Cooler air holds more oxygen."
+    }
+  },
+  {
+    "category": "Турбо и довод на воздух",
+    "question": "„Турбо-дупка“ (turbo lag) е:",
+    "answer": "доцнење додека турбината се забрза",
+    "wrong": [
+      "пукнатина во куќиштето на турбината",
+      "губење масло низ заптивките",
+      "отвор за ладење на интеркулерот"
+    ],
+    "explanation": "Помала е со мали и двојни турбини.",
+    "en": {
+      "question": "Turbo lag is:",
+      "answer": "a delay while the turbine spins up",
+      "wrong": [
+        "a crack in the turbine housing",
+        "oil leaking through the seals",
+        "a cooling hole in the intercooler"
+      ],
+      "explanation": "Small or twin turbos reduce it."
+    }
+  },
+  {
+    "category": "Турбо и довод на воздух",
+    "question": "Механичкиот компресор (kompressor) се врти од:",
+    "answer": "коленестото вратило преку ремен",
+    "wrong": [
+      "издувните гасови",
+      "ветрот",
+      "стартерот"
+    ],
+    "explanation": "Затоа нема доцнење.",
+    "en": {
+      "question": "A supercharger is driven by:",
+      "answer": "the crankshaft via a belt",
+      "wrong": [
+        "exhaust gases",
+        "the wind",
+        "the starter"
+      ],
+      "explanation": "So there is no lag."
+    }
+  },
+  {
+    "category": "Турбо и довод на воздух",
+    "question": "Со што се мери количеството воздух што влегува во моторот?",
+    "answer": "Со сензор за проток на воздух (MAF)",
+    "wrong": [
+      "Со мерна шипка",
+      "Со манометар за гуми",
+      "Со тахометар"
+    ],
+    "explanation": "Според тоа се дозира горивото.",
+    "en": {
+      "question": "What measures the air entering an engine?",
+      "answer": "The mass air flow (MAF) sensor",
+      "wrong": [
+        "The dipstick",
+        "A tyre gauge",
+        "The tachometer"
+      ],
+      "explanation": "Fuel is dosed accordingly."
+    }
+  },
+  {
+    "category": "Турбо и довод на воздух",
+    "question": "Ламбда-сондата мери:",
+    "answer": "кислород во издувните гасови",
+    "wrong": [
+      "температура на масло",
+      "притисок во гуми",
+      "ниво на вода"
+    ],
+    "explanation": "Помага смесата да биде точна.",
+    "en": {
+      "question": "A lambda (oxygen) sensor measures:",
+      "answer": "oxygen in the exhaust",
+      "wrong": [
+        "oil temperature",
+        "tyre pressure",
+        "water level"
+      ],
+      "explanation": "It helps keep the mixture right."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Идеалниот масен однос воздух : бензин е околу:",
+    "answer": "14,7 : 1",
+    "wrong": [
+      "1 : 1",
+      "50 : 1",
+      "5 : 1"
+    ],
+    "explanation": "Стехиометриска смеса.",
+    "en": {
+      "question": "The ideal air to petrol mass ratio is about:",
+      "answer": "14.7 : 1",
+      "wrong": [
+        "1 : 1",
+        "50 : 1",
+        "5 : 1"
+      ],
+      "explanation": "The stoichiometric mixture."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Што го замени карбураторот кај современите мотори?",
+    "answer": "Електронското вбризгување гориво",
+    "wrong": [
+      "Свеќичката",
+      "Алтернаторот",
+      "Турбината"
+    ],
+    "explanation": "Попрецизно и почисто.",
+    "en": {
+      "question": "What replaced the carburettor in modern engines?",
+      "answer": "Electronic fuel injection",
+      "wrong": [
+        "The spark plug",
+        "The alternator",
+        "The turbo"
+      ],
+      "explanation": "It is more precise and cleaner."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Предвремено или неконтролирано палење на смесата се вика:",
+    "answer": "детонација (чукање)",
+    "wrong": [
+      "турбо-дупка",
+      "фејдинг",
+      "аквапланинг"
+    ],
+    "explanation": "Повисок октански број го спречува.",
+    "en": {
+      "question": "Uncontrolled ignition of the mixture is called:",
+      "answer": "knock",
+      "wrong": [
+        "turbo lag",
+        "fade",
+        "aquaplaning"
+      ],
+      "explanation": "Higher octane prevents it."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Системот Common Rail кај дизел:",
+    "answer": "чува гориво под висок притисок во заедничка цевка",
+    "wrong": [
+      "го меша дизелот со вода пред секое палење",
+      "дозира гориво со механички карбуратор",
+      "праќа гориво директно во издувот"
+    ],
+    "explanation": "До околу 2 500 bar.",
+    "en": {
+      "question": "Common rail in a diesel:",
+      "answer": "keeps fuel at high pressure in a shared pipe",
+      "wrong": [
+        "mixes diesel with water before each firing",
+        "meters fuel with a mechanical carburettor",
+        "sends fuel straight into the exhaust"
+      ],
+      "explanation": "Up to about 2,500 bar."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Зошто дизелот троши помалку од бензинецот?",
+    "answer": "Има поголема компресија и ефикасност",
+    "wrong": [
+      "Полесен е",
+      "Користи вода",
+      "Секогаш има помалку цилиндри"
+    ],
+    "explanation": "Горивото има и повеќе енергија по литар.",
+    "en": {
+      "question": "Why does a diesel use less fuel than a petrol engine?",
+      "answer": "It has higher compression and efficiency",
+      "wrong": [
+        "It is lighter",
+        "It uses water",
+        "It always has fewer cylinders"
+      ],
+      "explanation": "Its fuel also has more energy per litre."
+    }
+  },
+  {
+    "category": "Гориво",
+    "question": "Цетанскиот број го опишува:",
+    "answer": "дизелот",
+    "wrong": [
+      "бензинот",
+      "моторното масло",
+      "антифризот"
+    ],
+    "explanation": "Колку лесно се пали.",
+    "en": {
+      "question": "The cetane number describes:",
+      "answer": "diesel",
+      "wrong": [
+        "petrol",
+        "engine oil",
+        "antifreeze"
+      ],
+      "explanation": "How readily it ignites."
+    }
+  },
+  {
+    "category": "Вртежен момент и моќност",
+    "question": "Вртежен момент се мери во:",
+    "answer": "њутн-метри (Nm)",
+    "wrong": [
+      "киловати",
+      "литри",
+      "волти"
+    ],
+    "explanation": "Силата што го врти вратилото.",
+    "en": {
+      "question": "Torque is measured in:",
+      "answer": "newton metres (Nm)",
+      "wrong": [
+        "kilowatts",
+        "litres",
+        "volts"
+      ],
+      "explanation": "The twisting force on the shaft."
+    }
+  },
+  {
+    "category": "Вртежен момент и моќност",
+    "question": "100 kW се приближно:",
+    "answer": "136 коњски сили",
+    "wrong": [
+      "100 коњски сили",
+      "74 коњски сили",
+      "200 коњски сили"
+    ],
+    "explanation": "1 kW ≈ 1,36 КС.",
+    "en": {
+      "question": "100 kW is about:",
+      "answer": "136 metric horsepower",
+      "wrong": [
+        "100 metric horsepower",
+        "74 metric horsepower",
+        "200 metric horsepower"
+      ],
+      "explanation": "1 kW ≈ 1.36 PS."
+    }
+  },
+  {
+    "category": "Вртежен момент и моќност",
+    "question": "Голем вртежен момент на ниски вртежи е корисен за:",
+    "answer": "влечење приколка и искачување",
+    "wrong": [
+      "највисока брзина",
+      "помала тежина",
+      "греење на кабината"
+    ],
+    "explanation": "Типично за дизел-мотори.",
+    "en": {
+      "question": "High torque at low revs is useful for:",
+      "answer": "towing and climbing",
+      "wrong": [
+        "top speed",
+        "lower weight",
+        "cabin heating"
+      ],
+      "explanation": "It is typical of diesels."
+    }
+  },
+  {
+    "category": "Вртежен момент и моќност",
+    "question": "Кој преносен однос дава најголема сила на тркалата?",
+    "answer": "Прва брзина",
+    "wrong": [
+      "Трета",
+      "Петта",
+      "Шеста"
+    ],
+    "explanation": "Моторот прави многу вртежи за еден на тркалото.",
+    "en": {
+      "question": "Which gear gives the greatest force at the wheels?",
+      "answer": "First",
+      "wrong": [
+        "Third",
+        "Fifth",
+        "Sixth"
+      ],
+      "explanation": "The engine makes many turns per wheel turn."
+    }
+  },
+  {
+    "category": "Менувачи и погон",
+    "question": "Менувач со двојна спојка (на пример, DSG) е брз бидејќи:",
+    "answer": "следната брзина е веќе подготвена",
+    "wrong": [
+      "има само две брзини, спора и брза",
+      "моторот гасне при секое менување",
+      "запчениците се од лесна пластика"
+    ],
+    "explanation": "Една спојка за парни, друга за непарни брзини.",
+    "en": {
+      "question": "A dual-clutch gearbox such as DSG is quick because:",
+      "answer": "the next gear is already selected",
+      "wrong": [
+        "has just two speeds, slow and fast",
+        "the engine stops at every change",
+        "the gears are made of light plastic"
+      ],
+      "explanation": "One clutch for even, one for odd gears."
+    }
+  },
+  {
+    "category": "Менувачи и погон",
+    "question": "CVT-менувачот:",
+    "answer": "континуирано го менува преносниот однос",
+    "wrong": [
+      "има десет педали",
+      "е само за камиони",
+      "има фиксни брзини"
+    ],
+    "explanation": "Ременица со променлив пречник.",
+    "en": {
+      "question": "A CVT gearbox:",
+      "answer": "varies the ratio continuously",
+      "wrong": [
+        "has ten pedals",
+        "is only for lorries",
+        "has fixed gears"
+      ],
+      "explanation": "It uses variable-diameter pulleys."
+    }
+  },
+  {
+    "category": "Менувачи и погон",
+    "question": "Класичниот автоматски менувач наместо спојка користи:",
+    "answer": "хидродинамички претворувач",
+    "wrong": [
+      "алтернатор",
+      "кардан",
+      "дихтунг"
+    ],
+    "explanation": "Моментот се пренесува преку течност.",
+    "en": {
+      "question": "A classic automatic uses instead of a clutch:",
+      "answer": "a torque converter",
+      "wrong": [
+        "an alternator",
+        "a propshaft",
+        "a gasket"
+      ],
+      "explanation": "Fluid passes on the torque."
+    }
+  },
+  {
+    "category": "Менувачи и погон",
+    "question": "Синхронизаторите во менувачот служат за:",
+    "answer": "изедначување на вртежите пред спојување на запчениците",
+    "wrong": [
+      "поставување часовник",
+      "мерење на гориво",
+      "тивко радио"
+    ],
+    "explanation": "Без нив би се слушало стружење.",
+    "en": {
+      "question": "Synchronisers in a gearbox:",
+      "answer": "match speeds before gears engage",
+      "wrong": [
+        "set the clock",
+        "measure fuel",
+        "quieten the radio"
+      ],
+      "explanation": "Without them you would hear grinding."
+    }
+  },
+  {
+    "category": "Менувачи и погон",
+    "question": "Блокада на диференцијал помага:",
+    "answer": "кога едно тркало е на мраз или кал",
+    "wrong": [
+      "при брзо возење на сув автопат",
+      "при паркирање меѓу две возила",
+      "кога моторот е сè уште студен"
+    ],
+    "explanation": "Ги врти двете тркала со иста брзина.",
+    "en": {
+      "question": "A differential lock helps:",
+      "answer": "when one wheel is on ice or mud",
+      "wrong": [
+        "when driving fast on a dry motorway",
+        "when parking between two cars",
+        "when the engine is still cold"
+      ],
+      "explanation": "It turns both wheels at the same speed."
+    }
+  },
+  {
+    "category": "Менувачи и погон",
+    "question": "Хомокинетичкиот зглоб овозможува:",
+    "answer": "погонот да работи и кога тркалата се свртени",
+    "wrong": [
+      "моторот да се лади",
+      "кочење без плочки",
+      "гумата да се пумпа"
+    ],
+    "explanation": "Важен е кај преден погон.",
+    "en": {
+      "question": "A constant velocity joint allows:",
+      "answer": "drive while the wheels are steered",
+      "wrong": [
+        "the engine to cool",
+        "braking without pads",
+        "the tyre to inflate"
+      ],
+      "explanation": "It is vital in front-wheel drive."
+    }
+  },
+  {
+    "category": "Кочници и потпирање",
+    "question": "Кочничкиот систем кај автомобилите е хидрауличен, што значи:",
+    "answer": "притисокот се пренесува преку течност",
+    "wrong": [
+      "сила се пренесува со воздух од гумите",
+      "кочниците ги движи водена пареа",
+      "педалот влече само челична сајла"
+    ],
+    "explanation": "Паскалов закон.",
+    "en": {
+      "question": "Car brakes are hydraulic, which means:",
+      "answer": "pressure is passed through fluid",
+      "wrong": [
+        "force is passed on by air from the tyres",
+        "steam drives the brakes",
+        "the pedal only pulls a steel cable"
+      ],
+      "explanation": "Pascal's law."
+    }
+  },
+  {
+    "category": "Кочници и потпирање",
+    "question": "Зошто дисковите често се вентилирани?",
+    "answer": "За подобро да се ладат",
+    "wrong": [
+      "За да се полесни за боење",
+      "За да прават звук",
+      "За да собираат вода"
+    ],
+    "explanation": "Меѓу двете плочи поминува воздух.",
+    "en": {
+      "question": "Why are discs often ventilated?",
+      "answer": "To cool better",
+      "wrong": [
+        "To be easier to paint",
+        "To make a sound",
+        "To collect water"
+      ],
+      "explanation": "Air passes between the two faces."
+    }
+  },
+  {
+    "category": "Кочници и потпирање",
+    "question": "Барабанските кочници во споредба со диск-кочниците:",
+    "answer": "полошо се ладат",
+    "wrong": [
+      "секогаш се посилни",
+      "немаат облоги",
+      "се користат само во Формула 1"
+    ],
+    "explanation": "Често се на задна оска кај мали автомобили.",
+    "en": {
+      "question": "Compared with disc brakes, drum brakes:",
+      "answer": "cool less well",
+      "wrong": [
+        "are always stronger",
+        "have no linings",
+        "are used only in Formula 1"
+      ],
+      "explanation": "They are common on small cars' rear axles."
+    }
+  },
+  {
+    "category": "Кочници и потпирање",
+    "question": "Мекферсоновата нога е вид:",
+    "answer": "потпирање",
+    "wrong": [
+      "мотор",
+      "менувач",
+      "издув"
+    ],
+    "explanation": "Пружина и амортизер во еден склоп.",
+    "en": {
+      "question": "A MacPherson strut is a type of:",
+      "answer": "suspension",
+      "wrong": [
+        "engine",
+        "gearbox",
+        "exhaust"
+      ],
+      "explanation": "Spring and damper in one unit."
+    }
+  },
+  {
+    "category": "Кочници и потпирање",
+    "question": "Стабилизаторот (анти-рол шипка) го намалува:",
+    "answer": "навалувањето во кривина",
+    "wrong": [
+      "трошењето гориво",
+      "шумот",
+      "времето на палење"
+    ],
+    "explanation": "Ги поврзува левото и десното тркало.",
+    "en": {
+      "question": "An anti-roll bar reduces:",
+      "answer": "leaning in bends",
+      "wrong": [
+        "fuel use",
+        "noise",
+        "starting time"
+      ],
+      "explanation": "It links the left and right wheels."
+    }
+  },
+  {
+    "category": "Кочници и потпирање",
+    "question": "Воздушните кочници се користат кај:",
+    "answer": "камиони и автобуси",
+    "wrong": [
+      "велосипеди",
+      "скутери",
+      "чамци"
+    ],
+    "explanation": "Звукот „псс“ е испуштање воздух.",
+    "en": {
+      "question": "Air brakes are used on:",
+      "answer": "lorries and buses",
+      "wrong": [
+        "bicycles",
+        "scooters",
+        "boats"
+      ],
+      "explanation": "The hiss is air being released."
+    }
+  },
+  {
+    "category": "Ладење и подмачкување",
+    "question": "Колкава е приближно нормалната работна температура на ладилната течност?",
+    "answer": "90 °C",
+    "wrong": [
+      "40 °C",
+      "150 °C",
+      "20 °C"
+    ],
+    "explanation": "Термостатот ја одржува.",
+    "en": {
+      "question": "What is the normal coolant temperature, approximately?",
+      "answer": "90 °C",
+      "wrong": [
+        "40 °C",
+        "150 °C",
+        "20 °C"
+      ],
+      "explanation": "The thermostat keeps it there."
+    }
+  },
+  {
+    "category": "Ладење и подмачкување",
+    "question": "Што прави термостатот кога моторот е студен?",
+    "answer": "Ја затвора патеката кон радијаторот",
+    "wrong": [
+      "Го пали вентилаторот",
+      "Го гасне моторот",
+      "Пушта гориво"
+    ],
+    "explanation": "Така моторот побрзо се загрева.",
+    "en": {
+      "question": "What does the thermostat do when the engine is cold?",
+      "answer": "Closes the way to the radiator",
+      "wrong": [
+        "Starts the fan",
+        "Stops the engine",
+        "Releases fuel"
+      ],
+      "explanation": "So the engine warms up faster."
+    }
+  },
+  {
+    "category": "Ладење и подмачкување",
+    "question": "Течноста низ моторот ја движи:",
+    "answer": "водената пумпа",
+    "wrong": [
+      "стартерот",
+      "брегастото вратило",
+      "карбураторот"
+    ],
+    "explanation": "Ја врти ремен или електромотор.",
+    "en": {
+      "question": "What moves coolant through the engine?",
+      "answer": "The water pump",
+      "wrong": [
+        "The starter",
+        "The camshaft",
+        "The carburettor"
+      ],
+      "explanation": "A belt or electric motor drives it."
+    }
+  },
+  {
+    "category": "Ладење и подмачкување",
+    "question": "Кој дел од моторот го создава притисокот на маслото?",
+    "answer": "Пумпата за масло",
+    "wrong": [
+      "Филтерот за масло",
+      "Картерот",
+      "Мерната шипка"
+    ],
+    "explanation": "Маслото стигнува до лежаите под притисок.",
+    "en": {
+      "question": "Which part of the engine creates oil pressure?",
+      "answer": "The oil pump",
+      "wrong": [
+        "The oil filter",
+        "The sump",
+        "The dipstick"
+      ],
+      "explanation": "Oil reaches the bearings under pressure."
+    }
+  },
+  {
+    "category": "Ладење и подмачкување",
+    "question": "Системот Start-Stop го гасне моторот:",
+    "answer": "кога возилото стои, на пример на семафор",
+    "wrong": [
+      "на секој километар",
+      "кога ќе се отвори прозорец",
+      "при брзина над 130 km/h"
+    ],
+    "explanation": "Заштедува гориво во градско возење.",
+    "en": {
+      "question": "A stop-start system switches the engine off:",
+      "answer": "when the car is stationary, as at a red light",
+      "wrong": [
+        "every kilometre",
+        "when a window is opened",
+        "at speeds above 130 km/h"
+      ],
+      "explanation": "It saves fuel in city traffic."
+    }
+  },
+  {
+    "category": "Ладење и подмачкување",
+    "question": "Рециркулацијата на издувни гасови (EGR) го намалува создавањето на:",
+    "answer": "азотни оксиди",
+    "wrong": [
+      "водена пареа",
+      "кислород",
+      "бензинска пареа"
+    ],
+    "explanation": "Го спушта врвот на температурата во цилиндарот.",
+    "en": {
+      "question": "Exhaust gas recirculation (EGR) reduces the formation of:",
+      "answer": "nitrogen oxides",
+      "wrong": [
+        "water vapour",
+        "oxygen",
+        "petrol vapour"
+      ],
+      "explanation": "It lowers peak cylinder temperature."
+    }
+  }
+]

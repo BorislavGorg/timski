@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Мотор има работен волумен 450 cm³ по цилиндар и волумен на комора 50 cm³. Колкав е степенот на компресија?",
+    "answer": "10 : 1",
+    "wrong": [
+      "9 : 1",
+      "11 : 1",
+      "8 : 1"
+    ],
+    "explanation": "(450 + 50) : 50.",
+    "en": {
+      "question": "A cylinder has 450 cm³ of swept volume and a 50 cm³ chamber. What is the compression ratio?",
+      "answer": "10 : 1",
+      "wrong": [
+        "9 : 1",
+        "11 : 1",
+        "8 : 1"
+      ],
+      "explanation": "(450 + 50) ÷ 50."
+    }
+  },
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Степен на компресија 12 : 1 и работен волумен 550 cm³. Колкава е комората?",
+    "answer": "50 cm³",
+    "wrong": [
+      "46 cm³",
+      "55 cm³",
+      "60 cm³"
+    ],
+    "explanation": "550 : (12 − 1).",
+    "en": {
+      "question": "The compression ratio is 12 : 1 and swept volume 550 cm³. How large is the chamber?",
+      "answer": "50 cm³",
+      "wrong": [
+        "46 cm³",
+        "55 cm³",
+        "60 cm³"
+      ],
+      "explanation": "550 ÷ (12 − 1)."
+    }
+  },
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Аткинсоновиот (Милеровиот) циклус се користи кај хибриди бидејќи:",
+    "answer": "експанзијата е подолга од компресијата",
+    "wrong": [
+      "дава најголема моќност по литар",
+      "нема потреба од вентили",
+      "работи без ладење"
+    ],
+    "explanation": "Поголема ефикасност, помал момент.",
+    "en": {
+      "question": "The Atkinson (Miller) cycle suits hybrids because:",
+      "answer": "expansion is longer than compression",
+      "wrong": [
+        "it gives the most power per litre",
+        "it needs no valves",
+        "it runs without cooling"
+      ],
+      "explanation": "Higher efficiency, less torque."
+    }
+  },
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Кај идеалниот Отов циклус горивото согорува при постојан:",
+    "answer": "волумен",
+    "wrong": [
+      "притисок",
+      "проток",
+      "момент"
+    ],
+    "explanation": "Кај дизел-циклусот е постојан притисок.",
+    "en": {
+      "question": "In the ideal Otto cycle, combustion occurs at constant:",
+      "answer": "volume",
+      "wrong": [
+        "pressure",
+        "flow",
+        "torque"
+      ],
+      "explanation": "In the Diesel cycle it is constant pressure."
+    }
+  },
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Колкава корисност приближно достигнуваат најдобрите сериски бензински мотори?",
+    "answer": "Околу 40%",
+    "wrong": [
+      "Околу 10%",
+      "Околу 65%",
+      "Околу 90%"
+    ],
+    "explanation": "Обичните се околу 30–36%.",
+    "en": {
+      "question": "What peak efficiency do the best production petrol engines reach?",
+      "answer": "About 40%",
+      "wrong": [
+        "About 10%",
+        "About 65%",
+        "About 90%"
+      ],
+      "explanation": "Ordinary ones reach about 30–36%."
+    }
+  },
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Со зголемување на степенот на компресија термичката ефикасност:",
+    "answer": "расте",
+    "wrong": [
+      "паѓа",
+      "не се менува",
+      "станува нула"
+    ],
+    "explanation": "Границата кај бензин ја поставува детонацијата.",
+    "en": {
+      "question": "As compression ratio increases, thermal efficiency:",
+      "answer": "rises",
+      "wrong": [
+        "falls",
+        "stays the same",
+        "drops to zero"
+      ],
+      "explanation": "In petrol engines knock sets the limit."
+    }
+  },
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Ламбда = 0,9 значи дека смесата е:",
+    "answer": "богата (вишок гориво)",
+    "wrong": [
+      "сиромашна (вишок воздух)",
+      "стехиометриска",
+      "без гориво"
+    ],
+    "explanation": "λ = 1 е идеална смеса.",
+    "en": {
+      "question": "Lambda = 0.9 means the mixture is:",
+      "answer": "rich (excess fuel)",
+      "wrong": [
+        "lean (excess air)",
+        "stoichiometric",
+        "without fuel"
+      ],
+      "explanation": "λ = 1 is ideal."
+    }
+  },
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Каде е најголема моќноста на бензински мотор според смесата?",
+    "answer": "Малку богата, λ ≈ 0,9",
+    "wrong": [
+      "Точно λ = 1",
+      "Многу сиромашна, λ ≈ 1,5",
+      "Многу богата, λ ≈ 0,5"
+    ],
+    "explanation": "Најмала потрошувачка е околу λ = 1,05–1,1.",
+    "en": {
+      "question": "At which mixture does a petrol engine give peak power?",
+      "answer": "Slightly rich, λ ≈ 0.9",
+      "wrong": [
+        "Exactly λ = 1",
+        "Very lean, λ ≈ 1.5",
+        "Very rich, λ ≈ 0.5"
+      ],
+      "explanation": "Best economy is near λ = 1.05–1.1."
+    }
+  },
+  {
+    "category": "Термодинамика на моторот",
+    "question": "Тристазниот катализатор работи најдобро кога:",
+    "answer": "λ е многу блиску до 1",
+    "wrong": [
+      "λ е околу 1,5",
+      "издувот е ладен",
+      "моторот работи со многу богата смеса"
+    ],
+    "explanation": "Затоа ламбда-регулацијата е толку прецизна.",
+    "en": {
+      "question": "A three-way catalyst works best when:",
+      "answer": "λ is very close to 1",
+      "wrong": [
+        "λ is about 1.5",
+        "the exhaust is cold",
+        "the engine runs very rich"
+      ],
+      "explanation": "That is why lambda control is so precise."
+    }
+  },
+  {
+    "category": "Моќност и момент",
+    "question": "Мотор дава 200 Nm при 3 000 вртежи/мин. Колкава е моќноста, приближно?",
+    "answer": "63 kW",
+    "wrong": [
+      "600 kW",
+      "31 kW",
+      "126 kW"
+    ],
+    "explanation": "P = M · 2πn : 60.",
+    "en": {
+      "question": "An engine makes 200 Nm at 3,000 rpm. What is its power, approximately?",
+      "answer": "63 kW",
+      "wrong": [
+        "600 kW",
+        "31 kW",
+        "126 kW"
+      ],
+      "explanation": "P = M · 2πn ÷ 60."
+    }
+  },
+  {
+    "category": "Моќност и момент",
+    "question": "Мотор од 100 kW ја дава моќноста на 6 000 вртежи/мин. Колкав е моментот тогаш?",
+    "answer": "Околу 159 Nm",
+    "wrong": [
+      "Околу 600 Nm",
+      "Околу 60 Nm",
+      "Околу 318 Nm"
+    ],
+    "explanation": "M = 9 550 · 100 : 6 000.",
+    "en": {
+      "question": "An engine makes 100 kW at 6,000 rpm. What is the torque at that point?",
+      "answer": "About 159 Nm",
+      "wrong": [
+        "About 600 Nm",
+        "About 60 Nm",
+        "About 318 Nm"
+      ],
+      "explanation": "M = 9,550 · 100 ÷ 6,000."
+    }
+  },
+  {
+    "category": "Моќност и момент",
+    "question": "Мотор дава 150 Nm. Првата брзина има однос 3,5, а диференцијалот 4. Колкав момент стигнува до тркалата без загуби?",
+    "answer": "2 100 Nm",
+    "wrong": [
+      "525 Nm",
+      "600 Nm",
+      "1 125 Nm"
+    ],
+    "explanation": "150 · 3,5 · 4.",
+    "en": {
+      "question": "An engine makes 150 Nm. First gear is 3.5 and the final drive 4. What torque reaches the wheels without losses?",
+      "answer": "2,100 Nm",
+      "wrong": [
+        "525 Nm",
+        "600 Nm",
+        "1,125 Nm"
+      ],
+      "explanation": "150 · 3.5 · 4."
+    }
+  },
+  {
+    "category": "Моќност и момент",
+    "question": "Истите 2 100 Nm на тркала со радиус 0,3 m даваат влечна сила од:",
+    "answer": "7 000 N",
+    "wrong": [
+      "630 N",
+      "2 100 N",
+      "700 N"
+    ],
+    "explanation": "F = M : r.",
+    "en": {
+      "question": "Those 2,100 Nm at wheels of radius 0.3 m give a tractive force of:",
+      "answer": "7,000 N",
+      "wrong": [
+        "630 N",
+        "2,100 N",
+        "700 N"
+      ],
+      "explanation": "F = M ÷ r."
+    }
+  },
+  {
+    "category": "Моќност и момент",
+    "question": "Среден ефективен притисок служи за споредба на:",
+    "answer": "мотори со различна зафатнина",
+    "wrong": [
+      "гуми од различни марки",
+      "брзини на возила",
+      "видови масло"
+    ],
+    "explanation": "Момент по литар зафатнина.",
+    "en": {
+      "question": "Mean effective pressure is used to compare:",
+      "answer": "engines of different displacement",
+      "wrong": [
+        "tyres of different brands",
+        "vehicle speeds",
+        "types of oil"
+      ],
+      "explanation": "It reflects torque per litre."
+    }
+  },
+  {
+    "category": "Моќност и момент",
+    "question": "Мотори со дијаметар на цилиндарот поголем од одот на клипот се погодни за:",
+    "answer": "високи вртежи",
+    "wrong": [
+      "многу ниски вртежи",
+      "работа без масло",
+      "поголем момент при тргнување"
+    ],
+    "explanation": "Помала е брзината на клипот.",
+    "en": {
+      "question": "Oversquare engines (bore larger than stroke) suit:",
+      "answer": "high revs",
+      "wrong": [
+        "very low revs",
+        "running without oil",
+        "more torque at take-off"
+      ],
+      "explanation": "Piston speed is lower."
+    }
+  },
+  {
+    "category": "Моќност и момент",
+    "question": "Одот на клипот е 90 mm, а моторот прави 6 000 вртежи/мин. Колкава е средната брзина на клипот?",
+    "answer": "18 m/s",
+    "wrong": [
+      "9 m/s",
+      "54 m/s",
+      "5,4 m/s"
+    ],
+    "explanation": "2 · 0,09 · 100.",
+    "en": {
+      "question": "The stroke is 90 mm at 6,000 rpm. What is the mean piston speed?",
+      "answer": "18 m/s",
+      "wrong": [
+        "9 m/s",
+        "54 m/s",
+        "5.4 m/s"
+      ],
+      "explanation": "2 · 0.09 · 100."
+    }
+  },
+  {
+    "category": "Моќност и момент",
+    "question": "Цилиндар има дијаметар 80 mm и работен од 80 mm. Колку приближно е неговиот работен волумен?",
+    "answer": "402 cm³",
+    "wrong": [
+      "512 cm³",
+      "201 cm³",
+      "640 cm³"
+    ],
+    "explanation": "π · 4² · 8.",
+    "en": {
+      "question": "A cylinder has an 80 mm bore and 80 mm stroke. What is its swept volume, approximately?",
+      "answer": "402 cm³",
+      "wrong": [
+        "512 cm³",
+        "201 cm³",
+        "640 cm³"
+      ],
+      "explanation": "π · 4² · 8."
+    }
+  },
+  {
+    "category": "Полнење и вентили",
+    "question": "Турбина со променлива геометрија (VGT) менува:",
+    "answer": "агол на лопатките за издувните гасови",
+    "wrong": [
+      "број на цилиндри",
+      "вид на гориво",
+      "притисок на маслото"
+    ],
+    "explanation": "Добар одзив и на ниски вртежи.",
+    "en": {
+      "question": "A variable geometry turbo (VGT) changes:",
+      "answer": "the angle of the exhaust vanes",
+      "wrong": [
+        "the number of cylinders",
+        "the type of fuel",
+        "the oil pressure"
+      ],
+      "explanation": "It responds well even at low revs."
+    }
+  },
+  {
+    "category": "Полнење и вентили",
+    "question": "Вентилот „wastegate“ служи за:",
+    "answer": "ограничување на притисокот од турбото",
+    "wrong": [
+      "ладење на маслото",
+      "вбризгување на гориво",
+      "затворање на гасот при кочење"
+    ],
+    "explanation": "Пропушта дел од гасовите покрај турбината.",
+    "en": {
+      "question": "A wastegate serves to:",
+      "answer": "limit the turbo's boost pressure",
+      "wrong": [
+        "cool the oil",
+        "inject fuel",
+        "close the throttle under braking"
+      ],
+      "explanation": "Some gas bypasses the turbine."
+    }
+  },
+  {
+    "category": "Полнење и вентили",
+    "question": "Систем како VTEC на Honda овозможува:",
+    "answer": "различен отвор и траење на вентилите според вртежите",
+    "wrong": [
+      "исклучување на кочниците",
+      "промена на бројот на брзини",
+      "работа без брегасто вратило"
+    ],
+    "explanation": "Комбинира економичност и моќ.",
+    "en": {
+      "question": "A system like Honda's VTEC provides:",
+      "answer": "different valve lift and duration depending on revs",
+      "wrong": [
+        "switching off the brakes",
+        "a change in the number of gears",
+        "operation without a camshaft"
+      ],
+      "explanation": "It combines economy and power."
+    }
+  },
+  {
+    "category": "Полнење и вентили",
+    "question": "Преклопување на вентилите е период кога:",
+    "answer": "всисниот и издувниот се отворени истовремено",
+    "wrong": [
+      "двата се затворени",
+      "клипот стои",
+      "искрата се пали двапати"
+    ],
+    "explanation": "Помага за продувување на цилиндарот.",
+    "en": {
+      "question": "Valve overlap is the period when:",
+      "answer": "intake and exhaust valves are open together",
+      "wrong": [
+        "both are closed",
+        "the piston stands still",
+        "the spark fires twice"
+      ],
+      "explanation": "It helps scavenge the cylinder."
+    }
+  },
+  {
+    "category": "Полнење и вентили",
+    "question": "Волуметриска ефикасност над 100% е можна со:",
+    "answer": "турбо или резонантно полнење",
+    "wrong": [
+      "потесна издувна цевка",
+      "погусто масло",
+      "помала гума"
+    ],
+    "explanation": "Влегува повеќе воздух од работниот волумен.",
+    "en": {
+      "question": "Volumetric efficiency above 100% is possible with:",
+      "answer": "a turbo or resonance tuning",
+      "wrong": [
+        "a narrower exhaust",
+        "thicker oil",
+        "a smaller tyre"
+      ],
+      "explanation": "More air enters than the swept volume."
+    }
+  },
+  {
+    "category": "Полнење и вентили",
+    "question": "Апсолутен притисок на полнење од 2 bar при иста температура внесува приближно:",
+    "answer": "двојно повеќе воздух отколку при 1 bar",
+    "wrong": [
+      "исто количество",
+      "четирипати повеќе",
+      "половина"
+    ],
+    "explanation": "Масата е пропорционална на притисокот.",
+    "en": {
+      "question": "An absolute boost pressure of 2 bar at the same temperature brings in about:",
+      "answer": "twice the air of 1 bar",
+      "wrong": [
+        "the same amount",
+        "four times as much",
+        "half as much"
+      ],
+      "explanation": "Mass is proportional to pressure."
+    }
+  },
+  {
+    "category": "Полнење и вентили",
+    "question": "Десмодромски вентили, познати од Ducati:",
+    "answer": "се затвораат механички, без потреба од пружина",
+    "wrong": [
+      "се отвораат со вода",
+      "немаат брегови",
+      "работат само кога е ладно"
+    ],
+    "explanation": "Спречуваат „пливање“ на вентилите.",
+    "en": {
+      "question": "Desmodromic valves, known from Ducati:",
+      "answer": "are closed mechanically rather than by a spring",
+      "wrong": [
+        "are opened by water",
+        "have no cams",
+        "work only when cold"
+      ],
+      "explanation": "They prevent valve float."
+    }
+  },
+  {
+    "category": "Полнење и вентили",
+    "question": "Кај директно вбризгување (GDI) чест проблем се:",
+    "answer": "јаглеродни наслаги на всисните вентили",
+    "wrong": [
+      "мрзнење на горивото",
+      "премногу ладна свеќичка",
+      "губење на вртежи по сервис"
+    ],
+    "explanation": "Бензинот повеќе не ги мие вентилите.",
+    "en": {
+      "question": "A common problem with direct injection (GDI) is:",
+      "answer": "carbon deposits on the intake valves",
+      "wrong": [
+        "freezing fuel",
+        "a spark plug that is too cold",
+        "loss of revs after servicing"
+      ],
+      "explanation": "Petrol no longer washes the valves."
+    }
+  },
+  {
+    "category": "Палење и вбризгување",
+    "question": "Зошто искрата се дава пред горната мртва точка?",
+    "answer": "На пламенот му треба време да се прошири",
+    "wrong": [
+      "Искрата доцни поради масло",
+      "За да се врти моторот наназад",
+      "За да се олади клипот"
+    ],
+    "explanation": "Врвот на притисокот треба да е малку по точката.",
+    "en": {
+      "question": "Why does the spark come before top dead centre?",
+      "answer": "The flame needs time to spread",
+      "wrong": [
+        "Oil delays the spark",
+        "To turn the engine backwards",
+        "To cool the piston"
+      ],
+      "explanation": "Pressure should peak just after it."
+    }
+  },
+  {
+    "category": "Палење и вбризгување",
+    "question": "Кога вртежите растат, предпалењето обично:",
+    "answer": "се зголемува",
+    "wrong": [
+      "се намалува на нула",
+      "останува исто",
+      "се префрла на издув"
+    ],
+    "explanation": "Времето за согорување е пократко.",
+    "en": {
+      "question": "As revs rise, ignition advance usually:",
+      "answer": "increases",
+      "wrong": [
+        "falls to zero",
+        "stays the same",
+        "moves to the exhaust stroke"
+      ],
+      "explanation": "There is less time to burn."
+    }
+  },
+  {
+    "category": "Палење и вбризгување",
+    "question": "Сензорот за детонација (knock sensor) всушност мери:",
+    "answer": "вибрации на блокот",
+    "wrong": [
+      "температура на гума",
+      "боја на искра",
+      "брзина на возилото"
+    ],
+    "explanation": "ECU потоа го намалува предпалењето.",
+    "en": {
+      "question": "A knock sensor actually measures:",
+      "answer": "vibrations of the block",
+      "wrong": [
+        "tyre temperature",
+        "spark colour",
+        "vehicle speed"
+      ],
+      "explanation": "The ECU then retards the ignition."
+    }
+  },
+  {
+    "category": "Палење и вбризгување",
+    "question": "Мотор со 4 цилиндри, четиритактен, на 3 000 вртежи/мин. Колку палења има во секунда?",
+    "answer": "100",
+    "wrong": [
+      "50",
+      "200",
+      "25"
+    ],
+    "explanation": "50 вртежи/s · 2 палења по вртеж.",
+    "en": {
+      "question": "A four-cylinder four-stroke runs at 3,000 rpm. How many ignitions per second?",
+      "answer": "100",
+      "wrong": [
+        "50",
+        "200",
+        "25"
+      ],
+      "explanation": "50 rev/s · 2 per turn."
+    }
+  },
+  {
+    "category": "Палење и вбризгување",
+    "question": "Вообичаен редослед на палење кај реден четирицилиндричен мотор е:",
+    "answer": "1-3-4-2",
+    "wrong": [
+      "1-2-3-4",
+      "1-4-2-3",
+      "4-3-2-1"
+    ],
+    "explanation": "Рамномерно оптоварување на вратилото.",
+    "en": {
+      "question": "The usual firing order of an inline four is:",
+      "answer": "1-3-4-2",
+      "wrong": [
+        "1-2-3-4",
+        "1-4-2-3",
+        "4-3-2-1"
+      ],
+      "explanation": "It loads the crankshaft evenly."
+    }
+  },
+  {
+    "category": "Палење и вбризгување",
+    "question": "Кај V8 на секој вртеж на вратилото палат:",
+    "answer": "4 цилиндри",
+    "wrong": [
+      "8 цилиндри",
+      "2 цилиндри",
+      "1 цилиндар"
+    ],
+    "explanation": "На секои 90°.",
+    "en": {
+      "question": "In a four-stroke V8, how many cylinders fire per crankshaft turn?",
+      "answer": "4",
+      "wrong": [
+        "8",
+        "2",
+        "1"
+      ],
+      "explanation": "One every 90°."
+    }
+  },
+  {
+    "category": "Палење и вбризгување",
+    "question": "Предвбризгување кај дизел служи за:",
+    "answer": "потивко и помеко согорување",
+    "wrong": [
+      "поголем притисок во гумите",
+      "побрзо празнење на резервоарот",
+      "греење на кабината"
+    ],
+    "explanation": "Мала количина гориво пред главната.",
+    "en": {
+      "question": "Pilot injection in a diesel gives:",
+      "answer": "quieter and softer combustion",
+      "wrong": [
+        "higher tyre pressure",
+        "faster tank emptying",
+        "a warmer cabin"
+      ],
+      "explanation": "A small dose precedes the main one."
+    }
+  },
+  {
+    "category": "Конструкција и баланс",
+    "question": "Кој мотор е природно најдобро избалансиран?",
+    "answer": "Реден шестцилиндричен",
+    "wrong": [
+      "Реден трицилиндричен",
+      "Реден четирицилиндричен",
+      "V2 со агол од 45°"
+    ],
+    "explanation": "Нема потреба од балансни вратила.",
+    "en": {
+      "question": "Which engine is naturally the best balanced?",
+      "answer": "Inline six",
+      "wrong": [
+        "Inline three",
+        "Inline four",
+        "45° V-twin"
+      ],
+      "explanation": "It needs no balance shafts."
+    }
+  },
+  {
+    "category": "Конструкција и баланс",
+    "question": "Балансните вратила кај четирицилиндрични мотори ги намалуваат вибрациите од:",
+    "answer": "втор ред (двојна фреквенција)",
+    "wrong": [
+      "тркалата",
+      "кочниците",
+      "издувната цевка"
+    ],
+    "explanation": "Се вртат двојно побрзо од коленестото.",
+    "en": {
+      "question": "Balance shafts in four-cylinder engines reduce vibrations of:",
+      "answer": "the second order (double frequency)",
+      "wrong": [
+        "the wheels",
+        "the brakes",
+        "the exhaust pipe"
+      ],
+      "explanation": "They spin at twice crankshaft speed."
+    }
+  },
+  {
+    "category": "Конструкција и баланс",
+    "question": "Ванкеловиот мотор наместо клип има:",
+    "answer": "триаголен ротор",
+    "wrong": [
+      "топка",
+      "мембрана",
+      "турбина"
+    ],
+    "explanation": "Роторот се врти во овално куќиште.",
+    "en": {
+      "question": "Instead of a piston, a Wankel engine has:",
+      "answer": "a triangular rotor",
+      "wrong": [
+        "a ball",
+        "a membrane",
+        "a turbine"
+      ],
+      "explanation": "It turns in an oval-like housing."
+    }
+  },
+  {
+    "category": "Конструкција и баланс",
+    "question": "Главен недостаток на Ванкеловиот мотор е:",
+    "answer": "поголема потрошувачка и слабо запечатување",
+    "wrong": [
+      "премногу делови",
+      "преголема тежина",
+      "не може да работи на бензин"
+    ],
+    "explanation": "Проблематични се врвните заптивки.",
+    "en": {
+      "question": "The main drawback of the Wankel engine is:",
+      "answer": "higher consumption and poor sealing",
+      "wrong": [
+        "too many parts",
+        "excessive weight",
+        "inability to run on petrol"
+      ],
+      "explanation": "Its apex seals are the weak point."
+    }
+  },
+  {
+    "category": "Конструкција и баланс",
+    "question": "Мотор „interference“ при скинат ремен е опасен бидејќи:",
+    "answer": "клипот и вентилите ја делат истата просторна зона",
+    "wrong": [
+      "нема вентили",
+      "нема масло",
+      "ременот е внатре во цилиндарот"
+    ],
+    "explanation": "Може да настане целосна хаварија.",
+    "en": {
+      "question": "An interference engine is at risk if its belt snaps because:",
+      "answer": "pistons and valves share the same space",
+      "wrong": [
+        "it has no valves",
+        "it has no oil",
+        "the belt is inside the cylinder"
+      ],
+      "explanation": "It can be completely wrecked."
+    }
+  },
+  {
+    "category": "Конструкција и баланс",
+    "question": "Сув картер кај тркачки мотори:",
+    "answer": "го чува маслото во посебен резервоар",
+    "wrong": [
+      "работи без масло",
+      "користи вода за подмачкување",
+      "го загрева маслото со струја"
+    ],
+    "explanation": "Подмачкувањето е сигурно и во брзи кривини.",
+    "en": {
+      "question": "A dry sump in racing engines:",
+      "answer": "keeps the oil in a separate tank",
+      "wrong": [
+        "runs without oil",
+        "uses water as lubricant",
+        "heats the oil electrically"
+      ],
+      "explanation": "Lubrication stays reliable in fast bends."
+    }
+  },
+  {
+    "category": "Конструкција и баланс",
+    "question": "Исклучување на цилиндри кај V8 се користи за:",
+    "answer": "заштеда на гориво при мало оптоварување",
+    "wrong": [
+      "поголема бучава",
+      "побрзо загревање на гумите",
+      "зголемување на зафатнината"
+    ],
+    "explanation": "Работат, на пример, само четири.",
+    "en": {
+      "question": "Cylinder deactivation in a V8 is used to:",
+      "answer": "save fuel at light load",
+      "wrong": [
+        "make more noise",
+        "warm the tyres faster",
+        "increase displacement"
+      ],
+      "explanation": "Only four may run, for example."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Торсен (Torsen) диференцијалот работи со:",
+    "answer": "полжавни запченици што го насочуваат моментот",
+    "wrong": [
+      "магнети",
+      "компримиран воздух",
+      "ремен од гума"
+    ],
+    "explanation": "Името доаѓа од torque sensing.",
+    "en": {
+      "question": "A Torsen differential works with:",
+      "answer": "worm gears that bias the torque",
+      "wrong": [
+        "magnets",
+        "compressed air",
+        "a rubber belt"
+      ],
+      "explanation": "The name comes from torque sensing."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Отворен диференцијал со едно тркало на мраз (момент 50 Nm пред лизгање) на другото тркало му праќа најмногу:",
+    "answer": "50 Nm",
+    "wrong": [
+      "100 Nm",
+      "0 Nm",
+      "200 Nm"
+    ],
+    "explanation": "Отворениот диференцијал дели еднакво.",
+    "en": {
+      "question": "With one wheel on ice (slipping at 50 Nm), an open differential sends the other wheel at most:",
+      "answer": "50 Nm",
+      "wrong": [
+        "100 Nm",
+        "0 Nm",
+        "200 Nm"
+      ],
+      "explanation": "An open differential splits torque equally."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Планетарен пренос е типичен за:",
+    "answer": "класичен автоматски менувач",
+    "wrong": [
+      "рачна кочница",
+      "радијатор",
+      "карбуратор"
+    ],
+    "explanation": "Сончев запченик, сателити и прстен.",
+    "en": {
+      "question": "Planetary gears are typical of:",
+      "answer": "the classic automatic gearbox",
+      "wrong": [
+        "the handbrake",
+        "the radiator",
+        "the carburettor"
+      ],
+      "explanation": "Sun gear, planets and ring."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Блокирачката спојка во хидродинамичкиот претворувач служи за:",
+    "answer": "елиминирање на пролизгување при постојана брзина",
+    "wrong": [
+      "паркирање на удолница",
+      "вклучување рикверц",
+      "ладење на кочниците"
+    ],
+    "explanation": "Ја намалува потрошувачката.",
+    "en": {
+      "question": "A torque converter's lock-up clutch serves to:",
+      "answer": "eliminate slip at steady speed",
+      "wrong": [
+        "park on a slope",
+        "engage reverse",
+        "cool the brakes"
+      ],
+      "explanation": "It reduces fuel use."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Неамортизирана маса се деловите што:",
+    "answer": "се движат со тркалото, не со каросеријата",
+    "wrong": [
+      "се наоѓаат во кабината",
+      "немаат боја",
+      "се над кровот"
+    ],
+    "explanation": "Лесни фелни го подобруваат контактот со патот.",
+    "en": {
+      "question": "Unsprung mass is the parts that:",
+      "answer": "move with the wheel, not the body",
+      "wrong": [
+        "sit in the cabin",
+        "are unpainted",
+        "are above the roof"
+      ],
+      "explanation": "Light wheels improve road contact."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Повеќекратно потпирање (multi-link) во споредба со торзиона оска дава:",
+    "answer": "подобра контрола на положбата на тркалата",
+    "wrong": [
+      "помала цена",
+      "помалку делови",
+      "помалку место за мотор"
+    ],
+    "explanation": "Поскапо, но поудобно и попрецизно.",
+    "en": {
+      "question": "Compared with a torsion beam, multi-link suspension gives:",
+      "answer": "better control of wheel position",
+      "wrong": [
+        "a lower price",
+        "fewer parts",
+        "less room for the engine"
+      ],
+      "explanation": "Dearer, but more comfortable and precise."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Карбон-керамички дискови се ценат бидејќи:",
+    "answer": "се лесни и издржуваат многу високи температури",
+    "wrong": [
+      "се најевтини",
+      "не бараат плочки",
+      "се загреваат од сонце"
+    ],
+    "explanation": "Чести кај суперавтомобили.",
+    "en": {
+      "question": "Carbon-ceramic discs are valued because they:",
+      "answer": "are light and withstand very high temperatures",
+      "wrong": [
+        "are the cheapest",
+        "need no pads",
+        "are warmed by the sun"
+      ],
+      "explanation": "They are common on supercars."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Диск со ефективен радиус 0,15 m и сила на триење 4 000 N дава кочен момент:",
+    "answer": "600 Nm",
+    "wrong": [
+      "26 667 Nm",
+      "60 Nm",
+      "4 000 Nm"
+    ],
+    "explanation": "4 000 · 0,15.",
+    "en": {
+      "question": "A disc with an effective radius of 0.15 m and 4,000 N of friction gives a braking torque of:",
+      "answer": "600 Nm",
+      "wrong": [
+        "26,667 Nm",
+        "60 Nm",
+        "4,000 Nm"
+      ],
+      "explanation": "4,000 · 0.15."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Возило од 1 500 kg кочи од 20 m/s до застанување. Колку енергија примаат кочниците?",
+    "answer": "300 kJ",
+    "wrong": [
+      "30 kJ",
+      "600 kJ",
+      "15 kJ"
+    ],
+    "explanation": "½ · 1 500 · 400.",
+    "en": {
+      "question": "A 1,500 kg car brakes from 20 m/s to rest. How much energy do the brakes absorb?",
+      "answer": "300 kJ",
+      "wrong": [
+        "30 kJ",
+        "600 kJ",
+        "15 kJ"
+      ],
+      "explanation": "½ · 1,500 · 400."
+    }
+  },
+  {
+    "category": "Пренос и возен дел",
+    "question": "Навалувањето на возилото во кривина е помало ако:",
+    "answer": "центарот на тежиштето е понизок",
+    "wrong": [
+      "гумите се повисоки",
+      "багажникот е на кровот",
+      "пружините се помеки"
+    ],
+    "explanation": "Моментот на навалување зависи од висината.",
+    "en": {
+      "question": "A car leans less in a bend if:",
+      "answer": "its centre of gravity is lower",
+      "wrong": [
+        "its tyres are taller",
+        "luggage is on the roof",
+        "its springs are softer"
+      ],
+      "explanation": "The rolling moment depends on height."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Проба на компресија: три цилиндри со 12 bar, а еден со 6 bar. По капка масло тој скокнува на 11 bar. Проблемот е во:",
+    "answer": "клипните прстени",
+    "wrong": [
+      "вентилите",
+      "дихтунгот меѓу два цилиндра",
+      "инјекторот"
+    ],
+    "explanation": "Маслото привремено ги запечатува прстените.",
+    "en": {
+      "question": "In a compression test three cylinders read 12 bar and one 6 bar. After a drop of oil it jumps to 11 bar. The fault is in the:",
+      "answer": "piston rings",
+      "wrong": [
+        "valves",
+        "gasket between two cylinders",
+        "injector"
+      ],
+      "explanation": "Oil seals the rings for a moment."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Вкрстување",
+    "question": "AaBb × AaBb со независни гени. Кој е очекуваниот однос на фенотипови?",
+    "answer": "9 : 3 : 3 : 1",
+    "wrong": [
+      "3 : 1",
+      "1 : 1 : 1 : 1",
+      "12 : 3 : 1"
+    ],
+    "explanation": "Менделовиот втор закон.",
+    "en": {
+      "question": "AaBb × AaBb with independent genes. What phenotype ratio is expected?",
+      "answer": "9 : 3 : 3 : 1",
+      "wrong": [
+        "3 : 1",
+        "1 : 1 : 1 : 1",
+        "12 : 3 : 1"
+      ],
+      "explanation": "Mendel's second law."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Колку различни гамети може да даде генотипот AaBbCc?",
+    "answer": "8",
+    "wrong": [
+      "3",
+      "6",
+      "16"
+    ],
+    "explanation": "2³.",
+    "en": {
+      "question": "How many different gametes can the genotype AaBbCc make?",
+      "answer": "8",
+      "wrong": [
+        "3",
+        "6",
+        "16"
+      ],
+      "explanation": "2³."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Колкава е веројатноста за aabb од AaBb × AaBb?",
+    "answer": "1/16",
+    "wrong": [
+      "1/4",
+      "3/16",
+      "9/16"
+    ],
+    "explanation": "1/4 · 1/4.",
+    "en": {
+      "question": "What is the probability of aabb from AaBb × AaBb?",
+      "answer": "1/16",
+      "wrong": [
+        "1/4",
+        "3/16",
+        "9/16"
+      ],
+      "explanation": "1/4 · 1/4."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Од AaBb × aabb (независни гени), кој однос на фенотипови се очекува?",
+    "answer": "1 : 1 : 1 : 1",
+    "wrong": [
+      "9 : 3 : 3 : 1",
+      "3 : 1",
+      "2 : 1"
+    ],
+    "explanation": "Тест-вкрстување.",
+    "en": {
+      "question": "From AaBb × aabb (independent genes), which phenotype ratio is expected?",
+      "answer": "1 : 1 : 1 : 1",
+      "wrong": [
+        "9 : 3 : 3 : 1",
+        "3 : 1",
+        "2 : 1"
+      ],
+      "explanation": "A test cross."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Зошто се прави тест-вкрстување?",
+    "answer": "За да се открие дали организмот е AA или Aa",
+    "wrong": [
+      "За да се добие клон",
+      "За да се зголеми родот",
+      "За да се избегне мутација"
+    ],
+    "explanation": "Се вкрстува со aa.",
+    "en": {
+      "question": "Why is a test cross done?",
+      "answer": "To find whether an organism is AA or Aa",
+      "wrong": [
+        "To obtain a clone",
+        "To raise the yield",
+        "To avoid a mutation"
+      ],
+      "explanation": "It is crossed with aa."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "AaBBCc × AabbCc: колкава е веројатноста потомок да биде aaBbcc?",
+    "answer": "1/16",
+    "wrong": [
+      "1/8",
+      "1/32",
+      "1/4"
+    ],
+    "explanation": "1/4 · 1 · 1/4.",
+    "en": {
+      "question": "AaBBCc × AabbCc: what is the probability of an aaBbcc offspring?",
+      "answer": "1/16",
+      "wrong": [
+        "1/8",
+        "1/32",
+        "1/4"
+      ],
+      "explanation": "1/4 · 1 · 1/4."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Здрав човек чиј брат има рецесивна болест, а родителите се здрави. Колкава е веројатноста да е носител?",
+    "answer": "2/3",
+    "wrong": [
+      "1/2",
+      "1/4",
+      "3/4"
+    ],
+    "explanation": "Од AA, Aa, Aa остануваат 3 можности, 2 се носители.",
+    "en": {
+      "question": "A healthy person has a sibling with a recessive disease and healthy parents. What is the chance of being a carrier?",
+      "answer": "2/3",
+      "wrong": [
+        "1/2",
+        "1/4",
+        "3/4"
+      ],
+      "explanation": "Of AA, Aa, Aa two in three are carriers."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Двајца носители имаат три деца. Колкава е веројатноста сите да се здрави?",
+    "answer": "27/64",
+    "wrong": [
+      "3/4",
+      "9/16",
+      "1/64"
+    ],
+    "explanation": "(3/4)³.",
+    "en": {
+      "question": "Two carriers have three children. What is the probability that all are healthy?",
+      "answer": "27/64",
+      "wrong": [
+        "3/4",
+        "9/16",
+        "1/64"
+      ],
+      "explanation": "(3/4)³."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Од Aa × Aa кај глувци се раѓаат 2/3 Aa и 1/3 aa. Најверојатно AA е:",
+    "answer": "смртоносно за ембрионот",
+    "wrong": [
+      "почесто од очекуваното",
+      "еднакво на aa",
+      "последица на исхраната"
+    ],
+    "explanation": "Летален алел дава однос 2 : 1.",
+    "en": {
+      "question": "Aa × Aa in mice gives 2/3 Aa and 1/3 aa. Most likely AA is:",
+      "answer": "lethal to the embryo",
+      "wrong": [
+        "more common than expected",
+        "the same as aa",
+        "a result of diet"
+      ],
+      "explanation": "A lethal allele gives a 2 : 1 ratio."
+    }
+  },
+  {
+    "category": "Вкрстување",
+    "question": "Однос 9 : 3 : 4 наместо 9 : 3 : 3 : 1 укажува на:",
+    "answer": "епистаза",
+    "wrong": [
+      "мутација на Y",
+      "кодоминација",
+      "полиплоидија"
+    ],
+    "explanation": "Еден ген го прикрива ефектот на друг.",
+    "en": {
+      "question": "A 9 : 3 : 4 ratio instead of 9 : 3 : 3 : 1 suggests:",
+      "answer": "epistasis",
+      "wrong": [
+        "a Y mutation",
+        "codominance",
+        "polyploidy"
+      ],
+      "explanation": "One gene masks the effect of another."
+    }
+  },
+  {
+    "category": "Врзани гени",
+    "question": "Два гена имаат 12% рекомбинанти. Колкаво е растојанието меѓу нив?",
+    "answer": "12 cM",
+    "wrong": [
+      "88 cM",
+      "6 cM",
+      "24 cM"
+    ],
+    "explanation": "1% рекомбинација ≈ 1 cM.",
+    "en": {
+      "question": "Two genes show 12% recombinants. How far apart are they?",
+      "answer": "12 cM",
+      "wrong": [
+        "88 cM",
+        "6 cM",
+        "24 cM"
+      ],
+      "explanation": "1% recombination ≈ 1 cM."
+    }
+  },
+  {
+    "category": "Врзани гени",
+    "question": "Од 1 000 потомци, 80 се рекомбинантни. Колкава е фреквенцијата на рекомбинација?",
+    "answer": "8%",
+    "wrong": [
+      "80%",
+      "0,8%",
+      "92%"
+    ],
+    "explanation": "80 : 1 000.",
+    "en": {
+      "question": "Of 1,000 offspring, 80 are recombinant. What is the recombination frequency?",
+      "answer": "8%",
+      "wrong": [
+        "80%",
+        "0.8%",
+        "92%"
+      ],
+      "explanation": "80 ÷ 1,000."
+    }
+  },
+  {
+    "category": "Врзани гени",
+    "question": "Која е најголемата можна фреквенција на рекомбинација меѓу два гена?",
+    "answer": "50%",
+    "wrong": [
+      "100%",
+      "25%",
+      "75%"
+    ],
+    "explanation": "Тогаш се однесуваат како независни.",
+    "en": {
+      "question": "What is the maximum recombination frequency between two genes?",
+      "answer": "50%",
+      "wrong": [
+        "100%",
+        "25%",
+        "75%"
+      ],
+      "explanation": "They then behave as independent."
+    }
+  },
+  {
+    "category": "Врзани гени",
+    "question": "Растојанија: A–B 5, B–C 8, A–C 13 cM. Кој ген е во средината?",
+    "answer": "B",
+    "wrong": [
+      "A",
+      "C",
+      "Не може да се одреди"
+    ],
+    "explanation": "5 + 8 = 13.",
+    "en": {
+      "question": "Distances: A–B 5, B–C 8, A–C 13 cM. Which gene is in the middle?",
+      "answer": "B",
+      "wrong": [
+        "A",
+        "C",
+        "It cannot be determined"
+      ],
+      "explanation": "5 + 8 = 13."
+    }
+  },
+  {
+    "category": "Врзани гени",
+    "question": "Кој научник преку винската мушичка докажал дека гените се на хромозомите?",
+    "answer": "Томас Морган",
+    "wrong": [
+      "Грегор Мендел",
+      "Хуго де Врис",
+      "Август Вајсман"
+    ],
+    "explanation": "Преку генот за бели очи.",
+    "en": {
+      "question": "Which scientist used fruit flies to prove genes lie on chromosomes?",
+      "answer": "Thomas Morgan",
+      "wrong": [
+        "Gregor Mendel",
+        "Hugo de Vries",
+        "August Weismann"
+      ],
+      "explanation": "Through the white-eye gene."
+    }
+  },
+  {
+    "category": "Популациска генетика",
+    "question": "Во рамнотежа q² = 0,04. Колкава е фреквенцијата на рецесивниот алел?",
+    "answer": "0,2",
+    "wrong": [
+      "0,04",
+      "0,02",
+      "0,4"
+    ],
+    "explanation": "Корен од 0,04.",
+    "en": {
+      "question": "At equilibrium q² = 0.04. What is the frequency of the recessive allele?",
+      "answer": "0.2",
+      "wrong": [
+        "0.04",
+        "0.02",
+        "0.4"
+      ],
+      "explanation": "The square root of 0.04."
+    }
+  },
+  {
+    "category": "Популациска генетика",
+    "question": "Рецесивна болест има 1 од 2 500 луѓе. Приближно колкав дел се носители?",
+    "answer": "1/25",
+    "wrong": [
+      "1/50",
+      "1/2 500",
+      "1/1 250"
+    ],
+    "explanation": "q = 1/50; 2pq ≈ 2/50.",
+    "en": {
+      "question": "A recessive disease affects 1 in 2,500 people. About what share are carriers?",
+      "answer": "1/25",
+      "wrong": [
+        "1/50",
+        "1/2,500",
+        "1/1,250"
+      ],
+      "explanation": "q = 1/50; 2pq ≈ 2/50."
+    }
+  },
+  {
+    "category": "Популациска генетика",
+    "question": "Ако p = 0,6, колкав дел се хетерозиготи според Харди–Вајнберг?",
+    "answer": "0,48",
+    "wrong": [
+      "0,36",
+      "0,16",
+      "0,6"
+    ],
+    "explanation": "2 · 0,6 · 0,4.",
+    "en": {
+      "question": "If p = 0.6, what share are heterozygotes under Hardy–Weinberg?",
+      "answer": "0.48",
+      "wrong": [
+        "0.36",
+        "0.16",
+        "0.6"
+      ],
+      "explanation": "2 · 0.6 · 0.4."
+    }
+  },
+  {
+    "category": "Популациска генетика",
+    "question": "Кој услов НЕ е потребен за Харди–Вајнберговата рамнотежа?",
+    "answer": "Еднаква големина на сите единки",
+    "wrong": [
+      "Голема популација",
+      "Случајно парење",
+      "Отсуство на селекција"
+    ],
+    "explanation": "Потребно е и да нема миграција и мутации.",
+    "en": {
+      "question": "Which condition is NOT needed for Hardy–Weinberg equilibrium?",
+      "answer": "All individuals being the same size",
+      "wrong": [
+        "A large population",
+        "Random mating",
+        "No selection"
+      ],
+      "explanation": "No migration or mutation is needed too."
+    }
+  },
+  {
+    "category": "Популациска генетика",
+    "question": "Неколку единки основаат нова популација со помалку алели. Ова е:",
+    "answer": "ефект на основач",
+    "wrong": [
+      "конвергенција",
+      "хетероза",
+      "кодоминација"
+    ],
+    "explanation": "Вид генетски дрифт.",
+    "en": {
+      "question": "A few individuals found a new population with fewer alleles. This is:",
+      "answer": "the founder effect",
+      "wrong": [
+        "convergence",
+        "heterosis",
+        "codominance"
+      ],
+      "explanation": "A form of genetic drift."
+    }
+  },
+  {
+    "category": "Популациска генетика",
+    "question": "Зошто алелот за српеста анемија е чест во маларични подрачја?",
+    "answer": "Хетерозиготите се поотпорни на маларија",
+    "wrong": [
+      "Маларијата го создава алелот",
+      "Луѓето таму се повисоки",
+      "Поради исхраната"
+    ],
+    "explanation": "Предност на хетерозиготот.",
+    "en": {
+      "question": "Why is the sickle cell allele common in malarial regions?",
+      "answer": "Heterozygotes resist malaria better",
+      "wrong": [
+        "Malaria creates the allele",
+        "People there are taller",
+        "Because of diet"
+      ],
+      "explanation": "Heterozygote advantage."
+    }
+  },
+  {
+    "category": "Популациска генетика",
+    "question": "Парење меѓу блиски роднини најмногу ја зголемува:",
+    "answer": "хомозиготноста",
+    "wrong": [
+      "хетерозиготноста",
+      "мутациската стапка",
+      "бројот на хромозоми"
+    ],
+    "explanation": "Почесто се изразуваат рецесивни болести.",
+    "en": {
+      "question": "Mating between close relatives mainly increases:",
+      "answer": "homozygosity",
+      "wrong": [
+        "heterozygosity",
+        "the mutation rate",
+        "chromosome number"
+      ],
+      "explanation": "Recessive diseases appear more often."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Мезелсон и Стал докажале дека репликацијата е:",
+    "answer": "полуконзервативна",
+    "wrong": [
+      "конзервативна",
+      "дисперзивна",
+      "случајна"
+    ],
+    "explanation": "Со азот-15 и центрифугирање.",
+    "en": {
+      "question": "Meselson and Stahl proved that replication is:",
+      "answer": "semiconservative",
+      "wrong": [
+        "conservative",
+        "dispersive",
+        "random"
+      ],
+      "explanation": "With nitrogen-15 and centrifugation."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Кој експеримент покажал дека ДНК, а не протеинот, е наследен материјал кај фагите?",
+    "answer": "Херши–Чејс",
+    "wrong": [
+      "Милер–Јури",
+      "Мезелсон–Стал",
+      "Опитот на Мендел"
+    ],
+    "explanation": "Со радиоактивен фосфор и сулфур.",
+    "en": {
+      "question": "Which experiment showed that DNA, not protein, is the hereditary material of phages?",
+      "answer": "Hershey–Chase",
+      "wrong": [
+        "Miller–Urey",
+        "Meselson–Stahl",
+        "Mendel's experiment"
+      ],
+      "explanation": "With radioactive phosphorus and sulfur."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Што прави хеликазата?",
+    "answer": "Ги раздвојува веригите на ДНК",
+    "wrong": [
+      "Ги спојува фрагментите",
+      "Создава РНК-прајмер",
+      "Ја пакува ДНК"
+    ],
+    "explanation": "Прајмаза го прави прајмерот.",
+    "en": {
+      "question": "What does helicase do?",
+      "answer": "Separates the DNA strands",
+      "wrong": [
+        "Joins fragments",
+        "Makes an RNA primer",
+        "Packs DNA"
+      ],
+      "explanation": "Primase makes the primer."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Теломерите служат за:",
+    "answer": "заштита на краевите на хромозомите",
+    "wrong": [
+      "почеток на транслација",
+      "врзување кислород",
+      "сечење РНК"
+    ],
+    "explanation": "Се скратуваат со секоја делба.",
+    "en": {
+      "question": "Telomeres serve to:",
+      "answer": "protect chromosome ends",
+      "wrong": [
+        "start translation",
+        "bind oxygen",
+        "cut RNA"
+      ],
+      "explanation": "They shorten with each division."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Ензимот што ги продолжува теломерите е:",
+    "answer": "теломераза",
+    "wrong": [
+      "лигаза",
+      "хеликаза",
+      "топоизомераза"
+    ],
+    "explanation": "Активен е кај многу тумори.",
+    "en": {
+      "question": "The enzyme that lengthens telomeres is:",
+      "answer": "telomerase",
+      "wrong": [
+        "ligase",
+        "helicase",
+        "topoisomerase"
+      ],
+      "explanation": "It is active in many tumours."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Кога нема лактоза, lac-оперонот кај E. coli е исклучен бидејќи:",
+    "answer": "репресорот е врзан за операторот",
+    "wrong": [
+      "нема рибозоми",
+      "ДНК е разградена",
+      "недостига гликоза"
+    ],
+    "explanation": "Лактозата го одврзува репресорот.",
+    "en": {
+      "question": "Without lactose, the lac operon of E. coli is off because:",
+      "answer": "the repressor is bound to the operator",
+      "wrong": [
+        "there are no ribosomes",
+        "DNA is degraded",
+        "glucose is missing"
+      ],
+      "explanation": "Lactose releases the repressor."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Кога lac-оперонот е најактивен?",
+    "answer": "Има лактоза, нема гликоза",
+    "wrong": [
+      "Има гликоза, нема лактоза",
+      "Нема ниту едното",
+      "Има двете"
+    ],
+    "explanation": "Тогаш се врзува и активаторот CAP.",
+    "en": {
+      "question": "When is the lac operon most active?",
+      "answer": "Lactose present, glucose absent",
+      "wrong": [
+        "Glucose present, lactose absent",
+        "Neither present",
+        "Both present"
+      ],
+      "explanation": "The activator CAP then binds too."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Што НЕ е обработка на РНК кај еукариотите?",
+    "answer": "Додавање на стоп-хромозом",
+    "wrong": [
+      "Капа на 5′-крајот",
+      "Поли-А опашка",
+      "Отстранување на интрони"
+    ],
+    "explanation": "Зрелата mRNA потоа оди во цитоплазмата.",
+    "en": {
+      "question": "What is NOT part of eukaryotic RNA processing?",
+      "answer": "Adding a stop chromosome",
+      "wrong": [
+        "A cap at the 5′ end",
+        "A poly-A tail",
+        "Removing introns"
+      ],
+      "explanation": "Mature mRNA then goes to the cytoplasm."
+    }
+  },
+  {
+    "category": "Молекуларна генетика",
+    "question": "Алтернативното спојување (splicing) овозможува:",
+    "answer": "повеќе протеини од еден ген",
+    "wrong": [
+      "побрза репликација",
+      "помалку рибозоми",
+      "промена на полот"
+    ],
+    "explanation": "Различни комбинации на егзони.",
+    "en": {
+      "question": "Alternative splicing allows:",
+      "answer": "several proteins from one gene",
+      "wrong": [
+        "faster replication",
+        "fewer ribosomes",
+        "a change of sex"
+      ],
+      "explanation": "Different combinations of exons."
+    }
+  },
+  {
+    "category": "Епигенетика",
+    "question": "Што е епигенетика?",
+    "answer": "Промени во активноста на гените без промена на низата",
+    "wrong": [
+      "Промена на редоследот на базите",
+      "Бројење хромозоми",
+      "Проучување на фосили"
+    ],
+    "explanation": "На пример, метилација на ДНК.",
+    "en": {
+      "question": "What is epigenetics?",
+      "answer": "Changes in gene activity without a change of sequence",
+      "wrong": [
+        "Changes in the base order",
+        "Counting chromosomes",
+        "Studying fossils"
+      ],
+      "explanation": "For example DNA methylation."
+    }
+  },
+  {
+    "category": "Епигенетика",
+    "question": "Метилацијата на промоторот најчесто:",
+    "answer": "го исклучува генот",
+    "wrong": [
+      "го удвојува генот",
+      "го брише генот",
+      "го вклучува генот"
+    ],
+    "explanation": "Цитозинот добива метилна група.",
+    "en": {
+      "question": "Promoter methylation usually:",
+      "answer": "switches the gene off",
+      "wrong": [
+        "doubles the gene",
+        "deletes the gene",
+        "switches the gene on"
+      ],
+      "explanation": "Cytosine gains a methyl group."
+    }
+  },
+  {
+    "category": "Епигенетика",
+    "question": "Кај женките на цицачите еден X-хромозом е неактивен. Како се вика тој?",
+    "answer": "Барово тело",
+    "wrong": [
+      "Голџиево тело",
+      "Плазмид",
+      "Центрозом"
+    ],
+    "explanation": "Затоа трибојните мачки се шарени.",
+    "en": {
+      "question": "In female mammals one X chromosome is inactive. What is it called?",
+      "answer": "Barr body",
+      "wrong": [
+        "Golgi body",
+        "Plasmid",
+        "Centrosome"
+      ],
+      "explanation": "This is why calico cats are patchy."
+    }
+  },
+  {
+    "category": "Епигенетика",
+    "question": "Ацетилацијата на хистоните обично:",
+    "answer": "го отвора хроматинот и ја зголемува експресијата",
+    "wrong": [
+      "го збива хроматинот",
+      "ја сече ДНК",
+      "ја запира делбата"
+    ],
+    "explanation": "ДНК станува подостапна.",
+    "en": {
+      "question": "Histone acetylation usually:",
+      "answer": "opens chromatin and raises expression",
+      "wrong": [
+        "compacts chromatin",
+        "cuts DNA",
+        "stops division"
+      ],
+      "explanation": "DNA becomes more accessible."
+    }
+  },
+  {
+    "category": "Епигенетика",
+    "question": "Геномско втиснување (imprinting) значи дека:",
+    "answer": "изразен е само алелот од еден определен родител",
+    "wrong": [
+      "двата алела се бришат",
+      "гените се менуваат со возраста",
+      "детето е клон на мајката"
+    ],
+    "explanation": "Пример: синдромите Прадер–Вили и Ангелман.",
+    "en": {
+      "question": "Genomic imprinting means that:",
+      "answer": "only the allele from one particular parent is expressed",
+      "wrong": [
+        "both alleles are deleted",
+        "genes change with age",
+        "the child is a clone of the mother"
+      ],
+      "explanation": "Examples: Prader–Willi and Angelman syndromes."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Во CRISPR-Cas9, што го насочува ензимот до точното место?",
+    "answer": "Водечка РНК",
+    "wrong": [
+      "Антитело",
+      "Хормон",
+      "Магнет"
+    ],
+    "explanation": "Cas9 ја сече ДНК таму.",
+    "en": {
+      "question": "In CRISPR-Cas9, what guides the enzyme to the right site?",
+      "answer": "A guide RNA",
+      "wrong": [
+        "An antibody",
+        "A hormone",
+        "A magnet"
+      ],
+      "explanation": "Cas9 cuts the DNA there."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Од каде потекнува системот CRISPR?",
+    "answer": "Од одбраната на бактериите против вируси",
+    "wrong": [
+      "Од имунитетот на човекот",
+      "Од растителни корени",
+      "Од квасец"
+    ],
+    "explanation": "Бактериите чуваат делови од вирусна ДНК.",
+    "en": {
+      "question": "Where does the CRISPR system come from?",
+      "answer": "Bacterial defence against viruses",
+      "wrong": [
+        "Human immunity",
+        "Plant roots",
+        "Yeast"
+      ],
+      "explanation": "Bacteria store pieces of viral DNA."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "По резот од Cas9, поправката NHEJ најчесто дава:",
+    "answer": "мали вметнувања или бришења",
+    "wrong": [
+      "совршена копија",
+      "нов хромозом",
+      "двојно поголем ген"
+    ],
+    "explanation": "Така се исклучува генот.",
+    "en": {
+      "question": "After a Cas9 cut, NHEJ repair usually gives:",
+      "answer": "small insertions or deletions",
+      "wrong": [
+        "a perfect copy",
+        "a new chromosome",
+        "a gene twice as long"
+      ],
+      "explanation": "This knocks out the gene."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Кои се трите чекори на PCR по ред?",
+    "answer": "Денатурација, врзување прајмери, продолжување",
+    "wrong": [
+      "Продолжување, сечење, лепење",
+      "Врзување, сечење, денатурација",
+      "Транскрипција, транслација, виткање"
+    ],
+    "explanation": "Околу 95, 55–65 и 72 °C.",
+    "en": {
+      "question": "What are PCR's three steps in order?",
+      "answer": "Denaturation, annealing, extension",
+      "wrong": [
+        "Extension, cutting, joining",
+        "Annealing, cutting, denaturation",
+        "Transcription, translation, folding"
+      ],
+      "explanation": "About 95, 55–65 and 72 °C."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Зошто во PCR се користи Taq-полимераза?",
+    "answer": "Издржува висока температура",
+    "wrong": [
+      "Работи само на мраз",
+      "Ја сече ДНК",
+      "Не бара прајмери"
+    ],
+    "explanation": "Од бактерија од топли извори.",
+    "en": {
+      "question": "Why is Taq polymerase used in PCR?",
+      "answer": "It withstands high temperature",
+      "wrong": [
+        "It works only on ice",
+        "It cuts DNA",
+        "It needs no primers"
+      ],
+      "explanation": "It comes from a hot-spring bacterium."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Ензимот EcoRI ја сече низата GAATTC. Каква е таа низа?",
+    "answer": "Палиндромска",
+    "wrong": [
+      "Повторувачка по три",
+      "Стоп-кодон",
+      "Интрон"
+    ],
+    "explanation": "Спротивната верига се чита исто од 5′ кон 3′.",
+    "en": {
+      "question": "The enzyme EcoRI cuts GAATTC. What kind of sequence is it?",
+      "answer": "Palindromic",
+      "wrong": [
+        "A triplet repeat",
+        "A stop codon",
+        "An intron"
+      ],
+      "explanation": "The opposite strand reads the same 5′ to 3′."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Кружен плазмид е исечен на 3 места. Колку линеарни фрагменти настануваат?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "1"
+    ],
+    "explanation": "Кај линеарна ДНК би биле 4.",
+    "en": {
+      "question": "A circular plasmid is cut at 3 sites. How many linear fragments form?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "1"
+      ],
+      "explanation": "Linear DNA would give 4."
+    }
+  },
+  {
+    "category": "Генетско инженерство",
+    "question": "Што покажува Саузерн-блот?",
+    "answer": "Определена низа ДНК",
+    "wrong": [
+      "Определен протеин",
+      "Јачина на светлина",
+      "Крвна група"
+    ],
+    "explanation": "Нортерн е за РНК, а Вестерн за протеини.",
+    "en": {
+      "question": "What does a Southern blot detect?",
+      "answer": "A specific DNA sequence",
+      "wrong": [
+        "A specific protein",
+        "Light intensity",
+        "A blood group"
+      ],
+      "explanation": "Northern is for RNA, Western for proteins."
+    }
+  },
+  {
+    "category": "Болести и гени",
+    "question": "Генот p53 е познат како:",
+    "answer": "„чувар на геномот“, туморски супресор",
+    "wrong": [
+      "ген за висина",
+      "ген за боја на очи",
+      "вирусен ген"
+    ],
+    "explanation": "Мутиран е кај околу половина тумори.",
+    "en": {
+      "question": "The p53 gene is known as:",
+      "answer": "the \"guardian of the genome\", a tumour suppressor",
+      "wrong": [
+        "a height gene",
+        "an eye colour gene",
+        "a viral gene"
+      ],
+      "explanation": "It is mutated in about half of tumours."
+    }
+  },
+  {
+    "category": "Болести и гени",
+    "question": "Протоонкогенот станува онкоген кога:",
+    "answer": "мутацијата го прави премногу активен",
+    "wrong": [
+      "сосема исчезнува",
+      "се наоѓа во митохондрија",
+      "се препише еднаш"
+    ],
+    "explanation": "Ја поттикнува делбата без контрола.",
+    "en": {
+      "question": "A proto-oncogene becomes an oncogene when:",
+      "answer": "a mutation makes it overactive",
+      "wrong": [
+        "it vanishes completely",
+        "it sits in a mitochondrion",
+        "it is transcribed once"
+      ],
+      "explanation": "It drives uncontrolled division."
+    }
+  },
+  {
+    "category": "Болести и гени",
+    "question": "Хантинтоновата болест настанува поради:",
+    "answer": "премногу повторувања CAG",
+    "wrong": [
+      "недостиг на хромозом",
+      "вирус",
+      "недостиг на витамин"
+    ],
+    "explanation": "Повеќе повторувања значат порано појавување.",
+    "en": {
+      "question": "Huntington's disease is caused by:",
+      "answer": "too many CAG repeats",
+      "wrong": [
+        "a missing chromosome",
+        "a virus",
+        "a vitamin deficiency"
+      ],
+      "explanation": "More repeats mean earlier onset."
+    }
+  },
+  {
+    "category": "Болести и гени",
+    "question": "Филаделфискиот хромозом (транслокација 9;22) е поврзан со:",
+    "answer": "хронична миелоична леукемија",
+    "wrong": [
+      "далтонизам",
+      "цистична фиброза",
+      "дијабетес"
+    ],
+    "explanation": "Лекот иматиниб го блокира протеинот BCR-ABL.",
+    "en": {
+      "question": "The Philadelphia chromosome (translocation 9;22) is linked to:",
+      "answer": "chronic myeloid leukaemia",
+      "wrong": [
+        "colour blindness",
+        "cystic fibrosis",
+        "diabetes"
+      ],
+      "explanation": "Imatinib blocks the BCR-ABL protein."
+    }
+  },
+  {
+    "category": "Болести и гени",
+    "question": "Митохондриска болест кај таткото. Колкава е веројатноста да ја пренесе на децата?",
+    "answer": "Практично 0%",
+    "wrong": [
+      "50%",
+      "100%",
+      "25%"
+    ],
+    "explanation": "Митохондриите доаѓаат од мајката.",
+    "en": {
+      "question": "A father has a mitochondrial disease. What is the chance he passes it on?",
+      "answer": "Practically 0%",
+      "wrong": [
+        "50%",
+        "100%",
+        "25%"
+      ],
+      "explanation": "Mitochondria come from the mother."
+    }
+  },
+  {
+    "category": "Болести и гени",
+    "question": "Неразделување на хромозоми (нондисјункција) во мејоза води до:",
+    "answer": "анеуплоидија",
+    "wrong": [
+      "точкаста мутација",
+      "кодоминација",
+      "епистаза"
+    ],
+    "explanation": "На пример, трисомија 21.",
+    "en": {
+      "question": "Failure of chromosomes to separate (nondisjunction) in meiosis leads to:",
+      "answer": "aneuploidy",
+      "wrong": [
+        "a point mutation",
+        "codominance",
+        "epistasis"
+      ],
+      "explanation": "For example trisomy 21."
+    }
+  }
+]

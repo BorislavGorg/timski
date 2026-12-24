@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој е симболот на водородот?",
+    "answer": "H",
+    "wrong": [
+      "He",
+      "V",
+      "O"
+    ],
+    "explanation": "Од латинското hydrogenium.",
+    "en": {
+      "question": "What is the symbol of hydrogen?",
+      "answer": "H",
+      "wrong": [
+        "He",
+        "V",
+        "O"
+      ],
+      "explanation": "From the Latin hydrogenium."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој е симболот на јаглеродот?",
+    "answer": "C",
+    "wrong": [
+      "Ca",
+      "J",
+      "Co"
+    ],
+    "explanation": "Од латинското carboneum.",
+    "en": {
+      "question": "What is the symbol of carbon?",
+      "answer": "C",
+      "wrong": [
+        "Ca",
+        "J",
+        "Co"
+      ],
+      "explanation": "From the Latin carbo."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој е симболот на азотот?",
+    "answer": "N",
+    "wrong": [
+      "A",
+      "Az",
+      "Na"
+    ],
+    "explanation": "Од латинското nitrogenium.",
+    "en": {
+      "question": "What is the symbol of nitrogen?",
+      "answer": "N",
+      "wrong": [
+        "A",
+        "Az",
+        "Na"
+      ],
+      "explanation": "From the Latin nitrogenium."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој елемент го има симболот Ca?",
+    "answer": "Калциум",
+    "wrong": [
+      "Јаглерод",
+      "Кадмиум",
+      "Калај"
+    ],
+    "explanation": "Важен е за коските.",
+    "en": {
+      "question": "Which element has the symbol Ca?",
+      "answer": "Calcium",
+      "wrong": [
+        "Carbon",
+        "Cadmium",
+        "Caesium"
+      ],
+      "explanation": "It matters for bones."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој елемент го има симболот Cu?",
+    "answer": "Бакар",
+    "wrong": [
+      "Калциум",
+      "Хром",
+      "Кобалт"
+    ],
+    "explanation": "Од латинското cuprum, според Кипар.",
+    "en": {
+      "question": "Which element has the symbol Cu?",
+      "answer": "Copper",
+      "wrong": [
+        "Calcium",
+        "Chromium",
+        "Cobalt"
+      ],
+      "explanation": "From the Latin cuprum, after Cyprus."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој елемент го има симболот He?",
+    "answer": "Хелиум",
+    "wrong": [
+      "Водород",
+      "Жива",
+      "Хафниум"
+    ],
+    "explanation": "Втор најлесен елемент.",
+    "en": {
+      "question": "Which element has the symbol He?",
+      "answer": "Helium",
+      "wrong": [
+        "Hydrogen",
+        "Mercury",
+        "Hafnium"
+      ],
+      "explanation": "The second-lightest element."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој елемент го има симболот Al?",
+    "answer": "Алуминиум",
+    "wrong": [
+      "Злато",
+      "Арсен",
+      "Аргон"
+    ],
+    "explanation": "Лесен метал за лименки и авиони.",
+    "en": {
+      "question": "Which element has the symbol Al?",
+      "answer": "Aluminium",
+      "wrong": [
+        "Gold",
+        "Arsenic",
+        "Argon"
+      ],
+      "explanation": "A light metal for cans and planes."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој е симболот на цинкот?",
+    "answer": "Zn",
+    "wrong": [
+      "Zi",
+      "Cn",
+      "Z"
+    ],
+    "explanation": "Се користи за заштита на железо од 'рѓа.",
+    "en": {
+      "question": "What is the symbol of zinc?",
+      "answer": "Zn",
+      "wrong": [
+        "Zi",
+        "Zc",
+        "Z"
+      ],
+      "explanation": "It protects iron from rust."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој е симболот на магнезиумот?",
+    "answer": "Mg",
+    "wrong": [
+      "Mn",
+      "Ma",
+      "M"
+    ],
+    "explanation": "Mn е манган.",
+    "en": {
+      "question": "What is the symbol of magnesium?",
+      "answer": "Mg",
+      "wrong": [
+        "Mn",
+        "Ma",
+        "M"
+      ],
+      "explanation": "Mn is manganese."
+    }
+  },
+  {
+    "category": "Хемиски симболи",
+    "question": "Кој елемент го има симболот S?",
+    "answer": "Сулфур",
+    "wrong": [
+      "Силициум",
+      "Сребро",
+      "Натриум"
+    ],
+    "explanation": "Жолт неметал.",
+    "en": {
+      "question": "Which element has the symbol S?",
+      "answer": "Sulfur",
+      "wrong": [
+        "Silicon",
+        "Silver",
+        "Sodium"
+      ],
+      "explanation": "A yellow non-metal."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Како се викаат вертикалните колони во периодниот систем?",
+    "answer": "Групи",
+    "wrong": [
+      "Периоди",
+      "Редови",
+      "Блокови"
+    ],
+    "explanation": "Хоризонталните се периоди.",
+    "en": {
+      "question": "What are the vertical columns of the periodic table called?",
+      "answer": "Groups",
+      "wrong": [
+        "Periods",
+        "Rows",
+        "Series"
+      ],
+      "explanation": "The horizontal ones are periods."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Колку групи има современиот периоден систем?",
+    "answer": "18",
+    "wrong": [
+      "7",
+      "8",
+      "12"
+    ],
+    "explanation": "А периодите се 7.",
+    "en": {
+      "question": "How many groups does the modern periodic table have?",
+      "answer": "18",
+      "wrong": [
+        "7",
+        "8",
+        "12"
+      ],
+      "explanation": "And there are 7 periods."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Што покажува атомскиот број?",
+    "answer": "Бројот на протони",
+    "wrong": [
+      "Бројот на неутрони",
+      "Масата во грамови",
+      "Годината на откривање"
+    ],
+    "explanation": "На пример, кислородот има 8.",
+    "en": {
+      "question": "What does the atomic number show?",
+      "answer": "The number of protons",
+      "wrong": [
+        "The number of neutrons",
+        "The mass in grams",
+        "The year of discovery"
+      ],
+      "explanation": "Oxygen has 8, for example."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој елемент има атомски број 6?",
+    "answer": "Јаглерод",
+    "wrong": [
+      "Кислород",
+      "Азот",
+      "Хелиум"
+    ],
+    "explanation": "Има 6 протони.",
+    "en": {
+      "question": "Which element has atomic number 6?",
+      "answer": "Carbon",
+      "wrong": [
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "explanation": "It has 6 protons."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Кој елемент има атомски број 8?",
+    "answer": "Кислород",
+    "wrong": [
+      "Азот",
+      "Флуор",
+      "Јаглерод"
+    ],
+    "explanation": "Се наоѓа меѓу азотот и флуорот.",
+    "en": {
+      "question": "Which element has atomic number 8?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Nitrogen",
+        "Fluorine",
+        "Carbon"
+      ],
+      "explanation": "It lies between nitrogen and fluorine."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Каде во периодниот систем се благородните гасови?",
+    "answer": "Најдесно",
+    "wrong": [
+      "Најлево",
+      "Во средината",
+      "Најгоре лево"
+    ],
+    "explanation": "Група 18.",
+    "en": {
+      "question": "Where are the noble gases in the periodic table?",
+      "answer": "On the far right",
+      "wrong": [
+        "On the far left",
+        "In the middle",
+        "At the top left"
+      ],
+      "explanation": "Group 18."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Каде се наоѓаат повеќето метали во периодниот систем?",
+    "answer": "Лево и во средината",
+    "wrong": [
+      "Само десно",
+      "Само горе",
+      "Никаде"
+    ],
+    "explanation": "Неметалите се горе десно.",
+    "en": {
+      "question": "Where are most metals in the periodic table?",
+      "answer": "On the left and in the middle",
+      "wrong": [
+        "Only on the right",
+        "Only at the top",
+        "Nowhere"
+      ],
+      "explanation": "Non-metals are at the upper right."
+    }
+  },
+  {
+    "category": "Периоден систем",
+    "question": "Елементите во иста група имаат слични:",
+    "answer": "хемиски својства",
+    "wrong": [
+      "маси",
+      "имиња",
+      "години на откривање"
+    ],
+    "explanation": "Имаат ист број валентни електрони.",
+    "en": {
+      "question": "Elements in the same group have similar:",
+      "answer": "chemical properties",
+      "wrong": [
+        "masses",
+        "names",
+        "years of discovery"
+      ],
+      "explanation": "They have the same number of valence electrons."
+    }
+  },
+  {
+    "category": "Метали и неметали",
+    "question": "Кое својство е типично за металите?",
+    "answer": "Спроведуваат струја и топлина",
+    "wrong": [
+      "Секогаш се гасови",
+      "Се провидни",
+      "Лесно се кршат како стакло"
+    ],
+    "explanation": "И имаат метален сјај.",
+    "en": {
+      "question": "Which property is typical of metals?",
+      "answer": "They conduct electricity and heat",
+      "wrong": [
+        "They are always gases",
+        "They are transparent",
+        "They shatter like glass"
+      ],
+      "explanation": "They also have a metallic shine."
+    }
+  },
+  {
+    "category": "Метали и неметали",
+    "question": "Кој од овие елементи е неметал?",
+    "answer": "Сулфур",
+    "wrong": [
+      "Железо",
+      "Бакар",
+      "Цинк"
+    ],
+    "explanation": "Не спроведува струја.",
+    "en": {
+      "question": "Which of these elements is a non-metal?",
+      "answer": "Sulfur",
+      "wrong": [
+        "Iron",
+        "Copper",
+        "Zinc"
+      ],
+      "explanation": "It does not conduct electricity."
+    }
+  },
+  {
+    "category": "Метали и неметали",
+    "question": "Кој од овие е метал?",
+    "answer": "Калциум",
+    "wrong": [
+      "Јод",
+      "Фосфор",
+      "Хлор"
+    ],
+    "explanation": "Иако го врзуваме со млеко, чистиот калциум е сребрест метал.",
+    "en": {
+      "question": "Which of these is a metal?",
+      "answer": "Calcium",
+      "wrong": [
+        "Iodine",
+        "Phosphorus",
+        "Chlorine"
+      ],
+      "explanation": "Though linked with milk, pure calcium is a silvery metal."
+    }
+  },
+  {
+    "category": "Метали и неметали",
+    "question": "Кој метал има црвеникаво-портокалова боја?",
+    "answer": "Бакар",
+    "wrong": [
+      "Сребро",
+      "Цинк",
+      "Олово"
+    ],
+    "explanation": "Од него се прават жици и котли.",
+    "en": {
+      "question": "Which metal is reddish-orange?",
+      "answer": "Copper",
+      "wrong": [
+        "Silver",
+        "Zinc",
+        "Lead"
+      ],
+      "explanation": "It is used for wires and boilers."
+    }
+  },
+  {
+    "category": "Метали и неметали",
+    "question": "Кој метал го привлекува магнет?",
+    "answer": "Железо",
+    "wrong": [
+      "Злато",
+      "Алуминиум",
+      "Бакар"
+    ],
+    "explanation": "Исто и никел и кобалт.",
+    "en": {
+      "question": "Which metal is attracted by a magnet?",
+      "answer": "Iron",
+      "wrong": [
+        "Gold",
+        "Aluminium",
+        "Copper"
+      ],
+      "explanation": "So are nickel and cobalt."
+    }
+  },
+  {
+    "category": "Метали и неметали",
+    "question": "Кој скапоцен метал не 'рѓосува и е жолт?",
+    "answer": "Злато",
+    "wrong": [
+      "Железо",
+      "Бакар",
+      "Цинк"
+    ],
+    "explanation": "Речиси не реагира со воздухот.",
+    "en": {
+      "question": "Which precious yellow metal does not rust?",
+      "answer": "Gold",
+      "wrong": [
+        "Iron",
+        "Copper",
+        "Zinc"
+      ],
+      "explanation": "It hardly reacts with air."
+    }
+  },
+  {
+    "category": "Метали и неметали",
+    "question": "Што значи дека металот е „ковлив“?",
+    "answer": "Може да се расплеска во лист",
+    "wrong": [
+      "Лесно гори",
+      "Е течен",
+      "Е магнетен"
+    ],
+    "explanation": "Златото може да се исчука во лист потенок од хартија.",
+    "en": {
+      "question": "What does it mean that a metal is \"malleable\"?",
+      "answer": "It can be hammered into sheets",
+      "wrong": [
+        "It burns easily",
+        "It is liquid",
+        "It is magnetic"
+      ],
+      "explanation": "Gold can be beaten thinner than paper."
+    }
+  },
+  {
+    "category": "Метали и неметали",
+    "question": "Кои елементи се викаат металоиди?",
+    "answer": "Со својства меѓу метали и неметали",
+    "wrong": [
+      "Само тешки метали",
+      "Сите гасови",
+      "Само радиоактивни"
+    ],
+    "explanation": "На пример, силициум и германиум.",
+    "en": {
+      "question": "Which elements are called metalloids?",
+      "answer": "Those between metals and non-metals",
+      "wrong": [
+        "Only heavy metals",
+        "All gases",
+        "Only radioactive ones"
+      ],
+      "explanation": "For example silicon and germanium."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Од кој елемент е графитот во моливот?",
+    "answer": "Јаглерод",
+    "wrong": [
+      "Олово",
+      "Железо",
+      "Силициум"
+    ],
+    "explanation": "Иако во некои јазици се вика „олово“.",
+    "en": {
+      "question": "Which element is the graphite in a pencil?",
+      "answer": "Carbon",
+      "wrong": [
+        "Lead",
+        "Iron",
+        "Silicon"
+      ],
+      "explanation": "Despite the name \"pencil lead\"."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Од кој метал најчесто се прават лименките за сок?",
+    "answer": "Алуминиум",
+    "wrong": [
+      "Олово",
+      "Злато",
+      "Жива"
+    ],
+    "explanation": "Лесен е и може да се рециклира.",
+    "en": {
+      "question": "Which metal are drink cans mostly made of?",
+      "answer": "Aluminium",
+      "wrong": [
+        "Lead",
+        "Gold",
+        "Mercury"
+      ],
+      "explanation": "It is light and recyclable."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој елемент се користи во батериите на телефоните?",
+    "answer": "Литиум",
+    "wrong": [
+      "Хелиум",
+      "Јод",
+      "Неон"
+    ],
+    "explanation": "Најлесниот метал.",
+    "en": {
+      "question": "Which element is used in phone batteries?",
+      "answer": "Lithium",
+      "wrong": [
+        "Helium",
+        "Iodine",
+        "Neon"
+      ],
+      "explanation": "The lightest metal."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој гас најчесто полни светлечки реклами со боја?",
+    "answer": "Неон",
+    "wrong": [
+      "Кислород",
+      "Водород",
+      "Хлор"
+    ],
+    "explanation": "По него се викаат „неонски“.",
+    "en": {
+      "question": "Which gas is typically used in coloured light signs?",
+      "answer": "Neon",
+      "wrong": [
+        "Oxygen",
+        "Hydrogen",
+        "Chlorine"
+      ],
+      "explanation": "They are called \"neon\" signs."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој метал се става на железо кај „поцинкуван“ лим?",
+    "answer": "Цинк",
+    "wrong": [
+      "Бакар",
+      "Злато",
+      "Олово"
+    ],
+    "explanation": "Заштита од 'рѓа.",
+    "en": {
+      "question": "Which metal coats \"galvanised\" sheet steel?",
+      "answer": "Zinc",
+      "wrong": [
+        "Copper",
+        "Gold",
+        "Lead"
+      ],
+      "explanation": "Protection from rust."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој елемент е активната состојка на црвенокафеавиот раствор за рани?",
+    "answer": "Јод",
+    "wrong": [
+      "Хлор",
+      "Бром",
+      "Флуор"
+    ],
+    "explanation": "Уништува бактерии.",
+    "en": {
+      "question": "Which element is active in the reddish-brown wound antiseptic?",
+      "answer": "Iodine",
+      "wrong": [
+        "Chlorine",
+        "Bromine",
+        "Fluorine"
+      ],
+      "explanation": "It kills bacteria."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој метал некогаш се користел во термометрите, но е отровен?",
+    "answer": "Жива",
+    "wrong": [
+      "Железо",
+      "Цинк",
+      "Магнезиум"
+    ],
+    "explanation": "Денес се заменува со дигитални и алкохолни.",
+    "en": {
+      "question": "Which toxic metal was once used in thermometers?",
+      "answer": "Mercury",
+      "wrong": [
+        "Iron",
+        "Zinc",
+        "Magnesium"
+      ],
+      "explanation": "Digital and alcohol ones replace it."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој елемент го има во крвта и ја дава црвената боја преку хемоглобинот?",
+    "answer": "Железо",
+    "wrong": [
+      "Бакар",
+      "Цинк",
+      "Калциум"
+    ],
+    "explanation": "Недостигот предизвикува анемија.",
+    "en": {
+      "question": "Which element in haemoglobin gives blood its red colour?",
+      "answer": "Iron",
+      "wrong": [
+        "Copper",
+        "Zinc",
+        "Calcium"
+      ],
+      "explanation": "A lack of it causes anaemia."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Од што е направен дијамантот?",
+    "answer": "Јаглерод",
+    "wrong": [
+      "Стакло",
+      "Сол",
+      "Алуминиум"
+    ],
+    "explanation": "Ист елемент како јагленот.",
+    "en": {
+      "question": "What is a diamond made of?",
+      "answer": "Carbon",
+      "wrong": [
+        "Glass",
+        "Salt",
+        "Aluminium"
+      ],
+      "explanation": "The same element as coal."
+    }
+  },
+  {
+    "category": "Употреба на елементите",
+    "question": "Кој метал многу силно и бело свети кога гори (огномет, ракети за сигнал)?",
+    "answer": "Магнезиум",
+    "wrong": [
+      "Железо",
+      "Олово",
+      "Злато"
+    ],
+    "explanation": "Некогаш се користел за блиц.",
+    "en": {
+      "question": "Which metal burns with a brilliant white light (fireworks, flares)?",
+      "answer": "Magnesium",
+      "wrong": [
+        "Iron",
+        "Lead",
+        "Gold"
+      ],
+      "explanation": "It was once used for camera flashes."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Зошто за балони се користи хелиум, а не водород?",
+    "answer": "Хелиумот не гори",
+    "wrong": [
+      "Хелиумот е потежок од воздухот",
+      "Водородот е скап",
+      "Водородот е течен"
+    ],
+    "explanation": "Водородот е лесно запалив.",
+    "en": {
+      "question": "Why is helium used for balloons instead of hydrogen?",
+      "answer": "Helium does not burn",
+      "wrong": [
+        "Helium is heavier than air",
+        "Hydrogen is expensive",
+        "Hydrogen is liquid"
+      ],
+      "explanation": "Hydrogen is highly flammable."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Колку проценти од воздухот е кислород?",
+    "answer": "Околу 21%",
+    "wrong": [
+      "Околу 78%",
+      "Околу 50%",
+      "Околу 1%"
+    ],
+    "explanation": "Најмногу има азот.",
+    "en": {
+      "question": "What percentage of air is oxygen?",
+      "answer": "About 21%",
+      "wrong": [
+        "About 78%",
+        "About 50%",
+        "About 1%"
+      ],
+      "explanation": "Most of it is nitrogen."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Што му се случува на гласот кога ќе се вдише малку хелиум?",
+    "answer": "Станува потенок",
+    "wrong": [
+      "Станува подлабок",
+      "Исчезнува",
+      "Не се менува"
+    ],
+    "explanation": "Звукот е побрз во хелиум; може да биде опасно.",
+    "en": {
+      "question": "What happens to your voice after breathing a little helium?",
+      "answer": "It gets higher",
+      "wrong": [
+        "It gets deeper",
+        "It vanishes",
+        "Nothing"
+      ],
+      "explanation": "Sound is faster in helium; it can be dangerous."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Кој гас го создаваат растенијата при фотосинтеза?",
+    "answer": "Кислород",
+    "wrong": [
+      "Азот",
+      "Хелиум",
+      "Метан"
+    ],
+    "explanation": "И го трошат јаглерод диоксидот.",
+    "en": {
+      "question": "Which gas do plants make in photosynthesis?",
+      "answer": "Oxygen",
+      "wrong": [
+        "Nitrogen",
+        "Helium",
+        "Methane"
+      ],
+      "explanation": "And they use up carbon dioxide."
+    }
+  },
+  {
+    "category": "Гасови",
+    "question": "Озонот во атмосферата нè штити од:",
+    "answer": "ултравиолетови зраци",
+    "wrong": [
+      "дожд",
+      "метеори",
+      "ветер"
+    ],
+    "explanation": "Молекулата има три атоми кислород.",
+    "en": {
+      "question": "Ozone in the atmosphere protects us from:",
+      "answer": "ultraviolet rays",
+      "wrong": [
+        "rain",
+        "meteors",
+        "wind"
+      ],
+      "explanation": "Its molecule has three oxygen atoms."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Колку атоми има во една молекула вода?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "4"
+    ],
+    "explanation": "Два водород и еден кислород.",
+    "en": {
+      "question": "How many atoms are in one water molecule?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "4"
+      ],
+      "explanation": "Two hydrogen and one oxygen."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Која е формулата на јаглерод диоксид?",
+    "answer": "CO₂",
+    "wrong": [
+      "CO",
+      "C₂O",
+      "O₂C₂"
+    ],
+    "explanation": "Еден јаглерод и два кислорода.",
+    "en": {
+      "question": "What is the formula of carbon dioxide?",
+      "answer": "CO₂",
+      "wrong": [
+        "CO",
+        "C₂O",
+        "O₂C₂"
+      ],
+      "explanation": "One carbon and two oxygen atoms."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Од кои два елемента е кујнската сол?",
+    "answer": "Натриум и хлор",
+    "wrong": [
+      "Калциум и јод",
+      "Водород и кислород",
+      "Јаглерод и азот"
+    ],
+    "explanation": "Формулата е NaCl.",
+    "en": {
+      "question": "Which two elements form table salt?",
+      "answer": "Sodium and chlorine",
+      "wrong": [
+        "Calcium and iodine",
+        "Hydrogen and oxygen",
+        "Carbon and nitrogen"
+      ],
+      "explanation": "Its formula is NaCl."
+    }
+  },
+  {
+    "category": "Соединенија",
+    "question": "Што е хемиско соединение?",
+    "answer": "Супстанца од два или повеќе врзани елементи",
+    "wrong": [
+      "Смеса од песок и вода",
+      "Еден атом",
+      "Само метал"
+    ],
+    "explanation": "Може да се раздвои само со хемиска реакција.",
+    "en": {
+      "question": "What is a chemical compound?",
+      "answer": "A substance of two or more bonded elements",
+      "wrong": [
+        "A mix of sand and water",
+        "A single atom",
+        "Only a metal"
+      ],
+      "explanation": "Only a chemical reaction can split it."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Која буква НЕ се појавува во симболите на периодниот систем?",
+    "answer": "J",
+    "wrong": [
+      "K",
+      "W",
+      "Z"
+    ],
+    "explanation": "Единствената латинска буква што ја нема.",
+    "en": {
+      "question": "Which letter does NOT appear in the periodic table's symbols?",
+      "answer": "J",
+      "wrong": [
+        "K",
+        "W",
+        "Z"
+      ],
+      "explanation": "It is the only missing Latin letter."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој елемент е наречен по Алберт Ајнштајн?",
+    "answer": "Ајнштајниум",
+    "wrong": [
+      "Алберциум",
+      "Релативиум",
+      "Атомиум"
+    ],
+    "explanation": "Симболот е Es.",
+    "en": {
+      "question": "Which element is named after Albert Einstein?",
+      "answer": "Einsteinium",
+      "wrong": [
+        "Albertium",
+        "Relativium",
+        "Atomium"
+      ],
+      "explanation": "Its symbol is Es."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој елемент е наречен по континентот Европа?",
+    "answer": "Европиум",
+    "wrong": [
+      "Америциум",
+      "Германиум",
+      "Полониум"
+    ],
+    "explanation": "Се користи во заштитата на евробанкнотите.",
+    "en": {
+      "question": "Which element is named after Europe?",
+      "answer": "Europium",
+      "wrong": [
+        "Americium",
+        "Germanium",
+        "Polonium"
+      ],
+      "explanation": "It is used in the security of euro banknotes."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Колку приближно елементи се познати денес?",
+    "answer": "118",
+    "wrong": [
+      "92",
+      "50",
+      "200"
+    ],
+    "explanation": "Последните се создадени во лаборатории.",
+    "en": {
+      "question": "About how many elements are known today?",
+      "answer": "118",
+      "wrong": [
+        "92",
+        "50",
+        "200"
+      ],
+      "explanation": "The last ones were made in laboratories."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Кој елемент го носи името на планетата Уран?",
+    "answer": "Ураниум",
+    "wrong": [
+      "Урбаниум",
+      "Плутониум",
+      "Нептуниум"
+    ],
+    "explanation": "Откриен во 1789, набрзо по планетата.",
+    "en": {
+      "question": "Which element carries the name of the planet Uranus?",
+      "answer": "Uranium",
+      "wrong": [
+        "Urbanium",
+        "Plutonium",
+        "Neptunium"
+      ],
+      "explanation": "Discovered in 1789, soon after the planet."
+    }
+  }
+]

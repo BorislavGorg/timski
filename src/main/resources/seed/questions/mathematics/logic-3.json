@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Искази и форми",
+    "question": "Која формула е еквивалентна на (p ⇒ q) ∧ (p ⇒ ¬q)?",
+    "answer": "¬p",
+    "wrong": [
+      "p",
+      "q",
+      "Секогаш неточна"
+    ],
+    "explanation": "Ако p важи, следуваат q и ¬q, па p не може да важи.",
+    "en": {
+      "question": "Which formula is equivalent to (p ⇒ q) ∧ (p ⇒ ¬q)?",
+      "answer": "¬p",
+      "wrong": [
+        "p",
+        "q",
+        "Always false"
+      ],
+      "explanation": "If p held, both q and ¬q would follow, so p cannot hold."
+    }
+  },
+  {
+    "category": "Искази и форми",
+    "question": "Која формула е тавтологија?",
+    "answer": "((p ⇒ q) ⇒ p) ⇒ p",
+    "wrong": [
+      "(p ⇒ q) ⇒ (q ⇒ p)",
+      "(p ∨ q) ⇒ p",
+      "(p ⇒ q) ⇒ q"
+    ],
+    "explanation": "Тоа е Пирсовиот закон.",
+    "en": {
+      "question": "Which formula is a tautology?",
+      "answer": "((p ⇒ q) ⇒ p) ⇒ p",
+      "wrong": [
+        "(p ⇒ q) ⇒ (q ⇒ p)",
+        "(p ∨ q) ⇒ p",
+        "(p ⇒ q) ⇒ q"
+      ],
+      "explanation": "It is Peirce's law."
+    }
+  },
+  {
+    "category": "Искази и форми",
+    "question": "Колку редови ја прават точна формулата (p ∨ q) ∧ (¬p ∨ r) со три променливи?",
+    "answer": "4",
+    "wrong": [
+      "3",
+      "5",
+      "6"
+    ],
+    "explanation": "p точно: r точно (2 реда); p неточно: q точно (2 реда).",
+    "en": {
+      "question": "How many rows make (p ∨ q) ∧ (¬p ∨ r) true, with three variables?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "explanation": "p true: r true (2 rows); p false: q true (2 rows)."
+    }
+  },
+  {
+    "category": "Искази и форми",
+    "question": "Од (p ∨ q) и (¬p ∨ r) со резолуција следува:",
+    "answer": "q ∨ r",
+    "wrong": [
+      "q ∧ r",
+      "p ∨ r",
+      "¬q ∨ r"
+    ],
+    "explanation": "p се поништува со ¬p. Така работат многу автоматски докажувачи.",
+    "en": {
+      "question": "From (p ∨ q) and (¬p ∨ r), resolution gives:",
+      "answer": "q ∨ r",
+      "wrong": [
+        "q ∧ r",
+        "p ∨ r",
+        "¬q ∨ r"
+      ],
+      "explanation": "p cancels with ¬p. Many automated provers work this way."
+    }
+  },
+  {
+    "category": "Искази и форми",
+    "question": "Која е конјунктивната нормална форма на p ⇔ q?",
+    "answer": "(¬p ∨ q) ∧ (¬q ∨ p)",
+    "wrong": [
+      "(p ∧ q) ∨ (¬p ∧ ¬q)",
+      "(p ∨ q) ∧ (¬p ∨ ¬q)",
+      "¬p ∧ ¬q"
+    ],
+    "explanation": "Конјункција од дисјункции; вториот одговор е дисјунктивна форма.",
+    "en": {
+      "question": "What is the conjunctive normal form of p ⇔ q?",
+      "answer": "(¬p ∨ q) ∧ (¬q ∨ p)",
+      "wrong": [
+        "(p ∧ q) ∨ (¬p ∧ ¬q)",
+        "(p ∨ q) ∧ (¬p ∨ ¬q)",
+        "¬p ∧ ¬q"
+      ],
+      "explanation": "A conjunction of disjunctions; the second option is the disjunctive form."
+    }
+  },
+  {
+    "category": "Искази и форми",
+    "question": "Што важи кога премисите се противречни (p и ¬p)?",
+    "answer": "Може да се изведе кој било заклучок",
+    "wrong": [
+      "Не може да се изведе ништо",
+      "Следува само p",
+      "Следува само ¬p"
+    ],
+    "explanation": "Принцип на експлозија: ex falso quodlibet.",
+    "en": {
+      "question": "What holds when the premises are contradictory (p and ¬p)?",
+      "answer": "Any conclusion can be derived",
+      "wrong": [
+        "Nothing can be derived",
+        "Only p follows",
+        "Only ¬p follows"
+      ],
+      "explanation": "The principle of explosion: ex falso quodlibet."
+    }
+  },
+  {
+    "category": "Искази и форми",
+    "question": "Формулата p ⇒ (q ⇒ r) е еквивалентна на:",
+    "answer": "(p ∧ q) ⇒ r",
+    "wrong": [
+      "(p ⇒ q) ⇒ r",
+      "(p ∨ q) ⇒ r",
+      "r ⇒ (p ∧ q)"
+    ],
+    "explanation": "Закон за експортација.",
+    "en": {
+      "question": "The formula p ⇒ (q ⇒ r) is equivalent to:",
+      "answer": "(p ∧ q) ⇒ r",
+      "wrong": [
+        "(p ⇒ q) ⇒ r",
+        "(p ∨ q) ⇒ r",
+        "r ⇒ (p ∧ q)"
+      ],
+      "explanation": "The exportation law."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Која импликација секогаш важи?",
+    "answer": "∃y ∀x P(x, y) ⇒ ∀x ∃y P(x, y)",
+    "wrong": [
+      "∀x ∃y P(x, y) ⇒ ∃y ∀x P(x, y)",
+      "∃x P(x) ⇒ ∀x P(x)",
+      "∃x P(x) ∧ ∃x Q(x) ⇒ ∃x (P(x) ∧ Q(x))"
+    ],
+    "explanation": "Ист y за сите x е посилен услов.",
+    "en": {
+      "question": "Which implication always holds?",
+      "answer": "∃y ∀x P(x, y) ⇒ ∀x ∃y P(x, y)",
+      "wrong": [
+        "∀x ∃y P(x, y) ⇒ ∃y ∀x P(x, y)",
+        "∃x P(x) ⇒ ∀x P(x)",
+        "∃x P(x) ∧ ∃x Q(x) ⇒ ∃x (P(x) ∧ Q(x))"
+      ],
+      "explanation": "One y for all x is the stronger condition."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Негацијата на `∀ε>0 ∃δ>0 ∀x (|x|<δ ⇒ |f(x)|<ε)` почнува со:",
+    "answer": "∃ε>0 ∀δ>0 ∃x",
+    "wrong": [
+      "∃ε>0 ∃δ>0 ∃x",
+      "∀ε>0 ∀δ>0 ∃x",
+      "∃ε>0 ∀δ>0 ∀x"
+    ],
+    "explanation": "Секој квантификатор се заменува, а на крајот стои `|x|<δ` и `|f(x)|≥ε`.",
+    "en": {
+      "question": "The negation of `∀ε>0 ∃δ>0 ∀x (|x|<δ ⇒ |f(x)|<ε)` begins with:",
+      "answer": "∃ε>0 ∀δ>0 ∃x",
+      "wrong": [
+        "∃ε>0 ∃δ>0 ∃x",
+        "∀ε>0 ∀δ>0 ∃x",
+        "∃ε>0 ∀δ>0 ∀x"
+      ],
+      "explanation": "Each quantifier flips, ending with `|x|<δ` and `|f(x)|≥ε`."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Каква вредност има ∀x ∈ ∅ (x > 100)?",
+    "answer": "Точно",
+    "wrong": [
+      "Неточно",
+      "Нема вредност",
+      "Парадокс"
+    ],
+    "explanation": "Нема елемент што би го побил — празна вистинитост.",
+    "en": {
+      "question": "What is the truth value of ∀x ∈ ∅ (x > 100)?",
+      "answer": "True",
+      "wrong": [
+        "False",
+        "It has none",
+        "A paradox"
+      ],
+      "explanation": "No element can refute it: vacuous truth."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Доменот се природните броеви. Кој исказ е точен?",
+    "answer": "∃x ∀y (x ≤ y)",
+    "wrong": [
+      "∃x ∀y (x ≥ y)",
+      "∀x ∃y (y < x)",
+      "∀x ∀y (x < y)"
+    ],
+    "explanation": "Најмалиот природен број постои, а најголем не.",
+    "en": {
+      "question": "The domain is the natural numbers. Which statement is true?",
+      "answer": "∃x ∀y (x ≤ y)",
+      "wrong": [
+        "∃x ∀y (x ≥ y)",
+        "∀x ∃y (y < x)",
+        "∀x ∀y (x < y)"
+      ],
+      "explanation": "A smallest natural number exists, a largest does not."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Како се запишува „постои точно едно x со својство P“?",
+    "answer": "∃x (P(x) ∧ ∀y (P(y) ⇒ y = x))",
+    "wrong": [
+      "∃x P(x)",
+      "∀x (P(x) ⇒ x = 1)",
+      "∃x ∃y (P(x) ∧ P(y))"
+    ],
+    "explanation": "Скратено ∃!x P(x).",
+    "en": {
+      "question": "How is \"there is exactly one x with property P\" written?",
+      "answer": "∃x (P(x) ∧ ∀y (P(y) ⇒ y = x))",
+      "wrong": [
+        "∃x P(x)",
+        "∀x (P(x) ⇒ x = 1)",
+        "∃x ∃y (P(x) ∧ P(y))"
+      ],
+      "explanation": "In short ∃!x P(x)."
+    }
+  },
+  {
+    "category": "Квантификатори",
+    "question": "Во бар постои човек за кој важи: „ако тој пие, сите пијат“. Дали е ова секогаш точно (барот не е празен)?",
+    "answer": "Да, логички е секогаш точно",
+    "wrong": [
+      "Не, само ако сите пијат",
+      "Не, само ако никој не пие",
+      "Не може да се знае"
+    ],
+    "explanation": "Ако некој не пие, него го избираме; инаку сите пијат (Смалјанов парадокс).",
+    "en": {
+      "question": "In a bar there is someone such that \"if they drink, everyone drinks\". Is this always true (non-empty bar)?",
+      "answer": "Yes, it is logically always true",
+      "wrong": [
+        "No, only if everyone drinks",
+        "No, only if nobody drinks",
+        "It cannot be known"
+      ],
+      "explanation": "If someone is not drinking, pick them; otherwise all drink (Smullyan's paradox)."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Во доказот дека √2 е ирационален се претпоставува √2 = a/b со скратена дропка. Каква е противречноста?",
+    "answer": "И a и b се парни",
+    "wrong": [
+      "a и b се непарни",
+      "b е 0",
+      "a е поголемо од b"
+    ],
+    "explanation": "a² = 2b², па a е парно, а потоа и b.",
+    "en": {
+      "question": "The proof that √2 is irrational assumes √2 = a/b in lowest terms. What is the contradiction?",
+      "answer": "Both a and b are even",
+      "wrong": [
+        "Both a and b are odd",
+        "b is 0",
+        "a is greater than b"
+      ],
+      "explanation": "a² = 2b², so a is even, and then b too."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Евклидовиот доказ за бесконечно прости броеви го разгледува бројот p₁p₂…pₙ + 1. Што е точно за него?",
+    "answer": "Не е делив со ниту еден од p₁, …, pₙ",
+    "wrong": [
+      "Секогаш е прост",
+      "Секогаш е парен",
+      "Делив е со pₙ"
+    ],
+    "explanation": "Остатокот е 1. Пример: 2·3·5·7·11·13 + 1 = 59 · 509 не е прост.",
+    "en": {
+      "question": "Euclid's proof of infinitely many primes considers p₁p₂…pₙ + 1. What is true of it?",
+      "answer": "It is divisible by none of p₁, …, pₙ",
+      "wrong": [
+        "It is always prime",
+        "It is always even",
+        "It is divisible by pₙ"
+      ],
+      "explanation": "The remainder is 1. Example: 2·3·5·7·11·13 + 1 = 59 · 509 is not prime."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "„Сите коњи се со иста боја“ се „докажува“ со индукција. Каде е грешката?",
+    "answer": "Чекорот од 1 на 2 коња не важи",
+    "wrong": [
+      "Базата за n = 1 е неточна",
+      "Индукцијата не важи за животни",
+      "Бојата не е број"
+    ],
+    "explanation": "Со два коња двете групи немаат заеднички коњ.",
+    "en": {
+      "question": "\"All horses are the same colour\" is \"proved\" by induction. Where is the error?",
+      "answer": "The step from 1 to 2 horses fails",
+      "wrong": [
+        "The base case n = 1 is false",
+        "Induction does not apply to animals",
+        "Colour is not a number"
+      ],
+      "explanation": "With two horses the two groups share no horse."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Дали постојат ирационални a и b за кои aᵇ е рационален?",
+    "answer": "Да, на пример со √2 и √2^√2",
+    "wrong": [
+      "Не, никогаш",
+      "Само за b = 0",
+      "Само ако a = b"
+    ],
+    "explanation": "Или √2^√2 е рационален, или (√2^√2)^√2 = 2.",
+    "en": {
+      "question": "Are there irrational a and b with aᵇ rational?",
+      "answer": "Yes, for example using √2 and √2^√2",
+      "wrong": [
+        "No, never",
+        "Only for b = 0",
+        "Only if a = b"
+      ],
+      "explanation": "Either √2^√2 is rational, or (√2^√2)^√2 = 2."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Претходниот доказ не кажува кој од двата случаја важи. Каков е таков доказ?",
+    "answer": "Неконструктивен",
+    "wrong": [
+      "Кружен",
+      "Индуктивен",
+      "Емпириски"
+    ],
+    "explanation": "Интуиционистите не прифаќаат такви докази.",
+    "en": {
+      "question": "Such a proof does not say which of its two cases holds. What kind of proof is it?",
+      "answer": "Non-constructive",
+      "wrong": [
+        "Circular",
+        "Inductive",
+        "Empirical"
+      ],
+      "explanation": "Intuitionists do not accept such proofs."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Што разликува силна од обична индукција?",
+    "answer": "Се претпоставува дека важи за сите помали броеви",
+    "wrong": [
+      "Се проверуваат повеќе примери",
+      "Не е потребна база",
+      "Важи само за парни броеви"
+    ],
+    "explanation": "Корисна е, на пример, за разложување на прости множители.",
+    "en": {
+      "question": "What distinguishes strong from ordinary induction?",
+      "answer": "It assumes the claim for all smaller numbers",
+      "wrong": [
+        "More examples are checked",
+        "No base case is needed",
+        "It works only for even numbers"
+      ],
+      "explanation": "It is useful, for example, for prime factorisation."
+    }
+  },
+  {
+    "category": "Докази",
+    "question": "Докажи: меѓу кои било 5 точки во квадрат 2 × 2 има две на растојание најмногу √2. Кој принцип се користи?",
+    "answer": "Дирихлеов (гулаби и гулабарници)",
+    "wrong": [
+      "Индукција",
+      "Броење на парови",
+      "Минимален контрапример"
+    ],
+    "explanation": "Квадратот се дели на 4 единечни квадрати.",
+    "en": {
+      "question": "Prove that among any 5 points in a 2 × 2 square two are at most √2 apart. Which principle is used?",
+      "answer": "The pigeonhole principle",
+      "wrong": [
+        "Induction",
+        "Counting pairs",
+        "Minimal counterexample"
+      ],
+      "explanation": "Split the square into 4 unit squares."
+    }
+  },
+  {
+    "category": "Парадокси",
+    "question": "Бричач ги бричи точно оние што не се бричат сами. Кој го бричи него?",
+    "answer": "Таков бричач не може да постои",
+    "wrong": [
+      "Тој самиот",
+      "Друг бричач",
+      "Никој, има брада"
+    ],
+    "explanation": "Секој одговор води до противречност (Расел).",
+    "en": {
+      "question": "A barber shaves exactly those who do not shave themselves. Who shaves him?",
+      "answer": "Such a barber cannot exist",
+      "wrong": [
+        "He himself",
+        "Another barber",
+        "Nobody, he has a beard"
+      ],
+      "explanation": "Each answer leads to a contradiction (Russell)."
+    }
+  },
+  {
+    "category": "Парадокси",
+    "question": "Раселовиот парадокс го разгледува множеството на:",
+    "answer": "сите множества што не се содржат себеси",
+    "wrong": [
+      "сите прости броеви",
+      "сите точни искази",
+      "празните множества"
+    ],
+    "explanation": "Поради него се вовеле аксиоми за множества (ZFC).",
+    "en": {
+      "question": "Russell's paradox considers the set of:",
+      "answer": "all sets that do not contain themselves",
+      "wrong": [
+        "all prime numbers",
+        "all true statements",
+        "the empty sets"
+      ],
+      "explanation": "It led to axioms for set theory (ZFC)."
+    }
+  },
+  {
+    "category": "Парадокси",
+    "question": "Хилбертов хотел со бесконечно соби е полн. Како се сместува нов гостин?",
+    "answer": "Секој гостин се преместува од соба n во n + 1",
+    "wrong": [
+      "Не може да се смести",
+      "Последниот гостин излегува",
+      "Двајца делат една соба"
+    ],
+    "explanation": "Собата 1 се ослободува.",
+    "en": {
+      "question": "Hilbert's hotel with infinitely many rooms is full. How is a new guest accommodated?",
+      "answer": "Each guest moves from room n to n + 1",
+      "wrong": [
+        "It is impossible",
+        "The last guest leaves",
+        "Two guests share a room"
+      ],
+      "explanation": "Room 1 becomes free."
+    }
+  },
+  {
+    "category": "Парадокси",
+    "question": "Во Хилбертовиот хотел доаѓаат бесконечно (преброиви) нови гости. Каде да се преместат старите?",
+    "answer": "Од соба n во соба 2n",
+    "wrong": [
+      "Од соба n во соба n + 1",
+      "Од соба n во соба n + 100",
+      "Нема решение"
+    ],
+    "explanation": "Се ослободуваат сите непарни соби.",
+    "en": {
+      "question": "Infinitely (countably) many new guests arrive at Hilbert's hotel. Where should the old ones move?",
+      "answer": "From room n to room 2n",
+      "wrong": [
+        "From room n to room n + 1",
+        "From room n to room n + 100",
+        "There is no solution"
+      ],
+      "explanation": "All odd rooms become free."
+    }
+  },
+  {
+    "category": "Парадокси",
+    "question": "„Најмалиот број што не може да се опише со помалку од дваесет збора“ е парадокс бидејќи:",
+    "answer": "самата фраза го опишува со помалку зборови",
+    "wrong": [
+      "таков број е негативен",
+      "зборовите не се броеви",
+      "броевите се конечни"
+    ],
+    "explanation": "Беријев парадокс.",
+    "en": {
+      "question": "\"The smallest number not describable in under twenty words\" is a paradox because:",
+      "answer": "the phrase itself describes it in fewer",
+      "wrong": [
+        "such a number is negative",
+        "words are not numbers",
+        "numbers are finite"
+      ],
+      "explanation": "It is Berry's paradox."
+    }
+  },
+  {
+    "category": "Бесконечност",
+    "question": "Кое множество има иста кардиналност како природните броеви?",
+    "answer": "Рационалните броеви",
+    "wrong": [
+      "Реалните броеви",
+      "Реалните броеви меѓу 0 и 1",
+      "Сите подмножества на природните"
+    ],
+    "explanation": "Кантор ги наредил дропките во низа.",
+    "en": {
+      "question": "Which set has the same cardinality as the natural numbers?",
+      "answer": "The rational numbers",
+      "wrong": [
+        "The real numbers",
+        "The reals between 0 and 1",
+        "All subsets of the naturals"
+      ],
+      "explanation": "Cantor arranged the fractions in a sequence."
+    }
+  },
+  {
+    "category": "Бесконечност",
+    "question": "Што покажува Канторовиот дијагонален доказ?",
+    "answer": "Реалните броеви не може да се наредат во низа",
+    "wrong": [
+      "Рационалните броеви се непреброиви",
+      "Постои најголем број",
+      "Дијагоналата на квадрат е рационална"
+    ],
+    "explanation": "Новиот број се разликува од n-тиот на n-тата децимала.",
+    "en": {
+      "question": "What does Cantor's diagonal argument show?",
+      "answer": "The real numbers cannot be listed in a sequence",
+      "wrong": [
+        "The rationals are uncountable",
+        "There is a largest number",
+        "A square's diagonal is rational"
+      ],
+      "explanation": "The new number differs from the nth one in the nth digit."
+    }
+  },
+  {
+    "category": "Бесконечност",
+    "question": "Кое тврдење не може ниту да се докаже ниту да се побие од ZFC?",
+    "answer": "Хипотезата на континуумот",
+    "wrong": [
+      "Питагоровата теорема",
+      "Бесконечноста на простите броеви",
+      "Ирационалноста на √2"
+    ],
+    "explanation": "Го покажале Гедел (1940) и Коен (1963).",
+    "en": {
+      "question": "Which claim can neither be proved nor refuted from ZFC?",
+      "answer": "The continuum hypothesis",
+      "wrong": [
+        "The Pythagorean theorem",
+        "The infinity of primes",
+        "The irrationality of √2"
+      ],
+      "explanation": "Shown by Gödel (1940) and Cohen (1963)."
+    }
+  },
+  {
+    "category": "Бесконечност",
+    "question": "Според Кантор, што важи за множеството подмножества P(A)?",
+    "answer": "Секогаш е поголемо од A",
+    "wrong": [
+      "Еднакво е на A кога A е бесконечно",
+      "Секогаш е конечно",
+      "Помало е од A"
+    ],
+    "explanation": "Затоа нема најголема бесконечност.",
+    "en": {
+      "question": "According to Cantor, what holds for the power set P(A)?",
+      "answer": "It is always larger than A",
+      "wrong": [
+        "It equals A in size when A is infinite",
+        "It is always finite",
+        "It is smaller than A"
+      ],
+      "explanation": "Hence there is no largest infinity."
+    }
+  },
+  {
+    "category": "Граници на логиката",
+    "question": "Што тврди првата теорема на Гедел за непотполност?",
+    "answer": "Во доволно силен конзистентен систем има точни, но недокажливи искази",
+    "wrong": [
+      "Секој точен исказ може да се докаже",
+      "Математиката е неточна",
+      "Логиката важи само за броеви"
+    ],
+    "explanation": "Се однесува на системи со аритметика и ефективни аксиоми.",
+    "en": {
+      "question": "What does Gödel's first incompleteness theorem say?",
+      "answer": "A strong enough consistent system has true but unprovable statements",
+      "wrong": [
+        "Every true statement can be proved",
+        "Mathematics is wrong",
+        "Logic applies only to numbers"
+      ],
+      "explanation": "It concerns systems with arithmetic and effective axioms."
+    }
+  },
+  {
+    "category": "Граници на логиката",
+    "question": "Што не може да се докаже во таков систем според втората теорема на Гедел?",
+    "answer": "Сопствената конзистентност на системот",
+    "wrong": [
+      "Дека 1 + 1 = 2",
+      "Дека има прости броеви",
+      "Дека 0 ≠ 1"
+    ],
+    "explanation": "Освен ако системот не е противречен.",
+    "en": {
+      "question": "What can such a system not prove by Gödel's second theorem?",
+      "answer": "Its own consistency",
+      "wrong": [
+        "That 1 + 1 = 2",
+        "That primes exist",
+        "That 0 ≠ 1"
+      ],
+      "explanation": "Unless the system is inconsistent."
+    }
+  },
+  {
+    "category": "Граници на логиката",
+    "question": "Кој проблем Тјуринг докажал дека е нерешлив со алгоритам?",
+    "answer": "Дали произволна програма ќе заврши",
+    "wrong": [
+      "Сортирање на низа",
+      "Најкраток пат во граф",
+      "Проверка дали број е прост"
+    ],
+    "explanation": "Проблем на запирање, 1936 година.",
+    "en": {
+      "question": "Which problem did Turing prove unsolvable by any algorithm?",
+      "answer": "Whether an arbitrary program halts",
+      "wrong": [
+        "Sorting an array",
+        "The shortest path in a graph",
+        "Testing whether a number is prime"
+      ],
+      "explanation": "The halting problem, 1936."
+    }
+  },
+  {
+    "category": "Граници на логиката",
+    "question": "Кој проблем бил првиот докажан како NP-комплетен (Кук, 1971)?",
+    "answer": "Задоволивост на логичка формула (SAT)",
+    "wrong": [
+      "Патувачки трговец",
+      "Боење граф",
+      "Множење на матрици"
+    ],
+    "explanation": "Дали постојат вредности за кои формулата е точна.",
+    "en": {
+      "question": "Which problem was first proved NP-complete (Cook, 1971)?",
+      "answer": "Satisfiability of a logical formula (SAT)",
+      "wrong": [
+        "The travelling salesman",
+        "Graph colouring",
+        "Matrix multiplication"
+      ],
+      "explanation": "Whether some values make the formula true."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "Витезите секогаш зборуваат вистина, измамниците секогаш лажат. A вели: „И двајцата сме измамници.“ Што се A и B?",
+    "answer": "A измамник, B витез",
+    "wrong": [
+      "И двајцата измамници",
+      "И двајцата витези",
+      "A витез, B измамник"
+    ],
+    "explanation": "Витез не може да го каже тоа, а исказот мора да е лага.",
+    "en": {
+      "question": "Knights always tell the truth, knaves always lie. A says: \"We are both knaves.\" What are A and B?",
+      "answer": "A knave, B knight",
+      "wrong": [
+        "Both knaves",
+        "Both knights",
+        "A knight, B knave"
+      ],
+      "explanation": "A knight cannot say it, and the statement must be a lie."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "На истиот остров A вели: „Барем еден од нас е измамник.“ Што се тие?",
+    "answer": "A витез, B измамник",
+    "wrong": [
+      "A измамник, B витез",
+      "И двајцата витези",
+      "И двајцата измамници"
+    ],
+    "explanation": "Ако A лаже, нема измамник, што е противречно.",
+    "en": {
+      "question": "On the same island A says: \"At least one of us is a knave.\" What are they?",
+      "answer": "A knight, B knave",
+      "wrong": [
+        "A knave, B knight",
+        "Both knights",
+        "Both knaves"
+      ],
+      "explanation": "If A lied there would be no knave, a contradiction."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "На истиот остров A вели: „B и јас сме од ист вид.“ Што е сигурно?",
+    "answer": "B е витез",
+    "wrong": [
+      "A е витез",
+      "B е измамник",
+      "A е измамник"
+    ],
+    "explanation": "Ако A е витез, B е витез; ако A лаже, се различни, па B пак е витез.",
+    "en": {
+      "question": "On the same island A says: \"B and I are of the same kind.\" What is certain?",
+      "answer": "B is a knight",
+      "wrong": [
+        "A is a knight",
+        "B is a knave",
+        "A is a knave"
+      ],
+      "explanation": "If A is a knight so is B; if A lies they differ, so B is again a knight."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "Кој исказ не може да го изговори ниту витез ниту измамник?",
+    "answer": "„Јас сум измамник.“",
+    "wrong": [
+      "„Јас сум витез.“",
+      "„Ти си измамник.“",
+      "„2 + 2 = 4.“"
+    ],
+    "explanation": "Витез би лажел, а измамник би кажал вистина.",
+    "en": {
+      "question": "Which sentence can neither a knight nor a knave say?",
+      "answer": "\"I am a knave.\"",
+      "wrong": [
+        "\"I am a knight.\"",
+        "\"You are a knave.\"",
+        "\"2 + 2 = 4.\""
+      ],
+      "explanation": "A knight would be lying and a knave telling the truth."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "Крстопат со еден жител што или секогаш лаже или секогаш зборува вистина. Со кое прашање го дознаваш патот?",
+    "answer": "„Што би одговорил ако те прашам дали левиот пат води до градот?“",
+    "wrong": [
+      "„Дали си витез?“",
+      "„Колку пати има?“",
+      "„Дали денес е убав ден?“"
+    ],
+    "explanation": "Двојната лага на измамникот ја дава вистината.",
+    "en": {
+      "question": "At a fork stands a local who either always lies or always tells the truth. Which question reveals the road?",
+      "answer": "\"What would you say if I asked whether the left road leads to town?\"",
+      "wrong": [
+        "\"Are you a knight?\"",
+        "\"How many roads are there?\"",
+        "\"Is it a lovely day today?\""
+      ],
+      "explanation": "A knave's double lie yields the truth."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "„Ниту еден рептил нема влакна. Сите змии се рептили.“ Кој заклучок е валиден?",
+    "answer": "Ниту една змија нема влакна",
+    "wrong": [
+      "Сите рептили се змии",
+      "Некои змии имаат влакна",
+      "Сите без влакна се змии"
+    ],
+    "explanation": "Силогизам од облик Celarent.",
+    "en": {
+      "question": "\"No reptile has fur. All snakes are reptiles.\" Which conclusion is valid?",
+      "answer": "No snake has fur",
+      "wrong": [
+        "All reptiles are snakes",
+        "Some snakes have fur",
+        "Everything without fur is a snake"
+      ],
+      "explanation": "A syllogism of the form Celarent."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "„Сите A се B. Некои B се C.“ Што може да се заклучи за A и C?",
+    "answer": "Ништо сигурно",
+    "wrong": [
+      "Некои A се C",
+      "Сите A се C",
+      "Ниту едно A не е C"
+    ],
+    "explanation": "Оние B што се C може воопшто да не се A.",
+    "en": {
+      "question": "\"All A are B. Some B are C.\" What can be concluded about A and C?",
+      "answer": "Nothing certain",
+      "wrong": [
+        "Some A are C",
+        "All A are C",
+        "No A is C"
+      ],
+      "explanation": "The B that are C may contain no A."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Премиси: p ∨ q, p ⇒ r, q ⇒ r. Што следува?",
+    "answer": "r",
+    "wrong": [
+      "p ∧ q",
+      "¬r",
+      "p"
+    ],
+    "explanation": "Доказ по случаи (дилема).",
+    "en": {
+      "question": "Premises: p ∨ q, p ⇒ r, q ⇒ r. What follows?",
+      "answer": "r",
+      "wrong": [
+        "p ∧ q",
+        "¬r",
+        "p"
+      ],
+      "explanation": "Proof by cases (dilemma)."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Премиси: p ⇒ q, r ⇒ ¬q, r. Што следува?",
+    "answer": "¬p",
+    "wrong": [
+      "p",
+      "q",
+      "¬r"
+    ],
+    "explanation": "Од r следува ¬q, а потоа modus tollens.",
+    "en": {
+      "question": "Premises: p ⇒ q, r ⇒ ¬q, r. What follows?",
+      "answer": "¬p",
+      "wrong": [
+        "p",
+        "q",
+        "¬r"
+      ],
+      "explanation": "r gives ¬q, and then modus tollens."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Еден од тројца е виновен и само еден зборува вистина. A: „Јас сум невин“. B: „A е виновен“. C: „Јас сум невин“. Кој е виновен?",
+    "answer": "C",
+    "wrong": [
+      "A",
+      "B",
+      "Не може да се одреди"
+    ],
+    "explanation": "Ако е C: A зборува вистина, B и C лажат — точно една вистина.",
+    "en": {
+      "question": "One of three is guilty and only one tells the truth. A: \"I am innocent.\" B: \"A is guilty.\" C: \"I am innocent.\" Who is guilty?",
+      "answer": "C",
+      "wrong": [
+        "A",
+        "B",
+        "It cannot be determined"
+      ],
+      "explanation": "If C: A is truthful, B and C lie, which is exactly one truth."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Моделот има домен {1, 2} и P(1) точно, P(2) неточно. Која формула е точна?",
+    "answer": "∃x P(x) ∧ ∃x ¬P(x)",
+    "wrong": [
+      "∀x P(x)",
+      "¬∃x P(x)",
+      "∀x ¬P(x)"
+    ],
+    "explanation": "1 го исполнува првиот дел, а 2 вториот.",
+    "en": {
+      "question": "A model has domain {1, 2} with P(1) true and P(2) false. Which formula is true?",
+      "answer": "∃x P(x) ∧ ∃x ¬P(x)",
+      "wrong": [
+        "∀x P(x)",
+        "¬∃x P(x)",
+        "∀x ¬P(x)"
+      ],
+      "explanation": "1 satisfies the first part and 2 the second."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Тројца логичари влегуваат во бар. „Дали сите сакате пиво?“ Првиот: „Не знам.“ Вториот: „Не знам.“ Третиот: „Да.“ Колку сакаат пиво?",
+    "answer": "Сите тројца",
+    "wrong": [
+      "Само третиот",
+      "Двајца",
+      "Не може да се знае"
+    ],
+    "explanation": "Ако првиот или вториот не сакал, би одговорил „не“.",
+    "en": {
+      "question": "Three logicians enter a bar. \"Does everyone want beer?\" First: \"I don't know.\" Second: \"I don't know.\" Third: \"Yes.\" How many want beer?",
+      "answer": "All three",
+      "wrong": [
+        "Only the third",
+        "Two",
+        "It cannot be known"
+      ],
+      "explanation": "Had the first or second not wanted one, they would have said \"no\"."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Три кутии „јаболка“, „круши“, „мешано“ се сите погрешно означени. Од која земаш едно овошје за да ги дознаеш сите?",
+    "answer": "Од „мешано“",
+    "wrong": [
+      "Од „јаболка“",
+      "Од „круши“",
+      "Потребни се две земања"
+    ],
+    "explanation": "Таа сигурно е само од еден вид, па другите две се определени.",
+    "en": {
+      "question": "Three boxes \"apples\", \"pears\" and \"mixed\" are all labelled wrongly. From which do you take one fruit to work out all of them?",
+      "answer": "\"Mixed\"",
+      "wrong": [
+        "\"Apples\"",
+        "\"Pears\"",
+        "Two draws are needed"
+      ],
+      "explanation": "It must hold a single kind, which settles the other two."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "На остров со сини и кафеави очи, 5 лица имаат сини. Објавено е: „некој има сини очи“; кој ќе заклучи за своите, заминува истата ноќ. Кога заминуваат?",
+    "answer": "Петтата ноќ",
+    "wrong": [
+      "Првата ноќ",
+      "Никогаш",
+      "Втората ноќ"
+    ],
+    "explanation": "Индукција: со n синооки, заминуваат n-тата ноќ.",
+    "en": {
+      "question": "On an island 5 people have blue eyes. It is announced: \"someone has blue eyes\"; whoever deduces their own colour leaves that night. When do they leave?",
+      "answer": "On the fifth night",
+      "wrong": [
+        "On the first night",
+        "Never",
+        "On the second night"
+      ],
+      "explanation": "Induction: n blue-eyed people leave on the nth night."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Во тривредносна логика (точно, неточно, непознато) колку е „непознато ∧ неточно“?",
+    "answer": "Неточно",
+    "wrong": [
+      "Непознато",
+      "Точно",
+      "Нема вредност"
+    ],
+    "explanation": "Како и да се разреши непознатото, конјункцијата е неточна. Така работи NULL во SQL.",
+    "en": {
+      "question": "In three-valued logic (true, false, unknown), what is \"unknown ∧ false\"?",
+      "answer": "False",
+      "wrong": [
+        "Unknown",
+        "True",
+        "It has no value"
+      ],
+      "explanation": "However the unknown resolves, the conjunction is false. NULL in SQL works this way."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Во модална логика □p се чита „нужно p“. Што е еквивалентно на „можно p“ (◇p)?",
+    "answer": "¬□¬p",
+    "wrong": [
+      "□¬p",
+      "¬□p",
+      "□□p"
+    ],
+    "explanation": "Можно е она што не е нужно неточно.",
+    "en": {
+      "question": "In modal logic □p reads \"necessarily p\". What is equivalent to \"possibly p\" (◇p)?",
+      "answer": "¬□¬p",
+      "wrong": [
+        "□¬p",
+        "¬□p",
+        "□□p"
+      ],
+      "explanation": "What is possible is not necessarily false."
+    }
+  },
+  {
+    "category": "Анализа на аргументи",
+    "question": "Наставник најавува изненаден тест следната недела; учениците „докажуваат“ дека е невозможен, а тој го дава во среда. Како се вика загатката?",
+    "answer": "Парадокс на неочекуваното бесење",
+    "wrong": [
+      "Парадокс на Зенон",
+      "Парадокс на гавраните",
+      "Парадокс на бродот на Тезеј"
+    ],
+    "explanation": "Елиминацијата од петок наназад не е толку сигурна колку што изгледа.",
+    "en": {
+      "question": "A teacher announces a surprise test next week; pupils \"prove\" it impossible, yet it comes on Wednesday. What is the puzzle called?",
+      "answer": "The unexpected hanging paradox",
+      "wrong": [
+        "Zeno's paradox",
+        "The raven paradox",
+        "The Ship of Theseus"
+      ],
+      "explanation": "Eliminating backwards from Friday is less certain than it seems."
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Бактерии",
+    "question": "Липополисахарид (ендотоксин) има кај:",
+    "answer": "Грам-негативни бактерии",
+    "wrong": [
+      "Грам-позитивни бактерии",
+      "вируси",
+      "габи"
+    ],
+    "explanation": "Во надворешната мембрана.",
+    "en": {
+      "question": "Lipopolysaccharide (endotoxin) is found in:",
+      "answer": "Gram-negative bacteria",
+      "wrong": [
+        "Gram-positive bacteria",
+        "viruses",
+        "fungi"
+      ],
+      "explanation": "In the outer membrane."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Микоплазмите не реагираат на пеницилин бидејќи:",
+    "answer": "немаат клеточен ѕид",
+    "wrong": [
+      "имаат двоен ѕид",
+      "се вируси",
+      "имаат јадро"
+    ],
+    "explanation": "Се користат антибиотици што го погодуваат рибозомот.",
+    "en": {
+      "question": "Mycoplasmas ignore penicillin because they:",
+      "answer": "have no cell wall",
+      "wrong": [
+        "have a double wall",
+        "are viruses",
+        "have a nucleus"
+      ],
+      "explanation": "Ribosome-targeting antibiotics are used."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Во која фаза на растот бројот на бактерии се удвојува со постојано темпо?",
+    "answer": "Експоненцијална",
+    "wrong": [
+      "Лаг-фаза",
+      "Стационарна",
+      "Фаза на умирање"
+    ],
+    "explanation": "Во лаг-фазата се прилагодуваат.",
+    "en": {
+      "question": "In which growth phase do bacteria double at a constant rate?",
+      "answer": "Exponential",
+      "wrong": [
+        "Lag",
+        "Stationary",
+        "Death"
+      ],
+      "explanation": "In the lag phase they adapt."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Почнуваме со 500 бактерии, генерациско време 30 min. Колку има по 3 часа?",
+    "answer": "32 000",
+    "wrong": [
+      "3 000",
+      "16 000",
+      "64 000"
+    ],
+    "explanation": "500 · 2⁶.",
+    "en": {
+      "question": "Start with 500 bacteria, generation time 30 min. How many are there after 3 hours?",
+      "answer": "32,000",
+      "wrong": [
+        "3,000",
+        "16,000",
+        "64,000"
+      ],
+      "explanation": "500 · 2⁶."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Пренос на ДНК од бактерија до бактерија преку фаг се вика:",
+    "answer": "трансдукција",
+    "wrong": [
+      "трансформација",
+      "конјугација",
+      "транслација"
+    ],
+    "explanation": "Конјугацијата оди преку пилус.",
+    "en": {
+      "question": "DNA transfer between bacteria via a phage is called:",
+      "answer": "transduction",
+      "wrong": [
+        "transformation",
+        "conjugation",
+        "translation"
+      ],
+      "explanation": "Conjugation uses a pilus."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Грифитовиот опит со пневмококи (1928) открил:",
+    "answer": "трансформација",
+    "wrong": [
+      "конјугација",
+      "антибиотици",
+      "вируси"
+    ],
+    "explanation": "Безопасна бактерија станала смртоносна.",
+    "en": {
+      "question": "Griffith's pneumococcus experiment (1928) revealed:",
+      "answer": "transformation",
+      "wrong": [
+        "conjugation",
+        "antibiotics",
+        "viruses"
+      ],
+      "explanation": "A harmless strain became deadly."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Лекот ципрофлоксацин ја напаѓа:",
+    "answer": "ДНК-гиразата",
+    "wrong": [
+      "клеточниот ѕид",
+      "50S подединицата",
+      "мембраната"
+    ],
+    "explanation": "Ја спречува репликацијата.",
+    "en": {
+      "question": "The drug ciprofloxacin targets:",
+      "answer": "DNA gyrase",
+      "wrong": [
+        "the cell wall",
+        "the 50S subunit",
+        "the membrane"
+      ],
+      "explanation": "It blocks replication."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Бактериите меѓусебно „се бројат“ преку хемиски сигнали. Ова е:",
+    "answer": "quorum sensing",
+    "wrong": [
+      "хемотакса",
+      "лизогенија",
+      "опсонизација"
+    ],
+    "explanation": "На пример, светат само кога се многу.",
+    "en": {
+      "question": "Bacteria \"count\" each other by chemical signals. This is:",
+      "answer": "quorum sensing",
+      "wrong": [
+        "chemotaxis",
+        "lysogeny",
+        "opsonisation"
+      ],
+      "explanation": "For example some glow only in crowds."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Археите живеат често во:",
+    "answer": "екстремни средини",
+    "wrong": [
+      "само човечка крв",
+      "само воздух",
+      "растителни семиња"
+    ],
+    "explanation": "На пример, во топли извори и солени езера.",
+    "en": {
+      "question": "Archaea often live in:",
+      "answer": "extreme environments",
+      "wrong": [
+        "only human blood",
+        "only air",
+        "plant seeds"
+      ],
+      "explanation": "For example hot springs and salt lakes."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Кои три домени на животот ги предложил Карл Воуз?",
+    "answer": "Бактерии, археи и еукариоти",
+    "wrong": [
+      "Растенија, животни и габи",
+      "Вируси, бактерии и габи",
+      "Прокариоти, вируси и растенија"
+    ],
+    "explanation": "Врз основа на рибозомална РНК.",
+    "en": {
+      "question": "Which three domains of life did Carl Woese propose?",
+      "answer": "Bacteria, Archaea and Eukarya",
+      "wrong": [
+        "Plants, animals and fungi",
+        "Viruses, bacteria and fungi",
+        "Prokaryotes, viruses and plants"
+      ],
+      "explanation": "Based on ribosomal RNA."
+    }
+  },
+  {
+    "category": "Бактерии",
+    "question": "Азотофиксирачките бактерии Rhizobium живеат во:",
+    "answer": "корените на легуминози",
+    "wrong": [
+      "листовите на бор",
+      "цревата на луѓе",
+      "морски корали"
+    ],
+    "explanation": "Го претвораат N₂ во амонијак.",
+    "en": {
+      "question": "Nitrogen-fixing Rhizobium live in:",
+      "answer": "legume roots",
+      "wrong": [
+        "pine needles",
+        "human intestines",
+        "sea corals"
+      ],
+      "explanation": "They turn N₂ into ammonia."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "По кој пат фагот веднаш се размножува и ја пука клетката?",
+    "answer": "Литички",
+    "wrong": [
+      "Лизоген",
+      "Латентен",
+      "Симбиотски"
+    ],
+    "explanation": "Лизогениот се вградува во ДНК.",
+    "en": {
+      "question": "In which cycle does a phage multiply at once and burst the cell?",
+      "answer": "Lytic",
+      "wrong": [
+        "Lysogenic",
+        "Latent",
+        "Symbiotic"
+      ],
+      "explanation": "The lysogenic one inserts into DNA."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Вирус со едноверижна (+) РНК може:",
+    "answer": "директно да служи како mRNA",
+    "wrong": [
+      "да се преведе само по реверзна транскрипција",
+      "да се множи без рибозоми",
+      "да фотосинтетизира"
+    ],
+    "explanation": "На пример, коронавирусите.",
+    "en": {
+      "question": "A virus with positive-sense RNA can:",
+      "answer": "act directly as mRNA",
+      "wrong": [
+        "be translated only after reverse transcription",
+        "multiply without ribosomes",
+        "photosynthesise"
+      ],
+      "explanation": "For example coronaviruses."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Кој протеин на SARS-CoV-2 се врзува за рецепторот ACE2?",
+    "answer": "Спајк (S)",
+    "wrong": [
+      "Нуклеокапсид (N)",
+      "Мембрански (M)",
+      "Обвивка (E)"
+    ],
+    "explanation": "Цел на повеќето вакцини.",
+    "en": {
+      "question": "Which SARS-CoV-2 protein binds the ACE2 receptor?",
+      "answer": "Spike (S)",
+      "wrong": [
+        "Nucleocapsid (N)",
+        "Membrane (M)",
+        "Envelope (E)"
+      ],
+      "explanation": "The target of most vaccines."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Антигенскиот „шифт“ кај грипот настанува кога:",
+    "answer": "два вируса разменат делови од геномот во иста клетка",
+    "wrong": [
+      "се случи една точкаста мутација",
+      "вирусот исчезне",
+      "се промени времето"
+    ],
+    "explanation": "Може да предизвика пандемија.",
+    "en": {
+      "question": "Antigenic shift in influenza occurs when:",
+      "answer": "two viruses swap genome segments in one cell",
+      "wrong": [
+        "a single point mutation happens",
+        "the virus vanishes",
+        "the weather changes"
+      ],
+      "explanation": "It can cause a pandemic."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Кај ХИВ лековите се комбинираат бидејќи:",
+    "answer": "вирусот брзо мутира и станува отпорен",
+    "wrong": [
+      "еден лек е премногу евтин",
+      "вирусот е бактерија",
+      "таблетите се горчливи"
+    ],
+    "explanation": "Тешко е да се создадат повеќе отпорности одеднаш.",
+    "en": {
+      "question": "HIV drugs are combined because:",
+      "answer": "the virus mutates fast and becomes resistant",
+      "wrong": [
+        "one drug is too cheap",
+        "the virus is a bacterium",
+        "the pills are bitter"
+      ],
+      "explanation": "Several resistances at once are unlikely."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Бројот R₀ = 3 значи дека:",
+    "answer": "еден болен во просек заразува три лица",
+    "wrong": [
+      "болеста трае три дена",
+      "смртноста е 3%",
+      "потребни се три вакцини"
+    ],
+    "explanation": "Во популација без имунитет.",
+    "en": {
+      "question": "R₀ = 3 means that:",
+      "answer": "one case infects three people on average",
+      "wrong": [
+        "the disease lasts three days",
+        "mortality is 3%",
+        "three vaccines are needed"
+      ],
+      "explanation": "In a population with no immunity."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "За R₀ = 4, колкав дел приближно треба да биде имун за колективен имунитет?",
+    "answer": "75%",
+    "wrong": [
+      "25%",
+      "50%",
+      "40%"
+    ],
+    "explanation": "1 − 1/4.",
+    "en": {
+      "question": "For R₀ = 4, about what share must be immune for herd immunity?",
+      "answer": "75%",
+      "wrong": [
+        "25%",
+        "50%",
+        "40%"
+      ],
+      "explanation": "1 − 1/4."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Вироидите се:",
+    "answer": "гола заразна РНК кај растенија",
+    "wrong": [
+      "вируси со две обвивки",
+      "бактериски спори",
+      "свиткани протеини"
+    ],
+    "explanation": "Помали се и од вирусите.",
+    "en": {
+      "question": "Viroids are:",
+      "answer": "naked infectious RNA in plants",
+      "wrong": [
+        "viruses with two coats",
+        "bacterial spores",
+        "misfolded proteins"
+      ],
+      "explanation": "They are smaller than viruses."
+    }
+  },
+  {
+    "category": "Вируси",
+    "question": "Кој вирус бил прв откриен, кон крајот на 19 век?",
+    "answer": "Вирусот на тутунскиот мозаик",
+    "wrong": [
+      "Вирусот на грип",
+      "ХИВ",
+      "Вирусот ебола"
+    ],
+    "explanation": "Ивановски и Бајеринк.",
+    "en": {
+      "question": "Which virus was discovered first, in the late 19th century?",
+      "answer": "Tobacco mosaic virus",
+      "wrong": [
+        "Influenza virus",
+        "HIV",
+        "Ebola virus"
+      ],
+      "explanation": "Ivanovsky and Beijerinck."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Кој тип антитела е најзастапен во крвта?",
+    "answer": "IgG",
+    "wrong": [
+      "IgM",
+      "IgA",
+      "IgE"
+    ],
+    "explanation": "IgM се јавува прв при инфекција.",
+    "en": {
+      "question": "Which antibody type is most abundant in blood?",
+      "answer": "IgG",
+      "wrong": [
+        "IgM",
+        "IgA",
+        "IgE"
+      ],
+      "explanation": "IgM appears first in infection."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Кои антитела се поврзани со алергија?",
+    "answer": "IgE",
+    "wrong": [
+      "IgG",
+      "IgD",
+      "IgM"
+    ],
+    "explanation": "Го ослободуваат хистаминот од маст-клетките.",
+    "en": {
+      "question": "Which antibodies are linked with allergy?",
+      "answer": "IgE",
+      "wrong": [
+        "IgG",
+        "IgD",
+        "IgM"
+      ],
+      "explanation": "They release histamine from mast cells."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Кај анафилактички шок прва помош е инјекција со:",
+    "answer": "адреналин",
+    "wrong": [
+      "инсулин",
+      "антибиотик",
+      "витамин C"
+    ],
+    "explanation": "Ги отвора дишните патишта и го крева притисокот.",
+    "en": {
+      "question": "First aid for anaphylactic shock is an injection of:",
+      "answer": "adrenaline",
+      "wrong": [
+        "insulin",
+        "an antibiotic",
+        "vitamin C"
+      ],
+      "explanation": "It opens airways and raises pressure."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "MHC I молекулите ги покажуваат пептидите на:",
+    "answer": "цитотоксични Т-клетки (CD8)",
+    "wrong": [
+      "помошнички Т-клетки (CD4)",
+      "црвени крвни клетки",
+      "тромбоцити"
+    ],
+    "explanation": "MHC II е за CD4.",
+    "en": {
+      "question": "MHC I molecules present peptides to:",
+      "answer": "cytotoxic T cells (CD8)",
+      "wrong": [
+        "helper T cells (CD4)",
+        "red blood cells",
+        "platelets"
+      ],
+      "explanation": "MHC II is for CD4."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Која е клучната разлика меѓу вродениот и стекнатиот имунитет?",
+    "answer": "Стекнатиот е специфичен и има меморија",
+    "wrong": [
+      "Вродениот создава антитела",
+      "Стекнатиот делува за секунди",
+      "Вродениот го има само кај возрасни"
+    ],
+    "explanation": "Вродениот е брз и општ.",
+    "en": {
+      "question": "What is the key difference between innate and adaptive immunity?",
+      "answer": "Adaptive is specific and has memory",
+      "wrong": [
+        "Innate makes antibodies",
+        "Adaptive acts in seconds",
+        "Innate exists only in adults"
+      ],
+      "explanation": "Innate is fast and general."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Огромната разновидност на антитела настанува со:",
+    "answer": "прередување на V, D и J гени",
+    "wrong": [
+      "земање гени од бактерии",
+      "лачење хормони",
+      "делба на јадрото"
+    ],
+    "explanation": "Сусуму Тонегава, Нобелова награда 1987.",
+    "en": {
+      "question": "The huge diversity of antibodies arises by:",
+      "answer": "rearranging V, D and J genes",
+      "wrong": [
+        "taking genes from bacteria",
+        "releasing hormones",
+        "nuclear division"
+      ],
+      "explanation": "Susumu Tonegawa, Nobel Prize 1987."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Системот на комплементот уништува бактерии така што:",
+    "answer": "прави пори во мембраната",
+    "wrong": [
+      "им дава шеќер",
+      "ја копира ДНК",
+      "создава спори"
+    ],
+    "explanation": "Комплекс што ја напаѓа мембраната.",
+    "en": {
+      "question": "The complement system kills bacteria by:",
+      "answer": "making pores in the membrane",
+      "wrong": [
+        "feeding them sugar",
+        "copying DNA",
+        "forming spores"
+      ],
+      "explanation": "The membrane attack complex."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Моноклоналните антитела се:",
+    "answer": "исти антитела од еден клон клетки",
+    "wrong": [
+      "мешавина од многу антитела",
+      "антибиотици",
+      "вируси"
+    ],
+    "explanation": "Се користат против рак и во тестови.",
+    "en": {
+      "question": "Monoclonal antibodies are:",
+      "answer": "identical antibodies from one cell clone",
+      "wrong": [
+        "a mix of many antibodies",
+        "antibiotics",
+        "viruses"
+      ],
+      "explanation": "They are used in cancer care and tests."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "mRNA-вакцината внесува:",
+    "answer": "упатство за вирусен протеин",
+    "wrong": [
+      "жив вирус",
+      "готови антитела",
+      "ДНК во јадрото"
+    ],
+    "explanation": "Клетките сами го создаваат протеинот.",
+    "en": {
+      "question": "An mRNA vaccine delivers:",
+      "answer": "instructions for a viral protein",
+      "wrong": [
+        "a live virus",
+        "ready-made antibodies",
+        "DNA into the nucleus"
+      ],
+      "explanation": "Cells make the protein themselves."
+    }
+  },
+  {
+    "category": "Имунитет",
+    "question": "Кои научници добија Нобелова награда во 2023 за откритија за mRNA-вакцини?",
+    "answer": "Карико и Вајсман",
+    "wrong": [
+      "Шарпентие и Даудна",
+      "Вотсон и Крик",
+      "Маршал и Ворен"
+    ],
+    "explanation": "Изменети нуклеозиди го намалуваат воспалението.",
+    "en": {
+      "question": "Who won the 2023 Nobel Prize for discoveries behind mRNA vaccines?",
+      "answer": "Karikó and Weissman",
+      "wrong": [
+        "Charpentier and Doudna",
+        "Watson and Crick",
+        "Marshall and Warren"
+      ],
+      "explanation": "Modified nucleosides reduce inflammation."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Клавуланската киселина се додава на амоксицилин за да:",
+    "answer": "ја блокира бета-лактамазата",
+    "wrong": [
+      "го подобри вкусот",
+      "го убие вирусот",
+      "го забрза варењето"
+    ],
+    "explanation": "Бета-лактамазата го разградува лекот.",
+    "en": {
+      "question": "Clavulanic acid is added to amoxicillin to:",
+      "answer": "block beta-lactamase",
+      "wrong": [
+        "improve taste",
+        "kill viruses",
+        "speed digestion"
+      ],
+      "explanation": "Beta-lactamase destroys the drug."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Тетрациклинот ја попречува:",
+    "answer": "транслацијата на 30S подединицата",
+    "wrong": [
+      "синтезата на ѕидот",
+      "репликацијата на ДНК",
+      "синтезата на фолна киселина"
+    ],
+    "explanation": "Го спречува врзувањето на tRNA.",
+    "en": {
+      "question": "Tetracycline blocks:",
+      "answer": "translation at the 30S subunit",
+      "wrong": [
+        "wall synthesis",
+        "DNA replication",
+        "folic acid synthesis"
+      ],
+      "explanation": "It stops tRNA binding."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Сулфонамидите не им штетат на човечките клетки бидејќи:",
+    "answer": "ние фолната киселина ја внесуваме со храна",
+    "wrong": [
+      "немаме ензими",
+      "немаме рибозоми",
+      "сме поголеми"
+    ],
+    "explanation": "Бактериите мора сами да ја создадат.",
+    "en": {
+      "question": "Sulfonamides spare human cells because we:",
+      "answer": "get folic acid from food",
+      "wrong": [
+        "have no enzymes",
+        "have no ribosomes",
+        "are larger"
+      ],
+      "explanation": "Bacteria must make their own."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Минималната инхибиторна концентрација (МИК) е 2 mg/L, а во крвта има 1 mg/L. Лекот:",
+    "answer": "веројатно нема да дејствува",
+    "wrong": [
+      "сигурно ќе дејствува",
+      "е отровен",
+      "станува вирус"
+    ],
+    "explanation": "Концентрацијата е под потребната.",
+    "en": {
+      "question": "The minimum inhibitory concentration (MIC) is 2 mg/L, but blood holds 1 mg/L. The drug:",
+      "answer": "probably will not work",
+      "wrong": [
+        "will surely work",
+        "is toxic",
+        "becomes a virus"
+      ],
+      "explanation": "The level is below what is needed."
+    }
+  },
+  {
+    "category": "Антибиотици",
+    "question": "Кој антибиотик е „последна одбрана“ против MRSA?",
+    "answer": "Ванкомицин",
+    "wrong": [
+      "Пеницилин",
+      "Ампицилин",
+      "Амоксицилин"
+    ],
+    "explanation": "Се врзува за градбените делови на ѕидот.",
+    "en": {
+      "question": "Which antibiotic is a \"last line\" against MRSA?",
+      "answer": "Vancomycin",
+      "wrong": [
+        "Penicillin",
+        "Ampicillin",
+        "Amoxicillin"
+      ],
+      "explanation": "It binds wall building blocks."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Кој е првиот Кохов постулат?",
+    "answer": "Микробот го има кај секој заболен",
+    "wrong": [
+      "Микробот не смее да расте",
+      "Болеста мора да е наследна",
+      "Лекот мора да е ист"
+    ],
+    "explanation": "Потоа се изолира, пренесува и повторно изолира.",
+    "en": {
+      "question": "What is Koch's first postulate?",
+      "answer": "The microbe is present in every case",
+      "wrong": [
+        "The microbe must not grow",
+        "The disease must be inherited",
+        "The cure must be the same"
+      ],
+      "explanation": "It is then isolated, transferred and re-isolated."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Тест дава IgM позитивно и IgG негативно. Најверојатно е:",
+    "answer": "свежа инфекција",
+    "wrong": [
+      "стара инфекција",
+      "вакцина пред 10 години",
+      "нема контакт никогаш"
+    ],
+    "explanation": "IgG се јавува подоцна.",
+    "en": {
+      "question": "A test shows IgM positive and IgG negative. Most likely it is:",
+      "answer": "a recent infection",
+      "wrong": [
+        "an old infection",
+        "a vaccine 10 years ago",
+        "no contact ever"
+      ],
+      "explanation": "IgG appears later."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Тест открива 95 од 100 заболени. Колкава е неговата сензитивност?",
+    "answer": "95%",
+    "wrong": [
+      "5%",
+      "100%",
+      "90%"
+    ],
+    "explanation": "Удел откриени меѓу болните.",
+    "en": {
+      "question": "A test detects 95 of 100 sick people. What is its sensitivity?",
+      "answer": "95%",
+      "wrong": [
+        "5%",
+        "100%",
+        "90%"
+      ],
+      "explanation": "The share found among the sick."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Кај здрави 1 000 луѓе тестот е погрешно позитивен кај 20. Колкава е специфичноста?",
+    "answer": "98%",
+    "wrong": [
+      "20%",
+      "80%",
+      "2%"
+    ],
+    "explanation": "980 : 1 000.",
+    "en": {
+      "question": "Among 1,000 healthy people a test is wrongly positive in 20. What is its specificity?",
+      "answer": "98%",
+      "wrong": [
+        "20%",
+        "80%",
+        "2%"
+      ],
+      "explanation": "980 ÷ 1,000."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "ELISA-тестот најчесто се заснова на:",
+    "answer": "врзување антиген–антитело",
+    "wrong": [
+      "разделба на ДНК по должина",
+      "броење клетки",
+      "мерење температура"
+    ],
+    "explanation": "Ензим создава боја.",
+    "en": {
+      "question": "An ELISA is usually based on:",
+      "answer": "antigen–antibody binding",
+      "wrong": [
+        "separating DNA by length",
+        "counting cells",
+        "measuring temperature"
+      ],
+      "explanation": "An enzyme produces colour."
+    }
+  },
+  {
+    "category": "Дијагностика",
+    "question": "Која бактерија покажува розова боја по Грам и ферментира лактоза?",
+    "answer": "Escherichia coli",
+    "wrong": [
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes",
+      "Bacillus anthracis"
+    ],
+    "explanation": "Другите се Грам-позитивни.",
+    "en": {
+      "question": "Which bacterium stains pink by Gram and ferments lactose?",
+      "answer": "Escherichia coli",
+      "wrong": [
+        "Staphylococcus aureus",
+        "Streptococcus pyogenes",
+        "Bacillus anthracis"
+      ],
+      "explanation": "The others are Gram-positive."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Зошто е потешко да се лечат габични отколку бактериски инфекции?",
+    "answer": "Габите се еукариоти, слични на нашите клетки",
+    "wrong": [
+      "Габите немаат клетки",
+      "Габите се вируси",
+      "Габите се движат побрзо"
+    ],
+    "explanation": "Помалку има цели што не ни штетат.",
+    "en": {
+      "question": "Why are fungal infections harder to treat than bacterial ones?",
+      "answer": "Fungi are eukaryotes, similar to our cells",
+      "wrong": [
+        "Fungi have no cells",
+        "Fungi are viruses",
+        "Fungi move faster"
+      ],
+      "explanation": "There are fewer targets that spare us."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Многу антимикотици го погодуваат:",
+    "answer": "ергостеролот",
+    "wrong": [
+      "холестеролот",
+      "пептидогликанот",
+      "хемоглобинот"
+    ],
+    "explanation": "Стерол во мембраната на габите.",
+    "en": {
+      "question": "Many antifungals target:",
+      "answer": "ergosterol",
+      "wrong": [
+        "cholesterol",
+        "peptidoglycan",
+        "haemoglobin"
+      ],
+      "explanation": "A sterol in fungal membranes."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Од која билка потекнува лекот артемизинин против маларија?",
+    "answer": "Сладок пелин",
+    "wrong": [
+      "Камилица",
+      "Лаванда",
+      "Нане"
+    ],
+    "explanation": "Ту Јоујоу, Нобелова награда 2015.",
+    "en": {
+      "question": "Which plant gave the malaria drug artemisinin?",
+      "answer": "Sweet wormwood",
+      "wrong": [
+        "Chamomile",
+        "Lavender",
+        "Mint"
+      ],
+      "explanation": "Tu Youyou, Nobel Prize 2015."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Температурата кај маларија се јавува во напади бидејќи:",
+    "answer": "паразитите во ист час ги пукаат црвените клетки",
+    "wrong": [
+      "комарецот повторно каснува",
+      "лекот попушта",
+      "крвта замрзнува"
+    ],
+    "explanation": "Најчесто на секои 48 или 72 часа.",
+    "en": {
+      "question": "Malarial fever comes in bouts because:",
+      "answer": "parasites burst red cells all at once",
+      "wrong": [
+        "the mosquito bites again",
+        "the drug wears off",
+        "blood freezes"
+      ],
+      "explanation": "Typically every 48 or 72 hours."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Афлатоксинот, опасен токсин во мувлосани кикиритки, најмногу го оштетува:",
+    "answer": "црниот дроб",
+    "wrong": [
+      "окото",
+      "коската",
+      "увото"
+    ],
+    "explanation": "Го создава габата Aspergillus.",
+    "en": {
+      "question": "Aflatoxin, a dangerous toxin in mouldy peanuts, mostly damages:",
+      "answer": "the liver",
+      "wrong": [
+        "the eye",
+        "bone",
+        "the ear"
+      ],
+      "explanation": "The fungus Aspergillus makes it."
+    }
+  },
+  {
+    "category": "Габи и паразити",
+    "question": "Болеста на спиење ја пренесува:",
+    "answer": "мувата це-це",
+    "wrong": [
+      "комарец",
+      "крлеж",
+      "болва"
+    ],
+    "explanation": "Причинител е трипанозома.",
+    "en": {
+      "question": "Sleeping sickness is spread by:",
+      "answer": "the tsetse fly",
+      "wrong": [
+        "a mosquito",
+        "a tick",
+        "a flea"
+      ],
+      "explanation": "The cause is a trypanosome."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој причинител ја предизвикал „Црната смрт“ во 14 век?",
+    "answer": "Yersinia pestis",
+    "wrong": [
+      "Vibrio cholerae",
+      "Вирус на грип",
+      "Mycobacterium leprae"
+    ],
+    "explanation": "Ја пренесувале болви од глодари.",
+    "en": {
+      "question": "Which agent caused the Black Death in the 14th century?",
+      "answer": "Yersinia pestis",
+      "wrong": [
+        "Vibrio cholerae",
+        "An influenza virus",
+        "Mycobacterium leprae"
+      ],
+      "explanation": "Rodent fleas spread it."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Џон Сноу во 1854 година го открил изворот на колера во Лондон со:",
+    "answer": "мапа на случаите околу пумпа за вода",
+    "wrong": [
+      "микроскоп",
+      "вакцина",
+      "тест на крв"
+    ],
+    "explanation": "Почеток на епидемиологијата.",
+    "en": {
+      "question": "In 1854 John Snow traced London's cholera using:",
+      "answer": "a map of cases around a water pump",
+      "wrong": [
+        "a microscope",
+        "a vaccine",
+        "a blood test"
+      ],
+      "explanation": "The birth of epidemiology."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Бери Маршал испил култура на хеликобактер за да докаже дека:",
+    "answer": "бактеријата предизвикува гастритис",
+    "wrong": [
+      "вирусите се живи",
+      "антибиотиците не дејствуваат",
+      "киселината е безопасна"
+    ],
+    "explanation": "Нобелова награда 2005 со Робин Ворен.",
+    "en": {
+      "question": "Barry Marshall drank a Helicobacter culture to prove that:",
+      "answer": "the bacterium causes gastritis",
+      "wrong": [
+        "viruses are alive",
+        "antibiotics do not work",
+        "acid is harmless"
+      ],
+      "explanation": "Nobel Prize 2005 with Robin Warren."
+    }
+  }
+]

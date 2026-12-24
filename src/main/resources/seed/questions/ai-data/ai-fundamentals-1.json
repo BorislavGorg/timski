@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што е вештачка интелигенција?",
+    "answer": "Компјутерски системи што извршуваат задачи за кои е потребно расудување",
+    "wrong": [
+      "Робот што изгледа и се движи како човек",
+      "Компјутер со многу брз процесор",
+      "Програма што ги памети сите прашања и одговори"
+    ],
+    "explanation": "Опфаќа препознавање, планирање, учење и разбирање јазик.",
+    "en": {
+      "question": "What is artificial intelligence?",
+      "answer": "Computer systems that do tasks requiring reasoning",
+      "wrong": [
+        "A robot that looks and moves like a human",
+        "A computer with a very fast processor",
+        "A program that memorises all questions and answers"
+      ],
+      "explanation": "It covers recognition, planning, learning and understanding language."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која е кратенката за вештачка интелигенција на англиски?",
+    "answer": "AI",
+    "wrong": [
+      "IT",
+      "VR",
+      "IoT"
+    ],
+    "explanation": "Од „Artificial Intelligence“.",
+    "en": {
+      "question": "What is the English abbreviation for artificial intelligence?",
+      "answer": "AI",
+      "wrong": [
+        "IT",
+        "VR",
+        "IoT"
+      ],
+      "explanation": "It stands for \"Artificial Intelligence\"."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој од овие уреди најверојатно користи вештачка интелигенција?",
+    "answer": "Телефон што се отклучува со лице",
+    "wrong": [
+      "Обична лампа со прекинувач",
+      "Механички рачен часовник",
+      "Печка со рачно копче"
+    ],
+    "explanation": "Препознавањето лице е научено од многу примери.",
+    "en": {
+      "question": "Which of these most likely uses artificial intelligence?",
+      "answer": "A phone unlocked by face",
+      "wrong": [
+        "An ordinary lamp with a switch",
+        "A mechanical wristwatch",
+        "An oven with a manual knob"
+      ],
+      "explanation": "Face recognition is learned from many examples."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е машинско учење?",
+    "answer": "Учење од податоци без рачно пишување на секое правило",
+    "wrong": [
+      "Учење за поправка на машини",
+      "Инсталирање програми на нов компјутер",
+      "Учење на роботи да одат на училиште"
+    ],
+    "explanation": "Тоа е дел од вештачката интелигенција.",
+    "en": {
+      "question": "What is machine learning?",
+      "answer": "Learning from data without writing every rule by hand",
+      "wrong": [
+        "Learning to repair machines",
+        "Installing programs on a new computer",
+        "Teaching robots to go to school"
+      ],
+      "explanation": "It is a part of artificial intelligence."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Како се поврзани вештачката интелигенција и машинското учење?",
+    "answer": "Машинското учење е дел од вештачката интелигенција",
+    "wrong": [
+      "Вештачката интелигенција е дел од машинското учење",
+      "Тоа се два збора за сосема исто",
+      "Немаат никаква врска"
+    ],
+    "explanation": "Постојат и системи со рачно напишани правила што не учат.",
+    "en": {
+      "question": "How are artificial intelligence and machine learning related?",
+      "answer": "Machine learning is part of artificial intelligence",
+      "wrong": [
+        "Artificial intelligence is part of machine learning",
+        "They are two words for exactly the same thing",
+        "They are unrelated"
+      ],
+      "explanation": "There are also rule-based systems that do not learn."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Дали денешната вештачка интелигенција има сопствени чувства?",
+    "answer": "Нема доказ дека чувствува",
+    "wrong": [
+      "Да, секој чатбот чувствува",
+      "Да, но само ноќе",
+      "Само роботите со лице чувствуваат"
+    ],
+    "explanation": "Може да пишува за чувства, бидејќи е учена од човечки текстови.",
+    "en": {
+      "question": "Does today's artificial intelligence have feelings of its own?",
+      "answer": "There is no evidence that it feels",
+      "wrong": [
+        "Yes, every chatbot feels",
+        "Yes, but only at night",
+        "Only robots with a face feel"
+      ],
+      "explanation": "It can write about feelings because it learned from human texts."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е „тесна“ вештачка интелигенција?",
+    "answer": "Систем добар во една или неколку задачи",
+    "wrong": [
+      "Систем за мали компјутери",
+      "Систем со малку податоци",
+      "Систем што знае сè"
+    ],
+    "explanation": "Програма за шах, на пример, не знае да препознае мачка.",
+    "en": {
+      "question": "What is \"narrow\" artificial intelligence?",
+      "answer": "A system good at one or a few tasks",
+      "wrong": [
+        "A system for small computers",
+        "A system with little data",
+        "A system that knows everything"
+      ],
+      "explanation": "A chess program, for example, cannot recognise a cat."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој го предложил тестот во кој човек погодува дали разговара со машина?",
+    "answer": "Алан Тјуринг",
+    "wrong": [
+      "Алберт Ајнштајн",
+      "Никола Тесла",
+      "Стив Џобс"
+    ],
+    "explanation": "Го опишал во 1950 година како „игра на имитација“.",
+    "en": {
+      "question": "Who proposed a test in which a person guesses whether they are talking to a machine?",
+      "answer": "Alan Turing",
+      "wrong": [
+        "Albert Einstein",
+        "Nikola Tesla",
+        "Steve Jobs"
+      ],
+      "explanation": "He described it in 1950 as the \"imitation game\"."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во која година се појавил терминот „вештачка интелигенција“ со собирот во Дартмут?",
+    "answer": "1956",
+    "wrong": [
+      "1905",
+      "1984",
+      "2010"
+    ],
+    "explanation": "Терминот го предложил Џон Макарти.",
+    "en": {
+      "question": "In which year was the Dartmouth workshop that launched the term \"artificial intelligence\"?",
+      "answer": "1956",
+      "wrong": [
+        "1905",
+        "1984",
+        "2010"
+      ],
+      "explanation": "The term was proposed by John McCarthy."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој компјутер го победи шахистот Гари Каспаров во 1997 година?",
+    "answer": "Deep Blue",
+    "wrong": [
+      "AlphaGo",
+      "Watson",
+      "Siri"
+    ],
+    "explanation": "Го изработи компанијата IBM.",
+    "en": {
+      "question": "Which computer beat chess player Garry Kasparov in 1997?",
+      "answer": "Deep Blue",
+      "wrong": [
+        "AlphaGo",
+        "Watson",
+        "Siri"
+      ],
+      "explanation": "It was built by IBM."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Во која игра AlphaGo го победи светскиот шампион Ли Седол во 2016?",
+    "answer": "Го",
+    "wrong": [
+      "Шах",
+      "Покер",
+      "Дама"
+    ],
+    "explanation": "Играта го има многу повеќе можни позиции од шахот.",
+    "en": {
+      "question": "In which game did AlphaGo beat champion Lee Sedol in 2016?",
+      "answer": "Go",
+      "wrong": [
+        "Chess",
+        "Poker",
+        "Draughts"
+      ],
+      "explanation": "Go has many more possible positions than chess."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Како се викал еден од првите чатботови, од 1966 година?",
+    "answer": "ELIZA",
+    "wrong": [
+      "Alexa",
+      "Cortana",
+      "Siri"
+    ],
+    "explanation": "Имитирал психотерапевт со едноставни правила.",
+    "en": {
+      "question": "What was one of the first chatbots, from 1966, called?",
+      "answer": "ELIZA",
+      "wrong": [
+        "Alexa",
+        "Cortana",
+        "Siri"
+      ],
+      "explanation": "It imitated a psychotherapist with simple rules."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Кој квиз го освои системот Watson на IBM во 2011 година?",
+    "answer": "Jeopardy!",
+    "wrong": [
+      "Who Wants to Be a Millionaire?",
+      "Wheel of Fortune",
+      "The Price Is Right"
+    ],
+    "explanation": "Победи двајца најуспешни натпреварувачи на емисијата.",
+    "en": {
+      "question": "Which quiz show did IBM's Watson win in 2011?",
+      "answer": "Jeopardy!",
+      "wrong": [
+        "Who Wants to Be a Millionaire?",
+        "Wheel of Fortune",
+        "The Price Is Right"
+      ],
+      "explanation": "It beat two of the show's most successful contestants."
+    }
+  },
+  {
+    "category": "Историја",
+    "question": "Што се „зими на вештачката интелигенција“?",
+    "answer": "Периоди со намален интерес и пари за истражување",
+    "wrong": [
+      "Истражувања на ладни места",
+      "Ладење на сервери со снег",
+      "Зимски училишта за програмирање"
+    ],
+    "explanation": "Настанале кога големите очекувања не се оствариле.",
+    "en": {
+      "question": "What are \"AI winters\"?",
+      "answer": "Periods of reduced interest and research funding",
+      "wrong": [
+        "Research in cold places",
+        "Cooling servers with snow",
+        "Winter programming schools"
+      ],
+      "explanation": "They followed when high expectations were not met."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како апликација за музика знае што да ти предложи?",
+    "answer": "Според она што си го слушал ти и слични корисници",
+    "wrong": [
+      "Според бројот на песни во телефонот на соседот",
+      "Случајно избира песни",
+      "Според временската прогноза"
+    ],
+    "explanation": "Ваквите системи се викаат системи за препораки.",
+    "en": {
+      "question": "How does a music app know what to suggest?",
+      "answer": "From what you and similar users have listened to",
+      "wrong": [
+        "From the number of songs on a neighbour's phone",
+        "It picks songs at random",
+        "From the weather forecast"
+      ],
+      "explanation": "Such systems are called recommender systems."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што прави филтерот за спам во е-поштата?",
+    "answer": "Проценува дали пораката е непосакувана",
+    "wrong": [
+      "Ги преведува пораките",
+      "Ги брише сите пораки со слики",
+      "Ги подредува пораките по азбука"
+    ],
+    "explanation": "Учи од пораки што корисниците ги означиле како спам.",
+    "en": {
+      "question": "What does an email spam filter do?",
+      "answer": "It estimates whether a message is unwanted",
+      "wrong": [
+        "It translates messages",
+        "It deletes all messages with pictures",
+        "It sorts messages alphabetically"
+      ],
+      "explanation": "It learns from messages that users marked as spam."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Кој од овие е гласовен асистент?",
+    "answer": "Alexa",
+    "wrong": [
+      "Excel",
+      "Photoshop",
+      "Firefox"
+    ],
+    "explanation": "Други примери се Siri и Google Assistant.",
+    "en": {
+      "question": "Which of these is a voice assistant?",
+      "answer": "Alexa",
+      "wrong": [
+        "Excel",
+        "Photoshop",
+        "Firefox"
+      ],
+      "explanation": "Other examples are Siri and Google Assistant."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што му овозможува на компјутерот да го претвори говорот во текст?",
+    "answer": "Препознавање на говор",
+    "wrong": [
+      "Компјутерска графика",
+      "Шифрирање",
+      "Компресија"
+    ],
+    "explanation": "Се користи за диктирање и за титлови.",
+    "en": {
+      "question": "What lets a computer turn speech into text?",
+      "answer": "Speech recognition",
+      "wrong": [
+        "Computer graphics",
+        "Encryption",
+        "Compression"
+      ],
+      "explanation": "It is used for dictation and subtitles."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како возилата што сами се возат ја „гледаат“ околината?",
+    "answer": "Со камери, радари и други сензори",
+    "wrong": [
+      "Возачот им кажува што има на патот",
+      "Со карта испечатена на хартија",
+      "Со слушање на звукот од другите возила"
+    ],
+    "explanation": "Програмата ги спојува податоците и одлучува како да вози.",
+    "en": {
+      "question": "How do self-driving cars \"see\" their surroundings?",
+      "answer": "With cameras, radar and other sensors",
+      "wrong": [
+        "The driver tells them what is on the road",
+        "With a map printed on paper",
+        "By listening to the sound of other cars"
+      ],
+      "explanation": "The software combines the data and decides how to drive."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Што прави систем за компјутерски вид?",
+    "answer": "Препознава предмети на слика или видео",
+    "wrong": [
+      "Го чисти екранот",
+      "Ја подобрува човечката диоптрија",
+      "Ја мери резолуцијата на мониторот"
+    ],
+    "explanation": "На пример, брои возила на раскрсница.",
+    "en": {
+      "question": "What does a computer vision system do?",
+      "answer": "It recognises objects in images or video",
+      "wrong": [
+        "It cleans the screen",
+        "It improves human eyesight",
+        "It measures the monitor's resolution"
+      ],
+      "explanation": "For example, it counts vehicles at a crossroads."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Како вештачката интелигенција им помага на лекарите?",
+    "answer": "Укажува на сомнителни места на снимка",
+    "wrong": [
+      "Самостојно ги лекува сите болести",
+      "Ги заменува сите болници",
+      "Ја мери висината на лекарот"
+    ],
+    "explanation": "Конечната одлука ја носи лекар.",
+    "en": {
+      "question": "How does artificial intelligence help doctors?",
+      "answer": "It points out suspicious spots on a scan",
+      "wrong": [
+        "It treats all illnesses on its own",
+        "It replaces all hospitals",
+        "It measures the doctor's height"
+      ],
+      "explanation": "The final decision is made by a doctor."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Која услуга користи машинско преведување?",
+    "answer": "Google Translate",
+    "wrong": [
+      "Google Maps",
+      "YouTube Music",
+      "Google Calendar"
+    ],
+    "explanation": "Преведува меѓу повеќе од сто јазици.",
+    "en": {
+      "question": "Which service uses machine translation?",
+      "answer": "Google Translate",
+      "wrong": [
+        "Google Maps",
+        "YouTube Music",
+        "Google Calendar"
+      ],
+      "explanation": "It translates between more than a hundred languages."
+    }
+  },
+  {
+    "category": "Примена",
+    "question": "Банката одбива необично плаќање од странство и те прашува дали е твое. Што најверојатно го открило?",
+    "answer": "Систем за откривање измами",
+    "wrong": [
+      "Случаен избор",
+      "Твојот прелистувач",
+      "Метеоролошка станица"
+    ],
+    "explanation": "Системот споредува со твоите вообичаени плаќања.",
+    "en": {
+      "question": "Your bank blocks an unusual foreign payment and asks if it is yours. What most likely spotted it?",
+      "answer": "A fraud detection system",
+      "wrong": [
+        "Random choice",
+        "Your browser",
+        "A weather station"
+      ],
+      "explanation": "The system compares it with your usual payments."
+    }
+  },
+  {
+    "category": "Како учи",
+    "question": "Што му е потребно на системот за да научи да препознава мачки?",
+    "answer": "Многу слики, означени дали има мачка",
+    "wrong": [
+      "Една слика од најубавата мачка",
+      "Жива мачка до компјутерот",
+      "Список на имиња за мачки"
+    ],
+    "explanation": "Од примерите ги наоѓа заедничките шари.",
+    "en": {
+      "question": "What does a system need to learn to recognise cats?",
+      "answer": "Many pictures labelled as cat or not",
+      "wrong": [
+        "One picture of the prettiest cat",
+        "A live cat next to the computer",
+        "A list of cat names"
+      ],
+      "explanation": "It finds common patterns in the examples."
+    }
+  },
+  {
+    "category": "Како учи",
+    "question": "Што се „податоци за обука“?",
+    "answer": "Примери од кои системот учи",
+    "wrong": [
+      "Упатство за корисникот",
+      "Лозинки за сервер",
+      "Резултати од натпревар"
+    ],
+    "explanation": "Квалитетот на примерите многу влијае врз резултатот.",
+    "en": {
+      "question": "What is \"training data\"?",
+      "answer": "Examples the system learns from",
+      "wrong": [
+        "A user manual",
+        "Server passwords",
+        "The results of a contest"
+      ],
+      "explanation": "The quality of the examples strongly affects the result."
+    }
+  },
+  {
+    "category": "Како учи",
+    "question": "Систем е учен само на слики од бели мачки. Каде најверојатно ќе греши?",
+    "answer": "Кај црни мачки",
+    "wrong": [
+      "Кај бели мачки",
+      "Кај истите слики од обуката",
+      "Никаде"
+    ],
+    "explanation": "Затоа примерите треба да се разновидни.",
+    "en": {
+      "question": "A system was trained only on white cats. Where will it most likely fail?",
+      "answer": "On black cats",
+      "wrong": [
+        "On white cats",
+        "On the same training pictures",
+        "Nowhere"
+      ],
+      "explanation": "That is why examples should be diverse."
+    }
+  },
+  {
+    "category": "Како учи",
+    "question": "Што значи „ѓубре внатре, ѓубре надвор“?",
+    "answer": "Лоши податоци даваат лоши резултати",
+    "wrong": [
+      "Компјутерот треба да се чисти",
+      "Старите програми се бришат",
+      "Податоците се рециклираат"
+    ],
+    "explanation": "И најдобриот алгоритам не може да поправи погрешни примери.",
+    "en": {
+      "question": "What does \"garbage in, garbage out\" mean?",
+      "answer": "Bad data gives bad results",
+      "wrong": [
+        "The computer should be cleaned",
+        "Old programs get deleted",
+        "Data is recycled"
+      ],
+      "explanation": "Even the best algorithm cannot fix wrong examples."
+    }
+  },
+  {
+    "category": "Како учи",
+    "question": "Робот добива поени кога ќе стигне до целта, а губи кога ќе удри. Како се вика ваквото учење?",
+    "answer": "Учење со поттикнување",
+    "wrong": [
+      "Учење напамет",
+      "Учење со преведување",
+      "Учење на далечина"
+    ],
+    "explanation": "Системот сам открива кои постапки носат најмногу поени.",
+    "en": {
+      "question": "A robot gains points for reaching the goal and loses them for crashing. What is this kind of learning called?",
+      "answer": "Reinforcement learning",
+      "wrong": [
+        "Rote learning",
+        "Translation learning",
+        "Distance learning"
+      ],
+      "explanation": "The system discovers which actions bring the most points."
+    }
+  },
+  {
+    "category": "Како учи",
+    "question": "Од што се инспирирани вештачките невронски мрежи?",
+    "answer": "Од нервните клетки во мозокот",
+    "wrong": [
+      "Од мрежите што ги користат рибарите",
+      "Од пајаковите мрежи во шумите",
+      "Од патните мрежи во големите градови"
+    ],
+    "explanation": "Сличноста е само груба, бидејќи мозокот е многу посложен.",
+    "en": {
+      "question": "What inspired artificial neural networks?",
+      "answer": "Nerve cells in the brain",
+      "wrong": [
+        "The nets used by fishermen",
+        "Spiders' webs in forests",
+        "Road networks in large cities"
+      ],
+      "explanation": "The similarity is only rough, since the brain is far more complex."
+    }
+  },
+  {
+    "category": "Чатботови и создавање содржина",
+    "question": "Што е чатбот?",
+    "answer": "Програма што разговара со корисникот",
+    "wrong": [
+      "Робот што сам ги чисти прозорците на висока зграда",
+      "Група за допишување со пријатели",
+      "Микрофон што снима разговори"
+    ],
+    "explanation": "Може да одговара со готови реченици или да ги создава сама.",
+    "en": {
+      "question": "What is a chatbot?",
+      "answer": "A program that converses with the user",
+      "wrong": [
+        "A robot that cleans the windows of tall buildings",
+        "A group chat with friends",
+        "A microphone that records conversations"
+      ],
+      "explanation": "It can answer with ready sentences or create them itself."
+    }
+  },
+  {
+    "category": "Чатботови и создавање содржина",
+    "question": "Што е упатство (prompt)?",
+    "answer": "Текст што му кажува на системот што да направи",
+    "wrong": [
+      "Одговорот што системот го враќа по прашањето",
+      "Грешка што ја запира програмата",
+      "Името и верзијата на моделот"
+    ],
+    "explanation": "Појасно упатство обично дава подобар резултат.",
+    "en": {
+      "question": "What is a prompt?",
+      "answer": "Text telling the system what to do",
+      "wrong": [
+        "The answer the system gives back to a question",
+        "An error that stops the program",
+        "The model's name and version"
+      ],
+      "explanation": "A clearer prompt usually gives a better result."
+    }
+  },
+  {
+    "category": "Чатботови и создавање содржина",
+    "question": "Чатбот ти кажал датум за настан. Како да бидеш сигурен?",
+    "answer": "Да проверам во доверлив извор",
+    "wrong": [
+      "Да го прашам истиот чатбот двапати",
+      "Да верувам, компјутерот не греши",
+      "Да го избришам одговорот"
+    ],
+    "explanation": "Чатботовите понекогаш убедливо измислуваат.",
+    "en": {
+      "question": "A chatbot gave you the date of an event. How can you be sure?",
+      "answer": "Check a reliable source",
+      "wrong": [
+        "Ask the same chatbot twice",
+        "Trust it, computers do not err",
+        "Delete the answer"
+      ],
+      "explanation": "Chatbots sometimes make things up convincingly."
+    }
+  },
+  {
+    "category": "Чатботови и создавање содржина",
+    "question": "Кое упатство е најјасно?",
+    "answer": "„Напиши покана за роденден за деца, 3 реченици, во сабота во 17 ч.“",
+    "wrong": [
+      "„Напиши нешто“",
+      "„Покана“",
+      "„Помогни ми брзо со она“"
+    ],
+    "explanation": "Содржи цел, публика, должина и податоци.",
+    "en": {
+      "question": "Which prompt is clearest?",
+      "answer": "\"Write a children's birthday invitation, 3 sentences, Saturday 5 pm\"",
+      "wrong": [
+        "\"Write something\"",
+        "\"Invitation\"",
+        "\"Help me quickly with that thing\""
+      ],
+      "explanation": "It contains the purpose, audience, length and details."
+    }
+  },
+  {
+    "category": "Чатботови и создавање содржина",
+    "question": "Што од ова не треба да му го пишуваш на јавен чатбот?",
+    "answer": "Број на картичка и лозинка",
+    "wrong": [
+      "Прашање за домашна по историја",
+      "Барање рецепт",
+      "Прашање за граматика"
+    ],
+    "explanation": "Не знаеш каде се чуваат внесените податоци.",
+    "en": {
+      "question": "What should you not type into a public chatbot?",
+      "answer": "A card number and password",
+      "wrong": [
+        "A history homework question",
+        "A recipe request",
+        "A grammar question"
+      ],
+      "explanation": "You do not know where the entered data is kept."
+    }
+  },
+  {
+    "category": "Чатботови и создавање содржина",
+    "question": "Што е „deepfake“?",
+    "answer": "Лажно видео или глас создадени со вештачка интелигенција",
+    "wrong": [
+      "Длабоко снимање под вода",
+      "Стар филм со обновени бои",
+      "Видео со многу голема резолуција"
+    ],
+    "explanation": "Може да прикаже некого како кажува нешто што не го кажал.",
+    "en": {
+      "question": "What is a \"deepfake\"?",
+      "answer": "A fake video or voice created with AI",
+      "wrong": [
+        "Deep underwater filming",
+        "An old film with restored colours",
+        "A very high-resolution video"
+      ],
+      "explanation": "It can show someone saying something they never said."
+    }
+  },
+  {
+    "category": "Можности и граници",
+    "question": "Во што компјутерот е обично подобар од човекот?",
+    "answer": "Во брза обработка на многу податоци",
+    "wrong": [
+      "Во разбирање на шеги",
+      "Во утешување пријател",
+      "Во снаоѓање во сосема нова ситуација"
+    ],
+    "explanation": "Луѓето, пак, подобро се снаоѓаат со малку информации.",
+    "en": {
+      "question": "At what is a computer usually better than a human?",
+      "answer": "Quickly processing lots of data",
+      "wrong": [
+        "Understanding jokes",
+        "Comforting a friend",
+        "Coping with a completely new situation"
+      ],
+      "explanation": "People in turn cope better with little information."
+    }
+  },
+  {
+    "category": "Можности и граници",
+    "question": "Програма за шах никогаш не играла дама. Дали ќе знае?",
+    "answer": "Не, научена е само за шах",
+    "wrong": [
+      "Да, игрите се слични",
+      "Да, ако таблата е иста",
+      "Само ако играта почне прва"
+    ],
+    "explanation": "Знаењето на тесните системи не се пренесува само по себе.",
+    "en": {
+      "question": "A chess program has never played draughts. Will it know how?",
+      "answer": "No, it is trained only for chess",
+      "wrong": [
+        "Yes, the games are similar",
+        "Yes, if the board is the same",
+        "Only if it moves first"
+      ],
+      "explanation": "Knowledge in narrow systems does not transfer by itself."
+    }
+  },
+  {
+    "category": "Можности и граници",
+    "question": "Кој треба да одговара за важна одлука донесена со помош на вештачка интелигенција?",
+    "answer": "Луѓето и организацијата што ја користат",
+    "wrong": [
+      "Самиот компјутер",
+      "Производителот на екранот",
+      "Никој"
+    ],
+    "explanation": "Програмата не може да сноси морална или правна одговорност.",
+    "en": {
+      "question": "Who should be responsible for an important decision made with AI help?",
+      "answer": "The people and organisation using it",
+      "wrong": [
+        "The computer itself",
+        "The screen manufacturer",
+        "Nobody"
+      ],
+      "explanation": "A program cannot bear moral or legal responsibility."
+    }
+  },
+  {
+    "category": "Можности и граници",
+    "question": "Дали одговорот на вештачката интелигенција е секогаш точен?",
+    "answer": "Не, може да греши и кога звучи сигурно",
+    "wrong": [
+      "Да, бидејќи е компјутер",
+      "Да, ако одговорот е долг",
+      "Само наутро"
+    ],
+    "explanation": "Самоувереноста во текстот не е доказ за точност.",
+    "en": {
+      "question": "Is an AI's answer always correct?",
+      "answer": "No, it can be wrong even when it sounds sure",
+      "wrong": [
+        "Yes, because it is a computer",
+        "Yes, if the answer is long",
+        "Only in the morning"
+      ],
+      "explanation": "Confident wording is not proof of accuracy."
+    }
+  },
+  {
+    "category": "Можности и граници",
+    "question": "Што е CAPTCHA?",
+    "answer": "Тест за разликување човек од програма",
+    "wrong": [
+      "Вид на вештачка интелигенција за цртање",
+      "Марка на камера",
+      "Јазик за програмирање"
+    ],
+    "explanation": "На пример, избирање на слики со семафор.",
+    "en": {
+      "question": "What is a CAPTCHA?",
+      "answer": "A test to tell humans from programs",
+      "wrong": [
+        "A kind of AI for drawing",
+        "A camera brand",
+        "A programming language"
+      ],
+      "explanation": "For example, choosing pictures with a traffic light."
+    }
+  },
+  {
+    "category": "Можности и граници",
+    "question": "Кој е добар начин ученик да користи чатбот?",
+    "answer": "Да побара објаснување и потоа сам да ја реши задачата",
+    "wrong": [
+      "Да го предаде одговорот како свој",
+      "Да престане да чита учебници",
+      "Да не проверува ништо"
+    ],
+    "explanation": "Така алатката помага во учењето наместо да го замени.",
+    "en": {
+      "question": "What is a good way for a student to use a chatbot?",
+      "answer": "Ask for an explanation, then solve the task alone",
+      "wrong": [
+        "Submit the answer as their own",
+        "Stop reading textbooks",
+        "Check nothing"
+      ],
+      "explanation": "The tool then supports learning instead of replacing it."
+    }
+  },
+  {
+    "category": "Можности и граници",
+    "question": "Роботската правосмукалка се удира во нов стол, а потоа го заобиколува. Кои три чекори ги повторува?",
+    "answer": "Набљудува, одлучува, дејствува",
+    "wrong": [
+      "Мисли, спие, се полни",
+      "Чита, пишува, брише",
+      "Слуша, зборува, преведува"
+    ],
+    "explanation": "Така работи секој едноставен интелигентен агент.",
+    "en": {
+      "question": "A robot vacuum bumps into a new chair and then goes around it. Which three steps does it repeat?",
+      "answer": "Sense, decide, act",
+      "wrong": [
+        "Think, sleep, charge",
+        "Read, write, delete",
+        "Listen, speak, translate"
+      ],
+      "explanation": "Every simple intelligent agent works this way."
+    }
+  },
+  {
+    "category": "Вештачка интелигенција околу нас",
+    "question": "Што користи навигацијата за да предложи побрз пат?",
+    "answer": "Податоци за сообраќајот во моментот",
+    "wrong": [
+      "Бојата на автомобилот",
+      "Возраста на возачот",
+      "Бројот на патници"
+    ],
+    "explanation": "Споредува повеќе патишта и го проценува времето за секој.",
+    "en": {
+      "question": "What does navigation use to suggest a faster route?",
+      "answer": "Current traffic data",
+      "wrong": [
+        "The car's colour",
+        "The driver's age",
+        "The number of passengers"
+      ],
+      "explanation": "It compares several routes and estimates the time for each."
+    }
+  },
+  {
+    "category": "Вештачка интелигенција околу нас",
+    "question": "Тастатурата на телефонот предлага следен збор. На што се заснова предлогот?",
+    "answer": "На зборови што често следуваат еден по друг",
+    "wrong": [
+      "На азбучниот редослед",
+      "На должината на зборот",
+      "На батеријата"
+    ],
+    "explanation": "Програмата проценува кој збор е најверојатен.",
+    "en": {
+      "question": "A phone keyboard suggests the next word. What is the suggestion based on?",
+      "answer": "Words that often follow each other",
+      "wrong": [
+        "Alphabetical order",
+        "The length of the word",
+        "The battery level"
+      ],
+      "explanation": "The program estimates which word is most likely."
+    }
+  },
+  {
+    "category": "Вештачка интелигенција околу нас",
+    "question": "Кој противник во видеоигра користи вештачка интелигенција?",
+    "answer": "Лик што сам одлучува како да те брка",
+    "wrong": [
+      "Друг играч преку интернет",
+      "Сликата во позадина",
+      "Музиката на почетокот"
+    ],
+    "explanation": "Таквите ликови често користат пребарување на пат.",
+    "en": {
+      "question": "Which video game opponent uses artificial intelligence?",
+      "answer": "A character that decides how to chase you",
+      "wrong": [
+        "Another player over the internet",
+        "The background picture",
+        "The opening music"
+      ],
+      "explanation": "Such characters often use pathfinding."
+    }
+  },
+  {
+    "category": "Вештачка интелигенција околу нас",
+    "question": "Апликација го препознава растението од фотографија. Што направила?",
+    "answer": "Ја споредила сликата со научени шари",
+    "wrong": [
+      "Го прашала растението",
+      "Ја измерила температурата",
+      "Го прочитала името од лист"
+    ],
+    "explanation": "Учена е на многу означени фотографии од растенија.",
+    "en": {
+      "question": "An app identifies a plant from a photo. What did it do?",
+      "answer": "It compared the picture with learned patterns",
+      "wrong": [
+        "It asked the plant",
+        "It measured the temperature",
+        "It read the name from a leaf"
+      ],
+      "explanation": "It was trained on many labelled plant photos."
+    }
+  },
+  {
+    "category": "Вештачка интелигенција околу нас",
+    "question": "Зошто онлајн-продавница ти прикажува „Купувачите купиле и…“?",
+    "answer": "Системот наоѓа шари во куповините",
+    "wrong": [
+      "Продавачот те познава лично",
+      "Производите се на истата полица",
+      "Тоа е исто за сите луѓе во светот"
+    ],
+    "explanation": "Производи што често се купуваат заедно се предлагаат заедно.",
+    "en": {
+      "question": "Why does an online shop show \"Customers also bought...\"?",
+      "answer": "The system finds patterns in purchases",
+      "wrong": [
+        "The seller knows you personally",
+        "The products share one shelf",
+        "It is the same for everyone in the world"
+      ],
+      "explanation": "Products often bought together are suggested together."
+    }
+  },
+  {
+    "category": "Вештачка интелигенција околу нас",
+    "question": "Кој систем НЕ користи вештачка интелигенција?",
+    "answer": "Дигитрон што собира два броја",
+    "wrong": [
+      "Препознавање говор",
+      "Превод на реченици",
+      "Предлагање филмови"
+    ],
+    "explanation": "Дигитронот следи точно зададени правила и не учи.",
+    "en": {
+      "question": "Which of these does NOT use artificial intelligence?",
+      "answer": "A calculator adding two numbers",
+      "wrong": [
+        "Speech recognition",
+        "Sentence translation",
+        "Film recommendations"
+      ],
+      "explanation": "A calculator follows fixed rules and does not learn."
+    }
+  },
+  {
+    "category": "Вештачка интелигенција околу нас",
+    "question": "Како може вештачката интелигенција да помогне на слепо лице?",
+    "answer": "Гласно да опише што има на слика",
+    "wrong": [
+      "Да го зголеми екранот на 3D",
+      "Да го избрише текстот",
+      "Да ја исклучи камерата"
+    ],
+    "explanation": "Апликацијата ја опишува сцената и чита натписи.",
+    "en": {
+      "question": "How can artificial intelligence help a blind person?",
+      "answer": "By describing a picture aloud",
+      "wrong": [
+        "By making the screen 3D",
+        "By deleting the text",
+        "By switching off the camera"
+      ],
+      "explanation": "The app describes the scene and reads signs."
+    }
+  },
+  {
+    "category": "Вештачка интелигенција околу нас",
+    "question": "Паметен термостат „научил“ кога си дома. Од каде го знае тоа?",
+    "answer": "Од твоите претходни навики",
+    "wrong": [
+      "Од фабричкиот број",
+      "Од бојата на ѕидот",
+      "Од соседите"
+    ],
+    "explanation": "Ги следи времињата кога се менува температурата и ги повторува.",
+    "en": {
+      "question": "A smart thermostat has \"learned\" when you are home. How does it know?",
+      "answer": "From your past habits",
+      "wrong": [
+        "From its serial number",
+        "From the colour of the wall",
+        "From the neighbours"
+      ],
+      "explanation": "It tracks when the temperature is changed and repeats the pattern."
+    }
+  }
+]

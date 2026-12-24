@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Витези и измамници",
+    "question": "Тројца жители. A: „Сите сме измамници.“ B: „Точно еден од нас е витез.“ Што е C?",
+    "answer": "Измамник",
+    "wrong": [
+      "Витез",
+      "Не може да се одреди",
+      "Ниту едно"
+    ],
+    "explanation": "A лаже. Ако B е витез, тој е единствениот; ако B лаже, C би бил витез, а тогаш B би бил во право.",
+    "en": {
+      "question": "Three inhabitants. A: \"We are all knaves.\" B: \"Exactly one of us is a knight.\" What is C?",
+      "answer": "A knave",
+      "wrong": [
+        "A knight",
+        "It cannot be determined",
+        "Neither"
+      ],
+      "explanation": "A lies. If B is a knight he is the only one; if B lied, C would be a knight, making B right."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "A: „B и C се од ист вид.“ Прашуваш C: „Дали A и B се од ист вид?“ Што ќе одговори C?",
+    "answer": "„Да“",
+    "wrong": [
+      "„Не“",
+      "Зависи од видот на B",
+      "Не може да одговори"
+    ],
+    "explanation": "Во сите случаи одговорот излегува „да“ (Смалјан).",
+    "en": {
+      "question": "A says: \"B and C are of the same kind.\" You ask C: \"Are A and B of the same kind?\" What will C answer?",
+      "answer": "\"Yes\"",
+      "wrong": [
+        "\"No\"",
+        "It depends on B's kind",
+        "C cannot answer"
+      ],
+      "explanation": "In every case the answer comes out as \"yes\" (Smullyan)."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "Островот има витези, измамници и нормални (кажуваат што сакаат). A: „Јас сум нормален.“ B: „Точно е.“ C: „Јас не сум нормален.“ По еден од секој вид. Што е A?",
+    "answer": "Измамник",
+    "wrong": [
+      "Витез",
+      "Нормален",
+      "Не може да се одреди"
+    ],
+    "explanation": "A не е витез. Ако е нормален, B е витез, а C измамник што вели вистина — невозможно.",
+    "en": {
+      "question": "An island has knights, knaves and normals (who say anything). A: \"I am normal.\" B: \"That is true.\" C: \"I am not normal.\" One of each kind. What is A?",
+      "answer": "A knave",
+      "wrong": [
+        "A knight",
+        "Normal",
+        "It cannot be determined"
+      ],
+      "explanation": "A is no knight. If normal, B is the knight and C a knave telling the truth, which is impossible."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "Во истата загатка (A нормален?, B „точно е“, C „не сум нормален“), што е C?",
+    "answer": "Витез",
+    "wrong": [
+      "Измамник",
+      "Нормален",
+      "Не може да се одреди"
+    ],
+    "explanation": "A е измамник, B лаже и е нормален, а C е витез.",
+    "en": {
+      "question": "In the same puzzle (A \"I am normal\", B \"that is true\", C \"I am not normal\"), what is C?",
+      "answer": "A knight",
+      "wrong": [
+        "A knave",
+        "Normal",
+        "It cannot be determined"
+      ],
+      "explanation": "A is the knave, B lies and is normal, so C is the knight."
+    }
+  },
+  {
+    "category": "Витези и измамници",
+    "question": "Домородец одговара „да“ или „не“ со зборовите „ба“ и „да“, но не знаеш кој збор што значи. Со кое прашање дознаваш дали е витез?",
+    "answer": "„Дали „ба“ значи „да“?“",
+    "wrong": [
+      "„Дали лажеш?“",
+      "„Дали си витез?“",
+      "„Дали денес е среда?“"
+    ],
+    "explanation": "Витез секогаш вели „ба“, а измамник другиот збор.",
+    "en": {
+      "question": "A native answers yes or no with \"bal\" and \"da\", but you do not know which is which. Which question reveals a knight?",
+      "answer": "\"Does 'bal' mean yes?\"",
+      "wrong": [
+        "\"Do you lie?\"",
+        "\"Are you a knight?\"",
+        "\"Is today Wednesday?\""
+      ],
+      "explanation": "A knight always says \"bal\" and a knave the other word."
+    }
+  },
+  {
+    "category": "Знаење и информација",
+    "question": "A, B и C стојат во ред; C ги гледа A и B, B го гледа A. Има 3 црвени и 2 сини капи. C: „Не знам.“ B: „Не знам.“ Каква капа има A?",
+    "answer": "Црвена",
+    "wrong": [
+      "Сина",
+      "Не може да се знае",
+      "Двобојна"
+    ],
+    "explanation": "Ако A имала сина, B по одговорот на C би знаел дека има црвена.",
+    "en": {
+      "question": "A, B and C stand in line; C sees A and B, B sees A. There are 3 red and 2 blue hats. C: \"I don't know.\" B: \"I don't know.\" What colour is A's hat?",
+      "answer": "Red",
+      "wrong": [
+        "Blue",
+        "It cannot be known",
+        "Two-coloured"
+      ],
+      "explanation": "If A's were blue, B would know from C's answer that his is red."
+    }
+  },
+  {
+    "category": "Знаење и информација",
+    "question": "Шерил: 15, 16 или 19 мај; 17 или 18 јуни; 14 или 16 јули; 14, 15 или 17 август. Алберт го знае месецот и вели: „Знам дека и Бернард (кој го знае денот) не знае.“ Кои месеци отпаѓаат?",
+    "answer": "Мај и јуни",
+    "wrong": [
+      "Јули и август",
+      "Само мај",
+      "Само јуни"
+    ],
+    "explanation": "18 и 19 се единствени денови, а се во јуни и мај.",
+    "en": {
+      "question": "Cheryl: May 15, 16 or 19; June 17 or 18; July 14 or 16; August 14, 15 or 17. Albert knows the month and says: \"I know Bernard (who knows the day) does not know.\" Which months drop out?",
+      "answer": "May and June",
+      "wrong": [
+        "July and August",
+        "Only May",
+        "Only June"
+      ],
+      "explanation": "18 and 19 are unique days, in June and May."
+    }
+  },
+  {
+    "category": "Знаење и информација",
+    "question": "Во истата загатка Бернард потоа вели: „Сега знам.“ А Алберт: „И јас.“ Кога е роденденот?",
+    "answer": "16 јули",
+    "wrong": [
+      "14 јули",
+      "15 август",
+      "17 август"
+    ],
+    "explanation": "14 отпаѓа (два месеца), а во август би останале два датума.",
+    "en": {
+      "question": "In the same puzzle Bernard then says \"Now I know\" and Albert \"So do I\". When is the birthday?",
+      "answer": "July 16",
+      "wrong": [
+        "July 14",
+        "August 15",
+        "August 17"
+      ],
+      "explanation": "14 drops out (two months), and August would leave two dates."
+    }
+  },
+  {
+    "category": "Знаење и информација",
+    "question": "12 монети, една лажна (полесна или потешка). Колку најмалку мерења на теразии секогаш се доволни?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "6"
+    ],
+    "explanation": "24 можности, а три мерења даваат 27 исходи.",
+    "en": {
+      "question": "12 coins, one fake (lighter or heavier). What least number of balance weighings always suffices?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "6"
+      ],
+      "explanation": "24 possibilities, while three weighings give 27 outcomes."
+    }
+  },
+  {
+    "category": "Знаење и информација",
+    "question": "Замислен е број од 1 до 1000. Со колку прашања „да/не“ сигурно се погодува?",
+    "answer": "10",
+    "wrong": [
+      "100",
+      "500",
+      "20"
+    ],
+    "explanation": "2¹⁰ = 1024.",
+    "en": {
+      "question": "A number from 1 to 1000 is chosen. How many yes/no questions surely find it?",
+      "answer": "10",
+      "wrong": [
+        "100",
+        "500",
+        "20"
+      ],
+      "explanation": "2¹⁰ = 1024."
+    }
+  },
+  {
+    "category": "Знаење и информација",
+    "question": "1000 шишиња, едно отруено; отровот делува по еден ден. Колку најмалку испитни прачки се доволни за една рунда?",
+    "answer": "10",
+    "wrong": [
+      "1000",
+      "500",
+      "32"
+    ],
+    "explanation": "Секое шише добива бинарен код со 10 цифри.",
+    "en": {
+      "question": "1000 bottles, one poisoned; a test strip shows the result after a day. How many strips suffice in one round?",
+      "answer": "10",
+      "wrong": [
+        "1000",
+        "500",
+        "32"
+      ],
+      "explanation": "Each bottle gets a 10-digit binary code."
+    }
+  },
+  {
+    "category": "Сложени силогизми",
+    "question": "Сите A се B, ниту едно C не е B, некои D се C. Кој заклучок е сигурен?",
+    "answer": "Некои D не се A",
+    "wrong": [
+      "Ниту едно D не е A",
+      "Некои D се A",
+      "Сите C се D"
+    ],
+    "explanation": "Оние D што се C не се B, па не се ни A.",
+    "en": {
+      "question": "All A are B, no C is B, some D are C. Which conclusion is certain?",
+      "answer": "Some D are not A",
+      "wrong": [
+        "No D is A",
+        "Some D are A",
+        "All C are D"
+      ],
+      "explanation": "Those D that are C are not B, hence not A."
+    }
+  },
+  {
+    "category": "Сложени силогизми",
+    "question": "Кој силогизам е НЕвалиден?",
+    "answer": "Сите P се M; сите S се M; значи сите S се P",
+    "wrong": [
+      "Сите M се P; сите S се M; значи сите S се P",
+      "Ниту едно M не е P; сите S се M; значи ниту едно S не е P",
+      "Сите M се P; некои S се M; значи некои S се P"
+    ],
+    "explanation": "Средниот поим не е опфатен целосно.",
+    "en": {
+      "question": "Which syllogism is INvalid?",
+      "answer": "All P are M; all S are M; so all S are P",
+      "wrong": [
+        "All M are P; all S are M; so all S are P",
+        "No M is P; all S are M; so no S is P",
+        "All M are P; some S are M; so some S are P"
+      ],
+      "explanation": "The middle term is undistributed."
+    }
+  },
+  {
+    "category": "Сложени силогизми",
+    "question": "„Барем две третини од гостите јаделе риба, а барем половина десерт.“ Најмалку колкав дел ги јаделе двете?",
+    "answer": "1/6",
+    "wrong": [
+      "1/3",
+      "1/2",
+      "0"
+    ],
+    "explanation": "2/3 + 1/2 − 1.",
+    "en": {
+      "question": "\"At least two thirds of the guests ate fish and at least half had dessert.\" What least share had both?",
+      "answer": "1/6",
+      "wrong": [
+        "1/3",
+        "1/2",
+        "0"
+      ],
+      "explanation": "2/3 + 1/2 − 1."
+    }
+  },
+  {
+    "category": "Сложени силогизми",
+    "question": "„Сè што блеска не е злато“ (во значење: не е секое нешто што блеска злато). Кој исказ е еквивалентен?",
+    "answer": "Нешто што блеска не е злато",
+    "wrong": [
+      "Ниту едно нешто што блеска не е злато",
+      "Златото не блеска",
+      "Сè што е злато блеска"
+    ],
+    "explanation": "¬∀ = ∃¬.",
+    "en": {
+      "question": "\"Not all that glitters is gold.\" Which statement is equivalent?",
+      "answer": "Something that glitters is not gold",
+      "wrong": [
+        "Nothing that glitters is gold",
+        "Gold does not glitter",
+        "All gold glitters"
+      ],
+      "explanation": "¬∀ = ∃¬."
+    }
+  },
+  {
+    "category": "Сложени силогизми",
+    "question": "Луис Керол: „Бебињата се нелогични. Никој што може да скроти крокодил не е презрен. Нелогичните се презрени.“ Што следува?",
+    "answer": "Бебињата не може да скротат крокодил",
+    "wrong": [
+      "Бебињата се опасни",
+      "Крокодилите се логични",
+      "Презрените се бебиња"
+    ],
+    "explanation": "Бебе → нелогично → презрено → не кроти крокодил.",
+    "en": {
+      "question": "Lewis Carroll: \"Babies are illogical. Nobody who can manage a crocodile is despised. Illogical persons are despised.\" What follows?",
+      "answer": "Babies cannot manage crocodiles",
+      "wrong": [
+        "Babies are dangerous",
+        "Crocodiles are logical",
+        "The despised are babies"
+      ],
+      "explanation": "Baby → illogical → despised → cannot manage a crocodile."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Пет куќи (Ајнштајнова загатка): Норвежанецот живее во првата, до сината куќа. Која боја е втората?",
+    "answer": "Сина",
+    "wrong": [
+      "Црвена",
+      "Зелена",
+      "Бела"
+    ],
+    "explanation": "Првата куќа има само еден сосед.",
+    "en": {
+      "question": "Five houses (Einstein's riddle): the Norwegian lives in the first, next to the blue house. What colour is the second?",
+      "answer": "Blue",
+      "wrong": [
+        "Red",
+        "Green",
+        "White"
+      ],
+      "explanation": "The first house has only one neighbour."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Во истата загатка, зелената е веднаш лево од белата, газдата на зелената пие кафе, а во средната куќа се пие млеко. На кои места може да се зелена и бела?",
+    "answer": "4 и 5",
+    "wrong": [
+      "2 и 3",
+      "3 и 4",
+      "1 и 2"
+    ],
+    "explanation": "Втората е сина, а третата пие млеко, не кафе.",
+    "en": {
+      "question": "In the same riddle the green is immediately left of the white, the green owner drinks coffee and milk is drunk in the middle house. Where can green and white be?",
+      "answer": "4 and 5",
+      "wrong": [
+        "2 and 3",
+        "3 and 4",
+        "1 and 2"
+      ],
+      "explanation": "The second is blue, and the third drinks milk, not coffee."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "A, B, C, D, E на 5 места. A не е на крај, B е веднаш до C, D е на 1, E е на 5. На кое место НЕ може да е A?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "4",
+      "И 2 и 4"
+    ],
+    "explanation": "За B и C мора да останат две соседни места од 2, 3 и 4.",
+    "en": {
+      "question": "A, B, C, D, E take 5 places. A is not at an end, B is next to C, D is in 1 and E in 5. Where can A NOT be?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "4",
+        "Both 2 and 4"
+      ],
+      "explanation": "B and C need two adjacent places among 2, 3 and 4."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Колку можни редоследи има за A, B, C и D ако A е пред B и C е пред D?",
+    "answer": "6",
+    "wrong": [
+      "12",
+      "24",
+      "4"
+    ],
+    "explanation": "4! : 2 : 2.",
+    "en": {
+      "question": "How many orders of A, B, C and D are there if A is before B and C before D?",
+      "answer": "6",
+      "wrong": [
+        "12",
+        "24",
+        "4"
+      ],
+      "explanation": "4! ÷ 2 ÷ 2."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Турнир секој со секого: 4 тима, победа 3, нерешено 1 бод. Вкупно се освоени 16 бода. Колку натпревари биле нерешени?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "6 натпревари · 3 = 18; секое нерешено носи еден бод помалку.",
+    "en": {
+      "question": "A round robin of 4 teams: 3 points for a win, 1 for a draw. In total 16 points were earned. How many matches were drawn?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "6 matches · 3 = 18; every draw loses one point."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Четири лица минуваат мост ноќе со 1 ламба, по најмногу двајца: 1, 2, 5 и 10 мин. Кое е најкраткото вкупно време?",
+    "answer": "17 мин.",
+    "wrong": [
+      "19 мин.",
+      "18 мин.",
+      "15 мин."
+    ],
+    "explanation": "1+2 (2), 1 назад (1), 5+10 (10), 2 назад (2), 1+2 (2).",
+    "en": {
+      "question": "Four people cross a bridge at night with one lamp, at most two at a time: 1, 2, 5 and 10 min. What is the shortest total time?",
+      "answer": "17 min",
+      "wrong": [
+        "19 min",
+        "18 min",
+        "15 min"
+      ],
+      "explanation": "1+2 (2), 1 back (1), 5+10 (10), 2 back (2), 1+2 (2)."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Тројца мисионери и тројца канибали минуваат река со чамец за двајца; канибалите не смеат да бидат повеќе. Колку премини се потребни?",
+    "answer": "11",
+    "wrong": [
+      "9",
+      "7",
+      "13"
+    ],
+    "explanation": "Класична загатка со пребарување на состојби.",
+    "en": {
+      "question": "Three missionaries and three cannibals cross a river in a boat for two; cannibals must never outnumber. How many crossings are needed?",
+      "answer": "11",
+      "wrong": [
+        "9",
+        "7",
+        "13"
+      ],
+      "explanation": "A classic state-search puzzle."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "100 затвореници ги паѓаат капите во ред (црна или бела), последниот ги гледа сите. Со договор колку сигурно се спасуваат?",
+    "answer": "99",
+    "wrong": [
+      "50",
+      "100",
+      "98"
+    ],
+    "explanation": "Последниот ја кажува парноста на белите капи.",
+    "en": {
+      "question": "100 prisoners stand in line with black or white hats, the last seeing all in front. With a plan, how many are surely saved?",
+      "answer": "99",
+      "wrong": [
+        "50",
+        "100",
+        "98"
+      ],
+      "explanation": "The last one announces the parity of the white hats."
+    }
+  },
+  {
+    "category": "Игри и стратегии",
+    "question": "Пет пирати делат 100 златници; најстариот предлага, а потребна е барем половина од гласовите. Колку задржува најстариот?",
+    "answer": "98",
+    "wrong": [
+      "20",
+      "100",
+      "34"
+    ],
+    "explanation": "Со индукција: им дава по 1 на третиот и петтиот (98, 0, 1, 0, 1).",
+    "en": {
+      "question": "Five pirates split 100 coins; the eldest proposes and needs at least half the votes. How many does the eldest keep?",
+      "answer": "98",
+      "wrong": [
+        "20",
+        "100",
+        "34"
+      ],
+      "explanation": "By induction he gives 1 each to the third and fifth (98, 0, 1, 0, 1)."
+    }
+  },
+  {
+    "category": "Игри и стратегии",
+    "question": "Играчите наизменично додаваат 1 до 10; победува кој ќе каже 100. Кој број треба да го кажеш прв?",
+    "answer": "1",
+    "wrong": [
+      "10",
+      "5",
+      "9"
+    ],
+    "explanation": "Добитни се 1, 12, 23, …, 89, 100 (чекор 11).",
+    "en": {
+      "question": "Players alternately add 1 to 10; whoever says 100 wins. Which number should you say first?",
+      "answer": "1",
+      "wrong": [
+        "10",
+        "5",
+        "9"
+      ],
+      "explanation": "The winning numbers are 1, 12, 23, …, 89, 100 (step 11)."
+    }
+  },
+  {
+    "category": "Игри и стратегии",
+    "question": "Затворенички дилема: што е најдобро за секој поединечно, без оглед на другиот?",
+    "answer": "Да признае",
+    "wrong": [
+      "Да молчи",
+      "Да ја фрли паричката",
+      "Да чека"
+    ],
+    "explanation": "Признавањето доминира, иако за двајцата е подобро да молчат.",
+    "en": {
+      "question": "Prisoner's dilemma: what is best for each individually, whatever the other does?",
+      "answer": "To confess",
+      "wrong": [
+        "To stay silent",
+        "To toss a coin",
+        "To wait"
+      ],
+      "explanation": "Confessing dominates, although both would gain from silence."
+    }
+  },
+  {
+    "category": "Игри и стратегии",
+    "question": "Кога стратегиите на двајца играчи се Нешова рамнотежа?",
+    "answer": "Кога никој не добива со самостојна промена",
+    "wrong": [
+      "Кога двајцата добиваат најмногу можно",
+      "Кога играат исто",
+      "Кога збирот е нула"
+    ],
+    "explanation": "Затворениците што признаваат се во таква рамнотежа.",
+    "en": {
+      "question": "When are two players' strategies a Nash equilibrium?",
+      "answer": "When neither gains by changing alone",
+      "wrong": [
+        "When both get the most possible",
+        "When they play the same",
+        "When the sum is zero"
+      ],
+      "explanation": "Prisoners who both confess are in one."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Сведок вели „таксито беше сино“ и е точен во 80%. Во градот 15% се сини, 85% зелени. Колкава е шансата да било сино?",
+    "answer": "Околу 41%",
+    "wrong": [
+      "80%",
+      "15%",
+      "65%"
+    ],
+    "explanation": "0,12 / (0,12 + 0,17).",
+    "en": {
+      "question": "A witness says \"the taxi was blue\" and is right 80% of the time. In town 15% are blue, 85% green. What is the chance it was blue?",
+      "answer": "About 41%",
+      "wrong": [
+        "80%",
+        "15%",
+        "65%"
+      ],
+      "explanation": "0.12 / (0.12 + 0.17)."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "„ДНК-совпаѓање има шанса 1 на милион, значи шансата да е невин е 1 на милион.“ Како се вика грешката?",
+    "answer": "Обвинителска заблуда",
+    "wrong": [
+      "Заблуда на коцкарот",
+      "Лажна дилема",
+      "Кружен доказ"
+    ],
+    "explanation": "Во земја со 10 милиони жители се очекуваат уште 10 совпаѓања.",
+    "en": {
+      "question": "\"A DNA match has a 1 in a million chance, so the chance of innocence is 1 in a million.\" What is this error?",
+      "answer": "The prosecutor's fallacy",
+      "wrong": [
+        "The gambler's fallacy",
+        "A false dilemma",
+        "Circular reasoning"
+      ],
+      "explanation": "In a country of 10 million, 10 more matches are expected."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Авионите што се вратиле имаат дупки на крилата. Каде треба да се засили оклопот (Валд)?",
+    "answer": "Каде што нема дупки",
+    "wrong": [
+      "На крилата",
+      "Секаде подеднакво",
+      "Никаде"
+    ],
+    "explanation": "Погодените на другите места не се вратиле.",
+    "en": {
+      "question": "Returning bombers have holes in their wings. Where should armour be added (Wald)?",
+      "answer": "Where there are no holes",
+      "wrong": [
+        "On the wings",
+        "Evenly everywhere",
+        "Nowhere"
+      ],
+      "explanation": "Those hit elsewhere did not return."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Детектив: „Кучето не лаеше ноќта.“ Што заклучува Шерлок Холмс?",
+    "answer": "Кучето го познавало посетителот",
+    "wrong": [
+      "Кучето било болно",
+      "Никој не влегол",
+      "Кучето спиело длабоко"
+    ],
+    "explanation": "И отсуството на настан е доказ.",
+    "en": {
+      "question": "Detective: \"The dog did nothing in the night-time.\" What does Sherlock Holmes conclude?",
+      "answer": "The dog knew the visitor",
+      "wrong": [
+        "The dog was ill",
+        "Nobody came",
+        "The dog slept deeply"
+      ],
+      "explanation": "The absence of an event is evidence too."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Окамов брич советува од две објаснувања со иста моќ да се избере:",
+    "answer": "поедноставното",
+    "wrong": [
+      "посложеното",
+      "поновото",
+      "поинтересното"
+    ],
+    "explanation": "Помалку непотребни претпоставки.",
+    "en": {
+      "question": "Occam's razor advises choosing, of two equally good explanations:",
+      "answer": "the simpler one",
+      "wrong": [
+        "the more complex one",
+        "the newer one",
+        "the more interesting one"
+      ],
+      "explanation": "Fewer unnecessary assumptions."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Тврдење што не може да се побие со никаков можен доказ, според Попер:",
+    "answer": "не е научно",
+    "wrong": [
+      "е докажано",
+      "е закон",
+      "е најсигурно"
+    ],
+    "explanation": "Научните теории мора да бидат проверливи.",
+    "en": {
+      "question": "A claim that no possible evidence could refute is, for Popper:",
+      "answer": "not scientific",
+      "wrong": [
+        "proven",
+        "a law",
+        "the most certain"
+      ],
+      "explanation": "Scientific theories must be testable."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Во која постапка се оди од крајот на играта наназад за да се најдат добитните позиции?",
+    "answer": "Ретроградна анализа",
+    "wrong": [
+      "Случајно пребарување",
+      "Земање примерок",
+      "Индуктивно мерење"
+    ],
+    "explanation": "Позиција е губитна ако сите потези водат во добитна за противникот.",
+    "en": {
+      "question": "Which method works from the end of a game backwards to find the winning positions?",
+      "answer": "Retrograde analysis",
+      "wrong": [
+        "Random search",
+        "Sampling",
+        "Inductive measurement"
+      ],
+      "explanation": "A position is losing if every move leads to a winning one for the opponent."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Куп од 10 монети; може да се земе 1, 3 или 4; победува последниот што зема. Дали првиот играч победува?",
+    "answer": "Да, ако земе 1 или 3",
+    "wrong": [
+      "Не, 10 е губитна позиција",
+      "Да, само ако земе 4",
+      "Не може да се одреди"
+    ],
+    "explanation": "Губитни позиции се 0, 2, 7 и 9; од 10 се оди на 9 или 7.",
+    "en": {
+      "question": "A pile of 10 coins; one may take 1, 3 or 4; the last to take wins. Does the first player win?",
+      "answer": "Yes, by taking 1 or 3",
+      "wrong": [
+        "No, 10 is a losing position",
+        "Yes, only by taking 4",
+        "It cannot be determined"
+      ],
+      "explanation": "Losing positions are 0, 2, 7 and 9; from 10 go to 9 or 7."
+    }
+  },
+  {
+    "category": "Логички парадокси",
+    "question": "Ахил никогаш не ја стигнува желката, тврди Зенон. Што покажува математиката?",
+    "answer": "Збирот на бесконечно многу интервали може да е конечен",
+    "wrong": [
+      "Желката е побрза",
+      "Движењето е невозможно",
+      "Времето застанува"
+    ],
+    "explanation": "Геометриски ред со количник помал од 1 има конечен збир.",
+    "en": {
+      "question": "Zeno claims that Achilles never catches the tortoise. What does mathematics show?",
+      "answer": "Infinitely many intervals can have a finite sum",
+      "wrong": [
+        "The tortoise is faster",
+        "Motion is impossible",
+        "Time stops"
+      ],
+      "explanation": "A geometric series with ratio below 1 has a finite sum."
+    }
+  },
+  {
+    "category": "Логички парадокси",
+    "question": "Крокодил го зема детето и ветува дека ќе го врати ако родителот погоди што ќе стори. Родителот: „Нема да го вратиш.“ Што следува?",
+    "answer": "Секоја постапка го крши ветувањето",
+    "wrong": [
+      "Крокодилот мора да го врати",
+      "Крокодилот смее да го задржи",
+      "Родителот згрешил"
+    ],
+    "explanation": "Ако го врати, погодувањето е погрешно; ако не го врати, точно е.",
+    "en": {
+      "question": "A crocodile takes a child and promises to return it if the parent guesses what it will do. The parent: \"You will not return it.\" What follows?",
+      "answer": "Either action breaks the promise",
+      "wrong": [
+        "It must return the child",
+        "It may keep the child",
+        "The parent guessed wrong"
+      ],
+      "explanation": "If returned, the guess is wrong; if not, the guess is right."
+    }
+  },
+  {
+    "category": "Логички парадокси",
+    "question": "Протагора ќе добие плата кога ученикот ќе ја добие првата парница. Ученикот не работи, па Протагора го тужи. Зошто е тоа парадокс?",
+    "answer": "И пресудата и договорот водат до спротивни обврски",
+    "wrong": [
+      "Судот не постои",
+      "Ученикот е постар",
+      "Платата е премала"
+    ],
+    "explanation": "Ако ученикот победи, според договорот плаќа; според пресудата не плаќа.",
+    "en": {
+      "question": "Protagoras is paid when his pupil wins a first case. The pupil takes none, so Protagoras sues him. Why is it a paradox?",
+      "answer": "The verdict and the contract demand opposite things",
+      "wrong": [
+        "There is no court",
+        "The pupil is older",
+        "The fee is too small"
+      ],
+      "explanation": "If the pupil wins, the contract says pay and the verdict says do not."
+    }
+  },
+  {
+    "category": "Логички парадокси",
+    "question": "„Едно зрно не е куп. Ако n зрна не се куп, ни n + 1 не се.“ Што ја прави оваа низа проблематична?",
+    "answer": "Поимот „куп“ нема јасна граница",
+    "wrong": [
+      "Зрната се различни",
+      "Индукцијата не важи за зрна",
+      "Бројот на зрна е непарен"
+    ],
+    "explanation": "Сорит — парадокс на нејасните поими.",
+    "en": {
+      "question": "\"One grain is not a heap. If n grains are not a heap, neither are n + 1.\" What makes this chain problematic?",
+      "answer": "The term \"heap\" has no sharp boundary",
+      "wrong": [
+        "The grains differ",
+        "Induction does not apply to grains",
+        "The number of grains is odd"
+      ],
+      "explanation": "The sorites, a paradox of vague terms."
+    }
+  },
+  {
+    "category": "Логички парадокси",
+    "question": "Капетанот ги менува една по една сите штици на бродот. Кое прашање го поставува бродот на Тезеј?",
+    "answer": "Дали предметот останува ист по замена на деловите",
+    "wrong": [
+      "Колку чинат штиците",
+      "Дали бродот ќе потоне",
+      "Кој е сопственик"
+    ],
+    "explanation": "Парадокс за идентитетот.",
+    "en": {
+      "question": "A captain replaces every plank of his ship one by one. What question does the Ship of Theseus raise?",
+      "answer": "Whether an object stays the same after its parts are replaced",
+      "wrong": [
+        "What the planks cost",
+        "Whether the ship will sink",
+        "Who owns it"
+      ],
+      "explanation": "A paradox about identity."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Петмина на пет места (1–5): B не е на 1 ниту на 5; C е веднаш десно од B; A е лево од B; D е на 5. На кое место е E, ако A не е на 1?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "3",
+      "4"
+    ],
+    "explanation": "Редослед: E, A, B, C, D.",
+    "en": {
+      "question": "Five people take places 1–5: B is at neither 1 nor 5; C is immediately right of B; A is left of B; D is at 5. Where is E if A is not at 1?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "3",
+        "4"
+      ],
+      "explanation": "The order is E, A, B, C, D."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Секој од 4 шахисти игра со секого. А има 3 победи, Б 2, а В и Г ист број. Немало нерешени. Колку победи има В?",
+    "answer": "Не е можно ова да се случи",
+    "wrong": [
+      "1",
+      "0",
+      "2"
+    ],
+    "explanation": "Има 6 партии: 3 + 2 = 5 остава 1 победа, што не се дели на два еднакви цели броја.",
+    "en": {
+      "question": "Each of 4 chess players plays every other. A has 3 wins, B 2, and C and D the same number. There were no draws. How many wins does C have?",
+      "answer": "This situation is impossible",
+      "wrong": [
+        "1",
+        "0",
+        "2"
+      ],
+      "explanation": "There are 6 games: 3 + 2 = 5 leaves 1 win, which cannot be split equally."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Во кутија има 10 пара црни и 10 пара бели ракавици. Колку најмалку се вадат во темно за сигурен пар (лева и десна) од иста боја?",
+    "answer": "21",
+    "wrong": [
+      "3",
+      "11",
+      "20"
+    ],
+    "explanation": "Може да се извлечат 20 само леви: 10 црни и 10 бели.",
+    "en": {
+      "question": "A box has 10 pairs of black and 10 pairs of white gloves. How many must be taken in the dark for a sure pair (left and right) of one colour?",
+      "answer": "21",
+      "wrong": [
+        "3",
+        "11",
+        "20"
+      ],
+      "explanation": "You could draw 20 lefts only: 10 black and 10 white."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Две јажиња горат нерамномерно по точно 60 минути. Како се мерат 45 минути?",
+    "answer": "Едното се пали од двата краја, другото од еден",
+    "wrong": [
+      "Едното се сече на четири",
+      "Се палат по ред",
+      "Се преклопуваат на половина"
+    ],
+    "explanation": "По 30 мин. второто се пали и од другиот крај: уште 15 мин.",
+    "en": {
+      "question": "Two ropes burn unevenly, each for exactly 60 minutes. How are 45 minutes measured?",
+      "answer": "Light one at both ends and the other at one",
+      "wrong": [
+        "Cut one into four",
+        "Light them in turn",
+        "Fold them in half"
+      ],
+      "explanation": "After 30 min light the second rope's other end: 15 more minutes."
+    }
+  },
+  {
+    "category": "Загатки со повеќе услови",
+    "question": "Бројот на собата има три различни цифри со збир 5 и нема нула. Кој е?",
+    "answer": "Нема таков број",
+    "wrong": [
+      "131",
+      "140",
+      "122"
+    ],
+    "explanation": "Три различни цифри без нула имаат збир најмалку 6.",
+    "en": {
+      "question": "A room number has three different digits with sum 5 and contains no zero. What is it?",
+      "answer": "No such number exists",
+      "wrong": [
+        "131",
+        "140",
+        "122"
+      ],
+      "explanation": "Three different non-zero digits sum to at least 6."
+    }
+  },
+  {
+    "category": "Знаење и информација",
+    "question": "Двајца играчи добиваат соседни природни броеви (на пр. 4 и 5) и ги гледаат само своите. „Не го знам твојот.“ „Ни јас.“ „Сега го знам!“ Што го овозможува тоа?",
+    "answer": "Секое „не знам“ исклучува по една можност",
+    "wrong": [
+      "Погодуваат случајно",
+      "Броевите се исти",
+      "Гледаат во картата на другиот"
+    ],
+    "explanation": "По првото „не знам“ отпаѓа бројот 1.",
+    "en": {
+      "question": "Two players get consecutive natural numbers (e.g. 4 and 5) and see only their own. \"I don't know yours.\" \"Nor do I.\" \"Now I know!\" What makes this possible?",
+      "answer": "Each \"I don't know\" rules something out",
+      "wrong": [
+        "They guess at random",
+        "The numbers are equal",
+        "They peek at the other's card"
+      ],
+      "explanation": "The first \"I don't know\" rules out the number 1."
+    }
+  },
+  {
+    "category": "Знаење и информација",
+    "question": "Тројца го делат тајниот код така што само двајца заедно можат да го откријат. Како се вика таквата постапка?",
+    "answer": "Делење тајна",
+    "wrong": [
+      "Цезарова шифра",
+      "Јавен клуч",
+      "Хеширање"
+    ],
+    "explanation": "На пример, права низ две точки (Шамир).",
+    "en": {
+      "question": "A secret code is split among three people so that any two together can recover it. What is this called?",
+      "answer": "Secret sharing",
+      "wrong": [
+        "A Caesar cipher",
+        "A public key",
+        "Hashing"
+      ],
+      "explanation": "For example a line through two points (Shamir)."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Тест открива 99% од лажните банкноти, а погрешно означува 1% од вистинските. Лажна е 1 на 1000. Колкав дел од означените се навистина лажни?",
+    "answer": "Околу 9%",
+    "wrong": [
+      "99%",
+      "Околу 50%",
+      "Околу 90%"
+    ],
+    "explanation": "0,00099 / (0,00099 + 0,00999).",
+    "en": {
+      "question": "A detector catches 99% of fake notes and wrongly flags 1% of real ones. One in 1000 is fake. What share of flagged notes is really fake?",
+      "answer": "About 9%",
+      "wrong": [
+        "99%",
+        "About 50%",
+        "About 90%"
+      ],
+      "explanation": "0.00099 / (0.00099 + 0.00999)."
+    }
+  },
+  {
+    "category": "Анализа на докази",
+    "question": "Два независни сведоци, секој точен во 80%, велат исто. Пред тоа шансите биле 50:50. Колкава е сега веројатноста да се во право?",
+    "answer": "Околу 94%",
+    "wrong": [
+      "80%",
+      "64%",
+      "96%"
+    ],
+    "explanation": "0,64 / (0,64 + 0,04).",
+    "en": {
+      "question": "Two independent witnesses, each right 80% of the time, agree. The prior odds were 50:50. What is now the chance they are right?",
+      "answer": "About 94%",
+      "wrong": [
+        "80%",
+        "64%",
+        "96%"
+      ],
+      "explanation": "0.64 / (0.64 + 0.04)."
+    }
+  }
+]

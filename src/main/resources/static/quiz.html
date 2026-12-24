@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знајко</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+<main class="quiz-shell">
+  <div class="container narrow" id="app"></div>
+</main>
+
+<script src="js/icons.js"></script>
+<script src="js/i18n/mk.js"></script>
+<script src="js/i18n/en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/api.js"></script>
+<script src="js/chat.js"></script>
+<script>
+  initPage({ active: 'courses' });
+  setPageTitle(t('quiz.quiz'));
+  const app = document.getElementById('app');
+  let attemptId = param('attempt');
+  let stopTimer = null;
+  let keyHandler = null;
+
+  function askZnajko(attemptQuestionId, questionText) {
+    openChat(plain(questionText),
+      () => api('/api/chat/attempt/' + attemptQuestionId),
+      msg => api('/api/chat/attempt/' + attemptQuestionId, { method: 'POST', body: { message: msg } }));
+  }
+
+  function setKeys(handler) {
+    if (keyHandler) document.removeEventListener('keydown', keyHandler);
+    keyHandler = handler;
+    if (handler) document.addEventListener('keydown', handler);
+  }
+
+  function showError(title, message) {
+    app.innerHTML = '';
+    app.append(h('div', { class: 'state-box error mt-lg' },
+      h('div', { class: 'state-icon' }, icon('alert', { size: 28 })),
+      h('h3', {}, title),
+      h('p', { class: 'text-muted' }, message),
+      h('a', { class: 'btn btn-primary', href: 'index.html#courses' }, icon('arrowLeft', { size: 16 }), t('nav.backToCourses'))));
+  }
+
+  async function init() {
+    if (!Auth.require()) return;
+    app.append(loadingBlock(t('quiz.preparing')));
+    try {
+      if (!attemptId) {
+        const levelId = Number(param('level'));
+        if (!levelId) { location.href = 'index.html'; return; }
+        const started = await api('/api/attempts', { method: 'POST', body: { levelId } });
+        attemptId = started.attemptId;
+        // со ова refresh го продолжува истиот квиз
+        history.replaceState(null, '', 'quiz.html?attempt=' + attemptId);
+      }
+      await loadCurrent();
+    } catch (e) {
+      showError(t('quiz.cannotStart'), errorText(e));
+    }
+  }
+
+  async function loadCurrent() {
+    try {
+      const q = await api('/api/attempts/' + attemptId + '/current');
+      if (q.finished) return showResult();
+      showQuestion(q);
+    } catch (e) {
+      showError(t('quiz.cannotLoad'), errorText(e));
+    }
+  }
+
+  function showQuestion(q) {
+    setPageTitle(t('common.question', { n: q.index }), q.quizName);
+    let answered = false;
+    const where = joinTexts(' · ', q.topicName, q.quizName, q.levelName);
+    const ring = timerRing(64);
+    const tiles = q.options.map((o, i) =>
+      h('button', { class: 'option o' + i, onclick: () => submit(o.id, i), 'aria-label': joinTexts(': ', letter(i), plain(o.text)) },
+        h('span', { class: 'letter' }, letter(i)), h('span', { class: 'text' }, rich(o.text))));
+    const scoreValue = h('span', {}, q.score);
+    const scoreChip = h('span', { class: 'score-chip', title: t('quiz.totalPoints') }, icon('star', { size: 18 }), scoreValue);
+    const steps = h('div', { class: 'steps', 'aria-hidden': 'true' },
+      Array.from({ length: q.total }, (_, i) => h('span', { class: i < q.index - 1 ? 'done' : i === q.index - 1 ? 'current' : '' })));
+    const feedbackSlot = h('div', { 'aria-live': 'polite' });
+    const hint = h('div', { class: 'kbd-hint' }, t('quiz.keysHint'), h('kbd', {}, '1'), '–', h('kbd', {}, String(q.options.length)));
+
+    app.innerHTML = '';
+    app.append(
+      h('div', { class: 'quiz-header' },
+        h('div', { class: 'info' },
+          h('div', { class: 'quiz-title', title: where },
+            icon('book', { size: 15 }), where),
+          h('div', { class: 'quiz-count' }, t('common.questionOf', { n: q.index, total: q.total }))),
+        h('span', { class: 'spacer' }),
+        scoreChip,
+        ring.el),
+      steps,
+      h('div', { class: 'card question-card' },
+        q.category ? h('span', { class: 'badge badge-soft' }, loc(q.category)) : null,
+        h('h1', { class: 'question-text' }, rich(q.text))),
+      h('div', { class: 'options' }, tiles),
+      hint,
+      feedbackSlot);
+
+    stopTimer = startTimer(ring, Date.now() + q.remainingMs, q.timeLimitSeconds * 1000, () => submit(null, -1));
+    setKeys(e => {
+      const n = Number(e.key);
+      if (n >= 1 && n <= q.options.length) submit(q.options[n - 1].id, n - 1);
+    });
+
+    async function submit(optionId, index) {
+      if (answered) return;
+      answered = true;
+      if (stopTimer) stopTimer();
+      setKeys(null);
+      tiles.forEach(t => t.disabled = true);
+      if (index >= 0) tiles[index].classList.add('selected');
+      let r;
+      try {
+        r = await api('/api/attempts/' + attemptId + '/answer', {
+          method: 'POST', body: { attemptQuestionId: q.attemptQuestionId, optionId }
+        });
+      } catch (e) {
+        toast(errorText(e), 'error');
+        return loadCurrent();
+      }
+
+      q.options.forEach((o, i) => {
+        const tile = tiles[i];
+        tile.classList.remove('selected');
+        if (o.id === r.correctOptionId) {
+          tile.classList.add('correct');
+          tile.append(h('span', { class: 'mark' }, icon('check', { size: 16, stroke: 3 })));
+        } else if (o.id === r.selectedOptionId) {
+          tile.classList.add('wrong');
+          tile.append(h('span', { class: 'mark' }, icon('x', { size: 16, stroke: 3 })));
+        } else {
+          tile.classList.add('dim');
+        }
+      });
+
+      const current = steps.children[q.index - 1];
+      if (current) current.className = r.correct ? 'ok' : 'bad';
+      scoreValue.textContent = r.totalScore;
+      if (r.points) { scoreChip.classList.remove('bump'); void scoreChip.offsetWidth; scoreChip.classList.add('bump'); }
+
+      const timedOut = r.timedOut && !r.selectedOptionId;
+      const kind = r.correct ? 'good' : timedOut ? 'timeout' : 'bad';
+      const title = r.correct ? t('quiz.right', { points: t('unit.points', { n: r.points }) }) : timedOut ? t('quiz.timeUp') : t('quiz.wrong');
+      const correctText = (q.options.find(o => o.id === r.correctOptionId) || {}).text;
+      const nextBtn = h('button', { class: 'btn btn-primary', onclick: () => r.finished ? showResult() : loadCurrent() },
+        r.finished ? t('quiz.seeResult') : t('common.nextQuestion'), icon('arrowRight', { size: 18 }));
+
+      hint.innerHTML = '';
+      hint.append(t('quiz.pressEnter'), h('kbd', {}, 'Enter'), r.finished ? t('quiz.enterResult') : t('quiz.enterNext'));
+      feedbackSlot.append(h('div', { class: 'feedback ' + kind },
+        h('div', { class: 'feedback-icon' }, icon(kind === 'good' ? 'check' : kind === 'timeout' ? 'hourglass' : 'x', { size: 22, stroke: 2.5 })),
+        h('div', { class: 'body' },
+          h('h3', {}, title),
+          !r.correct && correctText ? h('p', {}, t('common.correctAnswer'), ' ', h('span', { class: 'answer' }, rich(correctText))) : null,
+          r.explanation ? h('p', { class: 'text-muted' }, rich(r.explanation)) : null,
+          h('div', { class: 'actions' },
+            nextBtn,
+            h('button', { class: 'btn btn-secondary', onclick: () => askZnajko(q.attemptQuestionId, q.text) },
+              icon('sparkles', { size: 16 }), t('common.askZnajko'))))));
+      nextBtn.focus({ preventScroll: true });
+      feedbackSlot.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      setKeys(e => { if (e.key === 'Enter' && !document.querySelector('.chat-backdrop')) { e.preventDefault(); nextBtn.click(); } });
+    }
+  }
+
+  async function showResult() {
+    setKeys(null);
+    app.innerHTML = '';
+    app.append(loadingBlock(t('quiz.calculating')));
+    let r;
+    try {
+      r = await api('/api/attempts/' + attemptId + '/result');
+    } catch (e) {
+      return showError(t('quiz.resultError'), errorText(e));
+    }
+    setPageTitle(t('quiz.resultTitle', { percent: r.percent }), r.quizName);
+
+    const wrong = r.items.filter(i => !i.correct && i.selectedOptionId).length;
+    const timeouts = r.items.filter(i => !i.correct && !i.selectedOptionId).length;
+    const incorrect = r.total - r.correctCount;
+    const tone = r.passed ? 'success' : r.percent >= r.passPercent / 2 ? 'warning' : 'danger';
+    const courseLink = 'course.html?course=' + r.topicId;
+    const quizLink = courseLink + '&quiz=' + encodeURIComponent(r.quizSlug || r.quizId);
+
+    let title, message;
+    if (r.passed && r.nextLevelId) {
+      title = t('quiz.passedTitle');
+      message = t('quiz.passedText', { level: r.nextLevelName });
+    } else if (r.passed) {
+      title = t('quiz.finishedTitle');
+      message = t('quiz.finishedText', { quiz: r.quizName, course: r.topicName });
+    } else {
+      title = r.percent >= r.passPercent / 2 ? t('quiz.almostTitle') : t('quiz.failedTitle');
+      message = t('quiz.failedText', { percent: r.passPercent });
+    }
+
+    const actions = h('div', { class: 'result-actions' });
+    if (r.passed && r.nextLevelId && r.nextLevelUnlocked) {
+      actions.append(h('a', { class: 'btn btn-primary', href: 'quiz.html?level=' + r.nextLevelId },
+        t('quiz.nextLevel', { name: r.nextLevelName }), icon('arrowRight', { size: 18 })));
+    }
+    actions.append(
+      h('a', { class: 'btn ' + (r.passed ? 'btn-secondary' : 'btn-primary'), href: 'quiz.html?level=' + r.levelId }, icon('refresh', { size: 16 }), t('common.retry')),
+      h('a', { class: 'btn btn-secondary', href: quizLink }, icon('layers', { size: 16 }), t('quiz.otherLevel')));
+
+    const stat = (toneCls, ic, value, label, sub) => h('div', { class: 'card stat tone-' + toneCls },
+      h('div', { class: 'stat-icon' }, icon(ic, { size: 22 })),
+      h('div', {}, h('div', { class: 'stat-value' }, value), h('div', { class: 'stat-label' }, label),
+        sub ? h('div', { class: 'stat-sub' }, sub) : null));
+
+    const maxPoints = Math.max(1, ...r.items.map(i => i.points));
+    const bars = r.items.map(item => {
+      const status = item.correct ? 'correct' : item.selectedOptionId ? 'wrong' : 'timeout';
+      const fill = h('div', { class: 'fill' });
+      const height = item.correct ? Math.max(12, Math.round(item.points / maxPoints * 100)) : 6;
+      requestAnimationFrame(() => requestAnimationFrame(() => { fill.style.height = height + '%'; }));
+      return h('div', { class: 'bar ' + status, 
+          title: t({ correct: 'quiz.barCorrect', wrong: 'quiz.barWrong', timeout: 'quiz.barTimeout' }[status],
+            { n: item.index, points: t('unit.points', { n: item.points }) }) },
+        h('div', { class: 'track' }, fill), h('small', {}, item.index));
+    });
+
+    app.innerHTML = '';
+    app.append(
+      h('nav', { class: 'breadcrumb', 'aria-label': t('common.breadcrumb') },
+        h('a', { href: 'index.html' }, t('common.courses')), icon('chevronRight', { size: 14 }),
+        h('a', { href: courseLink }, loc(r.topicName)), icon('chevronRight', { size: 14 }),
+        h('a', { href: quizLink }, loc(r.quizName)), icon('chevronRight', { size: 14 }),
+        h('span', { class: 'current' }, t('quiz.resultCrumb', { level: r.levelName }))),
+      h('section', { class: 'card result-hero' },
+        progressRing(r.percent, { size: 156, stroke: 14, cls: tone,
+          label: h('span', {}, r.percent + '%', h('small', {}, t('quiz.accuracy'))) }),
+        h('div', {},
+          h('div', { class: 'result-user' }, myAvatar(), h('span', { class: 'strong' }, Auth.user.username)),
+          h('span', { class: 'badge ' + (r.passed ? 'badge-success' : 'badge-warning') },
+            icon(r.passed ? 'award' : 'target', { size: 14 }),
+            t(r.passed ? 'quiz.badgePassed' : 'quiz.badgeNeeded', { percent: r.passPercent, quiz: r.quizName, level: r.levelName })),
+          h('h1', {}, title),
+          h('p', {}, message),
+          actions)),
+      h('div', { class: 'result-stats' },
+        stat('amber', 'star', r.score, t('quiz.statPoints'), r.correctCount ? t('quiz.statPointsSub', { n: Math.round(r.score / r.correctCount) }) : null),
+        stat('success', 'checkCircle', r.correctCount + ' / ' + r.total, t('quiz.statCorrect')),
+        stat('danger', 'xCircle', incorrect, t('quiz.statWrong'), timeouts ? t('quiz.statWrongSub', { timeouts, wrong }) : null),
+        stat('sky', 'clock', formatDuration(r.timeSpentSeconds), t('quiz.statTime'), r.total ? t('quiz.statTimeSub', { s: Math.round(r.timeSpentSeconds / r.total) }) : null)),
+      h('section', { class: 'card chart-card' },
+        h('div', { class: 'chart-head' },
+          h('div', {}, h('h3', { class: 'card-title' }, t('quiz.pointsChart')), h('p', { class: 'text-muted small', style: 'margin:0' }, t('quiz.pointsChartHint'))),
+          h('div', { class: 'chart-legend' },
+            h('span', {}, h('i', { class: 'legend-dot', style: 'background:var(--success)' }), t('review.correct')),
+            h('span', {}, h('i', { class: 'legend-dot', style: 'background:var(--danger-200)' }), t('quiz.wrong')),
+            h('span', {}, h('i', { class: 'legend-dot', style: 'background:var(--border-strong)' }), t('review.timeout')))),
+        h('div', { class: 'bar-chart', role: 'img', 'aria-label': t('quiz.pointsChart') }, bars)),
+      h('section', { class: 'section' },
+        h('div', { class: 'section-head' },
+          h('div', {}, h('h2', {}, t('review.title')),
+            h('p', { class: 'text-muted' }, t('review.hint')))),
+        h('div', { class: 'review-list' },
+          r.items.map(item => reviewItem(item, it => askZnajko(it.refId, it.text))))));
+    window.scrollTo({ top: 0 });
+  }
+
+  init();
+</script>
+</body>
+</html>

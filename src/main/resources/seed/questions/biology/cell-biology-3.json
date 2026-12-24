@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Клеточен циклус",
+    "question": "Кој е точниот редослед на клеточниот циклус?",
+    "answer": "G1, S, G2, M",
+    "wrong": [
+      "S, G1, M, G2",
+      "G2, S, G1, M",
+      "M, S, G1, G2"
+    ],
+    "explanation": "S е синтеза на ДНК, M е делба.",
+    "en": {
+      "question": "What is the correct order of the cell cycle?",
+      "answer": "G1, S, G2, M",
+      "wrong": [
+        "S, G1, M, G2",
+        "G2, S, G1, M",
+        "M, S, G1, G2"
+      ],
+      "explanation": "S is DNA synthesis, M is division."
+    }
+  },
+  {
+    "category": "Клеточен циклус",
+    "question": "Клетка во G1 има 6 pg ДНК. Колку има во G2?",
+    "answer": "12 pg",
+    "wrong": [
+      "6 pg",
+      "3 pg",
+      "24 pg"
+    ],
+    "explanation": "ДНК е удвоена во S-фазата.",
+    "en": {
+      "question": "A cell in G1 has 6 pg of DNA. How much does it have in G2?",
+      "answer": "12 pg",
+      "wrong": [
+        "6 pg",
+        "3 pg",
+        "24 pg"
+      ],
+      "explanation": "DNA doubled in S phase."
+    }
+  },
+  {
+    "category": "Клеточен циклус",
+    "question": "Човечка клетка во метафаза на митоза има колку хроматиди?",
+    "answer": "92",
+    "wrong": [
+      "46",
+      "23",
+      "184"
+    ],
+    "explanation": "46 хромозоми по 2 хроматиди.",
+    "en": {
+      "question": "How many chromatids does a human cell have in mitotic metaphase?",
+      "answer": "92",
+      "wrong": [
+        "46",
+        "23",
+        "184"
+      ],
+      "explanation": "46 chromosomes with 2 chromatids each."
+    }
+  },
+  {
+    "category": "Клеточен циклус",
+    "question": "Колку хромозоми има човечка клетка по првата мејотска делба?",
+    "answer": "23, секој со две хроматиди",
+    "wrong": [
+      "46, секој со две хроматиди",
+      "23, секој со една хроматида",
+      "92"
+    ],
+    "explanation": "Втората делба ги раздвојува хроматидите.",
+    "en": {
+      "question": "How many chromosomes has a human cell after meiosis I?",
+      "answer": "23, each with two chromatids",
+      "wrong": [
+        "46, each with two chromatids",
+        "23, each with one chromatid",
+        "92"
+      ],
+      "explanation": "Meiosis II separates the chromatids."
+    }
+  },
+  {
+    "category": "Клеточен циклус",
+    "question": "Кои протеини заедно ја движат клетката низ циклусот?",
+    "answer": "Циклини и CDK",
+    "wrong": [
+      "Актин и миозин",
+      "Хистони и тубулин",
+      "Колаген и кератин"
+    ],
+    "explanation": "Нобелова награда за 2001 година.",
+    "en": {
+      "question": "Which proteins together drive a cell through the cycle?",
+      "answer": "Cyclins and CDKs",
+      "wrong": [
+        "Actin and myosin",
+        "Histones and tubulin",
+        "Collagen and keratin"
+      ],
+      "explanation": "The 2001 Nobel Prize."
+    }
+  },
+  {
+    "category": "Клеточен циклус",
+    "question": "Контролната точка на вретеното проверува дали:",
+    "answer": "сите хромозоми се врзани за нишките",
+    "wrong": [
+      "има доволно гликоза",
+      "мембраната е цела",
+      "има вирус"
+    ],
+    "explanation": "Дотогаш анафазата чека.",
+    "en": {
+      "question": "The spindle checkpoint tests whether:",
+      "answer": "all chromosomes are attached to fibres",
+      "wrong": [
+        "there is enough glucose",
+        "the membrane is intact",
+        "a virus is present"
+      ],
+      "explanation": "Anaphase waits until then."
+    }
+  },
+  {
+    "category": "Клеточен циклус",
+    "question": "Клетка што трајно престанала да се дели е во фаза:",
+    "answer": "G0",
+    "wrong": [
+      "S",
+      "G2",
+      "M"
+    ],
+    "explanation": "На пример, повеќето неврони.",
+    "en": {
+      "question": "A cell that has stopped dividing is in:",
+      "answer": "G0",
+      "wrong": [
+        "S",
+        "G2",
+        "M"
+      ],
+      "explanation": "For example most neurons."
+    }
+  },
+  {
+    "category": "Клеточен циклус",
+    "question": "Таксолот е лек против рак бидејќи:",
+    "answer": "ги стабилизира микротубулите и ја запира митозата",
+    "wrong": [
+      "ја раствора ДНК",
+      "го блокира рибозомот",
+      "ја гаси митохондријата"
+    ],
+    "explanation": "Колхицинот, обратно, го спречува нивното создавање.",
+    "en": {
+      "question": "Taxol works against cancer because it:",
+      "answer": "stabilises microtubules and stops mitosis",
+      "wrong": [
+        "dissolves DNA",
+        "blocks the ribosome",
+        "shuts the mitochondrion"
+      ],
+      "explanation": "Colchicine instead prevents them forming."
+    }
+  },
+  {
+    "category": "Клеточен циклус",
+    "question": "Хејфликовата граница е:",
+    "answer": "бројот делби пред клетката да престане",
+    "wrong": [
+      "најголемата големина на клетка",
+      "должината на аксон",
+      "температурата на умирање"
+    ],
+    "explanation": "Околу 50 делби, поради теломерите.",
+    "en": {
+      "question": "The Hayflick limit is:",
+      "answer": "the number of divisions before a cell stops",
+      "wrong": [
+        "the largest cell size",
+        "the length of an axon",
+        "the death temperature"
+      ],
+      "explanation": "About 50 divisions, due to telomeres."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Ако јон има поголема концентрација надвор, но внатрешноста е понегативна, катјонот:",
+    "answer": "силно се движи навнатре",
+    "wrong": [
+      "се движи нанадвор",
+      "не се движи",
+      "станува анјон"
+    ],
+    "explanation": "Двете сили дејствуваат во иста насока, како кај Na⁺.",
+    "en": {
+      "question": "A cation is more concentrated outside and the inside is negative. It:",
+      "answer": "is driven strongly inwards",
+      "wrong": [
+        "moves outwards",
+        "does not move",
+        "becomes an anion"
+      ],
+      "explanation": "Both forces act the same way, as for Na⁺."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Натриум-гликозниот котранспортер користи:",
+    "answer": "градиент на натриум",
+    "wrong": [
+      "директно ATP",
+      "светлина",
+      "градиент на гликоза"
+    ],
+    "explanation": "Секундарен активен транспорт.",
+    "en": {
+      "question": "The sodium-glucose cotransporter uses:",
+      "answer": "the sodium gradient",
+      "wrong": [
+        "ATP directly",
+        "light",
+        "the glucose gradient"
+      ],
+      "explanation": "This is secondary active transport."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Водата брзо минува низ мембраната преку:",
+    "answer": "аквапорини",
+    "wrong": [
+      "клатрин",
+      "хистони",
+      "порини на јадрото"
+    ],
+    "explanation": "Питер Агре добил Нобелова награда во 2003 година.",
+    "en": {
+      "question": "Water crosses membranes quickly through:",
+      "answer": "aquaporins",
+      "wrong": [
+        "clathrin",
+        "histones",
+        "nuclear pores"
+      ],
+      "explanation": "Peter Agre won the 2003 Nobel Prize."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "На ниска температура клетката ја одржува мембраната течна со:",
+    "answer": "повеќе незаситени масни киселини",
+    "wrong": [
+      "повеќе заситени масни киселини",
+      "помалку вода",
+      "повеќе целулоза"
+    ],
+    "explanation": "Двојните врски спречуваат густо пакување.",
+    "en": {
+      "question": "At low temperature cells keep membranes fluid with:",
+      "answer": "more unsaturated fatty acids",
+      "wrong": [
+        "more saturated fatty acids",
+        "less water",
+        "more cellulose"
+      ],
+      "explanation": "Double bonds prevent tight packing."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Кој протеин ги обвива везикулите при ендоцитоза со рецептори?",
+    "answer": "Клатрин",
+    "wrong": [
+      "Тубулин",
+      "Кератин",
+      "Миоглобин"
+    ],
+    "explanation": "Прави мрежа налик на фудбалска топка.",
+    "en": {
+      "question": "Which protein coats vesicles in receptor-mediated endocytosis?",
+      "answer": "Clathrin",
+      "wrong": [
+        "Tubulin",
+        "Keratin",
+        "Myoglobin"
+      ],
+      "explanation": "It forms a football-like cage."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Кај фамилијарна хиперхолестеролемија е оштетен:",
+    "answer": "рецепторот за LDL",
+    "wrong": [
+      "инсулинот",
+      "хемоглобинот",
+      "рибозомот"
+    ],
+    "explanation": "LDL останува во крвта.",
+    "en": {
+      "question": "Familial hypercholesterolaemia involves a defective:",
+      "answer": "LDL receptor",
+      "wrong": [
+        "insulin",
+        "haemoglobin",
+        "ribosome"
+      ],
+      "explanation": "LDL stays in the blood."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "При цистична фиброза не работи канал за:",
+    "answer": "хлоридни јони",
+    "wrong": [
+      "калциум",
+      "кислород",
+      "гликоза"
+    ],
+    "explanation": "Слузта станува густа.",
+    "en": {
+      "question": "In cystic fibrosis a channel fails for:",
+      "answer": "chloride ions",
+      "wrong": [
+        "calcium",
+        "oxygen",
+        "glucose"
+      ],
+      "explanation": "Mucus becomes thick."
+    }
+  },
+  {
+    "category": "Мембрана и транспорт",
+    "question": "Кој опит докажал дека мембранските протеини се движат странично?",
+    "answer": "Спојување клетка на глушец и човек",
+    "wrong": [
+      "Вкрстување на грашок",
+      "Центрифугирање на ДНК",
+      "Отстранување на јадрото"
+    ],
+    "explanation": "Опит на Фрај и Едидин од 1970 година.",
+    "en": {
+      "question": "Which experiment showed that membrane proteins drift sideways?",
+      "answer": "Fusing mouse and human cells",
+      "wrong": [
+        "Crossing peas",
+        "Centrifuging DNA",
+        "Removing a nucleus"
+      ],
+      "explanation": "Frye and Edidin's experiment of 1970."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Додаваме супстанца што ја прави внатрешната мембрана пропустлива за H⁺. Што се случува?",
+    "answer": "Синтезата на ATP паѓа, а се создава топлина",
+    "wrong": [
+      "ATP расте",
+      "Гликолизата престанува засекогаш",
+      "Кислородот не се троши"
+    ],
+    "explanation": "Раздвојувач (uncoupler), како DNP.",
+    "en": {
+      "question": "A substance makes the inner membrane leaky to H⁺. What happens?",
+      "answer": "ATP synthesis falls and heat is made",
+      "wrong": [
+        "ATP rises",
+        "Glycolysis stops forever",
+        "Oxygen is not used"
+      ],
+      "explanation": "An uncoupler, like DNP."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кафеавото масно ткиво создава топлина со протеинот:",
+    "answer": "термогенин (UCP1)",
+    "wrong": [
+      "хемоглобин",
+      "актин",
+      "инсулин"
+    ],
+    "explanation": "Важно за новороденчиња и мечки.",
+    "en": {
+      "question": "Brown fat makes heat using the protein:",
+      "answer": "thermogenin (UCP1)",
+      "wrong": [
+        "haemoglobin",
+        "actin",
+        "insulin"
+      ],
+      "explanation": "It matters for newborns and bears."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Во хлоропластот протоните се собираат во:",
+    "answer": "луменот на тилакоидот",
+    "wrong": [
+      "стромата",
+      "цитоплазмата",
+      "меѓумембранскиот простор"
+    ],
+    "explanation": "Потоа поминуваат низ ATP-синтаза.",
+    "en": {
+      "question": "In chloroplasts protons accumulate in:",
+      "answer": "the thylakoid lumen",
+      "wrong": [
+        "the stroma",
+        "the cytoplasm",
+        "the intermembrane space"
+      ],
+      "explanation": "They then pass through ATP synthase."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Колку молекули CO₂ се потребни за една молекула гликоза во Калвиновиот циклус?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "1",
+      "12"
+    ],
+    "explanation": "По еден за секој јаглерод.",
+    "en": {
+      "question": "How many CO₂ molecules are needed for one glucose in the Calvin cycle?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "1",
+        "12"
+      ],
+      "explanation": "One for each carbon."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кој опит го открил патот на јаглеродот во фотосинтезата?",
+    "answer": "Со радиоактивен ¹⁴C",
+    "wrong": [
+      "Со азот-15",
+      "Со рендген",
+      "Со магнети"
+    ],
+    "explanation": "Мелвин Калвин, Нобелова награда 1961.",
+    "en": {
+      "question": "Which experiment revealed carbon's path in photosynthesis?",
+      "answer": "With radioactive ¹⁴C",
+      "wrong": [
+        "With nitrogen-15",
+        "With X-rays",
+        "With magnets"
+      ],
+      "explanation": "Melvin Calvin, Nobel Prize 1961."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кој доказ НЕ ја поддржува ендосимбиотската теорија?",
+    "answer": "Митохондриите имаат целулозен ѕид",
+    "wrong": [
+      "Имаат кружна ДНК",
+      "Имаат 70S рибозоми",
+      "Се делат сами"
+    ],
+    "explanation": "Митохондриите немаат ѕид.",
+    "en": {
+      "question": "Which claim does NOT support endosymbiotic theory?",
+      "answer": "Mitochondria have a cellulose wall",
+      "wrong": [
+        "They have circular DNA",
+        "They have 70S ribosomes",
+        "They divide on their own"
+      ],
+      "explanation": "Mitochondria have no wall."
+    }
+  },
+  {
+    "category": "Сигнали",
+    "question": "Адреналинот се врзува за рецептор поврзан со:",
+    "answer": "G-протеин",
+    "wrong": [
+      "хистон",
+      "рибозом",
+      "колаген"
+    ],
+    "explanation": "Потоа расте cAMP.",
+    "en": {
+      "question": "Adrenaline binds a receptor coupled to:",
+      "answer": "a G protein",
+      "wrong": [
+        "a histone",
+        "a ribosome",
+        "collagen"
+      ],
+      "explanation": "Then cAMP rises."
+    }
+  },
+  {
+    "category": "Сигнали",
+    "question": "Инсулинскиот рецептор е:",
+    "answer": "тирозин-киназа",
+    "wrong": [
+      "јонски канал",
+      "G-протеински рецептор",
+      "рецептор во јадрото"
+    ],
+    "explanation": "Се фосфорилира самиот себе.",
+    "en": {
+      "question": "The insulin receptor is:",
+      "answer": "a tyrosine kinase",
+      "wrong": [
+        "an ion channel",
+        "a G-protein receptor",
+        "a nuclear receptor"
+      ],
+      "explanation": "It phosphorylates itself."
+    }
+  },
+  {
+    "category": "Сигнали",
+    "question": "Што постигнува каскада на киназа, каде секоја активира многу следни?",
+    "answer": "Засилување на сигналот",
+    "wrong": [
+      "Губење на сигналот",
+      "Делба на јадрото",
+      "Осмоза"
+    ],
+    "explanation": "Една молекула дава голем одговор.",
+    "en": {
+      "question": "What does a kinase cascade, each activating many more, achieve?",
+      "answer": "Signal amplification",
+      "wrong": [
+        "Signal loss",
+        "Nuclear division",
+        "Osmosis"
+      ],
+      "explanation": "One molecule yields a large response."
+    }
+  },
+  {
+    "category": "Сигнали",
+    "question": "Токсинот на колера го држи G-протеинот вклучен. Што следува?",
+    "answer": "Клетките губат вода и соли",
+    "wrong": [
+      "Клетките престануваат да примаат вода",
+      "Се создава инсулин",
+      "Срцето расте"
+    ],
+    "explanation": "Затоа има тешка дијареа.",
+    "en": {
+      "question": "Cholera toxin keeps a G protein switched on. What follows?",
+      "answer": "Cells lose water and salts",
+      "wrong": [
+        "Cells stop taking in water",
+        "Insulin is made",
+        "The heart grows"
+      ],
+      "explanation": "Hence severe diarrhoea."
+    }
+  },
+  {
+    "category": "Сигнали",
+    "question": "Протеинот Ras е мутиран во многу тумори. Нормално тој:",
+    "answer": "пренесува сигнали за раст",
+    "wrong": [
+      "носи кислород",
+      "вари протеини",
+      "гради ѕид"
+    ],
+    "explanation": "Мутираниот останува вклучен.",
+    "en": {
+      "question": "Ras is mutated in many tumours. Normally it:",
+      "answer": "relays growth signals",
+      "wrong": [
+        "carries oxygen",
+        "digests proteins",
+        "builds walls"
+      ],
+      "explanation": "The mutant stays on."
+    }
+  },
+  {
+    "category": "Сигнали",
+    "question": "Каспазите се ензими што:",
+    "answer": "ја извршуваат апоптозата",
+    "wrong": [
+      "ја копираат ДНК",
+      "создаваат ATP",
+      "градат мембрана"
+    ],
+    "explanation": "Сечат важни протеини во клетката.",
+    "en": {
+      "question": "Caspases are enzymes that:",
+      "answer": "carry out apoptosis",
+      "wrong": [
+        "copy DNA",
+        "make ATP",
+        "build membranes"
+      ],
+      "explanation": "They cut key cell proteins."
+    }
+  },
+  {
+    "category": "Сигнали",
+    "question": "Ослободување на цитохром c од митохондријата во цитоплазмата предизвикува:",
+    "answer": "апоптоза",
+    "wrong": [
+      "митоза",
+      "фотосинтеза",
+      "транслација"
+    ],
+    "explanation": "Активира каспази.",
+    "en": {
+      "question": "Release of cytochrome c from mitochondria into the cytoplasm triggers:",
+      "answer": "apoptosis",
+      "wrong": [
+        "mitosis",
+        "photosynthesis",
+        "translation"
+      ],
+      "explanation": "It activates caspases."
+    }
+  },
+  {
+    "category": "Цитоскелет",
+    "question": "По кои „шини“ патуваат везикулите на долги растојанија?",
+    "answer": "Микротубули",
+    "wrong": [
+      "Колагени влакна",
+      "ДНК",
+      "Интермедијарни филаменти"
+    ],
+    "explanation": "Ги носат кинезин и динеин.",
+    "en": {
+      "question": "Along which \"tracks\" do vesicles travel long distances?",
+      "answer": "Microtubules",
+      "wrong": [
+        "Collagen fibres",
+        "DNA",
+        "Intermediate filaments"
+      ],
+      "explanation": "Kinesin and dynein carry them."
+    }
+  },
+  {
+    "category": "Цитоскелет",
+    "question": "Кој моторен протеин обично носи товар кон периферијата на клетката?",
+    "answer": "Кинезин",
+    "wrong": [
+      "Динеин",
+      "Миоглобин",
+      "Тубулин"
+    ],
+    "explanation": "Динеинот носи кон центарот.",
+    "en": {
+      "question": "Which motor protein usually carries cargo to the cell's edge?",
+      "answer": "Kinesin",
+      "wrong": [
+        "Dynein",
+        "Myoglobin",
+        "Tubulin"
+      ],
+      "explanation": "Dynein carries towards the centre."
+    }
+  },
+  {
+    "category": "Цитоскелет",
+    "question": "Градбата „9 + 2“ е типична за:",
+    "answer": "подвижни цилии и флагели",
+    "wrong": [
+      "центриоли",
+      "јадрени пори",
+      "рибозоми"
+    ],
+    "explanation": "Девет пара околу два централни микротубули.",
+    "en": {
+      "question": "The \"9 + 2\" structure is typical of:",
+      "answer": "motile cilia and flagella",
+      "wrong": [
+        "centrioles",
+        "nuclear pores",
+        "ribosomes"
+      ],
+      "explanation": "Nine pairs around two central microtubules."
+    }
+  },
+  {
+    "category": "Цитоскелет",
+    "question": "Што најчесто ја движи клетката напред при ползење?",
+    "answer": "Полимеризација на актин",
+    "wrong": [
+      "Делба на јадрото",
+      "Движење на хлоропласти",
+      "Губење вода"
+    ],
+    "explanation": "Така се движат белите крвни клетки.",
+    "en": {
+      "question": "What usually drives a crawling cell forward?",
+      "answer": "Actin polymerisation",
+      "wrong": [
+        "Nuclear division",
+        "Chloroplast movement",
+        "Water loss"
+      ],
+      "explanation": "White blood cells move this way."
+    }
+  },
+  {
+    "category": "Лабораториски методи",
+    "question": "Која боја најчесто го обележува јадрото под флуоресцентен микроскоп?",
+    "answer": "DAPI",
+    "wrong": [
+      "Јод",
+      "Лакмус",
+      "Фенолфталеин"
+    ],
+    "explanation": "Се врзува за ДНК и свети сино.",
+    "en": {
+      "question": "Which dye commonly marks the nucleus in fluorescence microscopy?",
+      "answer": "DAPI",
+      "wrong": [
+        "Iodine",
+        "Litmus",
+        "Phenolphthalein"
+      ],
+      "explanation": "It binds DNA and glows blue."
+    }
+  },
+  {
+    "category": "Лабораториски методи",
+    "question": "Зелениот флуоресцентен протеин (GFP) потекнува од:",
+    "answer": "медуза",
+    "wrong": [
+      "светулка",
+      "алга",
+      "папагал"
+    ],
+    "explanation": "Нобелова награда за хемија 2008.",
+    "en": {
+      "question": "Green fluorescent protein (GFP) comes from:",
+      "answer": "a jellyfish",
+      "wrong": [
+        "a firefly",
+        "an alga",
+        "a parrot"
+      ],
+      "explanation": "The 2008 Nobel Prize in Chemistry."
+    }
+  },
+  {
+    "category": "Лабораториски методи",
+    "question": "Што мери проточната цитометрија?",
+    "answer": "Својства на поединечни клетки со ласер",
+    "wrong": [
+      "Температура на ткиво",
+      "Должина на ДНК",
+      "pH на крвта"
+    ],
+    "explanation": "Брои илјадници клетки во секунда.",
+    "en": {
+      "question": "What does flow cytometry measure?",
+      "answer": "Properties of single cells by laser",
+      "wrong": [
+        "Tissue temperature",
+        "DNA length",
+        "Blood pH"
+      ],
+      "explanation": "It counts thousands of cells a second."
+    }
+  },
+  {
+    "category": "Лабораториски методи",
+    "question": "При диференцијално центрифугирање прво се таложи:",
+    "answer": "јадрото",
+    "wrong": [
+      "рибозомите",
+      "протеините",
+      "мембраните"
+    ],
+    "explanation": "Најголемите и најтешките одат први.",
+    "en": {
+      "question": "In differential centrifugation, what settles first?",
+      "answer": "Nuclei",
+      "wrong": [
+        "Ribosomes",
+        "Proteins",
+        "Membranes"
+      ],
+      "explanation": "The largest and heaviest go first."
+    }
+  },
+  {
+    "category": "Лабораториски методи",
+    "question": "Кои фактори ги претворија обичните клетки во iPS-клетки?",
+    "answer": "Факторите на Јаманака",
+    "wrong": [
+      "Факторите на Мендел",
+      "Циклините",
+      "Хистоните"
+    ],
+    "explanation": "Oct4, Sox2, Klf4 и c-Myc.",
+    "en": {
+      "question": "Which factors turned ordinary cells into iPS cells?",
+      "answer": "Yamanaka factors",
+      "wrong": [
+        "Mendel factors",
+        "Cyclins",
+        "Histones"
+      ],
+      "explanation": "Oct4, Sox2, Klf4 and c-Myc."
+    }
+  },
+  {
+    "category": "Лабораториски методи",
+    "question": "За автофагија (рециклирање во клетката) Нобелова награда во 2016 доби:",
+    "answer": "Јошинори Осуми",
+    "wrong": [
+      "Шинја Јаманака",
+      "Џејмс Вотсон",
+      "Барбара Мекклинток"
+    ],
+    "explanation": "Истражувал на квасец.",
+    "en": {
+      "question": "Who won the 2016 Nobel Prize for autophagy (recycling in the cell)?",
+      "answer": "Yoshinori Ohsumi",
+      "wrong": [
+        "Shinya Yamanaka",
+        "James Watson",
+        "Barbara McClintock"
+      ],
+      "explanation": "He worked on yeast."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "На слика мерката од 10 µm е долга 2 cm, а клетката 5 cm. Колкава е клетката?",
+    "answer": "25 µm",
+    "wrong": [
+      "5 µm",
+      "50 µm",
+      "100 µm"
+    ],
+    "explanation": "5 · 5 µm.",
+    "en": {
+      "question": "A 10 µm scale bar is 2 cm long and the cell 5 cm. How big is the cell?",
+      "answer": "25 µm",
+      "wrong": [
+        "5 µm",
+        "50 µm",
+        "100 µm"
+      ],
+      "explanation": "5 · 5 µm."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Од 200 клетки 10 се во митоза, а циклусот трае 20 часа. Колку приближно трае митозата?",
+    "answer": "1 час",
+    "wrong": [
+      "10 часа",
+      "2 часа",
+      "5 часа"
+    ],
+    "explanation": "10 : 200 · 20.",
+    "en": {
+      "question": "Of 200 cells 10 are in mitosis and the cycle lasts 20 hours. About how long is mitosis?",
+      "answer": "1 hour",
+      "wrong": [
+        "10 hours",
+        "2 hours",
+        "5 hours"
+      ],
+      "explanation": "10 ÷ 200 · 20."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Култура расте од 1 000 на 32 000 клетки за 10 часа. Колкаво е времето на удвојување?",
+    "answer": "2 часа",
+    "wrong": [
+      "5 часа",
+      "1 час",
+      "3,2 часа"
+    ],
+    "explanation": "5 удвојувања.",
+    "en": {
+      "question": "A culture grows from 1,000 to 32,000 cells in 10 hours. What is the doubling time?",
+      "answer": "2 hours",
+      "wrong": [
+        "5 hours",
+        "1 hour",
+        "3.2 hours"
+      ],
+      "explanation": "5 doublings."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Клетка со радиус 2r во споредба со клетка со радиус r има волумен:",
+    "answer": "8 пати поголем",
+    "wrong": [
+      "2 пати поголем",
+      "4 пати поголем",
+      "6 пати поголем"
+    ],
+    "explanation": "Волуменот расте со кубот, површината со квадратот.",
+    "en": {
+      "question": "Compared with a cell of radius r, one of radius 2r has a volume:",
+      "answer": "8 times larger",
+      "wrong": [
+        "2 times larger",
+        "4 times larger",
+        "6 times larger"
+      ],
+      "explanation": "Volume grows with the cube, area with the square."
+    }
+  },
+  {
+    "category": "Протеини во клетката",
+    "question": "Што го насочува протеинот кон ендоплазматскиот ретикулум?",
+    "answer": "Сигнална низа на почетокот",
+    "wrong": [
+      "Неговата боја",
+      "Стоп-кодонот",
+      "Големината"
+    ],
+    "explanation": "Гинтер Блобел, Нобелова награда 1999.",
+    "en": {
+      "question": "What directs a protein to the endoplasmic reticulum?",
+      "answer": "A signal sequence at its start",
+      "wrong": [
+        "Its colour",
+        "The stop codon",
+        "Its size"
+      ],
+      "explanation": "Günter Blobel, Nobel Prize 1999."
+    }
+  },
+  {
+    "category": "Протеини во клетката",
+    "question": "Протеин означен со убиквитин се:",
+    "answer": "разградува во протеазом",
+    "wrong": [
+      "праќа во јадрото секогаш",
+      "претвора во маст",
+      "излачува од клетката"
+    ],
+    "explanation": "Убиквитинот е ознака за отстранување.",
+    "en": {
+      "question": "A protein tagged with ubiquitin is:",
+      "answer": "degraded in the proteasome",
+      "wrong": [
+        "always sent to the nucleus",
+        "turned into fat",
+        "secreted from the cell"
+      ],
+      "explanation": "Ubiquitin marks it for removal."
+    }
+  },
+  {
+    "category": "Протеини во клетката",
+    "question": "Ознака манозо-6-фосфат го праќа ензимот во:",
+    "answer": "лизозомот",
+    "wrong": [
+      "јадрото",
+      "митохондријата",
+      "хлоропластот"
+    ],
+    "explanation": "Грешка во ознаката води до болест на складирање.",
+    "en": {
+      "question": "A mannose-6-phosphate tag sends an enzyme to:",
+      "answer": "the lysosome",
+      "wrong": [
+        "the nucleus",
+        "the mitochondrion",
+        "the chloroplast"
+      ],
+      "explanation": "A tagging fault causes storage disease."
+    }
+  },
+  {
+    "category": "Протеини во клетката",
+    "question": "Теј-Саксовата болест настанува поради недостиг на ензим во:",
+    "answer": "лизозомите",
+    "wrong": [
+      "рибозомите",
+      "јадрото",
+      "вакуолите"
+    ],
+    "explanation": "Се насобираат липиди во невроните.",
+    "en": {
+      "question": "Tay–Sachs disease results from a missing enzyme in:",
+      "answer": "lysosomes",
+      "wrong": [
+        "ribosomes",
+        "the nucleus",
+        "vacuoles"
+      ],
+      "explanation": "Lipids build up in neurons."
+    }
+  },
+  {
+    "category": "Протеини во клетката",
+    "question": "Низ што mRNA излегува од јадрото?",
+    "answer": "Низ јадрените пори",
+    "wrong": [
+      "Низ рибозомите",
+      "Со фагоцитоза",
+      "Низ митохондриите"
+    ],
+    "explanation": "Порите ги контролираат и протеините што влегуваат.",
+    "en": {
+      "question": "How does mRNA leave the nucleus?",
+      "answer": "Through nuclear pores",
+      "wrong": [
+        "Through ribosomes",
+        "By phagocytosis",
+        "Through mitochondria"
+      ],
+      "explanation": "Pores also control proteins going in."
+    }
+  },
+  {
+    "category": "Врски меѓу клетките",
+    "question": "Кои врски спречуваат течност да минува меѓу клетките на цревото?",
+    "answer": "Тесните врски",
+    "wrong": [
+      "Празнинските врски",
+      "Плазмодезмите",
+      "Синапсите"
+    ],
+    "explanation": "Празнинските пропуштаат јони меѓу клетки.",
+    "en": {
+      "question": "Which junctions stop fluid leaking between gut cells?",
+      "answer": "Tight junctions",
+      "wrong": [
+        "Gap junctions",
+        "Plasmodesmata",
+        "Synapses"
+      ],
+      "explanation": "Gap junctions pass ions between cells."
+    }
+  }
+]

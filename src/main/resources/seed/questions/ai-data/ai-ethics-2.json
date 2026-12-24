@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Прописи",
+    "question": "На која идеја се заснова Актот за вештачка интелигенција на ЕУ?",
+    "answer": "Построги правила за поголем ризик",
+    "wrong": [
+      "Иста дозвола за секоја програма",
+      "Забрана на сите чатботови",
+      "Оданочување на роботите"
+    ],
+    "explanation": "Разликува неприфатлив, висок, ограничен и минимален ризик.",
+    "en": {
+      "question": "On which idea is the EU's AI Act based?",
+      "answer": "Stricter rules for higher risk",
+      "wrong": [
+        "The same licence for every program",
+        "A ban on all chatbots",
+        "A tax on robots"
+      ],
+      "explanation": "It distinguishes unacceptable, high, limited and minimal risk."
+    }
+  },
+  {
+    "category": "Прописи",
+    "question": "Во која категорија според Актот на ЕУ спаѓа систем за избор на кандидати за работа?",
+    "answer": "Висок ризик",
+    "wrong": [
+      "Минимален ризик",
+      "Без ризик",
+      "Забранет во секој случај"
+    ],
+    "explanation": "Бара проверка на податоците, документација и човечки надзор.",
+    "en": {
+      "question": "In which category of the EU Act does a system for selecting job candidates fall?",
+      "answer": "High risk",
+      "wrong": [
+        "Minimal risk",
+        "No risk",
+        "Banned in every case"
+      ],
+      "explanation": "It requires data checks, documentation and human oversight."
+    }
+  },
+  {
+    "category": "Прописи",
+    "question": "Филтер за спам според истиот акт обично е:",
+    "answer": "минимален ризик",
+    "wrong": [
+      "висок ризик",
+      "неприфатлив ризик",
+      "забранет"
+    ],
+    "explanation": "За такви системи нема посебни обврски.",
+    "en": {
+      "question": "A spam filter under the same act is usually:",
+      "answer": "minimal risk",
+      "wrong": [
+        "high risk",
+        "unacceptable risk",
+        "banned"
+      ],
+      "explanation": "Such systems have no special obligations."
+    }
+  },
+  {
+    "category": "Прописи",
+    "question": "Што мора да направи чатбот според правилата за транспарентност во ЕУ?",
+    "answer": "Да се знае дека корисникот разговара со машина",
+    "wrong": [
+      "Да го преведе секој одговор на сите јазици",
+      "Да го запише името на корисникот",
+      "Да одговара најдолго една минута"
+    ],
+    "explanation": "Освен кога тоа е очигледно од околностите.",
+    "en": {
+      "question": "What must a chatbot do under EU transparency rules?",
+      "answer": "Make it known that the user is talking to a machine",
+      "wrong": [
+        "Translate each answer into all languages",
+        "Record the user's name",
+        "Answer within one minute at most"
+      ],
+      "explanation": "Unless it is obvious from the circumstances."
+    }
+  },
+  {
+    "category": "Прописи",
+    "question": "Колкава може да биде најголемата казна според GDPR?",
+    "answer": "20 милиони евра или 4% од светскиот промет",
+    "wrong": [
+      "100 евра по корисник",
+      "1% од добивката во една држава",
+      "Само јавна опомена"
+    ],
+    "explanation": "Се зема поголемиот износ.",
+    "en": {
+      "question": "What is the maximum fine under the GDPR?",
+      "answer": "20 million euros or 4% of worldwide turnover",
+      "wrong": [
+        "100 euros per user",
+        "1% of the profit in one country",
+        "Only a public warning"
+      ],
+      "explanation": "The higher amount applies."
+    }
+  },
+  {
+    "category": "Прописи",
+    "question": "Во кој рок фирмата треба да го извести надзорниот орган за протекување податоци според GDPR?",
+    "answer": "72 часа",
+    "wrong": [
+      "30 дена",
+      "1 година",
+      "5 минути"
+    ],
+    "explanation": "Рокот тече од моментот кога фирмата дознала.",
+    "en": {
+      "question": "Within what time must a company notify the authority of a data breach under the GDPR?",
+      "answer": "72 hours",
+      "wrong": [
+        "30 days",
+        "1 year",
+        "5 minutes"
+      ],
+      "explanation": "The period runs from when the company became aware."
+    }
+  },
+  {
+    "category": "Прописи",
+    "question": "Што е право на бришење („право да бидеш заборавен“)?",
+    "answer": "Можност да побараш твоите податоци да се избришат",
+    "wrong": [
+      "Обврска да ја заборавиш лозинката",
+      "Бришење на историјата на прелистувачот",
+      "Забрана за пишување биографии"
+    ],
+    "explanation": "Има исклучоци, на пример законски обврски за чување.",
+    "en": {
+      "question": "What is the right to erasure (the \"right to be forgotten\")?",
+      "answer": "The ability to ask for your data to be deleted",
+      "wrong": [
+        "A duty to forget your password",
+        "Clearing the browser history",
+        "A ban on writing biographies"
+      ],
+      "explanation": "There are exceptions, such as legal duties to keep records."
+    }
+  },
+  {
+    "category": "Прописи",
+    "question": "Фирма ги собрала адресите за достава, а сега ги користи за реклами. Кој принцип е прекршен?",
+    "answer": "Ограничување на целта",
+    "wrong": [
+      "Право на автор",
+      "Слобода на говор",
+      "Мрежна неутралност"
+    ],
+    "explanation": "За нова цел е потребна нова основа, на пример согласност.",
+    "en": {
+      "question": "A company collected addresses for delivery and now uses them for adverts. Which principle is broken?",
+      "answer": "Purpose limitation",
+      "wrong": [
+        "Copyright",
+        "Freedom of speech",
+        "Net neutrality"
+      ],
+      "explanation": "A new purpose needs a new basis, such as consent."
+    }
+  },
+  {
+    "category": "Пристрасност во практика",
+    "question": "Зошто Амазон го напуштил експерименталниот систем за рангирање биографии?",
+    "answer": "Ги казнувал биографиите со зборот „женски“",
+    "wrong": [
+      "Избирал само кандидати со кратки имиња",
+      "Бил премногу бавен за еден ден",
+      "Не можел да чита PDF"
+    ],
+    "explanation": "Бил учен на пријави од претежно машки кандидати.",
+    "en": {
+      "question": "Why did Amazon abandon its experimental CV-ranking system?",
+      "answer": "It penalised CVs containing the word \"women's\"",
+      "wrong": [
+        "It chose only candidates with short names",
+        "It was too slow for one day",
+        "It could not read PDFs"
+      ],
+      "explanation": "It had been trained on applications mostly from men."
+    }
+  },
+  {
+    "category": "Пристрасност во практика",
+    "question": "Што покажа студијата „Gender Shades“ (2018) на Џој Буоламвини?",
+    "answer": "Грешките беа најголеми кај потемни жени",
+    "wrong": [
+      "Препознавањето е еднакво за сите",
+      "Мажите имаат повеќе сенка на лицето",
+      "Камерите гледаат само црно-бело"
+    ],
+    "explanation": "Разликата во грешки стигнала преку 30 процентни поени.",
+    "en": {
+      "question": "What did Joy Buolamwini's 2018 \"Gender Shades\" study show?",
+      "answer": "Errors were largest for darker-skinned women",
+      "wrong": [
+        "Recognition is equal for everyone",
+        "Men have more shadow on their faces",
+        "Cameras see only black and white"
+      ],
+      "explanation": "The gap in error rates exceeded 30 percentage points."
+    }
+  },
+  {
+    "category": "Пристрасност во практика",
+    "question": "Од моделот е избришана колоната „националност“. Зошто сепак може да дискриминира?",
+    "answer": "Поштенскиот број може посредно да ја открива",
+    "wrong": [
+      "Моделот ја памети избришаната колона засекогаш",
+      "Без таа колона сите се исти",
+      "Моделот тогаш избира случајно"
+    ],
+    "explanation": "Таква променлива се вика посредник (proxy).",
+    "en": {
+      "question": "The \"nationality\" column was removed from a model. Why can it still discriminate?",
+      "answer": "The postcode may indirectly reveal it",
+      "wrong": [
+        "The model remembers the deleted column forever",
+        "Without that column all are equal",
+        "The model then chooses at random"
+      ],
+      "explanation": "Such a variable is called a proxy."
+    }
+  },
+  {
+    "category": "Пристрасност во практика",
+    "question": "Полицијата повеќе патролира во една населба, па таму бележи повеќе престапи. Модел учи од тоа. Што се случува?",
+    "answer": "Кругот се засилува: уште повеќе патроли таму",
+    "wrong": [
+      "Патролите се распоредуваат рамномерно",
+      "Престапите исчезнуваат од податоците",
+      "Моделот открива вистинската причина"
+    ],
+    "explanation": "Ова е повратна спрега во податоците.",
+    "en": {
+      "question": "Police patrol one neighbourhood more, so more offences are recorded there. A model learns from this. What happens?",
+      "answer": "The loop strengthens: even more patrols there",
+      "wrong": [
+        "Patrols become evenly spread",
+        "Offences vanish from the data",
+        "The model discovers the true cause"
+      ],
+      "explanation": "This is a feedback loop in the data."
+    }
+  },
+  {
+    "category": "Пристрасност во практика",
+    "question": "Точноста е 95% вкупно, но 70% за мала група. Што треба да се објави?",
+    "answer": "И вкупниот резултат и резултатот по групи",
+    "wrong": [
+      "Само вкупниот, групата е мала",
+      "Само најдобриот резултат",
+      "Ништо додека некој не праша"
+    ],
+    "explanation": "Просекот ја крие разликата.",
+    "en": {
+      "question": "Accuracy is 95% overall but 70% for a small group. What should be published?",
+      "answer": "Both the overall result and results by group",
+      "wrong": [
+        "Only the overall one, the group is small",
+        "Only the best result",
+        "Nothing until somebody asks"
+      ],
+      "explanation": "The average hides the difference."
+    }
+  },
+  {
+    "category": "Пристрасност во практика",
+    "question": "Историски податоци за плати покажуваат помали плати за жени. Моделот предлага плата според нив. Што ќе направи?",
+    "answer": "Ќе ја продолжи нееднаквоста",
+    "wrong": [
+      "Ќе ја исправи нееднаквоста сам",
+      "Ќе предложи иста плата за сите",
+      "Ќе ги одбие сите барања"
+    ],
+    "explanation": "Точно предвидување на минатото не е исто што и правична одлука.",
+    "en": {
+      "question": "Historical data shows lower pay for women. A model suggests salaries from it. What will it do?",
+      "answer": "Continue the inequality",
+      "wrong": [
+        "Correct the inequality by itself",
+        "Suggest the same salary for everyone",
+        "Refuse all requests"
+      ],
+      "explanation": "Accurately predicting the past is not the same as deciding fairly."
+    }
+  },
+  {
+    "category": "Објаснивост",
+    "question": "Кој модел е најлесен за објаснување?",
+    "answer": "Мало дрво на одлуки",
+    "wrong": [
+      "Мрежа со милијарда параметри",
+      "Ансамбл од 1000 дрва",
+      "Модел без документација"
+    ],
+    "explanation": "Патот од коренот до листот е самото објаснување.",
+    "en": {
+      "question": "Which model is easiest to explain?",
+      "answer": "A small decision tree",
+      "wrong": [
+        "A network with a billion parameters",
+        "An ensemble of 1000 trees",
+        "A model without documentation"
+      ],
+      "explanation": "The path from root to leaf is the explanation itself."
+    }
+  },
+  {
+    "category": "Објаснивост",
+    "question": "Одбиен си за кредит. Кое објаснување е најкорисно?",
+    "answer": "„Со 200 евра помал долг барањето би било прифатено“",
+    "wrong": [
+      "„Моделот има 4 милиони параметри“",
+      "„Одлуката е донесена во 0,3 секунди“",
+      "„Системот е многу точен“"
+    ],
+    "explanation": "Ова е контрафактичко објаснување: што треба да се смени.",
+    "en": {
+      "question": "You are refused a loan. Which explanation is most useful?",
+      "answer": "\"With 200 euros less debt you would be approved\"",
+      "wrong": [
+        "\"The model has 4 million parameters\"",
+        "\"The decision took 0.3 seconds\"",
+        "\"The system is very accurate\""
+      ],
+      "explanation": "This is a counterfactual explanation: what would need to change."
+    }
+  },
+  {
+    "category": "Објаснивост",
+    "question": "Што содржи „картичка на модел“ (model card)?",
+    "answer": "Намена, ограничувања и резултати по групи",
+    "wrong": [
+      "Лозинка за пристап до моделот",
+      "Слика од тимот што го направил",
+      "Гаранција дека нема грешки"
+    ],
+    "explanation": "Слично на декларација на производ.",
+    "en": {
+      "question": "What does a model card contain?",
+      "answer": "Intended use, limits and results by group",
+      "wrong": [
+        "A password for the model",
+        "A photo of the team that made it",
+        "A guarantee that it has no errors"
+      ],
+      "explanation": "It resembles a product label."
+    }
+  },
+  {
+    "category": "Објаснивост",
+    "question": "Лекар му верува на системот иако снимката јасно покажува друго. Како се вика грешката?",
+    "answer": "Автоматизациска пристрасност",
+    "wrong": [
+      "Пренаучување",
+      "Плацебо-ефект",
+      "Халуцинација"
+    ],
+    "explanation": "Луѓето понекогаш претерано се потпираат на предлогот од машина.",
+    "en": {
+      "question": "A doctor trusts the system although the scan clearly shows otherwise. What is this error called?",
+      "answer": "Automation bias",
+      "wrong": [
+        "Overfitting",
+        "The placebo effect",
+        "Hallucination"
+      ],
+      "explanation": "People sometimes rely too heavily on a machine's suggestion."
+    }
+  },
+  {
+    "category": "Возила и медицина",
+    "question": "Според скалата на SAE, што значи ниво 5?",
+    "answer": "Возилото вози само насекаде и секогаш",
+    "wrong": [
+      "Возачот прави сè сам",
+      "Возилото има пет камери",
+      "Возилото помага само при паркирање"
+    ],
+    "explanation": "Нивото 0 е без автоматизација.",
+    "en": {
+      "question": "On the SAE scale, what does level 5 mean?",
+      "answer": "The car drives itself everywhere, always",
+      "wrong": [
+        "The driver does everything alone",
+        "The car has five cameras",
+        "The car helps only with parking"
+      ],
+      "explanation": "Level 0 is no automation."
+    }
+  },
+  {
+    "category": "Возила и медицина",
+    "question": "Што истражувал проектот „Moral Machine“ на MIT?",
+    "answer": "Чиј живот луѓето би го спасиле при неизбежна несреќа",
+    "wrong": [
+      "Дали роботите може да се молат",
+      "Колку брзо возат луѓето",
+      "Како се програмира семафор"
+    ],
+    "explanation": "Одговорите се разликувале меѓу културите.",
+    "en": {
+      "question": "What did MIT's \"Moral Machine\" project study?",
+      "answer": "Whose life people would save in an unavoidable crash",
+      "wrong": [
+        "Whether robots can pray",
+        "How fast people drive",
+        "How to program a traffic light"
+      ],
+      "explanation": "The answers differed between cultures."
+    }
+  },
+  {
+    "category": "Возила и медицина",
+    "question": "Алатка за рак открива 95% од случаите, но често лажно тревожи. Која е цената на лажна тревога?",
+    "answer": "Страв и непотребни дополнителни испитувања",
+    "wrong": [
+      "Нема никаква цена",
+      "Болеста побрзо напредува",
+      "Снимката мора да се избрише"
+    ],
+    "explanation": "Затоа се бара рамнотежа меѓу двата вида грешки.",
+    "en": {
+      "question": "A cancer tool finds 95% of cases but often raises false alarms. What does a false alarm cost?",
+      "answer": "Fear and unnecessary further tests",
+      "wrong": [
+        "Nothing at all",
+        "The disease progresses faster",
+        "The scan must be deleted"
+      ],
+      "explanation": "A balance between the two kinds of error is therefore sought."
+    }
+  },
+  {
+    "category": "Возила и медицина",
+    "question": "Медицински модел е проверен само во една земја. Што треба пред употреба во друга?",
+    "answer": "Проверка на локални пациенти",
+    "wrong": [
+      "Превод на името на моделот",
+      "Промена на бојата на екранот",
+      "Ништо, телата се исти"
+    ],
+    "explanation": "Апаратите, навиките и генетиката може да се разликуваат.",
+    "en": {
+      "question": "A medical model was tested in only one country. What is needed before use in another?",
+      "answer": "Validation on local patients",
+      "wrong": [
+        "Translating the model's name",
+        "Changing the screen colour",
+        "Nothing, bodies are the same"
+      ],
+      "explanation": "Machines, habits and genetics may differ."
+    }
+  },
+  {
+    "category": "Содржина и авторство",
+    "question": "Во што е спорот меѓу издавачи и компании за јазични модели?",
+    "answer": "Дали смее да се обучува на заштитени текстови без дозвола",
+    "wrong": [
+      "Дали книгите треба да имаат слики",
+      "Дали моделите мора да читаат гласно",
+      "Дали весниците смее да имаат сајт"
+    ],
+    "explanation": "Компаниите често се повикуваат на „fair use“ или исклучоци за рударење податоци.",
+    "en": {
+      "question": "What is the dispute between publishers and language-model companies about?",
+      "answer": "Whether training on protected texts without permission is allowed",
+      "wrong": [
+        "Whether books should have pictures",
+        "Whether models must read aloud",
+        "Whether newspapers may have a website"
+      ],
+      "explanation": "Companies often invoke fair use or data-mining exceptions."
+    }
+  },
+  {
+    "category": "Содржина и авторство",
+    "question": "За што служи стандардот C2PA (Content Credentials)?",
+    "answer": "Запис за потеклото и измените на медиум",
+    "wrong": [
+      "Компресија на видео за телевизија",
+      "Преведување на титлови",
+      "Плаќање на автори по збор"
+    ],
+    "explanation": "Податоците се дигитално потпишани.",
+    "en": {
+      "question": "What is the C2PA standard (Content Credentials) for?",
+      "answer": "Recording a media file's origin and edits",
+      "wrong": [
+        "Compressing video for television",
+        "Translating subtitles",
+        "Paying authors per word"
+      ],
+      "explanation": "The data is digitally signed."
+    }
+  },
+  {
+    "category": "Содржина и авторство",
+    "question": "Во 2016 година чатботот Tay на Microsoft бил исклучен за помалку од ден. Зошто?",
+    "answer": "Корисници го научиле да пишува навредливи пораки",
+    "wrong": [
+      "Одговарал само на француски",
+      "Ги открил сите лозинки",
+      "Немал доволно меморија"
+    ],
+    "explanation": "Учел од пораки на Твитер без доволна заштита.",
+    "en": {
+      "question": "In 2016 Microsoft's chatbot Tay was shut down in under a day. Why?",
+      "answer": "Users taught it to post offensive messages",
+      "wrong": [
+        "It replied only in French",
+        "It revealed all passwords",
+        "It ran out of memory"
+      ],
+      "explanation": "It learned from Twitter messages without enough safeguards."
+    }
+  },
+  {
+    "category": "Содржина и авторство",
+    "question": "Во 2024 канадски трибунал ја задолжи Air Canada да го почитува погрешниот совет на чатботот. Која е поуката?",
+    "answer": "Фирмата одговара за она што го кажува нејзиниот чатбот",
+    "wrong": [
+      "Чатботовите се забранети во Канада",
+      "Корисникот секогаш е виновен",
+      "Чатботот мора сам да плати"
+    ],
+    "explanation": "Компанијата тврдела дека чатботот е одделен субјект.",
+    "en": {
+      "question": "In 2024 a Canadian tribunal held Air Canada to its chatbot's wrong advice. What is the lesson?",
+      "answer": "A company is responsible for what its chatbot says",
+      "wrong": [
+        "Chatbots are banned in Canada",
+        "The user is always to blame",
+        "The chatbot must pay by itself"
+      ],
+      "explanation": "The company had argued that the chatbot was a separate entity."
+    }
+  },
+  {
+    "category": "Приватност во практика",
+    "question": "Што значи „приватност по дизајн“?",
+    "answer": "Заштитата се планира од почеток",
+    "wrong": [
+      "Екранот има заштитна фолија",
+      "Кодот никогаш не се објавува",
+      "Дизајнерите работат во тајност"
+    ],
+    "explanation": "Стандардните поставки треба да се најзаштитните.",
+    "en": {
+      "question": "What does \"privacy by design\" mean?",
+      "answer": "Protection is planned from the start",
+      "wrong": [
+        "The screen has a privacy film",
+        "The code is never published",
+        "Designers work in secret"
+      ],
+      "explanation": "Default settings should be the most protective."
+    }
+  },
+  {
+    "category": "Приватност во практика",
+    "question": "Телефон учи да ја погодува следната реч без да ги праќа пораките на сервер. Кој пристап е тоа?",
+    "answer": "Федеративно учење",
+    "wrong": [
+      "Учење со поттик",
+      "Облачно копирање",
+      "Рачно означување"
+    ],
+    "explanation": "На серверот се праќаат само промените на моделот.",
+    "en": {
+      "question": "A phone learns next-word prediction without sending messages to a server. Which approach is it?",
+      "answer": "Federated learning",
+      "wrong": [
+        "Reinforcement learning",
+        "Cloud backup",
+        "Manual labelling"
+      ],
+      "explanation": "Only model updates are sent to the server."
+    }
+  },
+  {
+    "category": "Приватност во практика",
+    "question": "Што е псевдонимизација?",
+    "answer": "Името се заменува со код, а клучот се чува одделно",
+    "wrong": [
+      "Податоците се бришат засекогаш",
+      "Личноста сама си избира прекар на мрежа",
+      "Податоците се објавуваат без никаква промена"
+    ],
+    "explanation": "Бидејќи постои клуч, тоа сè уште се лични податоци.",
+    "en": {
+      "question": "What is pseudonymisation?",
+      "answer": "A name is replaced by a code and the key kept separately",
+      "wrong": [
+        "The data is deleted forever",
+        "A person picks a nickname online",
+        "The data is published without any change"
+      ],
+      "explanation": "Since a key exists, it is still personal data."
+    }
+  },
+  {
+    "category": "Приватност во практика",
+    "question": "Фитнес-апликација во 2018 објави мапа на движења и откри нешто неочекувано. Што?",
+    "answer": "Локации на воени бази",
+    "wrong": [
+      "Скриени археолошки градови",
+      "Тајни рецепти на ресторани",
+      "Нови планински врвови"
+    ],
+    "explanation": "Војниците трчале околу базите со вклучен уред (Strava).",
+    "en": {
+      "question": "In 2018 a fitness app published an activity map and revealed something unexpected. What?",
+      "answer": "Locations of military bases",
+      "wrong": [
+        "Hidden archaeological cities",
+        "Secret restaurant recipes",
+        "New mountain peaks"
+      ],
+      "explanation": "Soldiers jogged around bases with the device on (Strava)."
+    }
+  },
+  {
+    "category": "Приватност во практика",
+    "question": "Зошто биометриски податок е поризичен од лозинка ако протече?",
+    "answer": "Не може да се смени",
+    "wrong": [
+      "Зафаќа повеќе меморија",
+      "Полесно се заборава",
+      "Важи само една недела"
+    ],
+    "explanation": "Отпечатокот од прст е ист цел живот.",
+    "en": {
+      "question": "Why is a leaked biometric more serious than a leaked password?",
+      "answer": "It cannot be changed",
+      "wrong": [
+        "It takes more memory",
+        "It is easier to forget",
+        "It is valid for only a week"
+      ],
+      "explanation": "A fingerprint is the same for life."
+    }
+  },
+  {
+    "category": "Приватност во практика",
+    "question": "Скандалот Cambridge Analytica (2018) се однесувал на:",
+    "answer": "податоци од милиони профили на Facebook за политички реклами",
+    "wrong": [
+      "кражба на пари од британски банки",
+      "лажни дипломи од универзитетот Кембриџ",
+      "прислушување телефони на новинари"
+    ],
+    "explanation": "Податоците биле собрани преку квиз за личноста.",
+    "en": {
+      "question": "The Cambridge Analytica scandal (2018) concerned:",
+      "answer": "data from millions of Facebook profiles used for political ads",
+      "wrong": [
+        "money stolen from British banks",
+        "fake diplomas from the University of Cambridge",
+        "tapping of journalists' phones by a newspaper"
+      ],
+      "explanation": "The data was collected through a personality quiz."
+    }
+  },
+  {
+    "category": "Приватност во практика",
+    "question": "Вработен внесува доверлив договор во јавен чатбот. Кој е главниот ризик?",
+    "answer": "Текстот може да се зачува надвор од фирмата",
+    "wrong": [
+      "Договорот ќе стане пократок",
+      "Чатботот ќе го потпише договорот",
+      "Документот ќе се избрише од компјутерот"
+    ],
+    "explanation": "Фирмите затоа имаат правила кои алатки смеат да се користат.",
+    "en": {
+      "question": "An employee pastes a confidential contract into a public chatbot. What is the main risk?",
+      "answer": "The text may be stored outside the company",
+      "wrong": [
+        "The contract will become shorter",
+        "The chatbot will sign the contract",
+        "The document will vanish from the computer"
+      ],
+      "explanation": "Companies therefore set rules on which tools may be used."
+    }
+  },
+  {
+    "category": "Приватност во практика",
+    "question": "Што е „темна шема“ (dark pattern) во дизајн?",
+    "answer": "Изглед што те наведува да се согласиш со нешто",
+    "wrong": [
+      "Темна тема на екранот за навечер",
+      "Скриен код во сликите",
+      "Мапа без улично осветлување"
+    ],
+    "explanation": "На пример, големо „Прифати“ и ситно скриено „Одбиј“.",
+    "en": {
+      "question": "What is a \"dark pattern\" in design?",
+      "answer": "A layout that nudges you into agreeing to something",
+      "wrong": [
+        "A dark screen theme for the evening",
+        "Hidden code inside pictures",
+        "A map without street lighting"
+      ],
+      "explanation": "For example a big \"Accept\" and a tiny hidden \"Reject\"."
+    }
+  },
+  {
+    "category": "Мерки за правичност",
+    "question": "Банка одобрува 60% од барањата на група А и 30% на група Б. Колкав е односот на стапките (Б/А)?",
+    "answer": "0,5",
+    "wrong": [
+      "0,3",
+      "2",
+      "0,9"
+    ],
+    "explanation": "30 / 60 = 0,5.",
+    "en": {
+      "question": "A bank approves 60% of group A's requests and 30% of group B's. What is the ratio of rates (B/A)?",
+      "answer": "0.5",
+      "wrong": [
+        "0.3",
+        "2",
+        "0.9"
+      ],
+      "explanation": "30 / 60 = 0.5."
+    }
+  },
+  {
+    "category": "Мерки за правичност",
+    "question": "Според „правилото на четири петтини“ во САД, кој однос на стапки буди сомнеж?",
+    "answer": "Под 0,8",
+    "wrong": [
+      "Под 0,2",
+      "Над 0,8",
+      "Точно 1"
+    ],
+    "explanation": "Правилото се користи како прв знак, а не како доказ.",
+    "en": {
+      "question": "Under the US \"four-fifths rule\", which selection-rate ratio raises suspicion?",
+      "answer": "Below 0.8",
+      "wrong": [
+        "Below 0.2",
+        "Above 0.8",
+        "Exactly 1"
+      ],
+      "explanation": "The rule is a first sign, not proof."
+    }
+  },
+  {
+    "category": "Мерки за правичност",
+    "question": "Што бара „демографски паритет“?",
+    "answer": "Еднаков дел позитивни одлуки во секоја група",
+    "wrong": [
+      "Еднаков број луѓе во секоја група",
+      "Еднаква точност за секој поединец",
+      "Еднаква возраст на сите кандидати"
+    ],
+    "explanation": "Не гледа колку луѓе навистина ги исполнуваат условите.",
+    "en": {
+      "question": "What does demographic parity require?",
+      "answer": "An equal share of positive decisions in each group",
+      "wrong": [
+        "An equal number of people in each group",
+        "Equal accuracy for each individual",
+        "Equal age of all candidates"
+      ],
+      "explanation": "It ignores how many people actually qualify."
+    }
+  },
+  {
+    "category": "Мерки за правичност",
+    "question": "Од 40 квалификувани во група А избрани се 30, а од 20 во група Б избрани се 15. Што важи?",
+    "answer": "Еднаква можност: и двете групи имаат 75%",
+    "wrong": [
+      "Група А е фаворизирана за 15 места",
+      "Група Б е фаворизирана за 5 места",
+      "Не може да се спореди без возраста"
+    ],
+    "explanation": "30/40 = 15/20 = 0,75.",
+    "en": {
+      "question": "Of 40 qualified in group A 30 are chosen, and of 20 in group B 15 are chosen. What holds?",
+      "answer": "Equal opportunity: both groups have 75%",
+      "wrong": [
+        "Group A is favoured by 15 places",
+        "Group B is favoured by 5 places",
+        "It cannot be compared without age"
+      ],
+      "explanation": "30/40 = 15/20 = 0.75."
+    }
+  },
+  {
+    "category": "Мерки за правичност",
+    "question": "Во податоците има 900 примери од група А и 100 од група Б. Која мерка помага пред обуката?",
+    "answer": "Поголема тежина на примерите од Б",
+    "wrong": [
+      "Бришење на сите примери од Б",
+      "Мешање на колоните",
+      "Намалување на екранот"
+    ],
+    "explanation": "Може и да се соберат уште примери од помалата група.",
+    "en": {
+      "question": "The data has 900 examples from group A and 100 from B. Which step helps before training?",
+      "answer": "Giving B's examples more weight",
+      "wrong": [
+        "Deleting all of B's examples",
+        "Shuffling the columns",
+        "Shrinking the screen"
+      ],
+      "explanation": "Collecting more examples from the smaller group also works."
+    }
+  },
+  {
+    "category": "Мерки за правичност",
+    "question": "Што е ревизија (audit) на алгоритам?",
+    "answer": "Независна проверка на резултатите и ризиците",
+    "wrong": [
+      "Плаќање за користење на алгоритмот",
+      "Гласно читање на кодот пред публика",
+      "Замена на старите компјутери"
+    ],
+    "explanation": "Градот Њујорк бара таква проверка за алатки за вработување.",
+    "en": {
+      "question": "What is an algorithm audit?",
+      "answer": "An independent check of its results and risks",
+      "wrong": [
+        "A payment for using the algorithm",
+        "Reading the code aloud to an audience",
+        "Replacing the old computers"
+      ],
+      "explanation": "New York City requires one for hiring tools."
+    }
+  },
+  {
+    "category": "Влијание врз општеството",
+    "question": "Што е „меур на филтри“ (filter bubble)?",
+    "answer": "Гледаш главно содржини слични на твоите ставови",
+    "wrong": [
+      "Програмата за сапун го чисти екранот",
+      "Филтерот за спам ги брише сите пораки",
+      "Сликите се заматени по рабовите"
+    ],
+    "explanation": "Персонализацијата може да ги скрие другите мислења.",
+    "en": {
+      "question": "What is a \"filter bubble\"?",
+      "answer": "You mostly see content matching your views",
+      "wrong": [
+        "A soap program cleans the screen",
+        "The spam filter deletes all messages",
+        "Pictures are blurred at the edges"
+      ],
+      "explanation": "Personalisation may hide other opinions."
+    }
+  },
+  {
+    "category": "Влијание врз општеството",
+    "question": "Кој беше поводот за штрајкот на холивудските сценаристи во 2023, покрај платите?",
+    "answer": "Користењето генеративна ВИ за сценарија",
+    "wrong": [
+      "Забраната за снимање ноќе",
+      "Преселбата на студијата во Европа",
+      "Прекратките сценарија за серии"
+    ],
+    "explanation": "Договорот постави граници за употребата на алатките.",
+    "en": {
+      "question": "Besides pay, what was an issue in the 2023 Hollywood writers' strike?",
+      "answer": "The use of generative AI for scripts",
+      "wrong": [
+        "A ban on filming at night",
+        "Moving the studios to Europe",
+        "Scripts for series being too short"
+      ],
+      "explanation": "The agreement set limits on using the tools."
+    }
+  },
+  {
+    "category": "Влијание врз општеството",
+    "question": "Луѓе за мала плата означуваат вознемирувачки содржини за да се обучи филтер. Кое етичко прашање се отвора?",
+    "answer": "Заштита и праведна плата на работниците",
+    "wrong": [
+      "Боја на канцелариите",
+      "Брзина на нивниот интернет",
+      "Авторско право на филтерот"
+    ],
+    "explanation": "Таквата работа може да остави психички последици.",
+    "en": {
+      "question": "Low-paid people label disturbing content to train a filter. Which ethical issue arises?",
+      "answer": "Protection and fair pay for workers",
+      "wrong": [
+        "The colour of the offices",
+        "The speed of their internet",
+        "Copyright on the filter"
+      ],
+      "explanation": "Such work can leave psychological effects."
+    }
+  },
+  {
+    "category": "Влијание врз општеството",
+    "question": "Што значи терминот „двојна намена“ (dual use)?",
+    "answer": "Истата технологија може да помогне и да наштети",
+    "wrong": [
+      "Апаратот има два екрана",
+      "Програмата работи на два јазика",
+      "Лиценцата важи за два компјутера"
+    ],
+    "explanation": "Модел за нови лекови може да предлага и отрови.",
+    "en": {
+      "question": "What does the term \"dual use\" mean?",
+      "answer": "The same technology can help and harm",
+      "wrong": [
+        "The device has two screens",
+        "The program works in two languages",
+        "The licence covers two computers"
+      ],
+      "explanation": "A drug-discovery model may also suggest poisons."
+    }
+  },
+  {
+    "category": "Влијание врз општеството",
+    "question": "Кој принцип бара системот да не прави штета дури и кога тоа не е намера?",
+    "answer": "Безбедност",
+    "wrong": [
+      "Профитабилност",
+      "Популарност",
+      "Оригиналност"
+    ],
+    "explanation": "Затоа се проверуваат и неочекувани ситуации.",
+    "en": {
+      "question": "Which principle requires that a system does no harm even unintentionally?",
+      "answer": "Safety",
+      "wrong": [
+        "Profitability",
+        "Popularity",
+        "Originality"
+      ],
+      "explanation": "That is why unexpected situations are tested too."
+    }
+  },
+  {
+    "category": "Влијание врз општеството",
+    "question": "Која организација во 2021 ја донесе првата глобална препорака за етика на ВИ?",
+    "answer": "УНЕСКО",
+    "wrong": [
+      "ФИФА",
+      "НАТО",
+      "ОПЕК"
+    ],
+    "explanation": "Ја прифатија 193 земји-членки.",
+    "en": {
+      "question": "Which organisation adopted the first global recommendation on AI ethics in 2021?",
+      "answer": "UNESCO",
+      "wrong": [
+        "FIFA",
+        "NATO",
+        "OPEC"
+      ],
+      "explanation": "It was adopted by 193 member states."
+    }
+  },
+  {
+    "category": "Влијание врз општеството",
+    "question": "Што се оценува со „црвен тим“ (red teaming)?",
+    "answer": "Како системот може да се злоупотреби",
+    "wrong": [
+      "Дали бојата на логото е впечатлива",
+      "Колку брзо се вчитува страницата",
+      "Дали тимот е доволно голем"
+    ],
+    "explanation": "Стручњаци намерно бараат слабости пред објавувањето.",
+    "en": {
+      "question": "What does red teaming evaluate?",
+      "answer": "How the system could be misused",
+      "wrong": [
+        "Whether the logo's colour stands out",
+        "How fast the page loads",
+        "Whether the team is large enough"
+      ],
+      "explanation": "Experts deliberately look for weaknesses before release."
+    }
+  },
+  {
+    "category": "Образование и деца",
+    "question": "Детектор тврди дека есеј е напишан од ВИ. Зошто не треба да биде единствен доказ?",
+    "answer": "Често греши, особено кај автори што пишуваат на странски јазик",
+    "wrong": [
+      "Детекторите работат само на рачно пишани текстови",
+      "Есеите не смеат да се проверуваат",
+      "Детекторот секогаш вели „да“"
+    ],
+    "explanation": "Подобро е да се разговара и да се видат верзиите на текстот.",
+    "en": {
+      "question": "A detector claims an essay was written by AI. Why should it not be the only proof?",
+      "answer": "It often errs, especially with authors writing in a foreign language",
+      "wrong": [
+        "Detectors work only on handwritten texts by pupils",
+        "Essays may not be checked",
+        "The detector always says \"yes\""
+      ],
+      "explanation": "It is better to talk and look at the drafts."
+    }
+  },
+  {
+    "category": "Образование и деца",
+    "question": "Зошто кај децата важат построги правила за собирање податоци?",
+    "answer": "Потешко ги проценуваат последиците",
+    "wrong": [
+      "Имаат побавни уреди",
+      "Не користат интернет",
+      "Нивните податоци се пократки"
+    ],
+    "explanation": "Според GDPR често е потребна согласност од родител.",
+    "en": {
+      "question": "Why do stricter data rules apply to children?",
+      "answer": "They find consequences harder to judge",
+      "wrong": [
+        "They have slower devices",
+        "They do not use the internet",
+        "Their data is shorter"
+      ],
+      "explanation": "Under the GDPR parental consent is often required."
+    }
+  },
+  {
+    "category": "Образование и деца",
+    "question": "Училиште користи ВИ-тутор. Која поставка е најдобра за учењето?",
+    "answer": "Дава насоки чекор по чекор",
+    "wrong": [
+      "Веднаш го дава крајниот одговор",
+      "Ги решава тестовите наместо ученикот",
+      "Му забранува да прашува наставник"
+    ],
+    "explanation": "Готовиот одговор го намалува размислувањето.",
+    "en": {
+      "question": "A school uses an AI tutor. Which setting is best for learning?",
+      "answer": "It gives step-by-step hints",
+      "wrong": [
+        "It gives the final answer at once",
+        "It sits the tests for the pupil",
+        "It forbids asking a teacher"
+      ],
+      "explanation": "A ready answer reduces thinking."
+    }
+  }
+]

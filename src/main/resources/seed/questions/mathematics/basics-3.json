@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Теорија на броеви",
+    "question": "Која е последната цифра на 7²⁰²⁴?",
+    "answer": "1",
+    "wrong": [
+      "7",
+      "9",
+      "3"
+    ],
+    "explanation": "Цифрите се повторуваат 7, 9, 3, 1; 2024 е делив со 4.",
+    "en": {
+      "question": "What is the last digit of 7²⁰²⁴?",
+      "answer": "1",
+      "wrong": [
+        "7",
+        "9",
+        "3"
+      ],
+      "explanation": "The digits repeat 7, 9, 3, 1; 2024 is divisible by 4."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Колку делители има бројот 360?",
+    "answer": "24",
+    "wrong": [
+      "18",
+      "12",
+      "36"
+    ],
+    "explanation": "360 = 2³ · 3² · 5, па (3 + 1)(2 + 1)(1 + 1) = 24.",
+    "en": {
+      "question": "How many divisors does 360 have?",
+      "answer": "24",
+      "wrong": [
+        "18",
+        "12",
+        "36"
+      ],
+      "explanation": "360 = 2³ · 3² · 5, so (3 + 1)(2 + 1)(1 + 1) = 24."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Со колку нули завршува 25! (факториел)?",
+    "answer": "6",
+    "wrong": [
+      "5",
+      "25",
+      "10"
+    ],
+    "explanation": "25/5 + 25/25 = 5 + 1 петки; двојки има доволно.",
+    "en": {
+      "question": "How many zeros does 25! (factorial) end with?",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "25",
+        "10"
+      ],
+      "explanation": "25/5 + 25/25 = 5 + 1 fives; there are enough twos."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Колкав е остатокот на 2¹⁰⁰ при делење со 3?",
+    "answer": "1",
+    "wrong": [
+      "2",
+      "0",
+      "Не може да се одреди"
+    ],
+    "explanation": "2² = 4 дава остаток 1, а 2¹⁰⁰ = (2²)⁵⁰.",
+    "en": {
+      "question": "What is the remainder of 2¹⁰⁰ divided by 3?",
+      "answer": "1",
+      "wrong": [
+        "2",
+        "0",
+        "It cannot be determined"
+      ],
+      "explanation": "2² = 4 leaves remainder 1, and 2¹⁰⁰ = (2²)⁵⁰."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Најмалиот број што при делење со 4, 5 и 6 дава остаток 1 (поголем од 1) е:",
+    "answer": "61",
+    "wrong": [
+      "31",
+      "121",
+      "41"
+    ],
+    "explanation": "НЗС(4, 5, 6) = 60, па 60 + 1.",
+    "en": {
+      "question": "The smallest number greater than 1 leaving remainder 1 when divided by 4, 5 and 6 is:",
+      "answer": "61",
+      "wrong": [
+        "31",
+        "121",
+        "41"
+      ],
+      "explanation": "LCM(4, 5, 6) = 60, so 60 + 1."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "НЗД(a, b) = 6 и НЗС(a, b) = 72. Ако a = 18, колку е b?",
+    "answer": "24",
+    "wrong": [
+      "36",
+      "12",
+      "48"
+    ],
+    "explanation": "a · b = НЗД · НЗС = 432, а 432 : 18 = 24.",
+    "en": {
+      "question": "GCD(a, b) = 6 and LCM(a, b) = 72. If a = 18, what is b?",
+      "answer": "24",
+      "wrong": [
+        "36",
+        "12",
+        "48"
+      ],
+      "explanation": "a · b = GCD · LCM = 432, and 432 ÷ 18 = 24."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Кој од броевите 97, 91, 87 и 51 нема други делители освен 1 и самиот себе?",
+    "answer": "97",
+    "wrong": [
+      "91",
+      "87",
+      "51"
+    ],
+    "explanation": "91 = 7 · 13, 87 = 3 · 29, 51 = 3 · 17.",
+    "en": {
+      "question": "Which of 97, 91, 87 and 51 has no divisors other than 1 and itself?",
+      "answer": "97",
+      "wrong": [
+        "91",
+        "87",
+        "51"
+      ],
+      "explanation": "91 = 7 · 13, 87 = 3 · 29, 51 = 3 · 17."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "До кој прост број е доволно да проверуваме деливост за да докажеме дека 211 е прост?",
+    "answer": "13",
+    "wrong": [
+      "105",
+      "211",
+      "17"
+    ],
+    "explanation": "√211 ≈ 14,5, па најголемиот потребен прост број е 13.",
+    "en": {
+      "question": "Up to which prime must we test divisibility to prove that 211 is prime?",
+      "answer": "13",
+      "wrong": [
+        "105",
+        "211",
+        "17"
+      ],
+      "explanation": "√211 ≈ 14.5, so the largest prime needed is 13."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Производот на три последователни цели броја секогаш е делив со:",
+    "answer": "6",
+    "wrong": [
+      "12",
+      "9",
+      "5"
+    ],
+    "explanation": "Меѓу нив има парен број и број делив со 3.",
+    "en": {
+      "question": "The product of three consecutive integers is always divisible by:",
+      "answer": "6",
+      "wrong": [
+        "12",
+        "9",
+        "5"
+      ],
+      "explanation": "One of them is even and one is divisible by 3."
+    }
+  },
+  {
+    "category": "Теорија на броеви",
+    "question": "Кој број е совршен (еднаков на збирот на делителите помали од него)?",
+    "answer": "28",
+    "wrong": [
+      "24",
+      "32",
+      "36"
+    ],
+    "explanation": "1 + 2 + 4 + 7 + 14 = 28.",
+    "en": {
+      "question": "Which number is perfect (equal to the sum of its smaller divisors)?",
+      "answer": "28",
+      "wrong": [
+        "24",
+        "32",
+        "36"
+      ],
+      "explanation": "1 + 2 + 4 + 7 + 14 = 28."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Колку е 1/(1·2) + 1/(2·3) + 1/(3·4) + … + 1/(9·10)?",
+    "answer": "9/10",
+    "wrong": [
+      "1",
+      "10/11",
+      "8/9"
+    ],
+    "explanation": "1/(n(n+1)) = 1/n − 1/(n+1), па останува 1 − 1/10.",
+    "en": {
+      "question": "What is 1/(1·2) + 1/(2·3) + 1/(3·4) + … + 1/(9·10)?",
+      "answer": "9/10",
+      "wrong": [
+        "1",
+        "10/11",
+        "8/9"
+      ],
+      "explanation": "1/(n(n+1)) = 1/n − 1/(n+1), leaving 1 − 1/10."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Која дропка е еднаква на 0,272727…?",
+    "answer": "3/11",
+    "wrong": [
+      "27/100",
+      "2/7",
+      "27/90"
+    ],
+    "explanation": "x = 0,2727…, 100x − x = 27, па x = 27/99 = 3/11.",
+    "en": {
+      "question": "Which fraction equals 0.272727…?",
+      "answer": "3/11",
+      "wrong": [
+        "27/100",
+        "2/7",
+        "27/90"
+      ],
+      "explanation": "x = 0.2727…, 100x − x = 27, so x = 27/99 = 3/11."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Колку е 0,999… (бесконечно деветки)?",
+    "answer": "Точно 1",
+    "wrong": [
+      "Малку помалку од 1",
+      "0,9",
+      "Не е број"
+    ],
+    "explanation": "3 · 1/3 = 3 · 0,333… = 0,999… = 1.",
+    "en": {
+      "question": "What is 0.999… (infinitely many nines)?",
+      "answer": "Exactly 1",
+      "wrong": [
+        "Slightly less than 1",
+        "0.9",
+        "It is not a number"
+      ],
+      "explanation": "3 · 1/3 = 3 · 0.333… = 0.999… = 1."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Колку е 1 + 1/(1 + 1/(1 + 1))?",
+    "answer": "5/3",
+    "wrong": [
+      "3/2",
+      "2",
+      "8/5"
+    ],
+    "explanation": "1 + 1/2 = 3/2; 1 : 3/2 = 2/3; 1 + 2/3 = 5/3.",
+    "en": {
+      "question": "What is 1 + 1/(1 + 1/(1 + 1))?",
+      "answer": "5/3",
+      "wrong": [
+        "3/2",
+        "2",
+        "8/5"
+      ],
+      "explanation": "1 + 1/2 = 3/2; 1 ÷ 3/2 = 2/3; 1 + 2/3 = 5/3."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Која дропка е најголема: 7/9, 11/14, 15/19 или 3/4?",
+    "answer": "15/19",
+    "wrong": [
+      "11/14",
+      "7/9",
+      "3/4"
+    ],
+    "explanation": "0,7895 е поголемо од 0,7857, 0,7778 и 0,75.",
+    "en": {
+      "question": "Which fraction is largest: 7/9, 11/14, 15/19 or 3/4?",
+      "answer": "15/19",
+      "wrong": [
+        "11/14",
+        "7/9",
+        "3/4"
+      ],
+      "explanation": "0.7895 is larger than 0.7857, 0.7778 and 0.75."
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "За кои именители скратената дропка има конечен децимален запис?",
+    "answer": "Со прости делители само 2 и 5",
+    "wrong": [
+      "Само парни именители",
+      "Само именители помали од 10",
+      "Со прости делители само 3 и 7"
+    ],
+    "explanation": "На пример 1/40 = 0,025, а 1/6 = 0,1666…",
+    "en": {
+      "question": "For which denominators does a reduced fraction have a finite decimal?",
+      "answer": "Those with only 2 and 5 as prime factors",
+      "wrong": [
+        "Only even denominators",
+        "Only denominators below 10",
+        "Those with only 3 and 7 as prime factors"
+      ],
+      "explanation": "For example 1/40 = 0.025 but 1/6 = 0.1666…"
+    }
+  },
+  {
+    "category": "Дропки",
+    "question": "Дедо остави 17 камили: 1/2 на првиот, 1/3 на вториот и 1/9 на третиот. Колкав е збирот на дропките?",
+    "answer": "17/18",
+    "wrong": [
+      "1",
+      "18/17",
+      "16/17"
+    ],
+    "explanation": "9/18 + 6/18 + 2/18. Затоа трикот со позајмена 18-та камила успева.",
+    "en": {
+      "question": "A man left 17 camels: 1/2 to the first son, 1/3 to the second, 1/9 to the third. What is the sum of the fractions?",
+      "answer": "17/18",
+      "wrong": [
+        "1",
+        "18/17",
+        "16/17"
+      ],
+      "explanation": "9/18 + 6/18 + 2/18. That is why the trick with a borrowed 18th camel works."
+    }
+  },
+  {
+    "category": "Проценти и камата",
+    "question": "100 kg краставици имаат 99% вода. По сушење имаат 98% вода. Колку тежат?",
+    "answer": "50 kg",
+    "wrong": [
+      "99 kg",
+      "98 kg",
+      "49 kg"
+    ],
+    "explanation": "Сувата материја е 1 kg, а сега е 2%: 1 : 0,02 = 50.",
+    "en": {
+      "question": "100 kg of cucumbers are 99% water. After drying they are 98% water. What do they weigh?",
+      "answer": "50 kg",
+      "wrong": [
+        "99 kg",
+        "98 kg",
+        "49 kg"
+      ],
+      "explanation": "The dry matter is 1 kg and is now 2%: 1 ÷ 0.02 = 50."
+    }
+  },
+  {
+    "category": "Проценти и камата",
+    "question": "За колку години приближно се удвојува влог со 6% годишна сложена камата?",
+    "answer": "12",
+    "wrong": [
+      "17",
+      "6",
+      "20"
+    ],
+    "explanation": "Правило на 72: 72 : 6 = 12.",
+    "en": {
+      "question": "In roughly how many years does a deposit at 6% compound interest double?",
+      "answer": "12",
+      "wrong": [
+        "17",
+        "6",
+        "20"
+      ],
+      "explanation": "The rule of 72: 72 ÷ 6 = 12."
+    }
+  },
+  {
+    "category": "Проценти и камата",
+    "question": "Страната на квадрат се зголемува за 30%. За колку расте плоштината?",
+    "answer": "69%",
+    "wrong": [
+      "30%",
+      "60%",
+      "90%"
+    ],
+    "explanation": "1,3² = 1,69.",
+    "en": {
+      "question": "A square's side grows by 30%. By how much does its area grow?",
+      "answer": "69%",
+      "wrong": [
+        "30%",
+        "60%",
+        "90%"
+      ],
+      "explanation": "1.3² = 1.69."
+    }
+  },
+  {
+    "category": "Проценти и камата",
+    "question": "Акција паѓа 50%. За колку мора да порасне за да се врати на почетната вредност?",
+    "answer": "100%",
+    "wrong": [
+      "50%",
+      "150%",
+      "75%"
+    ],
+    "explanation": "0,5 · 2 = 1, а двојно значи пораст од 100%.",
+    "en": {
+      "question": "A share falls by 50%. By how much must it rise to return to its original value?",
+      "answer": "100%",
+      "wrong": [
+        "50%",
+        "150%",
+        "75%"
+      ],
+      "explanation": "0.5 · 2 = 1, and doubling is a rise of 100%."
+    }
+  },
+  {
+    "category": "Проценти и камата",
+    "question": "Растворот од 200 ml има 15% сол. Колку вода треба да се додаде за да стане 10%?",
+    "answer": "100 ml",
+    "wrong": [
+      "50 ml",
+      "10 ml",
+      "66,7 ml"
+    ],
+    "explanation": "Сол 30; 30 : 0,1 = 300, па 300 − 200 = 100.",
+    "en": {
+      "question": "A 200 ml solution is 15% salt. How much water must be added to make it 10%?",
+      "answer": "100 ml",
+      "wrong": [
+        "50 ml",
+        "10 ml",
+        "66.7 ml"
+      ],
+      "explanation": "Salt is 30; 30 ÷ 0.1 = 300, so 300 − 200 = 100."
+    }
+  },
+  {
+    "category": "Проценти и камата",
+    "question": "Инфлацијата е 5% годишно, а платата расте 3%. Како се менува куповната моќ?",
+    "answer": "Паѓа за околу 1,9%",
+    "wrong": [
+      "Паѓа за точно 2,5%",
+      "Расте за 3%",
+      "Не се менува"
+    ],
+    "explanation": "1,03 / 1,05 ≈ 0,981.",
+    "en": {
+      "question": "Inflation is 5% a year and pay rises 3%. How does purchasing power change?",
+      "answer": "It falls by about 1.9%",
+      "wrong": [
+        "It falls by exactly 2.5%",
+        "It rises by 3%",
+        "It does not change"
+      ],
+      "explanation": "1.03 / 1.05 ≈ 0.981."
+    }
+  },
+  {
+    "category": "Проценти и камата",
+    "question": "Мешаш 30% и 60% алкохол за да добиеш 9 l од 40%. Колку литри од 60% треба?",
+    "answer": "3",
+    "wrong": [
+      "4,5",
+      "6",
+      "2"
+    ],
+    "explanation": "0,6x + 0,3(9 − x) = 3,6, па x = 3.",
+    "en": {
+      "question": "You mix 30% and 60% alcohol to get 9 l of 40%. How many litres of the 60% are needed?",
+      "answer": "3",
+      "wrong": [
+        "4.5",
+        "6",
+        "2"
+      ],
+      "explanation": "0.6x + 0.3(9 − x) = 3.6, so x = 3."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Што е поголемо: 2³⁰ или 3²⁰?",
+    "answer": "3²⁰, бидејќи 9¹⁰ > 8¹⁰",
+    "wrong": [
+      "2³⁰, бидејќи 30 > 20",
+      "Еднакви се",
+      "2³⁰, бидејќи 8¹⁰ > 9¹⁰"
+    ],
+    "explanation": "2³⁰ = (2³)¹⁰, а 3²⁰ = (3²)¹⁰.",
+    "en": {
+      "question": "Which is larger: 2³⁰ or 3²⁰?",
+      "answer": "3²⁰, since 9¹⁰ > 8¹⁰",
+      "wrong": [
+        "2³⁰, since 30 > 20",
+        "They are equal",
+        "2³⁰, since 8¹⁰ > 9¹⁰"
+      ],
+      "explanation": "2³⁰ = (2³)¹⁰ and 3²⁰ = (3²)¹⁰."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е 27^(2/3)?",
+    "answer": "9",
+    "wrong": [
+      "18",
+      "6",
+      "81"
+    ],
+    "explanation": "∛27 = 3, а 3² = 9.",
+    "en": {
+      "question": "What is 27^(2/3)?",
+      "answer": "9",
+      "wrong": [
+        "18",
+        "6",
+        "81"
+      ],
+      "explanation": "∛27 = 3 and 3² = 9."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Рационализирај го именителот: 6/√3.",
+    "answer": "2√3",
+    "wrong": [
+      "6√3",
+      "√3/2",
+      "3√2"
+    ],
+    "explanation": "6√3 / 3 = 2√3.",
+    "en": {
+      "question": "Rationalise the denominator: 6/√3.",
+      "answer": "2√3",
+      "wrong": [
+        "6√3",
+        "√3/2",
+        "3√2"
+      ],
+      "explanation": "6√3 / 3 = 2√3."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е √(7 + 4√3)?",
+    "answer": "2 + √3",
+    "wrong": [
+      "√7 + 2",
+      "4 + √3",
+      "7 + √3"
+    ],
+    "explanation": "(2 + √3)² = 4 + 4√3 + 3.",
+    "en": {
+      "question": "What is √(7 + 4√3)?",
+      "answer": "2 + √3",
+      "wrong": [
+        "√7 + 2",
+        "4 + √3",
+        "7 + √3"
+      ],
+      "explanation": "(2 + √3)² = 4 + 4√3 + 3."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку цифри има бројот 2⁶⁴ (log₁₀2 ≈ 0,301)?",
+    "answer": "20",
+    "wrong": [
+      "19",
+      "64",
+      "21"
+    ],
+    "explanation": "64 · 0,301 ≈ 19,27, па 19 + 1 = 20 цифри.",
+    "en": {
+      "question": "How many digits does 2⁶⁴ have (log₁₀2 ≈ 0.301)?",
+      "answer": "20",
+      "wrong": [
+        "19",
+        "64",
+        "21"
+      ],
+      "explanation": "64 · 0.301 ≈ 19.27, so 19 + 1 = 20 digits."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е (0,2)⁻³?",
+    "answer": "125",
+    "wrong": [
+      "−0,008",
+      "0,008",
+      "15"
+    ],
+    "explanation": "(1/5)⁻³ = 5³.",
+    "en": {
+      "question": "What is (0.2)⁻³?",
+      "answer": "125",
+      "wrong": [
+        "−0.008",
+        "0.008",
+        "15"
+      ],
+      "explanation": "(1/5)⁻³ = 5³."
+    }
+  },
+  {
+    "category": "Степени и корени",
+    "question": "Колку е √(2 + √(2 + √(2 + …))) бесконечно?",
+    "answer": "2",
+    "wrong": [
+      "√2",
+      "4",
+      "Бесконечно"
+    ],
+    "explanation": "x² = 2 + x, а позитивното решение е 2.",
+    "en": {
+      "question": "What is √(2 + √(2 + √(2 + …))) continued forever?",
+      "answer": "2",
+      "wrong": [
+        "√2",
+        "4",
+        "Infinity"
+      ],
+      "explanation": "x² = 2 + x, whose positive solution is 2."
+    }
+  },
+  {
+    "category": "Паметно сметање",
+    "question": "Колку е 1 + 2 + 3 + … + 100?",
+    "answer": "5 050",
+    "wrong": [
+      "5 000",
+      "10 100",
+      "4 950"
+    ],
+    "explanation": "50 парови со збир 101.",
+    "en": {
+      "question": "What is 1 + 2 + 3 + … + 100?",
+      "answer": "5,050",
+      "wrong": [
+        "5,000",
+        "10,100",
+        "4,950"
+      ],
+      "explanation": "50 pairs with sum 101."
+    }
+  },
+  {
+    "category": "Паметно сметање",
+    "question": "Колку е 998² ?",
+    "answer": "996 004",
+    "wrong": [
+      "998 004",
+      "996 400",
+      "994 004"
+    ],
+    "explanation": "(1000 − 2)² = 1 000 000 − 4000 + 4.",
+    "en": {
+      "question": "What is 998²?",
+      "answer": "996,004",
+      "wrong": [
+        "998,004",
+        "996,400",
+        "994,004"
+      ],
+      "explanation": "(1000 − 2)² = 1,000,000 − 4000 + 4."
+    }
+  },
+  {
+    "category": "Паметно сметање",
+    "question": "Колку е 53² − 47²?",
+    "answer": "600",
+    "wrong": [
+      "36",
+      "60",
+      "5 000"
+    ],
+    "explanation": "(53 − 47)(53 + 47) = 6 · 100.",
+    "en": {
+      "question": "What is 53² − 47²?",
+      "answer": "600",
+      "wrong": [
+        "36",
+        "60",
+        "5,000"
+      ],
+      "explanation": "(53 − 47)(53 + 47) = 6 · 100."
+    }
+  },
+  {
+    "category": "Паметно сметање",
+    "question": "Колку е 37 · 43?",
+    "answer": "1 591",
+    "wrong": [
+      "1 600",
+      "1 581",
+      "1 609"
+    ],
+    "explanation": "(40 − 3)(40 + 3) = 1600 − 9.",
+    "en": {
+      "question": "What is 37 · 43?",
+      "answer": "1,591",
+      "wrong": [
+        "1,600",
+        "1,581",
+        "1,609"
+      ],
+      "explanation": "(40 − 3)(40 + 3) = 1600 − 9."
+    }
+  },
+  {
+    "category": "Паметно сметање",
+    "question": "Збирот на првите 20 непарни броеви е:",
+    "answer": "400",
+    "wrong": [
+      "210",
+      "390",
+      "420"
+    ],
+    "explanation": "Збирот на првите n непарни броеви е n².",
+    "en": {
+      "question": "The sum of the first 20 odd numbers is:",
+      "answer": "400",
+      "wrong": [
+        "210",
+        "390",
+        "420"
+      ],
+      "explanation": "The sum of the first n odd numbers is n²."
+    }
+  },
+  {
+    "category": "Паметно сметање",
+    "question": "Колку е 125 · 88?",
+    "answer": "11 000",
+    "wrong": [
+      "10 880",
+      "11 250",
+      "9 900"
+    ],
+    "explanation": "125 · 8 = 1000, а 1000 · 11.",
+    "en": {
+      "question": "What is 125 · 88?",
+      "answer": "11,000",
+      "wrong": [
+        "10,880",
+        "11,250",
+        "9,900"
+      ],
+      "explanation": "125 · 8 = 1000, then 1000 · 11."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Одиш до врв со 4 km/h, а се враќаш по ист пат со 6 km/h. Колкава е просечната брзина?",
+    "answer": "4,8 km/h",
+    "wrong": [
+      "5 km/h",
+      "5,2 km/h",
+      "10 km/h"
+    ],
+    "explanation": "За 12 km: 3 + 2 = 5 часа за 24 km.",
+    "en": {
+      "question": "You walk to a summit at 4 km/h and return the same way at 6 km/h. What is the average speed?",
+      "answer": "4.8 km/h",
+      "wrong": [
+        "5 km/h",
+        "5.2 km/h",
+        "10 km/h"
+      ],
+      "explanation": "For 12 km: 3 + 2 = 5 hours for 24 km."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Работник A завршува за 12 часа, B за 15, а заедно со C за 5 часа. За колку часа завршува C сам?",
+    "answer": "20",
+    "wrong": [
+      "18",
+      "12",
+      "25"
+    ],
+    "explanation": "1/5 − 1/12 − 1/15 = 12/60 − 5/60 − 4/60 = 1/20.",
+    "en": {
+      "question": "Worker A finishes in 12 hours, B in 15, and together with C in 5. How long does C need alone?",
+      "answer": "20",
+      "wrong": [
+        "18",
+        "12",
+        "25"
+      ],
+      "explanation": "1/5 − 1/12 − 1/15 = 12/60 − 5/60 − 4/60 = 1/20."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Во базен чешма налева за 4 часа, а одвод празни за 6 часа. За колку се полни ако се двете отворени?",
+    "answer": "12 часа",
+    "wrong": [
+      "2 часа",
+      "2,4 часа",
+      "10 часа"
+    ],
+    "explanation": "1/4 − 1/6 = 1/12.",
+    "en": {
+      "question": "A tap fills a pool in 4 hours, a drain empties it in 6. How long to fill with both open?",
+      "answer": "12 hours",
+      "wrong": [
+        "2 hours",
+        "2.4 hours",
+        "10 hours"
+      ],
+      "explanation": "1/4 − 1/6 = 1/12."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Колкав е аголот меѓу стрелките на часовник во 3:30?",
+    "answer": "75°",
+    "wrong": [
+      "90°",
+      "105°",
+      "60°"
+    ],
+    "explanation": "Часовата е на 105°, а минутната на 180°.",
+    "en": {
+      "question": "What is the angle between clock hands at 3:30?",
+      "answer": "75°",
+      "wrong": [
+        "90°",
+        "105°",
+        "60°"
+      ],
+      "explanation": "The hour hand is at 105° and the minute hand at 180°."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Воз долг 200 m минува низ тунел од 1 000 m за 60 s. Колкава е брзината?",
+    "answer": "72 km/h",
+    "wrong": [
+      "60 km/h",
+      "20 km/h",
+      "48 km/h"
+    ],
+    "explanation": "(1000 + 200) : 60 = 20 m/s = 72 km/h.",
+    "en": {
+      "question": "A 200 m train passes through a 1,000 m tunnel in 60 s. What is its speed?",
+      "answer": "72 km/h",
+      "wrong": [
+        "60 km/h",
+        "20 km/h",
+        "48 km/h"
+      ],
+      "explanation": "(1000 + 200) ÷ 60 = 20 m/s = 72 km/h."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Чамец оди 20 km низводно за 2 часа и назад за 4 часа. Колкава е брзината на реката?",
+    "answer": "2,5 km/h",
+    "wrong": [
+      "5 km/h",
+      "7,5 km/h",
+      "1,25 km/h"
+    ],
+    "explanation": "(10 − 5) : 2 = 2,5; самиот чамец има 7,5.",
+    "en": {
+      "question": "A boat goes 20 km downstream in 2 hours and back in 4. What is the river's speed?",
+      "answer": "2.5 km/h",
+      "wrong": [
+        "5 km/h",
+        "7.5 km/h",
+        "1.25 km/h"
+      ],
+      "explanation": "(10 − 5) ÷ 2 = 2.5; the boat itself has 7.5."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Двоцифрен број има збир на цифри 9. Со замена на цифрите станува поголем за 27. Кој е бројот?",
+    "answer": "36",
+    "wrong": [
+      "45",
+      "27",
+      "63"
+    ],
+    "explanation": "63 − 36 = 27, а 3 + 6 = 9.",
+    "en": {
+      "question": "A two-digit number has digit sum 9. Swapping the digits increases it by 27. What is it?",
+      "answer": "36",
+      "wrong": [
+        "45",
+        "27",
+        "63"
+      ],
+      "explanation": "63 − 36 = 27 and 3 + 6 = 9."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Просекот на 5 броја е 12. По додавање на шести станува 13. Кој е шестиот?",
+    "answer": "18",
+    "wrong": [
+      "13",
+      "14",
+      "25"
+    ],
+    "explanation": "78 − 60 = 18.",
+    "en": {
+      "question": "The mean of 5 numbers is 12. After adding a sixth it becomes 13. What is the sixth?",
+      "answer": "18",
+      "wrong": [
+        "13",
+        "14",
+        "25"
+      ],
+      "explanation": "78 − 60 = 18."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Колку пати на ден стрелките на часовникот се поклопуваат?",
+    "answer": "22",
+    "wrong": [
+      "24",
+      "12",
+      "23"
+    ],
+    "explanation": "За 12 часа се поклопуваат 11 пати.",
+    "en": {
+      "question": "How many times a day do a clock's hands overlap?",
+      "answer": "22",
+      "wrong": [
+        "24",
+        "12",
+        "23"
+      ],
+      "explanation": "In 12 hours they overlap 11 times."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Во кој броен систем важи 12 + 13 = 30?",
+    "answer": "Со основа 5",
+    "wrong": [
+      "Со основа 6",
+      "Со основа 4",
+      "Со основа 8"
+    ],
+    "explanation": "Во основа 5: 7 + 8 = 15, што се пишува 30.",
+    "en": {
+      "question": "In which base does 12 + 13 = 30 hold?",
+      "answer": "Base 5",
+      "wrong": [
+        "Base 6",
+        "Base 4",
+        "Base 8"
+      ],
+      "explanation": "In base 5: 7 + 8 = 15, written as 30."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Десет луѓе се ракуваат, секој со секого по еднаш. Колку ракувања има?",
+    "answer": "45",
+    "wrong": [
+      "90",
+      "100",
+      "20"
+    ],
+    "explanation": "10 · 9 : 2 = 45.",
+    "en": {
+      "question": "Ten people shake hands, each with everyone once. How many handshakes are there?",
+      "answer": "45",
+      "wrong": [
+        "90",
+        "100",
+        "20"
+      ],
+      "explanation": "10 · 9 ÷ 2 = 45."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Свеќа од 20 cm гори 4 часа, а друга од 24 cm гори 3 часа. Запалени се заедно. По колку часа ќе бидат еднакво високи?",
+    "answer": "4/3 часа",
+    "wrong": [
+      "1 час",
+      "2 часа",
+      "3/2 часа"
+    ],
+    "explanation": "20 − 5t = 24 − 8t, па 3t = 4.",
+    "en": {
+      "question": "A 20 cm candle burns for 4 hours and a 24 cm one for 3 hours. Lit together, after how many hours are they equally tall?",
+      "answer": "4/3 hours",
+      "wrong": [
+        "1 hour",
+        "2 hours",
+        "3/2 hours"
+      ],
+      "explanation": "20 − 5t = 24 − 8t, so 3t = 4."
+    }
+  },
+  {
+    "category": "Сложени задачи",
+    "question": "Од 40 ученици 25 учат англиски, 20 германски, а 5 ниту еден. Колку учат и двата јазика?",
+    "answer": "10",
+    "wrong": [
+      "5",
+      "15",
+      "45"
+    ],
+    "explanation": "35 учат барем еден: 25 + 20 − 35 = 10.",
+    "en": {
+      "question": "Of 40 pupils 25 study English, 20 German and 5 neither. How many study both?",
+      "answer": "10",
+      "wrong": [
+        "5",
+        "15",
+        "45"
+      ],
+      "explanation": "35 study at least one: 25 + 20 − 35 = 10."
+    }
+  }
+]

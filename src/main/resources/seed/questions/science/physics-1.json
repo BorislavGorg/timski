@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Мерни единици",
+    "question": "Која е основната мерна единица за должина во Меѓународниот систем на единици (SI)?",
+    "answer": "Метар",
+    "wrong": [
+      "Килограм",
+      "Секунда",
+      "Литар"
+    ],
+    "explanation": "Метарот е една од седумте основни единици на SI.",
+    "en": {
+      "question": "What is the base unit of length in the International System of Units (SI)?",
+      "answer": "Metre",
+      "wrong": [
+        "Kilogram",
+        "Second",
+        "Litre"
+      ],
+      "explanation": "The metre is one of the seven SI base units."
+    }
+  },
+  {
+    "category": "Мерни единици",
+    "question": "Во која мерна единица се мери силата?",
+    "answer": "Њутн",
+    "wrong": [
+      "Џул",
+      "Ват",
+      "Паскал"
+    ],
+    "explanation": "Единицата е наречена по Исак Њутн: 1 N е сила што на маса од 1 kg ѝ дава забрзување од 1 m/s².",
+    "en": {
+      "question": "In which unit is force measured?",
+      "answer": "Newton",
+      "wrong": [
+        "Joule",
+        "Watt",
+        "Pascal"
+      ],
+      "explanation": "The unit is named after Isaac Newton: 1 N is the force that gives a mass of 1 kg an acceleration of 1 m/s²."
+    }
+  },
+  {
+    "category": "Мерни единици",
+    "question": "Во која единица се мери електричниот напон?",
+    "answer": "Волт",
+    "wrong": [
+      "Ампер",
+      "Ом",
+      "Ват"
+    ],
+    "explanation": "Волтот е наречен по италијанскиот физичар Алесандро Волта.",
+    "en": {
+      "question": "In which unit is electric voltage measured?",
+      "answer": "Volt",
+      "wrong": [
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "explanation": "The volt is named after the Italian physicist Alessandro Volta."
+    }
+  },
+  {
+    "category": "Мерни единици",
+    "question": "Во која единица се мери јачината на електричната струја?",
+    "answer": "Ампер",
+    "wrong": [
+      "Волт",
+      "Ом",
+      "Џул"
+    ],
+    "explanation": "Амперот е наречен по францускиот физичар Андре-Мари Ампер.",
+    "en": {
+      "question": "In which unit is electric current measured?",
+      "answer": "Ampere",
+      "wrong": [
+        "Volt",
+        "Ohm",
+        "Joule"
+      ],
+      "explanation": "The ampere is named after the French physicist André-Marie Ampère."
+    }
+  },
+  {
+    "category": "Мерни единици",
+    "question": "Во која единица се мери моќноста, на пример кај сијалиците и правосмукалките?",
+    "answer": "Ват",
+    "wrong": [
+      "Волт",
+      "Њутн",
+      "Херц"
+    ],
+    "explanation": "Ватот е наречен по Џејмс Ват: 1 W е еден џул во секунда.",
+    "en": {
+      "question": "In which unit is power measured, for example for light bulbs and vacuum cleaners?",
+      "answer": "Watt",
+      "wrong": [
+        "Volt",
+        "Newton",
+        "Hertz"
+      ],
+      "explanation": "The watt is named after James Watt: 1 W is one joule per second."
+    }
+  },
+  {
+    "category": "Мерни единици",
+    "question": "Во која единица се мери енергијата?",
+    "answer": "Џул",
+    "wrong": [
+      "Ват",
+      "Њутн",
+      "Паскал"
+    ],
+    "explanation": "Џулот е наречен по англискиот физичар Џејмс Прескот Џул.",
+    "en": {
+      "question": "In which unit is energy measured?",
+      "answer": "Joule",
+      "wrong": [
+        "Watt",
+        "Newton",
+        "Pascal"
+      ],
+      "explanation": "The joule is named after the English physicist James Prescott Joule."
+    }
+  },
+  {
+    "category": "Мерни единици",
+    "question": "Колку грама има еден килограм?",
+    "answer": "1.000",
+    "wrong": [
+      "100",
+      "10",
+      "10.000"
+    ],
+    "explanation": "Префиксот „кило“ значи илјада.",
+    "en": {
+      "question": "How many grams are there in one kilogram?",
+      "answer": "1,000",
+      "wrong": [
+        "100",
+        "10",
+        "10,000"
+      ],
+      "explanation": "The prefix \"kilo\" means a thousand."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Која сила ги привлекува телата кон Земјата?",
+    "answer": "Гравитацијата",
+    "wrong": [
+      "Магнетизмот",
+      "Триењето",
+      "Потисокот"
+    ],
+    "explanation": "Гравитацијата ги привлекува сите тела што имаат маса.",
+    "en": {
+      "question": "Which force attracts objects towards the Earth?",
+      "answer": "Gravity",
+      "wrong": [
+        "Magnetism",
+        "Friction",
+        "Buoyancy"
+      ],
+      "explanation": "Gravity attracts all objects that have mass."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Кој научник, според легендата, го открил законот за гравитација откако видел како паѓа јаболко?",
+    "answer": "Исак Њутн",
+    "wrong": [
+      "Галилео Галилеј",
+      "Алберт Ајнштајн",
+      "Никола Тесла"
+    ],
+    "explanation": "Њутн го објавил законот за универзална гравитација во 1687 година.",
+    "en": {
+      "question": "Which scientist, according to legend, discovered the law of gravity after seeing an apple fall?",
+      "answer": "Isaac Newton",
+      "wrong": [
+        "Galileo Galilei",
+        "Albert Einstein",
+        "Nikola Tesla"
+      ],
+      "explanation": "Newton published the law of universal gravitation in 1687."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Како се вика силата што го забавува телото кога се лизга по подлога?",
+    "answer": "Триење",
+    "wrong": [
+      "Гравитација",
+      "Потисок",
+      "Еластичност"
+    ],
+    "explanation": "Триењето секогаш делува спротивно на движењето.",
+    "en": {
+      "question": "What is the force that slows an object down as it slides over a surface called?",
+      "answer": "Friction",
+      "wrong": [
+        "Gravity",
+        "Buoyancy",
+        "Elasticity"
+      ],
+      "explanation": "Friction always acts in the opposite direction to the motion."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Кое физичко својство ја опишува количината материја во телото и се мери во килограми?",
+    "answer": "Маса",
+    "wrong": [
+      "Тежина",
+      "Волумен",
+      "Густина"
+    ],
+    "explanation": "Масата е иста насекаде, а тежината зависи од гравитацијата.",
+    "en": {
+      "question": "Which physical property describes the amount of matter in an object and is measured in kilograms?",
+      "answer": "Mass",
+      "wrong": [
+        "Weight",
+        "Volume",
+        "Density"
+      ],
+      "explanation": "Mass is the same everywhere, while weight depends on gravity."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Каде би имале многу помала тежина отколку на Земјата?",
+    "answer": "На Месечината",
+    "wrong": [
+      "На Јупитер",
+      "На дното на морето",
+      "На Северниот пол"
+    ],
+    "explanation": "Гравитацијата на Месечината е околу шест пати послаба од земјината.",
+    "en": {
+      "question": "Where would we weigh much less than on Earth?",
+      "answer": "On the Moon",
+      "wrong": [
+        "On Jupiter",
+        "At the bottom of the sea",
+        "At the North Pole"
+      ],
+      "explanation": "The Moon's gravity is about six times weaker than the Earth's."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Ако автомобил помине 120 km за 2 часа, колкава е неговата просечна брзина?",
+    "answer": "60 km/h",
+    "wrong": [
+      "120 km/h",
+      "240 km/h",
+      "30 km/h"
+    ],
+    "explanation": "Брзината е изминатиот пат поделен со времето: 120 km : 2 h = 60 km/h.",
+    "en": {
+      "question": "If a car travels 120 km in 2 hours, what is its average speed?",
+      "answer": "60 km/h",
+      "wrong": [
+        "120 km/h",
+        "240 km/h",
+        "30 km/h"
+      ],
+      "explanation": "Speed is the distance travelled divided by the time: 120 km : 2 h = 60 km/h."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Зошто голем железен брод не тоне во водата?",
+    "answer": "Поместува многу вода и добива голем потисок",
+    "wrong": [
+      "Железото е полесно од водата",
+      "Морската вода е потешка од железото",
+      "Моторот го држи над водата"
+    ],
+    "explanation": "Ова е Архимедовиот закон: потисокот е еднаков на тежината на поместената вода.",
+    "en": {
+      "question": "Why does a large iron ship not sink in water?",
+      "answer": "It displaces a lot of water and gets a large buoyant force",
+      "wrong": [
+        "Iron is lighter than water",
+        "Seawater is heavier than iron",
+        "The engine keeps it above the water"
+      ],
+      "explanation": "This is Archimedes' principle: the buoyant force equals the weight of the displaced water."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Кој антички научник, според преданието, извикал „Еурека!“ додека се капел?",
+    "answer": "Архимед",
+    "wrong": [
+      "Питагора",
+      "Аристотел",
+      "Евклид"
+    ],
+    "explanation": "Архимед го открил принципот на потисокот кога забележал како се крева водата во кадата.",
+    "en": {
+      "question": "Which ancient scientist, according to legend, shouted \"Eureka!\" while taking a bath?",
+      "answer": "Archimedes",
+      "wrong": [
+        "Pythagoras",
+        "Aristotle",
+        "Euclid"
+      ],
+      "explanation": "Archimedes discovered the principle of buoyancy when he noticed how the water rose in the bathtub."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Каква енергија има телото додека се движи?",
+    "answer": "Кинетичка",
+    "wrong": [
+      "Потенцијална",
+      "Хемиска",
+      "Нуклеарна"
+    ],
+    "explanation": "Кинетичката енергија зависи од масата и од брзината на телото.",
+    "en": {
+      "question": "What kind of energy does an object have while it is moving?",
+      "answer": "Kinetic",
+      "wrong": [
+        "Potential",
+        "Chemical",
+        "Nuclear"
+      ],
+      "explanation": "Kinetic energy depends on the mass and the speed of the object."
+    }
+  },
+  {
+    "category": "Механика",
+    "question": "Каква енергија има камен што стои на врвот од карпа?",
+    "answer": "Потенцијална",
+    "wrong": [
+      "Кинетичка",
+      "Топлинска",
+      "Електрична"
+    ],
+    "explanation": "Потенцијалната енергија зависи од висината над подлогата.",
+    "en": {
+      "question": "What kind of energy does a stone resting on top of a cliff have?",
+      "answer": "Potential",
+      "wrong": [
+        "Kinetic",
+        "Thermal",
+        "Electrical"
+      ],
+      "explanation": "Potential energy depends on the height above the ground."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој метал најчесто се користи за електрични жици?",
+    "answer": "Бакар",
+    "wrong": [
+      "Железо",
+      "Олово",
+      "Злато"
+    ],
+    "explanation": "Бакарот добро ја спроведува струјата, а е многу поевтин од среброто и златото.",
+    "en": {
+      "question": "Which metal is most often used for electrical wires?",
+      "answer": "Copper",
+      "wrong": [
+        "Iron",
+        "Lead",
+        "Gold"
+      ],
+      "explanation": "Copper conducts electricity well and is much cheaper than silver and gold."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Како се викаат материјалите што не ја спроведуваат струјата, како гумата и пластиката?",
+    "answer": "Изолатори",
+    "wrong": [
+      "Проводници",
+      "Полупроводници",
+      "Електроди"
+    ],
+    "explanation": "Изолаторите не штитат од струја кај каблите и алатите.",
+    "en": {
+      "question": "What are materials that do not conduct electricity, such as rubber and plastic, called?",
+      "answer": "Insulators",
+      "wrong": [
+        "Conductors",
+        "Semiconductors",
+        "Electrodes"
+      ],
+      "explanation": "Insulators protect us from electricity in cables and tools."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Како се викаат двата краја на магнетот?",
+    "answer": "Северен и јужен пол",
+    "wrong": [
+      "Плус и минус пол",
+      "Горен и долен пол",
+      "Источен и западен пол"
+    ],
+    "explanation": "Различните полови се привлекуваат, а истоимените се одбиваат.",
+    "en": {
+      "question": "What are the two ends of a magnet called?",
+      "answer": "North and south pole",
+      "wrong": [
+        "Plus and minus pole",
+        "Upper and lower pole",
+        "East and west pole"
+      ],
+      "explanation": "Opposite poles attract each other, while like poles repel."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Што се случува кога ќе ги приближите северните полови на два магнети?",
+    "answer": "Се одбиваат",
+    "wrong": [
+      "Се привлекуваат",
+      "Се спојуваат",
+      "Се демагнетизираат"
+    ],
+    "explanation": "Истоимените магнетни полови се одбиваат.",
+    "en": {
+      "question": "What happens when the north poles of two magnets are brought close together?",
+      "answer": "They repel each other",
+      "wrong": [
+        "They attract each other",
+        "They stick together",
+        "They lose their magnetism"
+      ],
+      "explanation": "Like magnetic poles repel each other."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој уред ја покажува насоката север со помош на магнетна игла?",
+    "answer": "Компас",
+    "wrong": [
+      "Барометар",
+      "Термометар",
+      "Хронометар"
+    ],
+    "explanation": "Иглата се порамнува со магнетното поле на Земјата.",
+    "en": {
+      "question": "Which device shows the direction of north using a magnetic needle?",
+      "answer": "Compass",
+      "wrong": [
+        "Barometer",
+        "Thermometer",
+        "Chronometer"
+      ],
+      "explanation": "The needle lines up with the Earth's magnetic field."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој пронаоѓач е најпознат по подобрувањето на сијалицата со вжарено влакно во 1879 година?",
+    "answer": "Томас Едисон",
+    "wrong": [
+      "Никола Тесла",
+      "Александар Грејам Бел",
+      "Џејмс Ват"
+    ],
+    "explanation": "Едисон направил сијалица што можела да свети многу часови и ја направил практична за домовите.",
+    "en": {
+      "question": "Which inventor is best known for improving the incandescent light bulb in 1879?",
+      "answer": "Thomas Edison",
+      "wrong": [
+        "Nikola Tesla",
+        "Alexander Graham Bell",
+        "James Watt"
+      ],
+      "explanation": "Edison made a light bulb that could glow for many hours and made it practical for homes."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Кој уред го претвора движењето во електрична енергија, на пример во хидроцентралите?",
+    "answer": "Генератор",
+    "wrong": [
+      "Трансформатор",
+      "Батерија",
+      "Кондензатор"
+    ],
+    "explanation": "Генераторот работи на принципот на електромагнетна индукција.",
+    "en": {
+      "question": "Which device turns motion into electrical energy, for example in hydroelectric power plants?",
+      "answer": "Generator",
+      "wrong": [
+        "Transformer",
+        "Battery",
+        "Capacitor"
+      ],
+      "explanation": "A generator works on the principle of electromagnetic induction."
+    }
+  },
+  {
+    "category": "Електрицитет и магнетизам",
+    "question": "Колкав е напонот во домашните штекери во Европа, па и во Македонија?",
+    "answer": "230 V",
+    "wrong": [
+      "110 V",
+      "12 V",
+      "400 V"
+    ],
+    "explanation": "Во Европа стандардниот напон е 230 V со фреквенција од 50 Hz.",
+    "en": {
+      "question": "What is the voltage in household sockets in Europe, including Macedonia?",
+      "answer": "230 V",
+      "wrong": [
+        "110 V",
+        "12 V",
+        "400 V"
+      ],
+      "explanation": "The standard voltage in Europe is 230 V with a frequency of 50 Hz."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Што патува побрзо, светлината или звукот?",
+    "answer": "Светлината",
+    "wrong": [
+      "Звукот",
+      "Патуваат подеднакво брзо",
+      "Зависи од временските услови"
+    ],
+    "explanation": "Затоа прво ја гледаме молњата, а потоа го слушаме громот.",
+    "en": {
+      "question": "Which travels faster, light or sound?",
+      "answer": "Light",
+      "wrong": [
+        "Sound",
+        "They travel equally fast",
+        "It depends on the weather"
+      ],
+      "explanation": "That is why we see lightning first and hear the thunder later."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Колку е приближно брзината на светлината во вакуум?",
+    "answer": "300.000 km/s",
+    "wrong": [
+      "300 km/s",
+      "30.000 km/s",
+      "3.000.000 km/s"
+    ],
+    "explanation": "Точната вредност е 299.792.458 m/s.",
+    "en": {
+      "question": "What is the approximate speed of light in a vacuum?",
+      "answer": "300,000 km/s",
+      "wrong": [
+        "300 km/s",
+        "30,000 km/s",
+        "3,000,000 km/s"
+      ],
+      "explanation": "The exact value is 299,792,458 m/s."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Низ која средина звукот НЕ може да се шири?",
+    "answer": "Вакуум",
+    "wrong": [
+      "Вода",
+      "Воздух",
+      "Челик"
+    ],
+    "explanation": "На звукот му е потребна материја за да се шири, а во вакуумот нема материја.",
+    "en": {
+      "question": "Through which medium can sound NOT travel?",
+      "answer": "Vacuum",
+      "wrong": [
+        "Water",
+        "Air",
+        "Steel"
+      ],
+      "explanation": "Sound needs matter to travel through, and there is no matter in a vacuum."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Што се добива кога белата светлина ќе помине низ стаклена призма?",
+    "answer": "Спектар од бои",
+    "wrong": [
+      "Црна светлина",
+      "Ултразвук",
+      "Магнетно поле"
+    ],
+    "explanation": "Различните бои се прекршуваат под различен агол и се раздвојуваат.",
+    "en": {
+      "question": "What do we get when white light passes through a glass prism?",
+      "answer": "A spectrum of colours",
+      "wrong": [
+        "Black light",
+        "Ultrasound",
+        "A magnetic field"
+      ],
+      "explanation": "The different colours are refracted at different angles and separate."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Колку бои има виножитото според вообичаената поделба?",
+    "answer": "7",
+    "wrong": [
+      "5",
+      "6",
+      "9"
+    ],
+    "explanation": "Црвена, портокалова, жолта, зелена, сина, индиго и виолетова.",
+    "en": {
+      "question": "How many colours does a rainbow have according to the usual division?",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "6",
+        "9"
+      ],
+      "explanation": "Red, orange, yellow, green, blue, indigo and violet."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Како се вика одбиениот звук што повторно го слушаме во планина?",
+    "answer": "Ехо",
+    "wrong": [
+      "Резонанција",
+      "Вибрација",
+      "Фреквенција"
+    ],
+    "explanation": "Ехото настанува кога звукот се одбива од карпи или од ѕидови.",
+    "en": {
+      "question": "What is a reflected sound that we hear again in the mountains called?",
+      "answer": "Echo",
+      "wrong": [
+        "Resonance",
+        "Vibration",
+        "Frequency"
+      ],
+      "explanation": "An echo occurs when sound bounces off cliffs or walls."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Како се вика звукот со превисока фреквенција за човечкото уво, што го користат лилјаците?",
+    "answer": "Ултразвук",
+    "wrong": [
+      "Инфразвук",
+      "Надзвучен удар",
+      "Радиобран"
+    ],
+    "explanation": "Човекот слуша звуци приближно од 20 Hz до 20.000 Hz.",
+    "en": {
+      "question": "What is sound with a frequency too high for the human ear, used by bats, called?",
+      "answer": "Ultrasound",
+      "wrong": [
+        "Infrasound",
+        "Sonic boom",
+        "Radio wave"
+      ],
+      "explanation": "Humans hear sounds from roughly 20 Hz to 20,000 Hz."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Каков е ликот во рамно огледало во однос на предметот?",
+    "answer": "Со заменети лева и десна страна",
+    "wrong": [
+      "Превртен наопаку",
+      "Зголемен двапати",
+      "Намален наполовина"
+    ],
+    "explanation": "Рамното огледало дава лик со иста големина, но со заменети лева и десна страна.",
+    "en": {
+      "question": "How does the image in a flat mirror compare with the object?",
+      "answer": "Left and right are swapped",
+      "wrong": [
+        "It is upside down",
+        "It is twice as large",
+        "It is half the size"
+      ],
+      "explanation": "A flat mirror gives an image of the same size, but with left and right swapped."
+    }
+  },
+  {
+    "category": "Светлина и звук",
+    "question": "Каква леќа има лупата?",
+    "answer": "Собирна (конвексна)",
+    "wrong": [
+      "Расипна (конкавна)",
+      "Рамна",
+      "Цилиндрична"
+    ],
+    "explanation": "Собирната леќа ги зголемува предметите што се блиску до неа.",
+    "en": {
+      "question": "What kind of lens does a magnifying glass have?",
+      "answer": "Converging (convex)",
+      "wrong": [
+        "Diverging (concave)",
+        "Flat",
+        "Cylindrical"
+      ],
+      "explanation": "A converging lens magnifies objects that are close to it."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "На колку степени Целзиусови врие водата при нормален атмосферски притисок?",
+    "answer": "100 °C",
+    "wrong": [
+      "90 °C",
+      "120 °C",
+      "80 °C"
+    ],
+    "explanation": "На висока планина водата врие на пониска температура, поради помалиот притисок.",
+    "en": {
+      "question": "At how many degrees Celsius does water boil at normal atmospheric pressure?",
+      "answer": "100 °C",
+      "wrong": [
+        "90 °C",
+        "120 °C",
+        "80 °C"
+      ],
+      "explanation": "On a high mountain water boils at a lower temperature because of the lower pressure."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "На колку степени Целзиусови мрзне чистата вода?",
+    "answer": "0 °C",
+    "wrong": [
+      "−10 °C",
+      "4 °C",
+      "−4 °C"
+    ],
+    "explanation": "Скалата на Целзиус е поставена според мрзнењето и вриењето на водата.",
+    "en": {
+      "question": "At how many degrees Celsius does pure water freeze?",
+      "answer": "0 °C",
+      "wrong": [
+        "−10 °C",
+        "4 °C",
+        "−4 °C"
+      ],
+      "explanation": "The Celsius scale is based on the freezing and boiling of water."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "Како се вика преминот на супстанцијата од течна во гасовита состојба?",
+    "answer": "Испарување",
+    "wrong": [
+      "Кондензација",
+      "Топење",
+      "Сублимација"
+    ],
+    "explanation": "Кога водата врие, испарувањето се одвива низ целата течност.",
+    "en": {
+      "question": "What is the change of a substance from liquid to gas called?",
+      "answer": "Evaporation",
+      "wrong": [
+        "Condensation",
+        "Melting",
+        "Sublimation"
+      ],
+      "explanation": "When water boils, vapour forms throughout the whole liquid."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "Како се вика преминот од гас во течност, на пример кога се појавуваат капки на студено стакло?",
+    "answer": "Кондензација",
+    "wrong": [
+      "Испарување",
+      "Топење",
+      "Мрзнење"
+    ],
+    "explanation": "Водената пареа од воздухот се лади и се претвора во капки.",
+    "en": {
+      "question": "What is the change from gas to liquid called, for example when drops appear on cold glass?",
+      "answer": "Condensation",
+      "wrong": [
+        "Evaporation",
+        "Melting",
+        "Freezing"
+      ],
+      "explanation": "Water vapour in the air cools down and turns into drops."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "Зошто металната лажица брзо се загрева во топол чај?",
+    "answer": "Металот добро ја спроведува топлината",
+    "wrong": [
+      "Металот ја одбива топлината",
+      "Металот лошо ја спроведува топлината",
+      "Лажицата е тенка, па се загрева од воздухот"
+    ],
+    "explanation": "Металите се добри топлински проводници, за разлика од дрвото и пластиката.",
+    "en": {
+      "question": "Why does a metal spoon heat up quickly in hot tea?",
+      "answer": "Metal conducts heat well",
+      "wrong": [
+        "Metal repels heat",
+        "Metal conducts heat poorly",
+        "The spoon is thin, so it is heated by the air"
+      ],
+      "explanation": "Metals are good conductors of heat, unlike wood and plastic."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "Колку изнесува апсолутната нула, најниската можна температура?",
+    "answer": "−273,15 °C",
+    "wrong": [
+      "−100 °C",
+      "−459,67 °C",
+      "−200 °C"
+    ],
+    "explanation": "Апсолутната нула е 0 K на Келвиновата скала; −459,67 е истата температура во степени Фаренхајт.",
+    "en": {
+      "question": "What is absolute zero, the lowest possible temperature?",
+      "answer": "−273.15 °C",
+      "wrong": [
+        "−100 °C",
+        "−459.67 °C",
+        "−200 °C"
+      ],
+      "explanation": "Absolute zero is 0 K on the Kelvin scale; −459.67 is the same temperature in degrees Fahrenheit."
+    }
+  },
+  {
+    "category": "Топлина",
+    "question": "Со кој уред се мери температурата?",
+    "answer": "Термометар",
+    "wrong": [
+      "Барометар",
+      "Динамометар",
+      "Амперметар"
+    ],
+    "explanation": "Барометарот го мери атмосферскиот притисок, а динамометарот силата.",
+    "en": {
+      "question": "Which device is used to measure temperature?",
+      "answer": "Thermometer",
+      "wrong": [
+        "Barometer",
+        "Dynamometer",
+        "Ammeter"
+      ],
+      "explanation": "A barometer measures atmospheric pressure, and a dynamometer measures force."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која е најголемата планета во Сончевиот систем?",
+    "answer": "Јупитер",
+    "wrong": [
+      "Сатурн",
+      "Земјата",
+      "Нептун"
+    ],
+    "explanation": "Јупитер има маса поголема од масата на сите други планети заедно.",
+    "en": {
+      "question": "What is the largest planet in the Solar System?",
+      "answer": "Jupiter",
+      "wrong": [
+        "Saturn",
+        "Earth",
+        "Neptune"
+      ],
+      "explanation": "Jupiter has more mass than all the other planets together."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која планета е најблиску до Сонцето?",
+    "answer": "Меркур",
+    "wrong": [
+      "Венера",
+      "Марс",
+      "Земјата"
+    ],
+    "explanation": "Меркур обиколува околу Сонцето за само 88 дена.",
+    "en": {
+      "question": "Which planet is closest to the Sun?",
+      "answer": "Mercury",
+      "wrong": [
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "explanation": "Mercury goes around the Sun in just 88 days."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која планета е позната како „Црвената планета“?",
+    "answer": "Марс",
+    "wrong": [
+      "Венера",
+      "Јупитер",
+      "Меркур"
+    ],
+    "explanation": "Црвената боја доаѓа од железните оксиди (рѓата) на нејзината површина.",
+    "en": {
+      "question": "Which planet is known as the \"Red Planet\"?",
+      "answer": "Mars",
+      "wrong": [
+        "Venus",
+        "Jupiter",
+        "Mercury"
+      ],
+      "explanation": "The red colour comes from iron oxides (rust) on its surface."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Колку планети има Сончевиот систем?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "10"
+    ],
+    "explanation": "Од 2006 година Плутон се смета за џуџеста планета.",
+    "en": {
+      "question": "How many planets does the Solar System have?",
+      "answer": "8",
+      "wrong": [
+        "9",
+        "7",
+        "10"
+      ],
+      "explanation": "Since 2006 Pluto has been considered a dwarf planet."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Која планета е позната по своите големи и светли прстени?",
+    "answer": "Сатурн",
+    "wrong": [
+      "Марс",
+      "Венера",
+      "Меркур"
+    ],
+    "explanation": "Прстените на Сатурн се составени главно од мраз и прашина.",
+    "en": {
+      "question": "Which planet is known for its large, bright rings?",
+      "answer": "Saturn",
+      "wrong": [
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "explanation": "Saturn's rings are made mostly of ice and dust."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "За колку време Земјата направи една цела обиколка околу Сонцето?",
+    "answer": "За околу 365 дена",
+    "wrong": [
+      "За 24 часа",
+      "За околу 30 дена",
+      "За околу 100 дена"
+    ],
+    "explanation": "Затоа годината има 365 дена, а на секои четири години 366.",
+    "en": {
+      "question": "How long does it take the Earth to go once around the Sun?",
+      "answer": "About 365 days",
+      "wrong": [
+        "24 hours",
+        "About 30 days",
+        "About 100 days"
+      ],
+      "explanation": "That is why a year has 365 days, and every four years 366."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кој бил првиот човек што одел по Месечината?",
+    "answer": "Нил Армстронг",
+    "wrong": [
+      "Јуриј Гагарин",
+      "Баз Олдрин",
+      "Мајкл Колинс"
+    ],
+    "explanation": "Армстронг стапнал на Месечината на 20 јули 1969 година со мисијата Аполо 11.",
+    "en": {
+      "question": "Who was the first person to walk on the Moon?",
+      "answer": "Neil Armstrong",
+      "wrong": [
+        "Yuri Gagarin",
+        "Buzz Aldrin",
+        "Michael Collins"
+      ],
+      "explanation": "Armstrong stepped onto the Moon on 20 July 1969 with the Apollo 11 mission."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Кој бил првиот човек во вселената?",
+    "answer": "Јуриј Гагарин",
+    "wrong": [
+      "Нил Армстронг",
+      "Валентина Терешкова",
+      "Алексеј Леонов"
+    ],
+    "explanation": "Гагарин полетал со бродот Восток 1 на 12 април 1961 година.",
+    "en": {
+      "question": "Who was the first person in space?",
+      "answer": "Yuri Gagarin",
+      "wrong": [
+        "Neil Armstrong",
+        "Valentina Tereshkova",
+        "Alexei Leonov"
+      ],
+      "explanation": "Gagarin flew aboard Vostok 1 on 12 April 1961."
+    }
+  },
+  {
+    "category": "Вселена",
+    "question": "Што предизвикува смена на денот и ноќта?",
+    "answer": "Вртењето на Земјата околу својата оска",
+    "wrong": [
+      "Обиколувањето на Земјата околу Сонцето",
+      "Движењето на Месечината",
+      "Наклонот на Земјината оска"
+    ],
+    "explanation": "Земјата се завртува околу својата оска за околу 24 часа.",
+    "en": {
+      "question": "What causes day and night?",
+      "answer": "The Earth spinning on its axis",
+      "wrong": [
+        "The Earth going around the Sun",
+        "The motion of the Moon",
+        "The tilt of the Earth's axis"
+      ],
+      "explanation": "The Earth turns once on its axis in about 24 hours."
+    }
+  }
+]

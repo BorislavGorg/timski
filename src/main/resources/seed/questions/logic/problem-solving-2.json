@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Постапки",
+    "question": "Кој е редоследот на Поја за решавање проблеми?",
+    "answer": "Разбери, планирај, изведи, провери",
+    "wrong": [
+      "Изведи, разбери, планирај, провери",
+      "Планирај, провери, разбери, изведи",
+      "Провери, изведи, разбери, планирај"
+    ],
+    "explanation": "Од книгата „Како да се реши“ (1945).",
+    "en": {
+      "question": "What is Pólya's order for solving problems?",
+      "answer": "Understand, plan, carry out, look back",
+      "wrong": [
+        "Carry out, understand, plan, look back",
+        "Plan, look back, understand, carry out",
+        "Look back, carry out, understand, plan"
+      ],
+      "explanation": "From the book \"How to Solve It\" (1945)."
+    }
+  },
+  {
+    "category": "Постапки",
+    "question": "Метод „5 зошто“ служи да се најде:",
+    "answer": "основната причина",
+    "wrong": [
+      "виновникот",
+      "најевтиното решение",
+      "рокот"
+    ],
+    "explanation": "Секој одговор станува ново прашање „зошто“.",
+    "en": {
+      "question": "The \"5 whys\" method is used to find:",
+      "answer": "the root cause",
+      "wrong": [
+        "the culprit",
+        "the cheapest solution",
+        "the deadline"
+      ],
+      "explanation": "Each answer becomes a new \"why\" question."
+    }
+  },
+  {
+    "category": "Постапки",
+    "question": "Лифтот е бавен, луѓето се жалат. Поставено е огледало и жалбите престанале. Што било решено?",
+    "answer": "Доживувањето на чекањето",
+    "wrong": [
+      "Брзината на лифтот",
+      "Бројот на катови",
+      "Цената на лифтот"
+    ],
+    "explanation": "Проблемот бил здодевноста, а не секундите.",
+    "en": {
+      "question": "A lift is slow and people complain. A mirror is put up and complaints stop. What was solved?",
+      "answer": "The experience of waiting",
+      "wrong": [
+        "The lift's speed",
+        "The number of floors",
+        "The cost of the lift"
+      ],
+      "explanation": "The problem was boredom, not seconds."
+    }
+  },
+  {
+    "category": "Постапки",
+    "question": "Програма работеше вчера, а денес не. Кое прашање најбрзо води до причината?",
+    "answer": "Што е сменето од вчера?",
+    "wrong": [
+      "Кој е најдобар програмер?",
+      "Колку чини компјутерот?",
+      "Каков е логото?"
+    ],
+    "explanation": "Причината најчесто е во последната промена.",
+    "en": {
+      "question": "A program worked yesterday but not today. Which question leads fastest to the cause?",
+      "answer": "What changed since yesterday?",
+      "wrong": [
+        "Who is the best programmer?",
+        "What did the computer cost?",
+        "What does the logo look like?"
+      ],
+      "explanation": "The cause is usually in the last change."
+    }
+  },
+  {
+    "category": "Постапки",
+    "question": "Од 16 последователни промени една ја расипала програмата. Со колку најмногу проверки се наоѓа со преполовување?",
+    "answer": "4",
+    "wrong": [
+      "8",
+      "16",
+      "2"
+    ],
+    "explanation": "16 → 8 → 4 → 2 → 1.",
+    "en": {
+      "question": "One of 16 successive changes broke a program. How many checks find it by halving, at most?",
+      "answer": "4",
+      "wrong": [
+        "8",
+        "16",
+        "2"
+      ],
+      "explanation": "16 → 8 → 4 → 2 → 1."
+    }
+  },
+  {
+    "category": "Постапки",
+    "question": "Водата од 3 чешми е матна, а од 4. (на друга цевка) е чиста. Каде е проблемот?",
+    "answer": "Во заедничката цевка на трите",
+    "wrong": [
+      "Во секоја чешма одделно",
+      "Во четвртата чешма",
+      "Во чашите"
+    ],
+    "explanation": "Се бара она што им е заедничко.",
+    "en": {
+      "question": "Water from 3 taps is cloudy, while the 4th (on another pipe) is clear. Where is the problem?",
+      "answer": "In the pipe shared by the three",
+      "wrong": [
+        "In each tap separately",
+        "In the fourth tap",
+        "In the glasses"
+      ],
+      "explanation": "Look for what they have in common."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Задачи: А (3 дена), Б (2, по А), В (4, може веднаш). Колку најкратко трае проектот?",
+    "answer": "5 дена",
+    "wrong": [
+      "9 дена",
+      "7 дена",
+      "4 дена"
+    ],
+    "explanation": "А + Б = 5, а В оди паралелно.",
+    "en": {
+      "question": "Tasks: A (3 days), B (2, after A), C (4, can start now). What is the shortest project duration?",
+      "answer": "5 days",
+      "wrong": [
+        "9 days",
+        "7 days",
+        "4 days"
+      ],
+      "explanation": "A + B = 5, with C in parallel."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Во истиот пример (А 3, Б 2 по А, В 4), колку може да доцни В без последици?",
+    "answer": "1 ден",
+    "wrong": [
+      "2 дена",
+      "0 дена",
+      "4 дена"
+    ],
+    "explanation": "5 − 4.",
+    "en": {
+      "question": "In the same example (A 3, B 2 after A, C 4), how much may C slip without effect?",
+      "answer": "1 day",
+      "wrong": [
+        "2 days",
+        "0 days",
+        "4 days"
+      ],
+      "explanation": "5 − 4."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Што е критичен пат во проект?",
+    "answer": "Најдолгиот синџир зависни задачи",
+    "wrong": [
+      "Најскапата задача",
+      "Задачите на раководителот",
+      "Најкраткиот синџир задачи"
+    ],
+    "explanation": "Секое доцнење на него го продолжува проектот.",
+    "en": {
+      "question": "What is the critical path of a project?",
+      "answer": "The longest chain of dependent tasks",
+      "wrong": [
+        "The most expensive task",
+        "The manager's tasks",
+        "The shortest chain of tasks"
+      ],
+      "explanation": "Any delay on it delays the project."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Гантов дијаграм прикажува:",
+    "answer": "задачи низ времето",
+    "wrong": [
+      "трошоци по одделение",
+      "поврзаност на луѓе",
+      "квалитет на производ"
+    ],
+    "explanation": "Секоја лента е една задача.",
+    "en": {
+      "question": "A Gantt chart shows:",
+      "answer": "tasks over time",
+      "wrong": [
+        "costs by department",
+        "links between people",
+        "product quality"
+      ],
+      "explanation": "Each bar is one task."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Тост: тава за 2 парчиња, секоја страна 1 минута. За колку минути се печат 3 парчиња од двете страни?",
+    "answer": "3",
+    "wrong": [
+      "4",
+      "6",
+      "2"
+    ],
+    "explanation": "1А+2А, 1Б+3А, 2Б+3Б.",
+    "en": {
+      "question": "Toast: a pan holds 2 slices, each side takes 1 minute. How long do 3 slices take on both sides?",
+      "answer": "3",
+      "wrong": [
+        "4",
+        "6",
+        "2"
+      ],
+      "explanation": "1A+2A, 1B+3A, 2B+3B."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Две машини, работи од 5, 4, 3, 2 и 2 часа. Колку најкратко може да заврши сè?",
+    "answer": "8 часа",
+    "wrong": [
+      "9 часа",
+      "16 часа",
+      "7 часа"
+    ],
+    "explanation": "16 : 2; на пр. 5 + 3 и 4 + 2 + 2.",
+    "en": {
+      "question": "Two machines and jobs of 5, 4, 3, 2 and 2 hours. What is the shortest total time?",
+      "answer": "8 hours",
+      "wrong": [
+        "9 hours",
+        "16 hours",
+        "7 hours"
+      ],
+      "explanation": "16 ÷ 2; for example 5 + 3 and 4 + 2 + 2."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Клиенти чекаат услуги од 10, 2 и 5 минути. Кој редослед дава најмало просечно чекање?",
+    "answer": "2, 5, 10",
+    "wrong": [
+      "10, 5, 2",
+      "10, 2, 5",
+      "5, 10, 2"
+    ],
+    "explanation": "Прво најкратките.",
+    "en": {
+      "question": "Customers need 10, 2 and 5 minutes of service. Which order minimises average waiting?",
+      "answer": "2, 5, 10",
+      "wrong": [
+        "10, 5, 2",
+        "10, 2, 5",
+        "5, 10, 2"
+      ],
+      "explanation": "Shortest first."
+    }
+  },
+  {
+    "category": "Планирање",
+    "question": "Четири последователни сеанси по 45 мин. со 10 мин. пауза меѓу нив. Колку трае сè?",
+    "answer": "3 ч. 30 мин.",
+    "wrong": [
+      "3 ч.",
+      "3 ч. 40 мин.",
+      "4 ч."
+    ],
+    "explanation": "180 + 3 · 10.",
+    "en": {
+      "question": "Four sessions of 45 min with 10-min breaks between them. How long is it all?",
+      "answer": "3 h 30 min",
+      "wrong": [
+        "3 h",
+        "3 h 40 min",
+        "4 h"
+      ],
+      "explanation": "180 + 3 · 10."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Ранец носи 10 kg. Предмети: А 6 kg/30, Б 5 kg/25, В 5 kg/24. Кој избор вреди најмногу?",
+    "answer": "Б и В (49)",
+    "wrong": [
+      "А (30)",
+      "А и Б (55)",
+      "А и В (54)"
+    ],
+    "explanation": "А со друг предмет надминува 10 kg.",
+    "en": {
+      "question": "A knapsack holds 10 kg. Items: A 6 kg/30, B 5 kg/25, C 5 kg/24. Which choice is worth most?",
+      "answer": "B and C (49)",
+      "wrong": [
+        "A (30)",
+        "A and B (55)",
+        "A and C (54)"
+      ],
+      "explanation": "A with another item exceeds 10 kg."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Со ограда од 40 m кој правоаголник има најголема плоштина?",
+    "answer": "10 × 10",
+    "wrong": [
+      "15 × 5",
+      "18 × 2",
+      "12 × 8"
+    ],
+    "explanation": "Квадратот: 100 m².",
+    "en": {
+      "question": "Which rectangle with 40 m of fence has the greatest area?",
+      "answer": "10 × 10",
+      "wrong": [
+        "15 × 5",
+        "18 × 2",
+        "12 × 8"
+      ],
+      "explanation": "The square: 100 m²."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Кусур од 40 со монети 1, 5, 10, 25 и 20. Колку најмалку монети?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "4",
+      "8"
+    ],
+    "explanation": "20 + 20; алчниот избор 25 + 10 + 5 дава 3.",
+    "en": {
+      "question": "Change of 40 from coins of 1, 5, 10, 20 and 25. What is the fewest coins?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "4",
+        "8"
+      ],
+      "explanation": "20 + 20; the greedy 25 + 10 + 5 uses 3."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Колач од 24 парчиња треба да се дели фер и на 6 и на 8 гости. Дали е можно?",
+    "answer": "Да, 24 е делив со двата",
+    "wrong": [
+      "Не, само на 6",
+      "Не, само на 8",
+      "Само со 48 парчиња"
+    ],
+    "explanation": "По 4 или по 3 парчиња.",
+    "en": {
+      "question": "A cake of 24 slices must share evenly among either 6 or 8 guests. Is that possible?",
+      "answer": "Yes, 24 is divisible by both",
+      "wrong": [
+        "No, only 6",
+        "No, only 8",
+        "Only with 48 slices"
+      ],
+      "explanation": "4 or 3 slices each."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Фирма произведува А (добивка 3, 1 час) и Б (добивка 5, 2 часа), а има 10 часа. Што дава најмногу?",
+    "answer": "10 парчиња А",
+    "wrong": [
+      "5 парчиња Б",
+      "По 3 од секој",
+      "2 А и 4 Б"
+    ],
+    "explanation": "30 наспроти 25, 24 и 26.",
+    "en": {
+      "question": "A firm makes A (profit 3, 1 hour) and B (profit 5, 2 hours) with 10 hours. What gives most?",
+      "answer": "10 pieces of A",
+      "wrong": [
+        "5 pieces of B",
+        "3 of each",
+        "2 A and 4 B"
+      ],
+      "explanation": "30 against 25, 24 and 26."
+    }
+  },
+  {
+    "category": "Оптимизација",
+    "question": "Состанок за луѓе на 1, 2 и 9 km покрај пат. Каде вкупното одење е најмало?",
+    "answer": "Кај 2 km",
+    "wrong": [
+      "Кај 4 km",
+      "Кај 9 km",
+      "Кај 5 km"
+    ],
+    "explanation": "Медијаната: 1 + 0 + 7 = 8.",
+    "en": {
+      "question": "People live at km 1, 2 and 9 along a road. Where should they meet to minimise total walking?",
+      "answer": "At km 2",
+      "wrong": [
+        "At km 4",
+        "At km 9",
+        "At km 5"
+      ],
+      "explanation": "The median: 1 + 0 + 7 = 8."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "„Раздели па владеј“ во решавање проблеми значи:",
+    "answer": "да се реши преку помали исти проблеми",
+    "wrong": [
+      "да се скара тимот",
+      "да се избере водач",
+      "да се избрише половина"
+    ],
+    "explanation": "Пример: сортирање со спојување.",
+    "en": {
+      "question": "In problem solving \"divide and conquer\" means:",
+      "answer": "solving via smaller versions of it",
+      "wrong": [
+        "setting the team at odds",
+        "choosing a leader",
+        "deleting half of it"
+      ],
+      "explanation": "Example: merge sort."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Алчна (greedy) стратегија:",
+    "answer": "во секој чекор го избира моментално најдоброто",
+    "wrong": [
+      "ги проверува сите можности",
+      "се враќа кога ќе згреши",
+      "чека најдобра шанса"
+    ],
+    "explanation": "Не е секогаш оптимална.",
+    "en": {
+      "question": "A greedy strategy:",
+      "answer": "takes the best option at each moment",
+      "wrong": [
+        "checks every possibility",
+        "goes back after errors",
+        "waits for the best chance"
+      ],
+      "explanation": "It is not always optimal."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Враќање назад (backtracking) се користи кај судоку така што:",
+    "answer": "пробуваш, па враќаш кога нема излез",
+    "wrong": [
+      "ги бришеш сите броеви",
+      "читаш наназад",
+      "го решаваш последното поле прво"
+    ],
+    "explanation": "Систематски ги испитува гранките.",
+    "en": {
+      "question": "Backtracking in sudoku means:",
+      "answer": "try a digit, undo at a dead end",
+      "wrong": [
+        "erasing all digits",
+        "reading backwards",
+        "solving the last cell first"
+      ],
+      "explanation": "It explores branches systematically."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Проблемот со 100 случаи е тежок. Кој трик на математичарите помага?",
+    "answer": "Да се реши за 1, 2 и 3 и да се бара шема",
+    "wrong": [
+      "Да се почне од 100",
+      "Да се погоди",
+      "Да се смени бројот на 1 000"
+    ],
+    "explanation": "Малите случаи ја откриваат структурата.",
+    "en": {
+      "question": "A problem with 100 cases is hard. Which mathematicians' trick helps?",
+      "answer": "Solve it for 1, 2 and 3 and look for a pattern",
+      "wrong": [
+        "Start from 100",
+        "Guess",
+        "Change the number to 1,000"
+      ],
+      "explanation": "Small cases reveal the structure."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "Плаќаш 3 работници по 3 дена 9 000. Колку чинат 5 работници за 2 дена?",
+    "answer": "10 000",
+    "wrong": [
+      "9 000",
+      "15 000",
+      "12 000"
+    ],
+    "explanation": "1000 по работник дневно.",
+    "en": {
+      "question": "Three workers cost 9,000 for 3 days. What do 5 workers cost for 2 days?",
+      "answer": "10,000",
+      "wrong": [
+        "9,000",
+        "15,000",
+        "12,000"
+      ],
+      "explanation": "1000 per worker per day."
+    }
+  },
+  {
+    "category": "Стратегии",
+    "question": "TRIZ, методот на Генрих Алтшулер, се базира на анализа на:",
+    "answer": "патенти",
+    "wrong": [
+      "романи",
+      "сништа",
+      "вицеви"
+    ],
+    "explanation": "Најдени се повторливи начини за решавање противречности.",
+    "en": {
+      "question": "TRIZ, Genrich Altshuller's method, is based on the analysis of:",
+      "answer": "patents",
+      "wrong": [
+        "novels",
+        "dreams",
+        "jokes"
+      ],
+      "explanation": "It found recurring ways to resolve contradictions."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Камион е заглавен под мост за неколку сантиметри. Кое е едноставното решение?",
+    "answer": "Да се испушти малку воздух од гумите",
+    "wrong": [
+      "Да се урне мостот",
+      "Да се исече покривот",
+      "Да се чека мостот да порасне"
+    ],
+    "explanation": "Камионот се спушта.",
+    "en": {
+      "question": "A truck is stuck under a bridge by a few centimetres. What is the simple solution?",
+      "answer": "Let some air out of the tyres",
+      "wrong": [
+        "Demolish the bridge",
+        "Cut the roof",
+        "Wait for the bridge to rise"
+      ],
+      "explanation": "The truck sinks lower."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Топче за пинг-понг е во тесна дупка. Како го вадиш без алат?",
+    "answer": "Налеваш вода",
+    "wrong": [
+      "Дуваш одгоре",
+      "Чекаш да се исуши",
+      "Удираш по земјата"
+    ],
+    "explanation": "Топчето плови.",
+    "en": {
+      "question": "A ping-pong ball is in a narrow hole. How do you get it out without tools?",
+      "answer": "Pour in water",
+      "wrong": [
+        "Blow from above",
+        "Wait for it to dry",
+        "Hit the ground"
+      ],
+      "explanation": "The ball floats."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Јајце сурово или варено — како се познава без кршење?",
+    "answer": "Со вртење: вареното се врти рамномерно",
+    "wrong": [
+      "По бојата",
+      "По цената",
+      "Не може"
+    ],
+    "explanation": "Течноста внатре го забавува суровото.",
+    "en": {
+      "question": "Is an egg raw or boiled? How can you tell without breaking it?",
+      "answer": "By spinning: the boiled one spins smoothly",
+      "wrong": [
+        "By its colour",
+        "By its price",
+        "It is impossible"
+      ],
+      "explanation": "The liquid inside slows the raw one."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Воз тргнува во 7:42, до станица имаш 18 мин., а сакаш 10 мин. резерва. Кога тргнуваш?",
+    "answer": "7:14",
+    "wrong": [
+      "7:24",
+      "7:32",
+      "7:10"
+    ],
+    "explanation": "7:42 − 0:28.",
+    "en": {
+      "question": "A train leaves at 7:42, the station is 18 min away and you want 10 min to spare. When do you leave?",
+      "answer": "7:14",
+      "wrong": [
+        "7:24",
+        "7:32",
+        "7:10"
+      ],
+      "explanation": "7:42 − 0:28."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Соба 4 × 5 m, плочки од 50 × 50 cm. Колку плочки со 10% резерва?",
+    "answer": "88",
+    "wrong": [
+      "80",
+      "40",
+      "90"
+    ],
+    "explanation": "20 m² · 4 = 80, плус 8.",
+    "en": {
+      "question": "A 4 × 5 m room, 50 × 50 cm tiles. How many tiles with 10% spare?",
+      "answer": "88",
+      "wrong": [
+        "80",
+        "40",
+        "90"
+      ],
+      "explanation": "20 m² · 4 = 80, plus 8."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Попуст 20%, па уште 10% на касата од цена 1 000. Колку плаќаш?",
+    "answer": "720",
+    "wrong": [
+      "700",
+      "730",
+      "800"
+    ],
+    "explanation": "1000 · 0,8 · 0,9.",
+    "en": {
+      "question": "A price of 1,000 has 20% off and a further 10% at the till. What do you pay?",
+      "answer": "720",
+      "wrong": [
+        "700",
+        "730",
+        "800"
+      ],
+      "explanation": "1000 · 0.8 · 0.9."
+    }
+  },
+  {
+    "category": "Практични ситуации",
+    "question": "Автомобил троши 6 l на 100 km. Колку литри за 250 km?",
+    "answer": "15",
+    "wrong": [
+      "12",
+      "18",
+      "25"
+    ],
+    "explanation": "6 · 2,5.",
+    "en": {
+      "question": "A car uses 6 l per 100 km. How many litres for 250 km?",
+      "answer": "15",
+      "wrong": [
+        "12",
+        "18",
+        "25"
+      ],
+      "explanation": "6 · 2.5."
+    }
+  },
+  {
+    "category": "Преговори",
+    "question": "Што е BATNA во преговори?",
+    "answer": "Најдобрата алтернатива ако нема договор",
+    "wrong": [
+      "Првата понуда",
+      "Потпис на договор",
+      "Најголемата можна цена"
+    ],
+    "explanation": "Ја определува границата до која вреди да се попушти.",
+    "en": {
+      "question": "What is a BATNA in negotiation?",
+      "answer": "The best alternative if there is no deal",
+      "wrong": [
+        "The first offer",
+        "The signature",
+        "The highest possible price"
+      ],
+      "explanation": "It sets the limit of worthwhile concessions."
+    }
+  },
+  {
+    "category": "Преговори",
+    "question": "Решение „добивам — добиваш“ (win-win) значи:",
+    "answer": "двете страни се подобро отколку порано",
+    "wrong": [
+      "победува поупорниот",
+      "двете губат еднакво",
+      "нема договор"
+    ],
+    "explanation": "На пример, секој го добива тоа што му е поважно.",
+    "en": {
+      "question": "A \"win-win\" solution means:",
+      "answer": "both sides are better off than before",
+      "wrong": [
+        "the more stubborn wins",
+        "both lose equally",
+        "there is no deal"
+      ],
+      "explanation": "For example each gets what matters more to them."
+    }
+  },
+  {
+    "category": "Преговори",
+    "question": "Продавач бара 1 000, купувач нуди 700. Продавачот прифаќа најмалку 750, купувачот дава најмногу 900. Во кој опсег е договорот?",
+    "answer": "750–900",
+    "wrong": [
+      "700–1 000",
+      "700–750",
+      "900–1 000"
+    ],
+    "explanation": "Зона на можен договор.",
+    "en": {
+      "question": "A seller asks 1,000 and a buyer offers 700. The seller accepts at least 750, the buyer pays at most 900. Where can a deal lie?",
+      "answer": "750–900",
+      "wrong": [
+        "700–1,000",
+        "700–750",
+        "900–1,000"
+      ],
+      "explanation": "The zone of possible agreement."
+    }
+  },
+  {
+    "category": "Преговори",
+    "question": "Двајца сакаат отворен и затворен прозорец (воздух и без промаја). Кое решение ги задоволува двата интереса?",
+    "answer": "Отворен прозорец во соседната соба",
+    "wrong": [
+      "Прозорец отворен половина време",
+      "Гласање",
+      "Едниот да излезе"
+    ],
+    "explanation": "Свеж воздух без промаја.",
+    "en": {
+      "question": "One wants the window open for air, the other shut to avoid a draught. Which solution meets both interests?",
+      "answer": "Opening a window in the next room",
+      "wrong": [
+        "Opening it half the time",
+        "A vote",
+        "One of them leaving"
+      ],
+      "explanation": "Fresh air without a draught."
+    }
+  },
+  {
+    "category": "Најкраток пат",
+    "question": "Градови: А–Б 5, Б–Г 4, А–В 2, В–Г 6. Колкав е најкраткиот пат од А до Г?",
+    "answer": "8",
+    "wrong": [
+      "9",
+      "7",
+      "11"
+    ],
+    "explanation": "Преку В: 2 + 6.",
+    "en": {
+      "question": "Towns: A–B 5, B–D 4, A–C 2, C–D 6. What is the shortest route from A to D?",
+      "answer": "8",
+      "wrong": [
+        "9",
+        "7",
+        "11"
+      ],
+      "explanation": "Via C: 2 + 6."
+    }
+  },
+  {
+    "category": "Најкраток пат",
+    "question": "Колку најкратки патишта има од еден до спротивниот агол на мрежа 2 × 2 блока?",
+    "answer": "6",
+    "wrong": [
+      "4",
+      "8",
+      "2"
+    ],
+    "explanation": "C(4, 2).",
+    "en": {
+      "question": "How many shortest routes join opposite corners of a 2 × 2 block grid?",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "8",
+        "2"
+      ],
+      "explanation": "C(4, 2)."
+    }
+  },
+  {
+    "category": "Најкраток пат",
+    "question": "Од А до реката, па до Б (исти брег). Кој трик го наоѓа најкраткиот пат?",
+    "answer": "Б се пресликува преку реката",
+    "wrong": [
+      "Се оди под прав агол до средина",
+      "Се оди до најблиската точка",
+      "Се мери секој пат"
+    ],
+    "explanation": "Правата од А до сликата ја сече реката на вистинското место.",
+    "en": {
+      "question": "Walk from A to a river and then to B on the same side. Which trick finds the shortest path?",
+      "answer": "Reflect B across the river",
+      "wrong": [
+        "Walk at right angles to the middle",
+        "Go to the nearest point",
+        "Measure every path"
+      ],
+      "explanation": "The line from A to the image crosses at the right spot."
+    }
+  },
+  {
+    "category": "Најкраток пат",
+    "question": "Возач за достава има 4 адреси. Колку различни редоследи има за посета?",
+    "answer": "24",
+    "wrong": [
+      "16",
+      "4",
+      "12"
+    ],
+    "explanation": "4! = 24.",
+    "en": {
+      "question": "A courier has 4 addresses. In how many orders can they be visited?",
+      "answer": "24",
+      "wrong": [
+        "16",
+        "4",
+        "12"
+      ],
+      "explanation": "4! = 24."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Две деца (по 30 kg) и татко (60 kg) минуваат река, а чамецот носи 60 kg. Колку премини се потребни?",
+    "answer": "5",
+    "wrong": [
+      "3",
+      "7",
+      "4"
+    ],
+    "explanation": "Двете деца, едно назад, таткото, другото назад, двете деца.",
+    "en": {
+      "question": "Two children (30 kg each) and their father (60 kg) cross a river in a boat carrying 60 kg. How many crossings are needed?",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "7",
+        "4"
+      ],
+      "explanation": "Both children, one back, the father, the other back, both children."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Датотека од 700 MB се праќа со 10 MB/s, а врската прекинува на секои 50 s. Што е потребно за да успее?",
+    "answer": "Да продолжи од прекинатото место",
+    "wrong": [
+      "Да се почне секој пат од почеток",
+      "Подолго име на датотеката",
+      "Побрз екран"
+    ],
+    "explanation": "За 50 s се праќаат само 500 MB.",
+    "en": {
+      "question": "A 700 MB file is sent at 10 MB/s, but the link drops every 50 s. What is needed to succeed?",
+      "answer": "Resuming from where it stopped",
+      "wrong": [
+        "Restarting each time",
+        "A longer file name",
+        "A faster screen"
+      ],
+      "explanation": "Only 500 MB go through in 50 s."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Сала со 100 места, 3 групи: 45, 40 и 30 лица. Колку најмногу групи цели собираат заедно?",
+    "answer": "2",
+    "wrong": [
+      "3",
+      "1",
+      "0"
+    ],
+    "explanation": "45 + 40 = 85, а сите се 115.",
+    "en": {
+      "question": "A hall seats 100 and the groups have 45, 40 and 30 people. How many whole groups fit at once?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "0"
+      ],
+      "explanation": "45 + 40 = 85, but all make 115."
+    }
+  },
+  {
+    "category": "Ограничувања",
+    "question": "Распоред: математика не може прва, физика мора веднаш по математика, а часовите се три (М, Ф, И). Кој е редоследот?",
+    "answer": "И, М, Ф",
+    "wrong": [
+      "М, Ф, И",
+      "Ф, М, И",
+      "И, Ф, М"
+    ],
+    "explanation": "М е втора, Ф трета.",
+    "en": {
+      "question": "A timetable: maths cannot be first, physics must follow maths at once, and there are three lessons (M, P, H). What is the order?",
+      "answer": "H, M, P",
+      "wrong": [
+        "M, P, H",
+        "P, M, H",
+        "H, P, M"
+      ],
+      "explanation": "M is second, P third."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Пред поставување нова верзија на програма, што е разумно?",
+    "answer": "Да има начин за враќање на старата",
+    "wrong": [
+      "Да се избрише старата веднаш",
+      "Да се постави во петок навечер без проверка",
+      "Да не се каже никому"
+    ],
+    "explanation": "План за враќање ја намалува штетата.",
+    "en": {
+      "question": "Before releasing a new program version, what is sensible?",
+      "answer": "Having a way to roll back",
+      "wrong": [
+        "Deleting the old one at once",
+        "Releasing it unchecked on Friday night",
+        "Telling nobody"
+      ],
+      "explanation": "A rollback plan limits the damage."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Формула дава точно за 1, 2 и 3, а погрешно за 0. Каков случај е 0?",
+    "answer": "Граничен",
+    "wrong": [
+      "Просечен",
+      "Невозможен",
+      "Случаен"
+    ],
+    "explanation": "Граничните случаи најчесто ги откриваат грешките.",
+    "en": {
+      "question": "A formula works for 1, 2 and 3 but fails for 0. What kind of case is 0?",
+      "answer": "An edge case",
+      "wrong": [
+        "An average case",
+        "An impossible case",
+        "A random case"
+      ],
+      "explanation": "Edge cases most often reveal mistakes."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Пресметката дава брзина 72 km/h, а во задачата се бара m/s. Колку е тоа?",
+    "answer": "20",
+    "wrong": [
+      "72",
+      "259,2",
+      "7,2"
+    ],
+    "explanation": "72 : 3,6.",
+    "en": {
+      "question": "A calculation gives 72 km/h, but m/s is required. How much is that?",
+      "answer": "20",
+      "wrong": [
+        "72",
+        "259.2",
+        "7.2"
+      ],
+      "explanation": "72 ÷ 3.6."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Списокот за проверка пред лет (checklist) се користи и од искусни пилоти. Зошто?",
+    "answer": "И стручњаците забораваат чекори",
+    "wrong": [
+      "Пилотите не го знаат авионот",
+      "За да трае подолго",
+      "Тоа е само традиција"
+    ],
+    "explanation": "Списоците ги намалуваат грешките и во хирургијата.",
+    "en": {
+      "question": "Even experienced pilots use a pre-flight checklist. Why?",
+      "answer": "Experts forget steps too",
+      "wrong": [
+        "They do not know the plane",
+        "To make it take longer",
+        "It is only tradition"
+      ],
+      "explanation": "Checklists reduce errors in surgery as well."
+    }
+  },
+  {
+    "category": "Проверка",
+    "question": "Тестираш два начина за учење. Како е најфер да се споредат?",
+    "answer": "Слични групи, исто време, ист тест",
+    "wrong": [
+      "Најдобрите ученици со едниот начин",
+      "Различни тестови",
+      "Само твојот впечаток"
+    ],
+    "explanation": "Се менува само начинот на учење.",
+    "en": {
+      "question": "You test two ways of studying. What is the fairest comparison?",
+      "answer": "Similar groups, equal time, the same test",
+      "wrong": [
+        "The best pupils using one way",
+        "Different tests",
+        "Only your impression"
+      ],
+      "explanation": "Only the method should differ."
+    }
+  }
+]

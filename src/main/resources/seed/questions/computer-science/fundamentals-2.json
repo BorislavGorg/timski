@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку изнесува бинарниот број 1101 во декаден запис?",
+    "answer": "13",
+    "wrong": [
+      "11",
+      "12",
+      "14"
+    ],
+    "explanation": "8 + 4 + 0 + 1 = 13.",
+    "en": {
+      "question": "What is the binary number 1101 in decimal?",
+      "answer": "13",
+      "wrong": [
+        "11",
+        "12",
+        "14"
+      ],
+      "explanation": "8 + 4 + 0 + 1 = 13."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Како се запишува декадниот број 25 во бинарен систем?",
+    "answer": "11001",
+    "wrong": [
+      "10101",
+      "11011",
+      "10011"
+    ],
+    "explanation": "25 = 16 + 8 + 1, значи 11001.",
+    "en": {
+      "question": "How is the decimal number 25 written in binary?",
+      "answer": "11001",
+      "wrong": [
+        "10101",
+        "11011",
+        "10011"
+      ],
+      "explanation": "25 = 16 + 8 + 1, so 11001."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Која е декадната вредност на хексадецималниот број 1F?",
+    "answer": "31",
+    "wrong": [
+      "16",
+      "25",
+      "115"
+    ],
+    "explanation": "1·16 + 15 = 31, бидејќи F значи 15.",
+    "en": {
+      "question": "What is the decimal value of the hexadecimal number 1F?",
+      "answer": "31",
+      "wrong": [
+        "16",
+        "25",
+        "115"
+      ],
+      "explanation": "1·16 + 15 = 31, because F stands for 15."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку различни вредности можат да се запишат со 4 бита?",
+    "answer": "16",
+    "wrong": [
+      "8",
+      "4",
+      "15"
+    ],
+    "explanation": "Секој бит ги удвојува можностите: 2 на четврти степен е 16, од 0 до 15.",
+    "en": {
+      "question": "How many different values can be written with 4 bits?",
+      "answer": "16",
+      "wrong": [
+        "8",
+        "4",
+        "15"
+      ],
+      "explanation": "Each bit doubles the possibilities: 2 to the fourth power is 16, from 0 to 15."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку бита претставува една хексадецимална цифра?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "8",
+      "16"
+    ],
+    "explanation": "Со 4 бита има 16 комбинации, точно колку што има хексадецимални цифри (0–9 и A–F).",
+    "en": {
+      "question": "How many bits does one hexadecimal digit represent?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "8",
+        "16"
+      ],
+      "explanation": "Four bits give 16 combinations, exactly the number of hexadecimal digits (0–9 and A–F)."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку е 1011 + 1 во бинарен систем?",
+    "answer": "1100",
+    "wrong": [
+      "1012",
+      "1110",
+      "1101"
+    ],
+    "explanation": "11 + 1 = 12, а 12 бинарно е 1100; се јавува пренос низ две единици.",
+    "en": {
+      "question": "What is 1011 + 1 in binary?",
+      "answer": "1100",
+      "wrong": [
+        "1012",
+        "1110",
+        "1101"
+      ],
+      "explanation": "11 + 1 = 12, and 12 in binary is 1100; the carry passes through two ones."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Која е најголемата вредност на еден бајт без знак?",
+    "answer": "255",
+    "wrong": [
+      "256",
+      "127",
+      "128"
+    ],
+    "explanation": "Осум единици (11111111) се 255; заедно со нулата тоа се 256 различни вредности.",
+    "en": {
+      "question": "What is the largest value of an unsigned byte?",
+      "answer": "255",
+      "wrong": [
+        "256",
+        "127",
+        "128"
+      ],
+      "explanation": "Eight ones (11111111) make 255; including zero that is 256 different values."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Што добива бинарниот број ако на крајот му се допише една нула?",
+    "answer": "Двојно поголема вредност",
+    "wrong": [
+      "Вредност поголема за десет",
+      "Половина од вредноста",
+      "Иста вредност"
+    ],
+    "explanation": "Поместувањето за едно место налево е множење со 2, како што во декаден систем е множење со 10.",
+    "en": {
+      "question": "What happens to a binary number when a zero is appended at the end?",
+      "answer": "Its value doubles",
+      "wrong": [
+        "Its value grows by ten",
+        "Its value halves",
+        "Its value stays the same"
+      ],
+      "explanation": "Shifting one place to the left multiplies by 2, just as it multiplies by 10 in decimal."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Што значи бојата #FF0000 на веб-страница?",
+    "answer": "Чиста црвена",
+    "wrong": [
+      "Чиста сина",
+      "Бела",
+      "Чиста зелена"
+    ],
+    "explanation": "Првите две цифри се црвената, следните зелената, а последните сината компонента.",
+    "en": {
+      "question": "What does the colour #FF0000 on a web page mean?",
+      "answer": "Pure red",
+      "wrong": [
+        "Pure blue",
+        "White",
+        "Pure green"
+      ],
+      "explanation": "The first two digits are the red, the next two the green and the last two the blue component."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Датотека од 60 MB се презема со брзина од 48 Mbps. Приближно колку време е потребно?",
+    "answer": "10 секунди",
+    "wrong": [
+      "1,25 секунди",
+      "48 секунди",
+      "80 секунди"
+    ],
+    "explanation": "60 MB се 480 мегабити, а 480 : 48 = 10 секунди.",
+    "en": {
+      "question": "A 60 MB file is downloaded at 48 Mbps. Roughly how long does it take?",
+      "answer": "10 seconds",
+      "wrong": [
+        "1.25 seconds",
+        "48 seconds",
+        "80 seconds"
+      ],
+      "explanation": "60 MB is 480 megabits, and 480 ÷ 48 = 10 seconds."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку мегапиксели има слика од 4000 × 3000 пиксели?",
+    "answer": "12",
+    "wrong": [
+      "7",
+      "1,2",
+      "120"
+    ],
+    "explanation": "4000 · 3000 = 12 000 000 пиксели, односно 12 мегапиксели.",
+    "en": {
+      "question": "How many megapixels does a 4000 × 3000 pixel image have?",
+      "answer": "12",
+      "wrong": [
+        "7",
+        "1.2",
+        "120"
+      ],
+      "explanation": "4000 · 3000 = 12,000,000 pixels, that is 12 megapixels."
+    }
+  },
+  {
+    "category": "Податоци и броеви",
+    "question": "Колку зафаќа некомпримирана слика од 1000 × 1000 пиксели со 24 бита по пиксел?",
+    "answer": "Околу 3 MB",
+    "wrong": [
+      "Околу 1 MB",
+      "Околу 24 MB",
+      "Околу 300 KB"
+    ],
+    "explanation": "24 бита се 3 бајти, а 1 000 000 пиксели по 3 бајти се околу 3 MB.",
+    "en": {
+      "question": "How large is an uncompressed 1000 × 1000 pixel image with 24 bits per pixel?",
+      "answer": "About 3 MB",
+      "wrong": [
+        "About 1 MB",
+        "About 24 MB",
+        "About 300 KB"
+      ],
+      "explanation": "24 bits are 3 bytes, and 1,000,000 pixels at 3 bytes each are about 3 MB."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Зошто процесорот има кеш-меморија?",
+    "answer": "За побрз пристап до често користените податоци",
+    "wrong": [
+      "За трајно чување на датотеките",
+      "За ладење на јадрата",
+      "За поврзување со интернет"
+    ],
+    "explanation": "Кешот е мал, но многу побрз од RAM, па процесорот помалку чека на податоци.",
+    "en": {
+      "question": "Why does a processor have cache memory?",
+      "answer": "For faster access to frequently used data",
+      "wrong": [
+        "To store files permanently",
+        "To cool the cores",
+        "To connect to the internet"
+      ],
+      "explanation": "Cache is small but much faster than RAM, so the processor waits less for data."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Кој е точниот редослед од најбрза кон најбавна меморија?",
+    "answer": "Регистри, кеш, RAM, SSD",
+    "wrong": [
+      "RAM, регистри, SSD, кеш",
+      "SSD, RAM, кеш, регистри",
+      "Кеш, SSD, регистри, RAM"
+    ],
+    "explanation": "Колку меморијата е поблиску до процесорот, толку е побрза, но и помала и поскапа.",
+    "en": {
+      "question": "Which order goes from the fastest to the slowest memory?",
+      "answer": "Registers, cache, RAM, SSD",
+      "wrong": [
+        "RAM, registers, SSD, cache",
+        "SSD, RAM, cache, registers",
+        "Cache, SSD, registers, RAM"
+      ],
+      "explanation": "The closer memory is to the processor, the faster it is, but also smaller and more expensive."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Што значи дека процесорот работи на 3 GHz?",
+    "answer": "Има три милијарди тактови во секунда",
+    "wrong": [
+      "Извршува три програми истовремено",
+      "Има три јадра",
+      "Троши три вати"
+    ],
+    "explanation": "Тактот не е ист со бројот на наредби: процесорите можат да завршат и повеќе наредби во еден такт.",
+    "en": {
+      "question": "What does it mean that a processor runs at 3 GHz?",
+      "answer": "It has three billion clock cycles per second",
+      "wrong": [
+        "It runs three programs at once",
+        "It has three cores",
+        "It uses three watts"
+      ],
+      "explanation": "Clock cycles are not the same as instructions: processors can finish several instructions per cycle."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Која е главната предност на SSD во споредба со класичен тврд диск?",
+    "answer": "Нема подвижни делови и е многу побрз",
+    "wrong": [
+      "Секогаш има поголем капацитет",
+      "Работи само кога е оладен",
+      "Не може да се расипе"
+    ],
+    "explanation": "Кај тврдиот диск главата мора да се помести над плочата, а SSD чита електронски.",
+    "en": {
+      "question": "What is the main advantage of an SSD over a traditional hard disk?",
+      "answer": "It has no moving parts and is much faster",
+      "wrong": [
+        "It always has more capacity",
+        "It works only when cooled",
+        "It can never fail"
+      ],
+      "explanation": "In a hard disk the head must move over the platter, while an SSD reads electronically."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Што се случува кога на компјутерот му недостасува RAM меморија?",
+    "answer": "Дел од податоците се префрлаат на дискот и сè се забавува",
+    "wrong": [
+      "Процесорот добива повеќе јадра",
+      "Екранот ја менува резолуцијата",
+      "Интернетот станува побрз"
+    ],
+    "explanation": "Ова се вика размена (swap); дискот е многу побавен од RAM.",
+    "en": {
+      "question": "What happens when a computer runs low on RAM?",
+      "answer": "Some data is moved to the disk and everything slows down",
+      "wrong": [
+        "The processor gains extra cores",
+        "The screen changes resolution",
+        "The internet becomes faster"
+      ],
+      "explanation": "This is called swapping; the disk is much slower than RAM."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Зошто процесор со 8 јадра не е секогаш двојно побрз од процесор со 4 јадра?",
+    "answer": "Некои програми не можат да се поделат на паралелни делови",
+    "wrong": [
+      "Јадрата се менуваат наизменично секој ден",
+      "Половина од јадрата служат за звук",
+      "Оперативниот систем дозволува само едно јадро"
+    ],
+    "explanation": "Делот од програмата што мора да оди чекор по чекор не се забрзува со додавање јадра.",
+    "en": {
+      "question": "Why is an 8-core processor not always twice as fast as a 4-core one?",
+      "answer": "Some programs cannot be split into parallel parts",
+      "wrong": [
+        "The cores take turns on different days",
+        "Half of the cores are used for sound",
+        "The operating system allows only one core"
+      ],
+      "explanation": "The part of a program that must run step by step is not sped up by adding cores."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Што прави BIOS/UEFI при вклучување на компјутерот?",
+    "answer": "Го проверува хардверот и го стартува оперативниот систем",
+    "wrong": [
+      "Ги ажурира програмите",
+      "Ги проверува датотеките за вируси",
+      "Ја шифрира содржината на дискот"
+    ],
+    "explanation": "Тоа е фирмвер запишан на чип на матичната плоча.",
+    "en": {
+      "question": "What does the BIOS/UEFI do when a computer is switched on?",
+      "answer": "It checks the hardware and starts the operating system",
+      "wrong": [
+        "It updates programs",
+        "It scans files for viruses",
+        "It encrypts the contents of the disk"
+      ],
+      "explanation": "It is firmware stored on a chip on the motherboard."
+    }
+  },
+  {
+    "category": "Хардвер",
+    "question": "Што е драјвер?",
+    "answer": "Програма преку која оперативниот систем управува со уред",
+    "wrong": [
+      "Дел од матичната плоча",
+      "Програма за дефрагментирање на дискот",
+      "Кабел што го поврзува уредот"
+    ],
+    "explanation": "Без соодветен драјвер печатачот или графичката картичка може да не работат правилно.",
+    "en": {
+      "question": "What is a driver?",
+      "answer": "A program through which the operating system controls a device",
+      "wrong": [
+        "A part of the motherboard",
+        "A disk defragmentation program",
+        "The cable that connects the device"
+      ],
+      "explanation": "Without the right driver a printer or graphics card may not work properly."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Која е разликата меѓу компајлер и интерпретер?",
+    "answer": "Компајлерот го преведува целиот код однапред, а интерпретерот го извршува чекор по чекор",
+    "wrong": [
+      "Компајлерот работи само на телефон",
+      "Интерпретерот прави кодот да нема грешки",
+      "Нема никаква разлика"
+    ],
+    "explanation": "C обично се компајлира, а класичниот Python се извршува преку интерпретер.",
+    "en": {
+      "question": "What is the difference between a compiler and an interpreter?",
+      "answer": "A compiler translates the whole code in advance, an interpreter runs it step by step",
+      "wrong": [
+        "A compiler works only on phones",
+        "An interpreter makes code free of errors",
+        "There is no difference at all"
+      ],
+      "explanation": "C is usually compiled, while standard Python runs through an interpreter."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Што е API?",
+    "answer": "Договорен начин на кој една програма користи друга",
+    "wrong": [
+      "Програма за пишување код",
+      "Протокол за шифрирање",
+      "Вид на база на податоци"
+    ],
+    "explanation": "Апликацијата за време, на пример, ги зема податоците преку API на метеоролошки сервис.",
+    "en": {
+      "question": "What is an API?",
+      "answer": "An agreed way for one program to use another",
+      "wrong": [
+        "A program for writing code",
+        "An encryption protocol",
+        "A type of database"
+      ],
+      "explanation": "A weather app, for example, gets its data through the API of a weather service."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Што значи промената на верзијата од 2.4.1 на 3.0.0 според семантичкото верзионирање?",
+    "answer": "Можни се промени што не се компатибилни со старата верзија",
+    "wrong": [
+      "Поправена е само печатна грешка",
+      "Програмата станала бесплатна",
+      "Тоа е трета година од издавањето"
+    ],
+    "explanation": "Првиот број се зголемува при некомпатибилни промени, вториот при нови функции, третиот при поправки.",
+    "en": {
+      "question": "What does a change from version 2.4.1 to 3.0.0 mean in semantic versioning?",
+      "answer": "There may be changes incompatible with the old version",
+      "wrong": [
+        "Only a typo was fixed",
+        "The program became free of charge",
+        "It is the third year since release"
+      ],
+      "explanation": "The first number grows with incompatible changes, the second with new features, the third with fixes."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Што е виртуелна машина?",
+    "answer": "Компјутер симулиран со софтвер во друг компјутер",
+    "wrong": [
+      "Оперативен систем без графичка околина",
+      "Компјутер што се користи од далечина",
+      "Програма за виртуелна реалност"
+    ],
+    "explanation": "На еден сервер можат да работат повеќе виртуелни машини со различни оперативни системи.",
+    "en": {
+      "question": "What is a virtual machine?",
+      "answer": "A computer simulated by software inside another computer",
+      "wrong": [
+        "An operating system without a graphical interface",
+        "A computer used remotely",
+        "A virtual-reality program"
+      ],
+      "explanation": "One server can run several virtual machines with different operating systems."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "За што служи системот за контрола на верзии, како Git?",
+    "answer": "За следење на промените во кодот и работа во тим",
+    "wrong": [
+      "За забрзување на процесорот",
+      "За скенирање вируси",
+      "За пишување е-пошта"
+    ],
+    "explanation": "Git ја чува историјата, па може да се види кој што сменил и да се врати постара верзија.",
+    "en": {
+      "question": "What is a version control system such as Git for?",
+      "answer": "Tracking code changes and working as a team",
+      "wrong": [
+        "Speeding up the processor",
+        "Scanning for viruses",
+        "Writing email"
+      ],
+      "explanation": "Git keeps the history, so you can see who changed what and return to an older version."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Програма „тече“ меморија. Што значи тоа?",
+    "answer": "Зафаќа меморија и не ја ослободува кога повеќе не ѝ треба",
+    "wrong": [
+      "Запишува лозинки во обична датотека",
+      "Користи повеќе процесорски јадра одеднаш",
+      "Ги праќа податоците на друг сервер"
+    ],
+    "explanation": "По долго работење таквата програма може да ја потроши целата меморија.",
+    "en": {
+      "question": "A program has a memory leak. What does that mean?",
+      "answer": "It takes memory and does not release it when it is no longer needed",
+      "wrong": [
+        "It writes passwords to a plain file",
+        "It uses several processor cores at once",
+        "It sends data to another server"
+      ],
+      "explanation": "After running for a long time such a program can use up all the memory."
+    }
+  },
+  {
+    "category": "Софтвер",
+    "question": "Која лиценца или модел значи дека програмата е бесплатна, но изворниот код не е достапен?",
+    "answer": "Freeware",
+    "wrong": [
+      "Отворен код",
+      "GPL",
+      "Јавен домен со код"
+    ],
+    "explanation": "Бесплатно и со отворен код не е исто: freeware може да се користи, но не и да се менува.",
+    "en": {
+      "question": "Which licence or model means that a program is free of charge but its source code is not available?",
+      "answer": "Freeware",
+      "wrong": [
+        "Open source",
+        "GPL",
+        "Public domain with code"
+      ],
+      "explanation": "Free of charge and open source are not the same: freeware can be used but not modified."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Која компресија дозволува точно да се врати оригиналната датотека?",
+    "answer": "Без загуби, како ZIP",
+    "wrong": [
+      "Со загуби, како JPEG",
+      "Со загуби, како MP3",
+      "Ниедна"
+    ],
+    "explanation": "Кај текст и програми не смее да се изгуби ниту еден бит, па се користи компресија без загуби.",
+    "en": {
+      "question": "Which compression allows the original file to be restored exactly?",
+      "answer": "Lossless, such as ZIP",
+      "wrong": [
+        "Lossy, such as JPEG",
+        "Lossy, such as MP3",
+        "None"
+      ],
+      "explanation": "Text and programs must not lose a single bit, so lossless compression is used."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Зошто повторното зачувување на JPEG слика постепено ја влошува?",
+    "answer": "При секое зачувување повторно се отфрлаат детали",
+    "wrong": [
+      "Датотеката старее со времето",
+      "Екранот ги троши боите",
+      "Се додаваат нови пиксели"
+    ],
+    "explanation": "JPEG користи компресија со загуби; за слики што се уредуваат подобро е PNG или изворниот формат.",
+    "en": {
+      "question": "Why does repeatedly saving a JPEG image gradually make it worse?",
+      "answer": "Details are discarded again at every save",
+      "wrong": [
+        "The file ages over time",
+        "The screen wears out the colours",
+        "New pixels are added"
+      ],
+      "explanation": "JPEG uses lossy compression; PNG or the native format is better for images being edited."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Кој формат за слики поддржува проѕирна позадина?",
+    "answer": "PNG",
+    "wrong": [
+      "JPEG",
+      "MP3",
+      "TXT"
+    ],
+    "explanation": "PNG има алфа-канал што кажува колку е проѕирен секој пиксел.",
+    "en": {
+      "question": "Which image format supports a transparent background?",
+      "answer": "PNG",
+      "wrong": [
+        "JPEG",
+        "MP3",
+        "TXT"
+      ],
+      "explanation": "PNG has an alpha channel that says how transparent each pixel is."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Логото треба да се печати и на визит-картичка и на билборд. Кој формат е најсоодветен?",
+    "answer": "Векторски, како SVG",
+    "wrong": [
+      "Мала JPEG слика",
+      "GIF анимација",
+      "BMP од 100 × 100 пиксели"
+    ],
+    "explanation": "Векторската слика е опишана со линии и криви, па се зголемува без губење квалитет.",
+    "en": {
+      "question": "A logo must be printed both on a business card and on a billboard. Which format is most suitable?",
+      "answer": "Vector, such as SVG",
+      "wrong": [
+        "A small JPEG image",
+        "A GIF animation",
+        "A 100 × 100 pixel BMP"
+      ],
+      "explanation": "A vector image is described by lines and curves, so it scales without losing quality."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Што опишува правилото „3-2-1“ за резервни копии?",
+    "answer": "Три копии, на два вида медиуми, една на друга локација",
+    "wrong": [
+      "Три лозинки, двајца корисници, еден уред",
+      "Копирање на три дена, два пати, во еден час",
+      "Три диска, два сервера, еден администратор"
+    ],
+    "explanation": "Копијата на друга локација го спасува материјалот и при пожар или кражба.",
+    "en": {
+      "question": "What does the \"3-2-1\" backup rule describe?",
+      "answer": "Three copies, on two types of media, one in another location",
+      "wrong": [
+        "Three passwords, two users, one device",
+        "Copying every three days, twice, at one o'clock",
+        "Three disks, two servers, one administrator"
+      ],
+      "explanation": "The copy in another location saves the data even after a fire or theft."
+    }
+  },
+  {
+    "category": "Датотеки",
+    "question": "Текстот на страницата изгледа како „cafÃ©“ наместо „café“. Што е најверојатната причина?",
+    "answer": "Прочитан е со погрешно кодирање на знаците",
+    "wrong": [
+      "Дискот е полн",
+      "Датотеката е заразена со вирус",
+      "Мониторот е стар"
+    ],
+    "explanation": "UTF-8 текст прочитан како Latin-1 дава вакви знаци; решението е да се постави точното кодирање.",
+    "en": {
+      "question": "Text on a page looks like \"cafÃ©\" instead of \"café\". What is the most likely cause?",
+      "answer": "It was read with the wrong character encoding",
+      "wrong": [
+        "The disk is full",
+        "The file has a virus",
+        "The monitor is old"
+      ],
+      "explanation": "UTF-8 text read as Latin-1 gives characters like these; the solution is to set the correct encoding."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Кој резултат го дава XOR ако двата влеза се 1?",
+    "answer": "0",
+    "wrong": [
+      "1",
+      "2",
+      "Недефинирано"
+    ],
+    "explanation": "XOR е 1 само кога влезовите се различни.",
+    "en": {
+      "question": "What does XOR give when both inputs are 1?",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "2",
+        "Undefined"
+      ],
+      "explanation": "XOR is 1 only when the inputs differ."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "На што е еднаков изразот НЕ (A И B)?",
+    "answer": "(НЕ A) ИЛИ (НЕ B)",
+    "wrong": [
+      "(НЕ A) И (НЕ B)",
+      "A ИЛИ B",
+      "НЕ A"
+    ],
+    "explanation": "Ова е Де Моргановото правило: негацијата го заменува И со ИЛИ и ги негира деловите.",
+    "en": {
+      "question": "What is NOT (A AND B) equal to?",
+      "answer": "(NOT A) OR (NOT B)",
+      "wrong": [
+        "(NOT A) AND (NOT B)",
+        "A OR B",
+        "NOT A"
+      ],
+      "explanation": "This is De Morgan's law: negation swaps AND for OR and negates the parts."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Во подреден список од 1000 имиња бараш едно со преполовување. Најмногу колку споредби се потребни?",
+    "answer": "Околу 10",
+    "wrong": [
+      "Околу 100",
+      "500",
+      "1000"
+    ],
+    "explanation": "Секој чекор го преполовува остатокот, а 2 на десетти степен е 1024.",
+    "en": {
+      "question": "You look for one name in a sorted list of 1000 names by halving it. At most about how many comparisons are needed?",
+      "answer": "About 10",
+      "wrong": [
+        "About 100",
+        "500",
+        "1000"
+      ],
+      "explanation": "Each step halves what is left, and 2 to the tenth power is 1024."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Што е предуслов за бинарно пребарување?",
+    "answer": "Податоците да се подредени",
+    "wrong": [
+      "Податоците да се броеви",
+      "Списокот да има парен број елементи",
+      "Да нема повторени елементи"
+    ],
+    "explanation": "Само во подреден список може да се заклучи во која половина е бараниот елемент.",
+    "en": {
+      "question": "What is a prerequisite for binary search?",
+      "answer": "The data must be sorted",
+      "wrong": [
+        "The data must be numbers",
+        "The list must have an even length",
+        "There must be no repeated elements"
+      ],
+      "explanation": "Only in a sorted list can you tell which half contains the element you want."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Циклусот почнува со x = 1 и го удвојува x додека е помал од 20. Која е конечната вредност?",
+    "answer": "32",
+    "wrong": [
+      "16",
+      "20",
+      "40"
+    ],
+    "explanation": "1, 2, 4, 8, 16, 32: кај 16 условот сè уште важи, па се удвојува уште еднаш.",
+    "en": {
+      "question": "A loop starts with x = 1 and doubles x while it is less than 20. What is the final value?",
+      "answer": "32",
+      "wrong": [
+        "16",
+        "20",
+        "40"
+      ],
+      "explanation": "1, 2, 4, 8, 16, 32: at 16 the condition still holds, so it doubles once more."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Што се случува ако условот за крај на циклусот никогаш не се исполни?",
+    "answer": "Настанува бесконечен циклус",
+    "wrong": [
+      "Компјутерот сам го поправа кодот",
+      "Циклусот се извршува точно еднаш",
+      "Програмата станува побрза"
+    ],
+    "explanation": "Затоа во секој циклус мора нешто да се менува кон исполнување на условот.",
+    "en": {
+      "question": "What happens if the exit condition of a loop is never met?",
+      "answer": "An infinite loop occurs",
+      "wrong": [
+        "The computer fixes the code by itself",
+        "The loop runs exactly once",
+        "The program becomes faster"
+      ],
+      "explanation": "That is why something in every loop must move towards meeting the condition."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Каква структура најдобро ја опишува историјата „Врати назад“ (Undo)?",
+    "answer": "Стек: последното внесено прво излегува",
+    "wrong": [
+      "Ред: првото внесено прво излегува",
+      "Дрво",
+      "Табела"
+    ],
+    "explanation": "Прво се поништува најновата промена, што е токму однесувањето на стекот.",
+    "en": {
+      "question": "Which structure best describes an \"Undo\" history?",
+      "answer": "A stack: last in, first out",
+      "wrong": [
+        "A queue: first in, first out",
+        "A tree",
+        "A table"
+      ],
+      "explanation": "The newest change is undone first, which is exactly how a stack behaves."
+    }
+  },
+  {
+    "category": "Логика и алгоритми",
+    "question": "Кој логички израз го опишува правилото „возиш ако имаш возачка дозвола и не си пиел“?",
+    "answer": "дозвола И (НЕ алкохол)",
+    "wrong": [
+      "дозвола ИЛИ алкохол",
+      "НЕ дозвола И алкохол",
+      "дозвола И алкохол"
+    ],
+    "explanation": "Двата услова мора да важат, а вториот е негиран.",
+    "en": {
+      "question": "Which logical expression describes the rule \"you may drive if you have a licence and have not been drinking\"?",
+      "answer": "licence AND (NOT alcohol)",
+      "wrong": [
+        "licence OR alcohol",
+        "NOT licence AND alcohol",
+        "licence AND alcohol"
+      ],
+      "explanation": "Both conditions must hold, and the second one is negated."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што прави системот DNS?",
+    "answer": "Ги преведува имињата на сајтовите во IP адреси",
+    "wrong": [
+      "Ги шифрира пораките меѓу корисниците",
+      "Доделува брзина на врската",
+      "Ги зачувува посетените страници"
+    ],
+    "explanation": "Луѓето паметат имиња, а компјутерите се поврзуваат преку броеви.",
+    "en": {
+      "question": "What does the DNS system do?",
+      "answer": "It translates site names into IP addresses",
+      "wrong": [
+        "It encrypts messages between users",
+        "It assigns the connection speed",
+        "It stores visited pages"
+      ],
+      "explanation": "People remember names, while computers connect using numbers."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што покажува буквата S во HTTPS?",
+    "answer": "Дека врската е шифрирана",
+    "wrong": [
+      "Дека сајтот е побрз",
+      "Дека страницата е на шпански",
+      "Дека содржината е проверена и точна"
+    ],
+    "explanation": "Шифрирањето штити од прислушување, но не гарантира дека сопственикот на сајтот е чесен.",
+    "en": {
+      "question": "What does the letter S in HTTPS show?",
+      "answer": "That the connection is encrypted",
+      "wrong": [
+        "That the site is faster",
+        "That the page is in Spanish",
+        "That the content is verified and true"
+      ],
+      "explanation": "Encryption protects against eavesdropping but does not guarantee that the site's owner is honest."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Зошто двофакторската автентикација е посигурна од самата лозинка?",
+    "answer": "Напаѓачот мора да го има и вториот фактор, на пример телефонот",
+    "wrong": [
+      "Лозинката се чува само на телефонот",
+      "Лозинката автоматски се менува секој ден",
+      "Сметката не може да се користи надвор од дома"
+    ],
+    "explanation": "И ако лозинката протече, без вториот фактор најавата не успева.",
+    "en": {
+      "question": "Why is two-factor authentication safer than a password alone?",
+      "answer": "The attacker must also have the second factor, for example your phone",
+      "wrong": [
+        "The password is stored only on the phone",
+        "The password changes automatically every day",
+        "The account cannot be used away from home"
+      ],
+      "explanation": "Even if the password leaks, login fails without the second factor."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Кој пристап е најдобар за десетици различни лозинки?",
+    "answer": "Менаџер за лозинки",
+    "wrong": [
+      "Иста лозинка насекаде",
+      "Листче залепено на мониторот",
+      "Датотека „лозинки.txt“ на работната површина"
+    ],
+    "explanation": "Менаџерот чува различна долга лозинка за секој сајт, а ти паметиш само една.",
+    "en": {
+      "question": "What is the best approach for dozens of different passwords?",
+      "answer": "A password manager",
+      "wrong": [
+        "The same password everywhere",
+        "A note stuck to the monitor",
+        "A \"passwords.txt\" file on the desktop"
+      ],
+      "explanation": "A manager keeps a different long password for each site, and you remember only one."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што точно прави „инкогнито“ режимот на прелистувачот?",
+    "answer": "Не ја чува историјата на твојот уред",
+    "wrong": [
+      "Те прави невидлив за сите на интернет",
+      "Блокира вируси",
+      "Ја крие твојата IP адреса од сајтовите"
+    ],
+    "explanation": "Сајтовите, работодавачот и интернет-провајдерот и понатаму можат да ја видат посетата.",
+    "en": {
+      "question": "What exactly does a browser's \"incognito\" mode do?",
+      "answer": "It does not keep the history on your device",
+      "wrong": [
+        "It makes you invisible to everyone online",
+        "It blocks viruses",
+        "It hides your IP address from sites"
+      ],
+      "explanation": "Sites, your employer and the internet provider can still see the visit."
+    }
+  },
+  {
+    "category": "Интернет и користење",
+    "question": "Што е колаче (cookie) на веб-страница?",
+    "answer": "Мал податок што сајтот го чува во прелистувачот",
+    "wrong": [
+      "Програма што следи со камера",
+      "Слика што се вчитува покасно",
+      "Вирус што се шири преку сајтови"
+    ],
+    "explanation": "Благодарение на колачињата сајтот те памети дека си најавен.",
+    "en": {
+      "question": "What is a cookie on a website?",
+      "answer": "A small piece of data the site stores in the browser",
+      "wrong": [
+        "A program that watches through the camera",
+        "An image that loads later",
+        "A virus that spreads through websites"
+      ],
+      "explanation": "Thanks to cookies a site remembers that you are logged in."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Што предвидува Муровиот закон од 1965 година?",
+    "answer": "Бројот на транзистори на чип редовно да се удвојува",
+    "wrong": [
+      "Компјутерите да станат исклучиво домашни",
+      "Цената на струјата да паѓа",
+      "Секој програм да има грешка"
+    ],
+    "explanation": "Гордон Мур забележал удвојување на секоја година, а подоцна го променил на околу две години.",
+    "en": {
+      "question": "What does Moore's law from 1965 predict?",
+      "answer": "That the number of transistors on a chip doubles regularly",
+      "wrong": [
+        "That computers will exist only at home",
+        "That electricity prices fall",
+        "That every program has a bug"
+      ],
+      "explanation": "Gordon Moore noticed a doubling every year and later revised it to about every two years."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Кој изум од 1947 година ги заменил големите електронски цевки?",
+    "answer": "Транзисторот",
+    "wrong": [
+      "Тврдиот диск",
+      "Глувчето",
+      "Ласерот"
+    ],
+    "explanation": "Го создале Бардин, Братејн и Шокли во Bell Labs и за тоа добиле Нобелова награда.",
+    "en": {
+      "question": "Which 1947 invention replaced bulky vacuum tubes?",
+      "answer": "The transistor",
+      "wrong": [
+        "The hard disk",
+        "The mouse",
+        "The laser"
+      ],
+      "explanation": "It was created by Bardeen, Brattain and Shockley at Bell Labs, who won a Nobel Prize for it."
+    }
+  },
+  {
+    "category": "Историја на компјутерите",
+    "question": "Како се викала мрежата од 1969 година од која се развил интернетот?",
+    "answer": "ARPANET",
+    "wrong": [
+      "Ethernet",
+      "Minitel",
+      "Novell"
+    ],
+    "explanation": "Првата порака меѓу UCLA и Стенфорд требало да биде LOGIN, но системот паднал по LO.",
+    "en": {
+      "question": "What was the 1969 network from which the internet developed called?",
+      "answer": "ARPANET",
+      "wrong": [
+        "Ethernet",
+        "Minitel",
+        "Novell"
+      ],
+      "explanation": "The first message between UCLA and Stanford was meant to be LOGIN, but the system crashed after LO."
+    }
+  }
+]

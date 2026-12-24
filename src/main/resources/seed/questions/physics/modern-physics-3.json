@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Релативност",
+    "question": "Колку изнесува γ за v = 0,8c?",
+    "answer": "5/3",
+    "wrong": [
+      "5/4",
+      "3/5",
+      "2"
+    ],
+    "explanation": "1/√(1 − 0,64) = 1/0,6.",
+    "en": {
+      "question": "What is γ for v = 0.8c?",
+      "answer": "5/3",
+      "wrong": [
+        "5/4",
+        "3/5",
+        "2"
+      ],
+      "explanation": "1/√(1 − 0.64) = 1/0.6."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Два брода се доближуваат со по 0,5c во однос на Земјата. Колкава е меѓусебната брзина?",
+    "answer": "0,8c",
+    "wrong": [
+      "c",
+      "1,25c",
+      "0,25c"
+    ],
+    "explanation": "(0,5 + 0,5)/(1 + 0,25).",
+    "en": {
+      "question": "Two ships approach each at 0.5c relative to Earth. What is their relative speed?",
+      "answer": "0.8c",
+      "wrong": [
+        "c",
+        "1.25c",
+        "0.25c"
+      ],
+      "explanation": "(0.5 + 0.5)/(1 + 0.25)."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Вкупната енергија на честичка е двојно поголема од енергијата на мирување. Колкава е брзината?",
+    "answer": "Околу 0,87c",
+    "wrong": [
+      "0,5c",
+      "0,71c",
+      "0,99c"
+    ],
+    "explanation": "γ = 2, v = c√(3/4).",
+    "en": {
+      "question": "A particle's total energy is twice its rest energy. What is its speed?",
+      "answer": "About 0.87c",
+      "wrong": [
+        "0.5c",
+        "0.71c",
+        "0.99c"
+      ],
+      "explanation": "γ = 2, v = c√(3/4)."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Која релација важи за секоја честичка?",
+    "answer": "E² = (pc)² + (mc²)²",
+    "wrong": [
+      "E = p · c",
+      "E = m · c",
+      "E² = p² + m"
+    ],
+    "explanation": "За фотон m = 0, па E = pc.",
+    "en": {
+      "question": "Which relation holds for every particle?",
+      "answer": "E² = (pc)² + (mc²)²",
+      "wrong": [
+        "E = p · c",
+        "E = m · c",
+        "E² = p² + m"
+      ],
+      "explanation": "For a photon m = 0, so E = pc."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Што е исто за сите инерцијални набљудувачи?",
+    "answer": "Просторно-временскиот интервал",
+    "wrong": [
+      "Должината на прачката",
+      "Времето меѓу настаните",
+      "Истовременоста"
+    ],
+    "explanation": "s² = c²t² − x².",
+    "en": {
+      "question": "What is the same for all inertial observers?",
+      "answer": "The spacetime interval",
+      "wrong": [
+        "The length of a rod",
+        "The time between events",
+        "Simultaneity"
+      ],
+      "explanation": "s² = c²t² − x²."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Два настана се истовремени за едниот набљудувач. За друг што се движи тие:",
+    "answer": "може да не се истовремени",
+    "wrong": [
+      "секогаш се истовремени",
+      "никогаш не се случуваат",
+      "ги заменуваат причината и последицата"
+    ],
+    "explanation": "Релативност на истовременоста.",
+    "en": {
+      "question": "Two events are simultaneous for one observer. For a moving one they:",
+      "answer": "may not be simultaneous",
+      "wrong": [
+        "are always simultaneous",
+        "never happen",
+        "swap cause and effect"
+      ],
+      "explanation": "Relativity of simultaneity."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Принципот на еквивалентност ги изедначува локално:",
+    "answer": "гравитацијата и забрзувањето",
+    "wrong": [
+      "масата и полнежот",
+      "времето и температурата",
+      "светлината и звукот"
+    ],
+    "explanation": "Основа на општата релативност.",
+    "en": {
+      "question": "The equivalence principle locally equates:",
+      "answer": "gravity and acceleration",
+      "wrong": [
+        "mass and charge",
+        "time and temperature",
+        "light and sound"
+      ],
+      "explanation": "The basis of general relativity."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Шварцшилдовиот радиус на Сонцето е околу 3 km. Колкав е за тело со 10 сончеви маси?",
+    "answer": "30 km",
+    "wrong": [
+      "300 km",
+      "3 km",
+      "9,5 km"
+    ],
+    "explanation": "Пропорционален на масата.",
+    "en": {
+      "question": "The Sun's Schwarzschild radius is about 3 km. What is it for 10 solar masses?",
+      "answer": "30 km",
+      "wrong": [
+        "300 km",
+        "3 km",
+        "9.5 km"
+      ],
+      "explanation": "It is proportional to mass."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Која планета ја покажала прецесијата што Њутн не можел да ја објасни?",
+    "answer": "Меркур",
+    "wrong": [
+      "Венера",
+      "Марс",
+      "Јупитер"
+    ],
+    "explanation": "43 лачни секунди на век.",
+    "en": {
+      "question": "Which planet showed a precession Newton could not explain?",
+      "answer": "Mercury",
+      "wrong": [
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "explanation": "43 arcseconds per century."
+    }
+  },
+  {
+    "category": "Релативност",
+    "question": "Без корекција за релативноста, GPS би грешел дневно за околу:",
+    "answer": "10 km",
+    "wrong": [
+      "1 cm",
+      "1 m",
+      "1 000 km"
+    ],
+    "explanation": "Часовниците отстапуваат околу 38 μs на ден.",
+    "en": {
+      "question": "Without relativity corrections GPS would drift daily by about:",
+      "answer": "10 km",
+      "wrong": [
+        "1 cm",
+        "1 m",
+        "1,000 km"
+      ],
+      "explanation": "Clocks differ by about 38 μs a day."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Честичка во кутија: енергијата на нивото n расте како:",
+    "answer": "n²",
+    "wrong": [
+      "n",
+      "1/n²",
+      "√n"
+    ],
+    "explanation": "Eₙ = n²h² / (8mL²).",
+    "en": {
+      "question": "Particle in a box: the energy of level n grows as:",
+      "answer": "n²",
+      "wrong": [
+        "n",
+        "1/n²",
+        "√n"
+      ],
+      "explanation": "Eₙ = n²h² / (8mL²)."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Ширината на кутијата се удвојува. Енергијата на основната состојба:",
+    "answer": "се намалува 4 пати",
+    "wrong": [
+      "се намалува 2 пати",
+      "се удвојува",
+      "не се менува"
+    ],
+    "explanation": "E ~ 1/L².",
+    "en": {
+      "question": "The box width doubles. The ground-state energy:",
+      "answer": "falls 4 times",
+      "wrong": [
+        "falls 2 times",
+        "doubles",
+        "stays the same"
+      ],
+      "explanation": "E ~ 1/L²."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Енергијата на нултата точка на хармониски осцилатор е:",
+    "answer": "ħω/2",
+    "wrong": [
+      "0",
+      "ħω",
+      "2ħω"
+    ],
+    "explanation": "Последица од принципот на неопределеност.",
+    "en": {
+      "question": "The zero-point energy of a harmonic oscillator is:",
+      "answer": "ħω/2",
+      "wrong": [
+        "0",
+        "ħω",
+        "2ħω"
+      ],
+      "explanation": "A consequence of uncertainty."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Која равенка ја опишува еволуцијата на брановата функција?",
+    "answer": "Шредингеровата",
+    "wrong": [
+      "Максвеловата",
+      "Њутновата",
+      "Навие–Стоксовата"
+    ],
+    "explanation": "iħ ∂ψ/∂t = Ĥψ.",
+    "en": {
+      "question": "Which equation governs the wave function's evolution?",
+      "answer": "Schrödinger's",
+      "wrong": [
+        "Maxwell's",
+        "Newton's",
+        "Navier–Stokes"
+      ],
+      "explanation": "iħ ∂ψ/∂t = Ĥψ."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Спинот на електронот е:",
+    "answer": "1/2",
+    "wrong": [
+      "1",
+      "0",
+      "3/2"
+    ],
+    "explanation": "Затоа е фермион.",
+    "en": {
+      "question": "The electron's spin is:",
+      "answer": "1/2",
+      "wrong": [
+        "1",
+        "0",
+        "3/2"
+      ],
+      "explanation": "So it is a fermion."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Кој експеримент го покажал квантувањето на спинот?",
+    "answer": "Штерн–Герлаховиот",
+    "wrong": [
+      "Дејвисон–Џермеровиот",
+      "Франк–Херцовиот",
+      "Миликеновиот"
+    ],
+    "explanation": "Сноп сребрени атоми се дели на два.",
+    "en": {
+      "question": "Which experiment showed spin quantisation?",
+      "answer": "Stern–Gerlach",
+      "wrong": [
+        "Davisson–Germer",
+        "Franck–Hertz",
+        "Millikan"
+      ],
+      "explanation": "A beam of silver atoms splits in two."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Дифракција на електрони од никел покажале:",
+    "answer": "Дејвисон и Џермер",
+    "wrong": [
+      "Хан и Штрасман",
+      "Мајкелсон и Морли",
+      "Пензијас и Вилсон"
+    ],
+    "explanation": "Потврда на де Брољ, 1927 година.",
+    "en": {
+      "question": "Electron diffraction from nickel was shown by:",
+      "answer": "Davisson and Germer",
+      "wrong": [
+        "Hahn and Strassmann",
+        "Michelson and Morley",
+        "Penzias and Wilson"
+      ],
+      "explanation": "It confirmed de Broglie in 1927."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Беловите неравенства се нарушени во експериментите. Што исклучува тоа?",
+    "answer": "Локални скриени променливи",
+    "wrong": [
+      "Квантната механика",
+      "Релативноста",
+      "Постоењето на атоми"
+    ],
+    "explanation": "Нобелова награда за 2022 година.",
+    "en": {
+      "question": "Bell inequalities are violated in experiments. What does this rule out?",
+      "answer": "Local hidden variables",
+      "wrong": [
+        "Quantum mechanics",
+        "Relativity",
+        "The existence of atoms"
+      ],
+      "explanation": "The 2022 Nobel Prize."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Квантната заплетканост НЕ овозможува:",
+    "answer": "пренос на порака побрзо од светлината",
+    "wrong": [
+      "квантно криптирање",
+      "телепортација на состојба",
+      "тест на Беловите неравенства"
+    ],
+    "explanation": "Потребен е и класичен канал.",
+    "en": {
+      "question": "Quantum entanglement does NOT allow:",
+      "answer": "sending messages faster than light",
+      "wrong": [
+        "quantum encryption",
+        "teleporting a state",
+        "testing Bell inequalities"
+      ],
+      "explanation": "A classical channel is also needed."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Теоремата за неклонирање вели дека не може:",
+    "answer": "да се копира непозната квантна состојба",
+    "wrong": [
+      "да се клонира овца",
+      "да се измери фотон",
+      "да се создаде ласер"
+    ],
+    "explanation": "Тоа ја прави квантната криптографија безбедна.",
+    "en": {
+      "question": "The no-cloning theorem says one cannot:",
+      "answer": "copy an unknown quantum state",
+      "wrong": [
+        "clone a sheep",
+        "measure a photon",
+        "build a laser"
+      ],
+      "explanation": "This keeps quantum cryptography safe."
+    }
+  },
+  {
+    "category": "Квантна механика",
+    "question": "Комутаторот [x, p] изнесува:",
+    "answer": "iħ",
+    "wrong": [
+      "0",
+      "ħ²",
+      "1"
+    ],
+    "explanation": "Поради тоа важи неопределеноста.",
+    "en": {
+      "question": "The commutator [x, p] equals:",
+      "answer": "iħ",
+      "wrong": [
+        "0",
+        "ħ²",
+        "1"
+      ],
+      "explanation": "Uncertainty follows from it."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Енергијата на водородниот атом за n = 3 е:",
+    "answer": "−1,51 eV",
+    "wrong": [
+      "−4,53 eV",
+      "−13,6 eV",
+      "−3,4 eV"
+    ],
+    "explanation": "−13,6/9.",
+    "en": {
+      "question": "The hydrogen atom's energy for n = 3 is:",
+      "answer": "−1.51 eV",
+      "wrong": [
+        "−4.53 eV",
+        "−13.6 eV",
+        "−3.4 eV"
+      ],
+      "explanation": "−13.6/9."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Која серија на водородот е во видливиот дел?",
+    "answer": "Балмеровата",
+    "wrong": [
+      "Лајмановата",
+      "Пашеновата",
+      "Бракетовата"
+    ],
+    "explanation": "Премини кон n = 2.",
+    "en": {
+      "question": "Which hydrogen series lies in the visible?",
+      "answer": "Balmer",
+      "wrong": [
+        "Lyman",
+        "Paschen",
+        "Brackett"
+      ],
+      "explanation": "Transitions to n = 2."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Радиусот на Боровата орбита за n = 2 во однос на n = 1 е:",
+    "answer": "4 пати поголем",
+    "wrong": [
+      "2 пати поголем",
+      "ист",
+      "8 пати поголем"
+    ],
+    "explanation": "r ~ n².",
+    "en": {
+      "question": "The Bohr orbit radius for n = 2 relative to n = 1 is:",
+      "answer": "4 times larger",
+      "wrong": [
+        "2 times larger",
+        "the same",
+        "8 times larger"
+      ],
+      "explanation": "r ~ n²."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Колку електрони најмногу собира обвивката n = 3?",
+    "answer": "18",
+    "wrong": [
+      "8",
+      "9",
+      "32"
+    ],
+    "explanation": "2n².",
+    "en": {
+      "question": "How many electrons can the shell n = 3 hold at most?",
+      "answer": "18",
+      "wrong": [
+        "8",
+        "9",
+        "32"
+      ],
+      "explanation": "2n²."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Мозлиевиот закон за рендгенски линии ја потврдил важноста на:",
+    "answer": "атомскиот број",
+    "wrong": [
+      "атомската маса",
+      "бојата",
+      "густината"
+    ],
+    "explanation": "Елементите се подредени по Z.",
+    "en": {
+      "question": "Moseley's law for X-ray lines confirmed the importance of:",
+      "answer": "atomic number",
+      "wrong": [
+        "atomic mass",
+        "colour",
+        "density"
+      ],
+      "explanation": "Elements are ordered by Z."
+    }
+  },
+  {
+    "category": "Модели на атомот",
+    "question": "Комптоновото расејување покажува дека фотонот има:",
+    "answer": "импулс",
+    "wrong": [
+      "полнеж",
+      "маса во мирување",
+      "боја на кварк"
+    ],
+    "explanation": "Брановата должина расте по судирот.",
+    "en": {
+      "question": "Compton scattering shows the photon has:",
+      "answer": "momentum",
+      "wrong": [
+        "charge",
+        "rest mass",
+        "quark colour"
+      ],
+      "explanation": "Its wavelength grows after the collision."
+    }
+  },
+  {
+    "category": "Јадрена физика",
+    "question": "Околу кој елемент е најголема енергијата на врзување по нуклеон?",
+    "answer": "Железо",
+    "wrong": [
+      "Ураниум",
+      "Водород",
+      "Злато"
+    ],
+    "explanation": "Затоа полесните се спојуваат, а потешките се делат.",
+    "en": {
+      "question": "Around which element is binding energy per nucleon greatest?",
+      "answer": "Iron",
+      "wrong": [
+        "Uranium",
+        "Hydrogen",
+        "Gold"
+      ],
+      "explanation": "So lighter nuclei fuse and heavier ones split."
+    }
+  },
+  {
+    "category": "Јадрена физика",
+    "question": "Дефект на маса 0,03 u (1 u ≈ 931 MeV). Колкава е енергијата?",
+    "answer": "Околу 28 MeV",
+    "wrong": [
+      "Околу 931 MeV",
+      "Околу 3 MeV",
+      "Околу 280 MeV"
+    ],
+    "explanation": "Тоа е приближно за хелиум-4.",
+    "en": {
+      "question": "A mass defect is 0.03 u (1 u ≈ 931 MeV). What is the energy?",
+      "answer": "About 28 MeV",
+      "wrong": [
+        "About 931 MeV",
+        "About 3 MeV",
+        "About 280 MeV"
+      ],
+      "explanation": "Roughly the value for helium-4."
+    }
+  },
+  {
+    "category": "Јадрена физика",
+    "question": "Радиусот на јадрото зависи од масениот број A како:",
+    "answer": "A^(1/3)",
+    "wrong": [
+      "A",
+      "A²",
+      "√A"
+    ],
+    "explanation": "Затоа густината е приближно иста.",
+    "en": {
+      "question": "A nucleus's radius depends on mass number A as:",
+      "answer": "A^(1/3)",
+      "wrong": [
+        "A",
+        "A²",
+        "√A"
+      ],
+      "explanation": "So nuclear density is roughly constant."
+    }
+  },
+  {
+    "category": "Јадрена физика",
+    "question": "Константа на распад λ = 0,01 s⁻¹. Колкав е периодот на полураспад?",
+    "answer": "Околу 69 s",
+    "wrong": [
+      "100 s",
+      "0,01 s",
+      "50 s"
+    ],
+    "explanation": "ln 2 / λ.",
+    "en": {
+      "question": "The decay constant is λ = 0.01 s⁻¹. What is the half-life?",
+      "answer": "About 69 s",
+      "wrong": [
+        "100 s",
+        "0.01 s",
+        "50 s"
+      ],
+      "explanation": "ln 2 / λ."
+    }
+  },
+  {
+    "category": "Јадрена физика",
+    "question": "По колку полупериоди останува помалку од 1% од примерокот?",
+    "answer": "7",
+    "wrong": [
+      "3",
+      "5",
+      "10"
+    ],
+    "explanation": "1/128 ≈ 0,8%.",
+    "en": {
+      "question": "After how many half-lives does less than 1% of a sample remain?",
+      "answer": "7",
+      "wrong": [
+        "3",
+        "5",
+        "10"
+      ],
+      "explanation": "1/128 ≈ 0.8%."
+    }
+  },
+  {
+    "category": "Јадрена физика",
+    "question": "Која реакција е најлесна за фузиски реактори?",
+    "answer": "Деутериум + тритиум",
+    "wrong": [
+      "Протон + протон",
+      "Хелиум + хелиум",
+      "Јаглерод + кислород"
+    ],
+    "explanation": "Дава хелиум-4, неутрон и 17,6 MeV.",
+    "en": {
+      "question": "Which reaction is easiest for fusion reactors?",
+      "answer": "Deuterium + tritium",
+      "wrong": [
+        "Proton + proton",
+        "Helium + helium",
+        "Carbon + oxygen"
+      ],
+      "explanation": "It gives helium-4, a neutron and 17.6 MeV."
+    }
+  },
+  {
+    "category": "Јадрена физика",
+    "question": "Што покажува Ласоновиот критериум?",
+    "answer": "Услов за самоодржлива фузија",
+    "wrong": [
+      "Граница на маса на ѕвезда",
+      "Доза на зрачење",
+      "Енергија на фисија"
+    ],
+    "explanation": "Густина, температура и време на задржување.",
+    "en": {
+      "question": "What does the Lawson criterion give?",
+      "answer": "A condition for self-sustaining fusion",
+      "wrong": [
+        "A star's mass limit",
+        "A radiation dose",
+        "Fission energy"
+      ],
+      "explanation": "Density, temperature and confinement time."
+    }
+  },
+  {
+    "category": "Јадрена физика",
+    "question": "Кои научници ја откриле и објасниле фисијата на ураниум (1938–39)?",
+    "answer": "Хан, Штрасман, Мајтнер и Фриш",
+    "wrong": [
+      "Бор, Хајзенберг и Паули",
+      "Кири, Бекерел и Рендген",
+      "Ферми, Дирак и Борн"
+    ],
+    "explanation": "Мајтнер и Фриш го дале физичкото објаснување.",
+    "en": {
+      "question": "Which scientists discovered and explained uranium fission (1938–39)?",
+      "answer": "Hahn, Strassmann, Meitner and Frisch",
+      "wrong": [
+        "Bohr, Heisenberg and Pauli",
+        "Curie, Becquerel and Röntgen",
+        "Fermi, Dirac and Born"
+      ],
+      "explanation": "Meitner and Frisch gave the physical explanation."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Каков е кварковиот состав на протонот?",
+    "answer": "uud",
+    "wrong": [
+      "udd",
+      "uuu",
+      "ddd"
+    ],
+    "explanation": "2/3 + 2/3 − 1/3 = 1.",
+    "en": {
+      "question": "What is the proton's quark content?",
+      "answer": "uud",
+      "wrong": [
+        "udd",
+        "uuu",
+        "ddd"
+      ],
+      "explanation": "2/3 + 2/3 − 1/3 = 1."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Колкав полнеж има down-кваркот?",
+    "answer": "−1/3",
+    "wrong": [
+      "+2/3",
+      "−1",
+      "0"
+    ],
+    "explanation": "up има +2/3.",
+    "en": {
+      "question": "What charge does the down quark have?",
+      "answer": "−1/3",
+      "wrong": [
+        "+2/3",
+        "−1",
+        "0"
+      ],
+      "explanation": "The up quark has +2/3."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Кои честички ја пренесуваат силната интеракција?",
+    "answer": "Глуони",
+    "wrong": [
+      "Фотони",
+      "W и Z бозони",
+      "Гравитони"
+    ],
+    "explanation": "Имаат „боен“ полнеж.",
+    "en": {
+      "question": "Which particles carry the strong interaction?",
+      "answer": "Gluons",
+      "wrong": [
+        "Photons",
+        "W and Z bosons",
+        "Gravitons"
+      ],
+      "explanation": "They carry colour charge."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Кои честички ја пренесуваат слабата интеракција?",
+    "answer": "W и Z бозони",
+    "wrong": [
+      "Глуони",
+      "Фотони",
+      "Мезони"
+    ],
+    "explanation": "Откриени во ЦЕРН во 1983 година.",
+    "en": {
+      "question": "Which particles carry the weak interaction?",
+      "answer": "W and Z bosons",
+      "wrong": [
+        "Gluons",
+        "Photons",
+        "Mesons"
+      ],
+      "explanation": "Discovered at CERN in 1983."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Колку вида („вкусови“) кваркови постојат?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "4",
+      "8"
+    ],
+    "explanation": "up, down, charm, strange, top и bottom.",
+    "en": {
+      "question": "How many quark flavours exist?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "4",
+        "8"
+      ],
+      "explanation": "Up, down, charm, strange, top and bottom."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Од што се состои мезонот?",
+    "answer": "Кварк и антикварк",
+    "wrong": [
+      "Три кварка",
+      "Два електрона",
+      "Глуон и фотон"
+    ],
+    "explanation": "Барионот има три кварка.",
+    "en": {
+      "question": "What does a meson consist of?",
+      "answer": "A quark and an antiquark",
+      "wrong": [
+        "Three quarks",
+        "Two electrons",
+        "A gluon and a photon"
+      ],
+      "explanation": "A baryon has three quarks."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Неутринските осцилации докажуваат дека неутрината:",
+    "answer": "имаат маса",
+    "wrong": [
+      "се побрзи од светлината",
+      "имаат полнеж",
+      "се составени од кваркови"
+    ],
+    "explanation": "Нобелова награда за 2015 година.",
+    "en": {
+      "question": "Neutrino oscillations prove that neutrinos:",
+      "answer": "have mass",
+      "wrong": [
+        "are faster than light",
+        "have charge",
+        "are made of quarks"
+      ],
+      "explanation": "The 2015 Nobel Prize."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Која основна сила не е опфатена со Стандардниот модел?",
+    "answer": "Гравитацијата",
+    "wrong": [
+      "Силната",
+      "Слабата",
+      "Електромагнетната"
+    ],
+    "explanation": "Квантна теорија на гравитацијата сè уште се бара.",
+    "en": {
+      "question": "Which fundamental force is not in the Standard Model?",
+      "answer": "Gravity",
+      "wrong": [
+        "Strong",
+        "Weak",
+        "Electromagnetic"
+      ],
+      "explanation": "A quantum theory of gravity is still sought."
+    }
+  },
+  {
+    "category": "Честички",
+    "question": "Која равенка го предвидела постоењето на антиматерија?",
+    "answer": "Дираковата",
+    "wrong": [
+      "Шредингеровата",
+      "Максвеловата",
+      "Њутновата"
+    ],
+    "explanation": "Во 1928 година; позитронот е откриен во 1932.",
+    "en": {
+      "question": "Which equation predicted antimatter?",
+      "answer": "Dirac's",
+      "wrong": [
+        "Schrödinger's",
+        "Maxwell's",
+        "Newton's"
+      ],
+      "explanation": "In 1928; the positron was found in 1932."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "Што открија Пензијас и Вилсон во 1965 година?",
+    "answer": "Космичкото микробраново зрачење",
+    "wrong": [
+      "Гравитациските бранови",
+      "Првата егзопланета",
+      "Неутриното"
+    ],
+    "explanation": "Остаток од раната вселена, 2,7 K.",
+    "en": {
+      "question": "What did Penzias and Wilson discover in 1965?",
+      "answer": "The cosmic microwave background",
+      "wrong": [
+        "Gravitational waves",
+        "The first exoplanet",
+        "The neutrino"
+      ],
+      "explanation": "A relic of the early universe at 2.7 K."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "Приближно колкав дел од енергијата на вселената е обична материја?",
+    "answer": "5%",
+    "wrong": [
+      "27%",
+      "68%",
+      "95%"
+    ],
+    "explanation": "Остатокот е темна материја и темна енергија.",
+    "en": {
+      "question": "About what share of the universe's energy is ordinary matter?",
+      "answer": "5%",
+      "wrong": [
+        "27%",
+        "68%",
+        "95%"
+      ],
+      "explanation": "The rest is dark matter and dark energy."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "Хокинговото зрачење предвидува дека црните дупки:",
+    "answer": "полека испаруваат",
+    "wrong": [
+      "растат вечно",
+      "се студени засекогаш",
+      "се составени од железо"
+    ],
+    "explanation": "Помалите се потопли и побрзо испаруваат.",
+    "en": {
+      "question": "Hawking radiation predicts that black holes:",
+      "answer": "slowly evaporate",
+      "wrong": [
+        "grow forever",
+        "are eternally cold",
+        "are made of iron"
+      ],
+      "explanation": "Smaller ones are hotter and evaporate faster."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "Инфлацијата во космологијата е:",
+    "answer": "исклучително брзо ширење веднаш по почетокот",
+    "wrong": [
+      "пад на вредноста на парите",
+      "спојување галаксии",
+      "загревање на Сонцето"
+    ],
+    "explanation": "Објаснува зошто вселената е толку рамномерна.",
+    "en": {
+      "question": "In cosmology, inflation is:",
+      "answer": "an extremely rapid early expansion",
+      "wrong": [
+        "a fall in the value of money",
+        "a merger of galaxies",
+        "the heating of the Sun"
+      ],
+      "explanation": "It explains why the universe is so uniform."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "За Хаблова константа од 70 km/s/Mpc, со која брзина се оддалечува галаксија на 100 Mpc?",
+    "answer": "7 000 km/s",
+    "wrong": [
+      "700 km/s",
+      "70 km/s",
+      "70 000 km/s"
+    ],
+    "explanation": "v = H · d.",
+    "en": {
+      "question": "For a Hubble constant of 70 km/s/Mpc, how fast does a galaxy at 100 Mpc recede?",
+      "answer": "7,000 km/s",
+      "wrong": [
+        "700 km/s",
+        "70 km/s",
+        "70,000 km/s"
+      ],
+      "explanation": "v = H · d."
+    }
+  },
+  {
+    "category": "Космологија",
+    "question": "Што покажаа супернови од тип Ia во 1998 година?",
+    "answer": "Ширењето на вселената се забрзува",
+    "wrong": [
+      "Вселената се собира",
+      "Вселената е стара 6 000 години",
+      "Нема галаксии"
+    ],
+    "explanation": "Нобелова награда за 2011 година.",
+    "en": {
+      "question": "What did type Ia supernovae show in 1998?",
+      "answer": "The expansion is accelerating",
+      "wrong": [
+        "The universe is shrinking",
+        "The universe is 6,000 years old",
+        "There are no galaxies"
+      ],
+      "explanation": "The 2011 Nobel Prize."
+    }
+  }
+]

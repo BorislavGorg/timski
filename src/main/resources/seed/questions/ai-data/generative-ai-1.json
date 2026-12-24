@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што прави генеративната вештачка интелигенција?",
+    "answer": "Создава нова содржина",
+    "wrong": [
+      "Само брои датотеки",
+      "Само ја брише старата содржина",
+      "Го поправа хардверот"
+    ],
+    "explanation": "Може да создаде текст, слика, звук, видео или код.",
+    "en": {
+      "question": "What does generative artificial intelligence do?",
+      "answer": "It creates new content",
+      "wrong": [
+        "It only counts files",
+        "It only deletes old content",
+        "It repairs hardware"
+      ],
+      "explanation": "It can create text, images, sound, video or code."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е голем јазичен модел (LLM)?",
+    "answer": "Модел обучен на огромни количини текст",
+    "wrong": [
+      "Речник со многу големи букви",
+      "Учебник по странски јазик",
+      "Преведувач на жива средба"
+    ],
+    "explanation": "Кратенката е од „Large Language Model“.",
+    "en": {
+      "question": "What is a large language model (LLM)?",
+      "answer": "A model trained on huge amounts of text",
+      "wrong": [
+        "A dictionary printed in very large letters",
+        "A foreign-language textbook",
+        "An interpreter at a live meeting"
+      ],
+      "explanation": "The abbreviation LLM is made from these words."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која е основната задача што ја учи јазичниот модел?",
+    "answer": "Да предвиди што следува во текстот",
+    "wrong": [
+      "Да ги брои буквите во книга",
+      "Да ги исправа камерите",
+      "Да пребарува датотеки на диск"
+    ],
+    "explanation": "Со повторување на таа задача создава цели одговори.",
+    "en": {
+      "question": "What basic task does a language model learn?",
+      "answer": "Predicting what comes next in a text",
+      "wrong": [
+        "Counting the letters in a book",
+        "Fixing cameras",
+        "Searching for files on a disk"
+      ],
+      "explanation": "By repeating it, the model produces whole answers."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што е токен?",
+    "answer": "Парче текст: збор или дел од збор",
+    "wrong": [
+      "Метална паричка за вода",
+      "Лозинка за најава",
+      "Цела книга"
+    ],
+    "explanation": "Моделот текстот го чита и го создава токен по токен.",
+    "en": {
+      "question": "What is a token in a language model?",
+      "answer": "A piece of text: a word or part of one",
+      "wrong": [
+        "A metal coin for a machine",
+        "A login password",
+        "A whole book"
+      ],
+      "explanation": "The model reads and writes text token by token."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој од овие е чатбот со јазичен модел?",
+    "answer": "Claude",
+    "wrong": [
+      "Photoshop",
+      "Excel",
+      "Spotify"
+    ],
+    "explanation": "Други примери се ChatGPT и Gemini.",
+    "en": {
+      "question": "Which of these is a chatbot based on a language model?",
+      "answer": "Claude",
+      "wrong": [
+        "Photoshop",
+        "Excel",
+        "Spotify"
+      ],
+      "explanation": "Other examples are ChatGPT and Gemini."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која компанија го создаде ChatGPT?",
+    "answer": "OpenAI",
+    "wrong": [
+      "Nintendo",
+      "Adobe",
+      "Samsung"
+    ],
+    "explanation": "Чатботот беше објавен во ноември 2022 година.",
+    "en": {
+      "question": "Which company created ChatGPT?",
+      "answer": "OpenAI",
+      "wrong": [
+        "Nintendo",
+        "Adobe",
+        "Samsung"
+      ],
+      "explanation": "The chatbot was released in November 2022."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која алатка создава слики од текстуален опис?",
+    "answer": "Midjourney",
+    "wrong": [
+      "WinRAR",
+      "Notepad",
+      "Skype"
+    ],
+    "explanation": "Други примери се DALL·E и Stable Diffusion.",
+    "en": {
+      "question": "Which tool creates images from a text description?",
+      "answer": "Midjourney",
+      "wrong": [
+        "WinRAR",
+        "Notepad",
+        "Skype"
+      ],
+      "explanation": "Other examples are DALL·E and Stable Diffusion."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што од ова НЕ е генеративна задача?",
+    "answer": "Проверка дали бројот е парен",
+    "wrong": [
+      "Пишување песна",
+      "Создавање слика",
+      "Составување мелодија"
+    ],
+    "explanation": "За тоа е доволна обична пресметка.",
+    "en": {
+      "question": "Which of these is NOT a generative task?",
+      "answer": "Checking whether a number is even",
+      "wrong": [
+        "Writing a poem",
+        "Creating a picture",
+        "Composing a melody"
+      ],
+      "explanation": "An ordinary calculation is enough for that."
+    }
+  },
+  {
+    "category": "Пишување упатства",
+    "question": "Кое упатство најверојатно ќе даде корисен одговор?",
+    "answer": "„Објасни фотосинтеза за шесто одделение, во 5 реченици“",
+    "wrong": [
+      "„Фотосинтеза“",
+      "„Кажи нешто“",
+      "„Знаеш што сакам“"
+    ],
+    "explanation": "Кажува тема, публика и должина.",
+    "en": {
+      "question": "Which prompt will most likely give a useful answer?",
+      "answer": "\"Explain photosynthesis for sixth graders in 5 sentences\"",
+      "wrong": [
+        "\"Photosynthesis\"",
+        "\"Say something\"",
+        "\"You know what I want\""
+      ],
+      "explanation": "It states the topic, audience and length."
+    }
+  },
+  {
+    "category": "Пишување упатства",
+    "question": "Одговорот е предолг. Што правиш?",
+    "answer": "Барам пократка верзија, на пример 3 точки",
+    "wrong": [
+      "Го исклучувам интернетот",
+      "Го чекам моделот сам да се предомисли",
+      "Го менувам мониторот"
+    ],
+    "explanation": "Разговорот може постепено да се насочува.",
+    "en": {
+      "question": "The answer is too long. What do you do?",
+      "answer": "Ask for a shorter version, such as 3 points",
+      "wrong": [
+        "Disconnect from the internet",
+        "Wait for the model to change its mind",
+        "Replace the monitor"
+      ],
+      "explanation": "A conversation can be steered step by step."
+    }
+  },
+  {
+    "category": "Пишување упатства",
+    "question": "Зошто помага да дадеш пример во упатството?",
+    "answer": "Моделот го гледа посакуваниот облик",
+    "wrong": [
+      "Моделот работи побрзо без струја",
+      "Моделот го памети примерот за сите корисници",
+      "Примерот го брише претходниот разговор"
+    ],
+    "explanation": "На пример: „Скопје → Македонија; Рим → ?“",
+    "en": {
+      "question": "Why does giving an example in a prompt help?",
+      "answer": "The model sees the desired format",
+      "wrong": [
+        "The model runs faster without power",
+        "The model remembers the example for all users",
+        "The example erases the earlier conversation"
+      ],
+      "explanation": "For example: \"Paris → France; Rome → ?\""
+    }
+  },
+  {
+    "category": "Пишување упатства",
+    "question": "Сакаш одговор во табела. Како да го добиеш?",
+    "answer": "Го барам тоа јасно во упатството",
+    "wrong": [
+      "Пишувам со големи букви",
+      "Го повторувам прашањето 10 пати",
+      "Праќам празна порака"
+    ],
+    "explanation": "Обликот на одговорот е дел од барањето.",
+    "en": {
+      "question": "You want the answer as a table. How do you get it?",
+      "answer": "Ask for it clearly in the prompt",
+      "wrong": [
+        "Write in capital letters",
+        "Repeat the question 10 times",
+        "Send an empty message"
+      ],
+      "explanation": "The answer's format is part of the request."
+    }
+  },
+  {
+    "category": "Пишување упатства",
+    "question": "Кој податок недостига во „Напиши писмо“?",
+    "answer": "На кого, за што и во каков тон",
+    "wrong": [
+      "Колку тежи писмото",
+      "Боја на пенкалото",
+      "Година на производство на компјутерот"
+    ],
+    "explanation": "Без контекст моделот мора да погодува.",
+    "en": {
+      "question": "What is missing in \"Write a letter\"?",
+      "answer": "To whom, about what and in what tone",
+      "wrong": [
+        "How much the letter weighs",
+        "The colour of the pen",
+        "The computer's year of manufacture"
+      ],
+      "explanation": "Without context the model has to guess."
+    }
+  },
+  {
+    "category": "Пишување упатства",
+    "question": "Му велиш на моделот: „Биди наставник по математика“. Како се вика ова?",
+    "answer": "Доделување улога",
+    "wrong": [
+      "Шифрирање",
+      "Инсталирање",
+      "Препознавање глас"
+    ],
+    "explanation": "Улогата го насочува тонот и нивото на објаснување.",
+    "en": {
+      "question": "You tell the model: \"Act as a mathematics teacher\". What is this called?",
+      "answer": "Assigning a role",
+      "wrong": [
+        "Encrypting",
+        "Installing",
+        "Voice recognition"
+      ],
+      "explanation": "A role guides the tone and level of explanation."
+    }
+  },
+  {
+    "category": "Пишување упатства",
+    "question": "Тешка задача ја делиш на чекори и бараш еден по еден. Зошто?",
+    "answer": "Полесно се следи и се проверува секој чекор",
+    "wrong": [
+      "Моделот не чита повеќе од еден збор",
+      "Така одговорот е секогаш без грешка",
+      "Компјутерот троши помалку мастило"
+    ],
+    "explanation": "Грешката се открива порано.",
+    "en": {
+      "question": "You split a hard task into steps and ask for one at a time. Why?",
+      "answer": "Each step is easier to follow and check",
+      "wrong": [
+        "The model cannot read more than one word",
+        "The answer is then always free of errors",
+        "The computer uses less ink"
+      ],
+      "explanation": "A mistake is found earlier."
+    }
+  },
+  {
+    "category": "Проверка на одговорите",
+    "question": "Што е „халуцинација“ кај јазичен модел?",
+    "answer": "Измислен податок кажан уверено",
+    "wrong": [
+      "Сонлив корисник",
+      "Слика со многу бои",
+      "Бавна интернет-врска"
+    ],
+    "explanation": "Моделот создава веројатен текст, а не секогаш вистинит.",
+    "en": {
+      "question": "What is a language model's \"hallucination\"?",
+      "answer": "A made-up fact stated confidently",
+      "wrong": [
+        "A sleepy user",
+        "A picture with many colours",
+        "A slow internet connection"
+      ],
+      "explanation": "The model produces likely text, not always true text."
+    }
+  },
+  {
+    "category": "Проверка на одговорите",
+    "question": "Чатботот ти наведува книга што не можеш да ја најдеш никаде. Што е најверојатно?",
+    "answer": "Ја измислил книгата",
+    "wrong": [
+      "Книгата е тајна",
+      "Интернетот ја скрил",
+      "Книгата е премногу нова за библиотека"
+    ],
+    "explanation": "Измислени извори се позната грешка на јазичните модели.",
+    "en": {
+      "question": "A chatbot cites a book that you cannot find anywhere. What is most likely?",
+      "answer": "It made the book up",
+      "wrong": [
+        "The book is secret",
+        "The internet hid it",
+        "The book is too new for a library"
+      ],
+      "explanation": "Invented sources are a known error of language models."
+    }
+  },
+  {
+    "category": "Проверка на одговорите",
+    "question": "Кој извор е најдобар за проверка на медицински совет?",
+    "answer": "Лекар",
+    "wrong": [
+      "Друг чатбот",
+      "Случаен коментар на форум",
+      "Реклама за лек"
+    ],
+    "explanation": "Чатботот не ја знае твојата состојба и може да греши.",
+    "en": {
+      "question": "Which source is best for checking medical advice?",
+      "answer": "A doctor",
+      "wrong": [
+        "Another chatbot",
+        "A random forum comment",
+        "A medicine advert"
+      ],
+      "explanation": "A chatbot does not know your condition and may be wrong."
+    }
+  },
+  {
+    "category": "Проверка на одговорите",
+    "question": "Моделот нема пристап до интернет. Го прашуваш кој победил синоќа. Што може да очекуваш?",
+    "answer": "Да не знае или да погоди погрешно",
+    "wrong": [
+      "Точен резултат во секунда",
+      "Видео од натпреварот",
+      "Повик од тренерот"
+    ],
+    "explanation": "Знае само податоци до датумот на обуката.",
+    "en": {
+      "question": "A model has no internet access. You ask who won last night. What can you expect?",
+      "answer": "It does not know or guesses wrongly",
+      "wrong": [
+        "The exact score within a second",
+        "A video of the match",
+        "A call from the coach"
+      ],
+      "explanation": "It knows only data up to its training date."
+    }
+  },
+  {
+    "category": "Проверка на одговорите",
+    "question": "Двапати го поставуваш истото прашање и добиваш различни реченици. Зошто?",
+    "answer": "Моделот избира зборови со малку случајност",
+    "wrong": [
+      "Моделот те разликува по гласот",
+      "Првиот одговор сигурно бил погрешен",
+      "Компјутерот има вирус"
+    ],
+    "explanation": "Содржината може да е слична, но изразена поинаку.",
+    "en": {
+      "question": "You ask the same question twice and get different sentences. Why?",
+      "answer": "The model picks words with some randomness",
+      "wrong": [
+        "The model recognises you by voice",
+        "The first answer was surely wrong",
+        "The computer has a virus"
+      ],
+      "explanation": "The content may be similar but worded differently."
+    }
+  },
+  {
+    "category": "Проверка на одговорите",
+    "question": "Моделот пресметал 17 · 24 = 398. Што правиш?",
+    "answer": "Проверувам со дигитрон: 408",
+    "wrong": [
+      "Го прифаќам, моделите не грешат",
+      "Го менувам прашањето во 398",
+      "Барам песна наместо тоа"
+    ],
+    "explanation": "17 · 24 = 408; кај сметање секогаш е добро да се провери.",
+    "en": {
+      "question": "A model calculated 17 · 24 = 398. What do you do?",
+      "answer": "Check with a calculator: 408",
+      "wrong": [
+        "Accept it, models do not err",
+        "Change the question to 398",
+        "Ask for a poem instead"
+      ],
+      "explanation": "17 · 24 = 408; calculations are always worth checking."
+    }
+  },
+  {
+    "category": "Слика, звук и код",
+    "question": "Сакаш слика од „мачка со чадор, акварел“. Што означува зборот „акварел“?",
+    "answer": "Стилот на сликата",
+    "wrong": [
+      "Името на мачката",
+      "Големината на датотеката",
+      "Местото на снимање"
+    ],
+    "explanation": "Опишувањето на стилот го менува изгледот на резултатот.",
+    "en": {
+      "question": "You want a picture of \"a cat with an umbrella, watercolour\". What does \"watercolour\" specify?",
+      "answer": "The style of the picture",
+      "wrong": [
+        "The cat's name",
+        "The file size",
+        "The place of filming"
+      ],
+      "explanation": "Describing the style changes the look of the result."
+    }
+  },
+  {
+    "category": "Слика, звук и код",
+    "question": "На која грешка често наидуваме кај создадени слики од луѓе?",
+    "answer": "Необичен број прсти",
+    "wrong": [
+      "Слика без ниту еден пиксел",
+      "Слика што мириса",
+      "Слика што не може да се отвори никогаш"
+    ],
+    "explanation": "Рацете имаат сложен облик, а моделите понекогаш грешат.",
+    "en": {
+      "question": "Which error often appears in generated pictures of people?",
+      "answer": "An unusual number of fingers",
+      "wrong": [
+        "A picture without a single pixel",
+        "A picture that smells",
+        "A picture that can never be opened"
+      ],
+      "explanation": "Hands have a complex shape and models sometimes get them wrong."
+    }
+  },
+  {
+    "category": "Слика, звук и код",
+    "question": "Како програмер може да користи генеративна алатка?",
+    "answer": "Да предложи код што потоа ќе го провери",
+    "wrong": [
+      "Да го замени тестирањето со среќа",
+      "Да го избрише стариот проект",
+      "Да ја смени тастатурата"
+    ],
+    "explanation": "Примери се GitHub Copilot и Claude Code.",
+    "en": {
+      "question": "How can a programmer use a generative tool?",
+      "answer": "To suggest code that they then check",
+      "wrong": [
+        "To replace testing with luck",
+        "To delete the old project",
+        "To change the keyboard"
+      ],
+      "explanation": "Examples are GitHub Copilot and Claude Code."
+    }
+  },
+  {
+    "category": "Слика, звук и код",
+    "question": "Лажна снимка со глас на твој роднина бара пари. Што е најпаметно?",
+    "answer": "Да се јавам на неговиот познат број",
+    "wrong": [
+      "Веднаш да испратам пари",
+      "Да ја споделам лозинката",
+      "Да одговорам со мојата картичка"
+    ],
+    "explanation": "Гласот може да се имитира, затоа провери по друг пат.",
+    "en": {
+      "question": "A fake recording with a relative's voice asks for money. What is wisest?",
+      "answer": "Call them on their known number",
+      "wrong": [
+        "Send money at once",
+        "Share your password",
+        "Reply with your card details"
+      ],
+      "explanation": "A voice can be imitated, so check through another channel."
+    }
+  },
+  {
+    "category": "Слика, звук и код",
+    "question": "Што значи дека модел е „мултимодален“?",
+    "answer": "Работи со текст, слика и звук",
+    "wrong": [
+      "Зборува само еден јазик",
+      "Има повеќе копчиња",
+      "Работи на повеќе маси"
+    ],
+    "explanation": "На пример, одговара на прашање за фотографија.",
+    "en": {
+      "question": "What does it mean that a model is \"multimodal\"?",
+      "answer": "It works with text, images and sound",
+      "wrong": [
+        "It speaks only one language",
+        "It has several buttons",
+        "It works on several desks"
+      ],
+      "explanation": "For example, it answers a question about a photo."
+    }
+  },
+  {
+    "category": "Безбедна и чесна употреба",
+    "question": "Што од ова е безбедно да се напише на јавен чатбот?",
+    "answer": "Прашање за граматика",
+    "wrong": [
+      "Лозинка од е-пошта",
+      "Број на лична карта",
+      "Доверлив договор од работа"
+    ],
+    "explanation": "Личните и доверливите податоци не треба да се споделуваат.",
+    "en": {
+      "question": "Which of these is safe to type into a public chatbot?",
+      "answer": "A grammar question",
+      "wrong": [
+        "Your email password",
+        "Your identity card number",
+        "A confidential work contract"
+      ],
+      "explanation": "Personal and confidential data should not be shared."
+    }
+  },
+  {
+    "category": "Безбедна и чесна употреба",
+    "question": "Наставникот бара самостојна работа. Чатбот го напишал целиот состав. Зошто е тоа проблем?",
+    "answer": "Работата не го покажува твоето знаење",
+    "wrong": [
+      "Составот е премногу краток",
+      "Наставникот не чита на компјутер",
+      "Чатботовите пишуваат само на англиски"
+    ],
+    "explanation": "Чесно е да се каже кога е користена помош.",
+    "en": {
+      "question": "The teacher asks for independent work. A chatbot wrote the whole essay. Why is that a problem?",
+      "answer": "The work does not show your knowledge",
+      "wrong": [
+        "The essay is too short",
+        "The teacher does not read on a computer",
+        "Chatbots write only in English"
+      ],
+      "explanation": "It is honest to say when help was used."
+    }
+  },
+  {
+    "category": "Безбедна и чесна употреба",
+    "question": "Кој е добар начин да учиш со чатбот?",
+    "answer": "Да бараш да те испрашува и да објаснува",
+    "wrong": [
+      "Да го препишеш одговорот без читање",
+      "Да го прашаш за оценка наместо да учиш",
+      "Да го користиш само на испит"
+    ],
+    "explanation": "Активното повторување помага повеќе од готови одговори.",
+    "en": {
+      "question": "What is a good way to study with a chatbot?",
+      "answer": "Ask it to quiz you and explain",
+      "wrong": [
+        "Copy the answer without reading",
+        "Ask it for a grade instead of studying",
+        "Use it only during the exam"
+      ],
+      "explanation": "Active recall helps more than ready answers."
+    }
+  },
+  {
+    "category": "Безбедна и чесна употреба",
+    "question": "Зошто сликите создадени со вештачка интелигенција треба да се означат?",
+    "answer": "За луѓето да не ги помешаат со вистински",
+    "wrong": [
+      "За да бидат помали",
+      "За да добијат повеќе бои",
+      "За да се отворат на телефон"
+    ],
+    "explanation": "Лажна слика може да предизвика паника или штета.",
+    "en": {
+      "question": "Why should AI-generated pictures be labelled?",
+      "answer": "So that people do not confuse them with real ones",
+      "wrong": [
+        "So that they are smaller",
+        "So that they get more colours",
+        "So that they open on a phone"
+      ],
+      "explanation": "A fake image can cause panic or harm."
+    }
+  },
+  {
+    "category": "Безбедна и чесна употреба",
+    "question": "Моделот дава стереотипен одговор за една професија. Од каде доаѓа тоа?",
+    "answer": "Од текстовите на кои е обучен",
+    "wrong": [
+      "Од бојата на тастатурата",
+      "Од брзината на интернетот",
+      "Од времето во денот"
+    ],
+    "explanation": "Пристрасноста во податоците се пренесува во одговорите.",
+    "en": {
+      "question": "A model gives a stereotyped answer about a profession. Where does it come from?",
+      "answer": "From the texts it was trained on",
+      "wrong": [
+        "From the keyboard's colour",
+        "From the internet speed",
+        "From the time of day"
+      ],
+      "explanation": "Bias in the data carries over into the answers."
+    }
+  },
+  {
+    "category": "Безбедна и чесна употреба",
+    "question": "Кој е одговорен за текст што го објавуваш, а е напишан со помош на модел?",
+    "answer": "Ти, бидејќи го објавуваш",
+    "wrong": [
+      "Само моделот",
+      "Никој",
+      "Производителот на компјутерот"
+    ],
+    "explanation": "Затоа пред објавување треба да се прочита и провери.",
+    "en": {
+      "question": "Who is responsible for a text you publish that was written with a model's help?",
+      "answer": "You, because you publish it",
+      "wrong": [
+        "Only the model",
+        "Nobody",
+        "The computer's manufacturer"
+      ],
+      "explanation": "That is why it should be read and checked before publishing."
+    }
+  },
+  {
+    "category": "Како разговара моделот",
+    "question": "Во разговорот пишуваш „А колку жители има?“. Како моделот знае за кој град прашуваш?",
+    "answer": "Од претходните пораки во разговорот",
+    "wrong": [
+      "Од твојата локација секогаш",
+      "Го погодува според датумот",
+      "Го прашува соседот"
+    ],
+    "explanation": "Претходните пораки му се праќаат заедно со новата.",
+    "en": {
+      "question": "In a chat you type \"And how many inhabitants does it have?\" How does the model know which city you mean?",
+      "answer": "From earlier messages in the conversation",
+      "wrong": [
+        "Always from your location",
+        "It guesses from the date",
+        "It asks the neighbour"
+      ],
+      "explanation": "The earlier messages are sent along with the new one."
+    }
+  },
+  {
+    "category": "Како разговара моделот",
+    "question": "Започнуваш сосема нов разговор. Што обично знае моделот за стариот?",
+    "answer": "Ништо, освен ако има посебна функција за памтење",
+    "wrong": [
+      "Секој збор што некогаш си го напишал",
+      "Само твоите правописни грешки",
+      "Содржината на твојот компјутер"
+    ],
+    "explanation": "Затоа важните податоци треба повторно да се наведат.",
+    "en": {
+      "question": "You start a brand-new chat. What does the model usually know about the old one?",
+      "answer": "Nothing, unless it has a special memory feature",
+      "wrong": [
+        "Every word you have ever typed",
+        "Only your spelling mistakes",
+        "The contents of your computer"
+      ],
+      "explanation": "Important details should therefore be repeated."
+    }
+  },
+  {
+    "category": "Како разговара моделот",
+    "question": "Моделот одговара на македонски иако си прашал на македонски за англиски текст. Како да добиеш одговор на англиски?",
+    "answer": "Да напишам „одговори на англиски“",
+    "wrong": [
+      "Да го рестартирам рутерот",
+      "Да ја сменам бојата на темата",
+      "Да почекам до утре"
+    ],
+    "explanation": "Јазикот на одговорот може да се зададе во упатството.",
+    "en": {
+      "question": "The model answers in Macedonian because you asked in Macedonian. How do you get an English answer?",
+      "answer": "Write \"answer in English\"",
+      "wrong": [
+        "Restart the router",
+        "Change the theme colour",
+        "Wait until tomorrow"
+      ],
+      "explanation": "The language of the answer can be set in the prompt."
+    }
+  },
+  {
+    "category": "Како разговара моделот",
+    "question": "Моделот одбива да помогне за опасна работа. Зошто?",
+    "answer": "Поставени се безбедносни правила",
+    "wrong": [
+      "Нема доволно меморија",
+      "Не го разбира јазикот",
+      "Батеријата е празна"
+    ],
+    "explanation": "Производителите го учат да одбива штетни барања.",
+    "en": {
+      "question": "A model refuses to help with something dangerous. Why?",
+      "answer": "Safety rules are in place",
+      "wrong": [
+        "It lacks memory",
+        "It does not understand the language",
+        "The battery is empty"
+      ],
+      "explanation": "Makers train it to refuse harmful requests."
+    }
+  },
+  {
+    "category": "Секојдневни задачи",
+    "question": "Имаш долг извештај и малку време. Која задача му ја даваш на моделот?",
+    "answer": "Резиме во неколку точки",
+    "wrong": [
+      "Бришење на извештајот",
+      "Печатење на извештајот",
+      "Менување на лозинката"
+    ],
+    "explanation": "Важните бројки потоа се проверуваат во оригиналот.",
+    "en": {
+      "question": "You have a long report and little time. Which task do you give the model?",
+      "answer": "A summary in a few points",
+      "wrong": [
+        "Deleting the report",
+        "Printing the report",
+        "Changing the password"
+      ],
+      "explanation": "Important figures are then checked in the original."
+    }
+  },
+  {
+    "category": "Секојдневни задачи",
+    "question": "Сакаш љубезен одговор на груба порака. Што бараш од моделот?",
+    "answer": "Да ја преработи во учтив тон",
+    "wrong": [
+      "Да ја преведе на бинарен код",
+      "Да ги избрише сите самогласки",
+      "Да ја претвори во слика"
+    ],
+    "explanation": "Менувањето на тонот е честа и корисна употреба.",
+    "en": {
+      "question": "You want a polite reply to a rude message. What do you ask the model?",
+      "answer": "To rewrite it in a polite tone",
+      "wrong": [
+        "To translate it into binary code",
+        "To delete all the vowels",
+        "To turn it into a picture"
+      ],
+      "explanation": "Changing the tone is a common, useful task."
+    }
+  },
+  {
+    "category": "Секојдневни задачи",
+    "question": "Имаш во фрижидер јајца, сирење и домати. Како може да помогне чатбот?",
+    "answer": "Да предложи рецепт со тие состојки",
+    "wrong": [
+      "Да ја отвори вратата на фрижидерот",
+      "Да ги свари јајцата",
+      "Да провери дали млекото е расипано"
+    ],
+    "explanation": "Моделот работи со информации, а не со предмети.",
+    "en": {
+      "question": "You have eggs, cheese and tomatoes in the fridge. How can a chatbot help?",
+      "answer": "Suggest a recipe with those ingredients",
+      "wrong": [
+        "Open the fridge door",
+        "Boil the eggs",
+        "Check whether the milk is off"
+      ],
+      "explanation": "The model works with information, not objects."
+    }
+  },
+  {
+    "category": "Секојдневни задачи",
+    "question": "Сакаш да вежбаш шпански разговор. Што бараш?",
+    "answer": "Да глуми келнер во ресторан на шпански",
+    "wrong": [
+      "Да напише речник од 10 000 страници",
+      "Да зборува само македонски",
+      "Да ги брои шпанските градови"
+    ],
+    "explanation": "Улогите се добар начин за вежбање јазик.",
+    "en": {
+      "question": "You want to practise Spanish conversation. What do you ask for?",
+      "answer": "To play a waiter in a restaurant in Spanish",
+      "wrong": [
+        "To write a 10,000-page dictionary",
+        "To speak only Macedonian",
+        "To count Spanish cities"
+      ],
+      "explanation": "Role play is a good way to practise a language."
+    }
+  },
+  {
+    "category": "Секојдневни задачи",
+    "question": "За која задача е подобра обична програма за табели отколку чатбот?",
+    "answer": "Точен збир на 500 сметки",
+    "wrong": [
+      "Предлог за наслов",
+      "Преработка на реченица",
+      "Идеи за роденден"
+    ],
+    "explanation": "Пресметките треба да бидат точни и повторливи.",
+    "en": {
+      "question": "For which task is an ordinary spreadsheet better than a chatbot?",
+      "answer": "The exact sum of 500 bills",
+      "wrong": [
+        "A suggestion for a title",
+        "Rewriting a sentence",
+        "Birthday ideas"
+      ],
+      "explanation": "Calculations must be exact and repeatable."
+    }
+  },
+  {
+    "category": "Секојдневни задачи",
+    "question": "Преведуваш важен договор со модел. Кој чекор не смее да се прескокне?",
+    "answer": "Проверка од човек што ги знае двата јазика",
+    "wrong": [
+      "Промена на фонтот пред печатење",
+      "Превод во уште пет јазици",
+      "Броење на страниците"
+    ],
+    "explanation": "Грешка во еден збор може да го смени значењето.",
+    "en": {
+      "question": "You translate an important contract with a model. Which step must not be skipped?",
+      "answer": "A check by a person who knows both languages",
+      "wrong": [
+        "Changing the font before printing",
+        "Translating into five more languages",
+        "Counting the pages"
+      ],
+      "explanation": "An error in one word can change the meaning."
+    }
+  },
+  {
+    "category": "Податоци и обука",
+    "question": "Од што најмногу се состои материјалот за обука на јазичен модел?",
+    "answer": "Книги, статии и интернет-страници",
+    "wrong": [
+      "Телефонски разговори на соседите",
+      "Празни документи",
+      "Само еден роман"
+    ],
+    "explanation": "Од него моделот ги учи јазикот и многу факти.",
+    "en": {
+      "question": "What mainly makes up a language model's training material?",
+      "answer": "Books, articles and web pages",
+      "wrong": [
+        "The neighbours' phone calls",
+        "Empty documents",
+        "A single novel"
+      ],
+      "explanation": "From it the model learns the language and many facts."
+    }
+  },
+  {
+    "category": "Податоци и обука",
+    "question": "Што е датум на пресек на знаењето?",
+    "answer": "До кога се податоците од обуката",
+    "wrong": [
+      "Кога истекува претплатата",
+      "Кога е купен компјутерот",
+      "Кога корисникот се најавил"
+    ],
+    "explanation": "За понови настани моделот мора да добие информација однадвор.",
+    "en": {
+      "question": "What is a knowledge cutoff date?",
+      "answer": "The date up to which training data goes",
+      "wrong": [
+        "The date the subscription ends",
+        "The date the computer was bought",
+        "The date the user logged in"
+      ],
+      "explanation": "For later events the model must get information from outside."
+    }
+  },
+  {
+    "category": "Податоци и обука",
+    "question": "Зошто моделите често се подобри на англиски отколку на македонски?",
+    "answer": "Има многу повеќе текст за обука на англиски",
+    "wrong": [
+      "Македонската азбука не може да се чита",
+      "Англискиот нема граматика",
+      "Моделот живее во Англија"
+    ],
+    "explanation": "За јазици со помалку текст се повеќе грешки.",
+    "en": {
+      "question": "Why are models often better in English than in Macedonian?",
+      "answer": "There is far more training text in English",
+      "wrong": [
+        "The Macedonian alphabet cannot be read",
+        "English has no grammar",
+        "The model lives in England"
+      ],
+      "explanation": "Languages with less text have more errors."
+    }
+  },
+  {
+    "category": "Податоци и обука",
+    "question": "Луѓе оценуваат кој од два одговори е подобар, а моделот учи од тоа. Која е целта?",
+    "answer": "Одговорите да бидат покорисни и побезбедни",
+    "wrong": [
+      "Моделот да стане побавен",
+      "Да се намали бројот на јазици",
+      "Да се избришат сите податоци"
+    ],
+    "explanation": "Ова е учење од човечки повратни информации.",
+    "en": {
+      "question": "People rate which of two answers is better, and the model learns from it. What is the goal?",
+      "answer": "More helpful and safer answers",
+      "wrong": [
+        "A slower model",
+        "Fewer languages",
+        "Deleting all the data"
+      ],
+      "explanation": "This is learning from human feedback."
+    }
+  },
+  {
+    "category": "Податоци и обука",
+    "question": "Што добива моделот ако му прикачиш документ и прашаш за него?",
+    "answer": "Текст што може да го користи за одговорот",
+    "wrong": [
+      "Дозвола да го избрише документот",
+      "Нова тастатура",
+      "Вечно сеќавање на документот"
+    ],
+    "explanation": "Одговорот тогаш се заснова на дадениот текст.",
+    "en": {
+      "question": "What does the model get if you attach a document and ask about it?",
+      "answer": "Text it can use for the answer",
+      "wrong": [
+        "Permission to delete the document",
+        "A new keyboard",
+        "An eternal memory of the document"
+      ],
+      "explanation": "The answer is then based on the given text."
+    }
+  },
+  {
+    "category": "Податоци и обука",
+    "question": "Дали моделот „размислува“ исто како човек?",
+    "answer": "Не, пресметува веројатности на токени",
+    "wrong": [
+      "Да, има мозок во серверот",
+      "Да, но само преку ден",
+      "Не, само повторува последна реченица"
+    ],
+    "explanation": "Однесувањето може да личи на размислување, но начинот е поинаков.",
+    "en": {
+      "question": "Does a model \"think\" just like a human?",
+      "answer": "No, it computes token probabilities",
+      "wrong": [
+        "Yes, it has a brain in the server",
+        "Yes, but only during the day",
+        "No, it only repeats the last sentence"
+      ],
+      "explanation": "The behaviour may resemble thinking, but the mechanism differs."
+    }
+  },
+  {
+    "category": "Податоци и обука",
+    "question": "Колку зборови има приближно во 1000 токени на англиски?",
+    "answer": "Околу 750",
+    "wrong": [
+      "Околу 10",
+      "Околу 5000",
+      "Точно 1000"
+    ],
+    "explanation": "За македонски бројот на зборови обично е помал.",
+    "en": {
+      "question": "About how many English words are in 1000 tokens?",
+      "answer": "About 750",
+      "wrong": [
+        "About 10",
+        "About 5000",
+        "Exactly 1000"
+      ],
+      "explanation": "For Macedonian the number of words is usually smaller."
+    }
+  },
+  {
+    "category": "Препознавање содржина",
+    "question": "Гледаш видео каде политичар кажува нешто неверојатно. Што прво правиш?",
+    "answer": "Проверувам дали го објавиле доверливи медиуми",
+    "wrong": [
+      "Веднаш го споделувам со сите",
+      "Го снимам екранот и го продавам",
+      "Верувам, видеото не може да лаже"
+    ],
+    "explanation": "Видеа и гласови денес може да се создадат вештачки.",
+    "en": {
+      "question": "You see a video of a politician saying something incredible. What do you do first?",
+      "answer": "Check whether reliable media reported it",
+      "wrong": [
+        "Share it with everyone at once",
+        "Record the screen and sell it",
+        "Believe it, video cannot lie"
+      ],
+      "explanation": "Videos and voices can now be generated."
+    }
+  }
+]

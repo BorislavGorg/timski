@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Замки во заклучувањето",
+    "question": "Лекот е подобар и кај мажи и кај жени, но полош вкупно. Како се вика појавата?",
+    "answer": "Симпсонов парадокс",
+    "wrong": [
+      "Парадокс на роденден",
+      "Бенфордов закон",
+      "Регресија кон средина"
+    ],
+    "explanation": "Групите се со различна големина и различна почетна тежина.",
+    "en": {
+      "question": "A drug is better for both men and women but worse overall. What is this called?",
+      "answer": "Simpson's paradox",
+      "wrong": [
+        "The birthday paradox",
+        "Benford's law",
+        "Regression to the mean"
+      ],
+      "explanation": "The groups differ in size and in baseline severity."
+    }
+  },
+  {
+    "category": "Замки во заклучувањето",
+    "question": "Најслабите ученици по еден тест добиваат подобар резултат и без помош. Што го објаснува?",
+    "answer": "Регресија кон средина",
+    "wrong": [
+      "Плацебо од наставникот",
+      "Симпсонов парадокс",
+      "Пристрасност на преживеани"
+    ],
+    "explanation": "Дел од лошиот резултат бил случаен.",
+    "en": {
+      "question": "The weakest pupils on one test do better next time even without help. What explains it?",
+      "answer": "Regression to the mean",
+      "wrong": [
+        "The teacher's placebo",
+        "Simpson's paradox",
+        "Survivorship bias"
+      ],
+      "explanation": "Part of the poor result was chance."
+    }
+  },
+  {
+    "category": "Замки во заклучувањето",
+    "question": "Во Втората светска војна оклоп бил предложен таму каде што вратените авиони имале дупки. Што забележал Абрахам Валд?",
+    "answer": "Да се зајакнат местата без дупки, бидејќи погодените таму не се вратиле",
+    "wrong": [
+      "Да се зајакнат само крилата",
+      "Да се користат полесни авиони без оклоп",
+      "Дупките се распоредени рамномерно"
+    ],
+    "explanation": "Ова е класичен пример за пристрасност на преживеани.",
+    "en": {
+      "question": "In World War II armour was proposed where returning planes had holes. What did Abraham Wald notice?",
+      "answer": "Reinforce places without holes, as planes hit there did not return",
+      "wrong": [
+        "Reinforce only the wings",
+        "Use lighter planes without armour",
+        "The holes were evenly spread"
+      ],
+      "explanation": "It is the classic example of survivorship bias."
+    }
+  },
+  {
+    "category": "Замки во заклучувањето",
+    "question": "Испитани се 20 хипотези без вистински ефект на ниво 0,05. Колкава е шансата за барем еден лажен „успех“?",
+    "answer": "Околу 64%",
+    "wrong": [
+      "5%",
+      "100%",
+      "Околу 36%"
+    ],
+    "explanation": "1 − 0,95²⁰ ≈ 0,64.",
+    "en": {
+      "question": "20 hypotheses with no real effect are tested at level 0.05. What is the chance of at least one false \"success\"?",
+      "answer": "About 64%",
+      "wrong": [
+        "5%",
+        "100%",
+        "About 36%"
+      ],
+      "explanation": "1 − 0.95²⁰ ≈ 0.64."
+    }
+  },
+  {
+    "category": "Замки во заклучувањето",
+    "question": "Со примерок од 10 милиони, разлика од 0,01% има p < 0,001. Што следува?",
+    "answer": "Ефектот постои, но може да е практично неважен",
+    "wrong": [
+      "Ефектот е огромен",
+      "Тестот е погрешен",
+      "Разликата е 99,9%"
+    ],
+    "explanation": "Статистичка значајност не е исто што и важност.",
+    "en": {
+      "question": "With a sample of 10 million, a 0.01% difference has p < 0.001. What follows?",
+      "answer": "The effect exists but may be practically unimportant",
+      "wrong": [
+        "The effect is huge",
+        "The test is wrong",
+        "The difference is 99.9%"
+      ],
+      "explanation": "Statistical significance is not the same as importance."
+    }
+  },
+  {
+    "category": "Замки во заклучувањето",
+    "question": "Во болница се чини дека две болести се поврзани негативно, а во популацијата не се. Зошто?",
+    "answer": "Пристрасност на избор: примени се само болни од барем една",
+    "wrong": [
+      "Лекарите ги мешаат дијагнозите",
+      "Болестите меѓусебно се лекуваат",
+      "Болницата има премногу пациенти"
+    ],
+    "explanation": "Ова е Берксонов парадокс, условување по заедничка последица.",
+    "en": {
+      "question": "In a hospital two diseases seem negatively related, though not in the population. Why?",
+      "answer": "Selection bias: only those with at least one are admitted",
+      "wrong": [
+        "Doctors mix up the diagnoses",
+        "The diseases cure each other",
+        "The hospital has too many patients"
+      ],
+      "explanation": "This is Berkson's paradox, conditioning on a common effect."
+    }
+  },
+  {
+    "category": "Замки во заклучувањето",
+    "question": "Според Бенфордовиот закон, колку често прва цифра е 1 во многу природни збирки?",
+    "answer": "Околу 30%",
+    "wrong": [
+      "Околу 11%",
+      "Околу 50%",
+      "Околу 5%"
+    ],
+    "explanation": "log₁₀(1 + 1/1) ≈ 0,301. Се користи за откривање измами.",
+    "en": {
+      "question": "By Benford's law, how often is 1 the first digit in many natural datasets?",
+      "answer": "About 30%",
+      "wrong": [
+        "About 11%",
+        "About 50%",
+        "About 5%"
+      ],
+      "explanation": "log₁₀(1 + 1/1) ≈ 0.301. It is used to detect fraud."
+    }
+  },
+  {
+    "category": "Веројатност и Бејз",
+    "question": "Две машини: A прави 60% од производите со 1% дефект, B 40% со 3%. Производот е дефектен. Колкава е веројатноста да е од B?",
+    "answer": "2/3",
+    "wrong": [
+      "0,40",
+      "0,75",
+      "0,03"
+    ],
+    "explanation": "0,012 / (0,006 + 0,012) = 2/3.",
+    "en": {
+      "question": "Machine A makes 60% of products with 1% defects, B 40% with 3%. A product is defective. What is the chance it is from B?",
+      "answer": "2/3",
+      "wrong": [
+        "0.40",
+        "0.75",
+        "0.03"
+      ],
+      "explanation": "0.012 / (0.006 + 0.012) = 2/3."
+    }
+  },
+  {
+    "category": "Веројатност и Бејз",
+    "question": "Априори Beta(1, 1), потоа 7 успеси и 3 неуспеси. Која е постериорната распределба?",
+    "answer": "Beta(8, 4)",
+    "wrong": [
+      "Beta(7, 3)",
+      "Beta(10, 1)",
+      "Beta(4, 8)"
+    ],
+    "explanation": "Успесите се додаваат на првиот, а неуспесите на вториот параметар.",
+    "en": {
+      "question": "Prior Beta(1, 1), then 7 successes and 3 failures. What is the posterior?",
+      "answer": "Beta(8, 4)",
+      "wrong": [
+        "Beta(7, 3)",
+        "Beta(10, 1)",
+        "Beta(4, 8)"
+      ],
+      "explanation": "Successes are added to the first parameter and failures to the second."
+    }
+  },
+  {
+    "category": "Веројатност и Бејз",
+    "question": "Колкав е постериорниот просек на Beta(8, 4)?",
+    "answer": "2/3",
+    "wrong": [
+      "0,7",
+      "0,5",
+      "2"
+    ],
+    "explanation": "8 / (8 + 4) = 2/3, малку повлечен кон 0,5.",
+    "en": {
+      "question": "What is the posterior mean of Beta(8, 4)?",
+      "answer": "2/3",
+      "wrong": [
+        "0.7",
+        "0.5",
+        "2"
+      ],
+      "explanation": "8 / (8 + 4) = 2/3, pulled slightly toward 0.5."
+    }
+  },
+  {
+    "category": "Веројатност и Бејз",
+    "question": "Просечно 4 повици на час, Поасонова распределба. Колкава е веројатноста за 0 повици во еден час?",
+    "answer": "e⁻⁴ ≈ 0,018",
+    "wrong": [
+      "1/4",
+      "0",
+      "e⁻¹ ≈ 0,37"
+    ],
+    "explanation": "P(0) = λ⁰e^(−λ) / 0!.",
+    "en": {
+      "question": "On average 4 calls per hour, Poisson distributed. What is the probability of 0 calls in an hour?",
+      "answer": "e⁻⁴ ≈ 0.018",
+      "wrong": [
+        "1/4",
+        "0",
+        "e⁻¹ ≈ 0.37"
+      ],
+      "explanation": "P(0) = λ⁰e^(−λ) / 0!."
+    }
+  },
+  {
+    "category": "Веројатност и Бејз",
+    "question": "Што кажува централната гранична теорема?",
+    "answer": "Просекот на голем примерок е приближно нормално распределен",
+    "wrong": [
+      "Секоја популација е нормално распределена",
+      "Поголем примерок секогаш има поголем просек",
+      "Медијаната и просекот секогаш се еднакви"
+    ],
+    "explanation": "Важи и кога популацијата не е нормална, ако варијансата е конечна.",
+    "en": {
+      "question": "What does the central limit theorem say?",
+      "answer": "The mean of a large sample is approximately normal",
+      "wrong": [
+        "Every population is normally distributed",
+        "A larger sample always has a larger mean",
+        "The median and mean are always equal"
+      ],
+      "explanation": "It holds even for non-normal populations with finite variance."
+    }
+  },
+  {
+    "category": "Веројатност и Бејз",
+    "question": "Правиш интервал со bootstrap. Што повторуваш илјадници пати?",
+    "answer": "Земам примерок со враќање од податоците и пресметувам статистика",
+    "wrong": [
+      "Собирам сосема нови податоци од терен",
+      "Го делам примерокот на два еднакви дела",
+      "Ги бришам издвоените вредности една по една"
+    ],
+    "explanation": "Распределбата на резултатите ја покажува неизвесноста.",
+    "en": {
+      "question": "You build a bootstrap interval. What do you repeat thousands of times?",
+      "answer": "Resample the data with replacement and compute the statistic",
+      "wrong": [
+        "Collect entirely new field data",
+        "Split the sample into two equal parts",
+        "Delete the outliers one by one"
+      ],
+      "explanation": "The spread of the results shows the uncertainty."
+    }
+  },
+  {
+    "category": "Регресија",
+    "question": "Модел: цена = 20 + 3·квадрати − 0,5·старост. Што значи −0,5?",
+    "answer": "Со секоја година старост цената паѓа за 0,5, при исти квадрати",
+    "wrong": [
+      "Цената паѓа за 50% секоја година",
+      "Старите станови се секогаш поевтини од новите",
+      "Староста не влијае врз цената"
+    ],
+    "explanation": "Коефициентот важи кога другите променливи се непроменети.",
+    "en": {
+      "question": "Model: price = 20 + 3·area − 0.5·age. What does −0.5 mean?",
+      "answer": "Each extra year lowers the price by 0.5 at equal area",
+      "wrong": [
+        "The price falls by 50% every year",
+        "Old flats are always cheaper than new ones",
+        "Age does not affect the price"
+      ],
+      "explanation": "The coefficient holds with other variables fixed."
+    }
+  },
+  {
+    "category": "Регресија",
+    "question": "Кој е наклонот на регресиската права ако r = 0,6, s_x = 2, s_y = 10?",
+    "answer": "3",
+    "wrong": [
+      "0,12",
+      "6",
+      "1,2"
+    ],
+    "explanation": "b = r · s_y / s_x = 0,6 · 5.",
+    "en": {
+      "question": "What is the slope of the regression line if r = 0.6, s_x = 2, s_y = 10?",
+      "answer": "3",
+      "wrong": [
+        "0.12",
+        "6",
+        "1.2"
+      ],
+      "explanation": "b = r · s_y / s_x = 0.6 · 5."
+    }
+  },
+  {
+    "category": "Регресија",
+    "question": "Остатоците се зголемуваат како расте предвидената вредност (форма на инка). Што е нарушено?",
+    "answer": "Константната варијанса (хомоскедастичност)",
+    "wrong": [
+      "Линеарноста на моделот",
+      "Независноста на примерите",
+      "Бројот на променливи"
+    ],
+    "explanation": "Често помага логаритам од y.",
+    "en": {
+      "question": "Residuals grow as the predicted value rises (a funnel shape). What is violated?",
+      "answer": "Constant variance (homoscedasticity)",
+      "wrong": [
+        "Linearity of the model",
+        "Independence of the examples",
+        "The number of variables"
+      ],
+      "explanation": "Taking the logarithm of y often helps."
+    }
+  },
+  {
+    "category": "Регресија",
+    "question": "Две променливи имаат корелација 0,99. Што е последица во линеарна регресија?",
+    "answer": "Коефициентите се нестабилни и тешки за толкување",
+    "wrong": [
+      "R² станува негативен",
+      "Предвидувањата не се можни",
+      "Остатоците се точно нула"
+    ],
+    "explanation": "Ова е мултиколинеарност; предвидувањата може сепак да се добри.",
+    "en": {
+      "question": "Two variables have correlation 0.99. What is the effect in linear regression?",
+      "answer": "Coefficients are unstable and hard to interpret",
+      "wrong": [
+        "R² becomes negative",
+        "Predictions are impossible",
+        "The residuals are exactly zero"
+      ],
+      "explanation": "This is multicollinearity; predictions may still be good."
+    }
+  },
+  {
+    "category": "Регресија",
+    "question": "Додаваш случајна променлива во регресија. Што се случува со R² на обуката?",
+    "answer": "Не опаѓа, обично малку расте",
+    "wrong": [
+      "Секогаш опаѓа",
+      "Станува точно 1",
+      "Станува точно 0"
+    ],
+    "explanation": "Затоа се користи прилагоден R² или валидација.",
+    "en": {
+      "question": "You add a random variable to a regression. What happens to training R²?",
+      "answer": "It does not fall and usually rises slightly",
+      "wrong": [
+        "It always falls",
+        "It becomes exactly 1",
+        "It becomes exactly 0"
+      ],
+      "explanation": "That is why adjusted R² or validation is used."
+    }
+  },
+  {
+    "category": "Регресија",
+    "question": "Во логистичка регресија коефициентот е ln 2. Што значи тоа?",
+    "answer": "Шансите (odds) се удвојуваат за единица промена",
+    "wrong": [
+      "Веројатноста секогаш се удвојува",
+      "Веројатноста расте за 2%",
+      "Излезот е еднаков на 2"
+    ],
+    "explanation": "Шанси се p / (1 − p), што не е исто со веројатност.",
+    "en": {
+      "question": "In logistic regression a coefficient is ln 2. What does it mean?",
+      "answer": "The odds double per unit change",
+      "wrong": [
+        "The probability always doubles",
+        "The probability rises by 2%",
+        "The output equals 2"
+      ],
+      "explanation": "Odds are p / (1 − p), which differs from probability."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Новиот закон важи само во градот А. Се споредува промената во А со промената во Б. Кој метод е тоа?",
+    "answer": "Разлика во разлики",
+    "wrong": [
+      "Обична корелација",
+      "Главни компоненти",
+      "Групирање"
+    ],
+    "explanation": "Претпоставката е дека без законот трендовите би биле паралелни.",
+    "en": {
+      "question": "A new law applies only in city A. The change in A is compared with the change in B. Which method is it?",
+      "answer": "Difference-in-differences",
+      "wrong": [
+        "Plain correlation",
+        "Principal components",
+        "Clustering"
+      ],
+      "explanation": "It assumes parallel trends without the law."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Стипендија добиваат сите со над 80 поени. Споредуваш ученици со 79 и 81. Кој пристап е тоа?",
+    "answer": "Регресиски прекин (discontinuity)",
+    "wrong": [
+      "A/B тест со случаен избор",
+      "Временска серија",
+      "Стратифицирано земање"
+    ],
+    "explanation": "Блиску до границата учениците се речиси исти.",
+    "en": {
+      "question": "A scholarship goes to all with over 80 points. You compare pupils with 79 and 81. Which approach is it?",
+      "answer": "Regression discontinuity",
+      "wrong": [
+        "A randomised A/B test",
+        "A time series",
+        "Stratified sampling"
+      ],
+      "explanation": "Near the cutoff the pupils are almost alike."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Кафето е поврзано со рак на бели дробови, но пушачите пијат повеќе кафе. Што е пушењето?",
+    "answer": "Збунувачка (confounding) променлива",
+    "wrong": [
+      "Последица на ракот",
+      "Инструментална променлива",
+      "Случајна грешка"
+    ],
+    "explanation": "По контрола за пушење врската се губи.",
+    "en": {
+      "question": "Coffee is linked with lung cancer, but smokers drink more coffee. What is smoking here?",
+      "answer": "A confounding variable",
+      "wrong": [
+        "A consequence of cancer",
+        "An instrumental variable",
+        "A random error"
+      ],
+      "explanation": "The link disappears after controlling for smoking."
+    }
+  },
+  {
+    "category": "Причинност",
+    "question": "Зошто не треба да се контролира за променлива што е последица и на причината и на исходот?",
+    "answer": "Се создава лажна врска меѓу нив",
+    "wrong": [
+      "Моделот станува премногу мал",
+      "Променливата нема варијанса",
+      "Примерокот се удвојува"
+    ],
+    "explanation": "Таква променлива се вика судирач (collider).",
+    "en": {
+      "question": "Why should you not control for a variable caused by both the cause and the outcome?",
+      "answer": "It creates a false association between them",
+      "wrong": [
+        "The model becomes too small",
+        "The variable has no variance",
+        "The sample doubles"
+      ],
+      "explanation": "Such a variable is called a collider."
+    }
+  },
+  {
+    "category": "Временски серии",
+    "question": "Продажбата секој декември скока. Како се вика таа компонента?",
+    "answer": "Сезонска",
+    "wrong": [
+      "Тренд",
+      "Случаен шум",
+      "Издвоена вредност"
+    ],
+    "explanation": "Се повторува со постојан период.",
+    "en": {
+      "question": "Sales jump every December. What is this component called?",
+      "answer": "Seasonal",
+      "wrong": [
+        "Trend",
+        "Random noise",
+        "An outlier"
+      ],
+      "explanation": "It repeats with a fixed period."
+    }
+  },
+  {
+    "category": "Временски серии",
+    "question": "Подвижен просек со прозорец 3 за 2, 4, 9, 5 дава:",
+    "answer": "5 и 6",
+    "wrong": [
+      "3, 6,5 и 7",
+      "5",
+      "2, 4 и 9"
+    ],
+    "explanation": "(2 + 4 + 9) / 3 = 5 и (4 + 9 + 5) / 3 = 6.",
+    "en": {
+      "question": "A moving average with window 3 for 2, 4, 9, 5 gives:",
+      "answer": "5 and 6",
+      "wrong": [
+        "3, 6.5 and 7",
+        "5",
+        "2, 4 and 9"
+      ],
+      "explanation": "(2 + 4 + 9) / 3 = 5 and (4 + 9 + 5) / 3 = 6."
+    }
+  },
+  {
+    "category": "Временски серии",
+    "question": "Експоненцијално измазнување: α = 0,3, стара вредност 100, ново мерење 120. Колку е новата?",
+    "answer": "106",
+    "wrong": [
+      "114",
+      "110",
+      "120"
+    ],
+    "explanation": "0,3 · 120 + 0,7 · 100 = 106.",
+    "en": {
+      "question": "Exponential smoothing: α = 0.3, old value 100, new reading 120. What is the new value?",
+      "answer": "106",
+      "wrong": [
+        "114",
+        "110",
+        "120"
+      ],
+      "explanation": "0.3 · 120 + 0.7 · 100 = 106."
+    }
+  },
+  {
+    "category": "Временски серии",
+    "question": "Две серии со растечки тренд имаат корелација 0,95. Зошто тоа малку значи?",
+    "answer": "Секои две растечки серии изгледаат поврзани",
+    "wrong": [
+      "Корелацијата не важи за позитивни броеви",
+      "Сериите мора да имаат ист почеток",
+      "0,95 е премала вредност"
+    ],
+    "explanation": "Подобро е да се споредат промените од период до период.",
+    "en": {
+      "question": "Two upward-trending series have correlation 0.95. Why does it mean little?",
+      "answer": "Any two rising series look related",
+      "wrong": [
+        "Correlation does not hold for positive numbers",
+        "The series must start at the same point",
+        "0.95 is too small a value"
+      ],
+      "explanation": "It is better to compare period-to-period changes."
+    }
+  },
+  {
+    "category": "Код и системи",
+    "question": "Што печати кодот?\n```\ndf = pd.DataFrame({\"g\": [\"a\", \"a\", \"b\"],\n                   \"x\": [1, 3, 10]})\nprint(df.groupby(\"g\")[\"x\"].mean().mean())\n```",
+    "answer": "6.0",
+    "wrong": [
+      "4.67",
+      "14.0",
+      "10.0"
+    ],
+    "explanation": "Просек на просеци: (2 + 10) / 2, а не (1 + 3 + 10) / 3.",
+    "en": {
+      "question": "What does the code print?\n```\ndf = pd.DataFrame({\"g\": [\"a\", \"a\", \"b\"],\n                   \"x\": [1, 3, 10]})\nprint(df.groupby(\"g\")[\"x\"].mean().mean())\n```",
+      "answer": "6.0",
+      "wrong": [
+        "4.67",
+        "14.0",
+        "10.0"
+      ],
+      "explanation": "An average of averages: (2 + 10) / 2, not (1 + 3 + 10) / 3."
+    }
+  },
+  {
+    "category": "Код и системи",
+    "question": "По `merge` табелата со 1000 нарачки има 1300 реда. Која е веројатната причина?",
+    "answer": "Клучот се повторува во табелата со клиенти",
+    "wrong": [
+      "Недостигаат 300 клиенти",
+      "merge секогаш додава 30%",
+      "Табелите имаат различен број колони"
+    ],
+    "explanation": "Секоја нарачка се спојува со сите редови со ист клуч.",
+    "en": {
+      "question": "After a `merge` a table of 1000 orders has 1300 rows. What is the likely cause?",
+      "answer": "The key repeats in the customer table",
+      "wrong": [
+        "300 customers are missing",
+        "merge always adds 30%",
+        "The tables have different numbers of columns"
+      ],
+      "explanation": "Each order joins with every row that has the same key."
+    }
+  },
+  {
+    "category": "Код и системи",
+    "question": "Зошто `df.apply(f, axis=1)` на милион редови е бавно?",
+    "answer": "Функцијата се повикува одделно за секој ред во Python",
+    "wrong": [
+      "pandas прво ги печати сите редови",
+      "axis=1 го удвојува бројот на редови",
+      "Функцијата се праќа на сервер"
+    ],
+    "explanation": "Векторизирани операции работат врз цели колони во C.",
+    "en": {
+      "question": "Why is `df.apply(f, axis=1)` slow on a million rows?",
+      "answer": "The function is called separately for each row in Python",
+      "wrong": [
+        "pandas first prints all the rows",
+        "axis=1 doubles the number of rows",
+        "The function is sent to a server"
+      ],
+      "explanation": "Vectorised operations work on whole columns in C."
+    }
+  },
+  {
+    "category": "Код и системи",
+    "question": "Зошто Parquet е подобар од CSV за аналитика на 200 колони?",
+    "answer": "Се читаат само потребните колони, во компресиран облик",
+    "wrong": [
+      "Може да се отвори со секој уредувач на текст",
+      "Секогаш содржи помалку редови",
+      "Не бара никаков тип на податоци"
+    ],
+    "explanation": "Parquet е колонски формат.",
+    "en": {
+      "question": "Why is Parquet better than CSV for analytics on 200 columns?",
+      "answer": "Only the needed columns are read, in compressed form",
+      "wrong": [
+        "It opens in any text editor",
+        "It always contains fewer rows",
+        "It needs no data types"
+      ],
+      "explanation": "Parquet is a columnar format."
+    }
+  },
+  {
+    "category": "Код и системи",
+    "question": "Што враќа барањето за вработени со плати 100, 200 и NULL: `SELECT AVG(salary)`?",
+    "answer": "150",
+    "wrong": [
+      "100",
+      "NULL",
+      "300"
+    ],
+    "explanation": "AVG ги занемарува NULL вредностите.",
+    "en": {
+      "question": "What does `SELECT AVG(salary)` return for salaries 100, 200 and NULL?",
+      "answer": "150",
+      "wrong": [
+        "100",
+        "NULL",
+        "300"
+      ],
+      "explanation": "AVG ignores NULL values."
+    }
+  },
+  {
+    "category": "Код и системи",
+    "question": "Која функција во SQL го рангира секој производ во рамки на својата категорија?",
+    "answer": "`RANK() OVER (PARTITION BY cat ORDER BY price DESC)`",
+    "wrong": [
+      "`ORDER BY cat, price DESC LIMIT 1`",
+      "`GROUP BY cat HAVING MAX(price)`",
+      "`COUNT(DISTINCT cat)`"
+    ],
+    "explanation": "Прозорските функции не ги спојуваат редовите.",
+    "en": {
+      "question": "Which SQL function ranks each product within its category?",
+      "answer": "`RANK() OVER (PARTITION BY cat ORDER BY price DESC)`",
+      "wrong": [
+        "`ORDER BY cat, price DESC LIMIT 1`",
+        "`GROUP BY cat HAVING MAX(price)`",
+        "`COUNT(DISTINCT cat)`"
+      ],
+      "explanation": "Window functions do not collapse rows."
+    }
+  },
+  {
+    "category": "Приватност и етика",
+    "question": "Имињата се избришани, но останале датум на раѓање, пол и поштенски број. Зошто податоците не се анонимни?",
+    "answer": "Комбинацијата често е единствена за една личност",
+    "wrong": [
+      "Имињата може да се погодат од бројките",
+      "Поштенскиот број содржи матичен број",
+      "Полот е таен податок во секоја база"
+    ],
+    "explanation": "Познато истражување покажа дека повеќето луѓе во САД може вака да се препознаат.",
+    "en": {
+      "question": "Names were deleted, but birth date, sex and postcode remain. Why is the data not anonymous?",
+      "answer": "The combination is often unique to one person",
+      "wrong": [
+        "Names can be guessed from the digits",
+        "A postcode contains an identity number",
+        "Sex is secret in every database"
+      ],
+      "explanation": "A well-known study showed that most people in the USA can be identified this way."
+    }
+  },
+  {
+    "category": "Приватност и етика",
+    "question": "Што додава диференцијалната приватност?",
+    "answer": "Контролиран случаен шум на резултатите",
+    "wrong": [
+      "Лозинка на секој ред од табелата",
+      "Лажни имиња на истражувачите",
+      "Разлика меѓу две бази"
+    ],
+    "explanation": "Присуството на една личност речиси не го менува резултатот.",
+    "en": {
+      "question": "What does differential privacy add?",
+      "answer": "Controlled random noise to the results",
+      "wrong": [
+        "A password on each table row",
+        "False names for the researchers",
+        "A difference between two databases"
+      ],
+      "explanation": "One person's presence barely changes the result."
+    }
+  },
+  {
+    "category": "Приватност и етика",
+    "question": "k-анонимност со k = 5 значи дека секоја личност:",
+    "answer": "не се разликува од барем уште 4 други",
+    "wrong": [
+      "е споделена во 5 бази",
+      "има 5 лажни имиња",
+      "е избришана по 5 години"
+    ],
+    "explanation": "Сите имаат иста комбинација на препознатливи особини.",
+    "en": {
+      "question": "k-anonymity with k = 5 means that each person:",
+      "answer": "is indistinguishable from at least 4 others",
+      "wrong": [
+        "is shared across 5 databases",
+        "has 5 false names",
+        "is deleted after 5 years"
+      ],
+      "explanation": "They all share the same combination of identifying traits."
+    }
+  },
+  {
+    "category": "Дизајн на експерименти",
+    "question": "Моќта (power) на тест е 0,8. Што значи тоа?",
+    "answer": "Во 80% случаи тестот открива ефект со претпоставената големина",
+    "wrong": [
+      "Нултата хипотеза е точна во 80% случаи",
+      "Ефектот е голем 80%",
+      "Тестот греши во 80% случаи"
+    ],
+    "explanation": "Зависи од големината на ефектот, примерокот и α.",
+    "en": {
+      "question": "A test has power 0.8. What does it mean?",
+      "answer": "It detects an effect of the assumed size 80% of the time",
+      "wrong": [
+        "The null hypothesis is true 80% of the time",
+        "The effect is 80% large",
+        "The test errs 80% of the time"
+      ],
+      "explanation": "It depends on effect size, sample size and α."
+    }
+  },
+  {
+    "category": "Дизајн на експерименти",
+    "question": "Сакаш да откриеш двојно помал ефект со иста моќ. Колку пати поголем примерок треба?",
+    "answer": "4 пати",
+    "wrong": [
+      "2 пати",
+      "8 пати",
+      "√2 пати"
+    ],
+    "explanation": "Потребниот n е обратно сразмерен на квадратот на ефектот.",
+    "en": {
+      "question": "You want to detect an effect half as large with the same power. How much larger a sample is needed?",
+      "answer": "4 times",
+      "wrong": [
+        "2 times",
+        "8 times",
+        "√2 times"
+      ],
+      "explanation": "The required n is inversely proportional to the square of the effect."
+    }
+  },
+  {
+    "category": "Дизајн на експерименти",
+    "question": "Во A/B тест очекуваш 50:50, а добиваш 52 000 наспроти 48 000 корисници. Што прво правиш?",
+    "answer": "Барам грешка во распределувањето",
+    "wrong": [
+      "Го прогласувам победникот",
+      "Ги бришам вишокот корисници",
+      "Го занемарувам, разликата е мала"
+    ],
+    "explanation": "Толкаво отстапување речиси не може да е случајно, па резултатите не се веродостојни.",
+    "en": {
+      "question": "In an A/B test you expect 50:50 but get 52,000 versus 48,000 users. What do you do first?",
+      "answer": "Look for a bug in the assignment",
+      "wrong": [
+        "Declare the winner",
+        "Delete the extra users",
+        "Ignore it, the difference is small"
+      ],
+      "explanation": "Such a deviation is almost impossible by chance, so the results are not trustworthy."
+    }
+  },
+  {
+    "category": "Дизајн на експерименти",
+    "question": "Новата функција има голем успех првата недела, па ефектот исчезнува. Што е веројатно?",
+    "answer": "Ефект на новина",
+    "wrong": [
+      "Симпсонов парадокс",
+      "Мултиколинеарност",
+      "Премала маргина"
+    ],
+    "explanation": "Корисниците кликаат од љубопитство, затоа тестот треба да трае подолго.",
+    "en": {
+      "question": "A new feature does very well in week one, then the effect vanishes. What is likely?",
+      "answer": "A novelty effect",
+      "wrong": [
+        "Simpson's paradox",
+        "Multicollinearity",
+        "Too small a margin"
+      ],
+      "explanation": "Users click out of curiosity, so the test should last longer."
+    }
+  },
+  {
+    "category": "Дизајн на експерименти",
+    "question": "Во социјална мрежа корисник од групата А зборува со корисник од Б за новата функција. Што се нарушува?",
+    "answer": "Независноста меѓу групите",
+    "wrong": [
+      "Точноста на часовникот",
+      "Нормалноста на возраста",
+      "Бројот на прашања"
+    ],
+    "explanation": "Помага распределба по цели групи пријатели или градови.",
+    "en": {
+      "question": "On a social network a user in group A tells a user in B about the new feature. What is violated?",
+      "answer": "Independence between the groups",
+      "wrong": [
+        "The accuracy of the clock",
+        "The normality of age",
+        "The number of questions"
+      ],
+      "explanation": "Assigning whole friend groups or cities helps."
+    }
+  },
+  {
+    "category": "Дизајн на експерименти",
+    "question": "Варијанса на разликата кај независни групи: s² = 100 во секоја, n = 200 во секоја. Колкава е стандардната грешка на разликата?",
+    "answer": "1",
+    "wrong": [
+      "0,71",
+      "10",
+      "0,5"
+    ],
+    "explanation": "√(100/200 + 100/200) = 1.",
+    "en": {
+      "question": "Two independent groups with s² = 100 and n = 200 each. What is the standard error of the difference?",
+      "answer": "1",
+      "wrong": [
+        "0.71",
+        "10",
+        "0.5"
+      ],
+      "explanation": "√(100/200 + 100/200) = 1."
+    }
+  },
+  {
+    "category": "Недостасувачки податоци",
+    "question": "Луѓето со високи примања почесто не ја пријавуваат платата. Каков недостаток е тоа?",
+    "answer": "Не е случаен (зависи од самата вредност)",
+    "wrong": [
+      "Целосно случаен",
+      "Случаен според возраста",
+      "Воопшто не е недостаток"
+    ],
+    "explanation": "Просекот од пријавените ќе биде пренизок.",
+    "en": {
+      "question": "People with high incomes more often leave salary blank. What kind of missingness is it?",
+      "answer": "Not at random (it depends on the value itself)",
+      "wrong": [
+        "Completely at random",
+        "At random given age",
+        "Not missingness at all"
+      ],
+      "explanation": "The mean of those reported will be too low."
+    }
+  },
+  {
+    "category": "Недостасувачки податоци",
+    "question": "Сите празни вредности се заменети со просекот. Каква е последицата?",
+    "answer": "Варијансата се потценува",
+    "wrong": [
+      "Просекот се удвојува",
+      "Медијаната станува нула",
+      "Бројот на редови се намалува"
+    ],
+    "explanation": "Многу исти вредности вештачки ја стеснуваат распределбата.",
+    "en": {
+      "question": "All blanks are replaced with the mean. What is the consequence?",
+      "answer": "The variance is underestimated",
+      "wrong": [
+        "The mean doubles",
+        "The median becomes zero",
+        "The number of rows falls"
+      ],
+      "explanation": "Many equal values artificially narrow the distribution."
+    }
+  },
+  {
+    "category": "Недостасувачки податоци",
+    "question": "Што прави повеќекратната импутација?",
+    "answer": "Создава неколку пополнети верзии и ги спојува резултатите",
+    "wrong": [
+      "Ја пополнува истата вредност неколку пати по ред",
+      "Ги брише сите редови со празнина",
+      "Го повторува мерењето на терен"
+    ],
+    "explanation": "Така се пренесува и неизвесноста од пополнувањето.",
+    "en": {
+      "question": "What does multiple imputation do?",
+      "answer": "Creates several completed versions and pools the results",
+      "wrong": [
+        "Fills in the same value several times in a row",
+        "Deletes all rows with gaps",
+        "Repeats the field measurement"
+      ],
+      "explanation": "It thereby carries the uncertainty of the filling-in."
+    }
+  },
+  {
+    "category": "Недостасувачки податоци",
+    "question": "Сензор праќа −999 кога нема сигнал. Што ќе се случи ако тоа не се забележи?",
+    "answer": "Просекот ќе биде многу искривен",
+    "wrong": [
+      "Сензорот ќе се поправи сам",
+      "Медијаната секогаш ќе биде −999",
+      "Програмата автоматски ќе го отстрани"
+    ],
+    "explanation": "Таквите кодови прво се претвораат во празна вредност.",
+    "en": {
+      "question": "A sensor sends −999 when it has no signal. What happens if this is not noticed?",
+      "answer": "The mean will be badly distorted",
+      "wrong": [
+        "The sensor will repair itself",
+        "The median will always be −999",
+        "The program will remove it automatically"
+      ],
+      "explanation": "Such codes must first be converted to missing values."
+    }
+  },
+  {
+    "category": "Групи и димензии",
+    "question": "t-SNE покажува две групи далеку една од друга. Што НЕ смее да се заклучи?",
+    "answer": "Дека растојанието меѓу нив е верна мерка",
+    "wrong": [
+      "Дека точките во групата се слични",
+      "Дека вреди да се испитаат групите",
+      "Дека податоците имаат структура"
+    ],
+    "explanation": "t-SNE ги чува блиските соседства, а не далечните растојанија.",
+    "en": {
+      "question": "t-SNE shows two clusters far apart. What must NOT be concluded?",
+      "answer": "That the distance between them is a faithful measure",
+      "wrong": [
+        "That points within a cluster are similar",
+        "That the clusters are worth examining",
+        "That the data has structure"
+      ],
+      "explanation": "t-SNE preserves close neighbourhoods, not large distances."
+    }
+  },
+  {
+    "category": "Групи и димензии",
+    "question": "k-means со k = 5 дава пет групи на сосема случајни податоци. Што покажува тоа?",
+    "answer": "Методот секогаш враќа k групи, и кога ги нема",
+    "wrong": [
+      "Во податоците сигурно има пет групи",
+      "Случајните податоци не може да се групираат",
+      "Бројот на групи треба да биде 10"
+    ],
+    "explanation": "Затоа групите мора дополнително да се проверат.",
+    "en": {
+      "question": "k-means with k = 5 yields five clusters on purely random data. What does it show?",
+      "answer": "The method always returns k clusters, even when none exist",
+      "wrong": [
+        "The data certainly has five clusters",
+        "Random data cannot be clustered",
+        "The number of clusters should be 10"
+      ],
+      "explanation": "Clusters must therefore be checked further."
+    }
+  },
+  {
+    "category": "Групи и димензии",
+    "question": "Филм со 5 оценки и филм со 5000 имаат ист просек 4,9. Како праведно да се рангираат?",
+    "answer": "Просекот на малите примероци се повлекува кон општиот",
+    "wrong": [
+      "По азбучен ред на насловот",
+      "Според датумот на првата оценка",
+      "Двата секогаш имаат исто место"
+    ],
+    "explanation": "Ова е Бејзово смирување (shrinkage).",
+    "en": {
+      "question": "A film with 5 ratings and one with 5000 share the mean 4.9. How can they be ranked fairly?",
+      "answer": "Pull small-sample means toward the overall mean",
+      "wrong": [
+        "Alphabetically by title",
+        "By the date of the first rating",
+        "Both always share the same rank"
+      ],
+      "explanation": "This is Bayesian shrinkage."
+    }
+  },
+  {
+    "category": "Групи и димензии",
+    "question": "Во споредба на болници, најдобрите и најлошите резултати се кај најмалите. Зошто?",
+    "answer": "Малите примероци имаат поголема случајна варијација",
+    "wrong": [
+      "Малите болници намерно ги кријат податоците",
+      "Големите болници немаат пациенти",
+      "Бројот на лекари е секогаш ист"
+    ],
+    "explanation": "Стандардната грешка опаѓа со √n.",
+    "en": {
+      "question": "In a comparison of hospitals, both the best and worst results come from the smallest. Why?",
+      "answer": "Small samples have larger random variation",
+      "wrong": [
+        "Small hospitals deliberately hide data",
+        "Large hospitals have no patients",
+        "The number of doctors is always equal"
+      ],
+      "explanation": "The standard error falls with √n."
+    }
+  }
+]

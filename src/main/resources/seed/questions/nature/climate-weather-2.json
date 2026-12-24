@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Облаци и врнежи",
+    "question": "Кои облаци личат на бели топки памук во убав ден?",
+    "answer": "Кумулуси",
+    "wrong": [
+      "Стратуси",
+      "Цируси",
+      "Нимбостратуси"
+    ],
+    "explanation": "Настануваат од издигнување топол воздух.",
+    "en": {
+      "question": "Which clouds look like white cotton balls on a fine day?",
+      "answer": "Cumulus",
+      "wrong": [
+        "Stratus",
+        "Cirrus",
+        "Nimbostratus"
+      ],
+      "explanation": "Rising warm air makes them."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Тенките перјести облаци на голема височина се викаат:",
+    "answer": "цируси",
+    "wrong": [
+      "кумулуси",
+      "стратуси",
+      "магла"
+    ],
+    "explanation": "Составени се од ледени кристали.",
+    "en": {
+      "question": "Thin feathery clouds at high altitude are:",
+      "answer": "cirrus",
+      "wrong": [
+        "cumulus",
+        "stratus",
+        "fog"
+      ],
+      "explanation": "They consist of ice crystals."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Кој облак носи грмотевици, силен дожд и град?",
+    "answer": "Кумулонимбус",
+    "wrong": [
+      "Цирус",
+      "Стратус",
+      "Алтокумулус"
+    ],
+    "explanation": "Врвот му е како наковална.",
+    "en": {
+      "question": "Which cloud brings thunder, heavy rain and hail?",
+      "answer": "Cumulonimbus",
+      "wrong": [
+        "Cirrus",
+        "Stratus",
+        "Altocumulus"
+      ],
+      "explanation": "Its top is anvil-shaped."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Стратусот личи на:",
+    "answer": "рамен сив слој што го покрива небото",
+    "wrong": [
+      "столб",
+      "перо",
+      "прстен"
+    ],
+    "explanation": "Често носи ситен дожд.",
+    "en": {
+      "question": "Stratus looks like:",
+      "answer": "a flat grey layer covering the sky",
+      "wrong": [
+        "a column",
+        "a feather",
+        "a ring"
+      ],
+      "explanation": "It often brings drizzle."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Кој аматерски метеоролог во 1802 година ги именувал облаците?",
+    "answer": "Лук Хауард",
+    "wrong": [
+      "Френсис Бофорт",
+      "Исак Њутн",
+      "Александар Хумболт"
+    ],
+    "explanation": "На латински имиња.",
+    "en": {
+      "question": "Which amateur meteorologist named the clouds in 1802?",
+      "answer": "Luke Howard",
+      "wrong": [
+        "Francis Beaufort",
+        "Isaac Newton",
+        "Alexander von Humboldt"
+      ],
+      "explanation": "He used Latin names."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Капките во облакот се создаваат околу:",
+    "answer": "ситни честички прашина или сол",
+    "wrong": [
+      "мали магнети",
+      "птици",
+      "водородни меурчиња"
+    ],
+    "explanation": "Кондензациски јадра.",
+    "en": {
+      "question": "Cloud drops form around:",
+      "answer": "tiny particles of dust or salt",
+      "wrong": [
+        "small magnets",
+        "birds",
+        "hydrogen bubbles"
+      ],
+      "explanation": "They are condensation nuclei."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "1 милиметар дожд на 1 m² е:",
+    "answer": "1 литар вода",
+    "wrong": [
+      "10 литри",
+      "100 литри",
+      "1 децилитар"
+    ],
+    "explanation": "0,001 m · 1 m².",
+    "en": {
+      "question": "1 millimetre of rain on 1 m² equals:",
+      "answer": "1 litre of water",
+      "wrong": [
+        "10 litres",
+        "100 litres",
+        "1 decilitre"
+      ],
+      "explanation": "0.001 m · 1 m²."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Орографски врнежи настануваат кога:",
+    "answer": "воздухот се издигнува преку планина",
+    "wrong": [
+      "воздухот паѓа во долина",
+      "морето замрзнува",
+      "ноќта е тивка"
+    ],
+    "explanation": "Ветровитата страна е повлажна.",
+    "en": {
+      "question": "Orographic rain forms when:",
+      "answer": "air rises over a mountain",
+      "wrong": [
+        "air sinks into a valley",
+        "the sea freezes",
+        "the night is calm"
+      ],
+      "explanation": "The windward side is wetter."
+    }
+  },
+  {
+    "category": "Облаци и врнежи",
+    "question": "Зошто сувата страна зад планината се вика „дождовна сенка“?",
+    "answer": "Воздухот веќе ја изгубил влагата",
+    "wrong": [
+      "Сонцето не стигнува таму",
+      "Планината фрла сенка",
+      "Таму нема ветер"
+    ],
+    "explanation": "На пример, Долината на смртта.",
+    "en": {
+      "question": "Why is the dry side behind a mountain a \"rain shadow\"?",
+      "answer": "The air has already lost its moisture",
+      "wrong": [
+        "The Sun never reaches it",
+        "The mountain casts a shadow",
+        "There is no wind"
+      ],
+      "explanation": "For example Death Valley."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Како се вика уредот за мерење брзина на ветер?",
+    "answer": "Анемометар",
+    "wrong": [
+      "Барометар",
+      "Хигрометар",
+      "Пирометар"
+    ],
+    "explanation": "Најчесто со три чашки што се вртат.",
+    "en": {
+      "question": "What measures wind speed?",
+      "answer": "An anemometer",
+      "wrong": [
+        "A barometer",
+        "A hygrometer",
+        "A pyrometer"
+      ],
+      "explanation": "It usually has three spinning cups."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Скалата на Бофор ја опишува:",
+    "answer": "јачината на ветерот",
+    "wrong": [
+      "јачината на земјотресот",
+      "влажноста",
+      "количеството снег"
+    ],
+    "explanation": "Од 0 до 12.",
+    "en": {
+      "question": "The Beaufort scale describes:",
+      "answer": "wind strength",
+      "wrong": [
+        "earthquake strength",
+        "humidity",
+        "snowfall"
+      ],
+      "explanation": "From 0 to 12."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Дење на морски брег ветерот најчесто дува:",
+    "answer": "од морето кон копното",
+    "wrong": [
+      "од копното кон морето",
+      "право нагоре",
+      "не дува"
+    ],
+    "explanation": "Копното се загрева побрзо.",
+    "en": {
+      "question": "By day on a coast, the wind usually blows:",
+      "answer": "from sea to land",
+      "wrong": [
+        "from land to sea",
+        "straight up",
+        "not at all"
+      ],
+      "explanation": "Land heats up faster."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Постојаните ветрови од суптропските области кон екваторот се:",
+    "answer": "пасати",
+    "wrong": [
+      "монсуни",
+      "бриз",
+      "фен"
+    ],
+    "explanation": "Им помагале на едрениците.",
+    "en": {
+      "question": "The steady winds from the subtropics to the equator are:",
+      "answer": "trade winds",
+      "wrong": [
+        "monsoons",
+        "sea breezes",
+        "föhn winds"
+      ],
+      "explanation": "They helped sailing ships."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Топол и сув ветер што се спушта низ планина, познат во Алпите, е:",
+    "answer": "фен",
+    "wrong": [
+      "мистрал",
+      "бура",
+      "вардарец"
+    ],
+    "explanation": "Брзо го топи снегот.",
+    "en": {
+      "question": "A warm dry wind descending the Alps is the:",
+      "answer": "föhn",
+      "wrong": [
+        "mistral",
+        "bora",
+        "trade wind"
+      ],
+      "explanation": "It melts snow quickly."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Млазната струја е:",
+    "answer": "брз ветер на висина од околу 10 km",
+    "wrong": [
+      "морска струја",
+      "вид дожд",
+      "ветер во тунел"
+    ],
+    "explanation": "Авионите ја користат кон исток.",
+    "en": {
+      "question": "The jet stream is:",
+      "answer": "a fast wind at about 10 km altitude",
+      "wrong": [
+        "a sea current",
+        "a type of rain",
+        "wind in a tunnel"
+      ],
+      "explanation": "Planes use it when flying east."
+    }
+  },
+  {
+    "category": "Ветер",
+    "question": "Зошто ветрот скршнува надесно на северната полутопка?",
+    "answer": "Поради вртењето на Земјата",
+    "wrong": [
+      "Поради магнетизмот",
+      "Поради Месечината",
+      "Поради океаните"
+    ],
+    "explanation": "Кориолисов ефект.",
+    "en": {
+      "question": "Why are winds deflected to the right in the northern hemisphere?",
+      "answer": "Because Earth rotates",
+      "wrong": [
+        "Because of magnetism",
+        "Because of the Moon",
+        "Because of the oceans"
+      ],
+      "explanation": "The Coriolis effect."
+    }
+  },
+  {
+    "category": "Притисок и фронтови",
+    "question": "Колкав е просечниот атмосферски притисок на морско ниво?",
+    "answer": "1 013 hPa",
+    "wrong": [
+      "500 hPa",
+      "2 000 hPa",
+      "100 hPa"
+    ],
+    "explanation": "Исто што и 760 mmHg.",
+    "en": {
+      "question": "What is the average air pressure at sea level?",
+      "answer": "1,013 hPa",
+      "wrong": [
+        "500 hPa",
+        "2,000 hPa",
+        "100 hPa"
+      ],
+      "explanation": "The same as 760 mmHg."
+    }
+  },
+  {
+    "category": "Притисок и фронтови",
+    "question": "Полето со висок притисок (антициклон) обично носи:",
+    "answer": "стабилно и суво време",
+    "wrong": [
+      "бури и дожд",
+      "урагани",
+      "град"
+    ],
+    "explanation": "Воздухот се спушта.",
+    "en": {
+      "question": "High pressure (an anticyclone) usually brings:",
+      "answer": "settled dry weather",
+      "wrong": [
+        "storms and rain",
+        "hurricanes",
+        "hail"
+      ],
+      "explanation": "The air is sinking."
+    }
+  },
+  {
+    "category": "Притисок и фронтови",
+    "question": "Циклонот на северната полутопка се врти:",
+    "answer": "спротивно од стрелките на часовникот",
+    "wrong": [
+      "во насока на стрелките",
+      "не се врти",
+      "наизменично секој час"
+    ],
+    "explanation": "На јужната е обратно.",
+    "en": {
+      "question": "A cyclone in the northern hemisphere spins:",
+      "answer": "anticlockwise",
+      "wrong": [
+        "clockwise",
+        "not at all",
+        "alternately each hour"
+      ],
+      "explanation": "In the south it is the reverse."
+    }
+  },
+  {
+    "category": "Притисок и фронтови",
+    "question": "Нагло паѓање на барометарот најавува:",
+    "answer": "влошување на времето",
+    "wrong": [
+      "сончево време",
+      "земјотрес",
+      "полн месец"
+    ],
+    "explanation": "Се приближува низок притисок.",
+    "en": {
+      "question": "A fast falling barometer suggests:",
+      "answer": "worsening weather",
+      "wrong": [
+        "sunny weather",
+        "an earthquake",
+        "a full moon"
+      ],
+      "explanation": "Low pressure is approaching."
+    }
+  },
+  {
+    "category": "Притисок и фронтови",
+    "question": "Студен фронт е кога:",
+    "answer": "ладен воздух продира под топол",
+    "wrong": [
+      "топол воздух се лизга над ладен",
+      "два океани се среќаваат",
+      "паѓа ноќ"
+    ],
+    "explanation": "Често носи краток, силен дожд.",
+    "en": {
+      "question": "A cold front is where:",
+      "answer": "cold air pushes under warm air",
+      "wrong": [
+        "warm air slides over cold",
+        "two oceans meet",
+        "night falls"
+      ],
+      "explanation": "It often brings short heavy rain."
+    }
+  },
+  {
+    "category": "Притисок и фронтови",
+    "question": "Линиите што поврзуваат места со ист притисок на карта се викаат:",
+    "answer": "изобари",
+    "wrong": [
+      "изотерми",
+      "изохиети",
+      "изохипси"
+    ],
+    "explanation": "Густи линии значат силен ветер.",
+    "en": {
+      "question": "Lines joining places of equal pressure on a map are:",
+      "answer": "isobars",
+      "wrong": [
+        "isotherms",
+        "isohyets",
+        "contours"
+      ],
+      "explanation": "Close lines mean strong wind."
+    }
+  },
+  {
+    "category": "Притисок и фронтови",
+    "question": "Како на временска карта се означува топол фронт?",
+    "answer": "Црвена линија со полукругови",
+    "wrong": [
+      "Сина линија со триаголници",
+      "Жолта точка",
+      "Црн квадрат"
+    ],
+    "explanation": "Студениот е син со триаголници.",
+    "en": {
+      "question": "How is a warm front drawn on a weather map?",
+      "answer": "A red line with semicircles",
+      "wrong": [
+        "A blue line with triangles",
+        "A yellow dot",
+        "A black square"
+      ],
+      "explanation": "A cold front is blue with triangles."
+    }
+  },
+  {
+    "category": "Влажност",
+    "question": "Уредот за мерење влажност на воздухот е:",
+    "answer": "хигрометар",
+    "wrong": [
+      "анемометар",
+      "барометар",
+      "дождомер"
+    ],
+    "explanation": "Порано работел со влакно коса.",
+    "en": {
+      "question": "The device measuring air humidity is a:",
+      "answer": "hygrometer",
+      "wrong": [
+        "anemometer",
+        "barometer",
+        "rain gauge"
+      ],
+      "explanation": "It once used a strand of hair."
+    }
+  },
+  {
+    "category": "Влажност",
+    "question": "Релативна влажност од 100% значи дека:",
+    "answer": "воздухот е заситен со пареа",
+    "wrong": [
+      "сè е под вода",
+      "сигурно врне снег",
+      "воздухот е сув"
+    ],
+    "explanation": "Може да се појави магла или роса.",
+    "en": {
+      "question": "A relative humidity of 100% means that:",
+      "answer": "the air is saturated with vapour",
+      "wrong": [
+        "everything is under water",
+        "it must be snowing",
+        "the air is dry"
+      ],
+      "explanation": "Fog or dew may form."
+    }
+  },
+  {
+    "category": "Влажност",
+    "question": "Точка на роса е температурата на која:",
+    "answer": "пареата почнува да се кондензира",
+    "wrong": [
+      "водата врие",
+      "снегот гори",
+      "ветерот стивнува"
+    ],
+    "explanation": "Ако е под 0 °C, се создава слана.",
+    "en": {
+      "question": "The dew point is the temperature at which:",
+      "answer": "vapour begins to condense",
+      "wrong": [
+        "water boils",
+        "snow burns",
+        "the wind drops"
+      ],
+      "explanation": "Below 0 °C frost forms."
+    }
+  },
+  {
+    "category": "Влажност",
+    "question": "Зошто облачна ноќ обично е потопла од ведра?",
+    "answer": "Облаците ја задржуваат топлината",
+    "wrong": [
+      "Облаците горат",
+      "Месечината ја грее",
+      "Дува топол ветер секогаш"
+    ],
+    "explanation": "Делуваат како ќебе.",
+    "en": {
+      "question": "Why is a cloudy night usually warmer than a clear one?",
+      "answer": "Clouds trap heat",
+      "wrong": [
+        "Clouds burn",
+        "The Moon heats it",
+        "A warm wind always blows"
+      ],
+      "explanation": "They act like a blanket."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Помеѓу молњата и громот минуваат 6 секунди. Колку далеку е невремето?",
+    "answer": "Околу 2 km",
+    "wrong": [
+      "6 km",
+      "600 m",
+      "20 km"
+    ],
+    "explanation": "6 · 340 m.",
+    "en": {
+      "question": "Six seconds pass between lightning and thunder. How far is the storm?",
+      "answer": "About 2 km",
+      "wrong": [
+        "6 km",
+        "600 m",
+        "20 km"
+      ],
+      "explanation": "6 · 340 m."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Што е громот?",
+    "answer": "Звук од нагло загреан воздух",
+    "wrong": [
+      "Судир на облаци како камења",
+      "Експлозија на Сонцето",
+      "Ехо од планина"
+    ],
+    "explanation": "Молњата го загрева до околу 30 000 °C.",
+    "en": {
+      "question": "What is thunder?",
+      "answer": "The sound of suddenly heated air",
+      "wrong": [
+        "Clouds colliding like rocks",
+        "An explosion on the Sun",
+        "A mountain echo"
+      ],
+      "explanation": "Lightning heats it to about 30,000 °C."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Скалата на Фуџита ја оценува јачината на:",
+    "answer": "торнада",
+    "wrong": [
+      "урагани",
+      "земјотреси",
+      "поплави"
+    ],
+    "explanation": "Подобрената верзија е од EF0 до EF5.",
+    "en": {
+      "question": "The Fujita scale rates:",
+      "answer": "tornadoes",
+      "wrong": [
+        "hurricanes",
+        "earthquakes",
+        "floods"
+      ],
+      "explanation": "The enhanced version runs from EF0 to EF5."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Урагани се создаваат над:",
+    "answer": "топол океан, над околу 26,5 °C",
+    "wrong": [
+      "ладно езеро",
+      "пустина",
+      "планина"
+    ],
+    "explanation": "Енергијата ја добиваат од испарена вода.",
+    "en": {
+      "question": "Hurricanes form over:",
+      "answer": "warm ocean above about 26.5 °C",
+      "wrong": [
+        "a cold lake",
+        "a desert",
+        "a mountain"
+      ],
+      "explanation": "Evaporated water gives them energy."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Окото на ураганот е:",
+    "answer": "мирен средишен дел",
+    "wrong": [
+      "најсилниот ветер",
+      "раб со град",
+      "молња"
+    ],
+    "explanation": "Околу него е најопасниот ѕид.",
+    "en": {
+      "question": "The eye of a hurricane is:",
+      "answer": "a calm central area",
+      "wrong": [
+        "the strongest wind",
+        "an edge with hail",
+        "a lightning bolt"
+      ],
+      "explanation": "The most dangerous wall surrounds it."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Тајфун, циклон и ураган се:",
+    "answer": "иста појава во различни региони",
+    "wrong": [
+      "три различни појави",
+      "видови облаци",
+      "видови поплави"
+    ],
+    "explanation": "Тајфун е името во западен Пацифик.",
+    "en": {
+      "question": "Typhoon, cyclone and hurricane are:",
+      "answer": "the same phenomenon in different regions",
+      "wrong": [
+        "three different phenomena",
+        "types of cloud",
+        "types of flood"
+      ],
+      "explanation": "\"Typhoon\" is used in the west Pacific."
+    }
+  },
+  {
+    "category": "Невреме",
+    "question": "Скалата Сафир–Симпсон ги дели ураганите во:",
+    "answer": "5 категории",
+    "wrong": [
+      "3 категории",
+      "10 категории",
+      "12 категории"
+    ],
+    "explanation": "Според брзината на ветрот.",
+    "en": {
+      "question": "The Saffir–Simpson scale divides hurricanes into:",
+      "answer": "5 categories",
+      "wrong": [
+        "3 categories",
+        "10 categories",
+        "12 categories"
+      ],
+      "explanation": "By wind speed."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Која климатска класификација користи букви A, B, C, D, E?",
+    "answer": "На Кепен",
+    "wrong": [
+      "На Бофор",
+      "На Рихтер",
+      "На Целзиус"
+    ],
+    "explanation": "A е тропска, а E поларна.",
+    "en": {
+      "question": "Which climate classification uses the letters A, B, C, D, E?",
+      "answer": "Köppen",
+      "wrong": [
+        "Beaufort",
+        "Richter",
+        "Celsius"
+      ],
+      "explanation": "A is tropical and E is polar."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Средоземната клима има:",
+    "answer": "жешко суво лето и блага дождлива зима",
+    "wrong": [
+      "студено лето",
+      "дожд цела година",
+      "вечен снег"
+    ],
+    "explanation": "Грција, Калифорнија и дел од Чиле.",
+    "en": {
+      "question": "A Mediterranean climate has:",
+      "answer": "hot dry summers and mild wet winters",
+      "wrong": [
+        "cold summers",
+        "rain all year",
+        "permanent snow"
+      ],
+      "explanation": "Greece, California and part of Chile."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Континенталната клима се препознава по:",
+    "answer": "големи разлики меѓу лето и зима",
+    "wrong": [
+      "иста температура цела година",
+      "постојан дожд",
+      "отсуство на снег"
+    ],
+    "explanation": "Далеку од морето.",
+    "en": {
+      "question": "A continental climate is marked by:",
+      "answer": "large differences between summer and winter",
+      "wrong": [
+        "the same temperature all year",
+        "constant rain",
+        "no snow"
+      ],
+      "explanation": "Far from the sea."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Зошто западна Европа има поблаги зими од Канада на иста ширина?",
+    "answer": "Поради топла океанска струја и западни ветрови",
+    "wrong": [
+      "Поради повеќе градови",
+      "Поради вулкани",
+      "Поради пократки ноќи"
+    ],
+    "explanation": "Голфската струја носи топлина.",
+    "en": {
+      "question": "Why are western Europe's winters milder than Canada's at the same latitude?",
+      "answer": "A warm ocean current and westerly winds",
+      "wrong": [
+        "More cities",
+        "Volcanoes",
+        "Shorter nights"
+      ],
+      "explanation": "The Gulf Stream brings heat."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Климата на едно место се опишува со просек од околу:",
+    "answer": "30 години",
+    "wrong": [
+      "1 година",
+      "7 дена",
+      "1 000 години"
+    ],
+    "explanation": "Препорака на Светската метеоролошка организација.",
+    "en": {
+      "question": "A place's climate is described by averages over about:",
+      "answer": "30 years",
+      "wrong": [
+        "1 year",
+        "7 days",
+        "1,000 years"
+      ],
+      "explanation": "As the World Meteorological Organization recommends."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Дождот во екваторските предели паѓа:",
+    "answer": "речиси секој ден попладне",
+    "wrong": [
+      "еднаш годишно",
+      "само зиме",
+      "никогаш"
+    ],
+    "explanation": "Топлиот воздух се издигнува и се лади.",
+    "en": {
+      "question": "Rain in equatorial regions falls:",
+      "answer": "almost every afternoon",
+      "wrong": [
+        "once a year",
+        "only in winter",
+        "never"
+      ],
+      "explanation": "Warm air rises and cools."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Во која климатска зона се наоѓа Македонија?",
+    "answer": "Умерена",
+    "wrong": [
+      "Тропска",
+      "Поларна",
+      "Екваторска"
+    ],
+    "explanation": "Со влијанија од Средоземјето и континентот.",
+    "en": {
+      "question": "In which climate zone is Macedonia?",
+      "answer": "Temperate",
+      "wrong": [
+        "Tropical",
+        "Polar",
+        "Equatorial"
+      ],
+      "explanation": "With Mediterranean and continental influences."
+    }
+  },
+  {
+    "category": "Клима",
+    "question": "Во кој град во Македонија е измерена температура од 45,7 °C, во јули 2007 година?",
+    "answer": "Демир Капија",
+    "wrong": [
+      "Берово",
+      "Крушево",
+      "Охрид"
+    ],
+    "explanation": "Повардарието е најтопло.",
+    "en": {
+      "question": "In which Macedonian town was 45.7 °C measured in July 2007?",
+      "answer": "Demir Kapija",
+      "wrong": [
+        "Berovo",
+        "Kruševo",
+        "Ohrid"
+      ],
+      "explanation": "The Vardar valley is the hottest part."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Метеоролошките балони носат уред што се вика:",
+    "answer": "радиосонда",
+    "wrong": [
+      "радар",
+      "сеизмограф",
+      "теодолит"
+    ],
+    "explanation": "Мери притисок, температура и влажност.",
+    "en": {
+      "question": "Weather balloons carry a device called a:",
+      "answer": "radiosonde",
+      "wrong": [
+        "radar",
+        "seismograph",
+        "theodolite"
+      ],
+      "explanation": "It measures pressure, temperature and humidity."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Што открива метеоролошкиот радар?",
+    "answer": "Каде врне и колку силно",
+    "wrong": [
+      "Колку е длабоко морето",
+      "Колку ѕвезди има",
+      "Боја на облаци"
+    ],
+    "explanation": "Брановите се одбиваат од капките.",
+    "en": {
+      "question": "What does weather radar detect?",
+      "answer": "Where and how hard it rains",
+      "wrong": [
+        "How deep the sea is",
+        "How many stars there are",
+        "Cloud colour"
+      ],
+      "explanation": "Waves bounce off raindrops."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Зошто прогнозата за 10 дена е помалку сигурна од онаа за утре?",
+    "answer": "Малите грешки растат со времето",
+    "wrong": [
+      "Компјутерите се мрзливи",
+      "Сателитите гледаат само денес",
+      "Времето се повторува"
+    ],
+    "explanation": "Ефект на пеперутка.",
+    "en": {
+      "question": "Why is a 10-day forecast less certain than tomorrow's?",
+      "answer": "Small errors grow with time",
+      "wrong": [
+        "Computers get tired",
+        "Satellites see only today",
+        "Weather repeats itself"
+      ],
+      "explanation": "The butterfly effect."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Колку е 25 °C во фаренхајти?",
+    "answer": "77 °F",
+    "wrong": [
+      "57 °F",
+      "45 °F",
+      "100 °F"
+    ],
+    "explanation": "25 · 1,8 + 32.",
+    "en": {
+      "question": "What is 25 °C in Fahrenheit?",
+      "answer": "77 °F",
+      "wrong": [
+        "57 °F",
+        "45 °F",
+        "100 °F"
+      ],
+      "explanation": "25 · 1.8 + 32."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Во подножје на 500 m е 20 °C. Колку приближно е на 2 500 m ако опаѓа 6,5 °C на километар?",
+    "answer": "7 °C",
+    "wrong": [
+      "13 °C",
+      "0 °C",
+      "10 °C"
+    ],
+    "explanation": "20 − 2 · 6,5.",
+    "en": {
+      "question": "It is 20 °C at 500 m. About how warm is it at 2,500 m if it falls 6.5 °C per km?",
+      "answer": "7 °C",
+      "wrong": [
+        "13 °C",
+        "0 °C",
+        "10 °C"
+      ],
+      "explanation": "20 − 2 · 6.5."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Во кој слој на атмосферата се случува времето?",
+    "answer": "Тропосфера",
+    "wrong": [
+      "Стратосфера",
+      "Мезосфера",
+      "Термосфера"
+    ],
+    "explanation": "До околу 10–12 km височина.",
+    "en": {
+      "question": "In which atmospheric layer does weather happen?",
+      "answer": "The troposphere",
+      "wrong": [
+        "The stratosphere",
+        "The mesosphere",
+        "The thermosphere"
+      ],
+      "explanation": "Up to about 10–12 km."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Во кој слој се наоѓа најголемиот дел од озонот?",
+    "answer": "Стратосфера",
+    "wrong": [
+      "Тропосфера",
+      "Мезосфера",
+      "Егзосфера"
+    ],
+    "explanation": "Нè штити од ултравиолетови зраци.",
+    "en": {
+      "question": "Which layer holds most of the ozone?",
+      "answer": "The stratosphere",
+      "wrong": [
+        "The troposphere",
+        "The mesosphere",
+        "The exosphere"
+      ],
+      "explanation": "It protects us from ultraviolet rays."
+    }
+  },
+  {
+    "category": "Атмосфера",
+    "question": "Температурна инверзија над Скопје во зима значи дека:",
+    "answer": "ладниот воздух е заробен долу под потопол",
+    "wrong": [
+      "на височина е постудено од обично",
+      "Сонцето грее ноќе",
+      "ветерот е силен"
+    ],
+    "explanation": "Затоа се задржува загадувањето.",
+    "en": {
+      "question": "A winter temperature inversion over Skopje means:",
+      "answer": "cold air is trapped below warmer air",
+      "wrong": [
+        "it is colder than usual higher up",
+        "the Sun shines at night",
+        "the wind is strong"
+      ],
+      "explanation": "So pollution stays near the ground."
+    }
+  }
+]

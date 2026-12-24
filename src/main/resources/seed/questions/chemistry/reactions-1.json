@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Основни поими",
+    "question": "Што е хемиска реакција?",
+    "answer": "Процес во кој настануваат нови супстанци",
+    "wrong": [
+      "Промена само на обликот",
+      "Преместување предмет",
+      "Мерење маса"
+    ],
+    "explanation": "Се раскинуваат и создаваат врски.",
+    "en": {
+      "question": "What is a chemical reaction?",
+      "answer": "A process that makes new substances",
+      "wrong": [
+        "Only a change of shape",
+        "Moving an object",
+        "Measuring mass"
+      ],
+      "explanation": "Bonds break and form."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Како се викаат супстанците што влегуваат во реакција?",
+    "answer": "Реактанти",
+    "wrong": [
+      "Производи",
+      "Раствори",
+      "Катализатори"
+    ],
+    "explanation": "Од нив настануваат производите.",
+    "en": {
+      "question": "What are the substances that enter a reaction called?",
+      "answer": "Reactants",
+      "wrong": [
+        "Products",
+        "Solutions",
+        "Catalysts"
+      ],
+      "explanation": "Products are formed from them."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која промена е хемиска?",
+    "answer": "Горење на хартија",
+    "wrong": [
+      "Топење мраз",
+      "Сечење дрво",
+      "Растворање шеќер"
+    ],
+    "explanation": "Настануваат CO₂, вода и пепел.",
+    "en": {
+      "question": "Which change is chemical?",
+      "answer": "Burning paper",
+      "wrong": [
+        "Melting ice",
+        "Cutting wood",
+        "Dissolving sugar"
+      ],
+      "explanation": "CO₂, water and ash form."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Која промена е физичка?",
+    "answer": "Вриење вода",
+    "wrong": [
+      "'Рѓосување железо",
+      "Варење храна во желудник",
+      "Печење колач"
+    ],
+    "explanation": "Водата останува вода.",
+    "en": {
+      "question": "Which change is physical?",
+      "answer": "Boiling water",
+      "wrong": [
+        "Iron rusting",
+        "Digesting food",
+        "Baking a cake"
+      ],
+      "explanation": "Water stays water."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што останува исто во секоја хемиска реакција?",
+    "answer": "Вкупната маса",
+    "wrong": [
+      "Бојата",
+      "Агрегатната состојба",
+      "Температурата"
+    ],
+    "explanation": "Атомите само се прераспоредуваат.",
+    "en": {
+      "question": "What stays the same in every chemical reaction?",
+      "answer": "The total mass",
+      "wrong": [
+        "The colour",
+        "The state of matter",
+        "The temperature"
+      ],
+      "explanation": "Atoms are only rearranged."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Кој знак покажува дека се случила хемиска реакција?",
+    "answer": "Се појавуваат меурчиња гас по мешање",
+    "wrong": [
+      "Предметот се преместил",
+      "Водата се истурила",
+      "Садот се скршил"
+    ],
+    "explanation": "И промена на боја или талог.",
+    "en": {
+      "question": "Which sign shows that a chemical reaction happened?",
+      "answer": "Gas bubbles appear after mixing",
+      "wrong": [
+        "The object moved",
+        "Water was spilled",
+        "The vessel broke"
+      ],
+      "explanation": "Also a colour change or precipitate."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Што покажува стрелката во хемиска равенка?",
+    "answer": "Во што се претвораат реактантите",
+    "wrong": [
+      "Каде е север",
+      "Колкава е масата",
+      "Колку чини"
+    ],
+    "explanation": "Се чита „дава“.",
+    "en": {
+      "question": "What does the arrow in a chemical equation show?",
+      "answer": "What the reactants turn into",
+      "wrong": [
+        "Where north is",
+        "The mass",
+        "The price"
+      ],
+      "explanation": "It is read as \"gives\"."
+    }
+  },
+  {
+    "category": "Основни поими",
+    "question": "Талог е:",
+    "answer": "цврста супстанца што се издвојува од раствор",
+    "wrong": [
+      "гас во вода",
+      "чиста вода",
+      "вид пламен"
+    ],
+    "explanation": "Обично паѓа на дното.",
+    "en": {
+      "question": "A precipitate is:",
+      "answer": "a solid that forms from a solution",
+      "wrong": [
+        "a gas in water",
+        "pure water",
+        "a kind of flame"
+      ],
+      "explanation": "It usually sinks to the bottom."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Што е 'рѓа?",
+    "answer": "Железен оксид",
+    "wrong": [
+      "Кафеава боја за метал",
+      "Вид мувла",
+      "Бакарен прав"
+    ],
+    "explanation": "Железо + кислород + вода.",
+    "en": {
+      "question": "What is rust?",
+      "answer": "Iron oxide",
+      "wrong": [
+        "Brown metal paint",
+        "A kind of mould",
+        "Copper powder"
+      ],
+      "explanation": "Iron + oxygen + water."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Кое јаболко побрзо потемнува?",
+    "answer": "Засеченото",
+    "wrong": [
+      "Целото",
+      "Восочното",
+      "Замрзнатото"
+    ],
+    "explanation": "Оксидација во допир со воздух.",
+    "en": {
+      "question": "Which apple browns fastest?",
+      "answer": "A cut one",
+      "wrong": [
+        "A whole one",
+        "A waxed one",
+        "A frozen one"
+      ],
+      "explanation": "Oxidation in contact with air."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Со што може да се забави потемнувањето на исечено јаболко?",
+    "answer": "Со лимонов сок",
+    "wrong": [
+      "Со топол воздух",
+      "Со сол од патот",
+      "Со светлина"
+    ],
+    "explanation": "Витаминот C е антиоксиданс.",
+    "en": {
+      "question": "What slows the browning of a cut apple?",
+      "answer": "Lemon juice",
+      "wrong": [
+        "Hot air",
+        "Road salt",
+        "Light"
+      ],
+      "explanation": "Vitamin C is an antioxidant."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Зошто тестото за леб расте?",
+    "answer": "Квасецот создава јаглерод диоксид",
+    "wrong": [
+      "Брашното се топи",
+      "Солта се шири",
+      "Водата мрзне"
+    ],
+    "explanation": "Меурчињата го прават меко.",
+    "en": {
+      "question": "Why does bread dough rise?",
+      "answer": "Yeast makes carbon dioxide",
+      "wrong": [
+        "Flour melts",
+        "Salt expands",
+        "Water freezes"
+      ],
+      "explanation": "The bubbles make it soft."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Што прави прашокот за пециво кога се загрева?",
+    "answer": "Ослободува јаглерод диоксид",
+    "wrong": [
+      "Ослободува хелиум",
+      "Го лади тестото",
+      "Го соли тестото"
+    ],
+    "explanation": "Содржи сода и кисела супстанца.",
+    "en": {
+      "question": "What does baking powder do when heated?",
+      "answer": "Releases carbon dioxide",
+      "wrong": [
+        "Releases helium",
+        "Cools the dough",
+        "Salts the dough"
+      ],
+      "explanation": "It contains soda and an acid."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Зошто сребрениот накит потемнува?",
+    "answer": "Реагира со сулфурни соединенија од воздухот",
+    "wrong": [
+      "Се топи",
+      "Се 'рѓосува како железо",
+      "Го губи калциумот"
+    ],
+    "explanation": "Настанува сребро сулфид.",
+    "en": {
+      "question": "Why does silver jewellery tarnish?",
+      "answer": "It reacts with sulfur compounds in air",
+      "wrong": [
+        "It melts",
+        "It rusts like iron",
+        "It loses calcium"
+      ],
+      "explanation": "Silver sulfide forms."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Која киселина во желудникот помага при варење?",
+    "answer": "Солна",
+    "wrong": [
+      "Лимонска",
+      "Азотна",
+      "Мравја"
+    ],
+    "explanation": "pH е околу 1,5–2.",
+    "en": {
+      "question": "Which stomach acid helps digestion?",
+      "answer": "Hydrochloric",
+      "wrong": [
+        "Citric",
+        "Nitric",
+        "Formic"
+      ],
+      "explanation": "The pH is about 1.5–2."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Како делува антацид против горушица?",
+    "answer": "Ја неутрализира киселината",
+    "wrong": [
+      "Ја зголемува киселината",
+      "Го лади желудникот",
+      "Го запира срцето"
+    ],
+    "explanation": "Содржи слаба база.",
+    "en": {
+      "question": "How does an antacid relieve heartburn?",
+      "answer": "It neutralises the acid",
+      "wrong": [
+        "It adds more acid",
+        "It cools the stomach",
+        "It stops the heart"
+      ],
+      "explanation": "It contains a weak base."
+    }
+  },
+  {
+    "category": "Секојдневни реакции",
+    "question": "Со што најлесно се отстранува бигор?",
+    "answer": "Со оцет",
+    "wrong": [
+      "Со масло",
+      "Со шеќер",
+      "Со млеко"
+    ],
+    "explanation": "Киселината го раствора калциум карбонатот.",
+    "en": {
+      "question": "What removes limescale most easily?",
+      "answer": "Vinegar",
+      "wrong": [
+        "Oil",
+        "Sugar",
+        "Milk"
+      ],
+      "explanation": "Acid dissolves calcium carbonate."
+    }
+  },
+  {
+    "category": "Горење",
+    "question": "Кои три работи се потребни за оган?",
+    "answer": "Гориво, кислород и топлина",
+    "wrong": [
+      "Вода, песок и ветер",
+      "Светлина, сол и дрво",
+      "Азот, метал и студ"
+    ],
+    "explanation": "„Огнен триаголник“.",
+    "en": {
+      "question": "Which three things does fire need?",
+      "answer": "Fuel, oxygen and heat",
+      "wrong": [
+        "Water, sand and wind",
+        "Light, salt and wood",
+        "Nitrogen, metal and cold"
+      ],
+      "explanation": "The \"fire triangle\"."
+    }
+  },
+  {
+    "category": "Горење",
+    "question": "Зошто свеќа под чаша гасне?",
+    "answer": "Се троши кислородот",
+    "wrong": [
+      "Чашата е студена",
+      "Восокот се топи",
+      "Нема светлина"
+    ],
+    "explanation": "Без доволно кислород нема горење.",
+    "en": {
+      "question": "Why does a candle under a glass go out?",
+      "answer": "Oxygen is used up",
+      "wrong": [
+        "The glass is cold",
+        "The wax melts",
+        "There is no light"
+      ],
+      "explanation": "Without enough oxygen there is no burning."
+    }
+  },
+  {
+    "category": "Горење",
+    "question": "Зошто песок може да гасне мал оган?",
+    "answer": "Го спречува допирот со воздух",
+    "wrong": [
+      "Содржи вода",
+      "Гори",
+      "Го лади Сонцето"
+    ],
+    "explanation": "Огнот останува без кислород.",
+    "en": {
+      "question": "Why can sand put out a small fire?",
+      "answer": "It cuts off the air",
+      "wrong": [
+        "It contains water",
+        "It burns",
+        "It cools the Sun"
+      ],
+      "explanation": "The fire is left without oxygen."
+    }
+  },
+  {
+    "category": "Горење",
+    "question": "Каков пламен има плинскиот шпорет кога гори правилно?",
+    "answer": "Син",
+    "wrong": [
+      "Жолт и чадлив",
+      "Црн",
+      "Зелен"
+    ],
+    "explanation": "Жолтиот значи нецелосно согорување.",
+    "en": {
+      "question": "What flame does a gas cooker have when burning properly?",
+      "answer": "Blue",
+      "wrong": [
+        "Yellow and smoky",
+        "Black",
+        "Green"
+      ],
+      "explanation": "Yellow means incomplete combustion."
+    }
+  },
+  {
+    "category": "Горење",
+    "question": "Што гори во свеќата?",
+    "answer": "Пареата од восокот",
+    "wrong": [
+      "Само фитилот",
+      "Воздухот",
+      "Стаклото"
+    ],
+    "explanation": "Восокот се топи, испарува и гори.",
+    "en": {
+      "question": "What burns in a candle?",
+      "answer": "The wax vapour",
+      "wrong": [
+        "Only the wick",
+        "The air",
+        "The glass"
+      ],
+      "explanation": "Wax melts, evaporates and burns."
+    }
+  },
+  {
+    "category": "Горење",
+    "question": "Каква реакција е горењето?",
+    "answer": "Оксидација",
+    "wrong": [
+      "Неутрализација",
+      "Растворање",
+      "Кристализација"
+    ],
+    "explanation": "Супстанцата се соединува со кислород.",
+    "en": {
+      "question": "What kind of reaction is burning?",
+      "answer": "Oxidation",
+      "wrong": [
+        "Neutralisation",
+        "Dissolving",
+        "Crystallisation"
+      ],
+      "explanation": "The substance combines with oxygen."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Која супстанца е база?",
+    "answer": "Сапуница",
+    "wrong": [
+      "Сок од лимон",
+      "Оцет",
+      "Кока-кола"
+    ],
+    "explanation": "Базите се лизгави на допир.",
+    "en": {
+      "question": "Which substance is a base?",
+      "answer": "Soapy water",
+      "wrong": [
+        "Lemon juice",
+        "Vinegar",
+        "Cola"
+      ],
+      "explanation": "Bases feel slippery."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Која боја ја добива лакмусот во база?",
+    "answer": "Сина",
+    "wrong": [
+      "Црвена",
+      "Жолта",
+      "Бела"
+    ],
+    "explanation": "Во киселина е црвен.",
+    "en": {
+      "question": "What colour does litmus turn in a base?",
+      "answer": "Blue",
+      "wrong": [
+        "Red",
+        "Yellow",
+        "White"
+      ],
+      "explanation": "In acid it is red."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Од кој зеленчук може дома да се направи индикатор за киселини?",
+    "answer": "Црвена зелка",
+    "wrong": [
+      "Краставица",
+      "Компир",
+      "Тиква"
+    ],
+    "explanation": "Бојата се менува од розова до зелена.",
+    "en": {
+      "question": "Which vegetable makes a home-made acid indicator?",
+      "answer": "Red cabbage",
+      "wrong": [
+        "Cucumber",
+        "Potato",
+        "Pumpkin"
+      ],
+      "explanation": "Its colour changes from pink to green."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Колку степени има обичната pH-скала?",
+    "answer": "Од 0 до 14",
+    "wrong": [
+      "Од 1 до 10",
+      "Од 0 до 100",
+      "Од 5 до 7"
+    ],
+    "explanation": "7 е неутрално.",
+    "en": {
+      "question": "What range does the usual pH scale cover?",
+      "answer": "0 to 14",
+      "wrong": [
+        "1 to 10",
+        "0 to 100",
+        "5 to 7"
+      ],
+      "explanation": "7 is neutral."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Раствор со pH 12 е:",
+    "answer": "силно базен",
+    "wrong": [
+      "силно кисел",
+      "неутрален",
+      "слабо кисел"
+    ],
+    "explanation": "На пример, средство за одмастување.",
+    "en": {
+      "question": "A solution of pH 12 is:",
+      "answer": "strongly basic",
+      "wrong": [
+        "strongly acidic",
+        "neutral",
+        "weakly acidic"
+      ],
+      "explanation": "For example oven cleaner."
+    }
+  },
+  {
+    "category": "Киселини и бази",
+    "question": "Кисели дождови настануваат од гасови на:",
+    "answer": "сулфур и азот",
+    "wrong": [
+      "хелиум и неон",
+      "кислород и водород",
+      "аргон и ксенон"
+    ],
+    "explanation": "Од согорување јаглен и нафта.",
+    "en": {
+      "question": "Acid rain forms from gases of:",
+      "answer": "sulfur and nitrogen",
+      "wrong": [
+        "helium and neon",
+        "oxygen and hydrogen",
+        "argon and xenon"
+      ],
+      "explanation": "From burning coal and oil."
+    }
+  },
+  {
+    "category": "Хемиски равенки",
+    "question": "Кој коефициент недостига пред H₂O во 2H₂ + O₂ → … H₂O?",
+    "answer": "2",
+    "wrong": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "4 водорода и 2 кислорода на секоја страна.",
+    "en": {
+      "question": "Which coefficient is missing before H₂O in 2H₂ + O₂ → … H₂O?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "4 hydrogens and 2 oxygens on each side."
+    }
+  },
+  {
+    "category": "Хемиски равенки",
+    "question": "Колку атоми кислород има во 3CO₂?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "2",
+      "5"
+    ],
+    "explanation": "3 · 2.",
+    "en": {
+      "question": "How many oxygen atoms are in 3CO₂?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "2",
+        "5"
+      ],
+      "explanation": "3 · 2."
+    }
+  },
+  {
+    "category": "Хемиски равенки",
+    "question": "Кој коефициент недостига пред H₂ во N₂ + … H₂ → 2NH₃?",
+    "answer": "3",
+    "wrong": [
+      "2",
+      "1",
+      "6"
+    ],
+    "explanation": "6 водорода десно.",
+    "en": {
+      "question": "Which coefficient is missing before H₂ in N₂ + … H₂ → 2NH₃?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "6"
+      ],
+      "explanation": "6 hydrogens on the right."
+    }
+  },
+  {
+    "category": "Хемиски равенки",
+    "question": "10 g супстанца А реагира целосно со 5 g Б. Колку производ настанува?",
+    "answer": "15 g",
+    "wrong": [
+      "5 g",
+      "50 g",
+      "10 g"
+    ],
+    "explanation": "Масата се зачувува.",
+    "en": {
+      "question": "10 g of A reacts fully with 5 g of B. How much product forms?",
+      "answer": "15 g",
+      "wrong": [
+        "5 g",
+        "50 g",
+        "10 g"
+      ],
+      "explanation": "Mass is conserved."
+    }
+  },
+  {
+    "category": "Хемиски равенки",
+    "question": "Во C + O₂ → CO₂ производ е:",
+    "answer": "јаглерод диоксид",
+    "wrong": [
+      "јаглерод",
+      "кислород",
+      "вода"
+    ],
+    "explanation": "Десно од стрелката.",
+    "en": {
+      "question": "In C + O₂ → CO₂ the product is:",
+      "answer": "carbon dioxide",
+      "wrong": [
+        "carbon",
+        "oxygen",
+        "water"
+      ],
+      "explanation": "To the right of the arrow."
+    }
+  },
+  {
+    "category": "Брзина на реакција",
+    "question": "Зошто храната се чува во фрижидер?",
+    "answer": "Реакциите на расипување се побавни на студ",
+    "wrong": [
+      "Храната станува потешка",
+      "Се зголемува вкусот",
+      "Бактериите се множат побрзо"
+    ],
+    "explanation": "Топлината забрзува хемиски реакции.",
+    "en": {
+      "question": "Why is food kept in a fridge?",
+      "answer": "Spoiling reactions are slower in the cold",
+      "wrong": [
+        "Food becomes heavier",
+        "The taste grows",
+        "Bacteria multiply faster"
+      ],
+      "explanation": "Heat speeds up chemical reactions."
+    }
+  },
+  {
+    "category": "Брзина на реакција",
+    "question": "Што прават ензимите во телото?",
+    "answer": "Ги забрзуваат реакциите",
+    "wrong": [
+      "Ги запираат сите реакции",
+      "Создаваат метали",
+      "Ја мерат температурата"
+    ],
+    "explanation": "Тие се биолошки катализатори.",
+    "en": {
+      "question": "What do enzymes do in the body?",
+      "answer": "Speed up reactions",
+      "wrong": [
+        "Stop all reactions",
+        "Make metals",
+        "Measure temperature"
+      ],
+      "explanation": "They are biological catalysts."
+    }
+  },
+  {
+    "category": "Брзина на реакција",
+    "question": "Која реакција е најбавна?",
+    "answer": "'Рѓосување на железо",
+    "wrong": [
+      "Експлозија на огномет",
+      "Горење гас",
+      "Мешање сода и оцет"
+    ],
+    "explanation": "Трае недели или месеци.",
+    "en": {
+      "question": "Which reaction is the slowest?",
+      "answer": "Iron rusting",
+      "wrong": [
+        "A firework exploding",
+        "Gas burning",
+        "Mixing soda and vinegar"
+      ],
+      "explanation": "It takes weeks or months."
+    }
+  },
+  {
+    "category": "Брзина на реакција",
+    "question": "Зошто сечканото дрво гори побрзо од трупецот?",
+    "answer": "Има поголема површина",
+    "wrong": [
+      "Е постаро",
+      "Содржи повеќе вода",
+      "Е потешко"
+    ],
+    "explanation": "Повеќе допир со кислород.",
+    "en": {
+      "question": "Why does chopped wood burn faster than a log?",
+      "answer": "It has a larger surface",
+      "wrong": [
+        "It is older",
+        "It contains more water",
+        "It is heavier"
+      ],
+      "explanation": "More contact with oxygen."
+    }
+  },
+  {
+    "category": "Растворливост и смеси",
+    "question": "Што е растворувач во морската вода?",
+    "answer": "Водата",
+    "wrong": [
+      "Солта",
+      "Песокот",
+      "Воздухот"
+    ],
+    "explanation": "Солта е растворената супстанца.",
+    "en": {
+      "question": "What is the solvent in sea water?",
+      "answer": "The water",
+      "wrong": [
+        "The salt",
+        "The sand",
+        "The air"
+      ],
+      "explanation": "Salt is the solute."
+    }
+  },
+  {
+    "category": "Растворливост и смеси",
+    "question": "Како солта се добива од морска вода?",
+    "answer": "Со испарување на водата",
+    "wrong": [
+      "Со замрзнување на солта",
+      "Со магнет",
+      "Со цедалка"
+    ],
+    "explanation": "Во солани на сонце.",
+    "en": {
+      "question": "How is salt obtained from sea water?",
+      "answer": "By evaporating the water",
+      "wrong": [
+        "By freezing the salt",
+        "With a magnet",
+        "With a sieve"
+      ],
+      "explanation": "In salt pans under the Sun."
+    }
+  },
+  {
+    "category": "Растворливост и смеси",
+    "question": "Со што се одделуваат железни струготини од песок?",
+    "answer": "Со магнет",
+    "wrong": [
+      "Со сито",
+      "Со вода и сапун",
+      "Со оган"
+    ],
+    "explanation": "Песокот не е магнетен.",
+    "en": {
+      "question": "What separates iron filings from sand?",
+      "answer": "A magnet",
+      "wrong": [
+        "A funnel",
+        "Soapy water",
+        "Fire"
+      ],
+      "explanation": "Sand is not magnetic."
+    }
+  },
+  {
+    "category": "Растворливост и смеси",
+    "question": "Што се случува кога во вода ќе ставиш премногу сол?",
+    "answer": "Дел останува нерастворен на дното",
+    "wrong": [
+      "Водата исчезнува",
+      "Солта станува шеќер",
+      "Водата почнува да гори"
+    ],
+    "explanation": "Растворот е заситен.",
+    "en": {
+      "question": "What happens if you put too much salt in water?",
+      "answer": "Some stays undissolved at the bottom",
+      "wrong": [
+        "The water vanishes",
+        "Salt turns into sugar",
+        "The water starts burning"
+      ],
+      "explanation": "The solution is saturated."
+    }
+  },
+  {
+    "category": "Растворливост и смеси",
+    "question": "Каде гасот CO₂ подобро се раствора?",
+    "answer": "Во ладен сок",
+    "wrong": [
+      "Во топол сок",
+      "Подеднакво",
+      "Не се раствора"
+    ],
+    "explanation": "Затоа топлиот газиран сок прска.",
+    "en": {
+      "question": "Where does CO₂ dissolve better?",
+      "answer": "In a cold drink",
+      "wrong": [
+        "In a warm drink",
+        "Equally",
+        "It does not dissolve"
+      ],
+      "explanation": "So warm fizzy drinks spray."
+    }
+  },
+  {
+    "category": "Растворливост и смеси",
+    "question": "Кој метод ги дели боите на фломастер на филтер-хартија?",
+    "answer": "Хроматографија",
+    "wrong": [
+      "Дестилација",
+      "Сеење",
+      "Магнет"
+    ],
+    "explanation": "Боите патуваат различно далеку.",
+    "en": {
+      "question": "Which method separates felt-tip colours on filter paper?",
+      "answer": "Chromatography",
+      "wrong": [
+        "Distillation",
+        "Sieving",
+        "A magnet"
+      ],
+      "explanation": "Colours travel different distances."
+    }
+  },
+  {
+    "category": "Топлина на реакција",
+    "question": "Реакција при која садот се загрева е:",
+    "answer": "егзотермна",
+    "wrong": [
+      "ендотермна",
+      "физичка",
+      "неутрална"
+    ],
+    "explanation": "Оддава топлина.",
+    "en": {
+      "question": "A reaction that warms its vessel is:",
+      "answer": "exothermic",
+      "wrong": [
+        "endothermic",
+        "physical",
+        "neutral"
+      ],
+      "explanation": "It gives off heat."
+    }
+  },
+  {
+    "category": "Топлина на реакција",
+    "question": "Реакција што зема топлина од околината е:",
+    "answer": "ендотермна",
+    "wrong": [
+      "егзотермна",
+      "горење",
+      "магнетна"
+    ],
+    "explanation": "Така работат инстант ладните облоги.",
+    "en": {
+      "question": "A reaction that takes in heat is:",
+      "answer": "endothermic",
+      "wrong": [
+        "exothermic",
+        "combustion",
+        "magnetic"
+      ],
+      "explanation": "Instant cold packs work this way."
+    }
+  },
+  {
+    "category": "Топлина на реакција",
+    "question": "Која реакција е ендотермна?",
+    "answer": "Фотосинтеза",
+    "wrong": [
+      "Горење дрво",
+      "Експлозија",
+      "'Рѓосување"
+    ],
+    "explanation": "Потребна ѝ е светлинска енергија.",
+    "en": {
+      "question": "Which reaction is endothermic?",
+      "answer": "Photosynthesis",
+      "wrong": [
+        "Burning wood",
+        "An explosion",
+        "Rusting"
+      ],
+      "explanation": "It needs light energy."
+    }
+  },
+  {
+    "category": "Топлина на реакција",
+    "question": "Како греат џебните греалки за раце?",
+    "answer": "Железото во нив оксидира",
+    "wrong": [
+      "Имаат батерија од вода",
+      "Содржат лава",
+      "Го впиваат студот"
+    ],
+    "explanation": "Реакцијата ослободува топлина.",
+    "en": {
+      "question": "How do disposable hand warmers heat up?",
+      "answer": "Iron inside them oxidises",
+      "wrong": [
+        "They have a water battery",
+        "They contain lava",
+        "They absorb cold"
+      ],
+      "explanation": "The reaction gives off heat."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Што мора да се носи на очите во лабораторија?",
+    "answer": "Заштитни очила",
+    "wrong": [
+      "Очила за сонце",
+      "Лупа",
+      "Ништо"
+    ],
+    "explanation": "Штитат од прскање.",
+    "en": {
+      "question": "What must be worn on the eyes in a lab?",
+      "answer": "Safety goggles",
+      "wrong": [
+        "Sunglasses",
+        "A magnifier",
+        "Nothing"
+      ],
+      "explanation": "They protect from splashes."
+    }
+  },
+  {
+    "category": "Безбедно користење",
+    "question": "Зошто не се мешаат варикина и средство со киселина?",
+    "answer": "Настанува отровен хлор",
+    "wrong": [
+      "Настанува кислород за дишење",
+      "Бојата избледува само",
+      "Станува сапун"
+    ],
+    "explanation": "Може да биде смртоносно.",
+    "en": {
+      "question": "Why must bleach not be mixed with acidic cleaners?",
+      "answer": "Toxic chlorine forms",
+      "wrong": [
+        "Breathable oxygen forms",
+        "Only the colour fades",
+        "Soap forms"
+      ],
+      "explanation": "It can be deadly."
+    }
+  }
+]

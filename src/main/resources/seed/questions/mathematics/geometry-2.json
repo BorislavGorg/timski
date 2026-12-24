@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Триаголници",
+    "question": "Скала од 13 m е потпрена на ѕид, а подножјето е 5 m од него. До која висина стига?",
+    "answer": "12 m",
+    "wrong": [
+      "8 m",
+      "10 m",
+      "18 m"
+    ],
+    "explanation": "√(169 − 25) = 12.",
+    "en": {
+      "question": "A 13 m ladder leans on a wall with its foot 5 m away. How high does it reach?",
+      "answer": "12 m",
+      "wrong": [
+        "8 m",
+        "10 m",
+        "18 m"
+      ],
+      "explanation": "√(169 − 25) = 12."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Дали триаголник со страни 6, 8 и 11 е правоаголен?",
+    "answer": "Не, бидејќи 36 + 64 ≠ 121",
+    "wrong": [
+      "Да, бидејќи 6 + 8 > 11",
+      "Да, бидејќи 11 е најдолга",
+      "Не, бидејќи страните се цели"
+    ],
+    "explanation": "100 < 121, па триаголникот е тапоаголен.",
+    "en": {
+      "question": "Is a triangle with sides 6, 8 and 11 right-angled?",
+      "answer": "No, since 36 + 64 ≠ 121",
+      "wrong": [
+        "Yes, since 6 + 8 > 11",
+        "Yes, since 11 is longest",
+        "No, since the sides are whole"
+      ],
+      "explanation": "100 < 121, so the triangle is obtuse."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Колкава е висината на рамностран триаголник со страна 6?",
+    "answer": "3√3",
+    "wrong": [
+      "6√3",
+      "3",
+      "3√2"
+    ],
+    "explanation": "a√3/2 = 6√3/2.",
+    "en": {
+      "question": "What is the height of an equilateral triangle with side 6?",
+      "answer": "3√3",
+      "wrong": [
+        "6√3",
+        "3",
+        "3√2"
+      ],
+      "explanation": "a√3/2 = 6√3/2."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Два слични триаголника имаат сооднос на страни 1 : 3. Каков е соодносот на плоштините?",
+    "answer": "1 : 9",
+    "wrong": [
+      "1 : 3",
+      "1 : 6",
+      "1 : 27"
+    ],
+    "explanation": "Плоштините се менуваат со квадратот.",
+    "en": {
+      "question": "Two similar triangles have side ratio 1 : 3. What is the ratio of their areas?",
+      "answer": "1 : 9",
+      "wrong": [
+        "1 : 3",
+        "1 : 6",
+        "1 : 27"
+      ],
+      "explanation": "Areas scale with the square."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Човек од 1,8 m има сенка 2,4 m, а дрво има сенка 12 m. Колку е високо дрвото?",
+    "answer": "9 m",
+    "wrong": [
+      "16 m",
+      "11,4 m",
+      "7,2 m"
+    ],
+    "explanation": "1,8 / 2,4 = 0,75, а 12 · 0,75 = 9.",
+    "en": {
+      "question": "A 1.8 m person casts a 2.4 m shadow and a tree casts 12 m. How tall is the tree?",
+      "answer": "9 m",
+      "wrong": [
+        "16 m",
+        "11.4 m",
+        "7.2 m"
+      ],
+      "explanation": "1.8 / 2.4 = 0.75, and 12 · 0.75 = 9."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Надворешен агол на триаголник е 130°, а еден од несоседните внатрешни е 60°. Колкав е другиот несоседен?",
+    "answer": "70°",
+    "wrong": [
+      "50°",
+      "60°",
+      "120°"
+    ],
+    "explanation": "Надворешниот агол е збир на двата несоседни.",
+    "en": {
+      "question": "An exterior angle of a triangle is 130° and one remote interior angle is 60°. What is the other?",
+      "answer": "70°",
+      "wrong": [
+        "50°",
+        "60°",
+        "120°"
+      ],
+      "explanation": "The exterior angle equals the sum of the two remote ones."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Каде се сечат тежишните линии на триаголник?",
+    "answer": "Во тежиштето",
+    "wrong": [
+      "Во центарот на опишаната кружница",
+      "Во темето",
+      "Надвор од триаголникот"
+    ],
+    "explanation": "Тежиштето ги дели во однос 2 : 1 од темето.",
+    "en": {
+      "question": "Where do a triangle's medians meet?",
+      "answer": "At the centroid",
+      "wrong": [
+        "At the circumcentre",
+        "At a vertex",
+        "Outside the triangle"
+      ],
+      "explanation": "The centroid divides them 2 : 1 from the vertex."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Тежишната линија е долга 9. Колку е тежиштето далеку од темето?",
+    "answer": "6",
+    "wrong": [
+      "3",
+      "4,5",
+      "9"
+    ],
+    "explanation": "2/3 од 9.",
+    "en": {
+      "question": "A median is 9 long. How far is the centroid from the vertex?",
+      "answer": "6",
+      "wrong": [
+        "3",
+        "4.5",
+        "9"
+      ],
+      "explanation": "2/3 of 9."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Во триаголник 30°–60°–90° хипотенузата е 10. Колкава е најкусата страна?",
+    "answer": "5",
+    "wrong": [
+      "5√3",
+      "10√3",
+      "5√2"
+    ],
+    "explanation": "Спроти 30° е половина од хипотенузата.",
+    "en": {
+      "question": "In a 30°–60°–90° triangle the hypotenuse is 10. What is the shortest side?",
+      "answer": "5",
+      "wrong": [
+        "5√3",
+        "10√3",
+        "5√2"
+      ],
+      "explanation": "The side opposite 30° is half the hypotenuse."
+    }
+  },
+  {
+    "category": "Триаголници",
+    "question": "Колкава е плоштината на правоаголен триаголник со хипотенуза 10 и катета 6?",
+    "answer": "24",
+    "wrong": [
+      "30",
+      "48",
+      "60"
+    ],
+    "explanation": "Другата катета е 8, па 6 · 8 : 2.",
+    "en": {
+      "question": "What is the area of a right triangle with hypotenuse 10 and leg 6?",
+      "answer": "24",
+      "wrong": [
+        "30",
+        "48",
+        "60"
+      ],
+      "explanation": "The other leg is 8, so 6 · 8 ÷ 2."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Колкава е должината на лак од 60° кај кружница со радиус 6?",
+    "answer": "2π",
+    "wrong": [
+      "6π",
+      "π",
+      "12π"
+    ],
+    "explanation": "60/360 · 2π · 6.",
+    "en": {
+      "question": "What is the length of a 60° arc of a circle with radius 6?",
+      "answer": "2π",
+      "wrong": [
+        "6π",
+        "π",
+        "12π"
+      ],
+      "explanation": "60/360 · 2π · 6."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Колкава е плоштината на исечок од 90° во круг со радиус 4?",
+    "answer": "4π",
+    "wrong": [
+      "16π",
+      "8π",
+      "2π"
+    ],
+    "explanation": "1/4 · 16π.",
+    "en": {
+      "question": "What is the area of a 90° sector of a circle with radius 4?",
+      "answer": "4π",
+      "wrong": [
+        "16π",
+        "8π",
+        "2π"
+      ],
+      "explanation": "1/4 · 16π."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Централниот агол над еден лак е 80°. Колкав е периферниот агол над истиот лак?",
+    "answer": "40°",
+    "wrong": [
+      "80°",
+      "160°",
+      "100°"
+    ],
+    "explanation": "Периферниот агол е половина од централниот.",
+    "en": {
+      "question": "The central angle over an arc is 80°. What is the inscribed angle over the same arc?",
+      "answer": "40°",
+      "wrong": [
+        "80°",
+        "160°",
+        "100°"
+      ],
+      "explanation": "The inscribed angle is half the central one."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Триаголник е впишан во кружница, а една страна е дијаметар. Колкав е аголот спроти неа?",
+    "answer": "90°",
+    "wrong": [
+      "60°",
+      "45°",
+      "180°"
+    ],
+    "explanation": "Тоа е Талесовата теорема.",
+    "en": {
+      "question": "A triangle is inscribed in a circle with one side a diameter. What is the angle opposite it?",
+      "answer": "90°",
+      "wrong": [
+        "60°",
+        "45°",
+        "180°"
+      ],
+      "explanation": "This is Thales' theorem."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Од точка на растојание 13 од центарот се влече тангента на кружница со радиус 5. Колкава е тангентната отсечка?",
+    "answer": "12",
+    "wrong": [
+      "8",
+      "18",
+      "√194"
+    ],
+    "explanation": "√(169 − 25) = 12.",
+    "en": {
+      "question": "From a point 13 from the centre a tangent is drawn to a circle of radius 5. How long is the tangent segment?",
+      "answer": "12",
+      "wrong": [
+        "8",
+        "18",
+        "√194"
+      ],
+      "explanation": "√(169 − 25) = 12."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Тетива е оддалечена 3 од центарот на кружница со радиус 5. Колку е долга?",
+    "answer": "8",
+    "wrong": [
+      "4",
+      "6",
+      "10"
+    ],
+    "explanation": "Половина тетива: √(25 − 9) = 4.",
+    "en": {
+      "question": "A chord is 3 from the centre of a circle of radius 5. How long is it?",
+      "answer": "8",
+      "wrong": [
+        "4",
+        "6",
+        "10"
+      ],
+      "explanation": "Half the chord: √(25 − 9) = 4."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Тркало има дијаметар 70 cm. Колку приближно поминува за 100 вртежи (π ≈ 22/7)?",
+    "answer": "220 m",
+    "wrong": [
+      "110 m",
+      "440 m",
+      "70 m"
+    ],
+    "explanation": "220 cm · 100 = 22 000 cm.",
+    "en": {
+      "question": "A wheel has a 70 cm diameter. How far does it go in 100 turns (π ≈ 22/7)?",
+      "answer": "220 m",
+      "wrong": [
+        "110 m",
+        "440 m",
+        "70 m"
+      ],
+      "explanation": "220 cm · 100 = 22,000 cm."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Колкава е плоштината на прстен меѓу кругови со радиуси 5 и 3?",
+    "answer": "16π",
+    "wrong": [
+      "2π",
+      "4π",
+      "34π"
+    ],
+    "explanation": "25π − 9π.",
+    "en": {
+      "question": "What is the area of the ring between circles of radii 5 and 3?",
+      "answer": "16π",
+      "wrong": [
+        "2π",
+        "4π",
+        "34π"
+      ],
+      "explanation": "25π − 9π."
+    }
+  },
+  {
+    "category": "Кругови",
+    "question": "Пица од 40 cm и пица од 20 cm (дијаметар). Колку пати поголема е првата по плоштина?",
+    "answer": "4",
+    "wrong": [
+      "2",
+      "1,5",
+      "8"
+    ],
+    "explanation": "Плоштината расте со квадратот на радиусот.",
+    "en": {
+      "question": "A 40 cm pizza and a 20 cm pizza (diameters). How many times larger is the first by area?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "1.5",
+        "8"
+      ],
+      "explanation": "Area grows with the square of the radius."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Колкав е збирот на внатрешните агли на осмоаголник?",
+    "answer": "1080°",
+    "wrong": [
+      "1440°",
+      "900°",
+      "720°"
+    ],
+    "explanation": "(8 − 2) · 180.",
+    "en": {
+      "question": "What is the sum of interior angles of an octagon?",
+      "answer": "1080°",
+      "wrong": [
+        "1440°",
+        "900°",
+        "720°"
+      ],
+      "explanation": "(8 − 2) · 180."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Колкав е внатрешниот агол на правилен петаголник?",
+    "answer": "108°",
+    "wrong": [
+      "72°",
+      "120°",
+      "100°"
+    ],
+    "explanation": "540 : 5.",
+    "en": {
+      "question": "What is the interior angle of a regular pentagon?",
+      "answer": "108°",
+      "wrong": [
+        "72°",
+        "120°",
+        "100°"
+      ],
+      "explanation": "540 ÷ 5."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Надворешниот агол на правилен многуаголник е 30°. Колку страни има?",
+    "answer": "12",
+    "wrong": [
+      "10",
+      "6",
+      "30"
+    ],
+    "explanation": "360 : 30.",
+    "en": {
+      "question": "A regular polygon has exterior angle 30°. How many sides does it have?",
+      "answer": "12",
+      "wrong": [
+        "10",
+        "6",
+        "30"
+      ],
+      "explanation": "360 ÷ 30."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Дијагоналите на ромб се 6 и 8. Колкава е плоштината?",
+    "answer": "24",
+    "wrong": [
+      "48",
+      "14",
+      "28"
+    ],
+    "explanation": "Половина од производот: 48 : 2.",
+    "en": {
+      "question": "A rhombus has diagonals 6 and 8. What is its area?",
+      "answer": "24",
+      "wrong": [
+        "48",
+        "14",
+        "28"
+      ],
+      "explanation": "Half the product: 48 ÷ 2."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Колкава е страната на ромб со дијагонали 6 и 8?",
+    "answer": "5",
+    "wrong": [
+      "7",
+      "10",
+      "14"
+    ],
+    "explanation": "Половините 3 и 4 се катети.",
+    "en": {
+      "question": "What is the side of a rhombus with diagonals 6 and 8?",
+      "answer": "5",
+      "wrong": [
+        "7",
+        "10",
+        "14"
+      ],
+      "explanation": "The halves 3 and 4 are the legs."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Трапез има основи 5 и 9 и висина 4. Колкава е плоштината?",
+    "answer": "28",
+    "wrong": [
+      "56",
+      "180",
+      "18"
+    ],
+    "explanation": "(5 + 9) : 2 · 4.",
+    "en": {
+      "question": "A trapezium has bases 5 and 9 and height 4. What is its area?",
+      "answer": "28",
+      "wrong": [
+        "56",
+        "180",
+        "18"
+      ],
+      "explanation": "(5 + 9) ÷ 2 · 4."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Колкава е дијагоналата на квадрат со страна 5?",
+    "answer": "5√2",
+    "wrong": [
+      "10",
+      "25",
+      "5√3"
+    ],
+    "explanation": "√(25 + 25).",
+    "en": {
+      "question": "What is the diagonal of a square with side 5?",
+      "answer": "5√2",
+      "wrong": [
+        "10",
+        "25",
+        "5√3"
+      ],
+      "explanation": "√(25 + 25)."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Со кои правилни многуаголници може без празнини да се поплочи под?",
+    "answer": "Шестаголници",
+    "wrong": [
+      "Петаголници",
+      "Седумаголници",
+      "Осмоаголници"
+    ],
+    "explanation": "Аголот 120° се собира три пати во 360°.",
+    "en": {
+      "question": "Which regular polygons can tile a floor without gaps?",
+      "answer": "Hexagons",
+      "wrong": [
+        "Pentagons",
+        "Heptagons",
+        "Octagons"
+      ],
+      "explanation": "A 120° angle fits three times into 360°."
+    }
+  },
+  {
+    "category": "Многуаголници",
+    "question": "Колку дијагонали има десетаголник?",
+    "answer": "35",
+    "wrong": [
+      "70",
+      "45",
+      "20"
+    ],
+    "explanation": "10 · 7 : 2.",
+    "en": {
+      "question": "How many diagonals does a decagon have?",
+      "answer": "35",
+      "wrong": [
+        "70",
+        "45",
+        "20"
+      ],
+      "explanation": "10 · 7 ÷ 2."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Колкав е волуменот на цилиндар со радиус 3 и висина 10?",
+    "answer": "90π",
+    "wrong": [
+      "30π",
+      "60π",
+      "78π"
+    ],
+    "explanation": "π · 9 · 10.",
+    "en": {
+      "question": "What is the volume of a cylinder with radius 3 and height 10?",
+      "answer": "90π",
+      "wrong": [
+        "30π",
+        "60π",
+        "78π"
+      ],
+      "explanation": "π · 9 · 10."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Конус и цилиндар имаат иста основа и висина. Колкав дел од цилиндарот е конусот?",
+    "answer": "1/3",
+    "wrong": [
+      "1/2",
+      "2/3",
+      "1/4"
+    ],
+    "explanation": "V = πr²h/3.",
+    "en": {
+      "question": "A cone and a cylinder share the same base and height. What part of the cylinder is the cone?",
+      "answer": "1/3",
+      "wrong": [
+        "1/2",
+        "2/3",
+        "1/4"
+      ],
+      "explanation": "V = πr²h/3."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Колкав е волуменот на топка со радиус 3?",
+    "answer": "36π",
+    "wrong": [
+      "27π",
+      "12π",
+      "108π"
+    ],
+    "explanation": "4/3 · π · 27.",
+    "en": {
+      "question": "What is the volume of a sphere with radius 3?",
+      "answer": "36π",
+      "wrong": [
+        "27π",
+        "12π",
+        "108π"
+      ],
+      "explanation": "4/3 · π · 27."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Колкава е плоштината на површината на топка со радиус 5?",
+    "answer": "100π",
+    "wrong": [
+      "25π",
+      "50π",
+      "500π/3"
+    ],
+    "explanation": "4π · 25.",
+    "en": {
+      "question": "What is the surface area of a sphere with radius 5?",
+      "answer": "100π",
+      "wrong": [
+        "25π",
+        "50π",
+        "500π/3"
+      ],
+      "explanation": "4π · 25."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Рабовите на коцка се удвојуваат. Колку пати расте волуменот?",
+    "answer": "8",
+    "wrong": [
+      "2",
+      "4",
+      "6"
+    ],
+    "explanation": "2³ = 8.",
+    "en": {
+      "question": "A cube's edges are doubled. By what factor does the volume grow?",
+      "answer": "8",
+      "wrong": [
+        "2",
+        "4",
+        "6"
+      ],
+      "explanation": "2³ = 8."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Колкава е површината на коцка со волумен 27?",
+    "answer": "54",
+    "wrong": [
+      "27",
+      "36",
+      "81"
+    ],
+    "explanation": "Работ е 3, па 6 · 9.",
+    "en": {
+      "question": "What is the surface area of a cube with volume 27?",
+      "answer": "54",
+      "wrong": [
+        "27",
+        "36",
+        "81"
+      ],
+      "explanation": "The edge is 3, so 6 · 9."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Квадар 3 × 4 × 12. Колкава е дијагоналата низ внатрешноста?",
+    "answer": "13",
+    "wrong": [
+      "19",
+      "12",
+      "√160"
+    ],
+    "explanation": "√(9 + 16 + 144) = √169.",
+    "en": {
+      "question": "A cuboid is 3 × 4 × 12. How long is its space diagonal?",
+      "answer": "13",
+      "wrong": [
+        "19",
+        "12",
+        "√160"
+      ],
+      "explanation": "√(9 + 16 + 144) = √169."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Пирамида има квадратна основа со страна 6 и висина 5. Колкав е волуменот?",
+    "answer": "60",
+    "wrong": [
+      "180",
+      "90",
+      "30"
+    ],
+    "explanation": "36 · 5 : 3.",
+    "en": {
+      "question": "A pyramid has a square base of side 6 and height 5. What is its volume?",
+      "answer": "60",
+      "wrong": [
+        "180",
+        "90",
+        "30"
+      ],
+      "explanation": "36 · 5 ÷ 3."
+    }
+  },
+  {
+    "category": "Тела",
+    "question": "Аквариум 80 × 30 × 40 cm. Колку литри собира?",
+    "answer": "96",
+    "wrong": [
+      "150",
+      "960",
+      "9,6"
+    ],
+    "explanation": "96 000 cm³ = 96 dm³.",
+    "en": {
+      "question": "An aquarium is 80 × 30 × 40 cm. How many litres does it hold?",
+      "answer": "96",
+      "wrong": [
+        "150",
+        "960",
+        "9.6"
+      ],
+      "explanation": "96,000 cm³ = 96 dm³."
+    }
+  },
+  {
+    "category": "Координатна геометрија",
+    "question": "Колкаво е растојанието меѓу (1, 2) и (4, 6)?",
+    "answer": "5",
+    "wrong": [
+      "7",
+      "25",
+      "3"
+    ],
+    "explanation": "√(3² + 4²) = 5.",
+    "en": {
+      "question": "What is the distance between (1, 2) and (4, 6)?",
+      "answer": "5",
+      "wrong": [
+        "7",
+        "25",
+        "3"
+      ],
+      "explanation": "√(3² + 4²) = 5."
+    }
+  },
+  {
+    "category": "Координатна геометрија",
+    "question": "Која е средината на отсечката со краеви (2, 3) и (8, 7)?",
+    "answer": "(5, 5)",
+    "wrong": [
+      "(6, 4)",
+      "(10, 10)",
+      "(3, 2)"
+    ],
+    "explanation": "((2 + 8)/2, (3 + 7)/2).",
+    "en": {
+      "question": "What is the midpoint of the segment from (2, 3) to (8, 7)?",
+      "answer": "(5, 5)",
+      "wrong": [
+        "(6, 4)",
+        "(10, 10)",
+        "(3, 2)"
+      ],
+      "explanation": "((2 + 8)/2, (3 + 7)/2)."
+    }
+  },
+  {
+    "category": "Координатна геометрија",
+    "question": "Кој е радиусот на кружницата x² + y² = 49?",
+    "answer": "7",
+    "wrong": [
+      "49",
+      "24,5",
+      "14"
+    ],
+    "explanation": "r² = 49.",
+    "en": {
+      "question": "What is the radius of the circle x² + y² = 49?",
+      "answer": "7",
+      "wrong": [
+        "49",
+        "24.5",
+        "14"
+      ],
+      "explanation": "r² = 49."
+    }
+  },
+  {
+    "category": "Координатна геометрија",
+    "question": "Кој е центарот на (x − 2)² + (y + 3)² = 16?",
+    "answer": "(2, −3)",
+    "wrong": [
+      "(−2, 3)",
+      "(2, 3)",
+      "(4, 4)"
+    ],
+    "explanation": "Знаците во заградите се спротивни од координатите.",
+    "en": {
+      "question": "What is the centre of (x − 2)² + (y + 3)² = 16?",
+      "answer": "(2, −3)",
+      "wrong": [
+        "(−2, 3)",
+        "(2, 3)",
+        "(4, 4)"
+      ],
+      "explanation": "The signs in the brackets are opposite to the coordinates."
+    }
+  },
+  {
+    "category": "Координатна геометрија",
+    "question": "Точката (3, −2) се пресликува симетрично на x-оската. Каде оди?",
+    "answer": "(3, 2)",
+    "wrong": [
+      "(−3, −2)",
+      "(−3, 2)",
+      "(−2, 3)"
+    ],
+    "explanation": "Се менува само знакот на y.",
+    "en": {
+      "question": "The point (3, −2) is reflected in the x-axis. Where does it go?",
+      "answer": "(3, 2)",
+      "wrong": [
+        "(−3, −2)",
+        "(−3, 2)",
+        "(−2, 3)"
+      ],
+      "explanation": "Only the sign of y changes."
+    }
+  },
+  {
+    "category": "Координатна геометрија",
+    "question": "Колкава е плоштината на триаголник со темиња (0, 0), (6, 0) и (0, 4)?",
+    "answer": "12",
+    "wrong": [
+      "24",
+      "10",
+      "5"
+    ],
+    "explanation": "Катетите се 6 и 4.",
+    "en": {
+      "question": "What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 4)?",
+      "answer": "12",
+      "wrong": [
+        "24",
+        "10",
+        "5"
+      ],
+      "explanation": "The legs are 6 and 4."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Права ги сече паралелните прави a и b под агол 65°. Колкав е согласниот агол кај b?",
+    "answer": "65°",
+    "wrong": [
+      "115°",
+      "25°",
+      "90°"
+    ],
+    "explanation": "Согласните агли кај паралелни прави се еднакви.",
+    "en": {
+      "question": "A line crosses parallel lines a and b at 65°. What is the corresponding angle at b?",
+      "answer": "65°",
+      "wrong": [
+        "115°",
+        "25°",
+        "90°"
+      ],
+      "explanation": "Corresponding angles on parallel lines are equal."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Аглите на триаголник се во однос 2 : 3 : 4. Колкав е најголемиот?",
+    "answer": "80°",
+    "wrong": [
+      "60°",
+      "40°",
+      "90°"
+    ],
+    "explanation": "180 : 9 = 20, а 4 · 20.",
+    "en": {
+      "question": "A triangle's angles are in the ratio 2 : 3 : 4. What is the largest?",
+      "answer": "80°",
+      "wrong": [
+        "60°",
+        "40°",
+        "90°"
+      ],
+      "explanation": "180 ÷ 9 = 20, and 4 · 20."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Два соседни агли на паралелограм се разликуваат за 40°. Колкав е поголемиот?",
+    "answer": "110°",
+    "wrong": [
+      "70°",
+      "140°",
+      "100°"
+    ],
+    "explanation": "Збирот им е 180°: 110 + 70.",
+    "en": {
+      "question": "Two adjacent angles of a parallelogram differ by 40°. What is the larger one?",
+      "answer": "110°",
+      "wrong": [
+        "70°",
+        "140°",
+        "100°"
+      ],
+      "explanation": "They sum to 180°: 110 + 70."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Колкав агол опишува минутната стрелка за 20 минути?",
+    "answer": "120°",
+    "wrong": [
+      "20°",
+      "60°",
+      "90°"
+    ],
+    "explanation": "20/60 од 360°.",
+    "en": {
+      "question": "What angle does the minute hand sweep in 20 minutes?",
+      "answer": "120°",
+      "wrong": [
+        "20°",
+        "60°",
+        "90°"
+      ],
+      "explanation": "20/60 of 360°."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Радиусот на топка станува 3 пати поголем. Колку пати расте волуменот?",
+    "answer": "27",
+    "wrong": [
+      "9",
+      "3",
+      "81"
+    ],
+    "explanation": "3³ = 27.",
+    "en": {
+      "question": "A sphere's radius becomes 3 times larger. By what factor does its volume grow?",
+      "answer": "27",
+      "wrong": [
+        "9",
+        "3",
+        "81"
+      ],
+      "explanation": "3³ = 27."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Соба 6 × 4 m се поплочува со плочки 20 × 20 cm. Колку плочки треба?",
+    "answer": "600",
+    "wrong": [
+      "120",
+      "240",
+      "6 000"
+    ],
+    "explanation": "24 m² : 0,04 m² = 600.",
+    "en": {
+      "question": "A 6 × 4 m room is tiled with 20 × 20 cm tiles. How many tiles are needed?",
+      "answer": "600",
+      "wrong": [
+        "120",
+        "240",
+        "6,000"
+      ],
+      "explanation": "24 m² ÷ 0.04 m² = 600."
+    }
+  },
+  {
+    "category": "Агли",
+    "question": "Квадрат и круг имаат ист обем од 40 cm. Кој има поголема плоштина?",
+    "answer": "Кругот",
+    "wrong": [
+      "Квадратот",
+      "Еднакви се",
+      "Не може да се одреди"
+    ],
+    "explanation": "Кругот има 400/π ≈ 127 cm², а квадратот 100 cm².",
+    "en": {
+      "question": "A square and a circle both have perimeter 40 cm. Which has the larger area?",
+      "answer": "The circle",
+      "wrong": [
+        "The square",
+        "They are equal",
+        "It cannot be determined"
+      ],
+      "explanation": "The circle has 400/π ≈ 127 cm² and the square 100 cm²."
+    }
+  }
+]

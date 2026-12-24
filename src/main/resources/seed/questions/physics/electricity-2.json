@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Електрични кола",
+    "question": "Отпорници од 4 Ω и 6 Ω се врзани редно. Колкав е вкупниот отпор?",
+    "answer": "10 Ω",
+    "wrong": [
+      "2,4 Ω",
+      "24 Ω",
+      "5 Ω"
+    ],
+    "explanation": "Се собираат.",
+    "en": {
+      "question": "Resistors of 4 Ω and 6 Ω are in series. What is the total resistance?",
+      "answer": "10 Ω",
+      "wrong": [
+        "2.4 Ω",
+        "24 Ω",
+        "5 Ω"
+      ],
+      "explanation": "They add up."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Отпорници од 6 Ω и 3 Ω се врзани паралелно. Колкав е вкупниот отпор?",
+    "answer": "2 Ω",
+    "wrong": [
+      "9 Ω",
+      "4,5 Ω",
+      "18 Ω"
+    ],
+    "explanation": "6 · 3 : 9.",
+    "en": {
+      "question": "Resistors of 6 Ω and 3 Ω are in parallel. What is the total resistance?",
+      "answer": "2 Ω",
+      "wrong": [
+        "9 Ω",
+        "4.5 Ω",
+        "18 Ω"
+      ],
+      "explanation": "6 · 3 ÷ 9."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Три исти отпорници од 12 Ω се врзани паралелно. Колкав е вкупниот отпор?",
+    "answer": "4 Ω",
+    "wrong": [
+      "36 Ω",
+      "12 Ω",
+      "6 Ω"
+    ],
+    "explanation": "12 : 3.",
+    "en": {
+      "question": "Three equal 12 Ω resistors are in parallel. What is the total resistance?",
+      "answer": "4 Ω",
+      "wrong": [
+        "36 Ω",
+        "12 Ω",
+        "6 Ω"
+      ],
+      "explanation": "12 ÷ 3."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Што е исто за сите елементи во редно коло?",
+    "answer": "Струјата",
+    "wrong": [
+      "Напонот",
+      "Моќноста",
+      "Отпорот"
+    ],
+    "explanation": "Има само еден пат.",
+    "en": {
+      "question": "What is the same for all elements in a series circuit?",
+      "answer": "The current",
+      "wrong": [
+        "The voltage",
+        "The power",
+        "The resistance"
+      ],
+      "explanation": "There is only one path."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Што е исто за сите гранки во паралелно коло?",
+    "answer": "Напонот",
+    "wrong": [
+      "Струјата",
+      "Моќноста",
+      "Отпорот"
+    ],
+    "explanation": "Сите гранки се меѓу исти две точки.",
+    "en": {
+      "question": "What is the same for all branches of a parallel circuit?",
+      "answer": "The voltage",
+      "wrong": [
+        "The current",
+        "The power",
+        "The resistance"
+      ],
+      "explanation": "All branches join the same two points."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Во јазол влегуваат 5 A, а излегуваат 2 A и x. Колку е x?",
+    "answer": "3 A",
+    "wrong": [
+      "7 A",
+      "2,5 A",
+      "10 A"
+    ],
+    "explanation": "Прв Кирхофов закон.",
+    "en": {
+      "question": "A node receives 5 A; 2 A and x leave it. What is x?",
+      "answer": "3 A",
+      "wrong": [
+        "7 A",
+        "2.5 A",
+        "10 A"
+      ],
+      "explanation": "Kirchhoff's current law."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Батерија од 9 V, редно 1 kΩ и 2 kΩ. Колкав е напонот на отпорникот од 2 kΩ?",
+    "answer": "6 V",
+    "wrong": [
+      "3 V",
+      "9 V",
+      "4,5 V"
+    ],
+    "explanation": "Делител на напон: 9 · 2/3.",
+    "en": {
+      "question": "A 9 V battery feeds 1 kΩ and 2 kΩ in series. What is the voltage across the 2 kΩ?",
+      "answer": "6 V",
+      "wrong": [
+        "3 V",
+        "9 V",
+        "4.5 V"
+      ],
+      "explanation": "Voltage divider: 9 · 2/3."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Како се врзува амперметар?",
+    "answer": "Редно, со мал сопствен отпор",
+    "wrong": [
+      "Паралелно, со голем отпор",
+      "Паралелно, со мал отпор",
+      "Не се врзува"
+    ],
+    "explanation": "Паралелно би направил краток спој.",
+    "en": {
+      "question": "How is an ammeter connected?",
+      "answer": "In series, with low resistance",
+      "wrong": [
+        "In parallel, with high resistance",
+        "In parallel, with low resistance",
+        "It is not connected"
+      ],
+      "explanation": "In parallel it would cause a short circuit."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Две батерии од 1,5 V се врзани редно. Колкав е вкупниот напон?",
+    "answer": "3 V",
+    "wrong": [
+      "1,5 V",
+      "0,75 V",
+      "2,25 V"
+    ],
+    "explanation": "Напоните се собираат.",
+    "en": {
+      "question": "Two 1.5 V batteries are in series. What is the total voltage?",
+      "answer": "3 V",
+      "wrong": [
+        "1.5 V",
+        "0.75 V",
+        "2.25 V"
+      ],
+      "explanation": "The voltages add up."
+    }
+  },
+  {
+    "category": "Електрични кола",
+    "question": "Зошто новогодишните светилки со редна врска гаснеле сите одеднаш?",
+    "answer": "Една прегорена го прекинувала колото",
+    "wrong": [
+      "Батеријата била слаба",
+      "Биле премногу светли",
+      "Имале различни бои"
+    ],
+    "explanation": "Современите имаат обиколен пат.",
+    "en": {
+      "question": "Why did old series Christmas lights all go out together?",
+      "answer": "One burnt bulb broke the circuit",
+      "wrong": [
+        "The battery was weak",
+        "They were too bright",
+        "They had different colours"
+      ],
+      "explanation": "Modern ones have a bypass."
+    }
+  },
+  {
+    "category": "Отпор",
+    "question": "Жица станува двојно подолга, со ист пресек. Нејзиниот отпор:",
+    "answer": "се удвојува",
+    "wrong": [
+      "се преполовува",
+      "не се менува",
+      "расте 4 пати"
+    ],
+    "explanation": "R = ρ · l / S.",
+    "en": {
+      "question": "A wire becomes twice as long with the same cross-section. Its resistance:",
+      "answer": "doubles",
+      "wrong": [
+        "halves",
+        "stays the same",
+        "grows 4 times"
+      ],
+      "explanation": "R = ρ · l / A."
+    }
+  },
+  {
+    "category": "Отпор",
+    "question": "Дијаметарот на жицата се удвојува. Отпорот:",
+    "answer": "се намалува 4 пати",
+    "wrong": [
+      "се намалува 2 пати",
+      "се удвојува",
+      "не се менува"
+    ],
+    "explanation": "Пресекот расте 4 пати.",
+    "en": {
+      "question": "The diameter of a wire doubles. Its resistance:",
+      "answer": "falls 4 times",
+      "wrong": [
+        "falls 2 times",
+        "doubles",
+        "stays the same"
+      ],
+      "explanation": "The cross-section grows 4 times."
+    }
+  },
+  {
+    "category": "Отпор",
+    "question": "Како се менува отпорот на метал кога се загрева?",
+    "answer": "Расте",
+    "wrong": [
+      "Опаѓа",
+      "Не се менува",
+      "Станува нула"
+    ],
+    "explanation": "Атомите повеќе трепкаат и ги попречуваат електроните.",
+    "en": {
+      "question": "How does a metal's resistance change on heating?",
+      "answer": "It rises",
+      "wrong": [
+        "It falls",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "explanation": "Atoms vibrate more and hinder electrons."
+    }
+  },
+  {
+    "category": "Отпор",
+    "question": "Како се менува отпорот на силициум со загревање?",
+    "answer": "Опаѓа",
+    "wrong": [
+      "Расте",
+      "Не се менува",
+      "Осцилира"
+    ],
+    "explanation": "Се ослободуваат повеќе носители на полнеж.",
+    "en": {
+      "question": "How does silicon's resistance change with heating?",
+      "answer": "It falls",
+      "wrong": [
+        "It rises",
+        "It stays the same",
+        "It oscillates"
+      ],
+      "explanation": "More charge carriers are freed."
+    }
+  },
+  {
+    "category": "Отпор",
+    "question": "Што е потенциометар?",
+    "answer": "Отпорник со променлив отпор",
+    "wrong": [
+      "Мерач на висина",
+      "Извор на струја",
+      "Вид сијалица"
+    ],
+    "explanation": "Се користи за регулирање на звук.",
+    "en": {
+      "question": "What is a potentiometer?",
+      "answer": "A resistor with adjustable resistance",
+      "wrong": [
+        "A height gauge",
+        "A current source",
+        "A kind of bulb"
+      ],
+      "explanation": "It is used for volume knobs."
+    }
+  },
+  {
+    "category": "Отпор",
+    "question": "Зошто нишката на старата сијалица е од волфрам?",
+    "answer": "Има многу висока точка на топење",
+    "wrong": [
+      "Е најдобар спроводник",
+      "Е провидна",
+      "Е најевтина"
+    ],
+    "explanation": "Се топи на околу 3 400 °C.",
+    "en": {
+      "question": "Why is the filament of an old bulb made of tungsten?",
+      "answer": "It has a very high melting point",
+      "wrong": [
+        "It is the best conductor",
+        "It is transparent",
+        "It is the cheapest"
+      ],
+      "explanation": "It melts at about 3,400 °C."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Грејач од 2 300 W на 230 V. Колкава струја тече?",
+    "answer": "10 A",
+    "wrong": [
+      "0,1 A",
+      "23 A",
+      "5 A"
+    ],
+    "explanation": "I = P / U.",
+    "en": {
+      "question": "A 2,300 W heater runs at 230 V. What current flows?",
+      "answer": "10 A",
+      "wrong": [
+        "0.1 A",
+        "23 A",
+        "5 A"
+      ],
+      "explanation": "I = P / V."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Низ отпорник од 5 Ω тече 2 A. Колкава моќност се ослободува?",
+    "answer": "20 W",
+    "wrong": [
+      "10 W",
+      "50 W",
+      "2,5 W"
+    ],
+    "explanation": "P = I² · R.",
+    "en": {
+      "question": "A current of 2 A flows through 5 Ω. What power is released?",
+      "answer": "20 W",
+      "wrong": [
+        "10 W",
+        "50 W",
+        "2.5 W"
+      ],
+      "explanation": "P = I² · R."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Струјата низ отпорник се удвојува. Топлината во секунда:",
+    "answer": "расте 4 пати",
+    "wrong": [
+      "расте 2 пати",
+      "не се менува",
+      "се преполовува"
+    ],
+    "explanation": "Џулов закон: I².",
+    "en": {
+      "question": "The current through a resistor doubles. The heat per second:",
+      "answer": "grows 4 times",
+      "wrong": [
+        "doubles",
+        "stays the same",
+        "halves"
+      ],
+      "explanation": "Joule's law: I²."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Сијалица LED од 10 W заменува обична од 60 W. Колку се штеди за 100 часа?",
+    "answer": "5 kWh",
+    "wrong": [
+      "50 kWh",
+      "0,5 kWh",
+      "6 kWh"
+    ],
+    "explanation": "50 W · 100 h.",
+    "en": {
+      "question": "A 10 W LED replaces a 60 W bulb. How much is saved in 100 hours?",
+      "answer": "5 kWh",
+      "wrong": [
+        "50 kWh",
+        "0.5 kWh",
+        "6 kWh"
+      ],
+      "explanation": "50 W · 100 h."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Зошто струјата се пренесува на висок напон?",
+    "answer": "Помала струја, помали загуби",
+    "wrong": [
+      "Побрзо стигнува",
+      "Поевтини се жиците од злато",
+      "Поголема струја, помала топлина"
+    ],
+    "explanation": "Загубите зависат од I².",
+    "en": {
+      "question": "Why is electricity transmitted at high voltage?",
+      "answer": "Lower current, smaller losses",
+      "wrong": [
+        "It arrives faster",
+        "Gold wires are cheaper",
+        "Higher current, less heat"
+      ],
+      "explanation": "Losses depend on I²."
+    }
+  },
+  {
+    "category": "Електрична моќност",
+    "question": "Осигурувач од 16 A на 230 V дозволува најмногу приближно:",
+    "answer": "3 700 W",
+    "wrong": [
+      "1 600 W",
+      "230 W",
+      "16 000 W"
+    ],
+    "explanation": "230 · 16 = 3 680.",
+    "en": {
+      "question": "A 16 A fuse at 230 V allows at most about:",
+      "answer": "3,700 W",
+      "wrong": [
+        "1,600 W",
+        "230 W",
+        "16,000 W"
+      ],
+      "explanation": "230 · 16 = 3,680."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Растојанието меѓу два полнежа се преполовува. Силата:",
+    "answer": "расте 4 пати",
+    "wrong": [
+      "расте 2 пати",
+      "се преполовува",
+      "не се менува"
+    ],
+    "explanation": "Кулонов закон: 1/r².",
+    "en": {
+      "question": "The distance between two charges halves. The force:",
+      "answer": "grows 4 times",
+      "wrong": [
+        "doubles",
+        "halves",
+        "stays the same"
+      ],
+      "explanation": "Coulomb's law: 1/r²."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Од кој полнеж излегуваат линиите на електричното поле?",
+    "answer": "Од позитивен",
+    "wrong": [
+      "Од негативен",
+      "Од неутрален",
+      "Од секој"
+    ],
+    "explanation": "Завршуваат на негативен.",
+    "en": {
+      "question": "From which charge do electric field lines emerge?",
+      "answer": "Positive",
+      "wrong": [
+        "Negative",
+        "Neutral",
+        "Any"
+      ],
+      "explanation": "They end on a negative one."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Што е Фарадеев кафез?",
+    "answer": "Спроводна обвивка што го штити внатрешното од поле",
+    "wrong": [
+      "Кутија за птици",
+      "Батерија во рамка",
+      "Магнет со решетка"
+    ],
+    "explanation": "Затоа во лифт често нема сигнал.",
+    "en": {
+      "question": "What is a Faraday cage?",
+      "answer": "A conducting shell that shields its inside from fields",
+      "wrong": [
+        "A bird box",
+        "A framed battery",
+        "A magnet with a grid"
+      ],
+      "explanation": "That is why lifts often have no signal."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Сила од 6 N дејствува на полнеж од 2 C. Колкава е јачината на полето?",
+    "answer": "3 N/C",
+    "wrong": [
+      "12 N/C",
+      "8 N/C",
+      "0,33 N/C"
+    ],
+    "explanation": "E = F / q.",
+    "en": {
+      "question": "A 6 N force acts on a 2 C charge. What is the field strength?",
+      "answer": "3 N/C",
+      "wrong": [
+        "12 N/C",
+        "8 N/C",
+        "0.33 N/C"
+      ],
+      "explanation": "E = F / q."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Која компонента чува електричен полнеж меѓу две плочи?",
+    "answer": "Кондензатор",
+    "wrong": [
+      "Отпорник",
+      "Диода",
+      "Калем"
+    ],
+    "explanation": "На пример, во блицот на фотоапарат.",
+    "en": {
+      "question": "Which component stores charge between two plates?",
+      "answer": "A capacitor",
+      "wrong": [
+        "A resistor",
+        "A diode",
+        "A coil"
+      ],
+      "explanation": "For example in a camera flash."
+    }
+  },
+  {
+    "category": "Електрично поле",
+    "question": "Во која единица се мери капацитетот на кондензатор?",
+    "answer": "Фарад",
+    "wrong": [
+      "Хенри",
+      "Тесла",
+      "Вебер"
+    ],
+    "explanation": "Обично се користат микрофаради.",
+    "en": {
+      "question": "In which unit is capacitance measured?",
+      "answer": "Farad",
+      "wrong": [
+        "Henry",
+        "Tesla",
+        "Weber"
+      ],
+      "explanation": "Microfarads are common."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Што открил Ерстед во 1820 година?",
+    "answer": "Струјата создава магнетно поле",
+    "wrong": [
+      "Магнетот има два пола",
+      "Електронот",
+      "Радиобрановите"
+    ],
+    "explanation": "Иглата на компасот се поместила до жица.",
+    "en": {
+      "question": "What did Ørsted discover in 1820?",
+      "answer": "Current creates a magnetic field",
+      "wrong": [
+        "A magnet has two poles",
+        "The electron",
+        "Radio waves"
+      ],
+      "explanation": "A compass needle moved near a wire."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Како се засилува електромагнет?",
+    "answer": "Со повеќе навивки и железно јадро",
+    "wrong": [
+      "Со помала струја",
+      "Со дрвено јадро",
+      "Со подолга батерија"
+    ],
+    "explanation": "И со поголема струја.",
+    "en": {
+      "question": "How is an electromagnet strengthened?",
+      "answer": "More turns and an iron core",
+      "wrong": [
+        "A smaller current",
+        "A wooden core",
+        "A longer battery"
+      ],
+      "explanation": "And with a larger current."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Две паралелни жици со струја во иста насока:",
+    "answer": "се привлекуваат",
+    "wrong": [
+      "се одбиваат",
+      "не дејствуваат",
+      "се вртат"
+    ],
+    "explanation": "Со спротивни струи се одбиваат.",
+    "en": {
+      "question": "Two parallel wires carrying current in the same direction:",
+      "answer": "attract",
+      "wrong": [
+        "repel",
+        "do not interact",
+        "rotate"
+      ],
+      "explanation": "With opposite currents they repel."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Што се случува со магнет кога силно ќе се загрее?",
+    "answer": "Го губи магнетизмот",
+    "wrong": [
+      "Станува посилен",
+      "Ги менува половите",
+      "Се наполнува"
+    ],
+    "explanation": "Над Кириевата температура.",
+    "en": {
+      "question": "What happens to a magnet when strongly heated?",
+      "answer": "It loses its magnetism",
+      "wrong": [
+        "It becomes stronger",
+        "It swaps its poles",
+        "It becomes charged"
+      ],
+      "explanation": "Above the Curie temperature."
+    }
+  },
+  {
+    "category": "Магнетизам",
+    "question": "Која единица ја мери магнетната индукција?",
+    "answer": "Тесла",
+    "wrong": [
+      "Фарад",
+      "Кулон",
+      "Ом"
+    ],
+    "explanation": "МР-скенер има 1,5–3 T.",
+    "en": {
+      "question": "Which unit measures magnetic flux density?",
+      "answer": "Tesla",
+      "wrong": [
+        "Farad",
+        "Coulomb",
+        "Ohm"
+      ],
+      "explanation": "An MRI scanner has 1.5–3 T."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Што се јавува во калем кога магнет се движи низ него?",
+    "answer": "Електричен напон",
+    "wrong": [
+      "Звук",
+      "Само топлина",
+      "Ништо"
+    ],
+    "explanation": "Фарадеева електромагнетна индукција.",
+    "en": {
+      "question": "What appears in a coil when a magnet moves through it?",
+      "answer": "A voltage",
+      "wrong": [
+        "Sound",
+        "Only heat",
+        "Nothing"
+      ],
+      "explanation": "Faraday's electromagnetic induction."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Магнетот мирува во калемот. Колкав е индуцираниот напон?",
+    "answer": "Нула",
+    "wrong": [
+      "Најголем",
+      "1,5 V",
+      "Зависи од бојата"
+    ],
+    "explanation": "Потребна е промена на флуксот.",
+    "en": {
+      "question": "A magnet rests inside a coil. What is the induced voltage?",
+      "answer": "Zero",
+      "wrong": [
+        "The greatest",
+        "1.5 V",
+        "It depends on colour"
+      ],
+      "explanation": "The flux must change."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Како се зголемува индуцираниот напон?",
+    "answer": "Со побрзо движење на магнетот",
+    "wrong": [
+      "Со помалку навивки",
+      "Со послаб магнет",
+      "Со мирување"
+    ],
+    "explanation": "И со повеќе навивки.",
+    "en": {
+      "question": "How is the induced voltage increased?",
+      "answer": "By moving the magnet faster",
+      "wrong": [
+        "With fewer turns",
+        "With a weaker magnet",
+        "By keeping still"
+      ],
+      "explanation": "And with more turns."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Што прави трансформаторот?",
+    "answer": "Го менува наизменичниот напон",
+    "wrong": [
+      "Создава енергија",
+      "Ја складира струјата",
+      "Го менува само еднонасочниот напон"
+    ],
+    "explanation": "Има примарен и секундарен калем.",
+    "en": {
+      "question": "What does a transformer do?",
+      "answer": "Changes AC voltage",
+      "wrong": [
+        "Creates energy",
+        "Stores current",
+        "Changes only DC voltage"
+      ],
+      "explanation": "It has primary and secondary coils."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Трансформатор: 1 000 и 50 навивки, влез 230 V. Колкав е излезот?",
+    "answer": "11,5 V",
+    "wrong": [
+      "4 600 V",
+      "23 V",
+      "50 V"
+    ],
+    "explanation": "230 : 20.",
+    "en": {
+      "question": "A transformer has 1,000 and 50 turns with 230 V input. What is the output?",
+      "answer": "11.5 V",
+      "wrong": [
+        "4,600 V",
+        "23 V",
+        "50 V"
+      ],
+      "explanation": "230 ÷ 20."
+    }
+  },
+  {
+    "category": "Индукција",
+    "question": "Како работи индукциската плоча за готвење?",
+    "answer": "Создава струи во дното на садот",
+    "wrong": [
+      "Со пламен",
+      "Со микробранови",
+      "Со топол воздух"
+    ],
+    "explanation": "Затоа садот мора да е погоден за магнет.",
+    "en": {
+      "question": "How does an induction hob work?",
+      "answer": "It creates currents in the pan's base",
+      "wrong": [
+        "With a flame",
+        "With microwaves",
+        "With hot air"
+      ],
+      "explanation": "So the pan must suit a magnet."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Колку пати во секунда струјата од 50 Hz ја менува насоката?",
+    "answer": "100",
+    "wrong": [
+      "50",
+      "25",
+      "230"
+    ],
+    "explanation": "Двапати во секој период.",
+    "en": {
+      "question": "How many times a second does 50 Hz current change direction?",
+      "answer": "100",
+      "wrong": [
+        "50",
+        "25",
+        "230"
+      ],
+      "explanation": "Twice in each period."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Кој уред ја претвора наизменичната во еднонасочна струја?",
+    "answer": "Исправувач",
+    "wrong": [
+      "Трансформатор",
+      "Електромотор",
+      "Осигурувач"
+    ],
+    "explanation": "Го има во секој полнач.",
+    "en": {
+      "question": "Which device turns AC into DC?",
+      "answer": "A rectifier",
+      "wrong": [
+        "A transformer",
+        "An electric motor",
+        "A fuse"
+      ],
+      "explanation": "Every charger has one."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Што пропушта диодата?",
+    "answer": "Струја само во една насока",
+    "wrong": [
+      "Струја во двете насоки",
+      "Само звук",
+      "Само високи напони"
+    ],
+    "explanation": "LED е светлечка диода.",
+    "en": {
+      "question": "What does a diode let through?",
+      "answer": "Current in one direction only",
+      "wrong": [
+        "Current in both directions",
+        "Only sound",
+        "Only high voltages"
+      ],
+      "explanation": "An LED is a light-emitting diode."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "Колкава е фреквенцијата на мрежата во САД?",
+    "answer": "60 Hz",
+    "wrong": [
+      "50 Hz",
+      "100 Hz",
+      "120 Hz"
+    ],
+    "explanation": "А напонот е околу 120 V.",
+    "en": {
+      "question": "What is the mains frequency in the USA?",
+      "answer": "60 Hz",
+      "wrong": [
+        "50 Hz",
+        "100 Hz",
+        "120 Hz"
+      ],
+      "explanation": "And the voltage is about 120 V."
+    }
+  },
+  {
+    "category": "Наизменична струја",
+    "question": "„Војната на струите“ ја воделе Едисон (DC) и:",
+    "answer": "Вестингхаус и Тесла (AC)",
+    "wrong": [
+      "Волта и Галвани (DC)",
+      "Фарадеј и Максвел (AC)",
+      "Ом и Ампер (DC)"
+    ],
+    "explanation": "Наизменичната струја победила за пренос.",
+    "en": {
+      "question": "The \"war of the currents\" was between Edison (DC) and:",
+      "answer": "Westinghouse and Tesla (AC)",
+      "wrong": [
+        "Volta and Galvani (DC)",
+        "Faraday and Maxwell (AC)",
+        "Ohm and Ampère (DC)"
+      ],
+      "explanation": "AC won for transmission."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Со кој уред се мерат напон, струја и отпор одеднаш во сервис?",
+    "answer": "Мултиметар",
+    "wrong": [
+      "Барометар",
+      "Осцилатор",
+      "Динамометар"
+    ],
+    "explanation": "Се избира опсегот со преклопник.",
+    "en": {
+      "question": "Which device measures voltage, current and resistance in a workshop?",
+      "answer": "A multimeter",
+      "wrong": [
+        "A barometer",
+        "An oscillator",
+        "A dynamometer"
+      ],
+      "explanation": "The range is chosen with a dial."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Што прикажува осцилоскопот?",
+    "answer": "Промена на напонот со време",
+    "wrong": [
+      "Само средна температура",
+      "Тежина на жицата",
+      "Број на електрони"
+    ],
+    "explanation": "На екранот се гледа обликот на сигналот.",
+    "en": {
+      "question": "What does an oscilloscope show?",
+      "answer": "How voltage changes over time",
+      "wrong": [
+        "Only the average temperature",
+        "The weight of a wire",
+        "The number of electrons"
+      ],
+      "explanation": "The signal's shape appears on screen."
+    }
+  },
+  {
+    "category": "Мерење",
+    "question": "Зошто отпор се мери на исклучен уред?",
+    "answer": "Надворешен напон ја расипува мерката",
+    "wrong": [
+      "Уредот е потежок кога работи",
+      "Отпорот постои само ноќе",
+      "За да се заштеди струја"
+    ],
+    "explanation": "А може и да го оштети инструментот.",
+    "en": {
+      "question": "Why is resistance measured with the device switched off?",
+      "answer": "External voltage spoils the reading",
+      "wrong": [
+        "It is heavier when running",
+        "Resistance exists only at night",
+        "To save electricity"
+      ],
+      "explanation": "It may also damage the meter."
+    }
+  },
+  {
+    "category": "Батерии",
+    "question": "Батерија од 2 000 mAh дава 200 mA. Колку часа приближно трае?",
+    "answer": "10",
+    "wrong": [
+      "100",
+      "1",
+      "40"
+    ],
+    "explanation": "2000 : 200.",
+    "en": {
+      "question": "A 2,000 mAh battery delivers 200 mA. About how many hours does it last?",
+      "answer": "10",
+      "wrong": [
+        "100",
+        "1",
+        "40"
+      ],
+      "explanation": "2000 ÷ 200."
+    }
+  },
+  {
+    "category": "Батерии",
+    "question": "Батериите во мобилните телефони најчесто се:",
+    "answer": "литиум-јонски",
+    "wrong": [
+      "оловни",
+      "никел-кадмиумски",
+      "цинк-јаглеродни"
+    ],
+    "explanation": "Мали, лесни и може да се полнат.",
+    "en": {
+      "question": "Mobile phone batteries are most often:",
+      "answer": "lithium-ion",
+      "wrong": [
+        "lead-acid",
+        "nickel-cadmium",
+        "zinc-carbon"
+      ],
+      "explanation": "Small, light and rechargeable."
+    }
+  },
+  {
+    "category": "Батерии",
+    "question": "Две исти батерии се врзани паралелно. Што се добива?",
+    "answer": "Ист напон, поголем капацитет",
+    "wrong": [
+      "Двоен напон, ист капацитет",
+      "Нула напон",
+      "Половина напон"
+    ],
+    "explanation": "Траат подолго.",
+    "en": {
+      "question": "Two identical batteries are in parallel. What do you get?",
+      "answer": "Same voltage, greater capacity",
+      "wrong": [
+        "Double voltage, same capacity",
+        "Zero voltage",
+        "Half the voltage"
+      ],
+      "explanation": "They last longer."
+    }
+  }
+]

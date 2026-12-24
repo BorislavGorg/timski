@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Сензори и обработка",
+    "question": "Лидар прима одраз по 200 ns. Колку е далеку предметот?",
+    "answer": "30 m",
+    "wrong": [
+      "60 m",
+      "15 m",
+      "200 m"
+    ],
+    "explanation": "3·10⁸ · 200·10⁻⁹ : 2.",
+    "en": {
+      "question": "A lidar receives a reflection after 200 ns. How far is the object?",
+      "answer": "30 m",
+      "wrong": [
+        "60 m",
+        "15 m",
+        "200 m"
+      ],
+      "explanation": "3·10⁸ · 200·10⁻⁹ ÷ 2."
+    }
+  },
+  {
+    "category": "Сензори и обработка",
+    "question": "Автомобилските радари најчесто работат на околу:",
+    "answer": "77 GHz",
+    "wrong": [
+      "2,4 GHz",
+      "100 MHz",
+      "5 THz"
+    ],
+    "explanation": "Бранова должина околу 4 mm.",
+    "en": {
+      "question": "Automotive radars mostly work at about:",
+      "answer": "77 GHz",
+      "wrong": [
+        "2.4 GHz",
+        "100 MHz",
+        "5 THz"
+      ],
+      "explanation": "The wavelength is about 4 mm."
+    }
+  },
+  {
+    "category": "Сензори и обработка",
+    "question": "Радарот директно ја мери релативната брзина благодарение на:",
+    "answer": "Доплеровиот ефект",
+    "wrong": [
+      "фотоелектричниот ефект",
+      "дифракција",
+      "закон на Ом"
+    ],
+    "explanation": "Промена на фреквенција на одразот.",
+    "en": {
+      "question": "Radar measures relative speed directly thanks to:",
+      "answer": "the Doppler effect",
+      "wrong": [
+        "the photoelectric effect",
+        "diffraction",
+        "Ohm's law"
+      ],
+      "explanation": "The echo's frequency shifts."
+    }
+  },
+  {
+    "category": "Сензори и обработка",
+    "question": "Спојување на податоци од повеќе сензори (sensor fusion) помага да се:",
+    "answer": "добие посигурна слика отколку од еден сензор",
+    "wrong": [
+      "намали бројот на тркала",
+      "избегне калибрација засекогаш",
+      "исклучи компјутерот"
+    ],
+    "explanation": "Слабостите на еден ги покрива друг.",
+    "en": {
+      "question": "Sensor fusion helps to:",
+      "answer": "get a more reliable picture than any one sensor",
+      "wrong": [
+        "reduce the number of wheels",
+        "avoid calibration for ever",
+        "switch off the computer"
+      ],
+      "explanation": "One sensor covers another's weakness."
+    }
+  },
+  {
+    "category": "Сензори и обработка",
+    "question": "Зошто по замена на предно стакло се калибрира камерата?",
+    "answer": "И мало поместување на аголот дава голема грешка на далечина",
+    "wrong": [
+      "Новото стакло е послабо за струја",
+      "Камерата ја губи бојата",
+      "Прописот бара нова камера"
+    ],
+    "explanation": "1° на 50 m е околу 0,9 m.",
+    "en": {
+      "question": "Why is the camera recalibrated after a windscreen change?",
+      "answer": "A tiny change in angle means a big error far away",
+      "wrong": [
+        "New glass conducts less current",
+        "The camera loses colour",
+        "The law requires a new camera"
+      ],
+      "explanation": "1° at 50 m is about 0.9 m."
+    }
+  },
+  {
+    "category": "Сензори и обработка",
+    "question": "Возило со 25 m/s детектира пречка на 60 m. Реакцијата на системот е 0,2 s, а забавувањето 8 m/s². Дали запира?",
+    "answer": "Да, на околу 44 m",
+    "wrong": [
+      "Не, му требаат 78 m",
+      "Да, на околу 25 m",
+      "Не, му требаат 100 m"
+    ],
+    "explanation": "5 m + 625 : 16.",
+    "en": {
+      "question": "A car at 25 m/s detects an obstacle at 60 m. The system reacts in 0.2 s and brakes at 8 m/s². Does it stop?",
+      "answer": "Yes, in about 44 m",
+      "wrong": [
+        "No, it needs 78 m",
+        "Yes, in about 25 m",
+        "No, it needs 100 m"
+      ],
+      "explanation": "5 m + 625 ÷ 16."
+    }
+  },
+  {
+    "category": "Сензори и обработка",
+    "question": "Време до судир (TTC) е:",
+    "answer": "растојание поделено со релативната брзина",
+    "wrong": [
+      "брзина по растојание",
+      "време на возење",
+      "време за полнење"
+    ],
+    "explanation": "40 m при 10 m/s е 4 s.",
+    "en": {
+      "question": "Time to collision (TTC) is:",
+      "answer": "distance divided by relative speed",
+      "wrong": [
+        "speed times distance",
+        "travel time",
+        "charging time"
+      ],
+      "explanation": "40 m at 10 m/s is 4 s."
+    }
+  },
+  {
+    "category": "Сензори и обработка",
+    "question": "Лажно кочење (phantom braking) најчесто настанува кога системот:",
+    "answer": "погрешно протолкува сенка или мост како пречка",
+    "wrong": [
+      "остане без течност",
+      "има нови плочки",
+      "вози по дожд со бришачи"
+    ],
+    "explanation": "Компромис меѓу лажни и пропуштени аларми.",
+    "en": {
+      "question": "Phantom braking happens mostly when a system:",
+      "answer": "misreads a shadow or bridge as an obstacle",
+      "wrong": [
+        "runs out of fluid",
+        "has new pads",
+        "drives in rain with wipers on"
+      ],
+      "explanation": "It is a trade-off of false and missed alarms."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "Класичната CAN-магистрала има најголема брзина од:",
+    "answer": "1 Mbit/s",
+    "wrong": [
+      "1 Gbit/s",
+      "9 600 bit/s",
+      "100 Mbit/s"
+    ],
+    "explanation": "CAN FD достигнува и 5–8 Mbit/s.",
+    "en": {
+      "question": "Classic CAN has a maximum speed of:",
+      "answer": "1 Mbit/s",
+      "wrong": [
+        "1 Gbit/s",
+        "9,600 bit/s",
+        "100 Mbit/s"
+      ],
+      "explanation": "CAN FD reaches 5–8 Mbit/s."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "Кога два ECU истовремено праќаат на CAN, предност има:",
+    "answer": "пораката со помал идентификатор",
+    "wrong": [
+      "подолгата порака",
+      "поновиот ECU",
+      "пораката со поголем идентификатор"
+    ],
+    "explanation": "Доминантен бит 0.",
+    "en": {
+      "question": "When two ECUs send on CAN at once, priority goes to:",
+      "answer": "the message with the lower identifier",
+      "wrong": [
+        "the longer message",
+        "the newer ECU",
+        "the message with the higher identifier"
+      ],
+      "explanation": "Bit 0 is dominant."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "Зошто CAN користи два испреплетени проводника?",
+    "answer": "Диференцијалниот сигнал е отпорен на пречки",
+    "wrong": [
+      "Едниот е резервен за радио",
+      "За двојно поголем напон",
+      "За греење"
+    ],
+    "explanation": "Пречката се одзема на приемот.",
+    "en": {
+      "question": "Why does CAN use a twisted pair?",
+      "answer": "The differential signal resists interference",
+      "wrong": [
+        "One is a spare for the radio",
+        "To double the voltage",
+        "For heating"
+      ],
+      "explanation": "Noise cancels at the receiver."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "LIN-магистралата се користи за:",
+    "answer": "едноставни уреди како прозорци и огледала",
+    "wrong": [
+      "управување на ракети",
+      "видео од камери",
+      "полнење на батерија"
+    ],
+    "explanation": "Поевтина и побавна од CAN.",
+    "en": {
+      "question": "The LIN bus is used for:",
+      "answer": "simple devices such as windows and mirrors",
+      "wrong": [
+        "steering rockets",
+        "camera video",
+        "battery charging"
+      ],
+      "explanation": "It is cheaper and slower than CAN."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "Стандардот ISO 26262 се однесува на:",
+    "answer": "функционална безбедност на електрониката",
+    "wrong": [
+      "бои за каросерија",
+      "димензии на гуми",
+      "бензински пумпи"
+    ],
+    "explanation": "Нивоа ASIL од A до D.",
+    "en": {
+      "question": "The ISO 26262 standard concerns:",
+      "answer": "functional safety of electronics",
+      "wrong": [
+        "body paints",
+        "tyre sizes",
+        "petrol pumps"
+      ],
+      "explanation": "It has ASIL levels A to D."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "Според ISO 26262, најстрого ниво е:",
+    "answer": "ASIL D",
+    "wrong": [
+      "ASIL A",
+      "QM",
+      "ASIL B"
+    ],
+    "explanation": "На пример, за волан и кочници.",
+    "en": {
+      "question": "Under ISO 26262 the strictest level is:",
+      "answer": "ASIL D",
+      "wrong": [
+        "ASIL A",
+        "QM",
+        "ASIL B"
+      ],
+      "explanation": "For example, steering and brakes."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "„Софтверски дефинирано возило“ значи дека:",
+    "answer": "функциите се додаваат и менуваат со софтвер",
+    "wrong": [
+      "возилото нема хардвер",
+      "секој возач пишува код",
+      "нема мотор"
+    ],
+    "explanation": "Помалку, но помоќни централни компјутери.",
+    "en": {
+      "question": "A software-defined vehicle means that:",
+      "answer": "functions are added and changed by software",
+      "wrong": [
+        "the car has no hardware",
+        "every driver writes code",
+        "there is no engine"
+      ],
+      "explanation": "Fewer but stronger central computers."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "Систем од 48 V кај благ хибрид се користи бидејќи:",
+    "answer": "иста моќност бара 4 пати помала струја отколку на 12 V",
+    "wrong": [
+      "48 V е опасен напон",
+      "сијалиците светат посилно",
+      "гумите се полесни"
+    ],
+    "explanation": "P = U · I.",
+    "en": {
+      "question": "A 48 V mild hybrid system is used because:",
+      "answer": "the same power needs a quarter of the current of 12 V",
+      "wrong": [
+        "48 V is a dangerous voltage",
+        "bulbs shine brighter",
+        "tyres are lighter"
+      ],
+      "explanation": "P = U · I."
+    }
+  },
+  {
+    "category": "Електронска архитектура",
+    "question": "Напад на Jeep Cherokee во 2015 година покажа дека истражувачите можат:",
+    "answer": "од далечина да влијаат врз кочници и мотор",
+    "wrong": [
+      "да го претворат во електричен",
+      "да го следат само радиото",
+      "да ја сменат бојата"
+    ],
+    "explanation": "Повикани се 1,4 милиони возила.",
+    "en": {
+      "question": "The 2015 Jeep Cherokee hack showed researchers could:",
+      "answer": "remotely affect brakes and engine",
+      "wrong": [
+        "turn it electric",
+        "only listen to the radio",
+        "change its colour"
+      ],
+      "explanation": "1.4 million cars were recalled."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Сила на отпор: Cd = 0,3, A = 2,2 m², ρ = 1,2 kg/m³, v = 30 m/s. Колку изнесува приближно?",
+    "answer": "356 N",
+    "wrong": [
+      "713 N",
+      "119 N",
+      "1 069 N"
+    ],
+    "explanation": "½ · 1,2 · 900 · 0,66.",
+    "en": {
+      "question": "Drag force: Cd = 0.3, A = 2.2 m², ρ = 1.2 kg/m³, v = 30 m/s. What is it, approximately?",
+      "answer": "356 N",
+      "wrong": [
+        "713 N",
+        "119 N",
+        "1,069 N"
+      ],
+      "explanation": "½ · 1.2 · 900 · 0.66."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Колкава моќност троши тој отпор од 356 N при 30 m/s?",
+    "answer": "Околу 10,7 kW",
+    "wrong": [
+      "Околу 1,07 kW",
+      "Околу 107 kW",
+      "Околу 356 W"
+    ],
+    "explanation": "P = F · v.",
+    "en": {
+      "question": "What power does that 356 N of drag use at 30 m/s?",
+      "answer": "About 10.7 kW",
+      "wrong": [
+        "About 1.07 kW",
+        "About 107 kW",
+        "About 356 W"
+      ],
+      "explanation": "P = F · v."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Од 100 на 130 km/h отпорот на воздухот расте за:",
+    "answer": "околу 69%",
+    "wrong": [
+      "30%",
+      "15%",
+      "130%"
+    ],
+    "explanation": "1,3² = 1,69.",
+    "en": {
+      "question": "From 100 to 130 km/h air drag rises by:",
+      "answer": "about 69%",
+      "wrong": [
+        "30%",
+        "15%",
+        "130%"
+      ],
+      "explanation": "1.3² = 1.69."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Кој автомобил од 1996 година имаше рекорден Cd од 0,19?",
+    "answer": "General Motors EV1",
+    "wrong": [
+      "Ford Focus",
+      "VW Golf 3",
+      "Fiat Bravo"
+    ],
+    "explanation": "Електричен двосед.",
+    "en": {
+      "question": "Which 1996 car had a record Cd of 0.19?",
+      "answer": "General Motors EV1",
+      "wrong": [
+        "Ford Focus",
+        "VW Golf 3",
+        "Fiat Bravo"
+      ],
+      "explanation": "An electric two-seater."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Зошто крајот на лимузина е често нагло пресечен (Камов завршеток)?",
+    "answer": "Дава речиси ист отпор како долга капка, а е пократок",
+    "wrong": [
+      "За повеќе место за антена",
+      "За посилен звук",
+      "За да се види издувот"
+    ],
+    "explanation": "Именуван по Вунибалд Кам.",
+    "en": {
+      "question": "Why do many cars end in a cut-off tail (Kammback)?",
+      "answer": "It has nearly the drag of a long teardrop but is shorter",
+      "wrong": [
+        "To fit an aerial",
+        "For a louder sound",
+        "To show the exhaust"
+      ],
+      "explanation": "It is named after Wunibald Kamm."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Аеродинамичката сила надолу (downforce) расте со:",
+    "answer": "квадратот на брзината",
+    "wrong": [
+      "брзината линеарно",
+      "коренот на брзината",
+      "тежината на возачот"
+    ],
+    "explanation": "Затоа помага дури во брзи кривини.",
+    "en": {
+      "question": "Downforce grows with:",
+      "answer": "the square of speed",
+      "wrong": [
+        "speed, linearly",
+        "the square root of speed",
+        "the driver's weight"
+      ],
+      "explanation": "So it helps only in fast bends."
+    }
+  },
+  {
+    "category": "Аеродинамика",
+    "question": "Главна цена за поголема сила надолу обично е:",
+    "answer": "поголем отпор на воздухот",
+    "wrong": [
+      "помало триење на гумите",
+      "помала маса на возилото",
+      "послабо ладење на кабината"
+    ],
+    "explanation": "Затоа крилата се нагодуваат според патеката.",
+    "en": {
+      "question": "The usual price of more downforce is:",
+      "answer": "more air drag",
+      "wrong": [
+        "less tyre grip",
+        "a lower car mass",
+        "weaker cabin cooling"
+      ],
+      "explanation": "So wings are tuned to the track."
+    }
+  },
+  {
+    "category": "Материјали и производство",
+    "question": "Густината на алуминиумот е 2,7 g/cm³, а на челикот 7,8 g/cm³. Дел со ист волумен од алуминиум е полесен за околу:",
+    "answer": "65%",
+    "wrong": [
+      "35%",
+      "50%",
+      "27%"
+    ],
+    "explanation": "1 − 2,7 : 7,8.",
+    "en": {
+      "question": "Aluminium has a density of 2.7 g/cm³ and steel 7.8 g/cm³. A part of equal volume in aluminium is lighter by about:",
+      "answer": "65%",
+      "wrong": [
+        "35%",
+        "50%",
+        "27%"
+      ],
+      "explanation": "1 − 2.7 ÷ 7.8."
+    }
+  },
+  {
+    "category": "Материјали и производство",
+    "question": "Зошто алуминиумски дел обично се прави подебел од челичен?",
+    "answer": "Има околу трипати помал модул на еластичност",
+    "wrong": [
+      "Побрзо се бојадисува кога е дебел",
+      "Тенок алуминиум гори на сонце",
+      "Прописот бара иста маса"
+    ],
+    "explanation": "Инаку би се свиткувал повеќе.",
+    "en": {
+      "question": "Why is an aluminium part usually made thicker than a steel one?",
+      "answer": "Its elastic modulus is about three times lower",
+      "wrong": [
+        "Thick parts are quicker to paint",
+        "Thin aluminium burns in sunlight",
+        "The law requires equal mass"
+      ],
+      "explanation": "Otherwise it would flex more."
+    }
+  },
+  {
+    "category": "Материјали и производство",
+    "question": "Топло пресуван борен челик (околу 1 500 MPa) се користи за:",
+    "answer": "Б-столбови и прагови",
+    "wrong": [
+      "издувни цевки",
+      "решетка на радијатор",
+      "капаци на мотор"
+    ],
+    "explanation": "Го чува просторот околу патниците.",
+    "en": {
+      "question": "Hot-stamped boron steel (about 1,500 MPa) is used for:",
+      "answer": "B-pillars and sills",
+      "wrong": [
+        "exhaust pipes",
+        "radiator grilles",
+        "engine covers"
+      ],
+      "explanation": "It protects the space around occupants."
+    }
+  },
+  {
+    "category": "Материјали и производство",
+    "question": "Кај јаглеродните композити улогата на смолата е да:",
+    "answer": "ги држи влакната и го пренесува товарот меѓу нив",
+    "wrong": [
+      "спроведува струја до моторот",
+      "ги топи влакната при возење",
+      "го зголеми процентот на метал"
+    ],
+    "explanation": "Влакната ја носат главната сила.",
+    "en": {
+      "question": "In carbon composites the resin's role is to:",
+      "answer": "hold the fibres and pass load between them",
+      "wrong": [
+        "carry current to the engine",
+        "melt the fibres while driving",
+        "raise the metal content"
+      ],
+      "explanation": "The fibres carry the main force."
+    }
+  },
+  {
+    "category": "Материјали и производство",
+    "question": "Каросерија од споени алуминиумски профили („space frame“) прва масовно ја примени:",
+    "answer": "Audi A8",
+    "wrong": [
+      "VW Golf",
+      "Fiat Panda",
+      "Renault Clio"
+    ],
+    "explanation": "Во 1994 година.",
+    "en": {
+      "question": "An aluminium space frame body was first used in volume by the:",
+      "answer": "Audi A8",
+      "wrong": [
+        "VW Golf",
+        "Fiat Panda",
+        "Renault Clio"
+      ],
+      "explanation": "In 1994."
+    }
+  },
+  {
+    "category": "Материјали и производство",
+    "question": "„Гигалиење“ (gigacasting) значи:",
+    "answer": "леење голем дел од шасијата во едно парче",
+    "wrong": [
+      "леење милијарда мали завртки",
+      "печатење на бојата со ласер",
+      "спојување лимови со нитни"
+    ],
+    "explanation": "Го намалува бројот на делови.",
+    "en": {
+      "question": "Gigacasting means:",
+      "answer": "casting a large section of the car in one piece",
+      "wrong": [
+        "casting a billion small screws",
+        "printing paint with a laser",
+        "joining sheets with rivets"
+      ],
+      "explanation": "It reduces the number of parts."
+    }
+  },
+  {
+    "category": "Материјали и производство",
+    "question": "Зошто алуминиум и челик не се спојуваат директно без заштита?",
+    "answer": "Во влага настанува галванска корозија",
+    "wrong": [
+      "Се привлекуваат како магнети",
+      "Челикот го топи алуминиумот на студ",
+      "Спојот станува проѕирен"
+    ],
+    "explanation": "Се користат лепак и облоги.",
+    "en": {
+      "question": "Why are aluminium and steel not joined directly without protection?",
+      "answer": "Galvanic corrosion occurs in moisture",
+      "wrong": [
+        "They attract like magnets",
+        "Cold steel melts aluminium",
+        "The joint turns transparent"
+      ],
+      "explanation": "Adhesives and coatings are used."
+    }
+  },
+  {
+    "category": "Безбедност при судир",
+    "question": "Возило удира со 15 m/s, а зоната на деформација е 0,6 m. Колкаво е средното забавување?",
+    "answer": "Околу 188 m/s²",
+    "wrong": [
+      "Околу 25 m/s²",
+      "Околу 375 m/s²",
+      "Околу 9 m/s²"
+    ],
+    "explanation": "225 : (2 · 0,6).",
+    "en": {
+      "question": "A car hits at 15 m/s with a 0.6 m crumple zone. What is the average deceleration?",
+      "answer": "About 188 m/s²",
+      "wrong": [
+        "About 25 m/s²",
+        "About 375 m/s²",
+        "About 9 m/s²"
+      ],
+      "explanation": "225 ÷ (2 · 0.6)."
+    }
+  },
+  {
+    "category": "Безбедност при судир",
+    "question": "Ако зоната на деформација е двојно подолга, средното забавување е:",
+    "answer": "преполовено",
+    "wrong": [
+      "двојно поголемо",
+      "исто",
+      "четирипати помало"
+    ],
+    "explanation": "a = v² : 2s.",
+    "en": {
+      "question": "If the crumple zone is twice as long, average deceleration is:",
+      "answer": "halved",
+      "wrong": [
+        "doubled",
+        "the same",
+        "a quarter"
+      ],
+      "explanation": "a = v² ÷ 2s."
+    }
+  },
+  {
+    "category": "Безбедност при судир",
+    "question": "Ограничувачот на сила кај појасот:",
+    "answer": "контролирано го попушта појасот за да не ги повреди градите",
+    "wrong": [
+      "го заклучува појасот за секогаш",
+      "го скратува појасот по судирот",
+      "ја мери брзината на возилото"
+    ],
+    "explanation": "Работи по предзатегнувачот.",
+    "en": {
+      "question": "A seat belt load limiter:",
+      "answer": "lets the belt out in a controlled way to spare the chest",
+      "wrong": [
+        "locks the belt for ever",
+        "shortens the belt after a crash",
+        "measures the car's speed"
+      ],
+      "explanation": "It works after the pretensioner."
+    }
+  },
+  {
+    "category": "Безбедност при судир",
+    "question": "Двостепеното воздушно перниче ја менува силата според:",
+    "answer": "јачината на судирот и патникот",
+    "wrong": [
+      "бојата на седиштето",
+      "нивото на гориво",
+      "надворешната светлина"
+    ],
+    "explanation": "Послабо полнење при полесен судир.",
+    "en": {
+      "question": "A dual-stage airbag varies its force by:",
+      "answer": "crash severity and the occupant",
+      "wrong": [
+        "the seat's colour",
+        "the fuel level",
+        "outside light"
+      ],
+      "explanation": "It inflates more gently in lighter crashes."
+    }
+  },
+  {
+    "category": "Безбедност при судир",
+    "question": "Кај тестот со мало преклопување (small overlap) возилото удира со приближно:",
+    "answer": "25% од ширината",
+    "wrong": [
+      "50% од ширината",
+      "75% од ширината",
+      "целата ширина"
+    ],
+    "explanation": "IIHS го воведе во 2012 година.",
+    "en": {
+      "question": "In the small overlap test the car strikes with about:",
+      "answer": "25% of its width",
+      "wrong": [
+        "50% of its width",
+        "75% of its width",
+        "its full width"
+      ],
+      "explanation": "IIHS introduced it in 2012."
+    }
+  },
+  {
+    "category": "Безбедност при судир",
+    "question": "Активната хауба ги штити пешаците така што:",
+    "answer": "се крева и создава простор над моторот",
+    "wrong": [
+      "се отвора кон возачот",
+      "станува магнетна",
+      "испушта вода"
+    ],
+    "explanation": "Главата удира во помек дел.",
+    "en": {
+      "question": "An active bonnet protects pedestrians because it:",
+      "answer": "lifts and makes space above the engine",
+      "wrong": [
+        "opens towards the driver",
+        "becomes magnetic",
+        "sprays water"
+      ],
+      "explanation": "The head hits a softer area."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Поимот ODD кај автоматското возење опишува:",
+    "answer": "услови во кои системот смее да работи",
+    "wrong": [
+      "број на врати",
+      "вид батерија",
+      "код на грешка"
+    ],
+    "explanation": "На пример, само автопат и суво време.",
+    "en": {
+      "question": "In automated driving, ODD describes:",
+      "answer": "the conditions in which the system may operate",
+      "wrong": [
+        "the number of doors",
+        "a battery type",
+        "a fault code"
+      ],
+      "explanation": "For example, motorways in dry weather only."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Според SAE, клучната разлика меѓу ниво 2 и ниво 3 е:",
+    "answer": "кој ја надгледува околината",
+    "wrong": [
+      "колку камери има",
+      "видот на моторот",
+      "највисоката брзина"
+    ],
+    "explanation": "На ниво 3 тоа го прави системот.",
+    "en": {
+      "question": "Under SAE, the key difference between levels 2 and 3 is:",
+      "answer": "who monitors the surroundings",
+      "wrong": [
+        "how many cameras there are",
+        "the engine type",
+        "the top speed"
+      ],
+      "explanation": "At level 3 the system does."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Тимот на Станфорд со возилото Stanley победи во 2005 година на:",
+    "answer": "DARPA Grand Challenge",
+    "wrong": [
+      "Ле Ман",
+      "рели Дакар",
+      "Инди 500"
+    ],
+    "explanation": "212 km низ пустина без возач.",
+    "en": {
+      "question": "Stanford's car Stanley won in 2005 the:",
+      "answer": "DARPA Grand Challenge",
+      "wrong": [
+        "Le Mans 24 Hours",
+        "Dakar Rally",
+        "Indy 500"
+      ],
+      "explanation": "212 km of desert with no driver."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Mercedes Drive Pilot е познат како прв меѓународно одобрен систем на:",
+    "answer": "ниво 3",
+    "wrong": [
+      "ниво 1",
+      "ниво 5",
+      "ниво 0"
+    ],
+    "explanation": "Одобрен во Германија кон крајот на 2021 година.",
+    "en": {
+      "question": "Mercedes Drive Pilot is known as the first internationally approved system at:",
+      "answer": "level 3",
+      "wrong": [
+        "level 1",
+        "level 5",
+        "level 0"
+      ],
+      "explanation": "It was approved in Germany in late 2021."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "SLAM кај роботите и возилата значи:",
+    "answer": "истовремено одредување положба и изработка на мапа",
+    "wrong": [
+      "нагло кочење со сите тркала",
+      "лизгање на леден асфалт",
+      "сигнал за слаба батерија"
+    ],
+    "explanation": "Simultaneous localisation and mapping.",
+    "en": {
+      "question": "SLAM in robots and vehicles means:",
+      "answer": "locating yourself while building a map",
+      "wrong": [
+        "hard braking with all wheels",
+        "sliding on icy asphalt",
+        "a weak battery signal"
+      ],
+      "explanation": "Simultaneous localisation and mapping."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Зошто на автономно возило му е потребен RTK-GPS наместо обичен?",
+    "answer": "Дава точност од неколку сантиметри",
+    "wrong": [
+      "Работи без сателити",
+      "Ги препознава пешаците",
+      "Го заменува воланот"
+    ],
+    "explanation": "Обичниот греши и неколку метри.",
+    "en": {
+      "question": "Why might an autonomous car use RTK GPS rather than ordinary GPS?",
+      "answer": "It is accurate to a few centimetres",
+      "wrong": [
+        "It works without satellites",
+        "It recognises pedestrians",
+        "It replaces the steering wheel"
+      ],
+      "explanation": "Ordinary GPS can be metres off."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "„Редок случај“ (edge case) во обуката на автономно возило е:",
+    "answer": "необична ситуација што ретко се среќава во податоците",
+    "wrong": [
+      "крај на патот",
+      "судир со работ на тротоар",
+      "најчестата ситуација"
+    ],
+    "explanation": "На пример, коњ на автопат.",
+    "en": {
+      "question": "An edge case in training an autonomous car is:",
+      "answer": "an unusual situation rarely seen in the data",
+      "wrong": [
+        "the end of the road",
+        "hitting a kerb",
+        "the most common situation"
+      ],
+      "explanation": "For example, a horse on a motorway."
+    }
+  },
+  {
+    "category": "Автоматско возење",
+    "question": "Детектор препознал 90 од 100 пешаци и дал 10 лажни аларми. Колкав е одѕивот (recall)?",
+    "answer": "90%",
+    "wrong": [
+      "82%",
+      "10%",
+      "100%"
+    ],
+    "explanation": "Прецизноста е исто 90 : 100.",
+    "en": {
+      "question": "A detector found 90 of 100 pedestrians and gave 10 false alarms. What is its recall?",
+      "answer": "90%",
+      "wrong": [
+        "82%",
+        "10%",
+        "100%"
+      ],
+      "explanation": "Precision is also 90 ÷ 100."
+    }
+  },
+  {
+    "category": "Управување и потпирање",
+    "question": "Управување и со задните тркала при мала брзина:",
+    "answer": "ги врти спротивно од предните и го намалува кругот на вртење",
+    "wrong": [
+      "ги врти во иста насока за стабилност",
+      "ги кочи наизменично",
+      "ги подига од патот"
+    ],
+    "explanation": "При голема брзина се вртат во иста насока.",
+    "en": {
+      "question": "Rear-wheel steering at low speed:",
+      "answer": "turns them opposite to the front, tightening the circle",
+      "wrong": [
+        "turns them the same way for stability",
+        "brakes them in turn",
+        "lifts them off the road"
+      ],
+      "explanation": "At high speed they turn the same way."
+    }
+  },
+  {
+    "category": "Управување и потпирање",
+    "question": "„Steer-by-wire“ значи дека меѓу воланот и тркалата:",
+    "answer": "нема механичка врска при нормална работа",
+    "wrong": [
+      "има челично јаже",
+      "има ланец",
+      "има двојна колона"
+    ],
+    "explanation": "Infiniti Q50 го понуди во 2013 година.",
+    "en": {
+      "question": "Steer-by-wire means that between the wheel and road wheels:",
+      "answer": "there is no mechanical link in normal use",
+      "wrong": [
+        "there is a steel rope",
+        "there is a chain",
+        "there is a double column"
+      ],
+      "explanation": "The Infiniti Q50 offered it in 2013."
+    }
+  },
+  {
+    "category": "Управување и потпирање",
+    "question": "Магнетореолошките амортизери ја менуваат тврдоста со:",
+    "answer": "магнетно поле што ја згуснува течноста",
+    "wrong": [
+      "загревање на пружината",
+      "притисок во гумите",
+      "тежина на багажот"
+    ],
+    "explanation": "Реагираат за милисекунди.",
+    "en": {
+      "question": "Magnetorheological dampers change stiffness by:",
+      "answer": "a magnetic field that thickens the fluid",
+      "wrong": [
+        "heating the spring",
+        "tyre pressure",
+        "luggage weight"
+      ],
+      "explanation": "They react within milliseconds."
+    }
+  },
+  {
+    "category": "Управување и потпирање",
+    "question": "„Torque vectoring“ означува:",
+    "answer": "насочено делење на моментот меѓу левото и десното тркало",
+    "wrong": [
+      "мерење на моментот во сервис",
+      "намалување на вртежите во место",
+      "цртање стрелки на екранот"
+    ],
+    "explanation": "Му помага на возилото да влезе во кривина.",
+    "en": {
+      "question": "Torque vectoring means:",
+      "answer": "actively splitting torque between left and right wheels",
+      "wrong": [
+        "measuring torque in a workshop",
+        "lowering idle speed",
+        "drawing arrows on the screen"
+      ],
+      "explanation": "It helps the car turn in."
+    }
+  },
+  {
+    "category": "Управување и потпирање",
+    "question": "При „brake-by-wire“ кај хибрид педалот прво најчесто активира:",
+    "answer": "рекуперација со електромоторот",
+    "wrong": [
+      "рачна кочница",
+      "воздушни перничиња",
+      "ладење на кабината"
+    ],
+    "explanation": "Дисковите се вклучуваат при посилно кочење.",
+    "en": {
+      "question": "With brake-by-wire in a hybrid, the pedal usually first triggers:",
+      "answer": "regeneration by the electric motor",
+      "wrong": [
+        "the handbrake",
+        "the airbags",
+        "cabin cooling"
+      ],
+      "explanation": "The discs join in under harder braking."
+    }
+  }
+]

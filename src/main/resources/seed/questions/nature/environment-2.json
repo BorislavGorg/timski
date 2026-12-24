@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Отпад",
+    "question": "Што значи кратенката PET на пластични шишиња?",
+    "answer": "Полиетилен терефталат",
+    "wrong": [
+      "Пластика за еднократна употреба",
+      "Полипропилен тврд",
+      "Чист еластичен термопласт"
+    ],
+    "explanation": "Ознаката е број 1.",
+    "en": {
+      "question": "What does PET on plastic bottles stand for?",
+      "answer": "Polyethylene terephthalate",
+      "wrong": [
+        "Plastic for single use",
+        "Hard polypropylene",
+        "Pure elastic thermoplastic"
+      ],
+      "explanation": "Its code is number 1."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Електронскиот отпад е проблем бидејќи содржи:",
+    "answer": "тешки метали како олово и жива",
+    "wrong": [
+      "премногу хартија",
+      "свежа трева",
+      "сол"
+    ],
+    "explanation": "Но и злато и бакар што може да се извлечат.",
+    "en": {
+      "question": "Electronic waste is a problem because it contains:",
+      "answer": "heavy metals such as lead and mercury",
+      "wrong": [
+        "too much paper",
+        "living grass",
+        "salt"
+      ],
+      "explanation": "It also has gold and copper to recover."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Што е микропластика?",
+    "answer": "Парчиња пластика помали од 5 mm",
+    "wrong": [
+      "Најтенка пластична кеса",
+      "Пластика од растенија",
+      "Играчки за деца"
+    ],
+    "explanation": "Најдена е и во морска сол и во крв.",
+    "en": {
+      "question": "What are microplastics?",
+      "answer": "Plastic pieces under 5 mm",
+      "wrong": [
+        "The thinnest plastic bag",
+        "Plastic from plants",
+        "Children's toys"
+      ],
+      "explanation": "They are found in sea salt and in blood."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Процедната вода од депонија е опасна бидејќи:",
+    "answer": "може да ја загади подземната вода",
+    "wrong": [
+      "ја лади почвата",
+      "создава виножито",
+      "ги суши реките"
+    ],
+    "explanation": "Затоа модерните депонии имаат непропусна подлога.",
+    "en": {
+      "question": "Landfill leachate is dangerous because it:",
+      "answer": "can pollute groundwater",
+      "wrong": [
+        "cools the soil",
+        "makes rainbows",
+        "dries up rivers"
+      ],
+      "explanation": "So modern landfills have sealed liners."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Кој гас создава депонијата кога органскиот отпад се распаѓа без воздух?",
+    "answer": "Метан",
+    "wrong": [
+      "Кислород",
+      "Хелиум",
+      "Неон"
+    ],
+    "explanation": "Може да се собира за енергија.",
+    "en": {
+      "question": "Which gas forms when organic waste rots without air in a landfill?",
+      "answer": "Methane",
+      "wrong": [
+        "Oxygen",
+        "Helium",
+        "Neon"
+      ],
+      "explanation": "It can be collected for energy."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Кружна економија значи дека производите:",
+    "answer": "се поправаат и повторно се користат",
+    "wrong": [
+      "се продаваат само во круг",
+      "се фрлаат по една употреба",
+      "се прават тркалезни"
+    ],
+    "explanation": "Наместо „земи, направи, фрли“.",
+    "en": {
+      "question": "In a circular economy, products are:",
+      "answer": "repaired and reused",
+      "wrong": [
+        "sold only locally",
+        "thrown away after one use",
+        "made round"
+      ],
+      "explanation": "Instead of \"take, make, dispose\"."
+    }
+  },
+  {
+    "category": "Отпад",
+    "question": "Зошто не секоја пластика може да се рециклира заедно?",
+    "answer": "Различните видови имаат различен состав",
+    "wrong": [
+      "Сите се исти",
+      "Премногу се шарени",
+      "Преголеми се"
+    ],
+    "explanation": "Затоа има ознаки од 1 до 7.",
+    "en": {
+      "question": "Why can't all plastics be recycled together?",
+      "answer": "Different types have different composition",
+      "wrong": [
+        "They are all the same",
+        "They are too colourful",
+        "They are too large"
+      ],
+      "explanation": "That is why there are codes 1 to 7."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Што значи PM2,5?",
+    "answer": "Честички помали од 2,5 микрометри",
+    "wrong": [
+      "2,5 проценти метан",
+      "2,5 метри височина",
+      "2,5 милибари"
+    ],
+    "explanation": "Влегуваат длабоко во белите дробови.",
+    "en": {
+      "question": "What does PM2.5 mean?",
+      "answer": "Particles smaller than 2.5 micrometres",
+      "wrong": [
+        "2.5 per cent methane",
+        "2.5 metres of height",
+        "2.5 millibars"
+      ],
+      "explanation": "They reach deep into the lungs."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Кои се главните извори на зимско загадување во Скопје?",
+    "answer": "Греење на дрва, сообраќај и индустрија",
+    "wrong": [
+      "Полен и цвеќиња",
+      "Морска сол",
+      "Вулкани"
+    ],
+    "explanation": "Инверзијата го задржува во котлината.",
+    "en": {
+      "question": "What are the main sources of Skopje's winter smog?",
+      "answer": "Wood heating, traffic and industry",
+      "wrong": [
+        "Pollen and flowers",
+        "Sea salt",
+        "Volcanoes"
+      ],
+      "explanation": "Inversions trap it in the valley."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Озонот е корисен во стратосферата, а при земја:",
+    "answer": "штети на белите дробови и растенијата",
+    "wrong": [
+      "го гради јагленот",
+      "е сосема безопасен",
+      "служи за дишење"
+    ],
+    "explanation": "Летен смог.",
+    "en": {
+      "question": "Ozone is useful in the stratosphere, but near the ground it:",
+      "answer": "harms lungs and plants",
+      "wrong": [
+        "builds coal",
+        "is quite harmless",
+        "is good to breathe"
+      ],
+      "explanation": "It is summer smog."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Кои хемикалии ја оштетиле озонската обвивка?",
+    "answer": "Фреоните (CFC)",
+    "wrong": [
+      "Кислородот",
+      "Готварската сол",
+      "Шеќерот"
+    ],
+    "explanation": "Се користеле во фрижидери и спрејови.",
+    "en": {
+      "question": "Which chemicals damaged the ozone layer?",
+      "answer": "CFCs (freons)",
+      "wrong": [
+        "Oxygen",
+        "Table salt",
+        "Sugar"
+      ],
+      "explanation": "They were used in fridges and sprays."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Кој договор од 1987 година ги ограничи хемикалиите што го уништуваат озонот?",
+    "answer": "Монтреалскиот протокол",
+    "wrong": [
+      "Договорот од Париз",
+      "Протоколот од Кјото",
+      "Мастришкиот договор"
+    ],
+    "explanation": "Озонската обвивка се обновува.",
+    "en": {
+      "question": "Which 1987 treaty limited ozone-destroying chemicals?",
+      "answer": "The Montreal Protocol",
+      "wrong": [
+        "The Paris Agreement",
+        "The Kyoto Protocol",
+        "The Maastricht Treaty"
+      ],
+      "explanation": "The ozone layer is recovering."
+    }
+  },
+  {
+    "category": "Воздух",
+    "question": "Главна причина за кисели дождови е:",
+    "answer": "сулфур диоксид од согорување јаглен",
+    "wrong": [
+      "лимон во облаци",
+      "морска сол",
+      "пепел од дрва"
+    ],
+    "explanation": "Содејствува и азотен оксид.",
+    "en": {
+      "question": "The main cause of acid rain is:",
+      "answer": "sulfur dioxide from burning coal",
+      "wrong": [
+        "lemon in clouds",
+        "sea salt",
+        "wood ash"
+      ],
+      "explanation": "Nitrogen oxides also contribute."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Еутрофикација на езеро настанува поради:",
+    "answer": "премногу азот и фосфор од ѓубрива",
+    "wrong": [
+      "премногу риби",
+      "ладна вода",
+      "бистра вода"
+    ],
+    "explanation": "Алгите се множат, а потоа недостига кислород.",
+    "en": {
+      "question": "Eutrophication of a lake is caused by:",
+      "answer": "too much nitrogen and phosphorus from fertiliser",
+      "wrong": [
+        "too many fish",
+        "cold water",
+        "clear water"
+      ],
+      "explanation": "Algae bloom and then oxygen runs out."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Што покажува малку растворен кислород во река?",
+    "answer": "Дека водата е загадена",
+    "wrong": [
+      "Дека е чиста",
+      "Дека е солена",
+      "Дека е длабока"
+    ],
+    "explanation": "Рибите не може да дишат.",
+    "en": {
+      "question": "What does low dissolved oxygen in a river suggest?",
+      "answer": "That it is polluted",
+      "wrong": [
+        "That it is clean",
+        "That it is salty",
+        "That it is deep"
+      ],
+      "explanation": "Fish cannot breathe."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Во кој степен од прочистувањето на отпадна вода работат бактерии?",
+    "answer": "Во биолошкиот",
+    "wrong": [
+      "Во решетката",
+      "Во цевката",
+      "Во бојлерот"
+    ],
+    "explanation": "Го разградуваат органскиот отпад.",
+    "en": {
+      "question": "In which stage of sewage treatment do bacteria work?",
+      "answer": "The biological stage",
+      "wrong": [
+        "The screening stage",
+        "The pumping stage",
+        "The heating stage"
+      ],
+      "explanation": "They break down organic waste."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Каде во домаќинството оди најмногу вода обично?",
+    "answer": "Туш и тоалет",
+    "wrong": [
+      "Пиење",
+      "Миење јаболка",
+      "Правење кафе"
+    ],
+    "explanation": "Затоа помагаат штедливи казанчиња.",
+    "en": {
+      "question": "Where does most household water usually go?",
+      "answer": "Shower and toilet",
+      "wrong": [
+        "Drinking",
+        "Washing apples",
+        "Making coffee"
+      ],
+      "explanation": "So low-flush toilets help."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Приближно колку вода е потребна за производство на 1 kg говедско месо?",
+    "answer": "15 000 литри",
+    "wrong": [
+      "15 литри",
+      "150 литри",
+      "1 500 000 литри"
+    ],
+    "explanation": "Вклучува и храна за животните.",
+    "en": {
+      "question": "About how much water does it take to produce 1 kg of beef?",
+      "answer": "15,000 litres",
+      "wrong": [
+        "15 litres",
+        "150 litres",
+        "1,500,000 litres"
+      ],
+      "explanation": "It includes growing the feed."
+    }
+  },
+  {
+    "category": "Вода",
+    "question": "Што е „воден отпечаток“?",
+    "answer": "Вкупна вода потрошена за производ или човек",
+    "wrong": [
+      "Трага од стапало на плажа",
+      "Мапа на реки",
+      "Знак на хартија"
+    ],
+    "explanation": "Вклучува и скриена вода.",
+    "en": {
+      "question": "What is a \"water footprint\"?",
+      "answer": "All the water used for a product or person",
+      "wrong": [
+        "A footprint on a beach",
+        "A river map",
+        "A mark on paper"
+      ],
+      "explanation": "It includes hidden water."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Приближно колкава била концентрацијата на CO₂ пред индустријализацијата?",
+    "answer": "280 ppm",
+    "wrong": [
+      "420 ppm",
+      "100 ppm",
+      "1 000 ppm"
+    ],
+    "explanation": "Денес е над 420 ppm.",
+    "en": {
+      "question": "What was the approximate CO₂ level before industrialisation?",
+      "answer": "280 ppm",
+      "wrong": [
+        "420 ppm",
+        "100 ppm",
+        "1,000 ppm"
+      ],
+      "explanation": "It is now above 420 ppm."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Парискиот договор од 2015 година има цел затоплувањето да биде:",
+    "answer": "многу под 2 °C, по можност 1,5 °C",
+    "wrong": [
+      "под 5 °C",
+      "точно 3 °C",
+      "под 0,1 °C"
+    ],
+    "explanation": "Во споредба со прединдустрискиот период.",
+    "en": {
+      "question": "The 2015 Paris Agreement aims to keep warming:",
+      "answer": "well below 2 °C, ideally 1.5 °C",
+      "wrong": [
+        "below 5 °C",
+        "at exactly 3 °C",
+        "below 0.1 °C"
+      ],
+      "explanation": "Compared with pre-industrial times."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Јаглероден отпечаток е:",
+    "answer": "количеството стакленички гасови што ги предизвикуваме",
+    "wrong": [
+      "трага од јаглен на под",
+      "тежина на човек",
+      "број на дрвја во двор"
+    ],
+    "explanation": "Се изразува во тони CO₂-еквивалент.",
+    "en": {
+      "question": "A carbon footprint is:",
+      "answer": "the greenhouse gases we cause",
+      "wrong": [
+        "a coal mark on the floor",
+        "a person's weight",
+        "the number of trees in a yard"
+      ],
+      "explanation": "It is given in tonnes of CO₂ equivalent."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Кој сектор испушта најмногу стакленички гасови во светот?",
+    "answer": "Производство на енергија",
+    "wrong": [
+      "Туризам",
+      "Рибарство",
+      "Образование"
+    ],
+    "explanation": "Најмногу од јаглен, нафта и гас.",
+    "en": {
+      "question": "Which sector emits the most greenhouse gases worldwide?",
+      "answer": "Energy production",
+      "wrong": [
+        "Tourism",
+        "Fishing",
+        "Education"
+      ],
+      "explanation": "Mostly from coal, oil and gas."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Зошто морското ниво се крева?",
+    "answer": "Се топи копнен мраз и топлата вода се шири",
+    "wrong": [
+      "Има повеќе бродови",
+      "Рибите се размножуваат",
+      "Месечината е поблиску"
+    ],
+    "explanation": "Двете причини се слично важни.",
+    "en": {
+      "question": "Why is the sea level rising?",
+      "answer": "Land ice melts and warm water expands",
+      "wrong": [
+        "There are more ships",
+        "Fish multiply",
+        "The Moon is nearer"
+      ],
+      "explanation": "Both causes matter."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Белеењето на коралите е предизвикано главно од:",
+    "answer": "потопла вода",
+    "wrong": [
+      "ноќна темнина",
+      "премногу риби",
+      "мраз"
+    ],
+    "explanation": "Ги губат алгите што ги хранат.",
+    "en": {
+      "question": "Coral bleaching is mainly caused by:",
+      "answer": "warmer water",
+      "wrong": [
+        "darkness at night",
+        "too many fish",
+        "ice"
+      ],
+      "explanation": "They lose the algae that feed them."
+    }
+  },
+  {
+    "category": "Климатски промени",
+    "question": "Кои човечки дејности испуштаат многу метан?",
+    "answer": "Сточарство, ориз и фосилни горива",
+    "wrong": [
+      "Сончеви панели",
+      "Велосипеди",
+      "Ветерни паркови"
+    ],
+    "explanation": "Метанот е посилен од CO₂.",
+    "en": {
+      "question": "Which human activities emit much methane?",
+      "answer": "Livestock, rice and fossil fuels",
+      "wrong": [
+        "Solar panels",
+        "Bicycles",
+        "Wind farms"
+      ],
+      "explanation": "Methane is stronger than CO₂."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Која е маната на сончевата и ветерната енергија?",
+    "answer": "Не се секогаш достапни",
+    "wrong": [
+      "Испуштаат многу CO₂",
+      "Го трошат Сонцето",
+      "Бараат јаглен"
+    ],
+    "explanation": "Затоа е потребно складирање.",
+    "en": {
+      "question": "What is a drawback of solar and wind power?",
+      "answer": "They are not always available",
+      "wrong": [
+        "They emit a lot of CO₂",
+        "They use up the Sun",
+        "They need coal"
+      ],
+      "explanation": "So storage is needed."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Кое фосилно гориво испушта најмногу CO₂ за иста енергија?",
+    "answer": "Јаглен",
+    "wrong": [
+      "Природен гас",
+      "Бензин",
+      "Пропан"
+    ],
+    "explanation": "Гасот испушта приближно половина.",
+    "en": {
+      "question": "Which fossil fuel emits the most CO₂ per unit of energy?",
+      "answer": "Coal",
+      "wrong": [
+        "Natural gas",
+        "Petrol",
+        "Propane"
+      ],
+      "explanation": "Gas emits about half as much."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Која термоелектрана на лигнит е најголема во Македонија?",
+    "answer": "РЕК Битола",
+    "wrong": [
+      "„Шпилје“",
+      "„Козјак“",
+      "„Богданци“"
+    ],
+    "explanation": "Богданци е ветерен парк.",
+    "en": {
+      "question": "Which is Macedonia's largest lignite power plant?",
+      "answer": "REK Bitola",
+      "wrong": [
+        "Špilje",
+        "Kozjak",
+        "Bogdanci"
+      ],
+      "explanation": "Bogdanci is a wind farm."
+    }
+  },
+  {
+    "category": "Енергија",
+    "question": "Енергетска класа А на фрижидер значи дека:",
+    "answer": "троши малку струја",
+    "wrong": [
+      "е најголем",
+      "е скап за поправка",
+      "работи без струја"
+    ],
+    "explanation": "Скалата оди до G.",
+    "en": {
+      "question": "Energy class A on a fridge means it:",
+      "answer": "uses little electricity",
+      "wrong": [
+        "is the largest",
+        "is hard to repair",
+        "works without power"
+      ],
+      "explanation": "The scale runs to G."
+    }
+  },
+  {
+    "category": "Биодиверзитет",
+    "question": "Што е инвазивен вид?",
+    "answer": "Внесен вид што им штети на домашните",
+    "wrong": [
+      "Вид што лета",
+      "Секој голем грабливец",
+      "Вид од зоолошка"
+    ],
+    "explanation": "На пример, багремот или нилскиот костур.",
+    "en": {
+      "question": "What is an invasive species?",
+      "answer": "An introduced species that harms native ones",
+      "wrong": [
+        "A flying species",
+        "Any large predator",
+        "A zoo species"
+      ],
+      "explanation": "For example the Nile perch."
+    }
+  },
+  {
+    "category": "Биодиверзитет",
+    "question": "Која е најголемата закана за дивите видови?",
+    "answer": "Губење на живеалиштата",
+    "wrong": [
+      "Премногу дожд",
+      "Полна Месечина",
+      "Зоолошките градини"
+    ],
+    "explanation": "Најмногу поради земјоделство.",
+    "en": {
+      "question": "What is the greatest threat to wild species?",
+      "answer": "Habitat loss",
+      "wrong": [
+        "Too much rain",
+        "The full Moon",
+        "Zoos"
+      ],
+      "explanation": "Mostly because of farming."
+    }
+  },
+  {
+    "category": "Биодиверзитет",
+    "question": "Охридското Езеро е под заштита на:",
+    "answer": "УНЕСКО",
+    "wrong": [
+      "ФИФА",
+      "НАТО",
+      "ОПЕК"
+    ],
+    "explanation": "Од 1979 година за природа, од 1980 и за култура.",
+    "en": {
+      "question": "Lake Ohrid is protected by:",
+      "answer": "UNESCO",
+      "wrong": [
+        "FIFA",
+        "NATO",
+        "OPEC"
+      ],
+      "explanation": "Since 1979 for nature and 1980 for culture too."
+    }
+  },
+  {
+    "category": "Биодиверзитет",
+    "question": "Прекумерен риболов значи дека:",
+    "answer": "се лови побрзо отколку што рибите се обновуваат",
+    "wrong": [
+      "се лови ноќе",
+      "мрежите се сини",
+      "рибарите се многу стари"
+    ],
+    "explanation": "Може да уништи цела популација.",
+    "en": {
+      "question": "Overfishing means that:",
+      "answer": "fish are caught faster than they recover",
+      "wrong": [
+        "fishing is done at night",
+        "nets are blue",
+        "fishers are very old"
+      ],
+      "explanation": "It can wipe out a population."
+    }
+  },
+  {
+    "category": "Биодиверзитет",
+    "question": "Зелен коридор служи за:",
+    "answer": "животните да минуваат меѓу живеалишта",
+    "wrong": [
+      "паркирање",
+      "авиони",
+      "одвод на вода"
+    ],
+    "explanation": "На пример, мост со трева над автопат.",
+    "en": {
+      "question": "A wildlife corridor lets:",
+      "answer": "animals move between habitats",
+      "wrong": [
+        "cars park",
+        "planes land",
+        "water drain"
+      ],
+      "explanation": "For example a green bridge over a motorway."
+    }
+  },
+  {
+    "category": "Почва и шуми",
+    "question": "Ерозија на почвата најмногу ја забрзува:",
+    "answer": "сечењето на шумите",
+    "wrong": [
+      "садењето трева",
+      "снегот на рамно",
+      "компостот"
+    ],
+    "explanation": "Корените ја задржуваат почвата.",
+    "en": {
+      "question": "Soil erosion is sped up most by:",
+      "answer": "cutting down forests",
+      "wrong": [
+        "planting grass",
+        "snow on flat land",
+        "compost"
+      ],
+      "explanation": "Roots hold the soil."
+    }
+  },
+  {
+    "category": "Почва и шуми",
+    "question": "Каде се губи најмногу тропска шума поради сточарство и соја?",
+    "answer": "Во Амазонија",
+    "wrong": [
+      "Во Сибир",
+      "Во Скандинавија",
+      "На Гренланд"
+    ],
+    "explanation": "Главно во Бразил.",
+    "en": {
+      "question": "Where is most rainforest lost to cattle and soy?",
+      "answer": "The Amazon",
+      "wrong": [
+        "Siberia",
+        "Scandinavia",
+        "Greenland"
+      ],
+      "explanation": "Mainly in Brazil."
+    }
+  },
+  {
+    "category": "Почва и шуми",
+    "question": "Ознаката FSC на хартија значи дека дрвото:",
+    "answer": "е од одговорно управувана шума",
+    "wrong": [
+      "е пластично",
+      "е најевтино",
+      "е од еден континент"
+    ],
+    "explanation": "Меѓународна сертификација.",
+    "en": {
+      "question": "The FSC label on paper means the wood:",
+      "answer": "comes from a responsibly managed forest",
+      "wrong": [
+        "is plastic",
+        "is the cheapest",
+        "is from one continent"
+      ],
+      "explanation": "It is an international certificate."
+    }
+  },
+  {
+    "category": "Почва и шуми",
+    "question": "Монокултура е ранлива бидејќи:",
+    "answer": "една болест може да ги зафати сите растенија",
+    "wrong": [
+      "растенијата се премногу различни",
+      "нема сонце",
+      "бара многу птици"
+    ],
+    "explanation": "Помага плодоредот.",
+    "en": {
+      "question": "A monoculture is vulnerable because:",
+      "answer": "one disease can hit every plant",
+      "wrong": [
+        "its plants are too different",
+        "there is no sun",
+        "it needs many birds"
+      ],
+      "explanation": "Crop rotation helps."
+    }
+  },
+  {
+    "category": "Почва и шуми",
+    "question": "Пустинење најчесто настанува поради:",
+    "answer": "прекумерна испаша и сеча",
+    "wrong": [
+      "премногу дожд",
+      "садење шуми",
+      "студени зими"
+    ],
+    "explanation": "Зафаќа рабови на Сахара.",
+    "en": {
+      "question": "Desertification is often caused by:",
+      "answer": "overgrazing and tree cutting",
+      "wrong": [
+        "too much rain",
+        "planting forests",
+        "cold winters"
+      ],
+      "explanation": "It affects the edges of the Sahara."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Чешма капе 10 капки во минута по 0,05 ml. Колку вода се губи за 24 часа?",
+    "answer": "0,72 l",
+    "wrong": [
+      "7,2 l",
+      "72 ml",
+      "12 l"
+    ],
+    "explanation": "10 · 0,05 · 1 440 = 720 ml.",
+    "en": {
+      "question": "A tap drips 10 drops a minute at 0.05 ml each. How much is lost in 24 hours?",
+      "answer": "0.72 l",
+      "wrong": [
+        "7.2 l",
+        "72 ml",
+        "12 l"
+      ],
+      "explanation": "10 · 0.05 · 1,440 = 720 ml."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Сијалица од 60 W е заменета со ЛЕД од 10 W и свети 1 000 часа. Колку енергија се штеди?",
+    "answer": "50 kWh",
+    "wrong": [
+      "500 kWh",
+      "5 kWh",
+      "70 kWh"
+    ],
+    "explanation": "50 W · 1 000 h.",
+    "en": {
+      "question": "A 60 W bulb is replaced by a 10 W LED used for 1,000 hours. How much energy is saved?",
+      "answer": "50 kWh",
+      "wrong": [
+        "500 kWh",
+        "5 kWh",
+        "70 kWh"
+      ],
+      "explanation": "50 W · 1,000 h."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Автомобил испушта 120 g CO₂ на km. Колку испушта за 15 000 km?",
+    "answer": "1,8 t",
+    "wrong": [
+      "18 t",
+      "180 kg",
+      "12 t"
+    ],
+    "explanation": "1 800 000 g.",
+    "en": {
+      "question": "A car emits 120 g of CO₂ per km. How much for 15,000 km?",
+      "answer": "1.8 t",
+      "wrong": [
+        "18 t",
+        "180 kg",
+        "12 t"
+      ],
+      "explanation": "1,800,000 g."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Училиште собрало 250 kg хартија. Ако 17 дрвја се штедат по тон, колку приближно се заштедени?",
+    "answer": "Околу 4",
+    "wrong": [
+      "17",
+      "1",
+      "40"
+    ],
+    "explanation": "0,25 · 17.",
+    "en": {
+      "question": "A school collects 250 kg of paper. If a tonne saves 17 trees, about how many are saved?",
+      "answer": "About 4",
+      "wrong": [
+        "17",
+        "1",
+        "40"
+      ],
+      "explanation": "0.25 · 17."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Домаќинство фрла 1,2 kg отпад дневно по човек. Колку фрлаат 4 лица за 30 дена?",
+    "answer": "144 kg",
+    "wrong": [
+      "36 kg",
+      "120 kg",
+      "14,4 kg"
+    ],
+    "explanation": "1,2 · 4 · 30.",
+    "en": {
+      "question": "Each person throws away 1.2 kg of waste a day. How much do 4 people throw away in 30 days?",
+      "answer": "144 kg",
+      "wrong": [
+        "36 kg",
+        "120 kg",
+        "14.4 kg"
+      ],
+      "explanation": "1.2 · 4 · 30."
+    }
+  },
+  {
+    "category": "Пресметки",
+    "question": "Автобус со 50 патници испушта 1 000 g CO₂ на km. Колку е тоа по патник?",
+    "answer": "20 g",
+    "wrong": [
+      "50 g",
+      "200 g",
+      "5 g"
+    ],
+    "explanation": "1 000 : 50.",
+    "en": {
+      "question": "A bus with 50 passengers emits 1,000 g of CO₂ per km. How much is that per passenger?",
+      "answer": "20 g",
+      "wrong": [
+        "50 g",
+        "200 g",
+        "5 g"
+      ],
+      "explanation": "1,000 ÷ 50."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Големата пацифичка дамка од отпад е најмногу составена од:",
+    "answer": "пластика и рибарски мрежи",
+    "wrong": [
+      "стаклени шишиња",
+      "дрвени бродови",
+      "автомобилски гуми"
+    ],
+    "explanation": "Меѓу Хаваи и Калифорнија.",
+    "en": {
+      "question": "The Great Pacific Garbage Patch is mostly:",
+      "answer": "plastic and fishing nets",
+      "wrong": [
+        "glass bottles",
+        "wooden ships",
+        "car tyres"
+      ],
+      "explanation": "Between Hawaii and California."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Која млада активистка во 2018 година почна „училишен штрајк за климата“?",
+    "answer": "Грета Тунберг",
+    "wrong": [
+      "Малала Јусафзаи",
+      "Џејн Гудал",
+      "Вангари Матаи"
+    ],
+    "explanation": "Пред шведскиот парламент.",
+    "en": {
+      "question": "Which young activist began a \"school strike for climate\" in 2018?",
+      "answer": "Greta Thunberg",
+      "wrong": [
+        "Malala Yousafzai",
+        "Jane Goodall",
+        "Wangari Maathai"
+      ],
+      "explanation": "Outside the Swedish parliament."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Вангари Матаи од Кенија доби Нобелова награда за мир бидејќи:",
+    "answer": "поведе движење што засади милиони дрвја",
+    "wrong": [
+      "откри лек за маларија",
+      "го искачи Килиманџаро",
+      "изгради брана"
+    ],
+    "explanation": "„Зелен појас“, 2004 година.",
+    "en": {
+      "question": "Kenya's Wangari Maathai won the Nobel Peace Prize for:",
+      "answer": "a movement that planted millions of trees",
+      "wrong": [
+        "discovering a malaria drug",
+        "climbing Kilimanjaro",
+        "building a dam"
+      ],
+      "explanation": "The Green Belt Movement, 2004."
+    }
+  },
+  {
+    "category": "Интересни факти",
+    "question": "Која година се случи нуклеарната несреќа во Чернобил?",
+    "answer": "1986",
+    "wrong": [
+      "1976",
+      "1996",
+      "2011"
+    ],
+    "explanation": "На 26 април.",
+    "en": {
+      "question": "In which year did the Chernobyl nuclear accident happen?",
+      "answer": "1986",
+      "wrong": [
+        "1976",
+        "1996",
+        "2011"
+      ],
+      "explanation": "On 26 April."
+    }
+  }
+]

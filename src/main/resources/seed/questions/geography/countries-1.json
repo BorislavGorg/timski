@@ -1,0 +1,1052 @@
+[
+  {
+    "category": "Држави",
+    "question": "Која е најголемата држава на светот по површина?",
+    "answer": "Русија",
+    "wrong": [
+      "Канада",
+      "Кина",
+      "САД"
+    ],
+    "explanation": "Русија се протега низ Европа и Азија и е за околу 70% поголема од Канада, која е втора.",
+    "en": {
+      "question": "What is the largest country in the world by area?",
+      "answer": "Russia",
+      "wrong": [
+        "Canada",
+        "China",
+        "USA"
+      ],
+      "explanation": "Russia stretches across Europe and Asia and is about 70% larger than Canada, which is second."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која е најмалата држава на светот?",
+    "answer": "Ватикан",
+    "wrong": [
+      "Монако",
+      "Сан Марино",
+      "Лихтенштајн"
+    ],
+    "explanation": "Ватикан има површина од само околу 0,44 km² и се наоѓа во Рим.",
+    "en": {
+      "question": "What is the smallest country in the world?",
+      "answer": "Vatican City",
+      "wrong": [
+        "Monaco",
+        "San Marino",
+        "Liechtenstein"
+      ],
+      "explanation": "Vatican City has an area of only about 0.44 km² and is located in Rome."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која е најголемата држава во Јужна Америка?",
+    "answer": "Бразил",
+    "wrong": [
+      "Аргентина",
+      "Перу",
+      "Колумбија"
+    ],
+    "explanation": "Бразил зафаќа речиси половина од Јужна Америка.",
+    "en": {
+      "question": "What is the largest country in South America?",
+      "answer": "Brazil",
+      "wrong": [
+        "Argentina",
+        "Peru",
+        "Colombia"
+      ],
+      "explanation": "Brazil takes up almost half of South America."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која држава е позната како „земјата на изгрејсонцето“?",
+    "answer": "Јапонија",
+    "wrong": [
+      "Кина",
+      "Јужна Кореја",
+      "Тајланд"
+    ],
+    "explanation": "Јапонското име „Нипон“ значи „потекло на сонцето“, а сонцето е и на нејзиното знаме.",
+    "en": {
+      "question": "Which country is known as the \"Land of the Rising Sun\"?",
+      "answer": "Japan",
+      "wrong": [
+        "China",
+        "South Korea",
+        "Thailand"
+      ],
+      "explanation": "The Japanese name \"Nippon\" means \"origin of the sun\", and the sun is also on the country's flag."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Ајфеловата кула?",
+    "answer": "Франција",
+    "wrong": [
+      "Италија",
+      "Белгија",
+      "Швајцарија"
+    ],
+    "explanation": "Ајфеловата кула е изградена во Париз за Светската изложба во 1889 година.",
+    "en": {
+      "question": "In which country is the Eiffel Tower?",
+      "answer": "France",
+      "wrong": [
+        "Italy",
+        "Belgium",
+        "Switzerland"
+      ],
+      "explanation": "The Eiffel Tower was built in Paris for the World's Fair in 1889."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Сиднејската опера?",
+    "answer": "Австралија",
+    "wrong": [
+      "Нов Зеланд",
+      "Велика Британија",
+      "САД"
+    ],
+    "explanation": "Операта во Сиднеј, со покрив во облик на едра, е отворена во 1973 година.",
+    "en": {
+      "question": "In which country is the Sydney Opera House?",
+      "answer": "Australia",
+      "wrong": [
+        "New Zealand",
+        "United Kingdom",
+        "USA"
+      ],
+      "explanation": "The Sydney Opera House, with its sail-shaped roof, opened in 1973."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Кинескиот ѕид?",
+    "answer": "Кина",
+    "wrong": [
+      "Монголија",
+      "Јапонија",
+      "Индија"
+    ],
+    "explanation": "Ѕидот е граден во текот на многу векови за одбрана од северните номадски племиња.",
+    "en": {
+      "question": "In which country is the Great Wall of China?",
+      "answer": "China",
+      "wrong": [
+        "Mongolia",
+        "Japan",
+        "India"
+      ],
+      "explanation": "The wall was built over many centuries to defend against nomadic tribes from the north."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Колосеумот?",
+    "answer": "Рим",
+    "wrong": [
+      "Атина",
+      "Истанбул",
+      "Париз"
+    ],
+    "explanation": "Колосеумот е античка арена изградена во 1 век, во која се одржувале борби на гладијатори.",
+    "en": {
+      "question": "In which city is the Colosseum?",
+      "answer": "Rome",
+      "wrong": [
+        "Athens",
+        "Istanbul",
+        "Paris"
+      ],
+      "explanation": "The Colosseum is an ancient arena built in the 1st century, where gladiator fights were held."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Статуата на слободата?",
+    "answer": "Њујорк",
+    "wrong": [
+      "Вашингтон",
+      "Бостон",
+      "Филаделфија"
+    ],
+    "explanation": "Статуата е подарок од Франција за САД, поставена во 1886 година на влезот на пристаништето во Њујорк.",
+    "en": {
+      "question": "In which city is the Statue of Liberty?",
+      "answer": "New York",
+      "wrong": [
+        "Washington",
+        "Boston",
+        "Philadelphia"
+      ],
+      "explanation": "The statue is a gift from France to the USA, erected in 1886 at the entrance to New York Harbor."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која држава на картата има облик на чизма?",
+    "answer": "Италија",
+    "wrong": [
+      "Грција",
+      "Шпанија",
+      "Хрватска"
+    ],
+    "explanation": "Апенинскиот Полуостров, каде е Италија, личи на чизма што ја „клоца“ Сицилија.",
+    "en": {
+      "question": "Which country is shaped like a boot on the map?",
+      "answer": "Italy",
+      "wrong": [
+        "Greece",
+        "Spain",
+        "Croatia"
+      ],
+      "explanation": "The Apennine Peninsula, where Italy lies, looks like a boot \"kicking\" Sicily."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која држава има најмногу жители на светот (од 2023 година)?",
+    "answer": "Индија",
+    "wrong": [
+      "Кина",
+      "САД",
+      "Индонезија"
+    ],
+    "explanation": "Според ОН, Индија во 2023 година ја престигна Кина и има над 1,4 милијарди жители.",
+    "en": {
+      "question": "Which country has the most inhabitants in the world (since 2023)?",
+      "answer": "India",
+      "wrong": [
+        "China",
+        "USA",
+        "Indonesia"
+      ],
+      "explanation": "According to the UN, India overtook China in 2023 and has more than 1.4 billion inhabitants."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓаат пирамидите во Гиза?",
+    "answer": "Египет",
+    "wrong": [
+      "Мексико",
+      "Судан",
+      "Перу"
+    ],
+    "explanation": "Хеопсовата пирамида е единственото од седумте антички светски чуда што постои и денес.",
+    "en": {
+      "question": "In which country are the pyramids of Giza?",
+      "answer": "Egypt",
+      "wrong": [
+        "Mexico",
+        "Sudan",
+        "Peru"
+      ],
+      "explanation": "The Pyramid of Cheops is the only one of the seven wonders of the ancient world that still stands today."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа часовничката кула Биг Бен?",
+    "answer": "Лондон",
+    "wrong": [
+      "Единбург",
+      "Даблин",
+      "Манчестер"
+    ],
+    "explanation": "Биг Бен всушност е името на најголемото ѕвоно во кулата Елизабета.",
+    "en": {
+      "question": "In which city is the clock tower Big Ben?",
+      "answer": "London",
+      "wrong": [
+        "Edinburgh",
+        "Dublin",
+        "Manchester"
+      ],
+      "explanation": "Big Ben is actually the name of the largest bell in the Elizabeth Tower."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Акрополот со Партенонот?",
+    "answer": "Атина",
+    "wrong": [
+      "Рим",
+      "Спарта",
+      "Солун"
+    ],
+    "explanation": "Партенонот е храм на божицата Атина изграден во V век пред н.е.",
+    "en": {
+      "question": "In which city is the Acropolis with the Parthenon?",
+      "answer": "Athens",
+      "wrong": [
+        "Rome",
+        "Sparta",
+        "Thessaloniki"
+      ],
+      "explanation": "The Parthenon is a temple of the goddess Athena built in the 5th century BC."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој италијански град се наоѓа познатата Крива кула?",
+    "answer": "Пиза",
+    "wrong": [
+      "Фиренца",
+      "Болоња",
+      "Верона"
+    ],
+    "explanation": "Кулата почнала да се навалува уште за време на градбата, поради мекото тло.",
+    "en": {
+      "question": "In which Italian city is the famous Leaning Tower?",
+      "answer": "Pisa",
+      "wrong": [
+        "Florence",
+        "Bologna",
+        "Verona"
+      ],
+      "explanation": "The tower began to lean while it was still being built because of the soft ground."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа статуата Христос Искупителот?",
+    "answer": "Бразил",
+    "wrong": [
+      "Португалија",
+      "Аргентина",
+      "Мексико"
+    ],
+    "explanation": "Статуата е на ридот Корковадо над Рио де Жанеиро.",
+    "en": {
+      "question": "In which country is the statue of Christ the Redeemer?",
+      "answer": "Brazil",
+      "wrong": [
+        "Portugal",
+        "Argentina",
+        "Mexico"
+      ],
+      "explanation": "The statue stands on Corcovado mountain above Rio de Janeiro."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Бранденбуршката порта?",
+    "answer": "Берлин",
+    "wrong": [
+      "Минхен",
+      "Виена",
+      "Хамбург"
+    ],
+    "explanation": "Портата е симбол на обединувањето на Германија во 1990 година.",
+    "en": {
+      "question": "In which city is the Brandenburg Gate?",
+      "answer": "Berlin",
+      "wrong": [
+        "Munich",
+        "Vienna",
+        "Hamburg"
+      ],
+      "explanation": "The gate is a symbol of the reunification of Germany in 1990."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа црквата Саграда Фамилија?",
+    "answer": "Барселона",
+    "wrong": [
+      "Мадрид",
+      "Севиља",
+      "Валенсија"
+    ],
+    "explanation": "Црквата ја проектирал Антони Гауди, а се гради од 1882 година.",
+    "en": {
+      "question": "In which city is the Sagrada Família church?",
+      "answer": "Barcelona",
+      "wrong": [
+        "Madrid",
+        "Seville",
+        "Valencia"
+      ],
+      "explanation": "The church was designed by Antoni Gaudí and has been under construction since 1882."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа праисторискиот камен круг Стоунхенџ?",
+    "answer": "Обединетото Кралство",
+    "wrong": [
+      "Ирска",
+      "Франција",
+      "Норвешка"
+    ],
+    "explanation": "Стоунхенџ е во Англија и е стар околу 5.000 години.",
+    "en": {
+      "question": "In which country is the prehistoric stone circle Stonehenge?",
+      "answer": "United Kingdom",
+      "wrong": [
+        "Ireland",
+        "France",
+        "Norway"
+      ],
+      "explanation": "Stonehenge is in England and is about 5,000 years old."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓаат Кремљ и Црвениот плоштад?",
+    "answer": "Москва",
+    "wrong": [
+      "Санкт Петербург",
+      "Киев",
+      "Минск"
+    ],
+    "explanation": "Кремљ е седиште на руската власт.",
+    "en": {
+      "question": "In which city are the Kremlin and Red Square?",
+      "answer": "Moscow",
+      "wrong": [
+        "Saint Petersburg",
+        "Kyiv",
+        "Minsk"
+      ],
+      "explanation": "The Kremlin is the seat of the Russian government."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во која држава се наоѓа Големиот кањон?",
+    "answer": "САД",
+    "wrong": [
+      "Мексико",
+      "Канада",
+      "Австралија"
+    ],
+    "explanation": "Големиот кањон е во сојузната држава Аризона.",
+    "en": {
+      "question": "In which country is the Grand Canyon?",
+      "answer": "USA",
+      "wrong": [
+        "Mexico",
+        "Canada",
+        "Australia"
+      ],
+      "explanation": "The Grand Canyon is in the state of Arizona."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Белата куќа?",
+    "answer": "Вашингтон",
+    "wrong": [
+      "Њујорк",
+      "Чикаго",
+      "Бостон"
+    ],
+    "explanation": "Белата куќа е седиште и дом на американскиот претседател.",
+    "en": {
+      "question": "In which city is the White House?",
+      "answer": "Washington",
+      "wrong": [
+        "New York",
+        "Chicago",
+        "Boston"
+      ],
+      "explanation": "The White House is the office and home of the US president."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Кој италијански град е познат по каналите и гондолите?",
+    "answer": "Венеција",
+    "wrong": [
+      "Неапол",
+      "Џенова",
+      "Торино"
+    ],
+    "explanation": "Венеција е изградена на повеќе од 100 островчиња во лагуна.",
+    "en": {
+      "question": "Which Italian city is known for its canals and gondolas?",
+      "answer": "Venice",
+      "wrong": [
+        "Naples",
+        "Genoa",
+        "Turin"
+      ],
+      "explanation": "Venice is built on more than 100 small islands in a lagoon."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кој јазик е службен во Бразил?",
+    "answer": "Португалски",
+    "wrong": [
+      "Шпански",
+      "Бразилски",
+      "Француски"
+    ],
+    "explanation": "Бразил е поранешна португалска колонија и најголемата португалскојазична држава.",
+    "en": {
+      "question": "Which language is the official language of Brazil?",
+      "answer": "Portuguese",
+      "wrong": [
+        "Spanish",
+        "Brazilian",
+        "French"
+      ],
+      "explanation": "Brazil is a former Portuguese colony and the largest Portuguese-speaking country."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кој јазик е службен во Мексико?",
+    "answer": "Шпански",
+    "wrong": [
+      "Португалски",
+      "Англиски",
+      "Мексикански"
+    ],
+    "explanation": "Мексико е држава со најмногу шпанскојазични жители на светот.",
+    "en": {
+      "question": "Which language is the main language of Mexico?",
+      "answer": "Spanish",
+      "wrong": [
+        "Portuguese",
+        "English",
+        "Mexican"
+      ],
+      "explanation": "Mexico has the most Spanish speakers of any country in the world."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кој јазик има најмногу мајчини говорители на светот?",
+    "answer": "Мандарински кинески",
+    "wrong": [
+      "Англиски",
+      "Шпански",
+      "Хинди"
+    ],
+    "explanation": "Мандаринскиот кинески како мајчин јазик го зборуваат речиси милијарда луѓе.",
+    "en": {
+      "question": "Which language has the most native speakers in the world?",
+      "answer": "Mandarin Chinese",
+      "wrong": [
+        "English",
+        "Spanish",
+        "Hindi"
+      ],
+      "explanation": "Almost a billion people speak Mandarin Chinese as their mother tongue."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Јапонија?",
+    "answer": "Јен",
+    "wrong": [
+      "Јуан",
+      "Вон",
+      "Рупија"
+    ],
+    "explanation": "Знакот за јенот е ¥.",
+    "en": {
+      "question": "What is the currency of Japan?",
+      "answer": "Yen",
+      "wrong": [
+        "Yuan",
+        "Won",
+        "Rupee"
+      ],
+      "explanation": "The symbol for the yen is ¥."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Обединетото Кралство?",
+    "answer": "Фунта стерлинг",
+    "wrong": [
+      "Евро",
+      "Долар",
+      "Круна"
+    ],
+    "explanation": "Британската фунта е една од најстарите валути што се користат и денес.",
+    "en": {
+      "question": "What is the currency of the United Kingdom?",
+      "answer": "Pound sterling",
+      "wrong": [
+        "Euro",
+        "Dollar",
+        "Krone"
+      ],
+      "explanation": "The British pound is one of the oldest currencies still in use today."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е заедничката валута на поголемиот дел од државите на Европската унија?",
+    "answer": "Евро",
+    "wrong": [
+      "Екју",
+      "Франк",
+      "Марка"
+    ],
+    "explanation": "Еврото е во оптек од 2002 година.",
+    "en": {
+      "question": "What is the common currency of most countries of the European Union?",
+      "answer": "Euro",
+      "wrong": [
+        "ECU",
+        "Franc",
+        "Mark"
+      ],
+      "explanation": "Euro notes and coins have been in circulation since 2002."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која држава има јаворов лист на знамето?",
+    "answer": "Канада",
+    "wrong": [
+      "Швајцарија",
+      "Шведска",
+      "Австрија"
+    ],
+    "explanation": "Црвениот јаворов лист е национален симбол на Канада.",
+    "en": {
+      "question": "Which country has a maple leaf on its flag?",
+      "answer": "Canada",
+      "wrong": [
+        "Switzerland",
+        "Sweden",
+        "Austria"
+      ],
+      "explanation": "The red maple leaf is a national symbol of Canada."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која држава има црвено знаме со бел крст во средината?",
+    "answer": "Швајцарија",
+    "wrong": [
+      "Данска",
+      "Англија",
+      "Шведска"
+    ],
+    "explanation": "Швајцарското знаме е едно од само двете квадратни државни знамиња.",
+    "en": {
+      "question": "Which country has a red flag with a white cross in the middle?",
+      "answer": "Switzerland",
+      "wrong": [
+        "Denmark",
+        "England",
+        "Sweden"
+      ],
+      "explanation": "The Swiss flag is one of only two square national flags."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Кои бои ги има знамето на Италија?",
+    "answer": "Зелена, бела и црвена",
+    "wrong": [
+      "Сина, бела и црвена",
+      "Црна, црвена и жолта",
+      "Зелена, жолта и црвена"
+    ],
+    "explanation": "Италијанското знаме се вика „триколоре“.",
+    "en": {
+      "question": "What colours are on the flag of Italy?",
+      "answer": "Green, white and red",
+      "wrong": [
+        "Blue, white and red",
+        "Black, red and yellow",
+        "Green, yellow and red"
+      ],
+      "explanation": "The Italian flag is called the \"Tricolore\"."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која држава има ѕвезди и пруги на знамето?",
+    "answer": "САД",
+    "wrong": [
+      "Либерија",
+      "Малезија",
+      "Куба"
+    ],
+    "explanation": "Пругите ги претставуваат првите 13 колонии, а ѕвездите сојузните држави.",
+    "en": {
+      "question": "Which country's flag is known as the \"Stars and Stripes\"?",
+      "answer": "USA",
+      "wrong": [
+        "Liberia",
+        "Malaysia",
+        "Cuba"
+      ],
+      "explanation": "The stripes represent the first 13 colonies and the stars the states."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која држава е позната по лалињата и ветерниците?",
+    "answer": "Холандија",
+    "wrong": [
+      "Белгија",
+      "Данска",
+      "Шведска"
+    ],
+    "explanation": "Голем дел од Холандија е под нивото на морето.",
+    "en": {
+      "question": "Which country is known for its tulips and windmills?",
+      "answer": "Netherlands",
+      "wrong": [
+        "Belgium",
+        "Denmark",
+        "Sweden"
+      ],
+      "explanation": "A large part of the Netherlands is below sea level."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Во која држава се наоѓа светиот град Мека?",
+    "answer": "Саудиска Арабија",
+    "wrong": [
+      "Египет",
+      "Иран",
+      "Јордан"
+    ],
+    "explanation": "Мека е најсветиот град во исламот и е во западниот дел на Саудиска Арабија.",
+    "en": {
+      "question": "In which country is the holy city of Mecca?",
+      "answer": "Saudi Arabia",
+      "wrong": [
+        "Egypt",
+        "Iran",
+        "Jordan"
+      ],
+      "explanation": "Mecca is the holiest city in Islam and is in the western part of Saudi Arabia."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Кој град е познат како „градот на светлината“?",
+    "answer": "Париз",
+    "wrong": [
+      "Рим",
+      "Лас Вегас",
+      "Њујорк"
+    ],
+    "explanation": "Париз е меѓу првите градови со широко улично осветлување.",
+    "en": {
+      "question": "Which city is known as the \"City of Light\"?",
+      "answer": "Paris",
+      "wrong": [
+        "Rome",
+        "Las Vegas",
+        "New York"
+      ],
+      "explanation": "Paris was among the first cities with widespread street lighting."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Бурџ Калифа, највисоката зграда на светот?",
+    "answer": "Дубаи",
+    "wrong": [
+      "Абу Даби",
+      "Доха",
+      "Ријад"
+    ],
+    "explanation": "Бурџ Калифа е висока 828 m.",
+    "en": {
+      "question": "In which city is the Burj Khalifa, the tallest building in the world?",
+      "answer": "Dubai",
+      "wrong": [
+        "Abu Dhabi",
+        "Doha",
+        "Riyadh"
+      ],
+      "explanation": "The Burj Khalifa is 828 m high."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Света Софија (Аја Софија)?",
+    "answer": "Истанбул",
+    "wrong": [
+      "Атина",
+      "Солун",
+      "Анкара"
+    ],
+    "explanation": "Аја Софија е изградена во VI век како црква, подоцна станала џамија.",
+    "en": {
+      "question": "In which city is Hagia Sophia (Ayasofya)?",
+      "answer": "Istanbul",
+      "wrong": [
+        "Athens",
+        "Thessaloniki",
+        "Ankara"
+      ],
+      "explanation": "Hagia Sophia was built in the 6th century as a church and later became a mosque."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Колку ѕвезди има на знамето на Европската унија?",
+    "answer": "12",
+    "wrong": [
+      "27",
+      "15",
+      "10"
+    ],
+    "explanation": "Бројот 12 е симбол на совршенство и целост и не зависи од бројот на членки.",
+    "en": {
+      "question": "How many stars are on the flag of the European Union?",
+      "answer": "12",
+      "wrong": [
+        "27",
+        "15",
+        "10"
+      ],
+      "explanation": "The number 12 is a symbol of perfection and completeness and does not depend on the number of members."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Колку ѕвезди има на знамето на САД?",
+    "answer": "50",
+    "wrong": [
+      "13",
+      "48",
+      "52"
+    ],
+    "explanation": "Секоја ѕвезда претставува една од 50-те сојузни држави.",
+    "en": {
+      "question": "How many stars are on the flag of the USA?",
+      "answer": "50",
+      "wrong": [
+        "13",
+        "48",
+        "52"
+      ],
+      "explanation": "Each star represents one of the 50 states."
+    }
+  },
+  {
+    "category": "Знамиња",
+    "question": "Која држава има црвено знаме со бела полумесечина и ѕвезда?",
+    "answer": "Турција",
+    "wrong": [
+      "Пакистан",
+      "Азербејџан",
+      "Малезија"
+    ],
+    "explanation": "Пакистанското знаме исто така има полумесечина и ѕвезда, но е зелено.",
+    "en": {
+      "question": "Which country has a red flag with a white crescent and star?",
+      "answer": "Turkey",
+      "wrong": [
+        "Pakistan",
+        "Azerbaijan",
+        "Malaysia"
+      ],
+      "explanation": "The flag of Pakistan also has a crescent and star, but it is green."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кој јазик е службен во Австрија?",
+    "answer": "Германски",
+    "wrong": [
+      "Австриски",
+      "Унгарски",
+      "Италијански"
+    ],
+    "explanation": "Австрија е најголемата германскојазична држава по Германија.",
+    "en": {
+      "question": "Which language is the official language of Austria?",
+      "answer": "German",
+      "wrong": [
+        "Austrian",
+        "Hungarian",
+        "Italian"
+      ],
+      "explanation": "Austria is the largest German-speaking country after Germany."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кој јазик е службен во Египет?",
+    "answer": "Арапски",
+    "wrong": [
+      "Египетски",
+      "Турски",
+      "Персиски"
+    ],
+    "explanation": "Арапскиот е службен јазик во повеќе од 20 држави.",
+    "en": {
+      "question": "Which language is the official language of Egypt?",
+      "answer": "Arabic",
+      "wrong": [
+        "Egyptian",
+        "Turkish",
+        "Persian"
+      ],
+      "explanation": "Arabic is an official language in more than 20 countries."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Русија?",
+    "answer": "Рубља",
+    "wrong": [
+      "Динар",
+      "Злот",
+      "Лев"
+    ],
+    "explanation": "Рубљата е една од најстарите валути во Европа.",
+    "en": {
+      "question": "What is the currency of Russia?",
+      "answer": "Rouble",
+      "wrong": [
+        "Dinar",
+        "Zloty",
+        "Lev"
+      ],
+      "explanation": "The rouble is one of the oldest currencies in Europe."
+    }
+  },
+  {
+    "category": "Валути",
+    "question": "Која е валутата на Турција?",
+    "answer": "Турска лира",
+    "wrong": [
+      "Динар",
+      "Ријал",
+      "Евро"
+    ],
+    "explanation": "Една турска лира се дели на 100 куруши.",
+    "en": {
+      "question": "What is the currency of Turkey?",
+      "answer": "Turkish lira",
+      "wrong": [
+        "Dinar",
+        "Riyal",
+        "Euro"
+      ],
+      "explanation": "One Turkish lira is divided into 100 kuruş."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа Холивуд, центарот на американската филмска индустрија?",
+    "answer": "Лос Анџелес",
+    "wrong": [
+      "Њујорк",
+      "Сан Франциско",
+      "Чикаго"
+    ],
+    "explanation": "Познатиот натпис „HOLLYWOOD“ е на ридовите над градот.",
+    "en": {
+      "question": "In which city is Hollywood, the centre of the American film industry?",
+      "answer": "Los Angeles",
+      "wrong": [
+        "New York",
+        "San Francisco",
+        "Chicago"
+      ],
+      "explanation": "The famous \"HOLLYWOOD\" sign is on the hills above the city."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која е најголемата држава во Северна Америка по површина?",
+    "answer": "Канада",
+    "wrong": [
+      "САД",
+      "Мексико",
+      "Гренланд"
+    ],
+    "explanation": "Канада е втората најголема држава на светот, по Русија.",
+    "en": {
+      "question": "What is the largest country in North America by area?",
+      "answer": "Canada",
+      "wrong": [
+        "USA",
+        "Mexico",
+        "Greenland"
+      ],
+      "explanation": "Canada is the second-largest country in the world, after Russia."
+    }
+  },
+  {
+    "category": "Држави",
+    "question": "Која држава ја сочинуваат Англија, Шкотска, Велс и Северна Ирска?",
+    "answer": "Обединетото Кралство",
+    "wrong": [
+      "Ирска",
+      "Британска Колумбија",
+      "Холандија"
+    ],
+    "explanation": "Целото име е Обединето Кралство на Велика Британија и Северна Ирска.",
+    "en": {
+      "question": "Which country is made up of England, Scotland, Wales and Northern Ireland?",
+      "answer": "United Kingdom",
+      "wrong": [
+        "Ireland",
+        "British Columbia",
+        "Netherlands"
+      ],
+      "explanation": "The full name is the United Kingdom of Great Britain and Northern Ireland."
+    }
+  },
+  {
+    "category": "Знаменитости",
+    "question": "Во кој град се наоѓа мостот Голден Гејт?",
+    "answer": "Сан Франциско",
+    "wrong": [
+      "Лос Анџелес",
+      "Сиетл",
+      "Сан Диего"
+    ],
+    "explanation": "Мостот е отворен во 1937 година и е обоен во портокаловоцрвена боја.",
+    "en": {
+      "question": "In which city is the Golden Gate Bridge?",
+      "answer": "San Francisco",
+      "wrong": [
+        "Los Angeles",
+        "Seattle",
+        "San Diego"
+      ],
+      "explanation": "The bridge opened in 1937 and is painted orange-red."
+    }
+  },
+  {
+    "category": "Јазици",
+    "question": "Кој јазик, покрај англискиот, е службен во Канада?",
+    "answer": "Француски",
+    "wrong": [
+      "Шпански",
+      "Германски",
+      "Инуитски"
+    ],
+    "explanation": "Францускиот најмногу се зборува во провинцијата Квебек.",
+    "en": {
+      "question": "Which language is official in Canada besides English?",
+      "answer": "French",
+      "wrong": [
+        "Spanish",
+        "German",
+        "Inuit"
+      ],
+      "explanation": "French is spoken most in the province of Quebec."
+    }
+  }
+]
